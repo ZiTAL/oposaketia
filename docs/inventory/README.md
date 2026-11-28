@@ -2330,3 +2330,24 @@ denez, ez da prozesu honi esleitu. `agurain` konektoreak oinarrietan
 egiaztatutako lan-poltsa historiko hau soilik biltzen du. Orri bereko beste
 prozesuak, uneko izen-ematea eta udalaren enplegu-estaldura osoa berrikusteko
 daude.
+
+## Añorbe: 2024ko deialdi historikoa eta udal-webgunearen sarbide-muga
+
+2026-11-28an Nafarroako direktorioan jasotako `www.anorbe.es` webgunearen
+HTTPS konexioa zerbitzariak eten du; `anorbe.es` helbideak proxyaren 502
+errorea eman du. [Udalaren egoitza elektronikoaren harrera-orria](https://anorbe.sedelectronica.es/info.0)
+eta haren [robots.txt](https://anorbe.sedelectronica.es/robots.txt) zuzenean
+eskuratu dira (HTTP 200). Robotentzako arauek iragarki-taula baztertzen dute;
+ez dira bertako hautaketa-agiriak arakatu.
+
+[2024-12-19ko Nafarroako Aldizkari Ofizialeko deialdia eta oinarri osoak](https://bon.navarra.es/es/anuncio/-/texto/2024/257/17)
+zuzenean eskuratu dira (HTTP 200). Añorbeko Udaleko zerbitzu anitzetako plaza
+bakarra baieztatzen dute: D mailako funtzionarioa, lanaldi osokoa eta
+oposizio-lehiaketa bidezkoa. [2025-02-06ko behin-behineko onartuen iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2025/25/47)
+ere zuzenean eskuratu da (HTTP 200); eskabideak aurkezteko epea amaitua zela
+adierazten du. Ez da egungo izen-emate irekirik ondorioztatu.
+
+Udalaren zuzeneko enplegu-iturria eta egungo deialdien agiriak ezin izan dira
+egiaztatu. Ez da scraper-rik edo katalogoko fitxarik gehitu; Añorbe `pending`
+mantendu da. Aldizkariko deialdi historikoak ez du udal-enpleguaren estaldura
+osoa edo gaurko lanpostu hutsik eza frogatzen.

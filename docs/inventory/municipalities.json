@@ -892,6 +892,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-28T21:19:17Z",
+      "url": "https://www.anorbe.es/",
+      "outcome": "historical-call-verified-direct-source-inaccessible",
+      "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/257/17",
+      "officialFollowupUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/25/47",
+      "electronicOfficeUrl": "https://anorbe.sedelectronica.es/info.0",
+      "note": "The directory-listed municipal website reset direct HTTPS connections; the bare domain returned a proxy 502. The official electronic-office home page and robots.txt returned HTTP 200, but robots.txt disallows the notice board. The BON's 2024-12-19 notice and full bases were retrieved directly (HTTP 200): a council civil-service, full-time, level-D multiple-services post by concurso-oposición. The BON's 2025-02-06 provisional admissions notice was also retrieved directly (HTTP 200), confirming the application period had ended. This is a historical call, not evidence of current registration. Current direct municipal calls and their documents cannot be checked through the inaccessible website or excluded notice board. Keep coverage pending; no absence of vacancies or complete archive coverage is inferred."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
