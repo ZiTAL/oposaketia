@@ -2351,3 +2351,26 @@ Udalaren zuzeneko enplegu-iturria eta egungo deialdien agiriak ezin izan dira
 egiaztatu. Ez da scraper-rik edo katalogoko fitxarik gehitu; Añorbe `pending`
 mantendu da. Aldizkariko deialdi historikoak ez du udal-enpleguaren estaldura
 osoa edo gaurko lanpostu hutsik eza frogatzen.
+
+## Aranarache/Aranaratxe: beste erakunde baten deialdia eta udalaren plantilla
+
+2026-11-28an [udalaren webgunea](https://www.aranarache.es/), albisteen
+zerrenda eta [2024ko kontratazio-iragarkia](https://www.aranarache.es/portal/noticia.aspx?Imprimir=1&N=417)
+zuzenean eskuratu dira (HTTP 200). Iragarkiak lotutako [oinarri osoen PDFa](https://www.aranarache.es/docs/ImagenesEditor/2020/11/BASES_CONTRATACION_TEMP_TECNICO_APOYO_SECRETARIA_E_INTERVENCION_JUNTA._0.pdf)
+ere eskuratu da (HTTP 200, SHA-256
+`e045308c966b083722042e9ee38cb2397a98011078f9e3f53135e789530968ba`).
+Iragarkiak eta oinarriek argi diote deitzailea Améscoetako Limitaciones
+Mendiko Batzordea dela, ez Aranaracheko Udala. 2024-05-24ko eskabide-epea
+amaituta dago; deialdi hori ez zaio udalaren fitxa bati esleitu.
+
+[2026ko plantilla organikoaren BONeko iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/54/22)
+zuzenean eskuratu da (HTTP 200). Eulate eta Larraonarekin partekatutako
+idazkaritza-lanpostua hutsik dagoela jasotzen du, baina ez du hautaketa-
+deialdirik edo oinarririk irekitzen. [Udalaren egoitza elektronikoaren
+harrera-orria](https://sedeelectronica.aranarache.es/) eta
+[`robots.txt`](https://sedeelectronica.aranarache.es/robots.txt) eskuratu dira
+(HTTP 200); robotentzako arauek `/tablondeanuncios` baztertzen dute, eta taula
+ez da arakatu. Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik
+batera egiaztatu. Aranarache `pending` mantendu da, scraper edo katalogoko
+fitxa berririk gabe. Berrikuspenak ez du udal-enpleguaren estaldura osoa edo
+lanpostu hutsik eza frogatzen.

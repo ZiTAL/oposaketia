@@ -1032,6 +1032,16 @@
       "checkedAt": "2026-11-18T08:38:17.336Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-28T22:18:30Z",
+      "url": "https://www.aranarache.es/",
+      "outcome": "other-employer-call-and-staffing-plan-only",
+      "municipalNewsUrl": "https://www.aranarache.es/portal/noticia.aspx?Imprimir=1&N=417",
+      "otherEmployerBasesUrl": "https://www.aranarache.es/docs/ImagenesEditor/2020/11/BASES_CONTRATACION_TEMP_TECNICO_APOYO_SECRETARIA_E_INTERVENCION_JUNTA._0.pdf",
+      "municipalStaffingPlanUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/54/22",
+      "electronicOfficeUrl": "https://sedeelectronica.aranarache.es/",
+      "note": "The directory-listed municipal home page, news listing, a 2024 employment notice and its linked full rules PDF were retrieved directly (HTTP 200; PDF SHA-256 e045308c966b083722042e9ee38cb2397a98011078f9e3f53135e789530968ba). The notice and rules identify the Junta del Monte de Limitaciones de las Améscoas, not Aranarache council, as the hiring body; the 2024 application deadline has passed. The official BON 2026/54/22 staffing plan was retrieved directly (HTTP 200) and lists a vacant secretary post shared with Eulate and Larraona, but it is not a recruitment call or selection rules. The municipal electronic-office home page and robots.txt were retrieved directly (HTTP 200); robots.txt excludes /tablondeanuncios, so that board was not reviewed. No council call with official selection documents was verified. Keep direct coverage pending; the review does not prove complete employment coverage or absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
