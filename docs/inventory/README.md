@@ -2228,3 +2228,24 @@ argitalpen-datatik azken egun absoluturik ondorioztatu. Ez dira baldintzak,
 gai-zerrendak edo egungo inskripzio-egoera egiaztatu. Ansoáin `pending`
 mantendu da, scraper eta fitxa berririk gabe; ez da gaurko lanpostu hutsik
 eza edo udal-enpleguaren estaldura osoa ondorioztatzen.
+
+## Anue: udal-webgunerako sarbidea blokeatuta
+
+2026-11-28an Nafarroako tokiko entitateen direktorioan jasotako
+[udal-webgunea](https://anue.es/) eta `www` aldaera HTTPS bidez kontsultatzen
+saiatu gara. Bietan ziurtagiriaren egiaztapenak huts egin du: sareko proxyak
+«Bad Server Certificate» ziurtagiria erakutsi du eta diagnostikoko eskaerak
+HTTP 403 itzuli du. Proxy gabeko konexioak denbora-muga gainditu du.
+`robots.txt` ere ezin izan da modu fidagarrian irakurri; ez da webguneko
+orri edo hautaketa-agiririk arakatu.
+
+[2026-03-30eko Nafarroako Aldizkari Ofizialaren 63. zenbakiko aurkibide
+ofizialaren](https://bon.navarra.es/es/inicio/-/sumario/2026/63) bilaketa-kopiak
+Anueren 2026ko plantilla organikoaren eta aurrekontuaren behin betiko
+onespenak erakusten ditu 2.2 atalean. Zenbaki bereko 2.1 hautaketa-atalean
+Etxarri Aranazko zuzenketa ageri da, ez Anuerena. Aldizkariaren orriaren
+zuzeneko kontsultak ere denbora-muga/ziurtagiri-akatsa eman du; aurkibidearen
+bilaketa-kopia hau ez da artxibo osoaren berrikuspena. Plantilla onestea ez da
+hautaketa-deialdia. Anueren benetako deialdirik eta haren agiri ofizialik
+ezin izan dira batera egiaztatu. Udalerria `pending` mantendu da, scraper edo
+katalogoko fitxa berririk gabe; ez da lanpostu hutsik eza ondorioztatzen.

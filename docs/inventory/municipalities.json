@@ -838,6 +838,13 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-28T16:18:54Z",
+      "url": "https://anue.es/",
+      "outcome": "official-site-inaccessible-no-call-verified",
+      "note": "The directory-listed anue.es and www.anue.es could not be verified over HTTPS: certificate verification failed, the proxy presented a Bad Server Certificate and its diagnostic response was HTTP 403; a direct connection timed out. The site's robots.txt and selection documents could not be reviewed. The indexed official BON 63/2026 summary lists Anue's 2026 staffing plan and budget approval under local notices (2.2), while its local selection section (2.1) lists Etxarri Aranatz, not Anue. The BON page itself also could not be retrieved directly. A staffing plan is not a recruitment call, and this single indexed issue is not a full archive search. No Anue call together with official selection documents was verified; keep direct coverage pending without inferring absence of vacancies.",
+      "bulletinSummaryUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/63"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
