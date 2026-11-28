@@ -2288,3 +2288,23 @@ du, baina [robots.txt](https://sedeelectronica.araitz.eus/robots.txt) fitxategia
 `/tablondeanuncios` baztertzen du. Zerrendako 2025eko hautaketa-faseek ez dute
 egungo izen-emate irekirik edo udal-enpleguaren estaldura osoa frogatzen.
 Araitz `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe.
+
+## Arakil: udal-webgune berria eta egoitzako iragarki-taularen muga
+
+2026-11-28an Nafarroako direktorioko `www.arakil.net` helbideak
+[udalaren `arakil.eus` webgunera](https://arakil.eus/) birbideratzen duela
+egiaztatu da. Hasierako orria eta [bandoen orria](https://arakil.eus/bandos/)
+zuzenean eskuratu dira (HTTP 200). Udalak
+[egoitza elektronikoa](https://arakil.sedelectronica.es/info.0) estekatzen du,
+baina [egoitzako `robots.txt`](https://arakil.sedelectronica.es/robots.txt)
+fitxategiak harrera-orria soilik baimentzen du eta iragarki-taula baztertzen
+du. Horregatik, taulako hautaketa-agiriak ez dira arakatu.
+
+[Nafarroako Aldizkari Ofizialeko 2024ko 102. zenbakiak](https://bon.navarra.es/es/boletines?_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_anyo=2024&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_idioma=es_ES&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_mes=05&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_numero=102&p_p_cacheability=cacheLevelPage&p_p_id=es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=descargarArchivo&p_p_state=normal)
+2.1 atalean, 18933. orrialdean, udaleko garbiketa-lanpostuaren egonkortze-
+prozesuko behin betiko onartutakoen zerrenda argitaratu zuen. 2024ko hautaketa-
+fase historikoa da; ez du egungo izen-emate irekia frogatzen. Deialdiaren
+oinarri osoak eta egungo udal-iragarkiak ezin izan dira batera egiaztatu.
+Arakil `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe;
+berrikuspenak ez du udal-enpleguaren estaldura osoa edo lanpostu hutsik eza
+frogatzen.
