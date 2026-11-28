@@ -2155,3 +2155,27 @@ lanposturik eza egiaztatu ezin denez, Artium `pending` mantendu da, scraper
 eta katalogoko fitxa berririk gabe. 2026-11-19ko hasierako orriaren
 prospekzioan estekarik ez aurkitzeak ez du orain identifikatutako iturria
 ezeztatzen.
+
+## Catedral Santa María: gardentasuneko plantilla, enplegu-deialdirik egiaztatu gabe
+
+2026-11-28an [Euskadiko erakunde-direktorioak](https://www.euskadi.eus/fundacion-catedral-santa-maria/web01-a2plangi/es/)
+fundazioaren [webgune ofiziala](https://www.catedralvitoria.eus/es/)
+identifikatzen duela baieztatu da. Webguneko hasierako orria,
+[gardentasun-atala](https://www.catedralvitoria.eus/es/transparencia/) eta
+[kontratatzailearen profila](https://www.catedralvitoria.eus/es/perfil-contratante/)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200). `robots.txt` eskaerak gunearen
+404 HTML orria itzuli du, ez robotentzako araurik.
+
+Gardentasun-atalak [2025eko lanpostuen zerrenda](https://www.catedralvitoria.eus/data/galerias/645-53rpt-2025.pdf)
+lotzen du. PDFa zuzenean eskuratu da (HTTP 200, SHA-256
+`09e023049c5cab86e176e8172e5cb0956cfb9ca35ead31baadb22286674a8d33`):
+2025erako enplegu publikoaren deialdirik ez zela aurreikusten dio. Horrek ez
+du 2026ko egoera egiaztatzen. Berrikusitako nabigazioan ez da langileak
+hautatzeko atalik identifikatu; kontratatzailearen profileko harrera-zerbitzuaren
+iragarkiak hornitzaileentzako lizitazioak dira, ez fundazioaren lanpostuen
+hautaketa-deialdiak.
+
+Ez da fundazioaren benetako lanpostu-deialdirik eta haren hautaketa-agiri
+ofizialik batera egiaztatu. Ez da scraper-rik edo fitxarik gehitu. Catedral
+Santa María `pending` mantendu da: ez da gaur egungo lanpostu hutsik eza edo
+enplegu-iturri guztien estaldura ondorioztatzen.

@@ -2514,7 +2514,17 @@
     "province": "Araba / Álava",
     "reportLine": 31,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko direktorioak fundazioaren webgunea identifikatzen du. Gardentasun-orriko 2025eko lanpostuen zerrenda egiaztatu da, baina ez da langileak hautatzeko deialdirik bere agiriekin egiaztatu; zuzeneko enplegu-estaldura berrikusteko dago.",
+    "employmentReview": {
+      "checkedAt": "2026-11-28T13:18:39Z",
+      "status": "official-site-reviewed-no-documented-staff-call",
+      "officialDirectoryUrl": "https://www.euskadi.eus/fundacion-catedral-santa-maria/web01-a2plangi/es/",
+      "officialSourceUrl": "https://www.catedralvitoria.eus/es/transparencia/",
+      "staffingDocumentUrl": "https://www.catedralvitoria.eus/data/galerias/645-53rpt-2025.pdf",
+      "staffingDocumentSha256": "09e023049c5cab86e176e8172e5cb0956cfb9ca35ead31baadb22286674a8d33",
+      "procurementUrl": "https://www.catedralvitoria.eus/es/perfil-contratante/",
+      "note": "The Euskadi government directory identifies the foundation and its website. The official homepage, transparency page, procurement page and 2025 staffing PDF were retrieved directly over HTTPS (HTTP 200); /robots.txt returned the site's 404 HTML page, not robots rules. The PDF says no public-employment call was planned for 2025, which does not establish the 2026 position. The reviewed site navigation has no staff recruitment section; the procurement page lists supplier contracts, including reception services, rather than staff selection. No actual foundation staff call with official selection documents was verified. Direct employment coverage remains pending; neither current vacancy absence nor full historical coverage is inferred."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
