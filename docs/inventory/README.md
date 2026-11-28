@@ -2272,3 +2272,19 @@ Ez da Ancíngo udalaren benetako hautaketa-deialdirik eta haren agiri ofizialik
 batera egiaztatu. `pending` mantendu da, scraper edo fitxa berririk gabe.
 Berrikuspen honek ez du udal-enpleguaren artxibo osoa estaltzen edo lanpostu
 hutsik ez dagoela frogatzen.
+
+## Araitz: 2025eko zerbitzu anitzetako deialdi historikoa
+
+2026-11-28an [udalaren bandoen zerrenda](https://araitz.eus/bandoak-eta-jakinarazpenak/)
+eta haren lau orrialdeak zuzenean eskuratu dira (HTTP 200). Zerrendak
+2025-08-28ko behin betiko izangai-zerrenda eta 2025-11-26ko proba praktikoaren
+emaitzak erakusten ditu. [Nafarroako Aldizkari Ofizialeko 2025/104/18
+iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2025/104/18) ere zuzenean
+eskuratu da (HTTP 200): oinarri osoek udaleko zerbitzu anitzetako lanpostu
+bakarra baieztatzen dute, lanaldi osoko funtzionarioa, oposizio-lehiaketa bidez.
+
+Udalak [egoitza elektronikoa](https://sedeelectronica.araitz.eus/) estekatzen
+du, baina [robots.txt](https://sedeelectronica.araitz.eus/robots.txt) fitxategiak
+`/tablondeanuncios` baztertzen du. Zerrendako 2025eko hautaketa-faseek ez dute
+egungo izen-emate irekirik edo udal-enpleguaren estaldura osoa frogatzen.
+Araitz `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe.
