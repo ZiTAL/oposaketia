@@ -2487,6 +2487,13 @@
       "checkedAt": "2026-11-19T08:27:17.572Z",
       "candidates": []
     },
+    "employmentReview": {
+      "checkedAt": "2026-11-28T12:18:15Z",
+      "status": "official-source-identified-access-blocked",
+      "officialSourceUrl": "https://www.artium.eus/es/contratacion/becas-y-bolsas-de-trabajo",
+      "parentUrl": "https://www.artium.eus/es/contratacion",
+      "note": "The official Contratación page identifies Concursos, becas y bolsas de trabajo as Artium Museoa's employment, grants and internships section. A search index previously displayed a statement that there were no open staff selection processes, but that snapshot is not a current vacancy check. On 2026-11-28 direct HTTPS requests failed and fresh page retrieval returned a human-verification challenge rather than the employment content. No challenge was bypassed; no current staff call, selection documents or absence of vacancies was verified. Direct employment coverage remains pending."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

@@ -2139,3 +2139,19 @@ eskatzen dituzte; azken orrialdeko lau gaiak bakarrik jasotzen dira. Azterketa
 Izena emateko epea amaituta dago. Beste bandoak eta egoitza elektronikoko
 iragarki-taula ez dira berrikusi; udalerria `connected-partial` da, ez udalaren
 enplegu-iturri osoaren estaldura.
+
+## Artium: enplegu-iturria aurkituta, egungo sarbidea blokeatuta
+
+2026-11-28an [Artiumen kontratazio-atal ofizialak](https://www.artium.eus/es/contratacion)
+«Concursos, becas y bolsas de trabajo» estekatzen du, museoko enplegu,
+beka eta praktikak bereizten dituen [orrira](https://www.artium.eus/es/contratacion/becas-y-bolsas-de-trabajo).
+Bilatzailearen aurreko kopiak langileak hautatzeko prozesu irekirik ez zela
+adierazten zuen, baina ez da gaur egungo egoeraren froga.
+
+HTTPS kontsulta zuzenek konexio- edo ziurtagiri-akatsa eman dute; orrien
+kontsulta berriak gizakia egiaztatzeko erronka erakutsi du edukia eman ordez.
+Ez da erronka gainditu. Oraingo deialdirik, haren hautaketa-dokumenturik edo
+lanposturik eza egiaztatu ezin denez, Artium `pending` mantendu da, scraper
+eta katalogoko fitxa berririk gabe. 2026-11-19ko hasierako orriaren
+prospekzioan estekarik ez aurkitzeak ez du orain identifikatutako iturria
+ezeztatzen.
