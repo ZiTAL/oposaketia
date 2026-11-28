@@ -2204,3 +2204,27 @@ gisa hartu. Ez da fundazioaren benetako lanpostu-deialdirik haren hautaketa-
 agiri ofizialekin batera egiaztatu. Ez da scraper-rik edo fitxarik gehitu;
 Valle Salado de Añana `pending` mantendu da. Berrikuspen honek ez du egungo
 lanpostu hutsik eza edo enplegu-iturri historiko guztien estaldura frogatzen.
+
+## Ansoáin / Antsoain: udal-albisteak, hautaketa-agirietarako robots muga
+
+2026-11-28an direktorioan jasotako [udalaren webgunea](https://www.ansoain.es/),
+[haren sitemap-a](https://www.ansoain.es/wp-sitemap.xml) eta bi domeinuetako
+`robots.txt` fitxategiak zuzenean eskuratu dira (HTTP 200). Hasierako orriko
+nabigazioak enplegu-atalik ez erakutsi arren, sitemap-ak
+[2024-03-22ko «Convocatorias de empleo» albistea](https://www.ansoain.es/noticias/convocatorias-de-empleo/)
+eta [2024-02-20ko giza baliabideen zuzendaritzako hautaketaren albistea](https://www.ansoain.es/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-direccion-de-recursos-humanos/)
+erakusten ditu; biak HTTP 200 bidez irakurri dira. Martxoko albisteak hirigintzako
+teknikari-plaza eta haur-eskolako sukaldari-poltsa historikoak aipatzen ditu,
+eta egoitza elektronikoko lau agiritarako estekak ematen ditu. Otsailekoak
+giza baliabideen zuzendaritzako plaza baten hautaketa eta
+[egoitzako iragarkia](https://sedeelectronica.ansoain.es/tablondeanuncios/anuncio.aspx?id=3770)
+lotzen ditu.
+
+[Egoitza elektronikoko `robots.txt`](https://sedeelectronica.ansoain.es/robots.txt)
+fitxategiak `/firma` eta `/tablondeanuncios` bideak baztertzen ditu.
+Horregatik ez dira estekatutako hautaketa-agiriak arakatu edo irakurri,
+HTTP erantzuna egon arren. Albisteak epe erlatiboak ematen ditu, baina ez da
+argitalpen-datatik azken egun absoluturik ondorioztatu. Ez dira baldintzak,
+gai-zerrendak edo egungo inskripzio-egoera egiaztatu. Ansoáin `pending`
+mantendu da, scraper eta fitxa berririk gabe; ez da gaurko lanpostu hutsik
+eza edo udal-enpleguaren estaldura osoa ondorioztatzen.
