@@ -90,6 +90,7 @@ import {scrapeMoncayo} from './scrapers/moncayo';
 import {scrapeAllo} from './scrapers/allo';
 import {scrapeAibar} from './scrapers/aibar';
 import {scrapeAduna} from './scrapers/aduna';
+import {scrapeAgurain} from './scrapers/agurain';
 import {scrapeAntzuola} from './scrapers/antzuola';
 import {scrapeAretxabaleta} from './scrapers/aretxabaleta';
 import {scrapeAblitas} from './scrapers/ablitas';
@@ -171,6 +172,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'amescoa-baja':()=>scrapeAmescoaBaja(client,now),
           aibar:()=>scrapeAibar(client,now),
           aduna:()=>scrapeAduna(client,now),
+          agurain:()=>scrapeAgurain(client,now),
           antzuola:()=>scrapeAntzuola(client,now),
           aretxabaleta:()=>scrapeAretxabaleta(client,now),
           ablitas:()=>scrapeAblitas(client,now),

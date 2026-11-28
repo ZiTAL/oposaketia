@@ -2308,3 +2308,25 @@ oinarri osoak eta egungo udal-iragarkiak ezin izan dira batera egiaztatu.
 Arakil `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe;
 berrikuspenak ez du udal-enpleguaren estaldura osoa edo lanpostu hutsik eza
 frogatzen.
+
+## Agurain/Salvatierra: 2025eko administrari lan-poltsa historikoa
+
+2026-11-28an [udalaren enplegu-orria](https://agurain.eus/eu/udala/enplegu-publikoa)
+eta [`robots.txt`](https://agurain.eus/robots.txt) zuzenean eskuratu dira (HTTP 200).
+Orriak [administrari eta administrari laguntzaileen lan-poltsaren oinarri PDFa](https://agurain.eus/documents/2843235/cf44dd5e-91bc-230a-9acd-b01b8a00722f)
+lotzen du; zuzenean eskuratu da (HTTP 200, SHA-256
+`c86f56c8f8a172b1ca34ef5eab3572487ebc3c9c5fb18e05661ee3f054c0eb34`).
+Oinarriek 2025-02-28ko data, aldi baterako administrazio-lanetarako
+merezimendu-lehiaketa, bi lan-motentzako titulazio desberdinak eta PL2
+eskakizuna jasotzen dituzte. PL3 behar duten lanpostuetarako PL3 ere eskatzen
+dute. Eskaera-epea iragarkia argitaratu ondoko hamar egun baliodunekoa da;
+ez da amaiera-data absoluturik kalkulatu. Ez dute plaza kopururik edo
+azterketako gai-zerrendarik argitaratzen.
+
+[Orri bereko iragarki-estekak](https://agurain.eus/documents/9027967/071250d9-a271-8b2d-8b79-695bdeb08924)
+`/eu/documents/…` helbidera birbideratu eta HTTP 404 itzuli du. Orrian
+erakutsitako 2025-02-21eko epea oinarrien 2025-02-28ko data baino lehenagokoa
+denez, ez da prozesu honi esleitu. `agurain` konektoreak oinarrietan
+egiaztatutako lan-poltsa historiko hau soilik biltzen du. Orri bereko beste
+prozesuak, uneko izen-ematea eta udalaren enplegu-estaldura osoa berrikusteko
+daude.

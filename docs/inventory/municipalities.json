@@ -12810,14 +12810,16 @@
     "name": "Salvatierra",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01051",
     "aliases": [
       "Agurain/Salvatierra"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "agurain"
+    ],
+    "note": "2025eko administrari eta administrari laguntzaileen aldi baterako lan-poltsaren udal-oinarri PDFa egiaztatu da. Konektoreak prozesu historiko bakarra biltzen du; beste deialdiak eta uneko egoera berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -12833,10 +12835,13 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:17.298Z",
+      "reviewedAt": "2026-11-28T20:17:53Z",
       "url": "https://agurain.eus/eu/udala/enplegu-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "verified-partial",
+      "note": "Official employment page and robots.txt returned HTTP 200. The linked administrative pool bases PDF returned HTTP 200 and identifies a 2025 merit-based temporary pool. The separate announcement link redirected to a 404 page; its displayed 2025-02-21 date conflicts with the bases dated 2025-02-28 and is not used as a deadline. Other processes on the page are outside this connector. The historical pool does not establish current enrollment or complete municipal coverage.",
+      "basesUrl": "https://agurain.eus/documents/2843235/cf44dd5e-91bc-230a-9acd-b01b8a00722f",
+      "basesSha256": "c86f56c8f8a172b1ca34ef5eab3572487ebc3c9c5fb18e05661ee3f054c0eb34",
+      "announcementUrl": "https://agurain.eus/documents/9027967/071250d9-a271-8b2d-8b79-695bdeb08924"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
