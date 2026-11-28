@@ -689,6 +689,12 @@
       "candidates": [],
       "error": "HTTP 500 en www.ancin-antzin.com/index.php/es/"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-28T17:19:10Z",
+      "url": "https://www.ancin-antzin.com/index.php/es/",
+      "outcome": "municipal-site-unavailable-and-board-robots-blocked",
+      "note": "The directory-listed municipal HTTPS page and its bare-domain variant failed through the available proxy (remote end closed the connection); direct connections timed out. The official electronic-seat /info.0 page returned HTTP 200 and identifies Ayuntamiento de Ancín-Antzin, but its robots.txt permits /info.0 and disallows /board and other paths. Only the landing-page notice preview was read; no employment notice or selection documents were verified. A BON search result for a 2025 Ancín-Améscoa social-services mancomunidad appointment concerns a different employer. Keep direct municipal coverage pending; do not infer absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

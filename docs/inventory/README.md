@@ -2249,3 +2249,26 @@ bilaketa-kopia hau ez da artxibo osoaren berrikuspena. Plantilla onestea ez da
 hautaketa-deialdia. Anueren benetako deialdirik eta haren agiri ofizialik
 ezin izan dira batera egiaztatu. Udalerria `pending` mantendu da, scraper edo
 katalogoko fitxa berririk gabe; ez da lanpostu hutsik eza ondorioztatzen.
+
+## Ancín / Antzin: udal-webgunea ezin eskuratu, egoitzako iragarki-taula baztertuta
+
+2026-11-28an Nafarroako direktorioan jasotako
+[udal-webgunea](https://www.ancin-antzin.com/index.php/es/) eta `www` gabeko
+aldaera HTTPS bidez kontsultatzen saiatu gara. Proxyaren bidez zerbitzariak
+konexioa itxi du erantzunik eman gabe; proxy gabeko konexioak denbora-muga
+gainditu du. Ezin izan dira udal-webguneko orriak edo bertako `robots.txt`
+fitxategia modu fidagarrian irakurri.
+
+[Udalaren egoitza elektronikoaren harrera-orria](https://ancin-antzin.sedelectronica.es/info.0)
+zuzenean eskuratu da (HTTP 200), eta «Ayuntamiento de Ancín-Antzin»
+identifikatzen du. [Egoitzako `robots.txt`](https://ancin-antzin.sedelectronica.es/robots.txt)
+fitxategiak harrera-orriak soilik baimentzen ditu; `/board` iragarki-taula
+baztertzen du. Harrerako iragarkien aurrebista irakurri da, baina ez da
+taulako xehetasunetara jo. [BONeko bilaketa-emaitzan ageri den 2025eko
+izendapena](https://bon.navarra.es/es/boletines?_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_anyo=2025&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_idioma=es_ES&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_mes=08&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_numero=172&p_p_cacheability=cacheLevelPage&p_p_id=es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=descargarArchivo&p_p_state=normal)
+Ancín-Améscoako gizarte-zerbitzuen mankomunitatearena da, ez udalarena.
+
+Ez da Ancíngo udalaren benetako hautaketa-deialdirik eta haren agiri ofizialik
+batera egiaztatu. `pending` mantendu da, scraper edo fitxa berririk gabe.
+Berrikuspen honek ez du udal-enpleguaren artxibo osoa estaltzen edo lanpostu
+hutsik ez dagoela frogatzen.
