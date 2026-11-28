@@ -1082,6 +1082,15 @@
       "checkedAt": "2026-11-18T14:59:44.308Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-28T23:19:00Z",
+      "url": "https://www.arantza.eus/aldi-baterako-enplegua-egonkortzeko-eta-finkatzeko-ezohiko-prozesua/",
+      "outcome": "empty-employment-page-notice-board-robots-excluded",
+      "electronicOfficeUrl": "https://sedeelectronica.arantza.eus/default.aspx",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.arantza.eus/robots.txt",
+      "bulletinSummaryUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/63",
+      "note": "The directory-listed municipal home page and its titled extraordinary employment-stabilization page returned HTTP 200, but the latter displayed no call, selection rules or document links in either language. The municipal electronic-office home page returned HTTP 200 and links a notice board; its robots.txt disallows /tablondeanuncios, so the board and its documents were not crawled. The directly retrieved BON 63/2026 summary lists Arantza's 2026 staffing plan and budget in local notices (2.2), not a selection call in section 2.1. A staffing plan is not a recruitment call, and this single issue is not a complete archive search. No Arantza call with official selection documents was verified; keep direct coverage pending without inferring absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

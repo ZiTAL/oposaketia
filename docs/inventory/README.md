@@ -2374,3 +2374,23 @@ ez da arakatu. Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik
 batera egiaztatu. Aranarache `pending` mantendu da, scraper edo katalogoko
 fitxa berririk gabe. Berrikuspenak ez du udal-enpleguaren estaldura osoa edo
 lanpostu hutsik eza frogatzen.
+
+## Arantza: enplegu-orria hutsik eta egoitzako iragarki-taula baztertuta
+
+2026-11-29an [udalaren webgunea](https://www.arantza.eus/) eta
+[aldi baterako enplegua egonkortzeko orria](https://www.arantza.eus/aldi-baterako-enplegua-egonkortzeko-eta-finkatzeko-ezohiko-prozesua/)
+zuzenean eskuratu dira (HTTP 200). Azken orriak izenburua erakusten du, baina
+ez deialdirik, oinarririk edo hautaketa-agirietarako estekarik, ez euskaraz
+ez gaztelaniaz. [Udalaren egoitza elektronikoaren harrera-orria](https://sedeelectronica.arantza.eus/default.aspx)
+ere eskuratu da (HTTP 200) eta iragarki-taula estekatzen du; ordea,
+[egoitzako `robots.txt`](https://sedeelectronica.arantza.eus/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du. Ez da taula arakatu.
+
+[Nafarroako Aldizkari Ofizialaren 2026/63 sumarioa](https://bon.navarra.es/es/inicio/-/sumario/2026/63)
+zuzenean eskuratu da (HTTP 200). Arantzaren 2026ko plantilla organikoa eta
+aurrekontua 2.2 ataleko tokiko iragarkietan ageri dira, ez 2.1 ataleko
+hautaketa-deialdietan. Plantilla ez da deialdia, eta zenbaki bakar horrek
+ez du artxibo osoa estaltzen. Ez da udalaren benetako deialdirik eta haren
+hautaketa-agiri ofizialik batera egiaztatu. Arantza `pending` mantendu da,
+scraper edo fitxa berririk gabe; horrek ez du lanpostu hutsik ez dagoenik
+frogatzen.
