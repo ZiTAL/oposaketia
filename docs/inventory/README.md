@@ -2179,3 +2179,28 @@ Ez da fundazioaren benetako lanpostu-deialdirik eta haren hautaketa-agiri
 ofizialik batera egiaztatu. Ez da scraper-rik edo fitxarik gehitu. Catedral
 Santa María `pending` mantendu da: ez da gaur egungo lanpostu hutsik eza edo
 enplegu-iturri guztien estaldura ondorioztatzen.
+
+## Valle Salado de Añana: plantilla egiaztatuta, hautaketa-deialdirik gabe
+
+2026-11-28an [Euskadiko erakunde-direktorioak](https://www.euskadi.eus/entidad/fundacion-valle-salado-de-anana/web01-a2ogafin/es/)
+Fundación Valle Salado de Añanaren [webgune ofiziala](https://www.vallesalado.com/)
+identifikatzen duela zuzenean baieztatu da (HTTP 200). Guneko
+[`robots.txt`](https://www.vallesalado.com/robots.txt) fitxategia eskuratu da
+(HTTP 200); `/webvieja/` bidea bakarrik baztertzen du. [Gardentasun-atala](https://www.vallesalado.com/transparencia/)
+eta haren bi PDFak HTTPS bidez eskuratu dira (HTTP 200).
+
+[Organigrama eta lanpostuen deskribapenak](https://vallesalado.com/wp-content/uploads/2025/01/ORGANIGRAMAYRPT2021.pdf)
+2020ko data daramate eta sei egiturazko lanpostu zerrendatzen dituzte (SHA-256
+`edd681f087fa50cc54c33bdec794e61d992ae090122375b6a0fa4e886e2318b8`).
+[Guneko `2026/10` karpetako kategorien eta ordainsarien PDFak](https://www.vallesalado.com/wp-content/uploads/2026/10/2026-Categorias-y-retribuciones.pdf)
+2025eko langileen datuak dakartza (SHA-256
+`12417ecf99159af4ea70d85b7087025d09d0f824aa82fa0189dbff700d50e8d8`).
+Bi agiriak plantillari buruzkoak dira, ez hautaketa-deialdi edo oinarri.
+
+Berrikusitako nabigazioan eta [orrien sitemap-ean](https://www.vallesalado.com/page-sitemap.xml)
+ez da langileak hautatzeko atalik aurkitu. [Kontratatzailearen profilak](https://www.vallesalado.com/licitaciones/)
+lizitazioen iragarkiak erakusteko ataria txertatzen du; ez da enplegu-deialdi
+gisa hartu. Ez da fundazioaren benetako lanpostu-deialdirik haren hautaketa-
+agiri ofizialekin batera egiaztatu. Ez da scraper-rik edo fitxarik gehitu;
+Valle Salado de Añana `pending` mantendu da. Berrikuspen honek ez du egungo
+lanpostu hutsik eza edo enplegu-iturri historiko guztien estaldura frogatzen.
