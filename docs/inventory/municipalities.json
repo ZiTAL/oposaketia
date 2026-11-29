@@ -2154,16 +2154,17 @@
     "name": "BAKAIKU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31044",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "bakaiku-services-2023"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2023ko zerbitzu anitzetako deialdi historikoa, oinarriak eta 15 gaiak BONen egiaztatuta. Udalaren beste prozesuak eta egoitzako iragarki-taula ez dira estaltzen; estaldura partziala da.",
     "aliases": [
       "Bakaiku"
     ],
@@ -2175,6 +2176,14 @@
       "checkedAt": "2026-11-18T08:38:38.560Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T15:20:23Z",
+      "url": "https://www.bakaiku.eus/noticias/deialdia-zerbitzu-anitzetako-enplegatu-bat-kontratatzeko-aldi-baterako-lan-kontratudunen-araubidean-izangaien-zerrenda-bat-eratzea-balizko-ordezkapen-baja-edo-errefortzu-beharretarako/",
+      "outcome": "connected-partial",
+      "note": "The municipal notice links directly to BON 2023/249/9. Its original call, bases and 15 syllabus topics were retrieved with verified TLS. The historical call is closed; its 30-day relative application period is not converted into an absolute deadline. The bases conflict on half-time versus full-time work, so no schedule is asserted. The electronic notice board is disallowed by robots.txt; other municipal calls are not covered."
+    },
+    "officialEmploymentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/249/9",
+    "siteCheckedAt": "2026-11-29T15:20:23Z",
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

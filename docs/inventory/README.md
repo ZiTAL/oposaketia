@@ -2709,3 +2709,26 @@ mugatzen da; beste udal-prozesuak, egoitzako agiriak eta gaur egungo
 izena emateko aukerak berrikusteko daude. Aurreko katalogo-auditoriako
 lau `euskadi` fitxak bere horretan mantentzen dira; konektore berria ez da
 tokiko katalogora inportatutzat aurkezten.
+
+## Bakaiku: 2023ko zerbitzu anitzetako deialdi historikoa
+
+2026-11-29an [udalaren albistea](https://www.bakaiku.eus/noticias/deialdia-zerbitzu-anitzetako-enplegatu-bat-kontratatzeko-aldi-baterako-lan-kontratudunen-araubidean-izangaien-zerrenda-bat-eratzea-balizko-ordezkapen-baja-edo-errefortzu-beharretarako/) eta hark lotutako
+[BON 2023/249/9ko deialdia](https://bon.navarra.es/es/anuncio/-/texto/2023/249/9)
+TLS egiaztatuarekin eskuratu dira (HTTP 200). BONek Bakaikuko Udala
+deitzaile gisa, zerbitzu anitzetako aldi baterako plaza bat, ordezkapenetarako
+hautagai-zerrenda, oinarriak eta II. eranskineko 15 gaiak argitaratzen ditu.
+Oinarriek Eskola Graduatua edo lehen mailako Lanbide Heziketa, B gidabaimena
+eta B2 euskara eskatzen dituzte. Eskabideak BONen argitalpenaren biharamunetik
+30 egun naturaleko epean aurkezteko agintzen dute; amaiera-data absolutua
+ezezaguna mantentzen da. Oinarriek lanaldi erdia eta %100eko lanaldia biak
+aipatzen dituzte, beraz ez da lanaldiaren neurri bat katalogoan ematen.
+
+`bakaiku-services-2023` konektoreak BONeko deialdi eta agiri hori bakarrik
+berrirakurtzen du, erakundea, aldizkari-zenbakia, baldintzak eta 15 gaiak
+egiaztatuz. [Udalaren sitemap publikoak](https://www.bakaiku.eus/noticias-sitemap.xml)
+ondorengo hautagai-zerrendak eta emaitzak ere erakusten ditu; ez dira deialdi
+berri gisa bildu. [Egoitza elektronikoaren `robots.txt`](https://egoitzaelektronikoa.bakaiku.eus/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du eta ez da taula arakatu.
+Udalaren beste prozesuak berrikusteko daude; deialdi historiko honek ez du
+egungo izen-emate irekirik adierazten. Konektorea ez da tokiko katalogora
+inportatutzat aurkezten.
