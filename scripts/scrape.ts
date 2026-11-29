@@ -91,6 +91,7 @@ import {scrapeAllo} from './scrapers/allo';
 import {scrapeAibar} from './scrapers/aibar';
 import {scrapeAduna} from './scrapers/aduna';
 import {scrapeAgurain} from './scrapers/agurain';
+import {scrapeArbizu} from './scrapers/arbizu';
 import {scrapeAntzuola} from './scrapers/antzuola';
 import {scrapeAretxabaleta} from './scrapers/aretxabaleta';
 import {scrapeAblitas} from './scrapers/ablitas';
@@ -173,6 +174,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           aibar:()=>scrapeAibar(client,now),
           aduna:()=>scrapeAduna(client,now),
           agurain:()=>scrapeAgurain(client,now),
+          arbizu:()=>scrapeArbizu(client,now),
           antzuola:()=>scrapeAntzuola(client,now),
           aretxabaleta:()=>scrapeAretxabaleta(client,now),
           ablitas:()=>scrapeAblitas(client,now),

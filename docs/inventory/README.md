@@ -2419,3 +2419,27 @@ Ez da Nafarroako Arasen deialdirik eta haren hautaketa-agiri ofizialik batera
 egiaztatu. Aras `pending` mantendu da, scraper eta fitxa berririk gabe.
 Orri hutsak eta aldizkariaren zenbaki bakarrak ez dute udal-enpleguaren
 artxibo osoa edo lanpostu hutsik eza frogatzen.
+
+## Arbizu: Gaztetxokoko begiraleen 2025–2026ko deialdi historikoa
+
+2026-11-29an [udalaren deialdi-orria](https://www.arbizu.eus/eu/aisialdiko-begiraleak-2025-2026-gaztetxokorako-kontratatzeko-deialdia)
+zuzenean eskuratu da (HTTP 200). Orriak Arbizuko Udalak Askalatsekin batera
+2025–2026 ikasturterako bi aisialdiko begirale kontratatzeko deialdia
+argitaratzen du eta [udalaren PDFa](https://www.arbizu.eus/files/documents/2025/1049e32fa0b077a451499a6d5184f99daisialdiko-begiraleak-2025pdf.pdf)
+lotzen du. PDFa HTTPS bidez zuzenean eskuratu da (HTTP 200, SHA-256
+`1c283a48d4eeeaa4c7e5cf708a38e7dc38d17e0d238b2f1ee36e8902702d46ce`).
+Orriak HTTP esteka zaharra ematen du; konektoreak HTTPS helbide bera erabiltzen
+du. [`robots.txt`](https://www.arbizu.eus/robots.txt) fitxategiak 60 segundoko
+`crawl-delay` ezartzen du, eta bezero ofizialak hori errespetatzen du.
+
+Agiriak gutxienez 18 urte, Batxilergoa edo erdi-mailako Lanbide Heziketa eta
+C1 euskara eskatzen ditu. Begirale titulua eta hezkuntza, hezkidetza edo
+berdintasuneko ikasketak baloratu egiten dira; ez dira derrigorrezko
+baldintzatzat gordetzen. Azaroaren 11 baino lehen aurkezteko dio, baina ez du
+urtea zehazten; amaiera-data absolutua ezezagun mantentzen da. 2025–2026ko
+ikasturteko deialdia historikoa da, eta ez da izen-emate irekitzat hartzen.
+Ez da gai-zerrendarik edo hautaketa-proba zehatzik argitaratzen.
+
+`arbizu` konektoreak orri eta PDF egiaztatu hauetako fitxa bakarra biltzen du.
+Ez du udalaren albiste-artxiboa, egoitzako iragarki-taula edo beste deialdirik
+estaltzen; Arbizuren zuzeneko estaldura partziala da.

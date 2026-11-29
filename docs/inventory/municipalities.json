@@ -1299,16 +1299,17 @@
     "name": "ARBIZU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31027",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "arbizu"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Arbizuko udalaren 2025–2026ko Gaztetxokoko bi begiraleren deialdia eta PDF ofiziala egiaztatu dira. Orri eta agiri horretako fitxa historikoa bakarrik biltzen da; beste udal-deialdien estaldura partziala da.",
     "aliases": [
       "Arbizu"
     ],
@@ -1333,6 +1334,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T01:21:06Z",
+      "url": "https://www.arbizu.eus/eu/aisialdiko-begiraleak-2025-2026-gaztetxokorako-kontratatzeko-deialdia",
+      "outcome": "historical-call-and-municipal-document-verified",
+      "documentUrl": "https://www.arbizu.eus/files/documents/2025/1049e32fa0b077a451499a6d5184f99daisialdiko-begiraleak-2025pdf.pdf",
+      "documentSha256": "1c283a48d4eeeaa4c7e5cf708a38e7dc38d17e0d238b2f1ee36e8902702d46ce",
+      "note": "Municipal call page and linked PDF retrieved directly (HTTP 200). The council and Askalats jointly announce two youth-center monitors for the 2025–2026 school year. The PDF gives minimum age 18, Bachillerato or intermediate vocational education, and C1 Basque; monitor qualification and related education are merits only. It says before November 11 without an explicit year, so no absolute deadline is inferred. The historical call is closed; no syllabus is published. The page uses an HTTP PDF link, fetched directly over HTTPS. robots.txt permits crawling with a 60-second delay, observed in direct requests and by the official client. The scraper covers only this call and PDF, not the full municipal news archive or notice board."
     }
   },
   {
