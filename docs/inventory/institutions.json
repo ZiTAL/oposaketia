@@ -1842,7 +1842,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BIMEPen webgune ofiziala, robots.txt eta argitaratutako orri eta albisteen sitemapak berrikusi dira; ez da langileak hautatzeko deialdi zehatzik eta haren oinarri ofizialik egiaztatu. Zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://bimep.com/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/biscay-marine-energy-platform-s-a-bimep/web01-a2ogafin/es/",
     "websiteDirectoryName": "Biscay Marine Energy Platform, S.A. (BIMEP)",
@@ -1864,6 +1864,17 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "website-verified",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-11-29T16:18:17Z",
+      "status": "official-site-reviewed-no-attributed-call",
+      "officialHomepageUrl": "https://www.bimep.com/",
+      "officialRobotsUrl": "https://www.bimep.com/robots.txt",
+      "officialSitemapUrl": "https://www.bimep.com/wp-sitemap.xml",
+      "officialPagesSitemapUrl": "https://www.bimep.com/wp-sitemap-posts-page-1.xml",
+      "officialNewsSitemapUrl": "https://www.bimep.com/wp-sitemap-posts-post-1.xml",
+      "institutionDirectoryUrl": "https://www.euskadi.eus/entidad/biscay-marine-energy-platform-s-a-bimep/web01-a2ogafin/es/",
+      "note": "Euskadiko erakunde-direktorio ofizialak Biscay Marine Energy Platform, S.A. (BIMEP) eta bimep.com webgunea lotzen ditu. Webgunearen hasierak, albisteen orriak, robots.txt fitxategiak eta WordPress sitemap ofizialak HTTP 200 eman dute. Robots.txt fitxategiak wp-admin soilik baztertzen du. Hasierako nabigazioan eta argitaratutako 15 orrien eta 24 albisteen sitemapetan ez dago enplegu edo langileen hautaketa atalik edo deialdirik. Albisteetan agertzen diren teknologia-proiektuen deialdiak ez dira langileen hautaketa. Ez da BIMEPi espresuki esleitutako lanpostu-deialdirik eta haren oinarri ofizialik batera egiaztatu; ez da scraper-rik edo fitxarik gehitu. Berrikuspen honek ez du iragarki historiko guztien estaldura edo lanposturik eza frogatzen."
     }
   },
   {
