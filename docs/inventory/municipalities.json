@@ -1789,6 +1789,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T10:19:29Z",
+      "url": "https://www.arroniz.org/es/ayuntamiento/tablon-de-anuncios.html",
+      "outcome": "municipal-board-reviewed-selection-document-tls-unverified",
+      "officeUrl": "https://arroniz.sedipualba.es/",
+      "robotsUrl": "https://arroniz.sedipualba.es/robots.txt",
+      "note": "The directory-listed municipal notice board is public and paginated. Page 5 lists a 2025-02-14 municipal temporary music-teacher selection notice; the official BON 2025/40 index also identifies that call (https://bon.navarra.es/es/anuncio/-/texto/2025/40/20). Its linked municipal bases PDF (https://www.arroniz.org/documents/271_PUBLICACION+WEB+CONVOCATORIA.pdf) returned a PDF only when local TLS verification was disabled; the web fetch followed the link but received the site's error page. The PDF is therefore not treated as an authenticated selection document for a scraper. The 2026 auxiliary-administrator and accounting PDFs on page 1 point to LASEME private employment offers in the Estella area, not municipal vacancies. The electronic office identifies ARRÓNIZ and P3103600G, but its robots.txt disallows /tablondeanuncios, which was not crawled. No municipal call was added to the catalogue. Pending does not establish that no vacancies exist or that the board and BON archive are fully covered."
     }
   },
   {

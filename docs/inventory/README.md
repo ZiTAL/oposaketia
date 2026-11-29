@@ -2591,3 +2591,23 @@ kontsultan ikusi da, eta ez da deialdi-agiri autentifikatu gisa erabili.
 Ez da udalaren langile-deialdi bat eta haren hautaketa-agiri ofizialak batera
 egiaztatu. Armañanzas `pending` mantendu da, scraper eta katalogoko fitxa
 berririk gabe; ez da lanpostu hutsik eza edo enplegu-estaldura osoa ondorioztatu.
+
+## Arróniz: udal-iragarkiak eta agirien sarbide-muga
+
+2026-11-29an [udalaren iragarki-taula](https://www.arroniz.org/es/ayuntamiento/tablon-de-anuncios.html)
+berrikusi da. Bosgarren orrialdeak 2025-02-14ko musika-irakasleen aldi
+baterako zerrenden deialdia erakusten du; [BON 2025/40ko aurkibideak](https://bon.navarra.es/es/inicio/-/sumario/2025/40)
+ere Arrónizko deialdia identifikatzen du. Taulak lotutako
+[udalaren oinarri PDFa](https://www.arroniz.org/documents/271_PUBLICACION+WEB+CONVOCATORIA.pdf)
+TLS egiaztapena desgaituta soilik eskuratu da ingurune honetan; web
+kontsultak, berriz, esteka jarraitzean 404 orria itzuli du. Agiria ezin izan da
+autentifikatutako hautaketa-dokumentu gisa egiaztatu, eta ez da scraper edo
+katalogoko fitxarik gehitu.
+
+Lehen orrialdeko 2026ko administrari laguntzailearen eta kontabilitateko
+lan-eskaintzen PDFek LASEMEren Estella inguruko eskaintzetara eramaten dute;
+ez dira Arrónizko udal-plazak. [Egoitza elektronikoaren](https://arroniz.sedipualba.es/)
+[`robots.txt`](https://arroniz.sedipualba.es/robots.txt) fitxategiak
+`/tablondeanuncios` baztertzen du, eta bide hori ez da arakatu. Arróniz
+`pending` mantendu da; berrikuspenak ez du lanpostu hutsik eza edo udalaren
+artxibo osoaren estaldura frogatzen.
