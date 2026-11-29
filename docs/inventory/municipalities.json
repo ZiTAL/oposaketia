@@ -1370,6 +1370,12 @@
       "checkedAt": "2026-11-18T08:38:21.108Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T02:18:20Z",
+      "url": "https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/20152",
+      "outcome": "official-selection-documents-robots-excluded",
+      "note": "Navarra's official employment portal returned HTTP 200 for offer 15/2026/005714, Oficial Administrativo/a, displaying 2026-11-27 to 2026-12-11 for shared work in Arce, Longuida and Oroz-Betelu. It names AYUNTAMIENTO DEL VALLE DE ARCE as employer and gives an application deadline of 2026-12-11 at 14:30, with instructions to apply under the call's bases rather than the portal's CV button. Its bases short link https://bit.ly/4jGrgT6 redirects to an official arce.sedelectronica.es/preview-document/ page, but that host's robots.txt excludes the document path; the bases and their requirements were not read or verified. The municipal website redirected to valledearce.com, which returned HTTP 503 during direct review. A separately indexed official PDF for a similar shared administrative list is dated 2019 and has a 2019 deadline, so it cannot be used as the 2026 bases. No scraper or catalogue call is added without verification of the current official selection document. Direct municipal coverage remains pending; this review does not establish complete coverage or absence of other calls."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

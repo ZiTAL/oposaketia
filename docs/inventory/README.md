@@ -2443,3 +2443,24 @@ Ez da gai-zerrendarik edo hautaketa-proba zehatzik argitaratzen.
 `arbizu` konektoreak orri eta PDF egiaztatu hauetako fitxa bakarra biltzen du.
 Ez du udalaren albiste-artxiboa, egoitzako iragarki-taula edo beste deialdirik
 estaltzen; Arbizuren zuzeneko estaldura partziala da.
+
+## Arce / Artzi: deialdiaren agiriak ezin dira egiaztatu
+
+2026-11-29an [Nafarroako enplegu-atari ofizialeko 15/2026/005714 eskaintza](https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/20152)
+zuzenean eskuratu da (HTTP 200). Oficial Administrativo/a postua Arce,
+Longuida eta Oroz-Beteluko udalek partekatutako lanetarako da; atariak Arceko
+Udala ematen du enplegatzaile gisa. 2026-11-27tik 2026-12-11ra bitarteko
+datak eta 2026-12-11ko 14:30eko eskabide-epea erakusten ditu. Atariak berak oinarrien
+arabera izena emateko agintzen du, ez «Inscribirme» botoitik CVa bidaltzeko.
+
+[Oinarrien esteka laburra](https://bit.ly/4jGrgT6) Arceko
+[egoitza elektronikoaren agiri-aurrebistara](https://arce.sedelectronica.es/preview-document/f9227a85-3270-4ff0-ae6d-92ea10fae4ca/)
+birbideratzen da. Hala ere, [egoitzako `robots.txt`](https://arce.sedelectronica.es/robots.txt)
+fitxategiak bide hori baztertzen du. Agiriaren edukia, bertako baldintzak eta
+gai-zerrenda ezin izan dira egiaztatu. [Udalaren webguneak](https://www.valledearce.com/)
+`valledearce.com` helbidera birbideratu du, eta azken horrek HTTP 503 eman du
+zuzeneko kontsultan. Antzeko administrari-zerrenda baterako
+[PDF ofizial zaharra](https://www.navarra.es/NR/rdonlyres/0006e5e0/qwkgygngfkvizqjstrawzqzdwlirgdzr/BASESOFADVOAGRUPACION.pdf)
+2019koa da eta 2019ko epea dauka; ez da 2026ko deialdiaren oinarritzat hartu.
+Horregatik Arce `pending` mantendu da, scraper edo katalogoko fitxa berririk
+gabe. Berrikuspen honek ez du beste deialdien estaldura osoa frogatzen.
