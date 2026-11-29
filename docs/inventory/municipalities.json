@@ -1680,6 +1680,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T08:18:40Z",
+      "url": "https://www.aribe.es/",
+      "outcome": "official-municipal-site-inaccessible-no-call-verified",
+      "note": "Navarra's official local-entity accounting record was retrieved directly (HTTP 200) and identifies Aribe as a municipality, NIF P3103400B, with www.aribe.es as its website. Direct HTTPS requests to www.aribe.es/ and /robots.txt, and to aribe.es/, reset the connection; the web fetch of the home page timed out. The municipal employment section and notice board could not be reviewed. The BON's official search guidance identifies the local public-employment section, but this bounded review did not verify an Aribe council staff call together with its selection documents. The Junta General del Valle de Aezkoa is a separate body headquartered in Aribe; its notices must not be attributed to the council. Keep direct coverage pending, with no inference that there are no vacancies or that the bulletin archive is fully covered.",
+      "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0340000",
+      "bonSearchGuidanceUrl": "https://bon.navarra.es/es/ayuda/preguntas-frecuentes",
+      "separateBodyEvidenceUrl": "https://camaradecomptos.navarra.es/imgx/informes/InformeComptos1416_firmado.pdf"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

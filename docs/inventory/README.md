@@ -2549,3 +2549,21 @@ zuzenean eskuratu. Ez da egungo deialditzat hartu. Deialdi bat eta haren
 hautaketa-agiri ofizial eskuragarriak ezin izan dira batera egiaztatu; Aria
 `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe. Horrek ez du
 lanpostu hutsik eza edo udal-enpleguaren estaldura osoa frogatzen.
+
+## Aribe: udalaren webgunea ezin eskuratu
+
+2026-11-29an [Nafarroako toki-erakundeen fitxa ofiziala](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0340000)
+zuzenean eskuratu da (HTTP 200). Aribe udalerri gisa identifikatzen du, eta
+`www.aribe.es` argitaratzen du webgune gisa. Hala ere, `www.aribe.es` helbideko
+hasiera-orriak eta `robots.txt` fitxategiak konexioa berrezarri dute;
+`aribe.es` aldaerak ere bai. Web kontsultan hasiera-orriak denbora-muga
+gainditu du. Ezin izan dira udalaren enplegu-atala edo iragarki-taula berrikusi.
+
+[BONen bilaketa-gidak](https://bon.navarra.es/es/ayuda/preguntas-frecuentes)
+toki-erakundeen enplegu-deialdiak bilatzeko atala azaltzen du, baina berrikuspen
+honetan ez dira Aribeko Udalaren deialdi bat eta haren hautaketa-agiri ofizialak
+batera egiaztatu. [Kontuen Ganberaren txostenak](https://camaradecomptos.navarra.es/imgx/informes/InformeComptos1416_firmado.pdf)
+Ariben egoitza duen Aezkoako Batzar Nagusia erakunde bereizi gisa identifikatzen
+du; haren iragarkiak ez zaizkio udalari esleitzen. Aribe `pending` mantendu da,
+scraper eta katalogoko fitxa berririk gabe. Berrikuspen honek ez du lanpostu
+hutsik eza edo BONen artxibo osoaren estaldura frogatzen.
