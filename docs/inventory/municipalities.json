@@ -1838,6 +1838,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T11:19:28Z",
+      "url": "https://www.uhartearakil.eus/",
+      "outcome": "directory-website-belongs-to-neighbouring-council-arruazu-call-unverified",
+      "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0370000",
+      "sharedServiceEvidenceUrl": "https://sedeelectronica.pamplona.es/FichaTramite.aspx?id=1074EN",
+      "employmentPageUrl": "https://www.uhartearakil.eus/index.asp?idi=EU&p1=lan-poltsa",
+      "officeRobotsUrl": "https://arruazu.sedelectronica.es/robots.txt",
+      "note": "The Navarra local-entity accounting record was retrieved directly (HTTP 200): Arruazu is a separate municipality, NIF P3103700E, but its recorded website is www.uhartearakil.com. That domain redirects to www.uhartearakil.eus, whose accessible homepage explicitly identifies the Uharte Arakil council. Its Lan poltsa page says the section is under construction and does not publish selection calls or bases; it cannot be attributed to Arruazu merely because the directory points there. Pamplona electronic-office public directory says Arruazu is served in person at Uharte Arakil council. The candidate arruazu.sedelectronica.es homepage returned an indeterminate-office page in this check; its robots.txt (HTTP 200) allows only the root and /info pages, so no notice board or documents were crawled. No Arruazu staff call with accessible official selection documents was verified. Keep direct coverage pending, with no scraper or catalogue record. This bounded review does not establish the absence of vacancies or full BON/municipal coverage."
     }
   },
   {

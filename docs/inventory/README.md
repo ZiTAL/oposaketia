@@ -2611,3 +2611,27 @@ ez dira Arrónizko udal-plazak. [Egoitza elektronikoaren](https://arroniz.sedipu
 `/tablondeanuncios` baztertzen du, eta bide hori ez da arakatu. Arróniz
 `pending` mantendu da; berrikuspenak ez du lanpostu hutsik eza edo udalaren
 artxibo osoaren estaldura frogatzen.
+
+## Arruazu: direktorioko webgunea ondoko udalaren webgunea da
+
+2026-11-29an [Nafarroako toki-erakundearen fitxa ofiziala](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0370000)
+zuzenean eskuratu da (HTTP 200). Arruazu udalerri bereizi gisa eta
+P3103700E IFKarekin identifikatzen du, baina webgune gisa
+`www.uhartearakil.com` ematen du. Helbide hori
+[Uharte Arakilgo Udalaren webgunera](https://www.uhartearakil.eus/)
+birbideratzen da. Bertako [lan-poltsaren orriak](https://www.uhartearakil.eus/index.asp?idi=EU&p1=lan-poltsa)
+atala eraikitzen ari direla dio; ez du Arruazuko hautaketa-deialdirik edo
+oinarririk argitaratzen. [Iruñeko udalaren direktorio publikoak](https://sedeelectronica.pamplona.es/FichaTramite.aspx?id=1074EN)
+Arruazuko herritarrentzako arreta Uharte Arakilgo udaletxean ematen dela
+adierazten du. Zerbitzu partekatu horrek ez ditu bi udalak erakunde bakar
+bihurtzen.
+
+`arruazu.sedelectronica.es` egoitza-hautagaiaren hasiera-orriak «Sede Electrónica
+Indeterminada» erakutsi du kontsultan; haren
+[`robots.txt`](https://arruazu.sedelectronica.es/robots.txt) fitxategiak
+(HTTP 200) hasiera eta `/info` orriak soilik baimentzen ditu. Ez da
+iragarki-taularik edo agiririk arakatu. Arruazuko langile-deialdi bat eta
+haren hautaketa-agiri ofizial eskuragarriak ezin izan dira batera egiaztatu.
+Arruazu `pending` mantendu da, scraper edo katalogoko fitxa berririk gabe.
+Berrikuspen mugatuak ez du lanpostu hutsik eza edo BONen eta udalaren
+artxiboen estaldura osoa frogatzen.
