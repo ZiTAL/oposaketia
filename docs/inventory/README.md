@@ -2757,3 +2757,29 @@ SHA-256 aztarna. Deialdi historiko horrek ez du Barbarinen gaur egun
 izen-ematerik zabalik dagoela frogatzen, ezta udalaren enplegu-artxibo osoa
 estaltzen ere. Zuzeneko iturria `pending` mantendu da; ez da scraper edo
 katalogoko fitxa berririk gehitu.
+
+## Bargota: egonkortze-prozesu historikoa, enplegu-orria blokeatuta
+
+2026-11-29an [Nafarroako toki-erakundeen fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0470000)
+`www.bargota.es` udalaren webgune gisa identifikatzen duela egiaztatu da.
+Udalaren [`robots.txt`](https://bargota.es/robots.txt) eta
+[sitemap publikoa](https://bargota.es/wp-sitemap.xml) zuzenean eskuratu dira
+(HTTP 200), baina [egonkortze-prozesuen orriak](https://bargota.es/procesos-de-estabilizacion/)
+HTTP 403 itzuli du zuzeneko kontsultan. Bilaketa-indizean ageri den orriak
+deialdiaren ebazpena, oinarriak eta ondorengo hautaketa-emaitzak lotzen ditu.
+
+Udalak argitaratutako [BON 2022/231/4ko kopia](https://bargota.es/wp-content/uploads/2022/12/Anuncio-RESOLUCION-BON.pdf)
+zuzenean eskuratu da (HTTP 200, 12 orrialde; SHA-256
+`357447f4a73899508280e717974e3a15c8b7c909f3255fcf6575544f9f9a7545`).
+Bargotako Udalaren zerbitzu anitzetako E mailako lan-kontratuko plaza bakarra
+jasotzen du, %56,66ko lanaldiarekin. Merezimenduen lehiaketa da: Eskola
+Graduatua, lehen mailako Lanbide Heziketa edo baliokidea eskatzen du, eta
+eskabideetarako 15 egun natural ematen ditu BONen argitalpenaren biharamunetik.
+Ez dago azterketako gai-zerrendarik. [2023ko lanpostuaren aukeraketa-ebazpena](https://bargota.es/wp-content/uploads/2023/02/RESOLUCION-13-ELECCION-VACANTE.pdf)
+ere zuzenean eskuratu da (HTTP 200); prozesua historikoa da eta ez da egungo
+izen-emate irekitzat hartu.
+
+Enplegu-orria scraper-aren ingurunetik ezin da fidagarri irakurri. PDF
+historikoak ez du udalaren beste deialdien estaldura bermatzen. Bargota
+`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; ez da
+ondorioztatu beste lanpostu hutsik ez dagoenik.

@@ -2330,6 +2330,13 @@
       "checkedAt": "2026-11-18T08:38:35.720Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://bargota.es/procesos-de-estabilizacion/",
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29",
+      "url": "https://bargota.es/procesos-de-estabilizacion/",
+      "outcome": "official-page-http-403-historical-bases-verified",
+      "note": "The Navarra local-entity directory identifies www.bargota.es as Bargota's municipal website. Its robots.txt and sitemap were directly retrieved (HTTP 200), but direct requests to the stabilization page returned HTTP 403. The indexed municipal page links to the resolution and subsequent selection results. Its municipal copy of BON 2022/231/4 was directly retrieved as a 12-page PDF (HTTP 200, SHA-256 357447f4a73899508280e717974e3a15c8b7c909f3255fcf6575544f9f9a7545): it names Bargota as the calling body and sets out one level-E, part-time, multiple-services labour post selected by merits, with Graduado Escolar, first-degree vocational training or equivalent and a 15-calendar-day application period following BON publication. A 2023 vacancy-selection resolution PDF was also directly retrieved (HTTP 200). This is a historical process, not an open call. The employment listing cannot be reliably fetched by the scraper from this environment; direct source coverage remains pending. No scraper or catalogue record was added, and no absence of other vacancies is inferred."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
