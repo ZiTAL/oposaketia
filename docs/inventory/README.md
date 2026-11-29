@@ -2394,3 +2394,28 @@ ez du artxibo osoa estaltzen. Ez da udalaren benetako deialdirik eta haren
 hautaketa-agiri ofizialik batera egiaztatu. Arantza `pending` mantendu da,
 scraper edo fitxa berririk gabe; horrek ez du lanpostu hutsik ez dagoenik
 frogatzen.
+
+## Aras: enplegu-orria hutsik eta egoitzako sarbidea mugatuta
+
+2026-11-29an Nafarroako direktorioak jasotako [udalaren webgunea](http://www.ayto-aras.es/)
+HTTP bidez eskuratu da (200); HTTPS konexioa zerbitzariak eten du.
+[Aldi baterako enplegua egonkortzeko orria](http://www.ayto-aras.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+ere eskuratu da (HTTP 200), baina 2022an argitaratutako izenburutik harago
+ez du deialdirik, oinarririk edo agirietarako estekarik. [WordPressen orriaren
+APIak](http://www.ayto-aras.es/wp-json/wp/v2/pages/7488) edukia hutsik
+itzuli du.
+
+Udalak [egoitza elektronikoa](https://aras.sedelectronica.es/) estekatzen du.
+`/info` eta `/info.0` helbideek elkarri birbideratzen diote (HTTP 302), eta
+[egoitzako `robots.txt`](https://aras.sedelectronica.es/robots.txt) fitxategiak
+harrera-orriak soilik baimentzen ditu; iragarki-taula ez da arakatu.
+[BONeko 2026/64 sumarioa](https://bon.navarra.es/es/inicio/-/sumario/2026/64)
+zuzenean eskuratu da (HTTP 200): Arasen plan ekonomiko-finantzarioari buruzko
+iragarkia 2.2 atalean dago, ez hautaketa-deialdien 2.1 atalean. Bilaketan
+agertzen diren Aras de los Olmoseko deialdiak Valentziako beste udalerri
+batenak dira ([BOEko adibidea](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-17564)).
+
+Ez da Nafarroako Arasen deialdirik eta haren hautaketa-agiri ofizialik batera
+egiaztatu. Aras `pending` mantendu da, scraper eta fitxa berririk gabe.
+Orri hutsak eta aldizkariaren zenbaki bakarrak ez dute udal-enpleguaren
+artxibo osoa edo lanpostu hutsik eza frogatzen.

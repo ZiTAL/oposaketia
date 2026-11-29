@@ -1271,6 +1271,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T00:19:16Z",
+      "url": "http://www.ayto-aras.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "empty-employment-page-notice-board-unavailable",
+      "electronicOfficeUrl": "https://aras.sedelectronica.es/info.0",
+      "electronicOfficeRobotsUrl": "https://aras.sedelectronica.es/robots.txt",
+      "bulletinSummaryUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/64",
+      "note": "The directory-listed municipal site returned HTTP 200 over HTTP; HTTPS connections were reset. Its titled 2022 employment-stabilization page returned HTTP 200, but the published page body is empty and contains no call or selection documents (also confirmed by the public WordPress page API). The municipal electronic-office /info and /info.0 URLs redirected to each other, preventing a usable home-page review; its robots.txt allows only home-page URLs and excludes the notice board, which was not crawled. The directly retrieved BON 64/2026 summary lists an Aras financial-plan notice in local section 2.2, not a recruitment call. Search results for Aras de los Olmos refer to a different municipality in Valencia. No Navarra Aras call with official selection documents was verified. Keep direct coverage pending; neither the single bulletin issue nor the empty page proves absence of vacancies or complete archive coverage."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
