@@ -2738,3 +2738,22 @@ inportatutzat aurkezten.
 2026-11-29an [udalaren hautaketa-fitxa](https://barasoain.net/uncategorized/1-proceso-de-estabilizacion-de-la-plaza-de-empleado-de-servicios-multiples/), [robots.txt](https://barasoain.net/robots.txt) eta [BON 2022/247/15eko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/15) zuzenean eskuratu dira (HTTP 200). BONek Barasoaingo Udala, E mailako lan-kontratuko plaza bat, eskolatze-ziurtagiria eta B gidabaimena zehazten ditu. Argitalpenaren ondoko 15 egun naturaleko epea historikoa da; ez da amaiera-data absolutua kalkulatzen. Udal-fitxak 2024ko izendapen-proposamena erakusten du, eta deialdia itxitzat hartzen da. Merezimenduen lehiaketa da; ez dago azterketako gai-zerrendarik.
 
 `barasoain` konektoreak fitxa historiko bakarra eskuratzen du, udalaren orria eta BONeko oinarriak elkarrekin egiaztatuta. Webgune berean argitaratutako ORVE Tafallaren hautaketak beste erakunde batenak dira eta ez dira udal-fitxatzat inportatzen. Udalaren gainerako enplegu-artxiboaren estaldura ez dago egiaztatuta. Benetako bilketak fitxa bat eta zero gorabehera eman ditu; fitxa bakarreko esportazioaren aurkako inbentario-auditorian udal-erregistro bat aurkitu da, katalogo osoaren estaldura ondorioztatu gabe.
+
+## Barbarin: iragarki-taularen sarbide-muga eta deialdi historikoa
+
+2026-11-29an [Barbaringo udalaren hasiera-orria](https://barbarin.es/) zuzenean
+eskuratu da (HTTP 200); orriak [egoitza elektronikoko iragarki-taula](https://barbarin.sedelectronica.es/board)
+lotzen du. [Egoitzaren `robots.txt`](https://barbarin.sedelectronica.es/robots.txt)
+fitxategiak bide guztiak baztertzen ditu, `/`, `/info` eta `/info.0` salbu.
+Horregatik ezin da udalaren taula automatikoki bildu; ez da gaur egungo
+deialdirik edo hutsunerik bertatik ondorioztatu.
+
+[Luquingo udal-webgunean argitaratutako 2021eko ebazpen eta oinarri sinatuek](https://lukin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0035-20210830-LUQUIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf)
+Barbarin, Luquin eta Villamayor de Monjardíngo udalentzako C mailako
+administrari-ofizialen aldi baterako hautagai-zerrenda bateratua egiaztatzen
+dute. PDF ofizialak 14 orrialde ditu, 2021-09-02ko sinadura eta
+`a992f17248002353f8541fa46a0f10ca259de88d72d9fd96e7b3eb17fc13129b`
+SHA-256 aztarna. Deialdi historiko horrek ez du Barbarinen gaur egun
+izen-ematerik zabalik dagoela frogatzen, ezta udalaren enplegu-artxibo osoa
+estaltzen ere. Zuzeneko iturria `pending` mantendu da; ez da scraper edo
+katalogoko fitxa berririk gehitu.

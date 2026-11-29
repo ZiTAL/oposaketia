@@ -2272,7 +2272,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren iragarki-taula robots.txt arauek baztertzen dute; Luquingo udal-webgunean 2021eko hiru udalen aldi baterako administrari-deialdi historikoaren oinarriak egiaztatuta. Zuzeneko enplegu-estaldura pending dago.",
     "aliases": [
       "Barbarin"
     ],
@@ -2283,6 +2283,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:38:34.048Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T18:18:51Z",
+      "url": "https://barbarin.sedelectronica.es/board",
+      "outcome": "official-board-robots-excluded-historical-joint-bases-verified",
+      "note": "The municipal homepage (HTTP 200) links to the official electronic notice board. The board's robots.txt (HTTP 200) disallows /* except /, /info and /info.0, so it cannot be used as an automated employment source. A 14-page PDF hosted by Luquin municipality, signed 2 September 2021 (SHA-256 a992f17248002353f8541fa46a0f10ca259de88d72d9fd96e7b3eb17fc13129b), contains the resolution and bases for a joint temporary level-C administrative-officer candidate list for Barbarin, Luquin and Villamayor de Monjardín. This verifies a historical joint call, not a current Barbarin vacancy or complete coverage of its notice board. No scraper or catalogue call was added; direct employment coverage remains pending."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
