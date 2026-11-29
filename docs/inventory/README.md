@@ -1584,6 +1584,24 @@ orri publikoak web bilatzailearen bidez irakurri eta sarbidea diagnostikatu da.
 Ez da egungo udal-deialdi bat eta haren hautaketa-agiri ofizialak batera
 egiaztatu. Bidache `pending` mantendu da, scraper edo fitxa berririk gabe.
 
+## Salinas de Navarra: CV orokorra eta eskaintza partekatuak
+
+2026-11-30ean [Nafarroako sozietate publikoen direktorioan](https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas)
+agertzen den Salinas de Navarraren [gardentasun-orria](https://www.saldosa.com/ley-de-transparencia/)
+eta [«Trabaja con nosotros» orria](https://www.saldosa.com/trabaja-con-nosotros/)
+kontsultatu dira (HTTP 200). Azken horrek CVa bidaltzeko formulario orokorra
+du, baina ez du lanpostu edo hautaketa-agiri zehatzik erakusten. Ez da
+formulariorik bidali edo hautagaien daturik gorde.
+
+Gardentasun-orriko «Procesos de selección» atalak
+[CPENen enplegu-orri partekatura](https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo)
+eramaten du. Bertatik lotutako [«Ofertas laborales» orria](https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo/ofertas-laborales)
+ere eskuragarri dago (HTTP 200); berrikusitako HTMLan Salinas de Navarra
+nabigazioko erakunde-zerrendan bakarrik aipatzen da. Ez da Salinasen benetako
+deialdirik haren hautaketa-agiri ofizialekin batera egiaztatu. Erakundea
+`pending` mantendu da, scraper edo fitxa berririk gabe. Berrikuspenak ez du
+eskaintzarik eza edo enplegu-iturrien estaldura osoa frogatzen.
+
 ## Potasas de Subiza (POSUSA): enplegu-iturriaren berrikuspena
 
 2026-11-28an [POSUSAren erakunde eta antolaketa orria](https://potasasdesubiza.com/transparencia/informacion-institucional-organizativa-y-de-planificacion/)

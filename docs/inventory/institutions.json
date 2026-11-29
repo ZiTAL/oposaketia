@@ -4285,12 +4285,20 @@
     "province": "Navarra",
     "reportLine": 45,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Webgune ofizialeko 'Trabaja con nosotros' orriak CV orokorrak jasotzen ditu, deialdi zehatzik gabe. Gardentasun-orriak CPENen eskaintza partekatuetara eramaten du; berrikusitako orrietan ez da Salinas de Navarraren deialdi zehatzik haren hautaketa-agiriekin batera egiaztatu. Enplegu-estaldura egiaztatzeko dago.",
     "websiteFromDirectory": "https://saldosa.com/ley-de-transparencia/",
     "websiteDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas",
     "websiteDirectoryName": "SALINAS DE NAVARRA, S.A.",
     "websiteDirectoryCheckedAt": "2026-11-20T09:00:48.395Z",
     "websiteDirectoryStatus": "verified",
+    "employmentReview": {
+      "checkedAt": "2026-11-29T23:20:23Z",
+      "status": "official-general-cv-and-shared-offers-no-verified-call",
+      "officialSourceUrl": "https://www.saldosa.com/trabaja-con-nosotros/",
+      "transparencyUrl": "https://www.saldosa.com/ley-de-transparencia/",
+      "sharedOffersUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo/ofertas-laborales",
+      "note": "Bi orri ofizialek eta CPENen eskaintza partekatuen orriak HTTP 200 itzuli dute. 'Trabaja con nosotros' orrian izena, posta, mezua eta curriculuma bidaltzeko formulario orokorra dago, baina ez lanpostu edo hautaketa-agiri zehatzik. Gardentasun-orriko 'Procesos de selección' atalak CPENen 'Únete a nuestro equipo' orrira eramaten du. CPENen eskaintzen orriko HTMLan Salinas izena nabigazioko erakunde-zerrendan bakarrik ageri da; ezin da hortik Salinasen deialdirik edo eskaintzarik eza ondorioztatu. Ez da scraper edo fitxarik gehitu."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
