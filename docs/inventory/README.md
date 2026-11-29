@@ -2805,3 +2805,9 @@ aurkeztu. Aurreko auditorian aurkitutako izen-parekaketa bakarrak ere ez du
 kontratazio-erakundea egiaztatzen. Zuzeneko enplegu-iturria `pending` mantendu da,
 scraper eta katalogoko fitxa berririk gabe; berrikuspenak ez du beste lanpostu
 hutsik ez dagoela frogatzen.
+
+## Basaburua: Ttikiena haur-eskolako hezitzaileen 2026ko zerrenda
+
+2026-11-29an [Basaburuko Udalaren hautaketa-orria](https://basaburua.eus/2026/06/03/haur-eskolako-hezitzaile-lanposturako-deialdi-berria/), hark lotutako [zazpi orrialdeko oinarriak](https://basaburua.eus/wp-content/uploads/2026/02/Oinarriak-euskara-2026-1.pdf) eta [2026-06-03ko zerrendaren emaitza sinatua](https://basaburua.eus/wp-content/uploads/2026/06/Resolucion-No-85-de-03_06_2026-_Ebazpena-Haur-eskolako-hezitzaileen-ordezkapen-zerrenda_-SEGRA-129260.pdf) TLS egiaztatuarekin eskuratu dira (HTTP 200). Oinarrien SHA-256 aztarna `55aaa802cfd8e6a768d35fcc00182dbff7621031eb3cf4a2ef2fc29168f53eca` da. Oinarriek Basaburuko Udala eta P3104900J IFKa, Ttikiena haur-eskolako hezitzaileen aldi baterako kontratazio-zerrenda, Haur Hezkuntzako goi-mailako teknikariaren edo irakasle/maisu tituluaren alternatibak, C1 euskara eta II. eranskineko 15 gaiak egiaztatzen dituzte.
+
+`basaburua-educators-2026` konektoreak udal-orria, oinarriak eta emaitzaren identitatea berrirakurtzen ditu; benetako bilketak fitxa bat eta zero gorabehera eman ditu. Oinarriek argitalpenaren ondoko 15 egun naturaleko epea aipatzen dute, baina ez da amaiera-data absoluturik asmatu. Emaitzak deialdi hau historikoa dela erakusten du. Udalaren beste hautaketa-prozesuak eta albiste-artxibo osoa ez dira konektore honen estalduran sartzen; tokiko katalogora inportatu dela ez da ondorioztatzen.

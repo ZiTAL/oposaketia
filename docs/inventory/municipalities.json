@@ -2401,16 +2401,15 @@
     "name": "BASABURUA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31049",
     "type": "municipality",
     "sourceIds": [
-      "navarra",
-      "lanbide"
+      "basaburua-educators-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026ko Ttikiena haur-eskolako hezitzaileen aldi baterako kontratazio-zerrenda historikoa, udalaren deialdi eta oinarriekin egiaztatua. Titulazio-alternatibak, C1 euskara eta 15 gaiak jaso dira; 15 egun naturaleko epea ez da amaiera-data absolutu bihurtu. Gainerako udal-deialdiak berrikusteko daude.",
     "aliases": [
       "Basaburua"
     ],
@@ -2434,6 +2433,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29",
+      "url": "https://basaburua.eus/2026/06/03/haur-eskolako-hezitzaile-lanposturako-deialdi-berria/",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "basaburua-educators-2026"
+      ],
+      "count": 1,
+      "basesUrl": "https://basaburua.eus/wp-content/uploads/2026/02/Oinarriak-euskara-2026-1.pdf",
+      "basesSha256": "55aaa802cfd8e6a768d35fcc00182dbff7621031eb3cf4a2ef2fc29168f53eca",
+      "resultUrl": "https://basaburua.eus/wp-content/uploads/2026/06/Resolucion-No-85-de-03_06_2026-_Ebazpena-Haur-eskolako-hezitzaileen-ordezkapen-zerrenda_-SEGRA-129260.pdf",
+      "note": "Municipal news page, seven-page bases PDF and signed 3 June 2026 candidate-list result retrieved directly over verified TLS. Bases identify the municipality (CIF P3104900J), temporary educator list, qualifying education alternatives, C1 Basque, 15 calendar days relative to publication, and 15 syllabus topics. Result establishes that this historical selection has concluded. Only this call is scraped; other municipal employment notices and the archive remain unreviewed."
     }
   },
   {
