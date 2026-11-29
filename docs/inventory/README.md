@@ -2811,3 +2811,24 @@ hutsik ez dagoela frogatzen.
 2026-11-29an [Basaburuko Udalaren hautaketa-orria](https://basaburua.eus/2026/06/03/haur-eskolako-hezitzaile-lanposturako-deialdi-berria/), hark lotutako [zazpi orrialdeko oinarriak](https://basaburua.eus/wp-content/uploads/2026/02/Oinarriak-euskara-2026-1.pdf) eta [2026-06-03ko zerrendaren emaitza sinatua](https://basaburua.eus/wp-content/uploads/2026/06/Resolucion-No-85-de-03_06_2026-_Ebazpena-Haur-eskolako-hezitzaileen-ordezkapen-zerrenda_-SEGRA-129260.pdf) TLS egiaztatuarekin eskuratu dira (HTTP 200). Oinarrien SHA-256 aztarna `55aaa802cfd8e6a768d35fcc00182dbff7621031eb3cf4a2ef2fc29168f53eca` da. Oinarriek Basaburuko Udala eta P3104900J IFKa, Ttikiena haur-eskolako hezitzaileen aldi baterako kontratazio-zerrenda, Haur Hezkuntzako goi-mailako teknikariaren edo irakasle/maisu tituluaren alternatibak, C1 euskara eta II. eranskineko 15 gaiak egiaztatzen dituzte.
 
 `basaburua-educators-2026` konektoreak udal-orria, oinarriak eta emaitzaren identitatea berrirakurtzen ditu; benetako bilketak fitxa bat eta zero gorabehera eman ditu. Oinarriek argitalpenaren ondoko 15 egun naturaleko epea aipatzen dute, baina ez da amaiera-data absoluturik asmatu. Emaitzak deialdi hau historikoa dela erakusten du. Udalaren beste hautaketa-prozesuak eta albiste-artxibo osoa ez dira konektore honen estalduran sartzen; tokiko katalogora inportatu dela ez da ondorioztatzen.
+
+## Beintza-Labaien: zuzeneko sarbidea mugatuta, Leurtzako deialdia bereizita
+
+2026-11-29an [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1370000)
+`www.labaien.eus` udal-webgune gisa argitaratzen duela egiaztatu da.
+Webgune horren HTTPS kontsultak konexioa berrezarri du; `labaien.eus`
+aldaeraren kontsultak proxyan huts egin du. [Udalaren egoitza elektronikoa](https://sedeelectronica.labaien.org/default.aspx)
+bilaketa-indizean ageri da, Beintza-Labaien izena eta P3113600E IFKa barne,
+baina zuzeneko kontsultan ziurtagiri-katea ezin izan da egiaztatu. Horregatik,
+ez da gaur egungo udal-iragarki-taula egiaztatu.
+
+[Leurtza Naturgunea S.L.ren 2025eko oinarriak](https://leurtza.es/wp-content/uploads/2025/05/Contratacion.pdf)
+bilaketa-indizean irakurri dira; PDFaren zuzeneko kontsultak ere TLS
+ziurtagiriaren egiaztapenean huts egin du. Leurtzako urtegietarako
+zaindariaren aldi baterako hautaketa azaltzen dute, 2025-05-20ko epe amaituarekin.
+Beintza-Labaiengo alkatea epaimahaian eta udalerria azterketako gai batean
+aipatzen dituzte. Datu pertsonalen arduraduna Leurtza Naturgunea S.L. da, eta
+eskabideak Urrozko Udalean aurkezteko agintzen dute. Horrek ez du
+Beintza-Labaiengo Udalaren deialdi propioa frogatzen. Zuzeneko iturria
+`pending` mantendu da, scraper edo katalogoko fitxa berririk gabe; ezin da
+bestelako lanpostu hutsik ez dagoela ondorioztatu.

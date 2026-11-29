@@ -6132,6 +6132,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29",
+      "url": "https://www.labaien.eus/",
+      "outcome": "access-blocked-no-municipal-call-verified",
+      "electronicOfficeUrl": "https://sedeelectronica.labaien.org/default.aspx",
+      "relatedDocumentUrl": "https://leurtza.es/wp-content/uploads/2025/05/Contratacion.pdf",
+      "note": "The Navarra local-entity directory identifies www.labaien.eus as the municipal website and the indexed electronic office identifies BEINTZA-LABAIEN (P3113600E). On direct checked-TLS requests, www.labaien.eus reset the connection, labaien.eus failed at the proxy, and the electronic office and Leurtza PDF failed certificate-chain verification; no live municipal notice board was verified. The official Leurtza Naturgunea S.L. PDF, readable in the web index, describes a temporary reservoir guard-vigilante selection with an application deadline of 20 May 2025. It names Beintza-Labaien's mayor on the selection panel and the municipality in a test topic, but names Leurtza Naturgunea S.L. as the personal-data controller and directs applications to Urroz. This historical related selection is not established as a Beintza-Labaien municipal call. Direct employment coverage stays pending; no scraper or catalogue record was added, and no absence of other vacancies is inferred."
     }
   },
   {
