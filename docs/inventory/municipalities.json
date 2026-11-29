@@ -1505,16 +1505,17 @@
     "name": "ARESO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31031",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "areso"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Aresoko Udalaren 2023ko idazkari-kontuhartzaileen aldi baterako zerrendaren deialdia eta PDF ofiziala egiaztatu dira. Konektoreak prozesu historiko hau bakarrik biltzen du; udalaren beste hautaketa-prozesuen estaldura partziala da.",
     "aliases": [
       "Areso"
     ],
@@ -1540,10 +1541,12 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:27.401Z",
-      "url": "https://areso.eus/category/lan-eskaintza-publikoa/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-11-29T05:19:27Z",
+      "url": "https://areso.eus/idazkari-kontuhartzaile-lanpostua/",
+      "outcome": "historical-call-and-municipal-document-verified",
+      "documentUrl": "https://areso.eus/wp-content/uploads/2023/03/Bases-convocatoria-Secretaría-intervención.pdf",
+      "documentSha256": "83f1a114e35bccc8bc942269c2e689704808c4bd81b8f9c543dd0978f3eca2bd",
+      "note": "Municipal employment archive, 2023 call page, and linked three-page bases PDF retrieved directly (HTTP 200); robots.txt allows crawling. The council calls for a temporary secretary/intervention candidate list via competitive examination, with the stated degree/licenciatura alternatives, C1 Basque, and applications through 2023-03-24 at 14:00. The PDF contains no numbered posts or syllabus. The historical call is closed. The archive also links other historical notices and external organizations; this scraper covers only this call and its bases, not all municipal recruitment. BON 2026 employment-plan and appointment notices do not independently establish an open selection call."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

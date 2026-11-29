@@ -2486,3 +2486,24 @@ ez du hautaketa-oinarririk edo eskabide-eperik irekitzen. Deialdi bat eta haren
 agiri ofizial eskuragarriak ezin izan dira batera egiaztatu. Aranguren `pending`
 mantendu da, scraper eta katalogoko fitxa berririk gabe. Berrikuspenak ez du
 udal-enpleguaren estaldura osoa edo lanpostu hutsik eza frogatzen.
+
+## Areso: 2023ko idazkari-kontuhartzaileen zerrenda historikoa
+
+2026-11-29an [udalaren enplegu-artxiboa](https://areso.eus/category/lan-eskaintza-publikoa/) eta
+[2023ko deialdi-orria](https://areso.eus/idazkari-kontuhartzaile-lanpostua/)
+zuzenean eskuratu dira (HTTP 200). Deialdiak lotutako
+[udalaren oinarri PDFa](https://areso.eus/wp-content/uploads/2023/03/Bases-convocatoria-Secretaría-intervención.pdf)
+ere eskuratu da (HTTP 200, SHA-256
+`83f1a114e35bccc8bc942269c2e689704808c4bd81b8f9c543dd0978f3eca2bd`).
+[`robots.txt`](https://areso.eus/robots.txt) fitxategiak arakatzea baimentzen du.
+
+Oinarriek aldi baterako idazkari-kontuhartzaileen hautagai-zerrenda
+oposizio-lehiaketa bidez osatzen dute. Zuzenbideko edo Politika eta
+Administrazio Zientzietako gradua edo lizentziatura, Soziologiako edo Politika
+Zientzietako eta Soziologiako lizentziatura, edo baliokidea eskatzen dute; C1
+euskara ere bai. Eskabide-epea 2023-03-24ko 14:00etan amaitu zen. Proba
+teoriko-praktiko bakarra deskribatzen dute, baina ez plaza kopururik edo
+gai-zerrendarik. `areso` konektoreak deialdi historiko hau eta bere oinarriak
+bakarrik biltzen ditu. Artxiboko beste iragarkiak eta 2026ko lan-eskaintza
+publikoen ondorengo hautaketa-deialdiak ez daude estalita; ez da egungo
+izen-emate irekirik ondorioztatzen.
