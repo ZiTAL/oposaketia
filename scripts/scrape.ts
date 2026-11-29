@@ -100,6 +100,7 @@ import {scrapeAgoitz} from './scrapers/agoitz';
 import {scrapeArtajonaFamiliar} from './scrapers/artajona-familiar';
 import {scrapeCaseda} from './scrapers/caseda';
 import {scrapeAyegui} from './scrapers/ayegui';
+import {scrapeAzagraAdmin2026} from './scrapers/azagra-admin-2026';
 import {scrapeEtxarriAux} from './scrapers/etxarri-aux';
 import {scrapeEzcabarte2025} from './scrapers/ezcabarte-2025';
 import {scrapeIturmendi2025} from './scrapers/iturmendi-2025';
@@ -184,6 +185,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'artajona-familiar':()=>scrapeArtajonaFamiliar(client,now),
           caseda:()=>scrapeCaseda(client,now),
           ayegui:()=>scrapeAyegui(client,now),
+          'azagra-admin-2026':()=>scrapeAzagraAdmin2026(client,now),
           'etxarri-aux':()=>scrapeEtxarriAux(client,now),
           'ezcabarte-2025':()=>scrapeEzcabarte2025(client,now),
           'iturmendi-2025':()=>scrapeIturmendi2025(client,now),

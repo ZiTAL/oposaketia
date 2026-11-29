@@ -2682,3 +2682,30 @@ hautaketa-oinarri ofizialak TLS egiaztatuarekin eskuratu. Ez da deialdi bat
 eta haren agiri autentifikatuak batera egiaztatu, eta ez da scraper edo
 katalogoko fitxa berririk gehitu. Atetz `pending` mantendu da; sarbide-mugek
 ez dute lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
+
+## Azagra: BONeko administrari ofizialaren deialdi historikoa
+
+2026-11-29an [udalaren hasiera-orria](https://www.azagra.es/) eta
+[BON 2026/159/16ko iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/159/16)
+egiaztatu dira. BONeko 2026-08-13ko iragarkiak Azagrako Udala deitzaile
+gisa identifikatzen du, eta 2026-07-29ko 388. ebazpenaren oinarri osoak
+argitaratzen ditu. Administrari ofizialaren lan-kontratu bidezko plaza bakarra
+da, Hacienda-Contabilidad-Laboral arlorako, C mailakoa eta lanaldi osokoa.
+Oinarriek Batxilergoa, bigarren mailako Lanbide Heziketa edo baliokidea
+eskatzen dute; 20 egun naturaleko eskaera-epea 2026-09-02an amaitu zen.
+I. eranskineko 20 gaiak BONetik bertatik berreskuratu dira. Ez da euskara
+eskakizunik, beste titulaziorik edo beste deialdirik asmatu.
+
+`azagra-admin-2026` konektoreak iragarki eta oinarri berak berrirakurtzen ditu,
+erakundea, aldizkari-zenbakia, lanpostua, titulazioa, epea eta gai kopurua
+egiaztatuz. Udal-webgunearen hasierako nabigazioan ez dago enplegu-atalik.
+[Egoitza elektronikoaren `robots.txt`](https://azagra.sedelectronica.es/robots.txt)
+fitxategiak `/*` baztertzen du, eta `/`, `/info` eta `/info.0` baimentzen ditu;
+iragarki-taula ez da arakatu. Udal-webguneko eta egoitzako `robots.txt`
+fitxategiak ingurune honetako proxyaren ziurtagiri-arazoagatik TLS egiaztapena
+desgaituta irakurri dira; BONeko deialdia, aldiz, scraper ofizialarekin
+egiaztatutako TLS bidez eskuratu da. Estaldura deialdi historiko honetara
+mugatzen da; beste udal-prozesuak, egoitzako agiriak eta gaur egungo
+izena emateko aukerak berrikusteko daude. Aurreko katalogo-auditoriako
+lau `euskadi` fitxak bere horretan mantentzen dira; konektore berria ez da
+tokiko katalogora inportatutzat aurkezten.
