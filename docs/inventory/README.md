@@ -2464,3 +2464,25 @@ zuzeneko kontsultan. Antzeko administrari-zerrenda baterako
 2019koa da eta 2019ko epea dauka; ez da 2026ko deialdiaren oinarritzat hartu.
 Horregatik Arce `pending` mantendu da, scraper edo katalogoko fitxa berririk
 gabe. Berrikuspen honek ez du beste deialdien estaldura osoa frogatzen.
+
+## Aranguren: 2026ko lan-eskaintza, hautaketa-oinarririk gabe
+
+2026-11-29an [udalaren enplegu-zerbitzuaren orria](https://www.aranguren.es/bolsa-de-empleo-del-ayuntamiento-del-valle-de-aranguren/)
+eta [2025eko bi aldi baterako lan-zerrenden albistea](https://www.aranguren.es/noticias/el-ayuntamiento-del-valle-de-aranguren-abre-las-convocatorias-para-la-contratacion-temporal-de-oficial-administrativos-as-y-empleados-as-de-limpieza/)
+zuzenean eskuratu dira (HTTP 200). Lehen orriak erroldatutakoen curriculumak
+jasotzeko eta enpresen lan-eskaintzak bitartekatzeko zerbitzua deskribatzen du;
+ez da udalaren hautaketa-deialdien artxiboa. Albisteak administrari-ofizialen
+eta eraikin-garbitzaileen zerrendak aipatzen ditu, 2025-04-16ko epearekin.
+Bi deialdien estekak [egoitza elektronikoaren](https://sedeelectronica.aranguren.es/default.aspx)
+`/tablondeanuncios` bidera doaz. Egoitzaren harrera-orria eta
+[`robots.txt`](https://sedeelectronica.aranguren.es/robots.txt) eskuratu dira
+(HTTP 200), baina robotentzako arauek bide hori baztertzen dute. Ez dira
+oinarriak edo iragarki-taulako agiriak arakatu.
+
+[BONeko 2026/234/6 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/234/6)
+zuzenean eskuratu da (HTTP 200). Udalaren 2026ko sei lanpostuko enplegu-
+eskaintza publikoa jasotzen du, langileen arloko aurreikuspenak ezagutarazteko;
+ez du hautaketa-oinarririk edo eskabide-eperik irekitzen. Deialdi bat eta haren
+agiri ofizial eskuragarriak ezin izan dira batera egiaztatu. Aranguren `pending`
+mantendu da, scraper eta katalogoko fitxa berririk gabe. Berrikuspenak ez du
+udal-enpleguaren estaldura osoa edo lanpostu hutsik eza frogatzen.
