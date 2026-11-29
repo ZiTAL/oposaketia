@@ -2732,3 +2732,9 @@ fitxategiak `/tablondeanuncios` baztertzen du eta ez da taula arakatu.
 Udalaren beste prozesuak berrikusteko daude; deialdi historiko honek ez du
 egungo izen-emate irekirik adierazten. Konektorea ez da tokiko katalogora
 inportatutzat aurkezten.
+
+## Barásoain: 2022ko zerbitzu anitzetako plaza
+
+2026-11-29an [udalaren hautaketa-fitxa](https://barasoain.net/uncategorized/1-proceso-de-estabilizacion-de-la-plaza-de-empleado-de-servicios-multiples/), [robots.txt](https://barasoain.net/robots.txt) eta [BON 2022/247/15eko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/15) zuzenean eskuratu dira (HTTP 200). BONek Barasoaingo Udala, E mailako lan-kontratuko plaza bat, eskolatze-ziurtagiria eta B gidabaimena zehazten ditu. Argitalpenaren ondoko 15 egun naturaleko epea historikoa da; ez da amaiera-data absolutua kalkulatzen. Udal-fitxak 2024ko izendapen-proposamena erakusten du, eta deialdia itxitzat hartzen da. Merezimenduen lehiaketa da; ez dago azterketako gai-zerrendarik.
+
+`barasoain` konektoreak fitxa historiko bakarra eskuratzen du, udalaren orria eta BONeko oinarriak elkarrekin egiaztatuta. Webgune berean argitaratutako ORVE Tafallaren hautaketak beste erakunde batenak dira eta ez dira udal-fitxatzat inportatzen. Udalaren gainerako enplegu-artxiboaren estaldura ez dago egiaztatuta. Benetako bilketak fitxa bat eta zero gorabehera eman ditu; fitxa bakarreko esportazioaren aurkako inbentario-auditorian udal-erregistro bat aurkitu da, katalogo osoaren estaldura ondorioztatu gabe.
