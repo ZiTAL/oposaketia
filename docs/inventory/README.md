@@ -2567,3 +2567,27 @@ Ariben egoitza duen Aezkoako Batzar Nagusia erakunde bereizi gisa identifikatzen
 du; haren iragarkiak ez zaizkio udalari esleitzen. Aribe `pending` mantendu da,
 scraper eta katalogoko fitxa berririk gabe. Berrikuspen honek ez du lanpostu
 hutsik eza edo BONen artxibo osoaren estaldura frogatzen.
+
+## Armañanzas: udal-webgunea berrikusita, egoitzako iragarkiak arakatzea baztertuta
+
+2026-11-29an [direktorioan agertzen den udal-webgunea](https://www.armananzas.es/)
+eta [udaletxearen orria](https://www.armananzas.es/ayuntamiento/) web
+kontsultan irakurri dira. Bigarrenak
+[egoitza elektronikora](https://armananzas.sedelectronica.es/) eramaten du.
+[Udalaren sitemap publikoak](https://www.armananzas.es/wp-sitemap.xml) eta
+[argitalpenen sitemapak](https://www.armananzas.es/wp-sitemap-posts-post-1.xml)
+HTTP 200 eman dute: azken horretan 2026ko udal taberna-dendaren ekipamendurako
+dirulaguntza-artikulu bakarra ageri da, ez langileak hautatzeko deialdia.
+[Orrien sitemapak](https://www.armananzas.es/wp-sitemap-posts-page-1.xml) ez du
+enplegu-atala erakusten. Horrek ez du ezkutuko edo egoitzako iragarkirik
+ez dagoela frogatzen.
+
+[Egoitzaren `robots.txt`](https://armananzas.sedelectronica.es/robots.txt)
+fitxategiak HTTP 200 eman du, baina hasierako eta `/info` orrietatik kanpoko
+bideak baztertzen ditu; iragarki-taula eta agiriak ez dira arakatu. Ingurune
+honetako zuzeneko HTTPS eskaerek ziurtagiriaren baliozkotze-akatsa eman dute;
+sitemaparen eta `robots.txt` fitxategiaren edukia TLS egiaztatu gabeko
+kontsultan ikusi da, eta ez da deialdi-agiri autentifikatu gisa erabili.
+Ez da udalaren langile-deialdi bat eta haren hautaketa-agiri ofizialak batera
+egiaztatu. Armañanzas `pending` mantendu da, scraper eta katalogoko fitxa
+berririk gabe; ez da lanpostu hutsik eza edo enplegu-estaldura osoa ondorioztatu.

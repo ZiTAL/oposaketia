@@ -1741,6 +1741,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T09:18:29Z",
+      "url": "https://www.armananzas.es/",
+      "outcome": "official-site-reviewed-office-board-robots-excluded-no-documented-call",
+      "officeUrl": "https://armananzas.sedelectronica.es/",
+      "robotsUrl": "https://armananzas.sedelectronica.es/robots.txt",
+      "note": "The directory-listed municipal homepage and Ayuntamiento page were readable through the web fetch; the latter links to the Armañanzas electronic office. The municipal site's public WordPress sitemap was retrieved (HTTP 200): its post sitemap listed one 2026 municipal bar-shop equipment grant article, and its page sitemap listed no staff recruitment page. The electronic-office robots.txt was retrieved (HTTP 200) and disallows paths other than the root and /info pages, so its notices and documents were not crawled. Direct Python HTTPS requests in this environment failed certificate validation; the sitemap and robots observations used an unverified TLS fetch and are not treated as authenticated call documents. No municipal staff call with official selection documents was verified. No scraper or catalogue record was added. Pending does not prove an absence of vacancies or complete employment coverage."
     }
   },
   {
