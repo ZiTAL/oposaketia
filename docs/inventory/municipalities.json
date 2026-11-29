@@ -1971,6 +1971,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T13:19:50Z",
+      "url": "https://sedeelectronica.atez.es/",
+      "outcome": "municipal-site-inaccessible-office-board-robots-excluded-documents-unverified",
+      "note": "The Navarra local-entity directory identifies www.atez.es as Atetz's website. Direct HTTPS requests to www.atez.es reset the connection and atez.es timed out; the web reader could not retrieve either home page. The official electronic office identifies ATETZ / ATEZ and P3104000I and links to its notice board. Its robots.txt was retrieved with TLS verification disabled because this environment rejected the proxy certificate; it explicitly disallows /tablondeanuncios, which was not crawled. The official BON 2022/247 index lists an administrative-officer stabilization call; the 2023/155 index lists a later multiple-services appointment proposal, not a new call. Their complete selection documents could not be authenticated in this review. No call or requirements were imported. Keep direct coverage pending; this does not establish an absence of vacancies or complete archive coverage."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

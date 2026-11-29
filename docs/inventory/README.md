@@ -2659,3 +2659,26 @@ Ez da udaleko langile-deialdi bat eta haren hautaketa-agiri ofizial
 autentifikatuak batera egiaztatu. Artazu `pending` mantendu da, scraper eta
 katalogoko fitxa berririk gabe. Berrikuspenak ez du lanpostu hutsik eza edo
 udalaren eta BONen artxiboen estaldura osoa frogatzen.
+
+## Atetz: udal-webgunea ezin eskuratu, egoitzako iragarki-taula baztertuta
+
+2026-11-29an [Nafarroako toki-erakundeen fitxa ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0400000)
+Atetz udalerriaren webgune gisa `www.atez.es` adierazten duela egiaztatu da.
+Helbide horretako HTTPS konexioa berrezarri da, `atez.es` aldaerak denbora-muga
+gainditu du, eta web kontsultak ez du bietako hasiera-orririk eskuratu.
+
+[Egoitza elektronikoaren hasiera-orriak](https://sedeelectronica.atez.es/)
+«ATETZ / ATEZ» eta P3104000I identifikatzen ditu, eta iragarki-taularako
+esteka erakusten du. [Egoitzako `robots.txt`](https://sedeelectronica.atez.es/robots.txt)
+fitxategia HTTP 200 bidez irakurri da TLS egiaztapena desgaituta, ingurune honetako
+proxyaren ziurtagiria ezin izan delako baliozkotu. Fitxategiak
+`/tablondeanuncios` esplizituki baztertzen du; ez da taula arakatu.
+
+[BONeko 2022/247 aurkibideak](https://bon.navarra.es/es/inicio/-/sumario/2022/247)
+Atezko administrari-ofizialaren egonkortze-deialdia aipatzen du. 2023/155eko
+aurkibideak zerbitzu anitzeko langilearen izendapen-proposamena erakusten du;
+ez da deialdi berri bat. Berrikuspen honetan ez dira deialdi horien
+hautaketa-oinarri ofizialak TLS egiaztatuarekin eskuratu. Ez da deialdi bat
+eta haren agiri autentifikatuak batera egiaztatu, eta ez da scraper edo
+katalogoko fitxa berririk gehitu. Atetz `pending` mantendu da; sarbide-mugek
+ez dute lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
