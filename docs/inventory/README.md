@@ -2783,3 +2783,25 @@ Enplegu-orria scraper-aren ingurunetik ezin da fidagarri irakurri. PDF
 historikoak ez du udalaren beste deialdien estaldura bermatzen. Bargota
 `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; ez da
 ondorioztatu beste lanpostu hutsik ez dagoenik.
+
+## Barillas: iragarki-taula robots bidez itxita eta taldeko deialdi historikoa
+
+2026-11-29an [Barillasko udalaren webguneak](https://barillas.es/)
+[udalaren egoitza elektronikoa](https://barillas.sedelectronica.es/info.0)
+lotzen duela egiaztatu da. Webgunea bilaketa-indizean irakurri ahal izan da,
+baina scraper-aren ingurunean HTTPS ziurtagiri-katea ezin izan da egiaztatu.
+Egoitzaren hasiera-orria eta [robots.txt](https://barillas.sedelectronica.es/robots.txt)
+TLS egiaztatuarekin eskuratu dira (HTTP 200). Robots arauek `/board` bidea
+baztertzen dute; ez da taula arakatu. Hasiera-orrian ageri den 2026ko zerga-bandoa
+ez da enplegu-deialdi gisa hartu.
+
+[Monteagudoko udalak argitaratutako 2023-06-14ko ebazpen eta oinarriek](https://ayuntamiento.monteagudo.es/wp-content/uploads/2023/06/resolucion-y-bases-contratacion-temporal-auxiliar-administrativo.pdf)
+Barillas, Monteagudo eta Tulebrasko udalen **elkartea** izendatzen dute
+administrari laguntzaileentzako aldi baterako hautagai-zerrendaren enplegatzaile.
+PDFa web-indizean irakurri ahal izan da, baina haren HTTPS ziurtagiri-katea
+ezin izan da scraper-aren ingurunean egiaztatu. Deialdi historiko eta bateratua
+ez da Barillasko udalaren deialdi propio edo gaur egungo izen-emate ireki gisa
+aurkeztu. Aurreko auditorian aurkitutako izen-parekaketa bakarrak ere ez du
+kontratazio-erakundea egiaztatzen. Zuzeneko enplegu-iturria `pending` mantendu da,
+scraper eta katalogoko fitxa berririk gabe; berrikuspenak ez du beste lanpostu
+hutsik ez dagoela frogatzen.

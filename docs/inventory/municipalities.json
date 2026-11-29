@@ -2372,6 +2372,14 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29",
+      "url": "https://barillas.sedelectronica.es/info.0",
+      "outcome": "official-board-robots-excluded-historical-joint-bases-verified",
+      "note": "The municipal home page at https://barillas.es/ identifies Barillas Town Council and links to this electronic office, but HTTPS certificate-chain verification for the municipal site failed in the scraper environment. The electronic-office home page and robots.txt were retrieved with verified TLS (HTTP 200). Its notice board is excluded by Disallow: /*, with exceptions only for /, /info and /info.0; the board was not crawled. Official resolution and bases dated 14 June 2023, hosted by Monteagudo Town Council, identify the Agrupación de Ayuntamientos de Barillas, Monteagudo y Tulebras as the employer of a temporary auxiliary-administrative candidate list. The official PDF was readable through the web index but its HTTPS certificate chain could not be validated in the scraper environment. It is a historical joint-body call, not a verified Barillas-only or currently open call. The prior aggregate name match does not establish the contracting employer. Direct municipal employment coverage remains pending; no scraper or catalogue call was added, and no absence of vacancies is inferred.",
+      "robotsUrl": "https://barillas.sedelectronica.es/robots.txt",
+      "historicalJointBasesUrl": "https://ayuntamiento.monteagudo.es/wp-content/uploads/2023/06/resolucion-y-bases-contratacion-temporal-auxiliar-administrativo.pdf"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
