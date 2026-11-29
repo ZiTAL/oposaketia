@@ -2635,3 +2635,27 @@ haren hautaketa-agiri ofizial eskuragarriak ezin izan dira batera egiaztatu.
 Arruazu `pending` mantendu da, scraper edo katalogoko fitxa berririk gabe.
 Berrikuspen mugatuak ez du lanpostu hutsik eza edo BONen eta udalaren
 artxiboen estaldura osoa frogatzen.
+
+## Artazu: enplegu-orria hutsik, egoitzako iragarki-taula arakatzea baztertuta
+
+2026-11-29an [Nafarroako toki-erakundearen fitxa ofiziala](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0390000)
+kontsultatu da: Artazu udalerria, P3103900A IFKarekin eta `www.artazu.es`
+webgunearekin identifikatzen du. [Udalaren hasiera-orria](http://www.artazu.es/),
+[`robots.txt`](http://www.artazu.es/robots.txt) eta
+[orrien sitemap publikoa](http://www.artazu.es/page-sitemap.xml) HTTP bidez
+eskuratu dira (200). Sitemapak
+[aldi baterako enplegua egonkortzeko prozesuaren orria](http://www.artazu.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+erakusten du, baina eskuratutako orriak izenburua baino ez du: ez du
+deialdi-testurik, hautaketa-oinarririk edo agiri-estekarik. `www.artazu.es`-eko
+HTTPS konexioa berrezarri da ingurune honetan; HTTPko edukia ez da
+hautaketa-agiri autentifikatu gisa hartu.
+
+[Egoitza elektronikoaren hasiera-orriak](https://sedeelectronica.artazu.es/)
+Artazu identifikatzen du eta iragarki-taulara esteka dauka. Egoitzaren
+[`robots.txt`](https://sedeelectronica.artazu.es/robots.txt) fitxategiak
+`/tablondeanuncios` baztertzen du, eta ez da bide hori arakatu. Egoitzako
+`robots.txt` TLS egiaztapena desgaituta eskuratu da ingurune honetan.
+Ez da udaleko langile-deialdi bat eta haren hautaketa-agiri ofizial
+autentifikatuak batera egiaztatu. Artazu `pending` mantendu da, scraper eta
+katalogoko fitxa berririk gabe. Berrikuspenak ez du lanpostu hutsik eza edo
+udalaren eta BONen artxiboen estaldura osoa frogatzen.

@@ -1932,6 +1932,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T12:19:34Z",
+      "url": "http://www.artazu.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "official-employment-page-without-verifiable-call-documents",
+      "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0390000",
+      "websiteSitemapUrl": "http://www.artazu.es/page-sitemap.xml",
+      "officeUrl": "https://sedeelectronica.artazu.es/",
+      "officeRobotsUrl": "https://sedeelectronica.artazu.es/robots.txt",
+      "note": "The Navarra local-entity record identifies Artazu as a municipality, NIF P3103900A, and lists www.artazu.es. Its municipal homepage, robots.txt, page sitemap and transparency page were retrieved over HTTP (200); HTTPS requests to www.artazu.es reset the connection in this environment. The sitemap identifies an extraordinary temporary-employment stabilization page, but its retrieved body contains no call text, selection bases or document links. The electronic-office homepage identifies Artazu and links to its notice board; its robots.txt (200, retrieved with local TLS verification disabled) expressly disallows /tablondeanuncios, so no notices or documents there were crawled. A staff call together with authenticated official selection documents was not verified. Keep direct coverage pending without a scraper or catalogue record. This bounded review does not establish vacancy absence or complete municipal/BON coverage."
     }
   },
   {
