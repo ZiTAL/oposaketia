@@ -1468,7 +1468,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-webguneak HTTP 403 itzuli du eta zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "aliases": [
       "Arellano"
     ],
@@ -1479,6 +1479,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:38:23.980Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T04:18:28Z",
+      "url": "https://www.villadearellano.org/",
+      "outcome": "official-source-inaccessible-no-call-verified",
+      "note": "Navarra's official local-entity directory identifies www.villadearellano.org as Arellano council's website; the site's indexed contact page names the same council. Direct requests to the HTTPS home page, contact page and robots.txt returned HTTP 403; the bare host and HTTP variants also returned 403. Search results for the council site and official BON notices did not establish an Arellano council staff call with its selection bases. A separate social-services mancomunidad must not be attributed to this council. Direct employment coverage remains pending; this review does not establish that vacancies are absent."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
