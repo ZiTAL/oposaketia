@@ -2507,3 +2507,25 @@ gai-zerrendarik. `areso` konektoreak deialdi historiko hau eta bere oinarriak
 bakarrik biltzen ditu. Artxiboko beste iragarkiak eta 2026ko lan-eskaintza
 publikoen ondorengo hautaketa-deialdiak ez daude estalita; ez da egungo
 izen-emate irekirik ondorioztatzen.
+
+## Arguedas: 2023ko udaltzain-deialdia 2024an baliogabetuta
+
+2026-11-29an [udalaren webgunea](https://www.arguedas.es/) eta
+[2018ko administrari laguntzailearen albistea](https://www.arguedas.es/plaza-de-auxiliar-administrativo/)
+zuzenean eskuratu dira (HTTP 200). Albiste zaharrak oinarriak egoitza
+elektronikoan kontsultatzeko esteka dauka, baina albisteak berak ez ditu
+oinarriak edo gaur egungo izen-ematea egiaztatzen. Udalaren
+[`robots.txt`](https://www.arguedas.es/robots.txt) fitxategiak arakatzea
+baimentzen du; [egoitzako arauek](https://sedeelectronica.arguedas.es/robots.txt)
+`/tablondeanuncios` bidea baztertzen dute, eta bide hori ez da arakatu.
+
+[BONeko 2023/114/25 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2023/114/25)
+zuzenean eskuratu da (HTTP 200): Arguedasko Udalaren agente municipalaren
+plaza bakarreko oposizio-deialdia, oinarriak eta eranskinak argitaratzen ditu.
+Hala ere, [BONeko 2024/116/46 iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/116/46)
+(HTTP 200) deialdi hori espresuki baliogabetu zuen. Horregatik ez da
+2023ko plaza indarreko deialdi gisa bildu, eta ez zaio eperik edo baldintzarik
+egungo eskaintza bati esleitu. Berrikuspen mugatu honetan ez da beste
+deialdi indardunik eta haren agiri ofizialik batera egiaztatu. Arguedas
+`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; horrek
+ez du udalaren artxibo osoa edo lanpostu hutsik eza frogatzen.

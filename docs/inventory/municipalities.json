@@ -1594,6 +1594,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T06:20:00Z",
+      "url": "https://www.arguedas.es/",
+      "outcome": "historical-call-revoked-no-current-call-verified",
+      "callUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/114/25",
+      "revocationUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/116/46",
+      "note": "Municipal website and 2018 auxiliary-administrator news retrieved directly (HTTP 200); the old news links to municipal electronic-office bases but does not establish current recruitment. Official BON 2023/114/25 retrieved directly (HTTP 200) and publishes one municipal-agent opposition call with bases and annexes. Official BON 2024/116/46 retrieved directly (HTTP 200) expressly revokes that same call. The municipal site robots.txt allows crawling, while electronic-office robots.txt excludes /tablondeanuncios; the board was not crawled. No other current call and its official selection documents were jointly verified in this limited review. No scraper or catalogue record was added; pending does not establish an absence of vacancies or complete archive coverage."
     }
   },
   {
