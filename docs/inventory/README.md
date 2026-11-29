@@ -2529,3 +2529,23 @@ egungo eskaintza bati esleitu. Berrikuspen mugatu honetan ez da beste
 deialdi indardunik eta haren agiri ofizialik batera egiaztatu. Arguedas
 `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; horrek
 ez du udalaren artxibo osoa edo lanpostu hutsik eza frogatzen.
+
+## Aria: egoitza ofizialaren iragarki-taula arakatzea baztertuta
+
+2026-11-29an [Ariako egoitza elektronikoaren hasiera-orria](https://sedeelectronica.aria.es/)
+eskuratu da. ARIA eta P3103300D identifikatzen ditu, eta
+[iragarki-taulara](https://sedeelectronica.aria.es/tablondeanuncios/) esteka
+argitaratzen du. Hala ere, egoitzako
+[`robots.txt`](https://sedeelectronica.aria.es/robots.txt) fitxategia zuzenean
+eskuratu da (HTTP 200), eta `/tablondeanuncios` bidea esplizituki baztertzen du.
+Ez da taulako agiririk arakatu edo deialdiaren froga gisa erabili.
+
+Direktorio ofizialak aipatutako `www.aria.es` webgunearen hasiera-orriak
+denbora-muga gainditu du web kontsultan, eta zuzeneko konexioa berrezarri du;
+ezin izan da bertako enplegu-artxiborik egiaztatu. Garralda–Aria elkarteko
+idazkari-kontuhartzailearen 2024ko hautagai-zerrendaren PDF ofiziala
+bilaketa-indizean ageri da, baina agiria eta hautaketa-oinarriak ezin izan dira
+zuzenean eskuratu. Ez da egungo deialditzat hartu. Deialdi bat eta haren
+hautaketa-agiri ofizial eskuragarriak ezin izan dira batera egiaztatu; Aria
+`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe. Horrek ez du
+lanpostu hutsik eza edo udal-enpleguaren estaldura osoa frogatzen.

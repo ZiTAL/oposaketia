@@ -1631,6 +1631,14 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-29T07:18:52Z",
+      "url": "https://sedeelectronica.aria.es/",
+      "outcome": "official-office-board-robots-excluded-main-site-unavailable",
+      "boardUrl": "https://sedeelectronica.aria.es/tablondeanuncios/",
+      "robotsUrl": "https://sedeelectronica.aria.es/robots.txt",
+      "note": "The official ARIA electronic-office homepage was accessible and identifies ARIA (P3103300D), with a public notice-board link. Its robots.txt was retrieved (HTTP 200) and explicitly disallows /tablondeanuncios, so no board documents were crawled or used as call evidence. The directory-listed www.aria.es homepage timed out in the web fetch and reset the direct connection; no municipal employment archive could be verified there. A search-indexed 2024 Garralda-Aria joint secretary-intervention candidate-list PDF is historical and its selection bases could not be retrieved directly, so it is not treated as an open Aria call. No call with accessible official selection documents was verified; no scraper or catalogue record was added. Pending does not mean no vacancies and this is not complete coverage."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
