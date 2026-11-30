@@ -3241,3 +3241,31 @@ hautaketaren iturri oso gisa egiaztatu. Horregatik, zuzeneko udal-estaldura
 `pending` mantendu da, scraper edo katalogoko fitxa berririk gabe.
 Lehendik dauden iturri agregatuetako bat-etortzeek ez dute udalaren deialdi
 guztien estaldura frogatzen.
+
+## Cizur / Zizur Zendea: BONeko 2024ko deialdia, udaleko zuzeneko estaldura egiaztatu gabe
+
+2026-11-30ean [udalaren webgunea](https://cendeadecizur.es/) eta
+[gardentasun-orria](https://cendeadecizur.es/ayuntamiento/transparencia/)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200). Ikusgai dagoen nabigazioan ez
+da langile-hautaketaren atalik aurkitu. Gardentasun-orriak
+[egoitza elektronikora](https://cendeadecizur.sedelectronica.es/dossier.15)
+bidaltzen du, baina [egoitzako robots.txt](https://cendeadecizur.sedelectronica.es/robots.txt)
+fitxategiak hasiera, `/info` eta `/info.0` bakarrik baimentzen ditu. Hortaz,
+iragarki-taulako deialdiak eta haien agiriak ez dira arakatu.
+
+[BON 2024/231/15eko oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2024/231/15)
+zuzenean eskuratu dira (HTTP 200; HTMLaren SHA-256:
+`1f4441065c1c7a60bcf6e8e393c678955a16b55921bd68ec94c6f65d362e5eb0`).
+Agiriak Cizurko Udalaren ofizial administrariaren plaza bat jasotzen du,
+lehiaketa-oposizio bidez. Batxilergoa, bigarren graduko Lanbide Heziketa edo
+baliokidea eskatzen du; eskabideetarako epea BONen argitaratu eta hurrengo
+egunetik 30 egun naturalekoa zen. II. eranskinean gai-zerrenda dauka. Epea
+historikoa eta itxia da. Udalaren WordPress bilaketan «convocatoria» bilatuta
+dirulaguntzen iragarkiak agertu dira, ez egiaztatutako langile-hautaketaren
+iturri jarraiturik.
+
+Ez da udal-scraperrik edo katalogoko fitxarik gehitu: BONeko agiri historikoa
+egiaztatu da, baina udaleko deialdien eta ondorengo dokumentuen iturri osoa
+ez. `bon-local` iturriak BONeko 2.1 ataleko azken iragarkiak soilik
+monitorizatzen ditu. Zuzeneko udal-estaldura `pending` mantendu da;
+katalogoko zero bat-etortzek ez dute lanposturik ez dagoela frogatzen.

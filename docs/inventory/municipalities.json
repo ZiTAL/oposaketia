@@ -3680,6 +3680,12 @@
       "checkedAt": "2026-11-18T08:38:52.496Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T15:45:36Z",
+      "url": "https://cendeadecizur.es/",
+      "outcome": "historical-bon-call-verified-notice-board-robots-disallowed",
+      "note": "The official municipal homepage and transparency page returned HTTP 200 over HTTPS. Their visible navigation has no employment selection section; transparency links to the electronic office. Its robots.txt allows only /, /info and /info.0, so the notice board and selection documents there were not crawled. The official BON notice https://bon.navarra.es/es/anuncio/-/texto/2024/231/15 returned HTTP 200 and identifies one official administrative post for the Ayuntamiento de la Cendea de Cizur, by concurso-oposicion. Its bases require Bachillerato, second-degree vocational training or equivalent, set thirty natural days from the day after publication for applications, and include an Annex II syllabus. This historical application window is closed. The municipality's public WordPress search for convocatoria returned aid notices, not a verified staff-selection feed. No municipal scraper or catalogue record was added; bon-local monitors only recent BON section 2.1 notices. Direct coverage remains pending, and zero catalogue matches do not prove vacancy absence."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
