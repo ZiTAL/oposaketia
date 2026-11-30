@@ -4384,6 +4384,19 @@
         "bon-local"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T18:39:17Z",
+      "url": "https://eratsun.egoitzaelektronikoa.eus/info.0",
+      "outcome": "official-seat-redirect-loop-selection-bases-unavailable",
+      "note": "The Navarra local-entity register identifies Eratsun (local-entity code 0900000) and lists this electronic office. Its robots.txt returned HTTP 200 and allows only /, /info and /info.0; the notice board was not crawled. Direct verified-TLS requests returned HTTP 302 from / to /info, from /info to /info.0, and from /info.0 to itself, so the official selection bases could not be retrieved. BON 2024/217/36 is an Eratsun council notice for a temporary auxiliary-administrative candidate list, but expressly places the complete call and bases at the inaccessible seat. BON 2026/169/20 announces a separate temporary auxiliary-administrative list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, and likewise refers its bases to the seat; it must not be attributed to Eratsun council alone. The existing one-record BON name match is partial evidence only. No bases, current application period, or complete direct coverage were verified; no scraper or catalogue call was added, and no absence of vacancies is inferred.",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2005",
+      "robotsUrl": "https://eratsun.egoitzaelektronikoa.eus/robots.txt",
+      "robotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "municipalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/217/36",
+      "municipalNoticeSha256": "28ac6bc9838389e139d33dfbf17c8d7fdb29b8ce45eacd736df5035b6fc4f999",
+      "jointNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/169/20",
+      "jointNoticeSha256": "ce5972ef40363345252a5dccf1a6a15068597868b20f6bb60a01a73ec22eea7e"
     }
   },
   {

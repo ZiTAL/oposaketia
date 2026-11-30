@@ -3538,3 +3538,30 @@ identifikatzen. Ez da udal-deialdirik haren hautaketa-agiri ofizialekin batera
 egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko estaldura
 `pending` mantendu da. Aurreko auditorian zero bat-etortzeak eta BONeko azken
 90 eguneko jarraipenak ez dute lanposturik eza frogatzen.
+
+## Eratsun: udal-deialdiaren eta udal-elkargoaren oinarriak ezin eskuratu
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2005)
+Eratsun `0900000` kodeko udalerri gisa identifikatu du eta
+[`eratsun.egoitzaelektronikoa.eus/info.0`](https://eratsun.egoitzaelektronikoa.eus/info.0)
+egoitza eman du. [Egoitzaren robots.txt](https://eratsun.egoitzaelektronikoa.eus/robots.txt)
+fitxategiak HTTP 200 itzuli du (SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`),
+baina hasiera, `/info` eta `/info.0` bideak soilik baimentzen ditu. HTTPS
+kontsultan hasierak `/info` helbidera, horrek `/info.0` helbidera eta azken
+horrek bere burura birbideratu dute (HTTP 302). Ez da iragarki-taula arakatu.
+
+[BON 217/2024ko udal-iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/217/36)
+(HTTP 200; HTMLaren SHA-256:
+`28ac6bc9838389e139d33dfbf17c8d7fdb29b8ce45eacd736df5035b6fc4f999`)
+Eratsungo Udalak aldi baterako administrari laguntzaileen zerrendarako
+hautaketa onartu zuela dio, baina deialdi eta oinarri osoak egoitzara
+bidaltzen ditu. [BON 169/2026ko beste iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/169/20)
+(HTTP 200; SHA-256:
+`ce5972ef40363345252a5dccf1a6a15068597868b20f6bb60a01a73ec22eea7e`)
+Ezkurra, Eratsun eta Saldiasko udalen elkargoak argitaratu zuen, ez Eratsungo
+Udalak bakarrik; horren oinarriak ere egoitzan daudela dio. Ezin izan dira
+oinarriak edo egungo izen-emate epea egiaztatu. Ez da scraper edo katalogoko
+fitxarik gehitu; zuzeneko estaldura `pending` dago. Aurreko auditorian izenarekin
+bat datorren BONeko fitxa bakarrak ez du udal-deialdi guztien estaldura edo
+une honetako lanposturik frogatzen.
