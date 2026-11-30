@@ -9829,6 +9829,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T17:10:25Z",
+      "url": "https://www.doneztebe.eus/",
+      "outcome": "municipal-site-unavailable-official-bon-call-verified",
+      "note": "The Navarra directory lists www.doneztebe.eus, but verified HTTPS requests to its home page and robots.txt were reset; the bare host returned a proxy CONNECT 502. The official BON notice https://bon.navarra.es/es/anuncio/-/texto/2026/52/22 returned HTTP 200 and contains the 12 March 2026 call and selection bases for one municipal nursery educator post at Escuela Infantil Askin, including the mandatory C1 Basque requirement and syllabus. The possible electronic-office host doneztebe.sedelectronica.es returned an indeterminate-office page after redirect, and its robots.txt permits only the home and /info paths, so no municipal notice board or documents were crawled. The BON call predates the existing bon-local 90-day monitoring window; the prior one-record aggregate match does not establish direct municipal coverage. No stable accessible municipal employment listing was verified, so no dedicated scraper or catalogue record was added. Direct coverage remains pending; this review does not establish absence of other calls."
     }
   },
   {

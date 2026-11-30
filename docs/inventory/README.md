@@ -3383,3 +3383,26 @@ ere baztertu du. Ez da udalaren langile-deialdirik agiri ofizial eskuragarriekin
 egiaztatu, eta ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
 `pending` dago; aurreko auditorian bat-etortzerik ez egoteak eta BONeko azken
 iragarkien jarraipenak ez dute lanposturik eza frogatzen.
+
+## Doneztebe / Santesteban: BONeko oinarriak egiaztatuta, udal-webgunea eskuratu ezinik
+
+2026-11-30ean Nafarroako direktorioan agertzen den `www.doneztebe.eus`
+webgunearen hasiera eta `robots.txt` HTTPS eskaerak sare-proxyak eten ditu;
+`doneztebe.eus` host hutsaren CONNECT eskaerak 502 itzuli du. Balizko
+[`doneztebe.sedelectronica.es`](https://doneztebe.sedelectronica.es/) helbideak
+«Sede Electrónica Indeterminada» orria erakutsi du, ez Doneztebeko egoitza
+egiaztatua. Haren [`robots.txt`](https://doneztebe.sedelectronica.es/robots.txt)
+fitxategiak hasiera eta `/info` bideak soilik baimentzen ditu (HTTP 200;
+SHA-256: `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`).
+Ez da iragarki-taularik arakatu.
+
+[BON 52/2026ko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/52/22)
+zuzenean eskuratu dira (HTTP 200; HTMLaren SHA-256:
+`a5547b9c22841502ad265a0ed6549fc7198648dce03e543d22a2412a54eda0d6`).
+2026-03-12an argitaratutako agiriak Doneztebeko Udalaren Askin haur-eskolako
+hezitzailearen plaza bat, C1 euskera derrigorrezkoa eta gai-zerrenda jasotzen
+ditu. BONeko agiria 90 eguneko `bon-local` jarraipen-leihotik kanpo dago;
+aurreko auditorian udal-izenarekin bat datorren fitxa bakarrak ez du zuzeneko
+udal-estaldura frogatzen. Ez da udal-enpleguaren zerrenda egonkor eskuragarririk
+egiaztatu, eta ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko
+estaldura `pending` dago; beste deialdirik ez dagoela ez da ondorioztatzen.
