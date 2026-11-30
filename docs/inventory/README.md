@@ -2932,3 +2932,26 @@ Azken ebazpenak hautaketa amaitu eta kontratazioa onetsi zela egiaztatzen du.
 Ez da egungo eskabide-aldia duen hautaketa-deialdi egiaztaturik aurkitu.
 Zuzeneko estaldura `pending` mantendu da, scraper edo katalogoko fitxa berririk
 gabe; horrek ez du beste lanpostu hutsik ez dagoenik frogatzen.
+
+## Betelu: egoitza ofiziala ikusgai, iragarki-taula robots bidez itxita
+
+2026-11-30ean [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0550000)
+`www.betelu.eus` udal-webgune gisa argitaratzen duela egiaztatu da.
+Webgune horren HTTPS konexioa berrezarri egin da; `betelu.animsa.es`
+helbideak [udalaren egoitza elektronikora](https://sedeelectronica.betelu.eus/default.aspx)
+birbideratzen du. Egoitzaren hasierako orria TLS egiaztatuarekin eskuratu da
+(HTTP 200), eta BETELU eta P3105500G IFKa erakusten ditu. Hasierako orrian
+2026-05-08tik 2026-11-24ra arteko zazpi iragarki ageri dira; haien izenburuek
+ez dute udalaren langile-hautaketako deialdirik identifikatzen.
+[Egoitzaren robots.txt fitxategiak](https://sedeelectronica.betelu.eus/robots.txt)
+`/tablondeanuncios` eta azpibideak baztertzen ditu. Horregatik, ezin izan
+dira iragarki-taula osoa edo hautaketa-dokumentuak egiaztatu.
+
+[BONeko 2026ko plantilla organikoaren behin betiko onespena](https://bon.navarra.es/es/anuncio/-/texto/2026/28/43)
+zuzenean eskuratu da (HTTP 200). Araitz eta Beteluko udalen elkarteko
+idazkariaren plaza hutsik ageri da, baina plantilla organikoaren iragarkia
+ez da hautaketa-deialdia: ez ditu hautaketa-oinarriak edo eskabide-epea
+irekitzen. Ez da Beteluko egungo hautaketa-deialdirik, haren eperik edo
+agiririk egiaztatu. Zuzeneko estaldura `pending` mantendu da, scraper eta
+katalogoko fitxa berririk gabe; ez da bestelako lanpostu hutsik ez dagoela
+ondorioztatu.
