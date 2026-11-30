@@ -2886,3 +2886,22 @@ ziurtagiri-katea ezin izan da egiaztatu. Horregatik, ezin izan dira udalaren
 hautaketa-deialdirik eta haien dokumentu ofizialik zuzenean egiaztatu.
 Belascoáingo zuzeneko estaldura `pending` mantendu da, scraper edo katalogoko
 fitxa berririk gabe. Ez da lanpostu hutsik ez dagoela ondorioztatu.
+
+## Berbinzana: egoitzako iragarkiak ikusgai, taula robots bidez itxita
+
+2026-11-30ean [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0530000)
+`www.berbinzana.info` udal-webgune gisa argitaratzen duela zuzenean egiaztatu da.
+Webgune horrek HTTPS konexioa berrezarri du. [Udalaren egoitza elektronikoa](https://sedeelectronica.berbinzana.es/default.aspx)
+TLS egiaztatuarekin eskuratu da (HTTP 200), eta BERBINZANA eta P3105300B IFKa
+adierazten ditu. Egoitzako iragarkien hasierako zerrendak 2026-11-18ko bi
+hautaketa-itxurako izenburu erakusten ditu: bata Servicios Arga Valdizarbe Arga
+enpresa publikoaren bulego teknikoko lanpostuarena da; bestea, ordezko lan-poltsa
+bat osatzeko deialdiarena, baina izenburuak ez du deitzailea edo lanpostua zehazten.
+
+[Egoitzaren robots.txt fitxategiak](https://sedeelectronica.berbinzana.es/robots.txt)
+`/tablondeanuncios` eta haren azpibideak baztertzen ditu. Horregatik ez dira
+iragarkien xehetasunak edo hautaketaren dokumentu ofizialak arakatu. Hasierako
+izenburuetatik ezin da bigarren deialdia Berbinzanako Udalari egotzi, ezta
+epea, baldintzak edo gai-zerrenda baieztatu ere. Berbinzanaren zuzeneko
+enplegu-estaldura `pending` mantendu da, scraper edo katalogoko fitxa berririk
+gabe; berrikuspenak ez du bestelako lanpostu hutsik ez dagoela frogatzen.
