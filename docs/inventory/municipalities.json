@@ -3333,6 +3333,12 @@
       "candidates": [],
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T14:31:25Z",
+      "url": "https://cascante.es/noticias/convocada-oposicion-de-una-plaza-de-oficial-de-mantenimiento-de-edificios-e-instalaciones-municipales/",
+      "outcome": "municipal-calls-verified-notice-board-robots-disallowed",
+      "note": "The directory's www.cascante.com redirects to cascante.es (HTTP 200). The municipal news page and its official BON 52/2026 bases PDF for one maintenance-officer opposition were retrieved directly (HTTP 200; PDF SHA-256 f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3). BON 36/2026/14 and the municipal copy of its bases for one multi-service employee with gravedigger duties were also retrieved (HTTP 200; PDF SHA-256 6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c). The municipal website robots.txt allows public pages, but the official sede robots.txt disallows the notice board and transparency paths. The 2026 calls are historical and the existing bon-local source monitors recent BON section 2.1 notices; no separate municipal scraper or catalog record was added. The municipal news category also includes unrelated announcements, so it is not verified as a complete employment feed. Keep direct coverage pending; no current application window or absence of other calls is inferred."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,

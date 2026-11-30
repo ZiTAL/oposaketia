@@ -3144,3 +3144,30 @@ gisa tratatzen du, eta oinarri PDFaren bilketa automatikoa gelditzen da.
 Horregatik, ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko
 estaldura `pending` dago; hiru fitxako aurreko bat-etortze agregatuak ere ez
 du udal-deialdien estaldura osoa frogatzen.
+
+## Cascante: 2026ko bi oposizio-oinarri egiaztatuta, egoitzako taula ezin arakatu
+
+2026-11-30ean direktorioko `www.cascante.com` helbideak
+[udalaren egungo webgunera](https://cascante.es/) birbideratu du (HTTP 200).
+[Udalaren albisteak](https://cascante.es/noticias/convocada-oposicion-de-una-plaza-de-oficial-de-mantenimiento-de-edificios-e-instalaciones-municipales/)
+[2026ko martxoaren 12ko BONeko oinarriak](https://cascante.es/wp-content/uploads/BON-52-26031220312-OPOSICION-OFICIAL-MANTENIMIENTO.pdf)
+lotzen ditu: udal-eraikin eta instalazioen mantentze-ofizialaren plaza bat,
+oposizio bidez. PDFa zuzenean eskuratu da (HTTP 200; SHA-256:
+`f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3`).
+[2026ko otsailaren 19ko BONeko iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/36/14)
+eta [udalak argitaratutako haren oinarrien kopia](https://cascante.es/wp-content/uploads/BON-CONVOCATORIA-PLAZA-EMPLEADO-SERVICIOS-MULTIPLES-FUNCIONES-ENTERRADOR-1.pdf)
+ere zuzenean eskuratu dira (HTTP 200; PDFaren SHA-256:
+`6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c`).
+Bigarrenak zerbitzu anitzetako langilearen plaza bat jasotzen du,
+ehorzle-eginkizunekin, oposizio bidez. Bi deialdiak bereizita mantendu dira.
+
+[Udalaren `robots.txt`](https://cascante.es/robots.txt) fitxategiak albisteak
+arakatzea baimentzen du; [egoitza elektronikoarenak](https://cascante.sedelectronica.es/robots.txt)
+`/`, `/info` eta `/info.0` bakarrik baimentzen ditu. Horregatik ez dira
+egoitzako iragarki-taula, gardentasun-atala edo ondorengo agiriak arakatu.
+Albisteen «Contrataciones y convocatorias» kategorian enpleguaz kanpoko
+iragarkiak ere badaude, eta ez da udal-deialdi guztien iturri oso gisa
+egiaztatu. BONeko 2.1 atalaren `bon-local` iturriak dagoeneko azken iragarkiak
+monitorizatzen ditu. Ez da udal-scraperrik edo katalogoko fitxa bikoizturik
+gehitu; zuzeneko estaldura `pending` mantendu da. Bi deialdi historikoek ez
+dute gaurko eskabide-epe irekirik edo beste deialdirik ez dagoela frogatzen.
