@@ -1177,7 +1177,7 @@
     "province": null,
     "reportLine": 25,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Fundazio publikoaren webgunea eta 2026ko BOPVko beka-oinarriak egiaztatu dira. Bekak eta zerbitzu-kontratuak ez dira langileen hautaketa-deialdiak; ez da deialdi ofizialik haren hautaketa-agiriekin batera egiaztatu. Zuzeneko enplegu-estaldura berrikusteko dago.",
     "websiteFromDirectory": "https://basqueteam.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/fundacion-basque-team/web01-a2ogafin/es/",
     "websiteDirectoryName": "Fundación Basque Team",
@@ -1204,7 +1204,11 @@
       "url": "https://basqueteam.eus/fundacion-basqueteam/",
       "status": "official-site-reviewed-no-documented-call",
       "checkedAt": "2026-11-27",
-      "note": "The official directory identifies basqueteam.eus. Its public homepage, foundation/transparency page and sitemap were accessible; robots.txt excludes wp-json but permits these pages. The foundation page publishes institutional, grants and procurement information; its reviewed navigation and the sitemap page URLs did not identify a staff recruitment section. Third-party coordinator job listings were found, but no matching official notice and selection documents were verified. No call, requirements, deadline or syllabus was imported. This review does not prove vacancy absence or complete employment coverage."
+      "note": "The official directory identifies basqueteam.eus. Its public homepage, foundation/transparency page and sitemap were accessible; robots.txt excludes wp-json but permits these pages. The foundation page publishes institutional, grants and procurement information; its reviewed navigation and the sitemap page URLs did not identify a staff recruitment section. Third-party coordinator job listings were found, but no matching official notice and selection documents were verified. On 2026-11-30 the foundation page and grants portal returned HTTP 200. The 2026 BOPV order identifies the foundation as a Basque public-sector foundation and approves athlete, coach and judge grants, not staff selection. The foundation's procurement list concerns purchased services. No call, requirements, deadline or syllabus was imported. This review does not prove vacancy absence or complete employment coverage.",
+      "followupCheckedAt": "2026-11-30",
+      "grantsPortalUrl": "https://becas.basqueteam.eus/",
+      "officialGrantOrderUrl": "https://www.euskadi.eus/bopv2/datos/2026/05/2601837a.pdf",
+      "officialGrantOrderSha256": "a5d2d281577fd553473c1d180267fa2bb2be99a3c4cc50d545a16733622a53d0"
     }
   },
   {

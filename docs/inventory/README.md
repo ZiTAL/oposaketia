@@ -1561,6 +1561,18 @@ scraper edo fitxa berririk gabe. Ez da baldintzarik, eperik edo gai-zerrendarik
 asmatu; berrikuspenak ez du lanpostu hutsik eza edo enplegu-iturri guztien
 estaldura frogatzen.
 
+2026-11-30eko egiaztapen gehigarrian [fundazioaren orria](https://basqueteam.eus/fundacion-basqueteam/),
+[beken ataria](https://becas.basqueteam.eus/) eta [BOPVko 2026ko
+agindua](https://www.euskadi.eus/bopv2/datos/2026/05/2601837a.pdf) zuzenean
+eskuratu dira (HTTP 200). BOPVko 82/2026 zenbakiko 1837 aginduak Basque Team
+Euskadiko sektore publikoko fundazio gisa identifikatzen du, eta kirolari,
+teknikari eta epaileentzako bekak arautzen ditu. PDFaren SHA-256 aztarna:
+`a5d2d281577fd553473c1d180267fa2bb2be99a3c4cc50d545a16733622a53d0`.
+Beka-deialdi hori ez da fundazioko langileen hautaketa. Kontratazio publikoko
+espedienteek zerbitzuen erosketa jasotzen dute. Egiaztapen gehigarriak ez du
+langileen deialdi ofizialik haren hautaketa-agiriekin batera baieztatu;
+`pending` egoera eta goiko estaldura-mugak bere horretan daude.
+
 ## Bidache: udal-enplegu iturriaren berrikuspena
 
 2026-11-27an [CAPBren udal-fitxa ofizialak](https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/bidache)
