@@ -3269,3 +3269,28 @@ egiaztatu da, baina udaleko deialdien eta ondorengo dokumentuen iturri osoa
 ez. `bon-local` iturriak BONeko 2.1 ataleko azken iragarkiak soilik
 monitorizatzen ditu. Zuzeneko udal-estaldura `pending` mantendu da;
 katalogoko zero bat-etortzek ez dute lanposturik ez dagoela frogatzen.
+
+## Corella: udal-iragarkiak eskuragarri, hautaketa-agiriak ezin arakatu
+
+2026-11-30ean [udaleko albisteen orria](https://www.corella.es/noticias/) eta
+2026-09-22ko [gizarte-langilearen](https://www.corella.es/convocatoria-concurso-oposicion-de-una-plaza-de-trabajadora-social-nivel-b-en-regimen-laboral/)
+eta [familia-langilearen](https://www.corella.es/convocatoria-concurso-oposicion-de-una-plaza-de-trabajadora-familiar-nivel-d-en-regimen-laboral/)
+iragarkiak `OfficialClient` bezeroarekin zuzenean eskuratu dira, HTTPS bidez
+(HTTP 200). Bi orriek Corellako Udalaren Gizarte Zerbitzuen Oinarrizko
+Zerbitzuari atxikitako plaza bana deskribatzen dute, lehiaketa-oposizio bidez:
+gizarte-langilea B mailakoa eta familia-langilea D mailakoa.
+
+Iragarkiek [egoitza elektronikoko iragarki-taulara](https://sedeelectronica.corella.es/tablondeanuncios/anuncio.aspx?id=26816)
+bidaltzen dute: gizarte-langilearen 26816 eta 26825 identifikazioetara eta
+familia-langilearen 26817 identifikaziora. [Egoitzaren robots.txt](https://sedeelectronica.corella.es/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du; `OfficialClient` bezeroak
+26816 orria horregatik ukatu du. Udal-orrietatik ez dira hautaketa-oinarriak,
+betebeharrak, eskabide-epea edo gai-zerrenda egiaztatu. [Zerbitzu anitzetako
+deialdiaren udal-orriak](https://www.corella.es/convocatoria-la-provision-mediante-oposicion-de-un-puesto-de-servicios-multiples-en-regimen-laboral-fijo-en-modalidad-de-contrato-relevo/)
+lotutako egoitzaren `/anuncios/` helbideak HTTP 404 eman du.
+
+2026-11-18ko hasierako prospekzioaren HTTP 403 emaitza ez da oraingo albiste-
+orrietan errepikatu. Ez da udal-scraperrik edo katalogoko fitxa berririk
+gehitu, hautaketa-agiriak ezin izan baitira egiaztatu. Zuzeneko udal-estaldura
+`pending` mantendu da; aurrez ikusitako lau fitxa agregatuek ez dute udaleko
+deialdi guztien estaldura frogatzen.

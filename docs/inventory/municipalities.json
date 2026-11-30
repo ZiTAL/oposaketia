@@ -3727,6 +3727,12 @@
       "candidates": [],
       "error": "HTTP 403 en www.corella.es/"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T16:01:07Z",
+      "url": "https://www.corella.es/noticias/",
+      "outcome": "municipal-notices-verified-selection-documents-robots-disallowed",
+      "note": "The directory-listed municipal news page and its 2026-09-22 notices for one social worker (level B) and one family worker (level D), both by concurso-oposicion, returned HTTP 200 over verified HTTPS using OfficialClient. The social-worker notice links to electronic notice-board IDs 26816 and 26825; the family-worker notice links to ID 26817. The electronic office robots.txt disallows /tablondeanuncios, and OfficialClient rejected the social-worker document URL accordingly. The public notice pages do not themselves provide the selection bases, requirements, application deadline or syllabus. A separate municipal services-multiples notice links to an /anuncios/ URL that returned HTTP 404. No municipal scraper or catalogue record was added without verifiable selection documents. Direct coverage remains pending; four pre-existing aggregate catalogue matches do not establish full municipal coverage. The 2026-11-18 discovery HTTP 403 is historical and was not reproduced on these pages."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 4,
