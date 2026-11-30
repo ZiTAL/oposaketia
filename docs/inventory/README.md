@@ -3565,3 +3565,31 @@ oinarriak edo egungo izen-emate epea egiaztatu. Ez da scraper edo katalogoko
 fitxarik gehitu; zuzeneko estaldura `pending` dago. Aurreko auditorian izenarekin
 bat datorren BONeko fitxa bakarrak ez du udal-deialdi guztien estaldura edo
 une honetako lanposturik frogatzen.
+
+## Ergoiena: 2025eko lan-eskaintza egiaztatuta, deialdiaren oinarriak baieztatu gabe
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2008)
+Ergoienako Udala eta `www.ergoiena.com` webgunea identifikatu ditu (HTTP 200;
+HTMLaren SHA-256: `2595fa04fe09c0e4e789460ac81bde5b32179e2f30a6feee3e69cde8d0f51f72`).
+Webgunearen hasiera eta `robots.txt` HTTPS eskaerak konexioa eten dute;
+`ergoiena.com` host hutsak proxyaren CONNECT 502 itzuli du.
+
+[Udalaren egoitza elektronikoaren hasiera](https://egoitzaelektronikoa.ergoiena.net/)
+zuzenean eskuratu da (HTTP 200; SHA-256:
+`8c8c26e8a3a23a67bbbe3b3987bdedd776e3cd256d2b736f093392cf5a863f9f`).
+«ERGOIENA - P3109000D» erakusten du eta iragarki-taulara lotzen du, baina
+[egoitzaren `robots.txt`](https://egoitzaelektronikoa.ergoiena.net/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` eta haren azpibideak baztertzen ditu. Ez da taula arakatu.
+
+[BON 257/2024ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2024/257/21)
+(HTTP 200; SHA-256:
+`2ca70c92c513b42c26b7a63edf325d34145a750b4702e343f9f3072825eadde1`)
+2025eko lan-eskaintza publikoa onartzen du, zerbitzu anitzetako langilearen
+plaza baterako. Eskaintza ez da hautaketa-deialdia: ez ditu eskabideak aurkezteko
+epea, hautaketa-oinarri osoak edo gai-zerrenda argitaratzen. Ez da plaza hori
+irekita dagoela ondorioztatu. Ez da udalaren deialdirik agiri ofizial
+eskuragarriekin egiaztatu, eta ez da scraper edo katalogoko fitxarik gehitu.
+Zuzeneko estaldura `pending` dago; aurreko auditorian zero bat-etortzeak eta
+BONeko azken iragarkien jarraipenak ez dute lanposturik eza frogatzen.
