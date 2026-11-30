@@ -2868,3 +2868,21 @@ ezin izan dira iragarki-taula eta hautaketaren dokumentu ofizialak zuzenean
 egiaztatu. Beireren zuzeneko enplegu-estaldura `pending` mantendu da, scraper
 edo katalogoko fitxa berririk gabe; ez da lanpostu hutsik ez dagoenik
 ondorioztatu.
+
+## Belascoáin: iragarki-taula identifikatuta, zuzeneko TLS sarbidea mugatuta
+
+2026-11-30ean [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0520000)
+`www.belascoain.net` udal-webgune gisa argitaratzen duela egiaztatu da
+web-indizean. [Udalaren egoitza elektronikoak](https://sedeelectronica.belascoain.net/)
+BELASCOÁIN eta P3105200D IFKa adierazten ditu, eta
+[iragarki-taula publikoa](https://sedeelectronica.belascoain.net/tablondeanuncios/)
+lotzen du. Berrikuspen-egunean arakatutako taularen indize-kopiak ez zuen
+argitaratutako iragarkirik erakusten; ez da zuzeneko taularen edo artxibo
+osoaren egiaztapena.
+
+Scraper-aren ingurunetik `www.belascoain.net` eta `belascoain.net`
+helbideetako HTTPS konexioak berrezarri egin dira; egoitzaren eta taularen
+ziurtagiri-katea ezin izan da egiaztatu. Horregatik, ezin izan dira udalaren
+hautaketa-deialdirik eta haien dokumentu ofizialik zuzenean egiaztatu.
+Belascoáingo zuzeneko estaldura `pending` mantendu da, scraper edo katalogoko
+fitxa berririk gabe. Ez da lanpostu hutsik ez dagoela ondorioztatu.

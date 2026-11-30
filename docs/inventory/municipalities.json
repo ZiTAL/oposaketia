@@ -2577,6 +2577,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T01:18:02Z",
+      "url": "https://sedeelectronica.belascoain.net/tablondeanuncios/",
+      "outcome": "official-board-identified-access-limited-no-call-verified",
+      "note": "The Navarra local-entity directory lists www.belascoain.net as Belascoáin's municipal website. The indexed electronic office identifies BELASCOÁIN (P3105200D) and links to its public notice board; the board's index view crawled on the review date says no published notices were found. This is not a verified live or complete archive check. Direct HTTPS requests to www.belascoain.net and belascoain.net reset the connection, while the electronic office and notice board failed certificate-chain verification in the scraper environment. No municipal selection call or official selection documents could be directly verified. Keep direct employment coverage pending; do not infer an absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
