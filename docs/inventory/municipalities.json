@@ -4241,6 +4241,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T18:10:42Z",
+      "url": "https://sedeelectronica.elgorriaga.es/",
+      "outcome": "official-office-verified-notice-board-disallowed",
+      "note": "The Navarra local-entity register identifies Elgorriaga as municipality 0870000 and lists no municipal website. The electronic-office home page returned HTTP 200 over verified HTTPS (SHA-256 2fad56d61239d4d7c8ee5f06f5b8de3e8d960e31f783de043bc64613a5e79478), identifies ELGORRIAGA - P3108600B, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths, so the board and selection documents were not crawled. Direct HTTPS requests to www.elgorriaga.es and www.elgorriaga.biaizpe.net failed with a connection reset and proxy CONNECT 502 respectively. An official BON search did not verify an Elgorriaga council staff call together with selection documents; references to the separate Doneztebe/Elgorriaga/Ituren/Zubieta administrative grouping must not be assigned to this municipality. No scraper or catalogue record was added. Direct coverage remains pending; zero aggregate catalogue matches and recent BON monitoring do not prove absence of vacancies.",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1983",
+      "robotsUrl": "https://sedeelectronica.elgorriaga.es/robots.txt"
     }
   },
   {

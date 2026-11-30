@@ -3489,3 +3489,26 @@ hautaketa-agiriak ez dira arakatu. Ez da Echarri / Etxarriko langile-deialdirik
 agiri ofizial eskuragarriekin egiaztatu. Ez da scraper edo katalogoko fitxarik
 gehitu; zuzeneko estaldura `pending` dago. Lehendik dauden bi fitxa agregatuek
 ez dute udal-deialdi guztien estaldura edo egungo lanposturik frogatzen.
+
+## Elgorriaga: egoitza egiaztatuta, iragarki-taula baztertuta
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1983)
+Elgorriaga `0870000` kodeko udalerri gisa identifikatzen du, udal-webgunerik
+zerrendatu gabe. [Egoitza elektronikoaren hasiera-orria](https://sedeelectronica.elgorriaga.es/)
+zuzenean eskuratu da HTTPS bidez (HTTP 200; SHA-256:
+`2fad56d61239d4d7c8ee5f06f5b8de3e8d960e31f783de043bc64613a5e79478`).
+«ELGORRIAGA - P3108600B» erakusten du eta iragarki-taulara lotzen du.
+[Egoitzaren robots.txt](https://sedeelectronica.elgorriaga.es/robots.txt)
+fitxategiak HTTP 200 itzuli du (SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`),
+baina `/tablondeanuncios` eta haren azpibideak baztertzen ditu. Taula eta
+bertako hautaketa-agiriak ez dira arakatu.
+
+`www.elgorriaga.es` helbiderako HTTPS konexioa eten da, eta
+`www.elgorriaga.biaizpe.net` helbideak proxyaren CONNECT 502 itzuli du.
+BONeko bilaketan ez da udalaren langile-deialdirik haren hautaketa-agiriekin
+egiaztatu. Doneztebe, Elgorriaga, Ituren eta Zubietako zerbitzu
+administratiboen elkartearen aipamenak ezin zaizkio zuzenean Elgorriagako
+Udalari esleitu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko
+estaldura `pending` dago. Aurreko auditorian zero bat-etortzeak eta BONeko
+azken iragarkien jarraipenak ez dute lanposturik eza frogatzen.
