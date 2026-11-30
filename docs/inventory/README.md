@@ -3628,3 +3628,31 @@ fitxategiak (HTTP 200; SHA-256:
 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
 `/tablondeanuncios` baztertzen du; ez da taula arakatu. Beste udal-deialdiak
 berrikusteko daude, eta zuzeneko estaldura `connected-partial` da.
+
+## Ezcároz / Ezkaroze: udal-elkargoaren deialdia, udalaren iturri zuzena baieztatu gabe
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2034)
+Ezcároz / Ezkaroze udalerria (0930000) eta `www.valledesalazar.com` webgunea
+identifikatu ditu (HTTP 200; HTMLaren SHA-256:
+`68356dda961cb6f992fce97b0abfe3f713f2f84c7ad7e8a0e9b7b443c5083ffa`).
+[Webgune horren hasiera](https://www.valledesalazar.com/) eskuratu da (HTTP
+200; SHA-256: `09089753b038cf4cc74a24a98db896e8397390c0fd7a398fdf15ee523ea56bda`),
+baina haraneko turismo-edukia erakusten du, ez udal-enpleguaren ataria.
+
+[BON 247/2022ko 2.1 ataleko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/80)
+(HTTP 200; SHA-256:
+`3f9a2e51c4bb30c021e3dfccde27afa93269917c05dbbd5e33a31e73bb70b2c0`)
+oinarri osoak eta I. eranskina argitaratzen ditu. Bertan agertzen den
+administrari laguntzailearen plaza **Ezcároz, Jaurrieta eta Oronzko udalen
+elkargoak** deitu zuen, eta destinoa ere elkargo hori da; ez da Ezcározko
+Udalaren deialdi bereizi gisa esleitu. Iragarkiak elkargoaren
+`https://ezcaroz.clmtec.es/sede-portal/home` egoitza aipatzen du, baina
+egoitzaren hasierak eta `robots.txt` eskaerak proxyaren CONNECT 502 itzuli
+dute. Bilaketan aurkitutako `https://www.ezcaroz.es/` webguneak eta
+bere `robots.txt` fitxategiak TLS ziurtagiriaren baliozkotzean huts egin dute;
+ez da egiaztapena saihestu.
+
+Udalaren berezko hautaketa-deialdirik eta dokumentu ofizial eskuragarririk
+ez da egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko
+estaldura `pending` da. Aurreko zero bat-etortzeak eta BONen azken 90 eguneko
+jarraipenak ez dute lanposturik eza frogatzen.

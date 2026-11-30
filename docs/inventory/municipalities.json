@@ -4553,6 +4553,20 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T19:25:05Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/80",
+      "outcome": "joint-2022-call-verified-municipal-source-inaccessible",
+      "note": "The Navarra local-entity register identifies Ezcároz / Ezkaroze (0930000) and lists www.valledesalazar.com; its reachable home page is a valley tourism site, not an employment portal. BON 2022/247/80 publishes complete bases and annex I for an auxiliary-administrative post, but expressly names the Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz as both caller and destination, not Ezcároz council alone. The electronic office linked by that bulletin returned proxy CONNECT 502 for its home and robots.txt. A separately indexed ezcaroz.es site failed verified-TLS requests for its home and robots.txt; certificate validation was not bypassed. No Ezcároz council call with accessible official selection documents was verified. No scraper or catalogue call was added; direct coverage remains pending. The zero-record audit and recent BON monitoring do not establish absence of vacancies.",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2034",
+      "directorySha256": "68356dda961cb6f992fce97b0abfe3f713f2f84c7ad7e8a0e9b7b443c5083ffa",
+      "listedWebsiteUrl": "https://www.valledesalazar.com/",
+      "listedWebsiteSha256": "09089753b038cf4cc74a24a98db896e8397390c0fd7a398fdf15ee523ea56bda",
+      "jointBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/80",
+      "jointBasesSha256": "3f9a2e51c4bb30c021e3dfccde27afa93269917c05dbbd5e33a31e73bb70b2c0",
+      "jointSeatUrl": "https://ezcaroz.clmtec.es/sede-portal/home",
+      "indexedMunicipalWebsiteUrl": "https://www.ezcaroz.es/"
     }
   },
   {
