@@ -2770,6 +2770,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T05:18:40Z",
+      "url": "https://biurrun-olcoz.sedelectronica.es/",
+      "outcome": "notice-board-robots-disallowed",
+      "note": "The official Navarra local-entity directory was fetched directly (HTTP 200) and lists Biurrun-Olcoz, NIF P3105600E, with a blank website field. An indexed copy of the municipal electronic seat shows a notice-board section, but is not a live board review. The seat robots.txt was fetched directly (HTTP 200) and allows only /, /info and /info.0; the notice board is disallowed. The allowed pages redirect / -> /info -> /info.0, then /info.0 redirects to itself. No municipal selection call or official selection documents could be verified directly. Keep direct coverage pending; do not infer absence of vacancies."
     }
   },
   {

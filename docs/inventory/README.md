@@ -2955,3 +2955,22 @@ irekitzen. Ez da Beteluko egungo hautaketa-deialdirik, haren eperik edo
 agiririk egiaztatu. Zuzeneko estaldura `pending` mantendu da, scraper eta
 katalogoko fitxa berririk gabe; ez da bestelako lanpostu hutsik ez dagoela
 ondorioztatu.
+
+## Biurrun-Olcoz: udalaren iragarki-taula identifikatuta, sarbidea mugatuta
+
+2026-11-30ean [Nafarroako toki-erakundeen direktorio ofizialeko
+fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0560000)
+zuzenean eskuratu da (HTTP 200): Biurrun-Olcoz eta P3105600E IFKa adierazten
+ditu, baina «Página web» eremua hutsik dago. [Udalaren egoitza elektronikoaren
+indize-kopiak](https://biurrun-olcoz.sedelectronica.es/) iragarki-taula
+erakusten du; kopia hori ez da zuzeneko taularen edo artxibo osoaren egungo
+egoeraren froga.
+
+[Egoitzaren `robots.txt`](https://biurrun-olcoz.sedelectronica.es/robots.txt)
+zuzenean eskuratu da (HTTP 200): `/`, `/info` eta `/info.0` soilik baimentzen
+ditu, eta iragarki-taula baztertzen du. Baimendutako orriek ere ez dute eduki
+irakurgarririk eman kontsultan: `/` → `/info` → `/info.0` birbideratzen dute,
+eta `/info.0` bere burura birbideratzen da. Hortaz, ezin izan dira udalaren
+hautaketa-deialdiak edo haien dokumentu ofizialak zuzenean egiaztatu.
+Zuzeneko enplegu-estaldura `pending` mantendu da, scraper eta katalogoko fitxa
+berririk gabe; ez da lanpostu hutsik ez dagoela ondorioztatu.
