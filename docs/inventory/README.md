@@ -3056,3 +3056,24 @@ eskabide-epea edo gai-zerrenda argitaratzen. Kontsulta mugatu honetan ez da
 Cabredoko deialdirik bere agiri ofizialekin egiaztatu. Zuzeneko estaldura
 `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; ez da
 lanpostu hutsik ez dagoela ondorioztatu.
+
+## Cadreita: brigadako arduradunaren 2024ko deialdi historikoa
+
+2026-11-30ean [udal-iragarkia](https://cadreita.es/anuncio-convocatoria-seleccion-de-personal-encargado-de-brigada-municipal/),
+bertatik lotutako [oinarriak](https://cadreita.es/wp-content/uploads/Bases-de-la-convocatoria-Encargado-Brigada-Cadreita-1.pdf)
+eta [bandoa](https://cadreita.es/wp-content/uploads/Bando-lista-contratacion-temporal-encargado.pdf)
+scraper-aren `OfficialClient` bezeroarekin zuzenean eskuratu dira, TLS
+egiaztatuarekin. PDFen SHA-256 aztarnak, hurrenez hurren,
+`a11e0451594cb418fe66aa87726c299bc73dad983d9c70f90d3ad109f900efc1`
+eta `d288c59ebad4b5e2e3d23b6fd715be2fc841a2205297ceedb664dd7b53195593`
+dira. Oinarriek Cadreitako Udalaren brigadako arduradunaren aldi baterako
+plaza bat, oposizio-lehiaketa, Batxilergoa edo zehaztutako FPII tituluak,
+B1 gidabaimena eta II. eranskineko 14 gaiak egiaztatzen dituzte. Bandoak
+2024-11-12ko 14:00etako epea argitaratzen du; itxita dago.
+
+`cadreita` konektorearen zuzeneko bilketak fitxa historiko bat eman du,
+gorabeherarik gabe. [Asteko enplegu-eskaintzen orriak](https://cadreita.es/ofertas-de-empleo-cadreita/)
+eskualdeko beste enplegatzaile batzuen eskaintzak jasotzen ditu; ez dira
+udal-deialdi gisa inportatu. Udalaren beste deialdiak eta artxibo osoa
+konektorearen estalduratik kanpo daude. Tokiko katalogora inportatu dela
+ez da ondorioztatzen.
