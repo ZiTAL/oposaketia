@@ -3120,3 +3120,27 @@ kategoriak](https://www.carcar.es/category/ofertas-de-empleo/) beste enplegatzai
 batzuen iragarkiak ere baditu. Horregatik, ez da udal-konektorerik edo fitxa
 berririk gehitu. Zuzeneko estaldura `pending` dago eta ez da beste deialdirik
 ez dagoela ondorioztatzen.
+
+## Carcastillo: udalaren deialdi historikoa egiaztatuta, bilketa automatikoaren muga
+
+2026-11-30ean [udalaren enplegu-kategoria](https://www.carcastillo.es/category/oferta-de-empleo/)
+eta [2024-12-27ko administrari-ofizialaren deialdi-orria](https://www.carcastillo.es/convocatoria-oficial-administrativo-2-3/)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200). Orriak [udalaren oinarri
+sinatuen PDFa](https://st1.carcastillo.es/media/2024/12/Bases-oficial-administrativo-baja-maternal.pdf)
+lotzen du; zazpi orrialdeko agiria zuzenean eskuratu da (HTTP 200; SHA-256:
+`23885abdca27e6ca3eb8864e1858e8b7465b13d33bc45d2c09b3b8ffd06358f9`).
+Oinarriek Carcastilloko Udalaren administrari-ofizialaren amatasun-bajako
+aldi baterako ordezkapen bat, bigarren mailako Lanbide Heziketa edo baliokidea,
+I. eranskineko gai-zerrenda eta 2025-01-08ko 14:00etako eskabide-epea
+jasotzen dituzte. Epea itxita dago.
+
+Enplegu-kategoriako 2026ko langile-hautaketako iragarkiek, besteak beste,
+[gizarte-langilearen deialdiak](https://www.carcastillo.es/mssb-convocatoria-trabajador-social-2026/),
+Carcastilloko Eremuko Oinarrizko Gizarte Zerbitzuen Mankomunitatea izendatzen
+dute deitzaile; ez dira udalaren langile-deialdi gisa hartu. Dokumentuen
+ostalariaren [robots.txt](https://st1.carcastillo.es/robots.txt) eskaerak
+HTTP 400 itzuli du. Biltegiko `OfficialClient` bezeroak erantzun hori errore
+gisa tratatzen du, eta oinarri PDFaren bilketa automatikoa gelditzen da.
+Horregatik, ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko
+estaldura `pending` dago; hiru fitxako aurreko bat-etortze agregatuak ere ez
+du udal-deialdien estaldura osoa frogatzen.

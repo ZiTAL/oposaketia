@@ -3279,6 +3279,16 @@
       "checkedAt": "2026-11-18T08:38:42.164Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T14:15:00Z",
+      "url": "https://www.carcastillo.es/category/oferta-de-empleo/",
+      "outcome": "historical-municipal-call-verified-document-host-robots-unavailable",
+      "municipalCallUrl": "https://www.carcastillo.es/convocatoria-oficial-administrativo-2-3/",
+      "municipalBasesUrl": "https://st1.carcastillo.es/media/2024/12/Bases-oficial-administrativo-baja-maternal.pdf",
+      "municipalBasesSha256": "23885abdca27e6ca3eb8864e1858e8b7465b13d33bc45d2c09b3b8ffd06358f9",
+      "documentHostRobotsUrl": "https://st1.carcastillo.es/robots.txt",
+      "note": "The municipal call page and its linked, signed seven-page bases were fetched directly over verified HTTPS (HTTP 200). They establish one temporary administrative officer substitution for the Ayuntamiento de Carcastillo, second-degree vocational training or equivalent, an Annex I syllabus, and an application deadline of 2025-01-08 at 14:00; the period is closed. The municipal employment category also publishes 2026 calls and results explicitly attributed to the separate Mancomunidad de Servicios Sociales de Base del Area de Carcastillo; they are not municipal staff calls. The document host's robots.txt returned HTTP 400, which the repository OfficialClient treats as a collection error, so the official PDF cannot be collected by a scraper under the current client policy. No scraper or new catalogue call was added. Direct coverage stays pending; the category and existing aggregate matches do not prove full coverage or absence of other vacancies."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 3,
