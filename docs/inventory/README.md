@@ -3077,3 +3077,23 @@ eskualdeko beste enplegatzaile batzuen eskaintzak jasotzen ditu; ez dira
 udal-deialdi gisa inportatu. Udalaren beste deialdiak eta artxibo osoa
 konektorearen estalduratik kanpo daude. Tokiko katalogora inportatu dela
 ez da ondorioztatzen.
+
+## Caparroso: BONeko deialdia egiaztatuta, udalaren xehetasunak ezin arakatu
+
+2026-11-30ean [BONeko 2026/236/18 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/236/18)
+zuzenean eskuratu da TLS egiaztatuarekin (HTTP 200). 2026-11-26an
+argitaratutako oinarriek Caparrosoko Udalaren zerbitzu anitzetako plaza bat,
+oposizioa, eskola-ziurtagiria edo baliokidea, B gidabaimena eta II.
+eranskineko 11 gaiak jasotzen dituzte. Iragarki hori lehendik martxan dagoen
+`bon-local` iturriak tratatzen du; ez da deialdi berri gisa bikoiztu.
+
+[Udalaren egoitza elektronikoaren hasiera-orria](https://sedeelectronica.caparroso.es/default.aspx)
+ere zuzenean eskuratu da (HTTP 200): CAPARROSO identifikatzen du eta
+2026-11-26ko deialdiaren oinarriak iragarki-taulako aurrerapenean erakusten
+ditu. [Egoitzaren robots.txt fitxategiak](https://sedeelectronica.caparroso.es/robots.txt)
+`/tablondeanuncios` baztertzen du. Direktorioan argitaratutako
+`www.caparroso.es` webguneko HTTPS kontsultek konexio-berrezartzea eman dute;
+`caparroso.es` aldaera ere ezin izan da eskuratu. Hortaz, udalaren deialdi-
+fitxa eta ondorengo agiriak ez dira zuzenean berrikusi. Zuzeneko udal-
+estaldura `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe;
+BONeko fitxak estaldura partziala bakarrik frogatzen du.
