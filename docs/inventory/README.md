@@ -3318,3 +3318,22 @@ eta bertako agiriak ez dira arakatu. Ez da sarbide irekiko udal-deialdirik
 bere agiri ofizialekin egiaztatu. Ez da Cortesko scraper edo katalogoko fitxarik
 gehitu; zuzeneko estaldura `pending` dago, eta berrikuspenak ez du lanposturik
 eza edo deialdi guztien estaldura frogatzen.
+
+## Desojo: egoitza berria egiaztatuta, iragarki-taula ezin arakatu
+
+2026-11-30ean Nafarroako direktorioan agertzen den
+[`www.desojo.es`](https://www.desojo.es/) webgunearen HTTPS ziurtagiria ezin izan
+da baliozkotu (`curl` eta Pythonen TLS egiaztapenak huts egin dute); ez da
+ziurtagiriaren egiaztapena desgaitu. Aurreko
+[egoitza elektronikoaren `/info` orriak](https://desojo.sedelectronica.es/info)
+HTTP 200 erantzun du, baina «Sede Electrónica Inactiva» dio. Egungo
+[Sedipualba egoitzaren hasiera-orria](https://desojo.sedipualba.es/default.aspx)
+zuzenean eskuratu da (HTTP 200) eta «DESOJO - P3107800I» erakusten du;
+iragarki-taulara lotzen du. [Egoitzaren `robots.txt`](https://desojo.sedipualba.es/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du. Horregatik, ez dira taulako
+deialdiak edo haien agiriak arakatu.
+
+Ez da Desojoko Udalaren benetako langile-deialdirik hautaketa-agiri ofizial
+eskuragarriekin egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
+zuzeneko estaldura `pending` dago. BONeko azken iragarkien jarraipen agregatuak
+eta katalogoko zero bat-etortzek ez dute deialdirik ez dagoela frogatzen.
