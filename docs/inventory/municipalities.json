@@ -3881,6 +3881,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T16:43:11Z",
+      "url": "https://www.dicastillo.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/",
+      "outcome": "official-transparency-employment-panel-empty-notice-board-disallowed",
+      "note": "The directory-listed municipal website and its institutional-transparency page returned HTTP 200 over verified HTTPS. The page mentions public employment and has a 'Proceso extraordinario de estabilización y consolidación de empleo temporal' panel, but that panel contains no notice or document links (HTML SHA-256 b50e0e7b3c38e6b48d679fe9f4c5fa530dc28ea0a1d06917517064f0a665a7c2). The municipal site links to sedeelectronica.dicastillo.es, whose home page returned HTTP 200, identifies DICASTILLO and links to /tablondeanuncios/ (HTML SHA-256 4e4e4469eba4f8dde8a2e8f60dbe75c57ae10d34eb033cf30344d93a17b2f93e). Its robots.txt returned HTTP 200 and disallows /tablondeanuncios, so the board and its selection documents were not crawled. No municipal staff call with accessible official selection documents was verified for ingestion. No scraper or catalogue record was added. Direct coverage remains pending; zero matching catalogue calls and recent BON monitoring do not prove absence of vacancies."
     }
   },
   {

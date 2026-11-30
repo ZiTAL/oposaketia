@@ -3337,3 +3337,25 @@ Ez da Desojoko Udalaren benetako langile-deialdirik hautaketa-agiri ofizial
 eskuragarriekin egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
 zuzeneko estaldura `pending` dago. BONeko azken iragarkien jarraipen agregatuak
 eta katalogoko zero bat-etortzek ez dute deialdirik ez dagoela frogatzen.
+
+## Dicastillo: enplegu-panela hutsik, egoitzako iragarki-taula baztertuta
+
+2026-11-30ean Nafarroako direktorioan agertzen den [udal-webgunea](https://www.dicastillo.es/)
+eta [gardentasuneko erakunde-informazioaren orria](https://www.dicastillo.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200). Orrialde horrek enplegu
+publikoa aipatzen du, eta «Proceso extraordinario de estabilización y
+consolidación de empleo temporal» izeneko panela dauka; panela hutsik dago,
+deialdi edo agiri estekarik gabe. HTMLaren SHA-256:
+`b50e0e7b3c38e6b48d679fe9f4c5fa530dc28ea0a1d06917517064f0a665a7c2`.
+
+Udalaren webguneak [egoitza elektronikora](https://sedeelectronica.dicastillo.es/)
+lotzen du. Egoitzaren hasiera-orriak DICASTILLO identifikatzen du eta
+iragarki-taulara lotzen du (HTTP 200; HTMLaren SHA-256:
+`4e4e4469eba4f8dde8a2e8f60dbe75c57ae10d34eb033cf30344d93a17b2f93e`).
+Egoitzako [robots.txt](https://sedeelectronica.dicastillo.es/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du; ez dira taulako iragarkiak
+edo hautaketa-agiriak arakatu. Ez da udalaren langile-deialdirik agiri
+ofizial eskuragarriekin egiaztatu. Ez da scraper edo katalogoko fitxarik
+gehitu; zuzeneko estaldura `pending` dago. Aurreko auditorian bat-etortzerik
+ez egoteak eta BONeko azken iragarkien jarraipenak ez dute lanposturik eza
+frogatzen.
