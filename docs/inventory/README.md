@@ -3359,3 +3359,27 @@ ofizial eskuragarriekin egiaztatu. Ez da scraper edo katalogoko fitxarik
 gehitu; zuzeneko estaldura `pending` dago. Aurreko auditorian bat-etortzerik
 ez egoteak eta BONeko azken iragarkien jarraipenak ez dute lanposturik eza
 frogatzen.
+
+## Donamaria: egoitza egiaztatuta, iragarki-taula baztertuta
+
+2026-11-30ean Nafarroako direktorioko `www.donamaria.eus` helbiderako HTTPS
+konexioa sare-proxyak eten du; `donamaria.eus` helbidearen CONNECT eskaerak
+502 itzuli du. [Udal-egoitzaren hasiera-orria](https://sedeelectronica.donamaria.eus/)
+zuzenean eskuratu da (HTTP 200; HTMLaren SHA-256:
+`ccd5dca27b3e8584542f64e31f74cf7b8d52dc8571a06186ecad18449a26e40f`).
+«DONAMARIA» eta 31081 udal-kodea erakusten ditu, eta
+[iragarki-taulara](https://sedeelectronica.donamaria.eus/tablondeanuncios/)
+lotzen du. Hasierako orrian ikusgai dauden azken hamar iragarkien izenburuek
+ez dute langileen hautaketa-deialdirik identifikatzen; ez dira taula osoa.
+
+[Egoitzaren `robots.txt`](https://sedeelectronica.donamaria.eus/robots.txt)
+fitxategiak HTTP 200 itzuli du (SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+eta `/tablondeanuncios` nahiz haren azpibideak baztertzen ditu. Horregatik,
+ez dira taulako iragarkiak edo haien hautaketa-agiriak arakatu. Fitxategiko
+beste domeinu baten URL absolutua duen `Disallow` lerroa sustrai-bideko debeku
+gisa interpretatzen du egungo `OfficialClient` bezeroak; bezeroak hasiera-orria
+ere baztertu du. Ez da udalaren langile-deialdirik agiri ofizial eskuragarriekin
+egiaztatu, eta ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
+`pending` dago; aurreko auditorian bat-etortzerik ez egoteak eta BONeko azken
+iragarkien jarraipenak ez dute lanposturik eza frogatzen.
