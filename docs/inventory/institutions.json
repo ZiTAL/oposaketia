@@ -1168,6 +1168,13 @@
       "status": "orchestra-auditions-not-verified-employment",
       "checkedAt": "2026-11-27",
       "note": "The directory website redirects to the current official site. The 2026 auditions page contains musician membership rules, results and a past registration period; it does not establish a staff employment call. The official transparency page lists governance and accounts but no reviewed staff selection notice. No employment call with its official selection documents was verified; this does not prove vacancy absence or complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-11-30T15:31:16Z",
+      "status": "official-site-challenge-no-staff-call-verified",
+      "officialDirectoryUrl": "https://www.euskadi.eus/euskal-herriko-gazte-orkestra-ego/web01-a2kulsus/es/",
+      "officialSourceUrl": "https://www.egofundazioa.eus/es/audiciones",
+      "note": "Eusko Jaurlaritzaren erakunde-fitxa publikoak egofundazioa.eus webgunea EGOren atari gisa lotzen du. Atari horretako 2026ko entzunaldien orri ofizialaren bilatzaileko kopiak gazte-orkestrako kide izateko hautaketa eta instrumentisten poltsa deskribatzen ditu, ez fundazioko langileak kontratatzeko deialdi bat. Kontsulta zuzenek /es/audiciones eta /robots.txt bideetan HTTP 403 edo HTTP 200eko 'One moment, please' egiaztapen-orria itzuli dute; ez da erronka saihestu. Aurreko 2026-11-27ko orri-berrikuspena mantentzen da, baina gaur ezin izan da enplegu-edukia zuzenean berriro egiaztatu. Ez da langileentzako deialdi zehatzik eta haren hautaketa-agiri ofizialik batera egiaztatu; ez da scraper-rik edo fitxarik gehitu. Horrek ez du lanposturik eza edo deialdi guztien estaldura frogatzen."
     }
   },
   {
