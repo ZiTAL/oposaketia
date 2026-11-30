@@ -3512,3 +3512,29 @@ administratiboen elkartearen aipamenak ezin zaizkio zuzenean Elgorriagako
 Udalari esleitu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko
 estaldura `pending` dago. Aurreko auditorian zero bat-etortzeak eta BONeko
 azken iragarkien jarraipenak ez dute lanposturik eza frogatzen.
+
+## Enériz / Eneritz: egoitza ofizialaren birbideratze-begizta
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2003)
+Enériz / Eneritz udalerria eta haren
+[`eneriz.sedelectronica.es/info.0`](https://eneriz.sedelectronica.es/info.0)
+helbidea erakutsi ditu (HTTP 200; direktorioaren HTMLaren SHA-256:
+`e927c9f017bcc6f3d19eb819223500e79e1a6ed3e742b6cae817374008170b93`).
+[Egoitzaren robots.txt](https://eneriz.sedelectronica.es/robots.txt)
+eskuragarri dago (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`),
+baina hasiera, `/info` eta `/info.0` bideak soilik baimentzen ditu.
+`/info` bideak `/info.0` helbidera birbideratzen du, eta azken horrek
+bere burura; 50 birbideratze ondoren ez da orri-edukirik eskuratu.
+Ez da egoitzako iragarki-taula arakatu.
+
+[«Enériz Informa» kanaleko](https://www.bandomovil.com/eneriz) hasiera
+eskuratu da (HTTP 200; SHA-256:
+`e6b308f858c247f34fbaa765babd5415e6fcd5df14cd15b611e6b2a164cafba7`).
+Ikusgai dauden `Empleo` ataleko 2026ko azaroko iragarkiek Valdizarbeko
+eskualdeko lan-aukerak zabaltzen dituzte eta CVak kanpoko helbide batera
+bidaltzeko eskatzen dute; ez dute Enérizko Udalaren langile-deialdirik
+identifikatzen. Ez da udal-deialdirik haren hautaketa-agiri ofizialekin batera
+egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko estaldura
+`pending` mantendu da. Aurreko auditorian zero bat-etortzeak eta BONeko azken
+90 eguneko jarraipenak ez dute lanposturik eza frogatzen.
