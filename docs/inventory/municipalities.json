@@ -2818,6 +2818,12 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T07:18:42Z",
+      "url": "https://sedeelectronica.bunuel.es/default.aspx",
+      "outcome": "official-homepage-verified-board-robots-disallowed-no-municipal-call-documents-verified",
+      "note": "The official municipal website and electronic-office homepage were retrieved directly with verified TLS (HTTP 200); the municipal site links to the office. Both robots.txt files were retrieved (HTTP 200). The office identifies BUÑUEL and its public notice preview shows gerocultor merit-assessment acts dated 2026-11-18 and 2026-11-27. The municipal autonomous-bodies page identifies the San Gregorio elderly residence as an autonomous municipal body. A 2026-09-09 municipal news item attributes protected social employment to the regional social-services mancomunidad, not Buñuel municipal staff. Office robots.txt disallows /tablondeanuncios and subpaths, so notice details and official selection bases were not crawled. The preview does not establish the call issuer for municipal staff, application deadline, requirements or syllabus. No municipal staff selection call with its official documents was verified. Keep direct coverage pending; do not infer absence of other vacancies."
     }
   },
   {

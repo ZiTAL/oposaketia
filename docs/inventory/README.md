@@ -2986,3 +2986,26 @@ eta `/info.0` bere burura birbideratzen da. Hortaz, ezin izan dira udalaren
 hautaketa-deialdiak edo haien dokumentu ofizialak zuzenean egiaztatu.
 Zuzeneko enplegu-estaldura `pending` mantendu da, scraper eta katalogoko fitxa
 berririk gabe; ez da lanpostu hutsik ez dagoela ondorioztatu.
+
+## Buñuel: egoitzako hautaketa-aurrerapena, iragarki-taula robots bidez itxita
+
+2026-11-30ean [Buñuelgo Udalaren webgunea](https://www.bunuel.es/),
+[egoitza elektronikoaren hasiera-orria](https://sedeelectronica.bunuel.es/default.aspx)
+eta bi guneetako `robots.txt` fitxategiak zuzenean eskuratu dira TLS
+egiaztatuarekin (HTTP 200). Udalaren webguneak egoitzara lotzen du;
+egoitzak BUÑUEL identifikatzen du eta 2026-11-18ko zein 27ko gerokultorearen
+merezimenduen kalifikazio-aktak erakusten ditu iragarki-taularen aurrerapenean.
+[Udalaren erakunde autonomoen orriak](https://www.bunuel.es/ayuntamiento/organizacion-municipal/organismos-autonomos/)
+San Gregorio zaharren egoitza udal-erakunde autonomoa dela adierazten du.
+Udalaren [2026-09-09ko albisteak](https://www.bunuel.es/noticias/empleo-social-protegido-mancomunidad-servicios-sociales-de-base-de-zona/)
+gizarte-enplegu babestua eskualdeko mankomunitateari egozten dio; ez da
+Buñuelgo Udalaren langile-deialdi gisa hartu.
+
+[Egoitzako robots.txt fitxategiak](https://sedeelectronica.bunuel.es/robots.txt)
+`/tablondeanuncios` eta azpibideak baztertzen ditu. Horregatik ez dira
+gerokultorearen iragarkiaren xehetasunak edo hautaketa-oinarriak arakatu.
+Aurrerapenak ez ditu eskabide-epea, baldintzak edo gai-zerrenda egiaztatzen,
+eta erakunde autonomoaren prozesua ezin zaio udalaren plantilla propioari
+automatikoki egotzi. Zuzeneko estaldura `pending` mantendu da, scraper eta
+katalogoko fitxa berririk gabe; ez da bestelako lanpostu hutsik ez dagoela
+ondorioztatu.
