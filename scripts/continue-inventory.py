@@ -178,23 +178,23 @@ def deploy_containers():
 def continue_inventory():
     if run("git", "branch", "--show-current") != "main":
         print("Skipped: main checkout is not on main")
-        return
+        return False
     changed = run("git", "status", "--porcelain=v1").splitlines()
     if any(line != "?? codex.sh" for line in changed):
         print("Skipped: main checkout has other local changes")
-        return
+        return False
 
     run("git", "fetch", "origin", "main")
     start = run("git", "rev-parse", "HEAD")
     if start != run("git", "rev-parse", "origin/main"):
         print("Skipped: main and origin/main differ")
-        return
+        return False
     if PENDING_DEPLOY.exists():
         print(f"Retrying deployment of {PENDING_DEPLOY.read_text().strip()}",
               flush=True)
         deploy_containers()
         PENDING_DEPLOY.unlink()
-        return
+        return True
 
     worktree = Path(tempfile.mkdtemp(prefix="oposaketia-inventory-"))
     added = False
@@ -225,17 +225,17 @@ def continue_inventory():
                                    stdout=sys.stdout, stderr=sys.stderr)
         if completed.returncode != 0:
             print(f"Codex stopped with exit code {completed.returncode}; no push")
-            return
+            return False
         if run("git", "status", "--porcelain=v1", cwd=worktree):
             print("Worktree is not clean; no push")
-            return
+            return False
         if run("git", "rev-list", "--count", f"{start}..HEAD", cwd=worktree) != "1":
             print("Expected exactly one completed commit; no push")
-            return
+            return False
         author = run("git", "show", "-s", "--format=%an <%ae>", cwd=worktree)
         if author != "zital <2283548+ZiTAL@users.noreply.github.com>":
             print(f"Unexpected commit author: {author}; no push")
-            return
+            return False
 
         run("git", "push", "origin", "HEAD:refs/heads/main", cwd=worktree)
         PENDING_DEPLOY.write_text(run("git", "rev-parse", "HEAD", cwd=worktree) + "\n")
@@ -244,6 +244,7 @@ def continue_inventory():
         print(f"Pushed {run('git', 'rev-parse', '--short', 'HEAD')}")
         deploy_containers()
         PENDING_DEPLOY.unlink()
+        return True
     finally:
         if added:
             subprocess.run(["git", "worktree", "remove", "--force", str(worktree)],
@@ -258,6 +259,8 @@ def main():
                        help="Read Codex usage without changing the repository")
     modes.add_argument("--deploy-only", action="store_true",
                        help="Deploy the current checkout without starting Codex")
+    modes.add_argument("--loop", action="store_true",
+                       help="Keep processing increments while Codex has capacity")
     args = parser.parse_args()
     network_config = Path.home() / ".config" / "oposaketia" / "inventory-env.json"
     if network_config.exists():
@@ -276,10 +279,15 @@ def main():
             deploy_containers()
             PENDING_DEPLOY.unlink(missing_ok=True)
             return
-        available = codex_available()
-        print("Codex can work" if available else "Skipped: Codex has no confirmed capacity")
-        if available and not args.check_only:
-            continue_inventory()
+        while True:
+            available = codex_available()
+            print("Codex can work" if available else "Skipped: Codex has no confirmed capacity",
+                  flush=True)
+            if not available or args.check_only:
+                return
+            completed = continue_inventory()
+            if not args.loop or not completed:
+                return
 
 
 if __name__ == "__main__":

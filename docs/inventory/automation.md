@@ -6,6 +6,12 @@ lana. Erantzuna ezezaguna bada, saioa amaitzen da eta ez da Git eragiketarik
 egiten. Kontsulta horrek une horretako baimena adierazten du; ez du saio osoa
 amaitzeko adina token egongo direla bermatzen.
 
+`--loop` aukerak iturri bat amaitu ondoren erabilera-baimena berriro galdetzen
+du eta hurrengo iturriarekin jarraitzen du. Erabilera agortzen bada, saioa
+gelditzen da; orduko cron-ak berriro saiatzen da. Blokeo bakar batek saio osoa
+babesten du, orduko exekuzioek elkar ez zapaltzeko. Akats batek edo osatu ezin
+den gehikuntza batek begizta eteten du hurrengo orduko saiakerara arte.
+
 Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
 Codexek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
 osoa eta commit bakarra badaude, scriptak `main` adarrera bidaltzen du eta
@@ -26,10 +32,10 @@ markatzen da. Hurrengo exekuzioan hedapena berriro saiatzen da beste iturri bat
 landu aurretik. Codexen erabilera-baimenik ez badago, exekuzio horrek ere ez du
 ezer egiten.
 
-Makina honetako erabiltzailearen cron-ak orduro, `:17` minutuan, exekutatzen du:
+Makina honetako erabiltzailearen cron-ak orduro, `:00` minutuan, exekutatzen du:
 
 ```cron
-17 * * * * PATH=/opt/node/bin:/usr/local/bin:/usr/bin:/bin /usr/bin/python3 /home/projects/oposaketia/scripts/continue-inventory.py >> /home/iban/.local/state/oposaketia/inventory.log 2>&1
+0 * * * * PATH=/opt/node/bin:/usr/local/bin:/usr/bin:/bin /usr/bin/python3 /home/projects/oposaketia/scripts/continue-inventory.py --loop >> /home/iban/.local/state/oposaketia/inventory.log 2>&1
 ```
 
 Egoera eskuz egiaztatzeko, ezer aldatu gabe:
