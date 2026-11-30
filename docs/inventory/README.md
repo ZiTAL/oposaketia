@@ -4032,3 +4032,30 @@ dituenez, ez da HTTP hutseko udal-iturrirako scraperra gehitu. Elkartea da
 deitzailea, eta haren deialdia ez da Garralda udalerriari bakarrik esleitu.
 Udalaren gainerako deialdien zuzeneko estaldura `pending` da; katalogoko
 zero bat-etortzeak eta BONeko 90 eguneko jarraipenak ez dute haien eza frogatzen.
+
+## Genevilla: enplegu-orria hutsik eta egoitzako iragarki-taula mugatuta
+
+2026-12-01ean Nafarroako [udal-direktorio ofizialak](https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra)
+Genevilla `31116` udalerrirako `www.Genevilla.es` webgunea adierazten du.
+[Udalaren HTTP hasiera-orriak](http://www.genevilla.es/) eta
+[`robots.txt`](http://www.genevilla.es/robots.txt) fitxategiak HTTP 200 itzuli
+dute; azkenak ez du biderik baztertzen. [Argitalpenen sitemapak](http://www.genevilla.es/post-sitemap.xml)
+lau sarrera ditu, enplegu-deialdirik gabe. [Enplegua egonkortzeko
+orriak](http://www.genevilla.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+HTTP 200 itzuli du (SHA-256:
+`2a3bc1998ea5007b7820c159f1542a3269804752878b9d8b7ed5ee60b89e2da0`),
+baina izenburua bakarrik dauka: ez du deialdirik, oinarririk edo eskabide-agiririk.
+Udal-host beraren HTTPS kontsultak konexioa eten du; host soilaren HTTPS
+aldaerak proxy-errorea eman du.
+
+[Genevillako egoitza elektronikoaren hasierak](https://genevilla.sedelectronica.es/)
+Genevilla identifikatzen du (HTTP 200; SHA-256:
+`91048282f4d931941583ff0de2ae99906491036b542c33292ecd97d53cca9dcb`).
+Bere [`robots.txt`](https://genevilla.sedelectronica.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasierako eta informazio-orriak baino ez ditu baimentzen; `/board` iragarki-taula
+ez da arakatu. Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik
+egiaztatu, eta ez da scraper berririk gehitu. Zuzeneko estaldura `pending`
+mantendu da; katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez
+dute egungo lanposturik eza frogatzen.

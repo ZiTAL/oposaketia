@@ -5597,7 +5597,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren HTTP webguneko enplegua egonkortzeko orria hutsik dago; HTTPS ez da eskuratu eta egoitza elektronikoaren iragarki-taula robots.txt arauek baztertzen dute. Deialdi eta agiri ofizialik ez da egiaztatu; zuzeneko estaldura pending da.",
     "aliases": [
       "Genevilla"
     ],
@@ -5616,6 +5616,13 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T23:48:05Z",
+      "url": "http://www.genevilla.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "employment-page-empty-and-board-disallowed",
+      "note": "The Navarra official directory lists www.Genevilla.es for municipality 31116. Its HTTP homepage and robots.txt returned 200; robots.txt has no disallow rule. The municipal HTTP post sitemap lists four posts, none an employment call. The site's extraordinary employment stabilization page returned HTTP 200 but has only a heading, with no call, bases or application documents (page SHA-256: 2a3bc1998ea5007b7820c159f1542a3269804752878b9d8b7ed5ee60b89e2da0). Direct HTTPS requests to the directory-listed municipal host reset the connection, and the bare HTTPS host returned a proxy error. The linked Genevilla electronic-office homepage returned HTTP 200 and identifies Genevilla (SHA-256: 91048282f4d931941583ff0de2ae99906491036b542c33292ecd97d53cca9dcb), but its robots.txt (HTTP 200; SHA-256: d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only home and info pages and disallows its /board path. No municipal call and official selection documents were verified. No scraper was added; direct coverage remains pending. Zero catalogue matches and limited BON monitoring do not establish absence of vacancies.",
+      "error": "The municipal employment page has no call documents; the electronic-office notice board is disallowed by robots.txt, and the municipal HTTPS host is inaccessible."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
