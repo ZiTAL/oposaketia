@@ -112,6 +112,7 @@ import {scrapeEtxauri2026} from './scrapers/etxauri-2026';
 import {scrapeErro2026} from './scrapers/erro-2026';
 import {scrapeEzprogui2022} from './scrapers/ezprogui-2022';
 import {scrapeFalcesPorters} from './scrapers/falces-porters-2026';
+import {scrapeFiteroServices} from './scrapers/fitero-services-2026';
 import {scrapeEzcabarte2025} from './scrapers/ezcabarte-2025';
 import {scrapeIturmendi2025} from './scrapers/iturmendi-2025';
 import {scrapeIsaba} from './scrapers/isaba';
@@ -207,6 +208,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'erro-2026':()=>scrapeErro2026(client,now),
           'ezprogui-2022':()=>scrapeEzprogui2022(client,now),
           'falces-porters-2026':()=>scrapeFalcesPorters(client,now),
+          'fitero-services-2026':()=>scrapeFiteroServices(client,now),
           'ezcabarte-2025':()=>scrapeEzcabarte2025(client,now),
           'iturmendi-2025':()=>scrapeIturmendi2025(client,now),
           isaba:()=>scrapeIsaba(client,now),

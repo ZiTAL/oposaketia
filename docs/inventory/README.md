@@ -3750,3 +3750,29 @@ ditu, deialdi historiko bakarra jasoz. Udaleko gainerako albisteak eta
 egoitza elektronikoko iragarki-taula kanpoan daude. Zuzeneko estaldura
 `connected-partial` da; aurreko zero bat-etortze agregatuek ez dute
 egungo lanposturik eza frogatzen.
+
+## Fitero: 2026ko zerbitzu anitzeko plaza eta BONeko 12 gaiak
+
+2026-11-30ean [udalaren ayuntamiento orriak](https://fitero.es/ayuntamiento/)
+(HTTP 200; HTMLaren SHA-256:
+`b067fbf18837a2a786ae4f9e3a7abe37e457c4005392dcff1234a9237930456a`)
+[BON 8/2026ko oinarrietara](https://bon.navarra.es/es/anuncio/-/texto/2026/8/18)
+lotzen du (HTTP 200; HTMLaren SHA-256:
+`f794ed86a552b3390b18ed2f860e5710b6178e3a2ceeb2a60bb0f28efdb34943`).
+Udal-webguneko [`robots.txt`](https://fitero.es/robots.txt) fitxategiak (HTTP
+200; SHA-256: `0e7e129d544ccccdee5bea7b3cda52598aace7fc2c2095dcc729078518d7c57c`)
+orri hori baimentzen du. Direktorio ofizialeko `www.fitero.es` hasierak
+`fitero.es` helbidera birbideratzen du HTTPS bidez.
+
+BONek Fiteroko Udalaren lanaldi osoko zerbitzu anitzeko plaza laboral
+bakarra deitzen du, oposizio bidez. DBH, Eskola Graduatua, erdi-mailako LH
+edo baliokidea eta B gidabaimena eskatzen ditu. II. eranskinean 12 gai daude.
+Eskabide-epea 2026-01-13ko argitalpenaren biharamunetik 15 egun naturalekoa
+zen; ez da azken egun absoluturik kalkulatzen eta epea itxita dago.
+
+`fitero-services-2026` konektoreak udalaren esteka eta BONeko deialdia,
+baldintzak eta gaiak egiaztatzen ditu. Udal-orrian beste prozesu batzuk ere
+badaude, besteak beste zuzendari-orientatzailearena eta administrari
+laguntzailearena; konektore honek ez ditu horiek edo egoitza elektronikoa
+estaltzen. Zuzeneko estaldura `connected-partial` da. Aurreko auditorian
+izenez bat zetozen bi fitxek ez dute estaldura osoa frogatzen.
