@@ -3718,3 +3718,35 @@ egiaztatzen ditu eta plaza historiko itxi hori bakarrik jasotzen du. Udalaren
 egoitza elektronikoa eta beste deialdiak berrikusteko daude; zuzeneko
 estaldura `connected-partial` da. Aurreko auditorian zero bat-etortzeak ez du
 egungo lanposturik eza frogatzen.
+
+## Falces: 2026ko igerilekuetako hiru aldi baterako atezain
+
+2026-11-30ean direktorioak `www.falces.org` udal-webgunea ematen zuen.
+[Udalaren deialdi-orriak](https://www.falces.org/plazas-eventuales-de-portero-a-para-las-piscinas-municipales-de-falces/)
+(HTTP 200; HTMLaren SHA-256:
+`203cf80410d002a669dd4002b66cb32c454df0a8d17aa370853ddbf44f6b66c4`)
+[2026-05-12an sinatutako udal-kartela](https://www.falces.org/2020/wp-content/uploads/2026/05/Comunicacion_cartel-oferta-empleo-porteros.pdf)
+lotzen du (HTTP 200; PDFaren SHA-256:
+`285f7d7a14b9c57d55cbd8c7b983abefb0858723670f2b8811f5cad59d1ff940`).
+Webguneko [`robots.txt`](https://www.falces.org/robots.txt) fitxategiak
+(HTTP 200; SHA-256:
+`16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95`)
+orri eta PDF horiek baimentzen ditu.
+
+Kartelak Falcesko udal-igerilekuetarako hiru atezain-plaza eventual deitzen
+ditu, 2026-06-08tik 2026-09-13ra aurreikusitako kontratazioarekin. Eskola
+Graduatua, Falcesko bizilekua, langabezia eta SNEko izen-ematea, aurreko
+antzeko udal-kontratazioari buruzko muga eta administrazio publikoan jarduteko
+gaitasuna aipatzen ditu. Azterketa teoriko-praktikorako matematika,
+ortografia eta informatika arlo orokorrak baino ez ditu zehazten; ez da
+oinarri osoen agiria edo gai-zerrenda zehatza. Udal-orriak
+maiatzaren 18a baino lehen izena ematea dio eta PDFak 2026-05-18a barne
+aipatzen du; epea itxita dago. Kartelak SNEko **peoi** okupazioa aipatzen du
+baldintzen atalean eta **atezain/txarteldegi** okupazioa posta elektronikozko
+izen-ematearen atalean; alde hori ez da zuzendu edo bateratu.
+
+`falces-porters-2026` konektoreak udal-orri hori eta lotutako PDFa egiaztatzen
+ditu, deialdi historiko bakarra jasoz. Udaleko gainerako albisteak eta
+egoitza elektronikoko iragarki-taula kanpoan daude. Zuzeneko estaldura
+`connected-partial` da; aurreko zero bat-etortze agregatuek ez dute
+egungo lanposturik eza frogatzen.

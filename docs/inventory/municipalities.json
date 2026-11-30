@@ -4996,16 +4996,17 @@
     "name": "FALCES",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31104",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "falces-porters-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko igerilekuetako hiru atezainen udal-deialdi historikoa eta haren PDF ofiziala egiaztatuta. Gainerako udal-deialdien eta egoitza elektronikoaren estaldura falta da.",
     "aliases": [
       "Falces"
     ],
@@ -5029,6 +5030,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T21:03:28Z",
+      "url": "https://www.falces.org/plazas-eventuales-de-portero-a-para-las-piscinas-municipales-de-falces/",
+      "outcome": "one-historical-municipal-call-with-official-pdf",
+      "note": "The official municipal page (HTTP 200; SHA-256 203cf80410d002a669dd4002b66cb32c454df0a8d17aa370853ddbf44f6b66c4) links its 2026 porter notice PDF (HTTP 200; SHA-256 285f7d7a14b9c57d55cbd8c7b983abefb0858723670f2b8811f5cad59d1ff940). The signed notice calls for three temporary municipal pool porter jobs, requires Graduado Escolar, unemployment/SNE registration in the occupation of peón at hiring, Falces residence, and other listed restrictions. The PDF gives an inclusive 18 May 2026 deadline for email registration where the applicant is not listed as porter/ticket clerk; the municipal page also says to register before 18 May. The notice lists mathematics, spelling and computing as general exam subjects. This historical call is closed. The website search and electronic office are not covered by this connector, so direct coverage remains partial. Prior zero aggregate matches do not establish vacancy absence."
     }
   },
   {
