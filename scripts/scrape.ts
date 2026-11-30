@@ -116,6 +116,7 @@ import {scrapeFiteroServices} from './scrapers/fitero-services-2026';
 import {scrapeFontellasServices} from './scrapers/fontellas-services-2026';
 import {scrapeFunesServices} from './scrapers/funes-services-2026';
 import {scrapeFustinana2026} from './scrapers/fustinana-2026';
+import {scrapeGalarElectricity2025} from './scrapers/galar-electricity-2025';
 import {scrapeEzcabarte2025} from './scrapers/ezcabarte-2025';
 import {scrapeIturmendi2025} from './scrapers/iturmendi-2025';
 import {scrapeIsaba} from './scrapers/isaba';
@@ -215,6 +216,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'fontellas-services-2026':()=>scrapeFontellasServices(client,now),
           'funes-services-2026':()=>scrapeFunesServices(client,now),
           'fustinana-2026':()=>scrapeFustinana2026(client,now),
+          'galar-electricity-2025':()=>scrapeGalarElectricity2025(client,now),
           'ezcabarte-2025':()=>scrapeEzcabarte2025(client,now),
           'iturmendi-2025':()=>scrapeIturmendi2025(client,now),
           isaba:()=>scrapeIsaba(client,now),

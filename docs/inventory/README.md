@@ -3861,3 +3861,28 @@ hasiera](https://fustinana.sedipualba.es/) eskuratu da (HTTP 200), baina
 bertako [`robots.txt`](https://fustinana.sedipualba.es/robots.txt) fitxategiak
 `/tablondeanuncios` baztertzen du. Taula eta beste udal-deialdiak ez dira
 arakatu. Zuzeneko estaldura `connected-partial` da.
+
+## Galar: 2025eko elektrizitateko zerbitzu anitzeko plaza
+
+2026-11-30ean [udalaren 2025-12-09ko iragarkia](https://www.cendeadegalar.es/noticias/convocatoria-empleado-servicios-multiples-especialidad-electricidad/)
+(HTTP 200; HTMLaren SHA-256:
+`82f70fc3158980ca7d23ab2ca96279cd3542449d141d57883a517eb22efb3868`)
+eta [BON 251/2025eko deialdi eta oinarri osoak](https://bon.navarra.es/es/anuncio/-/texto/2025/251/30)
+(HTTP 200) egiaztatu dira. Udal-webguneko
+[`robots.txt`](https://www.cendeadegalar.es/robots.txt) fitxategiak (HTTP 200;
+SHA-256: `f5b9f72b906631a24fe7c2f65594b069780fb9694c099214b30f24ebd2991d0a`)
+orria baimentzen du. BONeko 73/2025 ebazpenak Galarreko Udalaren elektrizitate
+espezialitateko zerbitzu anitzeko plaza laboral finko bakarra deitzen du,
+errelebo-kontratu eta lehiaketa-oposizio bidez, D mailan. DBHko graduatua,
+Eskola Graduatua, erdi-mailako LH edo baliokidea eta B gidabaimena eskatzen
+ditu. II. eranskinean 15 gai daude. Eskabideetarako epea BONeko 2025-12-18ko
+argitalpenaren biharamunetik 20 egun naturalekoa zen; itxita dago, eta ez da
+azken egun absolutua kalkulatu.
+
+`galar-electricity-2025` konektoreak udal-iragarkiaren nortasuna eta BONeko
+oinarri osoak egiaztatzen ditu. Benetako bilketak fitxa bat eta zero gorabehera
+eman ditu. [Egoitza zaharreko enplegu-artxiboa](https://galar.animsa.es/anuncios-type/empleo-publico/)
+eskuragarri dago (HTTP 200), baina beste prozesu historiko batzuk ere baditu;
+horiek eta [egungo iragarki-taula](https://sedeelectronica.cendeadegalar.es/)
+kanpoan daude. Zuzeneko estaldura `connected-partial` da. Aurreko auditorian
+izenez bat zetorren fitxa bakarrak ez zuen estaldura osoa frogatzen.

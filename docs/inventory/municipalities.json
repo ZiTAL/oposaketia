@@ -5247,16 +5247,17 @@
     "name": "GALAR",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31109",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "galar-electricity-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2025eko Galarreko elektrizitateko zerbitzu anitzeko plaza BON 251/2025eko oinarri osoekin egiaztatuta eta konektatuta; bestelako udal-deialdiak eta egoitzako taula ez daude osorik estalita.",
     "aliases": [
       "Galar"
     ],
@@ -5282,10 +5283,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:32.571Z",
-      "url": "https://galar.animsa.es/anuncios-type/empleo-publico/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-11-30T22:12:34Z",
+      "url": "https://www.cendeadegalar.es/noticias/convocatoria-empleado-servicios-multiples-especialidad-electricidad/",
+      "outcome": "connected-partial",
+      "note": "Official municipal announcement (HTTP 200) and BON 251/2025/30 (HTTP 200) agree on the Galar employer and one electricity-speciality services post. The BON publishes full bases and 15 syllabus topics. The old galar.animsa.es employment archive is accessible (HTTP 200) but contains other historical notices; the current electronic notice board and all other municipal calls are outside this connector. The 2025 application window is closed; its absolute deadline is not inferred."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
