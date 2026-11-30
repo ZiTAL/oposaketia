@@ -3033,3 +3033,26 @@ Cabanillasekin bat datozen fitxak zeuden aurreko auditorian; hori estaldura
 partziala da. Zuzeneko estaldura `pending` mantendu da, scraper edo fitxa
 berririk gabe. Deialdi historiko horiek ez dute gaurko eskabide-epe irekirik
 edo udalaren deialdi guztien estaldurarik frogatzen.
+
+## Cabredo: udal-webgunea ezin eskuratu, egoitzako iragarki-taula itxita
+
+2026-11-30ean [Nafarroako toki-erakundeen direktorio ofizialeko
+fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0630000)
+zuzenean eskuratu da (HTTP 200): Cabredo udalerri gisa identifikatzen du eta
+`www.cabredo.es` argitaratzen du udal-webgune gisa. Webgune horretako HTTPS
+eskaerek konexio-berrezartzea itzuli dute; `cabredo.es` aldaerak proxyaren
+HTTP 502 erantzuna eman du. Ez da webguneko enplegu-atala ikusi.
+
+[Egoitza elektronikoaren robots.txt](https://cabredo.sedelectronica.es/robots.txt)
+zuzenean eskuratu da (HTTP 200): `/`, `/info` eta `/info.0` soilik baimentzen
+ditu, eta iragarki-taula baztertzen du. Baimendutako orriak ere ez dira
+irakurgarriak izan: `/` → `/info` → `/info.0` birbideratzen dute, eta
+`/info.0` bere burura birbideratzen da.
+
+[BONeko 2024-06-17ko iragarki ofiziala](https://bon.navarra.es/es/anuncio/-/texto/2024/124/14)
+zuzenean eskuratu da (HTTP 200); udalaren 2024ko plantilla organikoaren
+hasierako onespena da, ez hautaketa-deialdia. Ez ditu hautaketa-oinarriak,
+eskabide-epea edo gai-zerrenda argitaratzen. Kontsulta mugatu honetan ez da
+Cabredoko deialdirik bere agiri ofizialekin egiaztatu. Zuzeneko estaldura
+`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; ez da
+lanpostu hutsik ez dagoela ondorioztatu.

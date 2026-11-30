@@ -3079,6 +3079,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T12:02:03Z",
+      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0630000",
+      "outcome": "official-site-inaccessible-electronic-notice-board-robots-disallowed",
+      "municipalUrl": "https://www.cabredo.es/",
+      "electronicOfficeRobotsUrl": "https://cabredo.sedelectronica.es/robots.txt",
+      "bulletinNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/124/14",
+      "note": "The official Navarra local-entities directory was retrieved directly (HTTP 200), identifies Cabredo as a municipality, and publishes www.cabredo.es. HTTPS requests to that municipal host and its robots.txt were reset; cabredo.es returned a proxy HTTP 502. The electronic-office robots.txt was retrieved directly (HTTP 200) and permits only /, /info and /info.0, excluding the notice board. Allowed pages redirect / to /info to /info.0, then /info.0 to itself, preventing direct notice-board verification. The official BON 124/2024 notice was retrieved directly (HTTP 200) and approves the 2024 staffing plan initially; it is not a selection call and supplies no selection bases, application deadline or syllabus. No municipal call with official selection documents was verified in this bounded review. Keep direct coverage pending, add no scraper or call, and infer no absence of vacancies."
     }
   },
   {
