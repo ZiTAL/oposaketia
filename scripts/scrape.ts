@@ -101,6 +101,7 @@ import {scrapeAblitas} from './scrapers/ablitas';
 import {scrapeAgoitz} from './scrapers/agoitz';
 import {scrapeArtajonaFamiliar} from './scrapers/artajona-familiar';
 import {scrapeCaseda} from './scrapers/caseda';
+import {scrapeCastejonArchitect2026} from './scrapers/castejon-architect-2026';
 import {scrapeCadreita} from './scrapers/cadreita';
 import {scrapeAyegui} from './scrapers/ayegui';
 import {scrapeAzagraAdmin2026} from './scrapers/azagra-admin-2026';
@@ -190,6 +191,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           agoitz:()=>scrapeAgoitz(client,now),
           'artajona-familiar':()=>scrapeArtajonaFamiliar(client,now),
           caseda:()=>scrapeCaseda(client,now),
+          'castejon-architect-2026':()=>scrapeCastejonArchitect2026(client,now),
           cadreita:()=>scrapeCadreita(client,now),
           ayegui:()=>scrapeAyegui(client,now),
           'azagra-admin-2026':()=>scrapeAzagraAdmin2026(client,now),

@@ -3171,3 +3171,27 @@ egiaztatu. BONeko 2.1 atalaren `bon-local` iturriak dagoeneko azken iragarkiak
 monitorizatzen ditu. Ez da udal-scraperrik edo katalogoko fitxa bikoizturik
 gehitu; zuzeneko estaldura `pending` mantendu da. Bi deialdi historikoek ez
 dute gaurko eskabide-epe irekirik edo beste deialdirik ez dagoela frogatzen.
+
+## Castejón: arkitekto teknikoaren 2026ko deialdi historikoa
+
+2026-11-30ean [udal-iragarkia](https://www.castejon.com/noticias/convocada-plaza-de-arquitecto-a-tecnico-a-media-jornada-en-regimen-laboral-fijo/)
+eta bertatik lotutako [BON 2026/52/21eko oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/52/21)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200). Udalaren
+[enplegu-artxiboak](https://www.castejon.com/categoria-noticias/empleo-publico/)
+beste prozesu batzuk ere baditu, baina 2026ko martxoko arkitekto teknikoaren
+iragarkia «Anuncios Municipales» kategorian dago. BONeko oinarriek lanaldi
+erdiko plaza laboral finko bat (997. plaza), B maila, lanbide arautua
+egiteko arkitekto teknikoaren titulua eta argitalpenaren biharamunetik
+20 egun naturaleko eskabide-epea ezartzen dituzte. II. eranskinean 35 gai
+normatibo eta 16 tekniko argitaratzen dituzte. BONeko HTMLaren SHA-256:
+`ca2bbae30fd1a4234b002ee02c8bb6e29a8059a5f70fe3c9bed1f81112fee53e`.
+
+`castejon-architect-2026` konektoreak udal-orritik BONerako esteka,
+deialdiaren nortasuna eta 51 gaiak egiaztatzen ditu. Zuzeneko bilketak fitxa
+historiko bat eman du, gorabeherarik gabe. Epearen amaiera-data absolutua ez
+da kalkulatu; izen-ematea itxita dago. [Egoitza elektronikoaren robots.txt](https://sedeelectronica.castejon.com/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du; hango ondorengo agiriak ez
+dira arakatu. Konektoreak ez ditu udalaren gainerako deialdiak estaltzen.
+Fitxa bakarreko katalogoarekin egindako inbentario-auditoriak Castejón
+`records-observed` gisa identifikatu du; auditoretza hori ez da katalogo
+osoaren estaldura-neurketa.
