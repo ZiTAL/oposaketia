@@ -3216,3 +3216,28 @@ benetako udal-lanpostu deialdirik egiaztatu, eta ez da scraper edo katalogoko
 fitxarik gehitu. `bon-local` iturriak BONeko 2.1 ataleko azken iragarkiak
 monitorizatzen ditu, baina zuzeneko udal-estaldura `pending` dago. Katalogoko
 zero bat-etortzek ez dute lanposturik ez dagoela frogatzen.
+
+## Cintruénigo: udaleko enplegu-kategoria eta 2025eko oinarriak egiaztatuta
+
+2026-11-30ean [udalaren enplegu-kategoria](https://www.cintruenigo.com/category/empleo/)
+eta bertatik lotutako [2025eko Bibliopiscinako deialdiaren PDFa](https://www.cintruenigo.com/wp-content/uploads/2025/05/CONVOCATORIA-BIBLIOPISCINA-2025.pdf)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200; PDFaren SHA-256:
+`39e923becd79b8486a0d775a8e7716c1fa1d0d7529db01704188502423d884a2`).
+Bi orrialdeko agiriak 2025eko uztailaren 14tik abuztuaren 14ra bitarteko
+aldi baterako kontratazioa eta 2025eko uztailaren 3ra arteko eskabide-epea
+adierazten ditu. Gutxieneko titulazio gisa Batxilergoa edo erdi-mailako
+Lanbide Heziketa aipatzen du; ikasketen balorazioa merezimendua da. Ez du
+gai-zerrendarik argitaratzen. Epea historikoa eta itxia da.
+
+Kategoriak [peoi espezialista (atezain) baten lekualdatze-lehiaketa](https://cintruenigo.sedelectronica.es/transparency/ec5038d1-e39f-403d-bfc0-0d79948f48b3/)
+egoitzara bidaltzen du, baina [egoitzaren robots.txt fitxategiak](https://cintruenigo.sedelectronica.es/robots.txt)
+`/info`, `/info.0` eta hasiera-orria soilik baimentzen ditu; gardentasuneko
+agiriak eta [iragarki-taula](https://cintruenigo.sedelectronica.es/board)
+ez dira arakatu. Kategoriako beste ebazpen bat Cintruénigo eta Fiteroko
+Gizarte Zerbitzuen Mankomunitatearena da, eta ez da udalaren deialdi gisa
+esleitu. [Udalaren «Bolsa de empleo» ataria](https://empleo.cintruenigo.com/)
+lan-eskaintzen eta ikastaroen atari orokorra da; ez da udaleko langile-
+hautaketaren iturri oso gisa egiaztatu. Horregatik, zuzeneko udal-estaldura
+`pending` mantendu da, scraper edo katalogoko fitxa berririk gabe.
+Lehendik dauden iturri agregatuetako bat-etortzeek ez dute udalaren deialdi
+guztien estaldura frogatzen.

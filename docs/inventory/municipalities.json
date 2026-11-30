@@ -3529,6 +3529,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T15:17:13Z",
+      "url": "https://www.cintruenigo.com/category/empleo/",
+      "outcome": "historical-municipal-call-verified-notice-board-robots-disallowed",
+      "note": "The official municipal employment category and its 2025 Bibliopiscina temporary hiring notice/bases PDF were retrieved directly over HTTPS (HTTP 200; PDF SHA-256 39e923becd79b8486a0d775a8e7716c1fa1d0d7529db01704188502423d884a2). The two-page PDF states service from 14 July to 14 August 2025, an application cutoff of 3 July 2025, and a minimum Bachillerato or intermediate vocational qualification; it publishes no syllabus. The category also links a municipal transfer competition to the electronic transparency portal, whose robots.txt disallows that path and the notice board; those documents were not crawled. Another category item belongs to the separate Cintruenigo/Fitero social-services association. The municipal Bolsa de empleo site advertises general jobs and courses, and was not verified as a complete municipal selection feed. Keep direct municipal coverage pending; no scraper or duplicate catalog record was added, and aggregated matches do not establish full coverage."
     }
   },
   {
