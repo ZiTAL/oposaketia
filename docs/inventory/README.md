@@ -3832,3 +3832,32 @@ berez izen-emateko deialdia. Beste udal-prozesuak, atezainaren aldi baterako
 zerrenda eta egoitza elektronikoa kanpoan daude. Zuzeneko estaldura
 `connected-partial` da; aurreko auditorian izenarekin bat datozen bi fitxek
 ez dute estaldura osoa frogatzen.
+
+## Fustiñana: 2026ko bi udal-deialdi, oinarri eta gai-zerrenda osoekin
+
+2026-11-30ean [udalaren 2026-11-20ko iragarkiak](https://fustinana.com/2026/11/20/fustinana-convoca-una-plaza-de-oficial-administrativo-a-y-otra-de-jefe-de-brigada/)
+(HTTP 200; HTMLaren SHA-256:
+`1d50e2786d74fae7812fc8faa804ac8c30a671844a7c0b0e0c8f522319f5b7ed`)
+bi deialdiak eta 2026-12-09ko izen-emate azken eguna argitaratu ditu.
+[BON 231/2026ko ofizial administrariaren oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2026/231/18)
+(HTTP 200; SHA-256: `05961647b7d2d1aa0d4bd92d6dd6523f53a36df3841ee3e21071443450913154`)
+plaza funtzionario bakarra, C maila, lanaldi osoa eta I. eranskineko 16 gaiak
+zehazten dituzte. [Brigadaburuaren oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2026/231/19)
+(HTTP 200; SHA-256: `19c77ba014a59018eb3248f53f86c6859f95f3032df9f8ece30d937ebf77cf79`)
+C mailako plaza funtzionario bakarra eta II. eranskineko 17 gaiak dituzte.
+Biak lehiaketa-oposizio bidezkoak dira. Biek Batxilergoa, bigarren mailako LH
+edo baliokidea eskatzen dute. Brigadaburuaren oinarriek B1 gidabaimena
+adierazten dute sarbide-baldintzan, baina B gidabaimena eskabideko agirietan;
+aldea ez da automatikoki bateratu.
+
+`fustinana-2026` konektoreak udal-orriak bi BONeko oinarriak lotzen dituela,
+deitzailea, argitalpena, baldintza nagusiak eta gai kopuruak egiaztatzen ditu.
+Benetako bilketak bi fitxa eta zero gorabehera eman ditu. Udal-webguneko
+[`robots.txt`](https://fustinana.com/robots.txt) fitxategiak orria baimentzen
+du (HTTP 200; SHA-256:
+`0c5d0116127bb396fa8f10c75697c22fcd9abff2c91d647593912b2a095b8087`).
+Direktorioak egoitza zaharraren helbidea ematen du; [egungo egoitzaren
+hasiera](https://fustinana.sedipualba.es/) eskuratu da (HTTP 200), baina
+bertako [`robots.txt`](https://fustinana.sedipualba.es/robots.txt) fitxategiak
+`/tablondeanuncios` baztertzen du. Taula eta beste udal-deialdiak ez dira
+arakatu. Zuzeneko estaldura `connected-partial` da.
