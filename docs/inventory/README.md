@@ -3947,3 +3947,33 @@ ez da udal-langileen hautaketa-deialdia. Ez da udal-langileen benetako
 deialdirik eta haren agiri ofizialik egiaztatu. Scraper berririk ez da gehitu,
 eta zuzeneko estaldura `pending` mantendu da. Azken BONeko jarraipen mugatuak
 eta katalogoko zero bat-etortzeak ez dute lanpostu hutsik ez dagoela frogatzen.
+
+## Garde: udal-webgunean beste erakunde baten deialdia
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2144)
+(HTTP 200; HTMLaren SHA-256:
+`136ad93fa78d28d29f90defc575d210d7e43b16f7af9694ef1173ed400c68c8c`)
+Garde `1130000` kodeko udalerri soil gisa identifikatu du, `P3111200F`
+IFZarekin, eta `www.garde.es` adierazi du. Helbide horrek proxyko HTTP 502
+itzuli du. [Ayuntamientodegarde.es orri identifikatuak](https://ayuntamientodegarde.es/)
+udalaren izena eta direktorioko helbide elektroniko bera erakusten ditu, eta
+Gardeko egoitza elektronikora lotzen du. Orria bilaketa-indizearen bidez irakurri
+da; proxyak orriaren eta `robots.txt` fitxategiaren zuzeneko kontsultak eten
+ditu. [Gardeko egoitza elektronikoaren hasierak](https://garde.sedelectronica.es/)
+HTTP 200 erantzun du (SHA-256:
+`2ef525a566831be2e3328f12dd7a9171ada24e6d20a34f67d4dcd388191300c9`)
+eta Garde identifikatzen du. [Egoitzako `robots.txt`](https://garde.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasierako eta informazio-orriak baino ez ditu baimentzen; iragarkiak ez dira
+arakatu.
+
+Udal-itxurako orriak [2025eko iragarkia](https://ayuntamientodegarde.es/wp-content/uploads/2025/06/ANUNCIO-TABLON-ESM-MANCOMUNIDAD-1.pdf)
+eta [14 orriko oinarriak](https://ayuntamientodegarde.es/wp-content/uploads/2025/06/Bases-de-la-Convocatoria-para-la-contratacion-de-ESM-de-Mancomunidad.pdf)
+lotzen ditu. Bi agiriek **Esca-Salazarko Hondakin Solidoen Mankomunitatea**
+izendatzen dute deitzaile; ez da Gardeko Udalaren lanpostua. Oinarriek
+2025-07-05ean amaitutako eskabide-epea jasotzen dute. Ez da Gardeko Udalaren
+berezko langile-deialdirik eta haren hautaketa-agiri ofizialik egiaztatu;
+scraper berririk ez da gehitu eta zuzeneko estaldura `pending` mantendu da.
+Katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez dute egungo
+lanposturik eza frogatzen.
