@@ -3195,3 +3195,24 @@ dira arakatu. Konektoreak ez ditu udalaren gainerako deialdiak estaltzen.
 Fitxa bakarreko katalogoarekin egindako inbentario-auditoriak Castejón
 `records-observed` gisa identifikatu du; auditoretza hori ez da katalogo
 osoaren estaldura-neurketa.
+
+## Castillonuevo / Gazteluberri: udal-webgunea egiaztatuta, iragarki-taula baztertuta
+
+2026-11-30ean [udal-webgunea](https://castillonuevo.com/) (HTTP 200) eta
+bertako [egoitza elektronikoaren esteka](https://castillonuevo.com/sede-electronica/)
+egiaztatu dira. Egoitzak [udalaren izena eta P3107000F identifikazioa](https://castillonuevo.sedipualba.es/default.aspx)
+erakusten ditu eta iragarki-taulara lotzen du. Nafarroako web-direktorioaren
+aurreko kopiak ez zuen udal-webgunerik ematen; egiaztapen hau zuzenean
+udalaren argitalpenetan oinarritzen da.
+
+[2026ko informazio-orrian](https://castillonuevo.com/te-informamos-2026/)
+udalbatzaren bilera-deia dago, ez lanpostu-deialdirik. Webguneko
+[sitemapak](https://castillonuevo.com/sitemap.xml) argitaratutako orriak
+erakusten ditu, baina ez du enplegu-deialdi guztien estaldura frogatzen.
+Egoitzako [robots.txt](https://castillonuevo.sedipualba.es/robots.txt)
+fitxategiak `/tablondeanuncios` bidea baztertzen du; beraz, taulako
+iragarkiak eta dokumentuak ez dira arakatu. Ez da agiri ofizialak dituen
+benetako udal-lanpostu deialdirik egiaztatu, eta ez da scraper edo katalogoko
+fitxarik gehitu. `bon-local` iturriak BONeko 2.1 ataleko azken iragarkiak
+monitorizatzen ditu, baina zuzeneko udal-estaldura `pending` dago. Katalogoko
+zero bat-etortzek ez dute lanposturik ez dagoela frogatzen.

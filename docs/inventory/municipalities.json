@@ -3468,6 +3468,12 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T15:03:42Z",
+      "url": "https://castillonuevo.com/sede-electronica/",
+      "outcome": "municipal-site-verified-notice-board-robots-disallowed",
+      "note": "The municipal website identifies itself as the Castillonuevo/Gazteluberri town hall and links its Sedipualba electronic office, which displays the municipality and P3107000F. The municipal 2026 information page contains a council-session notice, not an employment call; its sitemap does not establish complete employment coverage. The electronic office links an announcement board, but its robots.txt disallows /tablondeanuncios, so board notices and documents were not reviewed. No public employment call with official documents was verified and no scraper or catalogue record was added. Existing bon-local monitoring covers recent BON section 2.1 notices only. Direct employment coverage remains pending; zero matching catalogue records do not prove that no vacancies exist."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
