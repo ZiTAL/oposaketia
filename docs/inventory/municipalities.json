@@ -3941,16 +3941,17 @@
     "name": "ETXALAR",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31082",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "etxalar-cleaner-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2025eko garbitzailearen udal-deialdi historikoa eta BONeko oinarriak konektatuta; gainerako udal-enpleguaren estaldura berrikusteko dago.",
     "aliases": [
       "Etxalar"
     ],
@@ -3970,10 +3971,18 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-11-30T17:27:53Z",
+      "calls": 1,
+      "sourceIds": [
+        "etxalar-cleaner-2025"
+      ],
+      "matching": "Isolated audit of the one-call Etxalar scraper output; the full catalogue was not re-audited. One observed historical call proves partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T17:27:53Z",
+      "url": "https://www.etxalar.eus/category/lanpostu-deialdia/",
+      "outcome": "connected-partial",
+      "note": "Udalaren Lanpostu deialdia kategorian garbitzailearen 2025eko prozesua dago. BON 2025/171/17ko deialdi eta oinarri ofizialak zuzenean eskuratu dira; plaza bat, sarbide-baldintzak eta II. eranskineko 12 gaiak egiaztatu dira. Udal-artikuluko BON gisa etiketatutako estekak 2026ko emaitzen PDF okerrera doaz; BONeko URL zuzena erabiltzen da. Egoitzako iragarki-taula robots.txt arauek baztertzen dute. Konektoreak prozesu historiko hori soilik estaltzen du."
     }
   },
   {

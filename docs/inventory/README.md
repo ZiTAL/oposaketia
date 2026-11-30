@@ -3406,3 +3406,35 @@ aurreko auditorian udal-izenarekin bat datorren fitxa bakarrak ez du zuzeneko
 udal-estaldura frogatzen. Ez da udal-enpleguaren zerrenda egonkor eskuragarririk
 egiaztatu, eta ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko
 estaldura `pending` dago; beste deialdirik ez dagoela ez da ondorioztatzen.
+
+## Etxalar: 2025eko garbitzailearen deialdi historikoa
+
+2026-11-30ean [udalaren lanpostu-deialdien kategoria](https://www.etxalar.eus/category/lanpostu-deialdia/)
+eta [garbitzailearen iragarkia](https://www.etxalar.eus/udalak-garbitzailearen-lanpostua-betetzeko-deialdiaren-iragarkia-argitaratu-du/)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200; HTMLaren SHA-256:
+`82b41693513561facb1c48ce047306234a6670276b9288eebce01eb2cb4479f3`
+eta `4f09aefa9fb6dc212f0aeea0fc5746dec22156244f7807d9ed9b8b86440b42ee`).
+Kategoria ez da udal-deialdi guztiak egiaztatzen dituen artxibo osoa: Cederna
+Garalurren eskaintza bat eta beste udal-prozesu batzuk ere ageri dira.
+
+[BON 171/2025eko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2025/171/17)
+zuzenean eskuratu dira (HTTP 200; HTMLaren SHA-256:
+`e3001de8dbf8d747d59c291126263e39c9b22878f177e95490e67f043d95cd87`).
+2025-08-28ko agiriak Etxalarko Udalaren garbitzailearen lan-kontratu finkoko
+plaza bat, Eskola Graduatua edo lehen mailako FP, ahozko eta idatzizko B1
+euskara, B gidabaimena eta II. eranskineko 12 gai jasotzen ditu. Udalaren
+iragarkiak 2025-09-29ko eskabide-epea argitaratzen du; epea itxita dago.
+Iragarkian BON gisa etiketatutako bi estekek 2026ko proba-emaitzen PDF
+berera daramate, eta ez dira oinarrien esteka gisa inportatu. Konektoreak
+BONeko URL zuzena erabiltzen du eta fitxa historiko bakarra sortzen du.
+
+Udalaren [egoitza elektronikoa](https://egoitzaelektronikoa.etxalar.eus/default.aspx)
+eskuragarri dago (HTTP 200), baina [robots.txt](https://egoitzaelektronikoa.etxalar.eus/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du (SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`).
+Ez da taula arakatu. Beste udal-prozesuak eta egungo izen-emate aukerak
+berrikusteko daude; zuzeneko estaldura `connected-partial` da.
+Iturri bakarraren bilketak fitxa bat eta zero intzidentzia eman ditu;
+inbentario-auditoretzak fitxa hori Etxalarrekin parekatu du 895 sarreren
+artean. Auditoretza hori iturri bakarraren katalogoarekin egin da, ez
+katalogo osoarekin.
