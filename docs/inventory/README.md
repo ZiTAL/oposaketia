@@ -3687,3 +3687,34 @@ Udalaren berezko deialdirik egiaztatu. Ez da scraper edo katalogoko fitxarik
 gehitu; zuzeneko estaldura `pending` mantendu da. Aurreko auditorian izenarekin
 bat datorren BONeko fitxa bakarrak ez du udalaren deialdi guztien estaldura
 edo une honetako lanposturik frogatzen.
+
+## Ezprogui: 2022ko udal-egonkortzearen oinarri osoak
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2106)
+Ezprogui `1030000` kodeko udalerri gisa identifikatu du (HTTP 200; HTMLaren
+SHA-256: `086a000ffb9db5f1509101b9a918a7e83ed76a6a25963d957208c62292aa22b6`),
+baina ez du udal-webgunerik zerrendatzen. Aurkitutako [udalaren lege-oharrak](https://ayuntamientoezprogui.es/aviso-legal)
+udalaren izena eta erregistroko `P3110200G` IFZ bera argitaratzen ditu (HTTP
+200; SHA-256: `55c3dcf1f2d06bd3695554f59d1d8adf1cb4903daacec229133e9173c894c547`).
+[Udalaren egonkortze-orriak](https://ayuntamientoezprogui.es/el-ayuntamiento/proceso-de-estabilizacion)
+(HTTP 200; SHA-256: `d0559d498150853c3ff9aa84c62e5aed5b0b2160e68010fab025679807143708`)
+jatorrizko deialdia eta ondorengo izendapena lotzen ditu. Webguneko `robots.txt`
+(HTTP 200; SHA-256: `57b8974f3bec02b94d3e62901e6629ec25c61f755d26e7181394bef402321b15`)
+fitxategiak orri hori baimentzen du.
+
+[BON 231/2022ko deialdiak eta oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2022/231/14)
+(HTTP 200; SHA-256: `00dbd280295f57d486465b74ec2a7ef9f39f8895ab21e769f2b3bedb278ae883`)
+Ezproguiko Udalaren administrari-ofizialaren plaza bakarra azaltzen dute:
+funtzionarioa, C maila, % 40ko lanaldia eta merituen lehiaketa, txanda librean.
+I. eranskinak Batxilergoa, bigarren mailako LH edo baliokidea, B gidabaimena
+eta espainiar nazionalitatea eskatzen ditu. Argitaratutako eskabide-epea 15
+egun naturalekoa zen; ez da amaiera-data absoluturik kalkulatzen. Ez dago
+azterketako gai-zerrendarik. [BON 255/2024ko izendapenak](https://bon.navarra.es/es/anuncio/-/texto/2024/255/25)
+(HTTP 200; SHA-256: `59fea49e415c586be387ff8f84dee6b54225daece6b4d4caa2ce4f45d7b0428d`)
+prozesua amaitu zela baieztatzen du.
+
+`ezprogui-2022` konektoreak udal-orria eta BONeko jatorrizko oinarriak
+egiaztatzen ditu eta plaza historiko itxi hori bakarrik jasotzen du. Udalaren
+egoitza elektronikoa eta beste deialdiak berrikusteko daude; zuzeneko
+estaldura `connected-partial` da. Aurreko auditorian zero bat-etortzeak ez du
+egungo lanposturik eza frogatzen.

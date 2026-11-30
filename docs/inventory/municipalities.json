@@ -4954,12 +4954,13 @@
     "name": "EZPROGUI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31103",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ezprogui-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -4982,6 +4983,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T19:54:33Z",
+      "url": "https://ayuntamientoezprogui.es/el-ayuntamiento/proceso-de-estabilizacion",
+      "outcome": "one-historical-municipal-call-with-official-bases",
+      "note": "The Navarra local-entity register identifies Ezprogui as municipality 1030000 but lists no website. The discovered Ayuntamiento de Ezprogui site identifies the same council and NIF P3110200G in its legal notice. Its stabilization page links BON 2022/231/14 with the original complete call and Annex I for one 40% official-administrative post, and links a 2024 appointment notice. The BON bases require Bachillerato or second-grade vocational training (or equivalent), driving licence B, and Spanish nationality; selection is by merits without an exam syllabus. The published application period was 15 calendar days from publication, but no absolute deadline is stored. The process is closed. Only this historical call is connected; the electronic office and other municipal calls have not been covered. The prior zero-match aggregate audit does not prove absence of vacancies."
     }
   },
   {
