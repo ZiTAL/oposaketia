@@ -3776,6 +3776,12 @@
       "checkedAt": "2026-11-18T08:38:49.080Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T16:15:12Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/222/18",
+      "outcome": "restricted-municipal-call-verified-no-open-call-source",
+      "note": "The official BON 222/2026 notice and its full bases were retrieved directly over HTTPS (HTTP 200; HTML SHA-256 42a4d16b8ce2f6f55f316d0b90d45fd5338ce81e86e4467a1d4a969aa60eb1ca). It announces one level-D auxiliary-services post at 50% hours by restricted concurso-oposicion. Base 2.1 requires applicants to be fixed civil-service or labour staff of Cortes municipality, in level E and assigned to the special-services post; this is internal promotion, not an open public call. The directory-listed municipal website and its Empleo news category returned HTTP 200; the category advertises a 2025 lifeguard call by the separate Mancomunidad Deportiva Navarra Sur. Two 2026 municipal news notices likewise identify that mancomunidad as employer, not Cortes municipality. The municipal electronic office robots.txt allows only its home and /info pages, so its notice board and linked documents were not crawled. No open municipal call with official selection documents was verified for ingestion. Direct municipal coverage remains pending; neither the restricted BON call nor the municipal news category establishes complete coverage or absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

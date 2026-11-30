@@ -3294,3 +3294,27 @@ orrietan errepikatu. Ez da udal-scraperrik edo katalogoko fitxa berririk
 gehitu, hautaketa-agiriak ezin izan baitira egiaztatu. Zuzeneko udal-estaldura
 `pending` mantendu da; aurrez ikusitako lau fitxa agregatuek ez dute udaleko
 deialdi guztien estaldura frogatzen.
+
+## Cortes: barne-sustapeneko deialdia eta beste erakundearen iragarkiak
+
+2026-11-30ean [BON 222/2026ko Cortesko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/222/18)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200; HTMLaren SHA-256:
+`42a4d16b8ce2f6f55f316d0b90d45fd5338ce81e86e4467a1d4a969aa60eb1ca`).
+Udaleko zerbitzu laguntzaileen D mailako plaza bat jasotzen du, % 50eko
+lanaldiarekin eta lehiaketa-oposizio mugatuaren bidez. 2.1 oinarriak
+Cortesko Udaleko langile finko edo funtzionario izatea eta E mailako zerbitzu
+berezietako lanpostuan jardutea eskatzen du; barne-sustapena da, ez sarbide
+irekiko deialdia.
+
+[Udalaren enplegu-albisteen kategoria](https://www.cortes.es/categoria-noticias/empleo/)
+eskuragarri dago (HTTP 200), baina bertako 2025eko sorosleen iragarkiaren
+deitzailea Mancomunidad Deportiva Navarra Sur da. Udalaren 2026ko
+[kirol-monitoreen](https://www.cortes.es/noticias/abierta-la-convocatoria-para-la-contratacion-de-monitores-y-monitoras-deportivos-as/)
+eta [sorosleen](https://www.cortes.es/noticias/contratacion-de-socorristas-verano-2026/)
+albisteek ere mankomunitate hori izendatzen dute enplegatzaile gisa.
+[Udal-egoitzaren robots.txt](https://cortes.sedelectronica.es/robots.txt)
+fitxategiak hasiera eta `/info` orriak soilik baimentzen ditu; iragarki-taula
+eta bertako agiriak ez dira arakatu. Ez da sarbide irekiko udal-deialdirik
+bere agiri ofizialekin egiaztatu. Ez da Cortesko scraper edo katalogoko fitxarik
+gehitu; zuzeneko estaldura `pending` dago, eta berrikuspenak ez du lanposturik
+eza edo deialdi guztien estaldura frogatzen.
