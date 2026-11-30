@@ -3097,3 +3097,26 @@ ditu. [Egoitzaren robots.txt fitxategiak](https://sedeelectronica.caparroso.es/r
 fitxa eta ondorengo agiriak ez dira zuzenean berrikusi. Zuzeneko udal-
 estaldura `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe;
 BONeko fitxak estaldura partziala bakarrik frogatzen du.
+
+## Cárcar: udal-iragarkiak egiaztatuta, oinarrien sarbidea mugatuta
+
+2026-11-30ean [udalaren 2025eko azaroaren 9ko albistea](https://www.carcar.es/noticias/convocatoria-seleccion-personal/)
+eta bertatik lotutako [sinatutako agiria](https://www.carcar.es/wp-content/uploads/2025/11/CONVOCATORIAS_SELECCION_PERSONAL_-_SEFYCU_236284.pdf)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200). 2025-11-04an sinatutako
+agiriak bi prozesu aipatzen ditu: liburuzain eta kultura-koordinatzailearen
+lan-kontratu finkoko plaza bat, oposizio bidez, eta ogasun-kontabilitateko
+administrari ofizialaren funtzionario-plaza bat, lehiaketa-oposizio bidez.
+Eskaerak aurkezteko 20 egun naturaleko epea BONen argitaratu eta biharamunean
+hasten dela dio; ez da amaiera-data zehatzik ondorioztatu.
+
+Agiriak oinarriak [udalaren egoitza elektronikoko](https://sedeelectronica.carcar.es/)
+iragarki-taulako 18258 eta 18257 fitxetara bidaltzen ditu. Egoitzaren hasiera-
+orria zuzenean eskuratu da (HTTP 200), eta hautaketa-prozesuen ondorengo
+iragarkiak erakusten ditu. Hala ere, [robots.txt fitxategiak](https://sedeelectronica.carcar.es/robots.txt)
+`/tablondeanuncios` baztertzen du. Oinarriak eta geroko agiriak ezin izan dira
+arau horiek errespetatuz irakurri. [«Empleo» zerbitzu-orriak](https://www.carcar.es/ayuntamiento/servicios/empleo/)
+Nafarroako Enplegu Zerbitzuaren Lodosa bulegora bidaltzen du; [«Ofertas de Empleo»
+kategoriak](https://www.carcar.es/category/ofertas-de-empleo/) beste enplegatzaile
+batzuen iragarkiak ere baditu. Horregatik, ez da udal-konektorerik edo fitxa
+berririk gehitu. Zuzeneko estaldura `pending` dago eta ez da beste deialdirik
+ez dagoela ondorioztatzen.
