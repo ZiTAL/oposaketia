@@ -3886,3 +3886,24 @@ eskuragarri dago (HTTP 200), baina beste prozesu historiko batzuk ere baditu;
 horiek eta [egungo iragarki-taula](https://sedeelectronica.cendeadegalar.es/)
 kanpoan daude. Zuzeneko estaldura `connected-partial` da. Aurreko auditorian
 izenez bat zetorren fitxa bakarrak ez zuen estaldura osoa frogatzen.
+
+## Gallipienzo / Galipentzu: egoitza identifikatuta, iragarki-taula baztertuta
+
+2026-11-30ean direktorio ofizialean agertzen den
+[`www.gallipienzo.es`](https://www.gallipienzo.es/) webgunearen hasiera-orriak
+eta `robots.txt` fitxategiak konexioa eten dute. [Udalaren egoitza
+elektronikoaren hasiera-orriak](https://sedeelectronica.gallipienzo.es/)
+HTTP 200 erantzun du (SHA-256:
+`5a75bc40617355de87e888f33accc89f40000f0504ef3816c45e0dc44a4d838c`):
+«GALLIPIENZO / GALIPENTZU - P3110900B» identifikatzen du eta
+`/tablondeanuncios/` iragarki-taulara lotzen du. [Egoitzako
+`robots.txt`](https://sedeelectronica.gallipienzo.es/robots.txt) fitxategiak
+HTTP 200 erantzun du (SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`),
+baina `/tablondeanuncios` eta haren azpibideak baztertzen ditu. Ez da taula
+arakatu.
+
+Ezin izan dira udalaren benetako hautaketa-deialdiak eta haien agiri ofizialak
+zuzenean egiaztatu. Ez da scraper edo katalogoko fitxa berririk gehitu;
+zuzeneko estaldura `pending` mantendu da. BONeko azken iragarkien jarraipenak
+eta katalogoko zero bat-etortzek ez dute lanpostu hutsik ez dagoela frogatzen.
