@@ -3805,3 +3805,30 @@ du estaldura osoa frogatzen.
 Benetako bilketak fitxa bat eta zero gorabehera eman ditu; fitxa horren
 esportazioarekin egindako inbentario-auditorian Fontellasko erregistro bat
 aurkitu da (895 sarreretatik), katalogo osoa ordezkatu gabe.
+
+## Funes: 2026ko zerbitzu anitzeko bi plaza
+
+2026-11-30ean [udalaren deialdi-orriak](https://www.villadefunes.com/portal/seccion.aspx?N=680)
+(HTTP 200; HTMLaren SHA-256:
+`93983d94593d7f6b61d4f2243b40940a8ef4d97d6ce0143edebb37c116e555bf`)
+[957/2026 Alkatetza Ebazpenaren PDFa](https://www.villadefunes.com/docs/ACTUALIDAD/20260914_Resolucion_RESOLUCION_2026-0957_RA_APROBANDO_CONVOCATORIA_(2).pdf)
+lotzen du (HTTP 200; PDFaren SHA-256:
+`1c8181f0dc94684e4c6bacc287d97da5a58b6febe777f317f10d3c2115b790a5`).
+[BON 195/2026ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2026/195/19)
+deialdi eta oinarri berak argitaratzen ditu (HTTP 200). Udaleko
+[`robots.txt`](https://www.villadefunes.com/robots.txt) fitxategiak orria
+eta PDFa baimentzen ditu.
+
+Oinarriek D mailako lan-kontratu finkoko bi plaza deitzen dituzte, oposizioz;
+hautatu gabekoekin aldi baterako zerrenda osatzen da. DBH, Eskola Graduatua
+edo baliokidea eta B gidabaimena eskatzen dituzte. II. eranskinean bost gai
+administratibo eta hamalau profesional daude. Eskabideetarako epea BONeko
+2026-10-01eko argitalpenaren biharamunetik 30 egun baliodunekoa zen; ez da
+azken egun absolutua kalkulatzen, eta epea itxita dago.
+
+`funes-services-2026` konektoreak udal-esteka, PDF ofiziala eta BONeko
+oinarriak egiaztatzen ditu. 2026ko lan-eskaintza publikoaren iragarkia ez da
+berez izen-emateko deialdia. Beste udal-prozesuak, atezainaren aldi baterako
+zerrenda eta egoitza elektronikoa kanpoan daude. Zuzeneko estaldura
+`connected-partial` da; aurreko auditorian izenarekin bat datozen bi fitxek
+ez dute estaldura osoa frogatzen.
