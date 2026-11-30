@@ -3656,3 +3656,34 @@ Udalaren berezko hautaketa-deialdirik eta dokumentu ofizial eskuragarririk
 ez da egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko
 estaldura `pending` da. Aurreko zero bat-etortzeak eta BONen azken 90 eguneko
 jarraipenak ez dute lanposturik eza frogatzen.
+
+## Ezkurra: udal-elkargoaren iragarkia, oinarriak ezin eskuratu
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2104)
+Ezkurra `1020000` kodeko udalerri gisa identifikatu du eta
+[`ezkurra.egoitzaelektronikoa.eus/info.0`](https://ezkurra.egoitzaelektronikoa.eus/info.0)
+egoitza eman du (erregistroaren HTTP 200; SHA-256:
+`1e4cdf0e0b13ed5e33f5e686bbd614f07b8d867b36d1aaa73761d90b28c8d91c`).
+[Egoitzaren robots.txt](https://ezkurra.egoitzaelektronikoa.eus/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasiera, `/info` eta `/info.0` bideak soilik baimentzen ditu. HTTPS kontsultan
+hasierak `/info` helbidera, horrek `/info.0` helbidera eta azken horrek bere
+burura birbideratu dute (HTTP 302). Ez da iragarki-taula arakatu.
+
+[BON 169/2026ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/169/20)
+(HTTP 200; HTMLaren SHA-256:
+`12b5059c3687f79f515ca25a20cdcf2eb457f776706eeb952aad6c6f8e863c31`)
+aldi baterako administrari laguntzaileen zerrendarako deialdia aipatzen du,
+baina **Ezkurra, Eratsun eta Saldiasko udalen elkargoak** eman zuen, ez
+Ezkurrako Udalak bakarrik. Oinarri osoak
+[`eratsun.egoitzaelektronikoa.eus/info.0`](https://eratsun.egoitzaelektronikoa.eus/info.0)
+helbidera bidaltzen ditu. Egoitza horren hasierak, `/info` bideak eta
+`/info.0` bideak ere HTTP 302 bidez elkarri edo beren buruari birbideratu
+diote; haren `robots.txt` fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+iragarki-taula baztertzen du. Ez dira oinarriak, izen-emate epea edo Ezkurrako
+Udalaren berezko deialdirik egiaztatu. Ez da scraper edo katalogoko fitxarik
+gehitu; zuzeneko estaldura `pending` mantendu da. Aurreko auditorian izenarekin
+bat datorren BONeko fitxa bakarrak ez du udalaren deialdi guztien estaldura
+edo une honetako lanposturik frogatzen.

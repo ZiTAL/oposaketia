@@ -4927,6 +4927,12 @@
       "candidates": [],
       "error": "Demasiadas redirecciones"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T19:38:48Z",
+      "url": "https://ezkurra.egoitzaelektronikoa.eus/info.0",
+      "outcome": "official-bases-inaccessible-and-joint-call-not-municipal",
+      "note": "The Navarra local-entity register identifies Ezkurra (local-entity code 1020000) and lists this electronic office. Its robots.txt permits only /, /info and /info.0; direct HTTPS requests returned HTTP 302 from / to /info, from /info to /info.0 and from /info.0 to itself. BON 2026/169/20 announces a temporary auxiliary-administrative candidate list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, not Ezkurra council alone, and directs readers to the Eratsun office for the complete bases. That office has the same redirect loop and robots restriction. The prior one-record BON name match is partial evidence only. No complete bases, application period, municipal call or direct employment coverage was verified; no scraper or catalogue call was added, and no absence of vacancies is inferred."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
