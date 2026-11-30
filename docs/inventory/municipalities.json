@@ -2530,6 +2530,12 @@
       "checkedAt": "2026-11-18T08:38:37.564Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T00:18:49Z",
+      "url": "https://beire.sedipualba.es/tablondeanuncios/",
+      "outcome": "official-board-identified-access-limited-no-call-verified",
+      "note": "The municipality's current Trámites page links to its Sedipualba electronic office. The office identifies AYUNTAMIENTO DE BEIRE - BEIREKO UDALA (P3105100F) and links to a public notice board. The indexed board snapshot, crawled six days before this review, listed eleven notices, with no identifiable staff selection call; it is not a live or complete archive check. Direct HTTPS requests to both www.beire.es and beire.sedipualba.es failed certificate-chain verification in the scraper environment, so the board and official selection documents could not be retrieved and verified there. Keep direct employment coverage pending; do not infer that vacancies are absent."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

@@ -2850,3 +2850,21 @@ eskabideak Urrozko Udalean aurkezteko agintzen dute. Horrek ez du
 Beintza-Labaiengo Udalaren deialdi propioa frogatzen. Zuzeneko iturria
 `pending` mantendu da, scraper edo katalogoko fitxa berririk gabe; ezin da
 bestelako lanpostu hutsik ez dagoela ondorioztatu.
+
+## Beire: egoitza ofizialeko iragarki-taula identifikatuta, zuzeneko sarbidea mugatuta
+
+2026-11-30ean [Beireko Udalaren izapideen orriak](https://beire.es/tramites.php)
+[udalaren egoitza elektronikoa](https://beire.sedipualba.es/) lotzen duela
+egiaztatu da web-indizean. Egoitzak Beireko Udala eta P3105100F IFKa
+adierazten ditu, eta [iragarki-taula publikorako esteka](https://beire.sedipualba.es/tablondeanuncios/)
+eskaintzen du. Taularen sei egun lehenagoko indize-kopiak 11 iragarki
+zerrendatzen zituen; izenburuetan ez zegoen langileak hautatzeko deialdi
+identifikagarririk. Kopia horrek ez du zuzeneko taularen edo artxibo osoaren
+egoera egiaztatzen.
+
+Scraper-aren ingurunean `www.beire.es` eta `beire.sedipualba.es` helbideetako
+HTTPS kontsultek ziurtagiri-katearen egiaztapenean huts egin dute. Horregatik,
+ezin izan dira iragarki-taula eta hautaketaren dokumentu ofizialak zuzenean
+egiaztatu. Beireren zuzeneko enplegu-estaldura `pending` mantendu da, scraper
+edo katalogoko fitxa berririk gabe; ez da lanpostu hutsik ez dagoenik
+ondorioztatu.
