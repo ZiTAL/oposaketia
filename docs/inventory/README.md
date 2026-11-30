@@ -2905,3 +2905,30 @@ izenburuetatik ezin da bigarren deialdia Berbinzanako Udalari egotzi, ezta
 epea, baldintzak edo gai-zerrenda baieztatu ere. Berbinzanaren zuzeneko
 enplegu-estaldura `pending` mantendu da, scraper edo katalogoko fitxa berririk
 gabe; berrikuspenak ez du bestelako lanpostu hutsik ez dagoela frogatzen.
+
+## Bertizarana: 2026ko lan-eskaintza, hautaketa-deialdirik gabe
+
+2026-11-30ean [Bertizaranako Udalaren webgunea](https://www.bertizarana.eus/),
+[enplegu-eskaintzaren orria](https://www.bertizarana.eus/portal/seccion.aspx?N=627)
+eta [robots.txt](https://www.bertizarana.eus/robots.txt) zuzenean eskuratu dira
+TLS egiaztatuarekin (HTTP 200). Robots arauek `/docs/TRANSPARENCIA/` bakarrik
+baztertzen dute. Udal-orriko [2026-08-14ko alkatearen ebazpena](https://www.bertizarana.eus/docs/Pdfs/20260814_Otros_DECRETO_2026-0082_Resolucion_alcaldia_aprob_OPE_-2.pdf)
+eta [BONen iragarkiaren udal-kopia](https://www.bertizarana.eus/docs/Pdfs/20260828_Otros_Boletin_Oficial_de_Navarra_28-08-2026.pdf)
+ere zuzenean eskuratu dira (HTTP 200; SHA-256 aztarnak, hurrenez hurren,
+`8b5dcaf8aeabcd0ba116f165d6be52e02e36dadde8c16d667a07b82b1ff1c739`
+eta `5dd394dc71b41bd4694435b2c6cff3a1f24086b590b84904a82945b7743fc0c2`).
+2026ko eskaintza publikoak lanaldi partzialeko C mailako administrari-ofizialaren
+plaza bat onesten du, oposizio-lehiaketaz eta C1 euskararekin. Dokumentu horiek
+ez dituzte hautaketa-oinarriak, eskabide-epea edo gai-zerrenda argitaratzen;
+eskaintza publikoa ez da izen-ematea irekitzen duen deialditzat hartu.
+
+Udalaren hasierako orriak [2023-12-21eko zerbitzu anitzetako D mailako aldi
+baterako zerrendaren oinarriak](https://www.bertizarana.eus/docs/20231221_Otros_deialdia_zerbitzau_anitzak_-4.pdf)
+eta [2024-03-04ko hautaketa-ebazpena](https://www.bertizarana.eus/docs/20240304_Resolucion_DECRETO_2024-0013_Resolucion_.pdf)
+lotzen ditu. Bi PDFak zuzenean eskuratu dira (HTTP 200; SHA-256 aztarnak
+`f15104c67571484b1343a23824ee39887340e98e342d0fb6a38ce5ca4b22a36a`
+eta `cbd76a504c81956b23d6dc6a90ff4f1cc102237b691c547e03b2facaec17d733`).
+Azken ebazpenak hautaketa amaitu eta kontratazioa onetsi zela egiaztatzen du.
+Ez da egungo eskabide-aldia duen hautaketa-deialdi egiaztaturik aurkitu.
+Zuzeneko estaldura `pending` mantendu da, scraper edo katalogoko fitxa berririk
+gabe; horrek ez du beste lanpostu hutsik ez dagoenik frogatzen.

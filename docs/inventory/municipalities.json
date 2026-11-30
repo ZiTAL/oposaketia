@@ -2682,6 +2682,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T03:18:53Z",
+      "url": "https://www.bertizarana.eus/portal/seccion.aspx?N=627",
+      "outcome": "official-site-and-documents-verified-2026-ope-only-2023-call-closed",
+      "note": "The official municipal site and robots.txt were retrieved with verified TLS (HTTP 200); robots.txt only disallows /docs/TRANSPARENCIA/. The 2026 official-administrative page links the signed 2026 employment-offer resolution and BON notice (both directly retrieved, HTTP 200). They approve one part-time level C post by concurso-oposición with C1 Basque, but do not publish selection bases, an application period, or a syllabus. The site also links signed 2023 bases for a temporary level D multi-service hiring list and a 2024-03-04 resolution approving its selection result (both directly retrieved, HTTP 200); that call is historical. No current application-opening selection call with official bases was verified. Keep direct coverage pending; no scraper or catalogue record was added, and no absence of other vacancies is inferred."
     }
   },
   {
