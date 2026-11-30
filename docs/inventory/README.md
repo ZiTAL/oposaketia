@@ -3466,3 +3466,26 @@ PDFen hashak aldatuz gero, berrikuspen berria behar da. [Egoitza elektronikoaren
 robots.txt](https://sedeelectronica.etxauri.eus/robots.txt) fitxategiak
 `/tablondeanuncios` baztertzen du; ez da taula arakatu. Beste udal-deialdiak
 berrikusteko daude eta zuzeneko estaldura `connected-partial` da.
+
+## Echarri / Etxarri: udal-deialdirik ezin egiaztatu
+
+2026-11-30ean [udalaren hasiera](https://www.echarri.es/) eta
+[«Convocatorias» kategoria](https://www.echarri.es/category/convocatorias/)
+zuzenean eskuratu dira HTTPS bidez (HTTP 200; HTMLaren SHA-256:
+`81e7790fd79b8624dfa5eec8dc263ebf0bffe03fd06072960b5b6903d35f6ce2`
+eta `82a72023afd4f894d9a076a0b117163252e8623460935f1ddf0852fda5a47602`).
+Kategoriako hiru argitalpenak auzolan bat eta 2019ko bi dirulaguntza-ohar dira,
+ez langileen hautaketa-deialdiak. Webgunean dagoen
+[2021eko administrari-ofizialen lan-poltsak](https://www.echarri.es/2021/03/24/creacion-lista-de-contratacion-laboral-temporal-del-puesto-de-oficial-administrativo-ayto-etxauri/)
+Etxauriko Udala izendatzen du deitzaile gisa; ez zaio Etxarriri esleitu.
+
+[Echarri / Etxarriko egoitza elektronikoaren hasiera](https://sedeelectronica.echarri.es/)
+ere eskuratu da (HTTP 200; SHA-256:
+`566bd7004c885f9ffeb3af91d350043704956b1464c9312070a81dc727e45fd1`).
+Ikusgai dauden azken hiru iragarkiak 2027ko aurrekontu, plantilla organiko eta
+zerga-tasen ziurtagiriak dira. [Egoitzaren robots.txt](https://sedeelectronica.echarri.es/robots.txt)
+fitxategiak `/tablondeanuncios` eta azpibideak baztertzen ditu; taula osoa eta
+hautaketa-agiriak ez dira arakatu. Ez da Echarri / Etxarriko langile-deialdirik
+agiri ofizial eskuragarriekin egiaztatu. Ez da scraper edo katalogoko fitxarik
+gehitu; zuzeneko estaldura `pending` dago. Lehendik dauden bi fitxa agregatuek
+ez dute udal-deialdi guztien estaldura edo egungo lanposturik frogatzen.

@@ -4027,6 +4027,16 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T17:57:00Z",
+      "url": "https://www.echarri.es/",
+      "outcome": "municipal-staff-call-unverified-notice-board-disallowed",
+      "convocationsUrl": "https://www.echarri.es/category/convocatorias/",
+      "sharedStaffPostUrl": "https://www.echarri.es/2021/03/24/creacion-lista-de-contratacion-laboral-temporal-del-puesto-de-oficial-administrativo-ayto-etxauri/",
+      "electronicOfficeUrl": "https://sedeelectronica.echarri.es/",
+      "officeRobotsUrl": "https://sedeelectronica.echarri.es/robots.txt",
+      "note": "The municipal home page and Convocatorias category were retrieved directly over HTTPS (HTTP 200). The category has three posts: an auzolan and two 2019 grant notices, not staff selection calls. The site also publishes a 2021 temporary administrative-officer pool, but its title and resolution explicitly identify Etxauri council as employer, so it cannot be assigned to Echarri. The ECHARRI / ETXARRI electronic-office home page was retrieved directly (HTTP 200) and links to its notice board; the visible recent announcements are 2027 budget, staffing establishment and tax-rate certificates. Its robots.txt (HTTP 200) disallows /tablondeanuncios and descendants, so the full board and selection documents were not crawled. No Echarri staff call with accessible official selection documents was verified. Keep direct coverage pending with no scraper or new catalogue record; the two existing aggregate matches do not prove complete municipal coverage or current vacancies."
     }
   },
   {
