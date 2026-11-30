@@ -3907,3 +3907,25 @@ Ezin izan dira udalaren benetako hautaketa-deialdiak eta haien agiri ofizialak
 zuzenean egiaztatu. Ez da scraper edo katalogoko fitxa berririk gehitu;
 zuzeneko estaldura `pending` mantendu da. BONeko azken iragarkien jarraipenak
 eta katalogoko zero bat-etortzek ez dute lanpostu hutsik ez dagoela frogatzen.
+
+## Gallués / Galoze: udalaren eta bailarako batzordearen iturriak bereizita
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroko fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2137)
+(HTTP 200; HTMLaren SHA-256:
+`ffee501fce779904382d905d6c4d989984d2ae980497c33a4ac9511568bf407d`)
+Gallués / Galoze `1110000` kodeko udalerri bereizia dela, `P3111000J` IFZa
+duela eta `www.valledesalazar.com` webgunea ematen duela baieztatu du.
+[Galluésko orri indexatuak](https://www.valledesalazar.com/los-pueblos/gallues/)
+udalerria deskribatzen du. Webguneko
+[«Convocatorias» atala](https://www.valledesalazar.com/convocatorias/) eta
+«Proceso de estabilización» esteka, ordea, **Junta General del Valle de
+Salazar** erakundearen nabigazioan daude. Ezin zaizkio hango deialdiak
+Galluésko Udalari automatikoki esleitu.
+
+Webgune horren zuzeneko kontsultek proxyan huts egin dute; beraz, egungo
+enplegu-orriak eta agiri ofizialak ezin izan dira zuzenean egiaztatu.
+`gallues.sedelectronica.es` helbidearen probak «Sede Electrónica Indeterminada»
+orri orokorra itzuli du, udal-nortasunik gabe. Ez da udalaren berezko
+langile-deialdirik eta hautaketa-agiri ofizialik egiaztatu; scraper berririk
+ez da gehitu eta zuzeneko estaldura `pending` mantendu da. Katalogoko zero
+bat-etortzeak ez du egungo lanposturik eza frogatzen.
