@@ -3438,3 +3438,31 @@ Iturri bakarraren bilketak fitxa bat eta zero intzidentzia eman ditu;
 inbentario-auditoretzak fitxa hori Etxalarrekin parekatu du 895 sarreren
 artean. Auditoretza hori iturri bakarraren katalogoarekin egin da, ez
 katalogo osoarekin.
+
+## Etxauri: 2026ko aldi baterako bi lan-poltsa
+
+2026-11-30ean [udaleko albisteen bigarren orria](https://www.etxauri.eus/es/inicio/page/2/)
+eta bertako [zerbitzu anitzetako](https://www.etxauri.eus/es/zerbitzu-anitzeko-langile-kontratazioaren-lan-poltsa-2/)
+nahiz [garbiketako](https://www.etxauri.eus/es/garbiketako-lan-poltsa/)
+iragarkiak HTTPS bidez eskuratu dira (HTTP 200). Bi orrietako PDF ofizialak
+ere zuzenean eskuratu dira (HTTP 200), jatorrizko HTTP esteken HTTPS aldaeran.
+
+[Zerbitzu anitzetako oinarriek](https://www.etxauri.eus/wp-content/uploads/sites/103/2026/02/Bases-lista-sustitucion-empleado_a-Servicios-Multiples.pdf)
+(SHA-256: `3b0fbf029d564cbde8f3393a9a7fe86c1eb7885055470dd624920128ebbaed01`)
+aldi baterako kontratazio-zerrenda oposizioz osatzen dute. Eskola Graduatua
+edo baliokidea eta B gidabaimena eskatzen dituzte; euskara merezimendua da.
+Hamabost egun naturaleko eskabide-epea argitalpenetik zenbatzen da, baina
+ez da amaiera-data absoluturik ondorioztatu. Udal-orriak emaitza eta
+hautagaien ordena argitaratu ditu; deialdia historikoa da. Ez dago gai-zerrenda
+zenbakiturik, lanpostuarekin lotutako kasu praktikoak baizik.
+
+[Garbiketako ohar eta baremoak](https://www.etxauri.eus/wp-content/uploads/sites/103/2026/03/Listas-LIMPIEZA.pdf)
+(SHA-256: `80b9f148e7519f9e74229310588dd910470cbbfa6f0c85191bdd7730f9c0369b`)
+2026-04-17ko epea jasotzen dute; titulazioa, errolda eta euskara merezimendu
+gisa puntuatzen dira. Ez da gutxieneko titulaziorik edo temariorik argitaratzen.
+
+`etxauri-2026` konektoreak bi fitxa historiko horiek soilik egiaztatzen ditu;
+PDFen hashak aldatuz gero, berrikuspen berria behar da. [Egoitza elektronikoaren
+robots.txt](https://sedeelectronica.etxauri.eus/robots.txt) fitxategiak
+`/tablondeanuncios` baztertzen du; ez da taula arakatu. Beste udal-deialdiak
+berrikusteko daude eta zuzeneko estaldura `connected-partial` da.

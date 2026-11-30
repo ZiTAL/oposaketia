@@ -4090,16 +4090,17 @@
     "name": "ETXAURI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31085",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "etxauri-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko zerbitzu anitzetako eta garbiketako aldi baterako poltsen udal-agiriak konektatuta; beste udal-deialdiak berrikusteko daude.",
     "aliases": [
       "Etxauri"
     ],
@@ -4124,6 +4125,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T17:43:00Z",
+      "url": "https://www.etxauri.eus/es/inicio/page/2/",
+      "outcome": "connected-partial-two-historical-lists",
+      "note": "The municipal page returned HTTP 200 over verified HTTPS, with links to two 2026 staff-list notices. Both notice pages and their official municipal PDFs returned HTTP 200. The services-multiples bases PDF SHA-256 is 3b0fbf029d564cbde8f3393a9a7fe86c1eb7885055470dd624920128ebbaed01; it requires Graduado Escolar or equivalent and driving licence B, treats Basque as merit, sets a relative fifteen-day application period, and the municipal page already posts the result. The cleaning-list PDF SHA-256 is 80b9f148e7519f9e74229310588dd910470cbbfa6f0c85191bdd7730f9c0369b; it gives a 2026-04-17 application deadline and scores education, residence and Basque as merits without stating a minimum qualification. Both are historical closed processes, without a published syllabus. The electronic office robots.txt disallows /tablondeanuncios, so that board was not crawled. The new source covers only these two known notices, not all municipal staff calls. The earlier discovery timeout is historical and was not reproduced."
     }
   },
   {
