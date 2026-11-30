@@ -3032,6 +3032,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T11:50:43Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/183/9",
+      "outcome": "official-bon-calls-verified-municipal-site-robots-disallowed",
+      "note": "Official BON announcements https://bon.navarra.es/es/anuncio/-/texto/2026/153/17 (official de brigada, 2026-08-06) and https://bon.navarra.es/es/anuncio/-/texto/2026/183/9 (operario de brigada, 2026-09-15) were retrieved directly over verified TLS (HTTP 200); each contains its own selection bases, and the latter includes an Annex II syllabus. These are distinct calls with distinct qualifications. The municipal website's robots.txt was retrieved directly (HTTP 200) and disallows / for generic crawlers; the electronic-office robots.txt permits only /, /info and /info.0. An indexed municipal news page confirms the September call, but its site must not be crawled. Existing bon-local monitoring and catalog matches provide partial bulletin coverage. The municipal notice board and subsequent process documents remain unverified; no new direct scraper or call was added, and direct coverage stays pending. The dated calls do not establish a current application period or complete municipal vacancy coverage."
     }
   },
   {

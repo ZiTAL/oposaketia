@@ -3009,3 +3009,27 @@ eta erakunde autonomoaren prozesua ezin zaio udalaren plantilla propioari
 automatikoki egotzi. Zuzeneko estaldura `pending` mantendu da, scraper eta
 katalogoko fitxa berririk gabe; ez da bestelako lanpostu hutsik ez dagoela
 ondorioztatu.
+
+## Cabanillas: BONeko bi deialdi egiaztatuta, udal-webgunea robots bidez itxita
+
+2026-11-30ean BONeko bi iragarki ofizial zuzenean eskuratu dira TLS
+egiaztatuarekin (HTTP 200): [brigadako ofizialaren 2026-08-06ko
+oposizioa](https://bon.navarra.es/es/anuncio/-/texto/2026/153/17) eta
+[brigadako operarioaren 2026-09-15eko
+oposizioa](https://bon.navarra.es/es/anuncio/-/texto/2026/183/9). Biak
+Cabanillasko Udalaren deialdiak dira, bakoitzak bere oinarriak ditu, eta
+bigarrenak II. eranskinean gai-zerrenda argitaratzen du. Bi lanpostuak eta
+haien titulazio-baldintzak ez dira nahastu behar. [Udalaren albiste
+indexatuak](https://www.cabanillas.es/el-ayuntamiento-de-cabanillas-convoca-una-plaza-de-operario-de-brigada/)
+iraileko deialdia aipatzen du; albiste hori ez da BONeko oinarrien ordezkoa.
+
+[Udal-webgunearen robots.txt fitxategiak](https://www.cabanillas.es/robots.txt)
+`/` baztertzen du arakatzaile orokorrentzat. [Egoitza elektronikoaren
+robots.txt fitxategiak](https://cabanillas.sedelectronica.es/robots.txt)
+`/`, `/info` eta `/info.0` soilik baimentzen ditu. Beraz, ez dira udalaren
+iragarki-taula eta hautaketa-prozesuen ondorengo agiriak arakatu. BONeko
+2.1 atalaren `bon-local` iturri agregatua martxan dago eta katalogoan
+Cabanillasekin bat datozen fitxak zeuden aurreko auditorian; hori estaldura
+partziala da. Zuzeneko estaldura `pending` mantendu da, scraper edo fitxa
+berririk gabe. Deialdi historiko horiek ez dute gaurko eskabide-epe irekirik
+edo udalaren deialdi guztien estaldurarik frogatzen.
