@@ -3998,3 +3998,37 @@ jarraituaren estaldurarik frogatzen. Ez da egungo udal-deialdirik eta haren
 agiri ofizialik egiaztatu; scraper berririk ez da gehitu eta zuzeneko
 estaldura `pending` mantendu da. Katalogoko zero bat-etortzeak eta BONeko
 azken 90 eguneko jarraipenak ez dute lanposturik eza frogatzen.
+
+## Garralda: 2026ko Garralda–Aria deialdia egiaztatuta, HTTPS eskuratu ezinik
+
+2026-12-01ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2148)
+Garralda `1150000` kodeko udalerri soil gisa identifikatu du, `P3111400B`
+IFZarekin, eta `www.garralda.es` webgunea adierazi du. Udalaren
+[HTTP hasiera-orriak](http://www.garralda.es/) eta
+[`robots.txt`](http://www.garralda.es/robots.txt) fitxategiak HTTP 200 itzuli
+dute; azkenak `/wp-admin/` soilik baztertzen du. HTTPS hasiera-orriak eta
+`robots.txt` fitxategiak konexioa eten dute, eta webeko kontsultak 502 eman du.
+
+[Udalaren 2026-03-17ko iragarkiak](http://www.garralda.es/noticias/condicionado-para-cubrir-temporalmente-y-en-regimen-administrativo-la-plaza-de-secretaria/)
+[oinarrien onespen-ebazpena](http://www.garralda.es/wp-content/uploads/2026/03/RESOLUCION-APROBACION-BASES-OINARRIAK-ONARTZEKO-EBAZPENA.pdf)
+eta [hautaketa-oinarriak](http://www.garralda.es/wp-content/uploads/2026/03/BASES-CONVOCATORIA-SECRETARIA-INTERVENCION-IDAZKARITZA-KONTU-HARTZAILETZA-DEIALDIAREN-OINARRIAK-.pdf)
+lotzen ditu. Bi PDFak HTTP 200 erantzunez irakurri dira; SHA-256ak, hurrenez
+hurren, `36012b1446fab6ec49bd0ece88e8629678013fbff631db2ac9db4eb16084d1da`
+eta `937d5f35e65d284d79d98be422de8cc21faedd87b675bda2ae7b7eda178c7bda`
+dira. Garralda–Aria udalen elkarteak idazkaritza-kontuhartzailetzako plaza
+aldi baterako bete eta zerrenda osatzeko lehiaketa-oposizioa deitu zuen.
+Oinarriek A maila, adierazitako zuzenbide edo zientzia politiko/soziologiako
+titulazioak eta nahitaezko C1 euskara zehazten dituzte. Eskabideak aurkezteko
+epea 2026-03-26ko 14:00etan amaitu zen. Oinarrien 6. atalean 40 galderako
+proba eta haren gaiak daude.
+
+[2026-03-27ko behin betiko zerrendaren ebazpenak](http://www.garralda.es/wp-content/uploads/2026/03/Resolucion-7-2026-AYUNTAMIENTO-DE-GARRALDA_-APROBACION-LISTA-DEFINITIVA.pdf)
+(HTTP 200; SHA-256:
+`8ff65bd49791b5575c2f67fdc52b14aad32964922d7b2679529bce5ee6d92690`)
+eskabide-fasea amaitu zela baieztatzen du. [Apirileko udal-orriak](http://www.garralda.es/noticias/plaza-secretaria-intervencion/)
+hautaketa-akta lotzen du. 2024ko Garralda–Aria prozesua beste deialdi
+historiko bat da. Gaur egungo `OfficialClient`-ek HTTPS URLak soilik onartzen
+dituenez, ez da HTTP hutseko udal-iturrirako scraperra gehitu. Elkartea da
+deitzailea, eta haren deialdia ez da Garralda udalerriari bakarrik esleitu.
+Udalaren gainerako deialdien zuzeneko estaldura `pending` da; katalogoko
+zero bat-etortzeak eta BONeko 90 eguneko jarraipenak ez dute haien eza frogatzen.
