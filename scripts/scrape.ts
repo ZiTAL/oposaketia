@@ -109,6 +109,7 @@ import {scrapeBakaikuServices2023} from './scrapers/bakaiku-services-2023';
 import {scrapeEtxarriAux} from './scrapers/etxarri-aux';
 import {scrapeEtxalarCleaner} from './scrapers/etxalar-cleaner-2025';
 import {scrapeEtxauri2026} from './scrapers/etxauri-2026';
+import {scrapeErro2026} from './scrapers/erro-2026';
 import {scrapeEzcabarte2025} from './scrapers/ezcabarte-2025';
 import {scrapeIturmendi2025} from './scrapers/iturmendi-2025';
 import {scrapeIsaba} from './scrapers/isaba';
@@ -201,6 +202,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'etxarri-aux':()=>scrapeEtxarriAux(client,now),
           'etxalar-cleaner-2025':()=>scrapeEtxalarCleaner(client,now),
           'etxauri-2026':()=>scrapeEtxauri2026(client,now),
+          'erro-2026':()=>scrapeErro2026(client,now),
           'ezcabarte-2025':()=>scrapeEzcabarte2025(client,now),
           'iturmendi-2025':()=>scrapeIturmendi2025(client,now),
           isaba:()=>scrapeIsaba(client,now),

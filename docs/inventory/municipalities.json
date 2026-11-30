@@ -4458,12 +4458,13 @@
     "name": "ERRO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31092",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "erro-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -4493,6 +4494,25 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T19:11:39Z",
+      "url": "https://bon.navarra.es/es/boletin/-/sumario/2026/52",
+      "outcome": "two-2026-historical-calls-connected-partial",
+      "note": "The Navarra local-entity register lists www.erro.es for Erro. The municipal home page was reachable and its 2026-11-20 cleaning page publishes tribunal result/appointment PDFs, confirming that the cleaning selection is historical. BON 52/2026 section 2.1 publishes two original Erro calls with complete bases and annexed syllabi: one fixed-discontinuous multiple-services post and one part-time cleaning post plus a substitute list. Both bases require Graduado Escolar, first-degree vocational training or equivalent and a valid class B driving licence; only the multiple-services call explicitly requires Basque B2. Both set a relative 30-calendar-day application period after publication on 2026-03-12. The connector keeps absolute deadline null and marks both historical calls closed. The cleaning bases contain an internal position-label inconsistency in clause 1.2; the heading and clause 1.1 identify cleaning, and the scraper does not use that inconsistent label. The municipal electronic notice board is excluded by robots.txt and was not crawled. This connector covers only these two published calls; the 90-day bon-local monitor and prior two aggregate catalogue matches do not prove complete municipal coverage.",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2012",
+      "directorySha256": "42404d60e3cc0bcaa1cd2a91ed53916d07f934a41ba2054e6503bb27dcf5267c",
+      "municipalUrl": "https://www.erro.es/",
+      "municipalSha256": "759ef3c72957ed8538a6f7bda1975c8e24d44ed05b59d8fa8415d99b5413f4bc",
+      "municipalNoticeUrl": "https://www.erro.es/noticias/convocatoria-provision-concurso-oposicion-para-una-plaza-de-personal-de-limpieza/",
+      "municipalNoticeSha256": "990567ae22391eed1d0081915ca804d27d6a2641fb88c5faaa0da288d67d457e",
+      "bulletinSha256": "8db8aa4ca08f43c2e854e7166e13b6ebd72b5aef02da00849b3833643b77cd70",
+      "servicesBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/52/23",
+      "servicesBasesSha256": "ecfd28532c8b9a001ba3af28da43e450c11a4860ed219a1d02869aa02ad504e3",
+      "cleaningBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/52/24",
+      "cleaningBasesSha256": "6f5006ab61b96a68edde1d4092651cdda069a31cb6652e58d9710b608058a710",
+      "robotsUrl": "https://sedeelectronica.erro.es/robots.txt",
+      "robotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600"
     }
   },
   {

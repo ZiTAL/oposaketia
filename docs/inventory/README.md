@@ -3593,3 +3593,38 @@ irekita dagoela ondorioztatu. Ez da udalaren deialdirik agiri ofizial
 eskuragarriekin egiaztatu, eta ez da scraper edo katalogoko fitxarik gehitu.
 Zuzeneko estaldura `pending` dago; aurreko auditorian zero bat-etortzeak eta
 BONeko azken iragarkien jarraipenak ez dute lanposturik eza frogatzen.
+
+## Erro: 2026ko bi deialdi historiko, oinarri osoekin
+
+2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2012)
+Erroko Udala eta `www.erro.es` webgunea identifikatu ditu (HTTP 200; SHA-256:
+`42404d60e3cc0bcaa1cd2a91ed53916d07f934a41ba2054e6503bb27dcf5267c`).
+[Udalaren hasiera](https://www.erro.es/) eskuratu da (HTTP 200; SHA-256:
+`759ef3c72957ed8538a6f7bda1975c8e24d44ed05b59d8fa8415d99b5413f4bc`).
+[2026-11-20ko garbiketako albisteak](https://www.erro.es/noticias/convocatoria-provision-concurso-oposicion-para-una-plaza-de-personal-de-limpieza/)
+epaimahaiaren emaitzen eta izendapen-proposamenaren agiriak lotzen ditu (HTTP
+200; SHA-256: `990567ae22391eed1d0081915ca804d27d6a2641fb88c5faaa0da288d67d457e`).
+
+[BON 52/2026ko 2.1 atalak](https://bon.navarra.es/es/boletin/-/sumario/2026/52)
+(HTTP 200; SHA-256: `8db8aa4ca08f43c2e854e7166e13b6ebd72b5aef02da00849b3833643b77cd70`)
+udalaren bi jatorrizko deialdi argitaratu zituen 2026-03-12an:
+[brigadako zerbitzu anitzetako plaza](https://bon.navarra.es/es/anuncio/-/texto/2026/52/23)
+(SHA-256: `ecfd28532c8b9a001ba3af28da43e450c11a4860ed219a1d02869aa02ad504e3`)
+eta [garbiketako plaza eta ordezkapen-zerrenda](https://bon.navarra.es/es/anuncio/-/texto/2026/52/24)
+(SHA-256: `6f5006ab61b96a68edde1d4092651cdda069a31cb6652e58d9710b608058a710`).
+Oinarri biek Eskola Graduatua, lehen mailako LH edo baliokidea eta indarreko
+B gidabaimena eskatzen dituzte. Zerbitzu anitzetako plazak B2 euskera ere
+eskatzen du. Garbiketako oinarrien 1.2 atalak lanpostuaren izena nahasten du;
+goiburuak eta 1.1 atalak garbiketako plaza identifikatzen dute. Bi oinarriek
+zerrendatutako gaiak agiri ofizialetik jasotzen dira.
+
+`erro-2026` konektoreak bi deialdi historiko horiek irakurtzen ditu, BONeko
+zenbakia, atala, deitzailea, izenburua eta oinarrien giltzarriak egiaztatuz.
+Eskabideetarako argitaratutako epea hogeita hamar egun naturalekoa zen,
+argitalpenaren biharamunetik; ez da amaiera-data absoluturik kalkulatzen.
+Bi prozesuak itxita daude. `bon-local` iturriaren azken 90 eguneko leihoa
+martxoko agiri hauetatik kanpo dago. [Egoitza elektronikoaren robots.txt](https://sedeelectronica.erro.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` baztertzen du; ez da taula arakatu. Beste udal-deialdiak
+berrikusteko daude, eta zuzeneko estaldura `connected-partial` da.
