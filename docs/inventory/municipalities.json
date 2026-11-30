@@ -5092,16 +5092,17 @@
     "name": "FONTELLAS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31106",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "fontellas-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko 30/2026 udal-deialdi historikoa lotuta; udaleko gainerako enplegu-iturriak berrikusteko daude.",
     "aliases": [
       "Fontellas"
     ],
@@ -5112,6 +5113,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:39:14.572Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-11-30T21:23:32Z",
+      "url": "https://www.fontellas.es/contratacion-empleado-servicios-multiples-agosto-2026/",
+      "outcome": "one-historical-municipal-call-with-official-bases",
+      "note": "The municipal page (HTTP 200; raw HTML SHA-256 321e03c7169a156445fbad47f94bed61967850eb4a01f2670c63210f3a89b9ee) links its mayoral resolution 30/2026 PDF (HTTP 200; SHA-256 fdb86c4b4ab156b6b1ff993dcaede19dd1ebad2f14af213e23b668c63477ee3d). The bases identify one temporary level E services post, a school-attendance certificate or equivalent, experience-based selection, and a 19 August 2026 deadline. A school-attendance certificate is not mapped to ESO. No examination syllabus is published. The period is closed. The employment archive lists other historic calls and includes non-municipal items; these and the electronic office are not covered. The prior aggregate name match does not establish full direct coverage. Site robots.txt (HTTP 200; SHA-256 f8662b04a395312dc098f61b42a548b33367e5e07973fc38a798c9c0481de7d2) allows the page and PDF."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

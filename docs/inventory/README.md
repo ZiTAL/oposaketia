@@ -3776,3 +3776,32 @@ badaude, besteak beste zuzendari-orientatzailearena eta administrari
 laguntzailearena; konektore honek ez ditu horiek edo egoitza elektronikoa
 estaltzen. Zuzeneko estaldura `connected-partial` da. Aurreko auditorian
 izenez bat zetozen bi fitxek ez dute estaldura osoa frogatzen.
+
+## Fontellas: 2026ko aldi baterako zerbitzu anitzeko kontratazioa
+
+2026-11-30ean [udalaren kontratazio-orriak](https://www.fontellas.es/contratacion-empleado-servicios-multiples-agosto-2026/)
+(HTTP 200; HTMLaren SHA-256:
+`321e03c7169a156445fbad47f94bed61967850eb4a01f2670c63210f3a89b9ee`)
+[30/2026 Alkatetza Ebazpenaren oinarri PDFa](https://www.fontellas.es/wp-content/uploads/2026/08/Resolucion-de-Alcaldia-30-206-bases-contratacion-personal-servcios-multiples-brigada-municipal-por-acumulacion-de-trabajo.pdf)
+lotzen du (HTTP 200; PDFaren SHA-256:
+`fdb86c4b4ab156b6b1ff993dcaede19dd1ebad2f14af213e23b668c63477ee3d`).
+[Webguneko `robots.txt`](https://www.fontellas.es/robots.txt) fitxategiak (HTTP
+200; SHA-256: `f8662b04a395312dc098f61b42a548b33367e5e07973fc38a798c9c0481de7d2`)
+orri eta PDF horiek baimentzen ditu.
+
+Oinarriek udal-brigadako E mailako zerbitzu anitzeko langile baten aldi
+baterako kontratazioa deitzen dute, lan-pilaketagatik. Gutxienez
+eskola-ziurtagiria edo baliokidea eskatzen dute; ziurtagiri hori ez da DBHko
+graduatuarekin parekatu. Esperientzia baloratzen da, eta ez da azterketako
+gai-zerrendarik argitaratzen. Eskabideak 2026-08-19ko 14:00ak arte aurkez
+zitezkeen; epea itxita dago.
+
+`fontellas-services-2026` konektoreak udal-orria eta lotutako PDF ofiziala
+egiaztatu eta deialdi historiko hori bakarrik jasotzen du. Udalaren enplegu
+artxiboan beste prozesu batzuk daude, baita udalaz kanpoko iragarkiak ere;
+horiek eta egoitza elektronikoa berrikusteko daude. Zuzeneko estaldura
+`connected-partial` da. Aurreko auditorian izenarekin bat datorren fitxak ez
+du estaldura osoa frogatzen.
+Benetako bilketak fitxa bat eta zero gorabehera eman ditu; fitxa horren
+esportazioarekin egindako inbentario-auditorian Fontellasko erregistro bat
+aurkitu da (895 sarreretatik), katalogo osoa ordezkatu gabe.
