@@ -1488,7 +1488,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "IVFren orri ofizialek Finkatuz sozietate publiko gisa identifikatzen dute. IVFren gardentasun-orriko enplegu-adierazpena IVFrena da; ez da Finkatuzen langile-deialdi eta hautaketa-agiri egiaztaturik aurkitu. Zuzeneko estaldura pending da.",
     "websiteFromDirectory": "https://ivf-fei.euskadi.eus/informacion/ivf/transparencia/webivf00-cnt/es/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/finkatze-kapitala-finkatuz-s-a/web01-a2ogafin/es/",
     "websiteDirectoryName": "Finkatze Kapitala Finkatuz, S.A.",
@@ -1499,6 +1499,15 @@
       "checkedAt": "2026-11-19T08:27:07.536Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-01",
+      "status": "official-source-reviewed-no-finkatuz-call-verified",
+      "officialEntityUrl": "https://www.ivf-fei.euskadi.eus/informacion/finkatuz/webivf00-cnt/es/",
+      "officialEntitySha256": "4716b8f5adcb2e138ad0dfcdbe7ec86e0faf981284489df3fbcb2d9fcba2edba",
+      "ivfTransparencyUrl": "https://www.ivf-fei.euskadi.eus/informacion/ivf/transparencia/webivf00-cnt/es/",
+      "ivfTransparencySha256": "11abe8e7b72124246c4818eca3702e1150ae4be512eac465c8c4af5e7a7a423f",
+      "note": "Both official pages returned HTTP 200. The Finkatuz page identifies the company as a public investment vehicle and links its statutes, but has no staff recruitment notice. The transparency page separately names IVF as the reporting entity; its employment heading says there are currently no active selection processes. This IVF statement cannot be assigned to Finkatuz or taken as proof of no vacancies. No Finkatuz staff call with official selection documents was verified, so no scraper or catalogue record was added. Direct employment coverage remains pending."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
