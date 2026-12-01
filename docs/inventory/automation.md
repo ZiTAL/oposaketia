@@ -16,11 +16,18 @@ Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
 Codexek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
 osoa eta commit bakarra badaude, scriptak `main` adarrera bidaltzen du eta
 tokiko checkout-a eguneratzen du. Ondoren, Podmanen `app` eta `scraper` irudiak
-berreraikitzen ditu, `app`, `scraper` eta `web` edukiontziak birsortzen ditu,
+behar denean berreraikitzen ditu, aldatutako zerbitzuak birsortzen ditu,
 eta `/health` erantzuna egiaztatzen du. Datu-basea eta bolumen iraunkorrak ez
 ditu birsortzen. Scraper berriak abioan hasten du lehen bilketa; fitxak bilketa
 amaitutakoan agertzen dira. Akatsa edo saio erdiko muga gertatuz gero, ez da
 push egiten. `codex.sh` fitxategi lokala ukitu gabe mantentzen da.
+
+Dokumentazio hutseko berrikuspenek ez dute exekutatzen ari den kodea aldatzen,
+eta ez dute edukiontzirik berreraikitzen. Scraper-aren kodea soilik aldatu bada,
+`scraper` edukiontzia bakarrik berreraikitzen da. Web-kodea aldatu bada,
+`app`, `scraper` eta `web` berreraikitzen dira. Lehenik `scraper`-aren uneko
+bilketa amaitzeko itxaroten da, webgunea martxan dela; ondoren bakarrik
+birsortzen dira behar diren zerbitzuak.
 
 Podman Compose 1.3.0 bertsioan `--force-recreate` aukerak menpekotasunak ere
 ukitu ditzake. Scriptak Compose konfigurazioaren aldi baterako kopia pribatu

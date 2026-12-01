@@ -91,8 +91,21 @@ def codex_available():
             process.wait()
 
 
-def deploy_containers():
-    """Build both application images, recreate services, and verify the web."""
+def services_for_changes(paths):
+    """Select only containers whose running code can change in this increment."""
+    runtime = [path for path in paths if not path.startswith("docs/")]
+    if not runtime:
+        return ()
+    app_prefixes = ("src/", "public/", "docker/")
+    app_files = {"package.json", "package-lock.json", "next.config.ts",
+                 "scripts/prepare-swagger.mjs"}
+    if any(path.startswith(app_prefixes) or path in app_files for path in runtime):
+        return ("app", "scraper", "web")
+    return ("scraper",)
+
+
+def deploy_containers(services=("app", "scraper", "web")):
+    """Build changed application images, recreate services, and verify the web."""
     environment_file = REPO / "docker" / ".env"
     if not environment_file.is_file():
         raise FileNotFoundError(f"Missing deployment configuration: {environment_file}")
@@ -104,8 +117,10 @@ def deploy_containers():
             raise FileNotFoundError(f"Missing build certificate: {certificate}")
         compose.extend(["-f", str(REPO / "docker" / "docker-compose.proxy.yml")])
 
-    for target, tag in (("runner", "oposaketia_app"),
-                        ("importer", "oposaketia-importer:local")):
+    targets = [("importer", "oposaketia-importer:local")]
+    if "app" in services:
+        targets.insert(0, ("runner", "oposaketia_app"))
+    for target, tag in targets:
         command = ["podman", "build", "--network", "host"]
         if certificate:
             command.extend(["--secret", f"id=npm_ca,src={certificate}"])
@@ -118,19 +133,20 @@ def deploy_containers():
     # --no-deps. Remove the db dependency from a private deployment-only copy.
     resolved = yaml.safe_load(run(*compose, "config"))
     resolved["services"] = {name: resolved["services"][name]
-                            for name in ("app", "scraper", "web", "db")}
-    for name in ("app", "scraper", "web"):
+                            for name in (*services, "db")}
+    for name in services:
         resolved["services"][name].pop("build", None)
         dependencies = resolved["services"][name].get("depends_on", {})
         dependencies.pop("db", None)
         if not dependencies:
             resolved["services"][name].pop("depends_on", None)
-    web_volumes = resolved["services"]["web"].get("volumes", [])
-    resolved["services"]["web"]["volumes"] = [
-        str((REPO / "docker" / mount[2:].split(":", 1)[0]).resolve())
-        + ":" + mount.split(":", 1)[1] if mount.startswith("./") else mount
-        for mount in web_volumes
-    ]
+    if "web" in services:
+        web_volumes = resolved["services"]["web"].get("volumes", [])
+        resolved["services"]["web"]["volumes"] = [
+            str((REPO / "docker" / mount[2:].split(":", 1)[0]).resolve())
+            + ":" + mount.split(":", 1)[1] if mount.startswith("./") else mount
+            for mount in web_volumes
+        ]
     with tempfile.NamedTemporaryFile(mode="w", prefix="deploy-", suffix=".yml",
                                      dir=STATE, delete=False) as temporary:
         os.fchmod(temporary.fileno(), 0o600)
@@ -139,12 +155,17 @@ def deploy_containers():
     try:
         database_before = run("podman", "inspect", "oposaketia_db_1",
                               "--format", "{{.Id}} {{.State.StartedAt}}")
-        print("Recreating app, scraper and web containers", flush=True)
+        # A collection can take several minutes. Keep the public web online
+        # while waiting for the scraper to finish its current cycle.
+        print("Waiting for the current scraper run before deployment", flush=True)
+        subprocess.run(["podman", "stop", "-t", "600", "oposaketia_scraper_1"],
+                       cwd=REPO, check=True, timeout=11 * 60)
+        print(f"Recreating {', '.join(services)} containers", flush=True)
         subprocess.run(["podman-compose", "--env-file", str(environment_file),
                         "-f", str(deployment_config), "up", "-d", "--no-build",
-                        "--no-deps", "--force-recreate", "-t", "600",
-                        "app", "scraper", "web"],
-                       cwd=REPO, check=True, timeout=15 * 60)
+                        "--no-deps", "--force-recreate", "-t", "30",
+                        *services],
+                       cwd=REPO, check=True, timeout=5 * 60)
     finally:
         deployment_config.unlink(missing_ok=True)
     database_after = run("podman", "inspect", "oposaketia_db_1",
@@ -192,7 +213,10 @@ def continue_inventory():
     if PENDING_DEPLOY.exists():
         print(f"Retrying deployment of {PENDING_DEPLOY.read_text().strip()}",
               flush=True)
-        deploy_containers()
+        paths = run("git", "diff", "--name-only", "HEAD^", "HEAD").splitlines()
+        services = services_for_changes(paths)
+        if services:
+            deploy_containers(services)
         PENDING_DEPLOY.unlink()
         return True
 
@@ -237,13 +261,20 @@ def continue_inventory():
             print(f"Unexpected commit author: {author}; no push")
             return False
 
+        changed_paths = run("git", "diff", "--name-only", start, "HEAD",
+                            cwd=worktree).splitlines()
+        services = services_for_changes(changed_paths)
         run("git", "push", "origin", "HEAD:refs/heads/main", cwd=worktree)
-        PENDING_DEPLOY.write_text(run("git", "rev-parse", "HEAD", cwd=worktree) + "\n")
+        if services:
+            PENDING_DEPLOY.write_text(run("git", "rev-parse", "HEAD", cwd=worktree) + "\n")
         run("git", "fetch", "origin", "main")
         run("git", "merge", "--ff-only", "origin/main")
         print(f"Pushed {run('git', 'rev-parse', '--short', 'HEAD')}")
-        deploy_containers()
-        PENDING_DEPLOY.unlink()
+        if services:
+            deploy_containers(services)
+            PENDING_DEPLOY.unlink()
+        else:
+            print("Documentation-only increment; no container rebuild needed")
         return True
     finally:
         if added:
