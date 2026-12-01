@@ -1361,16 +1361,29 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Erregistro ofizialak sozietate bereizia dela eta Euskotrenen webgunea erabiltzen duela baieztatzen du. Bertako enplegu-deialdiaren PDFak EUSKOTREN izendatzen du, ez Euskotren Participaciones; ez da sozietate honi egotzitako deialdirik eta oinarririk egiaztatu. Zuzeneko estaldura pending da.",
     "websiteFromDirectory": "https://euskotren.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/",
     "websiteDirectoryName": "Euskotren Participaciones, S.A.",
     "websiteDirectoryCheckedAt": "2026-11-20T13:59:35.566Z",
     "websiteDirectoryStatus": "verified",
     "employmentDiscovery": {
-      "status": "no-link-found",
-      "checkedAt": "2026-11-19T08:27:05.940Z",
-      "candidates": []
+      "status": "candidates-found",
+      "checkedAt": "2026-12-01T05:50:19Z",
+      "candidates": [
+        {
+          "title": "Trabaja en Euskotren (atari partekatua; deitzailea egiaztatu behar da)",
+          "url": "https://euskotren.euskadi.eus/etren-trabaja-con-nosotros/webetren01-content/es/"
+        }
+      ]
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-01T05:50:19Z",
+      "status": "shared-parent-source-no-attributed-call",
+      "officialIdentityUrl": "https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/",
+      "sharedEmploymentUrl": "https://euskotren.euskadi.eus/etren-trabaja-con-nosotros/webetren01-content/es/",
+      "excludedCallDocumentUrl": "https://euskotren.euskadi.eus/contenidos/informacion/etren_transp_trabaja/es_def/adjuntos/ANUNCIO-DEFINITIVO-WEB.pdf",
+      "note": "Erakundearen fitxa ofiziala HTTP 200 bidez irakurri da: Euskotren Participaciones, S.A. merkataritza-sozietatea da eta Euskotrenen webgunea ematen du (SHA-256 ce470643752af19df4859ddf5cb93d5aaa319e45cf47eaef8556ac84ee6af1d3). Gardentasun-atariaren antzinako /trabaja-con-nosotros bideak Euskotrenen atari berrira birbideratzen du; bertako Trabaja en Euskotren orria HTTP 200 da (SHA-256 24c79e6392129c8d3f465d3a2a4037afc113e63ed96f66d1880e6838359cf5df). Lotutako 2023ko agenteen iragarkiaren PDFa HTTP 200 da (SHA-256 ca5ad118836d602fcd4461c51fd18f0a8b4af9a5270b3001f8d61a1bc62c81ae); deitzaile gisa EUSKOTREN dio, ez Euskotren Participaciones. Izen-emate epea 2023koa eta amaitua da. 2024ko kontu ofizialek sozietatea Eusko Trenbideak-Ferrocarriles Vascos S.A.U.ren %100eko partaidetzakoa dela berresten dute. Webgunea partekatzeak ez du enplegatzailea berdina dela frogatzen. Ez da sozietate honi espresuki egotzitako deialdi eta oinarririk egiaztatu; ez da fitxarik inportatu eta berrikuspenak ez du eskaintzarik eza edo estaldura osoa frogatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

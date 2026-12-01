@@ -4595,3 +4595,29 @@ Ez da udalaren zuzeneko enplegu-iturria edo oinarri ofizialak dituen
 hautaketa-deialdirik egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
 zuzeneko estaldura `pending` da. BONeko 90 eguneko jarraipenean bat-etortzerik
 ez izateak ez du lanposturik eza frogatzen.
+
+## Euskotren Participaciones: sozietatearen eta enplegu-deitzailearen bereizketa
+
+2026-12-01ean [Euskotren Participaciones, S.A.ren fitxa ofiziala](https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/)
+irakurri da (HTTP 200; SHA-256:
+`ce470643752af19df4859ddf5cb93d5aaa319e45cf47eaef8556ac84ee6af1d3`).
+Merkataritza-sozietate bereizia da, eta fitxak Euskotrenen webgunea adierazten
+du. [2024ko urteko kontuek](https://www.euskadi.eus/contenidos/informacion/cuentas_anuales_ee_sspp_2024/es_def/adjuntos/2024/3_4_2_EUSKOTREN_PARTICIP.pdf)
+Eusko Trenbideak-Ferrocarriles Vascos S.A.U.ren %100eko partaidetzakoa dela
+jasotzen dute.
+
+Gardentasun-atariaren `trabaja-con-nosotros` helbide zaharrak atari berrira
+birbideratzen du. [Trabaja en Euskotren orria](https://euskotren.euskadi.eus/etren-trabaja-con-nosotros/webetren01-content/es/)
+irakurri da (HTTP 200; SHA-256:
+`24c79e6392129c8d3f465d3a2a4037afc113e63ed96f66d1880e6838359cf5df`).
+Bertan lotutako [lineako eta geltokiko agenteen iragarki ofizialaren PDFa](https://euskotren.euskadi.eus/contenidos/informacion/etren_transp_trabaja/es_def/adjuntos/ANUNCIO-DEFINITIVO-WEB.pdf)
+ere irakurri da (HTTP 200; SHA-256:
+`ca5ad118836d602fcd4461c51fd18f0a8b4af9a5270b3001f8d61a1bc62c81ae`).
+PDFak **EUSKOTREN** izendatzen du deitzaile, ez Euskotren Participaciones;
+eskabide-epea 2023ko azaroaren 1etik 16ra zen. Ez da deialdi hori bigarren
+sozietateari esleitu.
+
+Ez da Euskotren Participacionesi berariaz egotzitako hautaketa-deialdirik
+eta haren oinarririk egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
+erakundearen zuzeneko enplegu-estaldura `pending` da. Orrialde partekatua eta
+berrikusitako dokumentuak ez dira deialdirik ezaren edo estaldura osoaren froga.
