@@ -7504,6 +7504,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T13:00:00Z",
+      "url": "https://liedena.es/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The official local-entity registry identifies Liédena (code 1550000) and lists www.liedena.es. The municipal home page, news page and council-minutes index returned HTTP 200; their visible navigation has no staff employment section. The 2023-05-25 council minutes (official municipal PDF) record approval of bases for lifeguards, a multi-service worker, and pool reception/cleaning staff, an accepted-candidates list for stabilization, and a permanent staff appointment, but do not contain the underlying selection bases or complete call documents. The electronic seat identifies the council in search results, but its robots.txt disallows all paths except /, /info and /info.0; a direct /info.0 request redirected and timed out. No verified call with official selection documents was available for a scraper. Direct coverage remains pending; this limited review does not establish an absence of current or past vacancies."
     }
   },
   {

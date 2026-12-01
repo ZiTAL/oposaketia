@@ -4994,6 +4994,38 @@ ez du udal-deialdirik eza frogatzen.
 
 `lezaun-services-2025` konektoreak deialdi historiko hori bakarrik estaltzen du. Ez du udalaren beste deialdirik edo une honetako lanpostu hutsik egiaztatzen. Fitxa bakarreko auditorian Lezaun izen-parekatzea baieztatu da (895 sarreretatik 1). 2026-12-01eko produkzioko katalogo-auditoriak 2.465 fitxa irakurri ditu; Lezaunentzat `euskadi` iturriko fitxa bat aurkitu du, baina konektore berriaren fitxa oraindik ez da inportatu.
 
+## Liédena: udal-aktetan deialdiak aipatuak, oinarriak egiaztatu gabe
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2394)
+Liédena `1550000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `382810a35e2533cfaea467320d3e2c884562fb3185b4eb5e3b253f5613cb8f16`)
+eta `www.liedena.es` webgunea adierazten du. [Udalaren hasierako orria](https://liedena.es/)
+(HTTP 200; SHA-256: `4a52d15d316e45acf0f9e09a32e8d3c631ce7666130cb6671586d4dfe2fdcd59`),
+[albisteak](https://liedena.es/index.php/actualidad/noticias/)
+(HTTP 200; SHA-256: `c8aa02d4794dc9b5ca68a708d57393f9ae2c21084418cbbfef4af5333a957aa0`)
+eta [udal-akten aurkibidea](https://liedena.es/index.php/ayuntamiento/actas-municipales/)
+(HTTP 200; SHA-256: `3b8ecdd478f3c8c407ce086be9ee329a91bb3bbc30bad63b46b40d9c0a2d09ca`)
+kontsultatu dira. Ikusgai dagoen menuak ez du langileentzako enplegu-atalik.
+
+[2023-05-25eko udal-aktak](https://liedena.es/wp-content/uploads/2023/06/20230615_ACTA-DEL-PLENO-2023-0005-Acta-de-25-05-2023.pdf)
+(HTTP 200; PDFaren SHA-256: `34647339a8c47664879696a101f7a3a85418d3a8f001b8f2601ebb8402695ebe`)
+2023ko sorosleen, zerbitzu anitzeko langilearen eta igerilekuko harrera eta
+garbiketako langileen kontratazio-oinarrien onarpena aipatzen du, baita
+egonkortze-prozesuko onartuen zerrenda eta langile laboral finko baten
+izendapena ere. Aktak ez ditu hautaketa-oinarriak
+edo deialdien agiri osoak jasotzen; ezin dira baldintzak, epeak edo gaiak
+bertatik ondorioztatu. [Egoitza elektronikoaren `robots.txt` fitxategiak](https://liedena.sedelectronica.es/robots.txt)
+(HTTP 200; SHA-256: `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/`, `/info` eta `/info.0` izan ezik gainerako bideak baztertzen ditu. `/info.0`
+zuzeneko kontsulta birbideratu eta denbora-mugara iritsi da; ez da
+iragarki-taula arakatu. Ingurune honetako HTTPS ziurtagiriaren egiaztapenak
+huts egin du; goiko HTTP emaitzak `curl` bidez lortu dira, eta domeinuak
+erregistro ofizialarekin eta egoitzako bilaketa-emaitzarekin alderatu dira.
+
+Ez da oinarri ofizial egiaztatuak dituen deialdirik aurkitu, beraz ez da
+scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da;
+berrikuspen mugatu honek ez du gaurko edo iraganeko lanposturik eza frogatzen.
+
 ## El Busto: udalaren iragarki-taularako sarbidea mugatuta
 
 2026-12-01ean [Nafarroako toki-entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1873) El Busto udalerri soil gisa identifikatu du (`0610000` kodea; HTTP 200; SHA-256: `7c724f09c00adb401786826b7f1c6feeab972a48057e46574402155049f70a67`) eta `www.elbusto.es` argitaratu du. Udal-webgune horrek HTTPS bidez HTTP 403 eta «Default website / Sitio web por defecto» orria itzuli du (SHA-256: `7b3187e12afda3c81dc3906e1ba2f6f0a93517413ae14be3185b29d5ca749baa`).
