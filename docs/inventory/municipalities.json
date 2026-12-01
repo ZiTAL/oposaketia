@@ -6064,16 +6064,17 @@
     "name": "IMOTZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31126",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "imotz-gardeners-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026ko SEFYCU 306354 udal-bandoak lorezaintzako hiru peoien kontratazioa egiaztatzen du. imotz-gardeners-2026 konektoreak deialdi bakarra jasotzen du; lau udalerrien zerbitzu anitzeko zerrenda eta gainerako udal-prozesuak kanpoan daude.",
     "aliases": [
       "Imotz"
     ],
@@ -6084,6 +6085,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:39:12.932Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T03:50:00Z",
+      "url": "https://www.imotz.eus/category/convocatorias-y-subvenciones/",
+      "outcome": "single-call-connected",
+      "note": "The municipal call page and signed SEFYCU 306354 PDF returned HTTP 200. The PDF identifies Imotz municipality, three full-time three-month gardening labourer contracts, unemployment and registration with Servicio Navarro de Empleo as requirements, and a 22 May 2026 13:00 document deadline. The municipal page publishes final results; no candidate data is copied. A separate 2026 shared replacement list names Araitz, Atetz, Basaburua and Imotz and is not attributed solely to Imotz. This connector covers one historical municipal call only, not the complete archive or electronic notice board."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

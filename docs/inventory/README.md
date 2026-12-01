@@ -4356,3 +4356,35 @@ orriko Nafarroako Enplegu Zerbitzua eskualdeko zerbitzu gisa ageri da.
 Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik egiaztatu;
 scraper berririk ez da gehitu. Zuzeneko estaldura `pending` mantendu da;
 berrikusitako orriek ez dute lanpostu hutsik eza frogatzen.
+
+## Imotz: 2026ko lorezaintzako hiru peoien udal-bandoa
+
+2026-12-01ean [udalaren deialdien eta dirulaguntzen orria](https://www.imotz.eus/category/convocatorias-y-subvenciones/)
+(HTTP 200; SHA-256: `3c56fd85ca9c74bb0371f90b7e38120c44189badc7302a06eea0fcfa0d278677`)
+eta [hiru langabe kontratatzeko udal-fitxa](https://www.imotz.eus/bando-8/)
+(HTTP 200; SHA-256: `1ef099c5de997f0f426414c4e0f9e8229f1336666ccafc4c8ee9cd37c293811c`)
+irakurri dira. [Udalaren `robots.txt`](https://www.imotz.eus/robots.txt)
+(HTTP 200; SHA-256: `41f32e43af93d168d5c529521f9114c7f3dfcb6d3e105eb09c8becda349a5e61`)
+fitxategiak ez ditu orri horiek edo PDFa baztertzen.
+
+Udal-fitxak [2026ko SEFYCU 306354 bando sinatua](https://www.imotz.eus/wp-content/uploads/2026/04/Bando-contratacion-personas-desempleadas-2026-SEFYCU-306354.pdf)
+lotzen du (HTTP 200, PDF; SHA-256:
+`07d3c360b52238d5d78a3ccee619c11a35f0e659c0b0a33efe8ba57b17679b93`).
+Bandoak lanaldi osoko hiru hilabeteko hiru lorezaintza-peoi kontratatzea
+iragartzen du. Langabezian egotea eta Nafarroako Enplegu Zerbitzuan
+lorezaintzako peoi gisa izena emanda egotea eskatzen du. Zerbitzu horretako
+izena emateko aldia apirilaren 16tik 30era zen; haren zerrendako pertsonek
+maiatzaren 22ko 13:00ak arte aurkez zitzaketen agiriak. Euskara eta Imotzen
+bizitzea balorazio-irizpideak dira, ez sarbide-baldintzak. Bandoak ez du
+gutxieneko titulaziorik edo azterketako gai-zerrendarik zehazten. Udal-fitxak
+behin betiko emaitzak argitaratu ditu; ez dira hautagaien datuak kopiatu.
+
+Orriko [zerbitzu anitzeko aldi baterako zerrendaren beste deialdiak](https://www.imotz.eus/convocatoria-para-la-elaboracion-de-una-lista-para-la-contratacion-de-personal-de-servicios-multiples-en-caso-de-permisos-y-otras-situaciones-al-servicio-de-los-ayuntamientos-de-araitz-atetz-basabur/)
+[oinarriak](https://www.imotz.eus/wp-content/uploads/2026/04/Convocatoria-lista-empleado-servicios-multiples-2026-1.pdf)
+lotzen ditu (PDFa HTTP 200; SHA-256:
+`e91022db99f08b924533782e08e4eb5163f4967e8a74816afaa1253d290ca91d`).
+Oinarriek Araitz, Atetz, Basaburua eta Imotz izendatzen dituzte; ez da
+Imotzen udal-deialdi esklusibo gisa esleitu. `imotz-gardeners-2026`
+konektoreak lehen bando historiko bakarra eta haren PDFa egiaztatzen ditu.
+Ez du udalaren deialdi-artxibo osoa edo egoitza elektronikoko iragarki-taula
+estaltzen.
