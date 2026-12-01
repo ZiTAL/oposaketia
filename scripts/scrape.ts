@@ -120,6 +120,7 @@ import {scrapeBurguiServices2025} from './scrapers/burgui-services-2025';
 import {scrapeJaurrietaServices2022} from './scrapers/jaurrieta-services-2022';
 import {scrapeJavierAdmin2022} from './scrapers/javier-admin-2022';
 import {scrapeLakuntzaLibrary2024} from './scrapers/lakuntza-library-2024';
+import {scrapeLapoblacionServices2022} from './scrapers/lapoblacion-services-2022';
 import {scrapeFalcesPorters} from './scrapers/falces-porters-2026';
 import {scrapeFiteroServices} from './scrapers/fitero-services-2026';
 import {scrapeFontellasServices} from './scrapers/fontellas-services-2026';
@@ -229,6 +230,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'jaurrieta-services-2022':()=>scrapeJaurrietaServices2022(client,now),
           'javier-admin-2022':()=>scrapeJavierAdmin2022(client,now),
           'lakuntza-library-2024':()=>scrapeLakuntzaLibrary2024(client,now),
+          'lapoblacion-services-2022':()=>scrapeLapoblacionServices2022(client,now),
           'falces-porters-2026':()=>scrapeFalcesPorters(client,now),
           'fitero-services-2026':()=>scrapeFiteroServices(client,now),
           'fontellas-services-2026':()=>scrapeFontellasServices(client,now),

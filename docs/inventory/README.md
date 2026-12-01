@@ -4826,3 +4826,33 @@ zuzeneko estaldura `pending` da. Berrikuspenak ez du lanposturik eza frogatzen.
 2026-12-01eko katalogo-auditoriak 2.461 fitxa aztertu ditu eta ez du
 Lantzekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
 udal-deialdirik eza frogatzen.
+
+## Lapoblación: 2022ko zerbitzu anitzeko plaza historikoa
+
+2026-12-01ean [BON 2022/253/44ko deialdia eta oinarri osoak](https://bon.navarra.es/es/anuncio/-/texto/2022/253/44)
+irakurri dira (HTTP 200; SHA-256: `237a6b87248833a9cc6c9fa55c867f96e86921e54e189adf61ceb48054577cd5`).
+I. eranskinak Lapoblación-Meanoko Udala identifikatzen du deitzaile gisa:
+brigadako zerbitzu anitzeko plaza laboral bakarra, D mailakoa eta astean 18
+ordukoa. Eskola Graduatua edo lehen mailako LH edo baliokidea eta espainiar
+nazionalitatea eskatzen ditu. Oinarriek merezimendu-lehiaketa eta BONeko
+argitalpenaren biharamunetik 15 egun naturaleko eskaera-epea ezartzen dituzte;
+ez da azken egun absoluturik edo azterketako gai-zerrendarik ondorioztatu.
+
+[BON 2024/252/50eko izendapenak](https://bon.navarra.es/es/anuncio/-/texto/2024/252/50)
+(HTTP 200; SHA-256: `4e16dc12c7ca1d63682e8963f585b7e1d8c347171c0ad1ddf9f3abc360dffb1e`)
+prozesua amaitu dela baieztatzen du, baina «concurso-oposición» esaten du;
+2022ko oinarriak «concurso de méritos» diote. [BON 2024/8/21eko
+proposamenak](https://bon.navarra.es/es/anuncio/-/texto/2024/8/21)
+(HTTP 200; SHA-256: `7ee42f05656a7ec5d163e1b9786c3a39b97db54579ffe433207d48bd1240b993`)
+«funcionario» dio, oinarrien lan-erregimenarekin kontraesanean. `lapoblacion-services-2022`
+konektoreak jatorrizko oinarrien modalitatea eta erregimena gordetzen ditu,
+eta kontraesana fitxaren deskribapenean azaltzen du. Zuzeneko bilketan fitxa
+bat eta zero gorabehera lortu dira; fitxa bakarreko auditorian Lapoblaciónen
+izen-parekatzea baieztatu da (895 sarreretatik 1; ez da katalogo osoa).
+
+Oinarriek [udalaren egoitza elektronikoa](https://lapoblacion.sedelectronica.es/info.0)
+lotzen dute; hasierako orriak HTTP 200 itzuli du. Direktorioan argitaratutako
+`www.lapoblacion.es` udal-webguneak eta `robots.txt` fitxategiak konexioa
+berrezarri dute ingurune honetan. Konektoreak 2022ko deialdi historiko hori
+bakarrik estaltzen du; ez ditu udalaren beste deialdiak edo zuzeneko webgunea
+osorik egiaztatzen, eta ez du gaurko lanposturik eza frogatzen.
