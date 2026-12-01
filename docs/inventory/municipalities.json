@@ -8275,7 +8275,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren iragarki-taula eta robots.txt fitxategiak HTTP 403 itzuli dute; 2026ko atezainen aldi baterako zerrendaren oinarri sinatuak zuzenean egiaztatu dira, baina udal-enpleguaren zuzeneko estaldura pending dago.",
     "aliases": [
       "Milagro"
     ],
@@ -8302,6 +8302,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:59:32Z",
+      "url": "https://milagro.es/tablon-de-anuncios-del-ayuntamiento/",
+      "outcome": "municipal-document-verified-source-inaccessible",
+      "note": "The Navarra local-entity registry identifies Milagro as municipality code 1690000 and lists www.milagro.es (HTTP 200; SHA-256 fb3b97521c2db3578c127b4c002bcce618fe9a0d16444ea5eabf45ca6f6cdefe). Direct HTTPS requests to the municipal notice listing, the conserje post, and robots.txt on both bare and www hosts returned HTTP 403 (response SHA-256 5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10). The signed municipal announcement and bases PDF at https://milagro.es/wp-content/uploads/2026/03/20260305_20260304_Otros_Anuncio-y-bases-lista-conserje-2-2.pdf was directly retrieved (HTTP 200; 13 pages; SHA-256 f2c36d5b31ac4e6e537b7d413e5370a334eb6f23ad53a5796665c454afa045e6). It verifies a 2026 municipal temporary conserje candidate list by opposition, with Graduado Escolar/FP primer grado or equivalent and a 2026-03-20 13:00 application deadline, now closed. This list is not a verified number of permanent vacancies. The listing cannot be reliably monitored with the current access, so no scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate."
     }
   },
   {
