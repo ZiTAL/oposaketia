@@ -5636,16 +5636,17 @@
     "name": "GOIZUETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31117",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "goizueta-aux-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Goizuetako 2026ko administrari laguntzaileen aldi baterako zerrendaren udal-fitxa, oinarriak eta gai-zerrenda, eta 2026-11-05eko zerrendaren onarpena egiaztatu dira. Eskabide-fasea itxita dago; zuzeneko estaldura partziala da.",
     "aliases": [
       "Goizueta"
     ],
@@ -5672,6 +5673,14 @@
         "bon-local"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T01:02:56Z",
+      "url": "https://goizueta.eus/eu/orria/deialdia-administrari-laguntzailea-behin-behineko-kontrataziorako-zerrendak",
+      "outcome": "verified-call-connected",
+      "note": "The official municipal page identifies a temporary auxiliary-administrative candidate list and links its original 2026 bases PDF and the 2026-11-05 mayoral resolution approving the list. Both PDFs returned HTTP 200 and were readable. The bases require Graduado en ESO, Graduado Escolar, first-degree FP or equivalent and oral/written Euskera C1 (certificate or test); annex II has eight syllabus topics. They set an application period of 15 calendar days after BON publication, but no absolute end date is inferred here. The approval resolution establishes that applications are closed. The direct scraper covers this one call only, not the full municipal archive or new calls. The earlier discovery error was an allowlist limitation, not evidence that the site was unavailable. Bases PDF SHA-256: e1d5bdb0a68842e5e843d577b4f6a76fa6b9e626ae4008631d2c33d59e1a8f2c; approval PDF SHA-256: df927185b87b5ee401eb3beed239905f7349e2041790d41a674a4bbce9179e35.",
+      "basesUrl": "https://goizueta.eus/files/pages/2026/507764a165c0631a7598d770c6ce85f9oinarriak-convocatoria-auxiliar-administrativa-erdarazpdf.pdf",
+      "approvalUrl": "https://goizueta.eus/files/pages/2026/19bc5ec36b8e87a321d445558562aeb09-2026-11-05-152-adm-laguntzailea-kontratazio-tenporalak-zerrenden-onarpena-lan-poltsa-web-orriapdf.pdf"
     }
   },
   {

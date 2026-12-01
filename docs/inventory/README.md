@@ -4059,3 +4059,25 @@ ez da arakatu. Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik
 egiaztatu, eta ez da scraper berririk gehitu. Zuzeneko estaldura `pending`
 mantendu da; katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez
 dute egungo lanposturik eza frogatzen.
+
+## Goizueta: 2026ko administrari laguntzaileen zerrenda
+
+2026-12-01ean [Goizuetako Udalaren deialdi-orriak](https://goizueta.eus/eu/orria/deialdia-administrari-laguntzailea-behin-behineko-kontrataziorako-zerrendak)
+aldi baterako administrari laguntzaileen hautagai-zerrenda argitaratzen zuen.
+Udalaren [`robots.txt`](https://goizueta.eus/robots.txt) fitxategiak (HTTP 200)
+ez du biderik baztertzen. Orria eta bertan lotutako
+[oinarriak eta II. eranskineko gai-zerrenda](https://goizueta.eus/files/pages/2026/507764a165c0631a7598d770c6ce85f9oinarriak-convocatoria-auxiliar-administrativa-erdarazpdf.pdf)
+(HTTP 200; SHA-256: `e1d5bdb0a68842e5e843d577b4f6a76fa6b9e626ae4008631d2c33d59e1a8f2c`)
+eta [2026-11-05eko zerrendaren onarpena](https://goizueta.eus/files/pages/2026/19bc5ec36b8e87a321d445558562aeb09-2026-11-05-152-adm-laguntzailea-kontratazio-tenporalak-zerrenden-onarpena-lan-poltsa-web-orriapdf.pdf)
+(HTTP 200; SHA-256: `df927185b87b5ee401eb3beed239905f7349e2041790d41a674a4bbce9179e35`)
+zuzenean irakurri dira.
+
+Oinarriek DBHko edo Eskola Graduatuko titulua, lehen mailako LH edo baliokidea
+eta ahozko zein idatzizko C1 euskara eskatzen dituzte. II. eranskinean zortzi
+gai daude. Eskabideetarako epea BONeko iragarkiaren biharamunetik hamabost
+egun naturalekoa zen; ez da azken egun absoluturik ondorioztatu. Azaroaren
+5eko ebazpenak zerrenda onartu zuen, eta izen-ematea itxita dago.
+`goizueta-aux-2026` konektoreak deialdi bakarra egiaztatzen du, dokumentuak
+berriro irakurriz. Ez du udalaren enplegu-artxibo osoa edo deialdi berriak
+estaltzen. Aurreko prospekzioko «URL fuera de las fuentes oficiales permitidas»
+errorea URL baimenduen zerrendaren muga zen, ez udal-webgunearen akatsa.
