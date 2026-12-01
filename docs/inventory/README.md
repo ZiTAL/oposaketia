@@ -4570,3 +4570,28 @@ fitxategiak `/tablondeanuncios` baztertzen du; ez da egoitzako taula arakatu.
 Ez da udalaren beraren hautaketa-deialdirik eta oinarririk egiaztatu, eta ez
 da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da;
 berrikusitako orriek ez dute lanposturik eza frogatzen.
+
+## Izalzu / Itzaltzu: udal-webgunerik ez direktorioan, mankomunitatea bereizita
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxa](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2275)
+zuzenean irakurri da (HTTP 200; SHA-256:
+`b7b19cc9f4ce6bc19219653c8f5c8a0f3054fa0195c7ff41da7cc9a1f00d1038`).
+Izalzu / Itzaltzu `1330000` kodeko udalerri soil gisa identifikatzen du,
+baina ez du udal-webgunerik edo enplegu-ataririk argitaratzen. Inbentarioko
+web-erreferentzia hutsa ez da sarbide-akats gisa hartu.
+
+[BON 2026/193/15eko Izalzuko Udalaren iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/193/15)
+(HTTP 200; SHA-256:
+`fa4b2f7ac490c92dc800c8d1fcd2925989d09dda18e62bbe138ee766a8c4353e`)
+herri-larreen esleipenari buruzkoa da; bertako eskaera-epea ez da lanpostu
+baterako epea. [BON 2026/198/46ko plantilla-aldaketa](https://bon.navarra.es/es/anuncio/-/texto/2026/198/46)
+(HTTP 200; SHA-256:
+`57bbd23be32d6e50ad778b53ccb27ebae409105df7e37581b0957d7fb1f29d83`)
+Salazar eta Navascuésko Gizarte Zerbitzuen Mankomunitateak argitaratu du,
+ez Izalzuko Udalak. Ez du hautaketa-oinarririk edo lanpostuetarako izena
+emateko eperik jasotzen.
+
+Ez da udalaren zuzeneko enplegu-iturria edo oinarri ofizialak dituen
+hautaketa-deialdirik egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
+zuzeneko estaldura `pending` da. BONeko 90 eguneko jarraipenean bat-etortzerik
+ez izateak ez du lanposturik eza frogatzen.
