@@ -6039,6 +6039,12 @@
       "checkedAt": "2026-11-18T08:39:10.976Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T03:36:51Z",
+      "url": "https://ayuntamientodeiguzquiza.es/es/ayuntamiento",
+      "outcome": "no-municipal-call-verified",
+      "note": "The municipal home, Ayuntamiento, news and general-services pages returned HTTP 200 over HTTPS. The Ayuntamiento page links its Tablón de anuncios to https://ayuntamientodeiguzquiza.sedelectronica.es/board; that seat's robots.txt returned HTTP 200 and disallows /* except /, /info and /info.0, so the board was not crawled. The reviewed news page lists community events and a 2026 pliego by the Concejo, not a verified municipal staff selection. The general-services page lists the Servicio Navarro de Empleo as a regional service, not an Igúzquiza employment portal. No municipal call and its official selection documents were verified on the accessible pages. Direct coverage remains pending; this does not establish vacancy absence."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

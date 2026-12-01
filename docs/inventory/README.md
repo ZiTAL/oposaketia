@@ -4330,3 +4330,29 @@ konektoreak deialdi hau eta bi agiri horiek bakarrik egiaztatzen ditu; ez du
 udaleko beste deialdien estaldura osoa adierazten. [Egoitza elektronikoa](https://sedeelectronica.igantzi.eus/)
 HTTP 200 bidez irakurri da, baina [haren `robots.txt`](https://sedeelectronica.igantzi.eus/robots.txt)
 fitxategiak (HTTP 200) `/tablondeanuncios` baztertzen du; ez da taula arakatu.
+
+## Igúzquiza: udal-taularen sarbide-muga
+
+2026-12-01ean [udalaren hasiera-orria](https://ayuntamientodeiguzquiza.es/),
+[Ayuntamiento atala](https://ayuntamientodeiguzquiza.es/es/ayuntamiento),
+[albisteak](https://ayuntamientodeiguzquiza.es/es/actualidad/novedades-y-noticias)
+eta [zerbitzu orokorrak](https://ayuntamientodeiguzquiza.es/es/servicios/servicios-generales.html)
+HTTPS bidez irakurri dira (HTTP 200; Ayuntamiento atalaren SHA-256:
+`cfb9cdfc5931d17f8c6d59c2da5e550fe7e2f30b76c991310258fc161031b069`;
+albisteen SHA-256:
+`7b0d15c7cb8523873af8ecb3f1e714ac9dd609a9b49556b635a9b37c3975b140`).
+[Udal-webguneko `robots.txt`](https://ayuntamientodeiguzquiza.es/robots.txt)
+fitxategiak (HTTP 200) orri horiek baimentzen ditu.
+
+Ayuntamiento atalak «Tablón de anuncios» esteka
+[egoitza elektronikoko `/board` bidera](https://ayuntamientodeiguzquiza.sedelectronica.es/board)
+eramaten du. [Egoitzako `robots.txt`](https://ayuntamientodeiguzquiza.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/*` baztertzen du, `/`, `/info` eta `/info.0` salbu; ez da taula arakatu.
+Albisteen orrian komunitate-jarduerak eta kontzejuaren 2026ko baldintza-agiri
+bat ageri dira, ez egiaztatutako udal-langileen hautaketa-deialdia. Zerbitzuen
+orriko Nafarroako Enplegu Zerbitzua eskualdeko zerbitzu gisa ageri da.
+Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik egiaztatu;
+scraper berririk ez da gehitu. Zuzeneko estaldura `pending` mantendu da;
+berrikusitako orriek ez dute lanpostu hutsik eza frogatzen.
