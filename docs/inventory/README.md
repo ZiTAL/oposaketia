@@ -4231,3 +4231,33 @@ deialdirik eta haren hautaketa-agiri ofizialik egiaztatu, eta ez da scraper
 berririk gehitu. Zuzeneko estaldura `pending` mantendu da; orri hutsa,
 katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez dute egungo
 lanposturik eza frogatzen.
+
+## Huarte / Uharte: 2026ko atezainen deialdi egiaztatua
+
+2026-12-01ean [udalaren enplegu-orria](https://huarte.es/category/empleo-publico/)
+eta [atezainen deialdi-fitxa](https://huarte.es/noticias/convocatoria-concurso-oposicion-de-dos-plazas-de-conserje/)
+HTTPS bidez irakurri dira, konfiguratutako proxyaren CA erabiliz (HTTP 200;
+fitxaren SHA-256: `c5328a0c0aac8ddca3f82bbd4788ce9988a0d08862f6f3b9c267c9509e24d61f`).
+[`robots.txt`](https://huarte.es/robots.txt) fitxategiak (HTTP 200) ez ditu
+orri edo agiri horiek baztertzen. Aurreko prospekzioko HTTP 403 emaitza ez da
+oraingo kontsultan errepikatu.
+
+Udal-fitxak [BON 2026/221/33ko jatorrizko oinarriak eta II. eranskineko
+gai-zerrenda](https://bon.navarra.es/es/anuncio/-/texto/2026/221/33)
+lotzen ditu (HTTP 200; SHA-256:
+`df604b785a997dba3d670eb455f0e1f0257ae83f15a3df418423722344cc8fd8`).
+Lehiaketa-oposizioak atezain/zerbitzu anitzeko bi plaza ditu: bat txanda
+librean eta bestea promozio-txandan. Oinarriek Eskola Graduatua, lehen mailako
+LH edo baliokidea, udaleko 2. hizkuntza-eskakizuneko euskara eta sexu-izaerako
+delituen ziurtagiri negatiboa eskatzen dituzte. Hizkuntza-eskakizuna ez da
+MCER maila batera bihurtu, oinarriek ez baitute baliokidetasunik adierazten.
+
+[2026-1517 udal-ebazpenak](https://huarte.es/download/516/empleo-publico/26969/lista-provisional-de-admitidos-y-excluidos-conserje.pdf)
+(HTTP 200; SHA-256:
+`c2d62d63f831ccc0a0552df0ae4587194abb62cf135693f25a1e990a10024799`)
+2026-11-25ean eskaera-epea amaitu zela baieztatzen du eta onartuen eta
+baztertuen behin-behineko zerrenda argitaratzen du. Ez dira zerrendako datu
+pertsonalak katalogora kopiatu. `huarte-conserje-2026` konektoreak deialdi
+bakarra eta bere agiriak egiaztatzen ditu; izen-ematea itxita dago. Udalaren
+beste deialdiak eta enplegu-artxibo osoa kanpoan daude; orrian agertzen diren
+mankomunitateko prozesuak ez dira Huarteko Udalari esleitu.
