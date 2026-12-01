@@ -4919,3 +4919,31 @@ gaurko lanposturik eza frogatzen.
 2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
 Leache / Leatxerekin bat datorrenik aurkitu; zero emaitzak ez du
 udal-deialdirik eza frogatzen.
+
+## Legaria: udal-webgunean ez da langileen deialdirik egiaztatu
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2346)
+Legaria `1480000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `788cae4b4f4ee47536393bc923b98923eefc759c20535ead6bd7235f1743bc94`),
+eta `www.legaria.es` webgunea adierazten du.
+
+[Udalaren hasierako orria](https://www.legaria.es/portal/) (HTTP 200;
+SHA-256: `dad1d7b737a5c9a323bae6f2f75db012f1f131b006e43db5c3be9bd6c9a43023`),
+[albisteen orria](https://www.legaria.es/portal/seccion.aspx?S=18)
+(HTTP 200; SHA-256: `5b237e521c773daf91f17a18bac3e96588eba22029777ed8e9c97bc9fc23128d`),
+[udal-antolaketaren orria](https://www.legaria.es/portal/seccion.aspx?N=175)
+(HTTP 200; SHA-256: `60e934b286924e6b2a398a146fbb2296bcb9b912bfc6fde107eca9fe5bc0fd37`)
+eta [RSS jarioa](https://www.legaria.es/rss.aspx) (HTTP 200; 17 elementu;
+SHA-256: `d4f5249fb032aff65b607126a00478bc8278168eefb9af48e44dd1d8dd79d8c9`)
+irakurri dira. Ikusgai dauden menu eta albisteetan ez dago enplegu-atalik
+edo langileak hautatzeko deialdirik. `robots.txt` fitxategiak HTTP 404 itzuli du.
+
+BONeko bilaketak ez du hautaketa-oinarri ofizialak dituen Legariako
+udal-langileen deialdirik egiaztatu; izenarekin bat datozen emaitzetako
+batzuk pertsonen abizenak edo katastro-balorazioari buruzkoak dira. Ez da
+scraper edo katalogoko fitxarik gehitu; zuzeneko estaldura `pending` da.
+Berrikuspen honek ez du gaurko edo iraganeko lanposturik eza frogatzen.
+
+2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
+Legariarekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
+udal-deialdirik eza frogatzen.

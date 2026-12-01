@@ -7122,7 +7122,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea berrikusi da, baina ez da langileen deialdirik edo zuzeneko enplegu-atalik egiaztatu; estaldura pending da.",
     "aliases": [
       "Legaria"
     ],
@@ -7133,6 +7133,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:39:24.032Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T09:37:31Z",
+      "url": "https://www.legaria.es/portal/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity registry identifies Legaria as a simple municipality (code 1480000) and links www.legaria.es. Its home page, news page, municipal-organization page and RSS feed returned HTTP 200. Visible navigation and 17 RSS items have no employment or staff-selection section or call. The site's robots.txt returned HTTP 404. Searches of the official BON did not verify a Legaria municipal staff call with selection bases; name matches include unrelated people and a cadastral valuation. No scraper or catalogue record was added. Direct coverage remains pending; this review does not prove absence of vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
