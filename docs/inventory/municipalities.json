@@ -6776,10 +6776,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-01T08:38:15.503Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live audit of 2461 catalogue calls against all 895 inventory entities found no match for Lantz. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T08:37:46Z",
+      "url": "https://lantz.es/menu/",
+      "outcome": "no-municipal-staff-call-verified",
+      "note": "The Navarra local-entity register (HTTP 200; SHA-256 32d3835b2371dd848334ab4280595a6fecac576a6bb3c65552d7fc99fe96ad54) identifies Lantz as municipality 1400000 and lists www.lantz.es. The municipal home page (HTTP 200; SHA-256 58e5b4e54b8c2bdf848d2253bc48c1955e9a321644e4090303384a840d26ce83) and Municipal Services page (HTTP 200; SHA-256 6e1ab5b76014e93028cce367af00034bd61446afd23ae7c3cd80172ecb9841c1) have no explicit employment section. The latter links to Public Information (HTTP 200; SHA-256 be8fa99273114c7e94af2c39325ba55e12713fe5550e2ae13879c298fdd80db4), which displays 2022 works-contract awards rather than staff selection notices. The site sitemap (HTTP 200; SHA-256 1761c5f9aff0c643f4823cd70b8c3315f10a703a964fe0785f45df3283bff7e9) lists no employment page. Its robots.txt (HTTP 200) allows these paths. Direct HTTPS retrieval required bypassing certificate verification in this environment; the pages and municipality identity were also verified through web search. No municipal staff call with official selection bases or direct employment portal was verified. No scraper or catalogue record is added; direct coverage remains pending. This review does not prove absence of vacancies.",
+      "registerUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2309",
+      "publicInformationUrl": "https://lantz.es/informacion-publica/",
+      "sitemapUrl": "https://lantz.es/sitemap.xml"
     }
   },
   {

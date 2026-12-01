@@ -4793,3 +4793,36 @@ lanposturik eza frogatzen.
 2026-12-01eko katalogo-auditoriak 2.461 fitxa aztertu ditu eta ez du
 Lanarekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
 udal-deialdirik eza frogatzen.
+
+## Lantz: udalaren informazio publikoan ez da langileen deialdirik egiaztatu
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko Lantzeko
+fitxa](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2309)
+irakurri da (HTTP 200; SHA-256:
+`32d3835b2371dd848334ab4280595a6fecac576a6bb3c65552d7fc99fe96ad54`).
+Lantz `1400000` kodeko udalerri soil gisa identifikatzen du, eta
+`www.lantz.es` webgunea adierazten du.
+
+[Udalaren hasierako orria](https://lantz.es/) (HTTP 200; SHA-256:
+`58e5b4e54b8c2bdf848d2253bc48c1955e9a321644e4090303384a840d26ce83`)
+eta [Udal Zerbitzuak](https://lantz.es/menu/) orria (HTTP 200; SHA-256:
+`6e1ab5b76014e93028cce367af00034bd61446afd23ae7c3cd80172ecb9841c1`)
+berrikusi dira; ez dute enplegu-atal espliziturik erakusten. Bigarrenak
+[Informazio Publikoa](https://lantz.es/informacion-publica/) orrira lotzen du
+(HTTP 200; SHA-256:
+`be8fa99273114c7e94af2c39325ba55e12713fe5550e2ae13879c298fdd80db4`):
+2022ko obra-kontratuen esleipenak daude bertan, ez langileak hautatzeko
+deialdiak. [Web-mapak](https://lantz.es/sitemap.xml) (HTTP 200; SHA-256:
+`1761c5f9aff0c643f4823cd70b8c3315f10a703a964fe0785f45df3283bff7e9`)
+ez du enplegu-orririk zerrendatzen; `robots.txt` fitxategiak bide horiek
+baimentzen ditu.
+
+Ingurune honetako HTTPS ziurtagiriaren egiaztapenak huts egin du zuzeneko
+irakurketan; udalaren orriak eta nortasuna web-bilaketan ere egiaztatu dira.
+Ez da hautaketa-oinarri ofizialak dituen udal-langileen deialdirik edo zuzeneko
+enplegu-ataririk egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
+zuzeneko estaldura `pending` da. Berrikuspenak ez du lanposturik eza frogatzen.
+
+2026-12-01eko katalogo-auditoriak 2.461 fitxa aztertu ditu eta ez du
+Lantzekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
+udal-deialdirik eza frogatzen.
