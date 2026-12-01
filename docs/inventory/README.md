@@ -5471,3 +5471,37 @@ udal-enpleguaren estaldura osoa edo egungo plaza hutsik eza frogatzen.
 `bon-local` fitxa bat aurkitu du. Konektorearen fitxa bakarrarekin egindako
 auditoretza bereiziak udal-parekatze bat egiaztatu du; ez da katalogoko egoera
 hedatu gisa aurkezten.
+
+## Monreal / Elo: udal-webgunea eta mankomunitatearen eskaintzak
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1720000)
+Monreal / Elo `1720000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `9c8a68f71473ae2ad89badb02d731f9d3467644e59eef1473a4059e367bd2ac6`)
+eta `www.izaga.es` argitaratzen du. Azken domeinu horren eta haren `robots.txt`
+fitxategiaren HTTPS kontsultetan konexioa berrezarri da. [Monreal/Elo udalaren
+webguneak](https://monrealnavarra.es/) udala identifikatzen du (HTTP 200;
+SHA-256: `54974545ee80b2792b799ac169b2066766a5f7ad72516b926bf770d1e934c6bb`).
+Haren [`robots.txt`](https://monrealnavarra.es/robots.txt) fitxategiak (HTTP
+200; SHA-256: `4df1d2c39c424cf63b9cd6f5770e2212824b856fbc4a8540ff638f9e77faf069`)
+orri eta PDF publikoen kontsulta baimentzen du.
+
+[Enplegu kategoriaren](https://monrealnavarra.es/category/empleo) lehen bi
+orriek (HTTP 200; SHA-256:
+`cc8cef1e27cd0fdd4692892dbb1a632ff5ad3ec2962394140a54d53ae1479b17`
+eta `4bc26a7d9f227557c3daa0e0686fe73171e96113b1a7545d928e85327d61aa23`)
+beste herrietako lan-eskaintza orokorrak eta [Izagako zerbitzu anitzeko
+langileen 2026ko zerrenda](https://monrealnavarra.es/bases-peon-serv-mult-refuerzo-brigada-2018convocatoria-para-la-elaboracion-de-una-bolsa-de-empleo-para-contrataciones-temporales-para-puesto-de-empleado-a-de-servicios-multiples-en-regimen-laboral-d)
+erakusten dituzte. [Lotutako oinarri ofizialek](https://monrealnavarra.es/wp-content/uploads/2026/05/1.-Bases-operario.a-de-servicios-multiples.refuerzo-brigada-2026.-Def.pdf)
+(HTTP 200; SHA-256:
+`dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9`)
+**Izagako Administrazio Zerbitzuen Mankomunitatea** izendatzen dute deitzaile,
+ez Monreal/Elo Udala. Udalak [bere egoitza elektronikoa](https://monrealnavarra.es/creacion-de-la-sede-electronica)
+identifikatzen du, baina [egoitzako `robots.txt`](https://sedeelectronica.monreal.es/robots.txt)
+fitxategiak `/tablondeanuncios` bidea baztertzen du; ez da taula kontsultatu.
+
+Ez da udalaren beraren hautaketa-deialdia eta agiri ofizialak egiaztatu.
+Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko estaldura `pending` da.
+Berrikuspenak ez du lanpostu hutsik eza frogatzen. HTTPS kontsultetan CA
+ziurtagiria egiaztatu da. Inbentario-auditoriak 2.491 katalogo-fitxa eta
+895 sarrera aztertu ditu; Monreal/Elo izenarekin bat datorren fitxarik ez du
+aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

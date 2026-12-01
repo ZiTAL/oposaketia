@@ -8419,7 +8419,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-webgunea eta bertako beste erakundeen eskaintzak berrikusi dira, baina udalaren zuzeneko deialdien estaldura egiaztatu gabe dago.",
     "aliases": [
       "Monreal / Elo"
     ],
@@ -8431,6 +8431,12 @@
       "checkedAt": "2026-11-18T15:00:16.449Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T20:23:14Z",
+      "url": "https://monrealnavarra.es/category/empleo",
+      "outcome": "municipal-site-reviewed-other-employers-only",
+      "note": "The Navarra local-entity registry identifies Monreal / Elo as municipality code 1720000 and lists www.izaga.es (HTTP 200; SHA-256 9c8a68f71473ae2ad89badb02d731f9d3467644e59eef1473a4059e367bd2ac6). Direct HTTPS requests to www.izaga.es and its robots.txt were reset. The separate monrealnavarra.es home page identifies the town hall (HTTP 200; SHA-256 54974545ee80b2792b799ac169b2066766a5f7ad72516b926bf770d1e934c6bb); its employment category and second page returned HTTP 200 (SHA-256 cc8cef1e27cd0fdd4692892dbb1a632ff5ad3ec2962394140a54d53ae1479b17 and 4bc26a7d9f227557c3daa0e0686fe73171e96113b1a7545d928e85327d61aa23). Its robots.txt returned HTTP 200 (SHA-256 4df1d2c39c424cf63b9cd6f5770e2212824b856fbc4a8540ff638f9e77faf069) and allows public pages and PDFs. The category includes general jobs in other towns and a 2026 services-worker list whose post and linked official bases (HTTP 200; SHA-256 a8f84961881133a97842996a76f311f9e0bc2dc2d5bfbac327efad125315707a and dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) explicitly name the Izaga administrative-services mancomunidad as employer, not Monreal council. The town hall's own 2023 notice establishes sedeelectronica.monreal.es as its official seat; its public home page returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not read. No Monreal council staff call with official selection documents was verified in the reviewed pages. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
