@@ -136,6 +136,7 @@ import {scrapeLarraun} from './scrapers/larraun';
 import {scrapeAnikoteLeitza} from './scrapers/anikote-leitza';
 import {scrapeLeitzaAux2026} from './scrapers/leitza-aux-2026';
 import {scrapeLerinServices2025} from './scrapers/lerin-services-2025';
+import {scrapeLergaStabilization} from './scrapers/lerga-stabilization-2022';
 import {scrapeLesakaPeoi2026} from './scrapers/lesaka-peoi-2026';
 import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
@@ -246,6 +247,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'anikote-leitza':()=>scrapeAnikoteLeitza(client,now),
           'leitza-aux-2026':()=>scrapeLeitzaAux2026(client,now),
           'lerin-services-2025':()=>scrapeLerinServices2025(client,now),
+          'lerga-stabilization-2022':()=>scrapeLergaStabilization(client,now),
           'lesaka-peoi-2026':()=>scrapeLesakaPeoi2026(client,now),
           euskalmet:()=>scrapeEuskalmet(client,now,warn),
           neiker:()=>scrapeNeiker(client,now),

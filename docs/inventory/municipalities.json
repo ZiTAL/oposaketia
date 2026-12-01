@@ -7251,16 +7251,17 @@
     "name": "LERGA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31151",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lerga-stabilization-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren 2022ko egonkortze-deialdiko bi plaza historiko eta DOCX oinarriak konektatuta; gainerako deialdien estaldura egiaztatu gabe.",
     "aliases": [
       "Lerga"
     ],
@@ -7284,6 +7285,21 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T10:08:27Z",
+      "url": "https://lerga.es/",
+      "outcome": "historical-call-and-official-bases-verified",
+      "note": "The Navarra local-entity registry (HTTP 200; SHA-256 da12a27fb3c81885bf7c41c2c3d85b87468a8ca73caa8c1fb4ae0a1239fe2085) identifies Lerga as simple municipality 1510000 and lists www.lerga.es. The municipal home page (HTTP 200; SHA-256 61a6b14ecedbcdffb29d49ef957de3222c2a7e83b2e15301969cc6c93bfb6db3) links to its stabilization bases DOCX (HTTP 200; SHA-256 0bfda84e527f3f7366ad10237b70cc037ff0bac58b9bd22ab662d88cca027b0d). Annex I specifies one 20%-time multi-service employee post (level D, Graduado Escolar/first-degree FP or equivalent) and one 20%-time accounting technician post (level B, intermediate university degree or equivalent), both labor positions. The 2022-12-09 resolution sets a merit contest and 15 calendar days from BON publication; no absolute deadline or exam syllabus is inferred. A signing year printed as 2002 in the DOCX conflicts with the 2022 heading and references; the scraper does not use it. A different PDF link on the same page is the unrelated 2026 traffic order, and is explicitly labeled as a separate traffic notice; it is excluded. Historical coverage only; other municipal calls and current vacancies are unverified.",
+      "registryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2372",
+      "basesUrl": "https://lerga.es/imagenes/BASES_CONVOCATORIA_ESTABILIZACION.docx",
+      "basesSha256": "0bfda84e527f3f7366ad10237b70cc037ff0bac58b9bd22ab662d88cca027b0d"
+    },
+    "incrementAudit": {
+      "auditedAt": "2026-12-01T10:08:27Z",
+      "catalogueCalls": 2,
+      "matchingEntities": 1,
+      "scope": "Standalone scraper output only; the production catalogue has not yet been re-audited."
     }
   },
   {

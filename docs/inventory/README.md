@@ -4978,3 +4978,11 @@ frogatzen.
 2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
 Leoz / Leotzekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak
 ez du udal-deialdirik eza frogatzen.
+
+## Lerga: 2022ko egonkortze-deialdiko bi plaza historiko
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2372) Lerga `1510000` kodeko udalerri soil gisa identifikatu du (HTTP 200; SHA-256: `da12a27fb3c81885bf7c41c2c3d85b87468a8ca73caa8c1fb4ae0a1239fe2085`) eta `www.lerga.es` adierazi du. [Udalaren hasierako orriak](https://lerga.es/) (HTTP 200; SHA-256: `61a6b14ecedbcdffb29d49ef957de3222c2a7e83b2e15301969cc6c93bfb6db3`) [egonkortze-deialdiaren DOCX oinarriak](https://lerga.es/imagenes/BASES_CONVOCATORIA_ESTABILIZACION.docx) lotzen ditu (HTTP 200; SHA-256: `0bfda84e527f3f7366ad10237b70cc037ff0bac58b9bd22ab662d88cca027b0d`).
+
+2022-12-09ko oinarrien I. eranskinak bi lan-kontratuko plaza finko adierazten ditu, bakoitza % 20ko lanaldiarekin: zerbitzu anitzetako langilea (D maila, Eskola Graduatua edo lehen mailako LH edo baliokidea) eta kontabilitate-teknikaria (B maila, erdi-mailako unibertsitate-titulua edo baliokidea). Merezimendu-lehiaketa da, azterketako gai-zerrendarik gabe. Eskabideetarako 15 egun naturalak BONeko argitalpenaren hurrengo egunetik kontatzen dira; ez da azken egun absoluturik ondorioztatu. DOCXaren amaieran `2002` ageri da, gainerako `2022` aipamenekin kontraesanean; ez da data hori erabili.
+
+`lerga-stabilization-2022` konektoreak udal-orriko esteka eta DOCXaren checksum zehatza egiaztatzen ditu bi fitxa historikoak emateko. Ondoko PDF esteka bat trafikoari buruzko 2026ko agindu desberdina da; ez da oinarri gisa erabili. Eguneko beste udal-deialdiak eta hutsunerik eza ez daude egiaztatuta; estaldura `connected-partial` da. Scraper-aren benetako kontsultak bi fitxa eman ditu, gorabeherarik gabe. Bi fitxa horiekin soilik egindako inbentario-auditoriak 895 sarreretatik Lerga bakarra parekatu du; ez da produkzioko katalogo osoaren auditoria.
