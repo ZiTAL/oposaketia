@@ -8228,7 +8228,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Direktorioko udal-webgunea ezin izan da eskuratu; egoitza elektronikoaren iragarki-taula robots.txt arauek baztertzen dute. Metautengo Udalaren zuzeneko enplegu-estaldura pending dago.",
     "aliases": [
       "Metauten"
     ],
@@ -8240,6 +8240,12 @@
       "checkedAt": "2026-11-18T15:00:16.246Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:53:12Z",
+      "url": "https://metauten.sedipualba.es/default.aspx",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity registry identifies Metauten (code 1680000) and lists www.metauten.es. Direct HTTPS requests to www.metauten.es were reset and to metauten.es returned proxy HTTP 502. The public Sedipualb@ landing page identifies METAUTEN - P3116800H (HTTP 200) and displayed a 2026 calendar bando, not a selection call. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios; no board content was used. No accessible current municipal call with official selection documents was verified. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

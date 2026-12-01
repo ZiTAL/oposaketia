@@ -5364,3 +5364,27 @@ zuzeneko estaldura `pending` da, lanpostu hutsik eza ondorioztatu gabe.
 2026-12-01eko inbentario-auditoriak katalogoko 2.490 fitxa eta 895 sarrera
 aztertu ditu; ez du Mendazako Udalarekin bat datorren fitxarik aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Metauten: udal-webgunearen sarbide-muga eta egoitzako iragarki-taula baztertuta
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1680000)
+Metauten udalerria identifikatu du (HTTP 200), eta `www.metauten.es`
+argitaratzen du haren webgune gisa. Helbide horretako HTTPS kontsultak
+konexioa berrezarri du; `metauten.es` domeinu soilak proxyaren HTTP 502
+errorea eman du. Ez da udal-webguneko enplegu-atala egiaztatu.
+
+[Metautengo egoitza elektronikoaren hasierako orria](https://metauten.sedipualba.es/default.aspx)
+zuzenean eskuratu da (HTTP 200). `METAUTEN - P3116800H` identitatea eta
+2026ko egutegiari buruzko bandoa erakutsi ditu, ez hautaketa-deialdia.
+[Egoitzako `robots.txt` fitxategiak](https://metauten.sedipualba.es/robots.txt)
+(HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez da hango edukirik erabili.
+HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
+
+Ez da Metautengo Udalaren egungo deialdiaren eta hautaketa-agiri ofizialen
+pare eskuragarririk egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
+zuzeneko estaldura `pending` da. Berrikuspenak ez du lanpostu hutsik eza
+frogatzen. 2026-12-01eko inbentario-auditoriak 2.490 katalogo-fitxa eta
+895 erakunde/udalerri aztertu ditu; ez du Metautenekin bat datorren fitxarik
+aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
