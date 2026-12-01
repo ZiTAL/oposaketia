@@ -5865,6 +5865,13 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T02:34:50Z",
+      "url": "http://www.guirguillano.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "empty-official-page-https-unavailable",
+      "note": "The Navarra local-entity registry at https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2186 returned HTTP 200 (SHA-256: 17b2c03e5ad1f49821ab4ebc20c5d80a2b291a30f9d56c5ce244501cafdc6a6f) when the local proxy certificate error was bypassed; it identifies Guirguillano as municipality 1210000 with NIF P3112000I and lists www.guirguillano.es. The municipal HTTP homepage returned 200 (SHA-256: dcec7c409a46f94b168f14098d239ead284c10e81b61b025ae26f987ee3af6d5). Its robots.txt returned 200 (SHA-256: e773c483b6b6d23b9f3e01d7096c68eecc8d05b008bdaf2794c93d9ee057709e) and has no disallowed paths. The page sitemap returned 200 (SHA-256: ffc205f7bd5cb955bb869b6ec17f91e64be178baa343811237e92e315d029ff6) and lists the extraordinary employment stabilization page. That page returned 200 (SHA-256: 942f2f63125468f81574bfb3b7868b4991e4ef1f47f3fe87d78e38f24229dfba) but contains no call or linked selection documents. Municipal-site searches for empleo and convocatoria yielded no other verifiable selection call. The municipal site HTTPS homepage and robots.txt reset the connection, so the HTTPS-only OfficialClient cannot read the continuing source. The linked electronic-office homepage returned 200 (SHA-256: 2744b71f2587e22c24e041375f11257a1bc20e462d1c5c814ede3ab03b5541d3) only with the local proxy certificate error bypassed and identifies Guirguillano. Its robots.txt returned 200 (SHA-256: d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) but disallows /tablondeanuncios, which was not crawled. No municipal call and official selection documents were verified; no scraper was added and direct coverage remains pending. The empty page, zero catalogue matches and limited BON monitoring do not establish absence of vacancies.",
+      "error": "The municipal employment page has no call or selection documents; the municipal site HTTPS connection resets and the electronic-office notice board is disallowed by robots.txt."
     }
   },
   {

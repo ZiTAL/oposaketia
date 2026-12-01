@@ -4197,3 +4197,37 @@ HTTP 200 itzuli du eta Guesálaz identifikatzen du. Haren
 udal-deialdi irekirik egiaztatu. Ez da scraper berririk gehitu; zuzeneko
 estaldura `pending` mantendu da. Katalogoko zero bat-etortzeak eta BONeko
 jarraipen mugatuak ez dute lanpostu hutsik eza frogatzen.
+
+## Guirguillano: enplegu-orri hutsa eta iragarki-taula arakatu ezinik
+
+2026-12-01ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2186)
+(HTTP 200; SHA-256: `17b2c03e5ad1f49821ab4ebc20c5d80a2b291a30f9d56c5ce244501cafdc6a6f`)
+Guirguillano `1210000` kodeko udalerri konposatu gisa identifikatu du,
+`P3112000I` IFZarekin, eta `www.guirguillano.es` webgunea adierazi du.
+Erregistroa tokiko proxyaren ziurtagiri-errorea alde batera utzita irakurri
+da; webgunearen HTTPS aldaerak konexioa eten du.
+
+[Udalaren HTTP hasiera-orriak](http://www.guirguillano.es/) eta
+[`robots.txt`](http://www.guirguillano.es/robots.txt) fitxategiak HTTP 200
+itzuli dute; azkenak ez du biderik baztertzen. [Orri-sitemapak](http://www.guirguillano.es/page-sitemap.xml)
+(HTTP 200; SHA-256: `ffc205f7bd5cb955bb869b6ec17f91e64be178baa343811237e92e315d029ff6`)
+[«Proceso extraordinario de estabilización y consolidación de empleo
+temporal» orria](http://www.guirguillano.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+jasotzen du. Orria HTTP 200 bidez irakurri da (SHA-256:
+`942f2f63125468f81574bfb3b7868b4991e4ef1f47f3fe87d78e38f24229dfba`),
+baina ez du deialdirik edo hautaketa-agirirako estekarik argitaratzen.
+Udal-webguneko «empleo» eta «convocatoria» bilaketek ere ez dute bestelako
+hautaketa-deialdi egiaztagarririk eman.
+
+Udalak lotutako [egoitza elektronikoaren hasierak](https://sedeelectronica.guirguillano.es/)
+Guirguillano identifikatu du (HTTP 200; SHA-256:
+`2744b71f2587e22c24e041375f11257a1bc20e462d1c5c814ede3ab03b5541d3`),
+baina tokiko proxyaren ziurtagiri-errorea alde batera utzita soilik irakurri
+ahal izan da. Haren [`robots.txt`](https://sedeelectronica.guirguillano.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` baztertzen du; ez da taula arakatu. Ez da udalaren
+deialdirik eta haren hautaketa-agiri ofizialik egiaztatu, eta ez da scraper
+berririk gehitu. Zuzeneko estaldura `pending` mantendu da; orri hutsa,
+katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez dute egungo
+lanposturik eza frogatzen.
