@@ -4889,10 +4889,16 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-01T15:04:02.383Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The 2473-call catalogue audit found no normalized organization-name match for Etayo. A zero match does not establish vacancy absence or complete direct-source coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T15:03:15Z",
+      "url": "https://www.etayo.es/portal/seccion.aspx?S=9",
+      "outcome": "no-municipal-call-verified-notice-board-robots-disallowed",
+      "note": "The Navarra local-entity register identifies Etayo as municipality 0990000 and lists www.etayo.es. The municipal home page, Ayuntamiento section and news archive were retrieved directly (HTTP 200); their visible navigation has no employment or selection section. The 2024 valuation-project notice is about cadastral valuation, not hiring. The municipal robots.txt returns HTTP 404. Etayo's electronic-seat home page was retrieved (HTTP 200) and shows a notice-board link, but its robots.txt allows only the home/info pages and disallows /board; the board was not crawled. HTTPS certificate verification failed in this environment, so direct responses were obtained without it; the site identity was cross-checked against the official register. No municipal call with official selection documents was verified. No scraper was added, direct coverage remains pending, and this limited review does not prove vacancy absence."
     }
   },
   {
