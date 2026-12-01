@@ -7201,6 +7201,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:12:51Z",
+      "url": "http://www.legarda.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The official Navarra local-entity record identifies Legarda and its www.legarda.es website. The municipal HTTP homepage, page sitemap, stabilization page, and post sitemap were retrieved directly. The stabilization page has a title but no call details or attached selection bases; no staff-selection title was identified in the post sitemap. The municipal HTTPS connection reset in this environment. The homepage links to legarda.sedelectronica.es, whose robots.txt allows only the home and /info pages; its notice board was not crawled. The permitted /info.0 page entered a reciprocal redirect loop. A bounded BON search did not verify a Legarda municipal staff call paired with official selection documents. Keep direct coverage pending, without inferring an absence of vacancies.",
+      "directoryEvidenceUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1470000",
+      "directorySha256": "a91926ae642756eb9f74bb2f037782f33c1a9d614feb44708a12948855bca56e",
+      "homeSha256": "52e08c7031fecaffe9dddea8de4af3269a298cdf4014fc10b61898b0733a4776",
+      "pageSitemapSha256": "d976c7fa6edfa90b53e33c464a52b0804041cb7dc71363b5cef53d82c93a3762",
+      "employmentPageSha256": "5fba6a4288b7160d0b17c1aca21e81134a5f6c0361e44a877477ad3b07e51634",
+      "postSitemapSha256": "69b6e739a3612177ea9c9d6e0fe79ca5c6c23192b1a3fc1da972ba3a1f84bc94",
+      "seatRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a"
     }
   },
   {
