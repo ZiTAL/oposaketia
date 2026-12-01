@@ -4130,3 +4130,38 @@ arakatu. Ez da udalaren deialdi bizirik eta hautaketa-agiri ofizialik egiaztatu,
 eta ez da scraper berririk gehitu. Zuzeneko estaldura `pending` mantendu da;
 katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez dute lanposturik
 eza frogatzen.
+
+## Guesálaz / Gesalatz: deialdi historikoak, HTTPS iturria eskuratu ezinik
+
+2026-12-01ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2170)
+(HTTP 200; SHA-256: `e170d5dc1aa5dfcbc75416391a0dbd724e27c9b29c7c57bf1ac0f34eb2d25ccb`)
+Guesálaz / Gesalatz `1200000` kodeko udalerri konposatu gisa identifikatu du,
+`P3111900A` IFZarekin, eta `www.guesalaz.es` webgunea adierazi du. Udalaren
+[HTTP hasiera-orriak](http://www.guesalaz.es/) eta
+[`robots.txt`](http://www.guesalaz.es/robots.txt) fitxategiak HTTP 200 itzuli
+dute; azkenak ez du biderik baztertzen. HTTPS biek konexioa eten dute.
+
+[Udalaren peoi-deialdiaren orriak](http://www.guesalaz.es/convocatoria-concurso-oposicion-de-un-puesto-de-trabajo-de-peon-peona-de-servicios-multiples/)
+(HTTP 200; SHA-256: `d4aba4439646e8d977f0517663b904a5ff5c60846f986ef6671d8b08627dc43e`)
+[2024ko BONeko oinarrietara](https://bon.navarra.es/es/anuncio/-/texto/2024/162/11)
+lotzen du. BONek HTTP 200 itzuli du (SHA-256:
+`b0268195471aa0e2e6b93868a523f0a2ce32956ec2c8ccbb764c2b547b142df1`)
+eta udaleko peoi/zerbitzu anitzeko lanpostu finkoaren lehiaketa-oposizioa
+eta aldi baterako zerrenda baieztatzen ditu. Udal-orriak hautaketa-emaitzak ere
+lotzen ditu; prozesua historikoa da. [Administrari laguntzaileen
+2024ko orriak](http://www.guesalaz.es/convocatoria-pruebas-seleccion-auxiliar-administrativo-guesalaz-y-salinas-de-oro/)
+eta haren [deialdi-agiriak](http://www.guesalaz.es/wp-content/uploads/sites/91/2024/05/BON-Convocatoria-Auxiliar-Administrativo.pdf)
+HTTP 200 itzuli dute (PDFaren SHA-256:
+`97ea3be068ba3faadc820b36c32fb7fdb692cd419b11880ad818fb0512c9501e`),
+baina Guesálaz–Salinas de Oro udalen elkartea da deitzailea; ez da Guesálazko
+Udalari bakarrik esleitu.
+
+[Udalaren egoitza elektronikoaren hasierak](https://sedeelectronica.guesalaz.es/)
+HTTP 200 itzuli du eta Guesálaz identifikatzen du. Haren
+[`robots.txt`](https://sedeelectronica.guesalaz.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256: `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` baztertzen du; ez da taula arakatu. Egungo
+`OfficialClient`-ek HTTPS URLak soilik onartzen ditu, eta ez da egungo
+udal-deialdi irekirik egiaztatu. Ez da scraper berririk gehitu; zuzeneko
+estaldura `pending` mantendu da. Katalogoko zero bat-etortzeak eta BONeko
+jarraipen mugatuak ez dute lanpostu hutsik eza frogatzen.
