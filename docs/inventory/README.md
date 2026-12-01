@@ -5388,3 +5388,11 @@ zuzeneko estaldura `pending` da. Berrikuspenak ez du lanpostu hutsik eza
 frogatzen. 2026-12-01eko inbentario-auditoriak 2.490 katalogo-fitxa eta
 895 erakunde/udalerri aztertu ditu; ez du Metautenekin bat datorren fitxarik
 aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## START UP, S.L.: langile propiorik gabeko sozietatearen berrikuspena
+
+2026-12-01ean [Nafarroako sozietate publikoen direktorio ofizialak](https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas) START UP, S.L. identifikatu eta haren gardentasun-webgunera lotu du (HTTP 200). [CPENen START UP fitxa ofizialak](https://www.sociedadespublicasdenavarra.es/es/sociedades-publicas/start-up) (HTTP 200; SHA-256: `306e0b1f2117f7b61e0a82d2ed947d95c9b3160ae5ccff541b403445474dabc5`) sozietateak langile propiorik eta administrazio-bulegorik ez duela dio; SODENAk kudeatzen du operatiboki. [START UPen gardentasun-orriak](https://www.startup.es/index.php/transparencia) ere HTTP 200 itzuli du (SHA-256: `328bdedbcfdcd7229a8b72842289b6e5291d8130bf0b1dd64d77921f3d270cc4`); berrikusitako atalak ez du langileak hautatzeko deialdirik edo oinarririk identifikatu.
+
+SODENAren lan-eskaintzak ezin zaizkio START UPi esleitu erakunde-fitxa horren arabera. Ez da START UPen deialdiaren eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` mantendu da: egungo berrikuspenak ez du etorkizunean deialdirik ez dela egongo frogatzen. HTTP erantzunak eta edukien hashak `institutions.json` fitxategian erregistratu dira.
+
+Inbentario-auditoriak 2.490 katalogo-fitxa eta 895 erakunde/udalerri aztertu ditu; 337 sarreratan bat datorren fitxaren bat aurkitu du, baina ez START UPen izenarekin. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
