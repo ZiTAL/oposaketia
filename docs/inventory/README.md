@@ -5198,3 +5198,40 @@ eza frogatzen. 2026-12-01eko inbentario-auditoriak 2.489 katalogo-fitxa eta
 895 erakunde/udalerri aztertu ditu; ez du Mankomunitatearekin bat datorren
 fitxarik aurkitu. Izen-parekatzearen zero emaitzak ere ez du deialdirik eza
 frogatzen.
+
+## Luquin / Lukin: deialdi bateratu historikoa eta hautaketa-posten sarbide-muga
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1600000)
+Luquin `1600000` kodeko udalerri soil gisa eta `www.lukin.es` haren webgune
+gisa identifikatu du (HTTP 200). [Udalaren hasierako orria](https://lukin.es/)
+(HTTP 200; SHA-256: `831183e581c6a92e18d4843b527f0d9702cba2fc8bf08bb71020da1ca14914b6`)
+eta [posten orri-mapa](https://lukin.es/wp-sitemap-posts-post-1.xml)
+(HTTP 200; SHA-256: `a021a5fa5b558233be3aa95b37534a3c38c2c1fa7fdbd77217fa9601376fbd43`)
+zuzenean eskuratu dira. Mapak 2021eko administrari eta 2022ko
+idazkari-kontuhartzaile hautaketa-postak jasotzen ditu, baina [2021eko
+posta](https://lukin.es/2021/09/02/resolucion-2021-0035-20210830-luquin-bases-convocatoria-oficial-administrativo-barbarin-luquin-y-villamayor-de-monjardin/)
+eta [2022koa](https://lukin.es/2022/06/12/convocatoria-para-la-provision-temporal-medinte-concurso-oposicon-de-la-plaza-secretaria-intervencion/)
+zuzenean kontsultatzean HTTP 403 erantzuna jaso da. 2022ko postaren
+hautaketa-agiriak ezin izan dira egiaztatu.
+
+[Udalak argitaratutako 2021eko ebazpen eta oinarrien PDFa](https://lukin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0035-20210830-LUQUIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf)
+zuzenean eskuratu da (HTTP 200; 14 orrialde; SHA-256:
+`a992f17248002353f8541fa46a0f10ca259de88d72d9fd96e7b3eb17fc13129b`).
+2021-09-02an sinatutako agiriak Barbarin, Luquin eta Villamayor de
+Monjardíngo udalentzako C mailako administrari-ofizialen aldi baterako
+hautagai-zerrenda bateratua egiaztatzen du. Ez da egungo izen-emate irekitzat
+hartzen. Hasierako orriak [egoitzako iragarki-taula](https://luquin.sedelectronica.es/board)
+lotzen du, baina [egoitzaren `robots.txt`](https://luquin.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/board` baztertzen du; ez da arakatu. Webguneko
+[`robots.txt`](https://lukin.es/robots.txt) fitxategiak (HTTP 200; SHA-256:
+`258987f32b50193c4168471b29f196f95d260640505744fb4df4cad79a12bbde`)
+post-orri publikoak baimentzen ditu, baina zerbitzariak 403 itzuli du.
+HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira. Ez da egungo
+Luquingo deialdiaren eta haren hautaketa-agiri ofizialen pare eskuragarririk
+egiaztatu; ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
+`pending` da, lanpostu hutsik eza ondorioztatu gabe. 2026-12-01eko
+inbentario-auditoriak 2.489 katalogo-fitxa eta 895 erakunde/udalerri aztertu
+ditu; ez du Luquinekin bat datorren fitxarik aurkitu. Izen-parekatzearen zero
+emaitzak ere ez du deialdirik eza frogatzen.
