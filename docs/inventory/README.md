@@ -5235,3 +5235,36 @@ egiaztatu; ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
 inbentario-auditoriak 2.489 katalogo-fitxa eta 895 erakunde/udalerri aztertu
 ditu; ez du Luquinekin bat datorren fitxarik aurkitu. Izen-parekatzearen zero
 emaitzak ere ez du deialdirik eza frogatzen.
+
+## Marañón: BONeko deialdi historikoa eta udal-iturriaren sarbide-muga
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1620000)
+Marañón `1620000` kodeko udalerri soil gisa identifikatu du (HTTP 200),
+eta `www.maranon.es` argitaratzen du udal-webgune gisa. Helbide horretako
+[hasierako orriaren](https://www.maranon.es/) eta `robots.txt` fitxategiaren
+HTTPS kontsultak konexioa berrezarri dute; `maranon.es` domeinu soilak proxyaren
+HTTP 502 errorea eman du. Ez da udal-webguneko enplegu-atal erabilgarririk
+egiaztatu.
+
+[Udal-egoitzaren `robots.txt`](https://maranon.sedelectronica.es/robots.txt)
+zuzenean eskuratu da (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`).
+Arakatzaile orokorrentzat `/`, `/info` eta `/info.0` bakarrik baimentzen ditu.
+Lehenengo bi orriek `/info.0` helbidera birbideratu dute (HTTP 302), eta
+azkenak bere burura (HTTP 302); ezin izan da egoitzaren edukia irakurri.
+Ez da iragarki-taula arakatu.
+
+[BONeko 2022/247/38 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2022/247/38)
+zuzenean eskuratu da TLS egiaztatuta (HTTP 200; SHA-256:
+`da9d0cec2ef45485e126c53f7c14b9089d490ac9083ba4272eb7f964c38e7e8f`).
+2022-12-12an argitaratutako udal-deialdi historikoak garbiketako lanpostu
+baten hautaketa-oinarriak, I. eranskineko lanpostuaren ezaugarriak eta IV.
+eranskineko zazpi gaiak ditu. Oinarriek argitalpenaren biharamunetik 15 egun
+naturaleko eskaera-epea ezartzen dute; ez da gaur egungo epe irekitzat hartu
+edo amaiera-data absoluturik asmatu. Artxiboko iragarki egiaztatuak ez du
+udal-enpleguaren egungo iturri jarraigarri bat egiaztatzen. Ez da scraper edo
+katalogoko fitxarik gehitu; zuzeneko estaldura `pending` da, lanpostu hutsik
+eza ondorioztatu gabe. 2026-12-01eko inbentario-auditoriak 2.489 katalogo-fitxa
+eta 895 erakunde/udalerri aztertu ditu; ez du Marañónekin bat datorren
+fitxarik aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza
+frogatzen.

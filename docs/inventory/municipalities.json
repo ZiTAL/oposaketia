@@ -7944,6 +7944,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:29:23Z",
+      "url": "https://www.maranon.es/",
+      "outcome": "historical-bon-bases-verified-municipal-source-inaccessible",
+      "note": "The Navarra local-entity registry identifies Marañón (code 1620000) as a municipality and lists www.maranon.es. Direct HTTPS requests to that host's home page and robots.txt reset the connection; the apex host returned a proxy 502. The municipal electronic office robots.txt allows only /, /info and /info.0 for general crawlers, and those allowed pages redirect to /info.0, which redirects to itself. No notice-board path was crawled. BON 2022/247/38 was retrieved directly with verified TLS (HTTP 200; SHA-256 da9d0cec2ef45485e126c53f7c14b9089d490ac9083ba4272eb7f964c38e7e8f). It contains a historical municipal cleaning-post selection call, bases, annex-I post details and seven annex-IV syllabus topics. Its application period was 15 calendar days after the 2022-12-12 publication; it is not an open call now. The accessible archive notice does not establish a usable current municipal employment feed. No scraper or catalogue call was added; direct coverage remains pending and no absence of vacancies is inferred."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
