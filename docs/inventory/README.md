@@ -4731,3 +4731,32 @@ aldizkariaren orri ofiziala web-bilaketan ere baieztatu da. Inbentarioko
 frogatzen. Ez da udalaren deialdirik eta haren oinarririk egiaztatu; ez da
 scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da,
 eta berrikuspenak ez du lanposturik eza frogatzen.
+
+## Lakuntza: 2024ko liburuzain-kultur dinamizatzailearen deialdia
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2301)
+Lakuntza `1380000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `9c9634f497423be9839ec29912875e52426a7b2f4ea55b36aed9fd62316a72f6`).
+`www.lakuntza.eus` webgunea adierazten du. [Udalaren hasierako
+orria](https://www.lakuntza.eus/eu/index.asp) HTTP 200 bidez irakurri da
+(SHA-256: `4b39effa6064a2eb5c5e2344dc38bbe98ab38b8accd544c60d133104773e49ae`),
+baina ez da enplegu-atal espliziturik aurkitu hasierako orrian edo web-mapan.
+
+[BON 2024/90/29ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/90/29)
+(HTTP 200; SHA-256: `92496b3815d0bea5ef3dd9978fb14833cf6ba725d9223c07fbee31609e030dba`)
+udalak aldi baterako liburuzain-kultur dinamizatzailearen plaza bakarra deitu
+zuela baieztatzen du, eta [udaleko oinarrietara](https://www.lakuntza.eus/Argazkiak/files/20240422_Beste_Convocatoria%20Personal%20Biblioteca.pdf)
+bidaltzen du. Bederatzi orrialdeko PDF hori zuzenean irakurri da (HTTP 200;
+SHA-256: `1a04f05b3d7d246f4814bdf13a784aff298425a1efdae8f982843cf65774aa45`):
+%55eko lanaldia, Batxilergoa edo bigarren mailako LH edo baliokidea, eta C1
+euskara eskatzen ditu. Eskabideetarako 15 egun balioduneko epe erlatibotik ez
+da azken egun absoluturik kalkulatu. Oinarriek II. eranskineko gai-zerrenda
+aipatzen dute, baina egiaztatutako PDFak ez du eranskin hori; ez da gairik
+asmatu.
+
+`lakuntza-library-2024` konektoreak deialdi historiko hori bakarrik jasotzen du,
+itxita. Zuzeneko bilketan fitxa bat itzuli du, gorabeherarik gabe. Fitxa
+horrekin egindako inbentario-auditoriak Lakuntzarekin bat-etortzea baieztatu
+du (895 sarreretatik 1; ez da katalogo osoaren auditoria). Ez ditu udalaren
+beste deialdiak edo iragarki-taula estaltzen; berrikuspenak ez du gaurko
+lanposturik eza frogatzen.

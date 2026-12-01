@@ -6652,16 +6652,17 @@
     "name": "LAKUNTZA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31138",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lakuntza-library-2024"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Lakuntzako 2024ko aldi baterako liburuzain-kultur dinamizatzailearen deialdi historikoa BONeko iragarkiarekin eta udaleko oinarri PDFarekin egiaztatu da. Zuzeneko estaldura partziala da; udalaren beste deialdiak eta iragarki-taula berrikusteko daude.",
     "aliases": [
       "Lakuntza"
     ],
@@ -6681,10 +6682,21 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-01T08:07:30.954Z",
+      "calls": 1,
+      "sourceIds": [
+        "lakuntza-library-2024"
+      ],
+      "matching": "Focused audit of one exported historical Lakuntza council call against all 895 inventory entities; partial direct coverage only, not a full catalogue audit."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T08:07:18Z",
+      "url": "https://www.lakuntza.eus/eu/index.asp",
+      "outcome": "historical-call-and-official-bases-verified",
+      "note": "The Navarra local-entity register (HTTP 200; SHA-256 9c9634f497423be9839ec29912875e52426a7b2f4ea55b36aed9fd62316a72f6) identifies Lakuntza as municipality 1380000 and lists www.lakuntza.eus. The municipal home (HTTP 200; SHA-256 4b39effa6064a2eb5c5e2344dc38bbe98ab38b8accd544c60d133104773e49ae) and site map were readable but offered no explicit employment index. BON 2024/90/29 (HTTP 200; SHA-256 92496b3815d0bea5ef3dd9978fb14833cf6ba725d9223c07fbee31609e030dba) publishes the council’s temporary librarian/cultural animator call and points to municipal bases. The linked municipal nine-page PDF (HTTP 200; SHA-256 1a04f05b3d7d246f4814bdf13a784aff298425a1efdae8f982843cf65774aa45) confirms one 55% post, Bachillerato/second-degree vocational training or equivalent, and mandatory Euskera C1. It gives a relative 15-working-day application period; no absolute deadline is calculated. The PDF refers to an Annex II syllabus but contains no Annex II topics, so no topics are imported. The process is historical and closed; this does not establish complete current municipal coverage or absence of newer vacancies.",
+      "basesUrl": "https://www.lakuntza.eus/Argazkiak/files/20240422_Beste_Convocatoria%20Personal%20Biblioteca.pdf",
+      "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/90/29",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2301"
     }
   },
   {
