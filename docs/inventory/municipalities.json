@@ -2999,6 +2999,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T10:38:15Z",
+      "url": "https://elbusto.sedipualba.es/",
+      "outcome": "municipal-website-inaccessible-electronic-notice-board-robots-disallowed",
+      "municipalUrl": "https://www.elbusto.es/",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1873",
+      "electronicOfficeRobotsUrl": "https://elbusto.sedipualba.es/robots.txt",
+      "note": "The Navarra local-entity registry returned HTTP 200, identifies El Busto as a simple municipality (registry code 0610000), and publishes www.elbusto.es. That HTTPS site returned HTTP 403 with a default-site page. The El Busto electronic office returned HTTP 200 and identifies its Navarra address and P3106000G; its robots.txt returned HTTP 200 and disallows /tablondeanuncios, so it cannot be used for recurring scraper monitoring. A web-search view of the board displayed no announcements, but that is not complete coverage. Direct HTTPS certificate verification failed in this environment; the stated HTTP results were obtained with certificate verification disabled and the electronic-office identity was also corroborated in web search. A bounded BON search did not verify a municipal selection call with official bases. No scraper or catalogue call was added. Direct coverage remains pending; this does not establish absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
