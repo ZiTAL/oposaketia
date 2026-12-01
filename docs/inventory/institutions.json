@@ -4651,7 +4651,7 @@
     "province": "Navarra",
     "reportLine": 51,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Webgune ofizialak HTTP 202ko reload erronka itzuli du. 2026ko bulego teknikoko iragarkiaren enplegatzailea Servicios de Montejurra S.A. da; mankomunitatearen 2023ko interventore-prozesua kide diren udaletako funtzionarioentzat soilik zen. Sarbide irekiko deialdiaren eta oinarrien parerik ez da egiaztatu; zuzeneko estaldura pending da.",
     "websiteFromDirectory": "https://www.montejurra.com/",
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryName": "Mancomunidad de Montejurra",
@@ -4684,6 +4684,22 @@
       "reviewedAt": "2026-11-20T10:37:32.142932+00:00",
       "candidates": [],
       "error": "The published homepage returns a JavaScript cookie/reload challenge, not readable institutional content. No challenge was solved; no vacancy absence is inferred."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-01",
+      "status": "official-site-challenge-employer-distinction",
+      "officialSourceUrl": "https://www.montejurra.com/",
+      "officialSourceHttpStatus": 202,
+      "officialSourceSha256": "a84ddd698ff6ff7a1f7b58be75f32b1b7f03e5a969d4bed1138bea28285fe2d7",
+      "municipalCrosspostUrl": "https://www.ayegui.org/nueva-oferta-de-empleo-desde-la-mancomunidad-de-montejurra-tecnico-a-de-oficina-tecnica/",
+      "municipalCrosspostSha256": "ea5539a21aa9c6e855934d87b824f7f26f5b4f29204836d529ecbb8640416eb2",
+      "companyNoticeUrl": "https://www.ayegui.org/wp-content/uploads/2026/06/Anuncio-Tecnico-O.T.pdf",
+      "companyNoticeSha256": "a3054e1134ea8037730ba63588bf81501789dbc6994b965ff56f603f2daaf68e",
+      "restrictedCallUrl": "https://www.losarcos.es/wp-content/uploads/2023/10/Aprobacion_Bases_reguladoras_proceso_de_seleccion_intervencion.pdf",
+      "restrictedCallSha256": "d4f3ecb2a1767778b63270fc1180e1abfb96aac700baca72c8968786d8148468",
+      "seatRobotsUrl": "https://sedeelectronica.montejurra.com/robots.txt",
+      "seatRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "note": "Hasierako orriak, robots.txt fitxategiak eta bilatzailean ageri diren hiru enplegu-fitxek ez dute eduki irakurgarririk eman: HTTP 202 eta reload erronka bera. Ez da erronka saihestu. Ayeguik argitaratutako 2026ko iragarki ofizialak Servicios de Montejurra S.A. izendatzen du enplegatzaile; ez da mankomunitatearen deialdi gisa esleitu. Los Arcosek argitaratutako 2023ko mankomunitatearen interventore-ebazpenak kide diren udaletako funtzionarioak soilik gonbidatzen ditu; prozesu historiko mugatua da. Egoitzako robots.txt fitxategiak iragarki-taula baztertzen du, eta ez da arakatu. Ez da mankomunitatearen sarbide irekiko deialdi eta haren hautaketa-agiri ofizialen pare egiaztatu; ez da scraper edo katalogoko fitxarik gehitu. Berrikuspenak ez du lanpostu hutsik eza frogatzen. HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira."
     }
   },
   {

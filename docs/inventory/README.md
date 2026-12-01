@@ -5163,3 +5163,38 @@ Udalaren [`robots.txt`](http://www.legarda.es/robots.txt) fitxategiak (HTTP 200;
 [Udalaren 2026-12-01eko enplegu-iragarkiak](https://valledelonguida.com/convocatoria-de-empleo-publico-oficial-administrativo-a/) (HTTP 200; SHA-256: `13d1e3966d9210fe8f300de6d75c440fc095b653ae1be1e6bb3943309a310efb`) administrari ofizialaren deialdi partekatua argitaratzen du eta [hautaketa-oinarrien PDF ofiziala](https://valledelonguida.com/wp-content/uploads/2026/12/CONVOCATORIA-PARA-LA-CONSTITUCION-DE-UNA-LISTA-DE-ASPIRANTES-Y-LA-CONTRATACION-TEMPORAL_OFICIAL-ADMINISTRATIVO-A_2026.pdf) lotzen du (HTTP 200; SHA-256: `ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d`). Oinarrietan **Arce-Artzibarko Udala** da plaza duen enplegatzailea eta kontratazio-agintaritza; Lónguida eta Oroz-Betelu zerbitzu partekatuaren kokalekuak dira. Beraz, deialdia ez zaio Lónguida erakunde deitzaileari esleitu.
 
 [Udalaren post-orriaren mapak](https://valledelonguida.com/post-sitemap.xml) (HTTP 200; SHA-256: `30250f7f3f3576db399e78138ea4d55ab82da8ec5eafc9580a9b082087ad9692`) Lónguida beraren 2024ko zerbitzu anitzeko lanpostuaren egonkortze-prozesuko faseak ere erakusten ditu, baina berrikuspen honetan ez dira jatorrizko hautaketa-oinarriak egiaztatu. [Egoitza elektronikoaren `robots.txt`](https://longuida.sedelectronica.es/robots.txt) fitxategiak (HTTP 200; SHA-256: `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`) iragarki-taula baztertzen du; ez da arakatu. Ez da Lónguida izenean scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da, lanpostu hutsik eza ondorioztatu gabe. Ingurune honetan udalaren eta erregistroaren HTTPS ziurtagirien egiaztapenak huts egin du; edukiak egiaztapena desgaituta lortu dira. Inbentario-auditoriak 2.489 katalogo-fitxa eta 895 sarrera aztertu ditu, eta ez du Lónguida izenarekin bat datorren fitxarik aurkitu; zero emaitzak ez du deialdirik eza frogatzen.
+
+## Montejurrako Mankomunitatea: webgunearen erronka eta enplegatzailearen bereizketa
+
+2026-12-01ean [mankomunitatearen webguneak](https://www.montejurra.com/),
+[`robots.txt` fitxategiak](https://www.montejurra.com/robots.txt) eta bilatzailean
+ageri diren hiru enplegu-fitxek (`/tecnico_ot/`,
+`/tecnico-a-superior-letrado-a/` eta `/tecnico_residuos_pto_limpio_movil/`)
+HTTP 202ko reload erronka bera itzuli dute zuzeneko kontsultan (1.484 byte;
+SHA-256: `a84ddd698ff6ff7a1f7b58be75f32b1b7f03e5a969d4bed1138bea28285fe2d7`).
+Ez da erronka saihestu, eta fitxen edukia eta agiriak ezin izan dira bertan egiaztatu.
+
+[Ayeguiko Udalak argitaratutako iragarkiak](https://www.ayegui.org/nueva-oferta-de-empleo-desde-la-mancomunidad-de-montejurra-tecnico-a-de-oficina-tecnica/)
+(HTTP 200; SHA-256: `ea5539a21aa9c6e855934d87b824f7f26f5b4f29204836d529ecbb8640416eb2`)
+[2026ko bulego teknikoko hautaketa-iragarkia](https://www.ayegui.org/wp-content/uploads/2026/06/Anuncio-Tecnico-O.T.pdf)
+lotzen du (HTTP 200; PDFaren SHA-256: `a3054e1134ea8037730ba63588bf81501789dbc6994b965ff56f603f2daaf68e`).
+Agiriak **Servicios de Montejurra S.A.** izendatzen du enplegatzaile. Ez da
+Mankomunitatearen beraren plaza gisa esleitu.
+
+[Los Arcoseko Udalak argitaratutako 2023ko ebazpen sinatuak](https://www.losarcos.es/wp-content/uploads/2023/10/Aprobacion_Bases_reguladoras_proceso_de_seleccion_intervencion.pdf)
+(HTTP 200; PDFaren SHA-256: `d4f3ecb2a1767778b63270fc1180e1abfb96aac700baca72c8968786d8148468`)
+Mankomunitatearen interventore-postua hautatzeko oinarriak onartzen ditu, baina
+kide diren udaletako interventore funtzionarioak soilik gonbidatzen ditu;
+prozesu historiko mugatua da. [Egoitza elektronikoaren `robots.txt`
+fitxategiak](https://sedeelectronica.montejurra.com/robots.txt) (HTTP 200;
+SHA-256: `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+iragarki-taula baztertzen du; ez da arakatu. HTTPS kontsultak konfiguratutako
+CA ziurtagiriarekin egin dira.
+
+Ez da Mankomunitatearen sarbide irekiko deialdiaren eta haren hautaketa-agiri
+ofizialen pare eskuragarririk egiaztatu; ez da scraper edo katalogoko fitxarik
+gehitu. Zuzeneko estaldura `pending` da. Berrikuspenak ez du lanpostu hutsik
+eza frogatzen. 2026-12-01eko inbentario-auditoriak 2.489 katalogo-fitxa eta
+895 erakunde/udalerri aztertu ditu; ez du Mankomunitatearekin bat datorren
+fitxarik aurkitu. Izen-parekatzearen zero emaitzak ere ez du deialdirik eza
+frogatzen.
