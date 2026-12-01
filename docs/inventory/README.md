@@ -4500,3 +4500,38 @@ Ez da Iturengo Udalaren langile-deialdirik hautaketa-oinarriekin egiaztatu,
 eta ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
 `pending` mantendu da; auditorian zero bat-etortzeak eta BONeko azken
 iragarkien jarraipenak ez dute lanposturik eza frogatzen.
+
+## Iza / Itza: 2026ko enplegu-eskaintza, hautaketa-deialdia egiaztatu gabe
+
+2026-12-01ean [udal-webgunearen hasiera](https://www.municipiodeiza.es/)
+(HTTP 200; SHA-256:
+`fce18b774fb2a2b95107e2abe03b2692cf07f8256cec52d19125ca42fb85a71c`)
+eta [gardentasuneko langileen atala](https://www.municipiodeiza.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/)
+(HTTP 200; SHA-256:
+`cd37c81d605e3ea31b9b3b0b03acc9952e66e0a45abce61abcb75a4044432b67`)
+irakurri dira. Gardentasun-orriak aldi baterako enplegua egonkortzeko
+prozesuaren izenburua du, baina azpiko eduki ikusgaia ohiko udal-oharrak eta
+dirulaguntzak dira; ez dira hautaketa-oinarri gisa hartu. Udalak lotzen duen
+[egoitza elektronikoak](https://sedeelectronica.municipiodeiza.es/) HTTP 200
+itzuli du eta iragarki-taularako esteka erakusten du. Haren
+[`robots.txt`](https://sedeelectronica.municipiodeiza.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` eta azpibideak baztertzen ditu; ez da taula arakatu.
+
+[BON 2026/64/28ko udal-enplegu eskaintzak](https://bon.navarra.es/es/anuncio/-/texto/2026/64/28)
+(HTTP 200; SHA-256:
+`de0fe79ee5f5bfc6fe4299fcaea5702cafddc6c99ed2b461fe28104126161b39`)
+Iza / Itzako Udalaren 2026ko zerbitzu anitzeko D mailako plaza huts bat
+jasotzen du, oposizio bidez hornitzeko eta B gidabaimenarekin. Eskaintzak ez
+du hautaketa-oinarririk edo eskaera-eperik argitaratzen: ez da izena emateko
+deialdi ireki gisa hartu. [BON 2026/224/21eko gizarte-langileen
+deialdia](https://bon.navarra.es/es/anuncio/-/texto/2026/224/21) (HTTP 200;
+SHA-256: `6ef2ef1cfe13eb28c352218a452a90536762b359aff0935f1ce8fe816094a066`)
+Ansoáin, Berrioplano, Berriozar, Iza eta Juslapeñako Oinarrizko Gizarte
+Zerbitzuen Mankomunitatearena da, ez Iza / Itzako Udalarena.
+
+Udalaren hautaketa-deialdirik eta oinarri ofizialik ez da egiaztatu; ez da
+scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` mantendu
+da. Aurreko auditorian udal-izenarekin bat datorren fitxa batek ez du
+udal-deialdi egiaztaturik edo atari osoaren estaldurarik frogatzen.
