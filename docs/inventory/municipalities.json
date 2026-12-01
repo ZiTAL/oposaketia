@@ -7012,6 +7012,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T09:10:00Z",
+      "url": "https://www.lazagurria.es/es/tablon-anuncios.php",
+      "outcome": "no-municipal-call-verified",
+      "note": "The official local-entity registry identifies Lazagurría as municipality 1450000 and links to the municipal site. Its public notice board reported no announcements; the linked electronic-seat board displayed one communal-pasture auction dated 2026-11-23. BON 2026/209/38 is a judge-of-the-peace appointment notice, not a municipal staff call. The similarly named social-services mancomunidad is a distinct employer. Direct HTTPS certificate verification failed in this environment; the pages were read with verification disabled and their identities also confirmed by web search. No staff selection call with official bases was verified. Direct coverage remains pending; these observations do not prove absence of vacancies."
     }
   },
   {

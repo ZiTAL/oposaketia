@@ -4856,3 +4856,33 @@ lotzen dute; hasierako orriak HTTP 200 itzuli du. Direktorioan argitaratutako
 berrezarri dute ingurune honetan. Konektoreak 2022ko deialdi historiko hori
 bakarrik estaltzen du; ez ditu udalaren beste deialdiak edo zuzeneko webgunea
 osorik egiaztatzen, eta ez du gaurko lanposturik eza frogatzen.
+
+## Lazagurría: udal-taulan ez da langileen deialdirik egiaztatu
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2339)
+Lazagurría `1450000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `dec5ce1f4266265e9d2267730c9787473849565c9a12d2e3305c21f99c88384f`),
+eta `www.lazagurria.es` webgunea adierazten du. [Udalaren hasierako
+orriak](https://www.lazagurria.es/es/presentacion.php) (HTTP 200; SHA-256:
+`067b18f1b0fc77905e43011ceb465ce11343a56e5b0421272f5bd54870e591c2`)
+[iragarki-taulara](https://www.lazagurria.es/es/tablon-anuncios.php) lotzen du;
+taulak «No hay anuncios en este momento» dio (HTTP 200; SHA-256:
+`d616f18edd9d9502a4fad099a0fa011b656f795862792e77f9baae9aa60b1d9f`).
+Webgunetik lotutako [udal-egoitza elektronikoaren taulan](https://lazagurria.sedelectronica.es/board)
+2026-11-23ko herri-larreen enkantearen iragarki bakarra ageri zen kontsultan
+(HTTP 200; SHA-256: `cf7b082453f2c8908bd570aab0bdc5117108d00a094d68c656f5a65b85cce10d`).
+
+[BON 2026/209/38ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2026/209/38)
+2026-10-20ko bake-epailearen kargurako hutsunea iragartzen du (HTTP 200;
+SHA-256: `9d79d195575143ad83a6b35a1849f1ffa740fa47913de79fb3fd579d93ed9de5`);
+ez da udal-langilearen lanpostu gisa katalogatu. Lazagurría izenean ageri den
+gizarte-zerbitzuen mankomunitatea beste erakunde bat da. Ingurune honetako
+HTTPS ziurtagiriaren egiaztapenak huts egin du zuzeneko kontsultan; orrien
+nortasuna web-bilaketan ere baieztatu da. Ez da hautaketa-oinarri ofizialak
+dituen udal-langileen deialdirik egiaztatu. Ez da scraper edo katalogoko
+fitxarik gehitu; zuzeneko estaldura `pending` da. Uneko taula hutsak ez du
+historian edo beste kanaletan deialdirik ez dagoela frogatzen.
+
+2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
+Lazagurríarekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
+udal-deialdirik eza frogatzen.
