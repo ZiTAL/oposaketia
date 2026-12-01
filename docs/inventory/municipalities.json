@@ -6210,7 +6210,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea ezin eskuratu eta egoitzako iragarki-taula robots.txt bidez baztertuta dago. BONeko 2026ko plantilla organikoko plaza hutsak ez dira hautaketa-deialdiak; zuzeneko enplegu-estaldura berrikusteko dago.",
     "aliases": [
       "Ituren"
     ],
@@ -6235,6 +6235,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T04:51:05Z",
+      "url": "https://sedeelectronica.ituren.eus/",
+      "outcome": "official-office-verified-notice-board-disallowed",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2233",
+      "robotsUrl": "https://sedeelectronica.ituren.eus/robots.txt",
+      "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/54/48",
+      "note": "The Navarra local-entity register (HTTP 200) identifies Ituren as municipality 1290000 and lists www.ituren.eus. The electronic-office homepage (HTTP 200; SHA-256 32817eaa1028e921e9091b51e66a8b9460463b4250fbbdf0a862869b2b3cb00c) identifies ITUREN - P3112800B and links to the notice board. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios and child paths, so the board and its documents were not crawled. HTTPS requests to www.ituren.eus reset the connection; the apex host returned proxy CONNECT 502. BON 2026/54/48 (HTTP 200; SHA-256 9c1f9deb9125c1f3327fe1b0e077b47a6af4267f48eb373cbe07ec29d78515a1) is the approved 2026 staffing plan, not a selection call. Its vacant secretary and comptroller posts belong to shared municipal groupings; no Ituren council recruitment call with selection bases was verified. No scraper or catalogue record was added. Direct coverage remains pending; zero aggregate matches and recent BON monitoring do not prove absence of vacancies."
     }
   },
   {

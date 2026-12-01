@@ -4473,3 +4473,30 @@ dituzte. Euskara meritua da, ez sarbide-baldintza. Egoitzak 2026-10-23tik
 ofizialak egiaztatzen ditu. Ez da lanpostu finkorik edo egungo kontrataziorik
 ondorioztatzen. Udalaren beste deialdiak eta egoitzako iragarki-taula kanpoan
 daude; estaldura partziala da.
+
+## Ituren: egoitza egiaztatuta, iragarki-taula baztertuta
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2233)
+(HTTP 200) Ituren `1290000` kodeko udalerri gisa identifikatu du, eta
+`www.ituren.eus` webgunea adierazi du. Helbide horretako HTTPS konexioa
+eten da; `ituren.eus` domeinu soilak proxyaren CONNECT 502 itzuli du.
+[Egoitza elektronikoaren hasiera-orriak](https://sedeelectronica.ituren.eus/)
+HTTP 200 itzuli du (SHA-256:
+`32817eaa1028e921e9091b51e66a8b9460463b4250fbbdf0a862869b2b3cb00c`),
+«ITUREN - P3112800B» identitatea eta iragarki-taularako esteka erakutsita.
+[Egoitzako `robots.txt`](https://sedeelectronica.ituren.eus/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` eta haren azpibideak baztertzen ditu; ez dira taula eta
+bertako agiriak arakatu.
+
+[BON 2026/54/48 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/54/48)
+zuzenean irakurri da (HTTP 200; SHA-256:
+`9c1f9deb9125c1f3327fe1b0e077b47a6af4267f48eb373cbe07ec29d78515a1`).
+2026ko plantilla organikoaren behin betiko onespena da, ez hautaketa-deialdia.
+Idazkari eta kontu-hartzaile plaza hutsak udal-elkarte partekatuetakoak dira;
+plantillako «hutsik» egoerak ez du izena emateko aukera frogatzen.
+Ez da Iturengo Udalaren langile-deialdirik hautaketa-oinarriekin egiaztatu,
+eta ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
+`pending` mantendu da; auditorian zero bat-etortzeak eta BONeko azken
+iragarkien jarraipenak ez dute lanposturik eza frogatzen.
