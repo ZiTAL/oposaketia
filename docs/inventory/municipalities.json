@@ -7394,16 +7394,17 @@
     "name": "LEZAUN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31154",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lezaun-services-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BONeko 2025eko zerbitzu anitzeko eta ehorzleko plaza historikoaren oinarriak, 10 gaiak eta 2026ko izendapena konektatuta; udalaren beste deialdiak eta iragarki-taula berrikusteko daude.",
     "aliases": [
       "Lezaun"
     ],
@@ -7430,6 +7431,23 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-01",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/246/11",
+      "outcome": "historical-call-and-official-bases-verified",
+      "note": "The Navarra local-entity registry (HTTP 200; SHA-256 218bbdf2e67492e98e6c5f860f94b1dc22923560f8df39758b7383c801e5bc85) identifies Lezaun as simple municipality 1540000 and lists www.lezaun.es. That municipal site reset the connection in this environment. The municipal electronic seat returned HTTP 200 (SHA-256 768ef3399619e79fd27919fbc0d129ff238681458e86b2d23d82d251fdd700df), but its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the board was not crawled. BON 2025/246/11 publishes the full municipal call and bases (HTTP 200; SHA-256 2f5edf0f77fdd4da4c3a40057a7eb09fc6668f48b35b51c58e55f2929b38ee2a): one full-time level D fixed labor post for multi-services and grave-digging under a relief contract, by concurso-oposición. The bases require Graduado Escolar, first-degree FP or equivalent and a B driving licence, set a relative 20-calendar-day application window, and enumerate ten topics in annex II. BON 2026/52/26 publishes the appointment (HTTP 200; SHA-256 fd4bbd6108fb597cc62c39e63807b18efc36ddb85f94af56c812bf4c3478782d), confirming that this process is closed. No absolute deadline is inferred. Only this historical call is connected; other municipal calls and current vacancies remain unverified. Direct HTTPS certificate validation failed in this environment; the pages were corroborated via the official BON index and web search.",
+      "registryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2392",
+      "basesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/246/11",
+      "basesSha256": "2f5edf0f77fdd4da4c3a40057a7eb09fc6668f48b35b51c58e55f2929b38ee2a",
+      "appointmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/52/26",
+      "appointmentSha256": "fd4bbd6108fb597cc62c39e63807b18efc36ddb85f94af56c812bf4c3478782d"
+    },
+    "incrementAudit": {
+      "auditedAt": "2026-12-01T10:24:06.086Z",
+      "catalogueCalls": 1,
+      "matchingEntities": 1,
+      "scope": "Standalone scraper output only; the production catalogue has not yet imported this source."
     }
   },
   {
