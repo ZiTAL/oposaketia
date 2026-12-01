@@ -5980,7 +5980,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Ibargoitiko udal-ataria eta egoitza berrikusi dira. Izagako Mankomunitatearen enplegu-deialdia udal-taulan ere ageri da, baina mankomunitatea da deitzailea. Udalaren hautaketa-deialdi eta agiri propiorik ez da egiaztatu; zuzeneko estaldura pending da.",
     "aliases": [
       "Ibargoiti"
     ],
@@ -5992,6 +5992,12 @@
       "checkedAt": "2026-11-18T15:00:04.215Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T03:06:08Z",
+      "url": "http://www.izaga.es/ibargoiti/tablon/",
+      "outcome": "no-municipal-call-verified",
+      "note": "Navarra's local-entity registry identifies Ibargoiti (1240000, P3112300C) and www.izaga.es. The municipal landing, news and notice pages returned HTTP 200 over HTTP; the HTTPS host reset the connection. The Ibargoiti notice page cross-posts a 2026 services-multiple selection, but its linked official bases (HTTP 200 PDF) identify the Mancomunidad de Servicios Administrativos de Izaga as the employer, not Ibargoiti. The shared site's Empleo público link also leads to the Mancomunidad section. Ibargoiti's own HTTPS electronic seat returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not crawled. No municipal call with its own selection documents was verified; no absence of vacancies is inferred."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

@@ -4261,3 +4261,41 @@ pertsonalak katalogora kopiatu. `huarte-conserje-2026` konektoreak deialdi
 bakarra eta bere agiriak egiaztatzen ditu; izen-ematea itxita dago. Udalaren
 beste deialdiak eta enplegu-artxibo osoa kanpoan daude; orrian agertzen diren
 mankomunitateko prozesuak ez dira Huarteko Udalari esleitu.
+
+## Ibargoiti: udal-taulan argitaratutako mankomunitateko deialdia
+
+2026-12-01ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2201)
+Ibargoiti `1240000` kodeko udalerri konposatu gisa identifikatu du, `P3112300C`
+IFZarekin, eta `www.izaga.es` webgunea adierazi du (HTTP 200; SHA-256:
+`8b51961ecfa8abd2fe94da5c841dabf5409424184b84cfdfef705273e2bc2401`).
+Kontsulta konfiguratutako proxyaren CA erabiliz egin da.
+
+[Udalaren hasiera-orriak](http://www.izaga.es/ibargoiti/) HTTP bidez erantzun
+du (HTTP 200, `/ibargoiti/presentacion/` helbidera birbideratuta; SHA-256:
+`3d797f6e9da6fd77a916bb446b92ec38b2e83e2e45bc906ea95311004a5483cd`).
+HTTPS aldaerak konexioa eten du; [HTTPko `robots.txt`](http://www.izaga.es/robots.txt)
+fitxategiak (HTTP 200) ez du biderik baztertzen. Hasierako «Empleo público»
+estekak [Izagako Mankomunitatearen enplegu-orrira](http://www.izaga.es/mancomunidad/empleo-publico-mancomunidad/)
+eramaten du, ez Ibargoitiko udal-deialdietara.
+
+[Ibargoitiko udal-taulan](http://www.izaga.es/ibargoiti/tablon/) argitaratutako
+2026ko zerbitzu anitzeko langilearen [iragarkia](http://www.izaga.es/anuncio-aprobacion-de-convocatoria-provision-temporal-por-tres-meses-de-empleado-para-brigada-de-servicios-multiples-y-bases-para-la-eleboracion-de-bolsa-de-empleo-de-contrataciones-temporales-para-m/)
+irakurri da (biak HTTP 200; iragarkiaren SHA-256:
+`92cc5353d3b4fc3e97a2947c3e79df464dab651b8551747eebe814548c839ced`).
+Iragarkiak lotutako [oinarri ofizialek](http://www.izaga.es/wp-content/uploads/sites/70/2026/05/1.-Bases-operario.a-de-servicios-multiples.refuerzo-brigada-2026.-Def.pdf)
+(HTTP 200, PDF; SHA-256:
+`dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9`)
+Izagako Mankomunitatea izendatzen dute enplegatzaile; taulan udalaren
+kategoria agertzeak ez du deialdia Ibargoitiko Udalarena bihurtzen.
+[Udalaren albiste-orria](http://www.izaga.es/ibargoiti/noticias/) ere kontsultatu
+da (HTTP 200), udal-deialdi egiaztagarririk aurkitu gabe berrikusitako orrian.
+
+[Ibargoitiko egoitza elektronikoa](https://sedeelectronica.ibargoiti.es/)
+eskuragarri dago (HTTP 200; SHA-256:
+`3cd6a8a48dd3a2446da20a5352345b36ec46aeed6c48e4856b5921b8d55f9b74`),
+baina haren [`robots.txt`](https://sedeelectronica.ibargoiti.es/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du; ez da taula arakatu. Udalaren
+hautaketa-deialdi eta agiri propiorik ez da egiaztatu, eta ez da scraper
+berririk gehitu. Zuzeneko estaldura `pending` mantendu da; berrikusitako
+orrietan deialdirik ez aurkitzeak eta katalogoko zero bat-etortzeak ez dute
+lanpostu hutsik eza frogatzen.
