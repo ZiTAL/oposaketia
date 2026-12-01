@@ -3691,6 +3691,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T13:34:52Z",
+      "url": "http://www.ciriza.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/",
+      "outcome": "municipal-employment-placeholder-empty-notice-board-robots-disallowed",
+      "note": "The official Navarra local-entity registry (https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1915; HTTP 200; SHA-256 2fc5c2fdf8d67a0e45a33f4c5f9bc593f4bf3363575007aae24d224dd104cf69) identifies Ciriza / Ziritza as municipality 0750000 and lists www.ciriza.es. HTTPS to that host reset the connection, but its HTTP home page returned 200 (SHA-256 39ae8525d7debe91f567ba84dc0e1c9e6b7675460ae25b1914c503c0ba2b80b8). The public robots.txt (HTTP 200; SHA-256 737b814b3a472ddffa0af7e77b32db48242027edc6dcf7913a652c2f048c563d) allows the municipal sitemap. Its page sitemap (HTTP 200; SHA-256 a4363e632148cef7bd5ca91e0cb61e0cc56295066a08b5a0c52714cd5b70cedc) lists an extraordinary employment stabilization page. That page (HTTP 200; SHA-256 efd0abbbb3f3ddd0de341431ce69e54b6f49fa3baff3f5c60c1b8d122d8579e4) has a title but no call details or selection documents. The municipal transparency personnel page (HTTP 200; SHA-256 05bfdf4f5704bb2614ff919ce38f5cb6918266aba6d712c395c041ba3acb0a37) names employment and stabilization sections, but the stabilization panel is empty. The municipal electronic office (https://sedeelectronica.ciriza.es/; HTTP 200; SHA-256 d86782ca2a17eef66771fe3a123db59dfdc365420403e5ecd54c951eda4f2dc6) identifies the same municipality. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the notice board was not crawled. Targeted BON searches did not verify a Ciriza municipal staff call with official selection bases. No scraper or catalogue record was added. Direct coverage remains pending; the empty page and limited search do not prove absence of vacancies."
     }
   },
   {
