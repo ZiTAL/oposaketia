@@ -8324,7 +8324,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunean ez da udalaren beraren hautaketa-deialdirik identifikatu; 2024ko administrari laguntzailearen deialdian Mendaza, Mirafuentes eta Nazar udalerrien elkartea da deitzailea. Zuzeneko enplegu-estaldura pending dago.",
     "aliases": [
       "Mirafuentes"
     ],
@@ -8344,10 +8344,16 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-01T20:04:13.863Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T20:03:19Z",
+      "url": "https://www.mirafuentes.es/",
+      "outcome": "municipal-site-reviewed-joint-employer-call-only",
+      "note": "The Navarra local-entity registry identifies Mirafuentes as municipality code 1700000 and lists www.mirafuentes.es (HTTP 200; SHA-256 c8a90df3115fe0d6ffab633a9574d39e5ef92d27a0d96887a564bfe01e3ad9f9). The municipal home page (HTTP 200; SHA-256 868f50b0512caffe3726eb7303d2e2a2b9a61dbd2e971d03babb935f15366933) and news index (HTTP 200; SHA-256 82b951d6ba31ace178ab805ef804e23c2bcc71052c32adf6d2f7f512f2eb67ce) contain no identified municipal employment section or call. The site's 'Anuncio BON' page (HTTP 200; SHA-256 cc845051b156b7dd4ea1bddca68497437768426e85fd7a49c2db0e2e9c135886) links a property-valuation notice, not employment. robots.txt on both bare and www hosts returned HTTP 404. BON 2024/152/60 (HTTP 200; SHA-256 7fef3458c2bbf8eb265d3a831e6c9ef9e0ab9b4a7a4e6422acab39cf3f4512fc) contains the official bases for one auxiliary administrative post, but expressly names Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer. It is a historical joint-employer call, not a verified Mirafuentes council call. No municipality-specific scraper or catalogue record was added. Direct coverage remains pending; absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
     }
   },
   {

@@ -5404,3 +5404,34 @@ Inbentario-auditoriak 2.490 katalogo-fitxa eta 895 erakunde/udalerri aztertu dit
 Udalaren domeinuko [2026ko atezainen iragarki eta oinarri sinatuen PDFa](https://milagro.es/wp-content/uploads/2026/03/20260305_20260304_Otros_Anuncio-y-bases-lista-conserje-2-2.pdf) zuzenean eskuratu da (HTTP 200; 13 orrialde; SHA-256: `f2c36d5b31ac4e6e537b7d413e5370a334eb6f23ad53a5796665c454afa045e6`). 2026-03-04ko agiriak Milagroko Udalaren instalazioetarako atezainen aldi baterako hautagai-zerrenda, oposizio bidezkoa, egiaztatzen du. Eskatzaileen artean enplegu-eskatzaileak edo enplegu-hobekuntzan daudenak aipatzen ditu; gutxieneko titulazioa Eskola Graduatua, lehen mailako LH edo baliokidea da. Oinarriek 2026-03-20ko 13:00etako azken ordua ematen dute; epea itxita dago. Hau zerrenda bat da, ez plaza finko baten kopuru egiaztatua.
 
 Dokumentu historiko eskuragarria ez da aldizka irakurtzeko udal-atari erabilgarri baten froga. `robots.txt` kontsulten 403 muga dela eta, ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko estaldura `pending` mantendu da; horrek ez du egungo deialdirik edo plaza hutsik ez dagoela frogatzen. HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira. Inbentario-auditoriak 2.490 katalogo-fitxa eta 895 sarrera aztertu ditu; Milagroren izenarekin bat datozen hiru fitxa aurkitu ditu lehendik martxan dauden `euskadi` eta `bon-local` iturri agregatuetan. Izen-parekatzearen hiru emaitzek ez dute udal-atari osoaren estaldura frogatzen.
+
+## Mirafuentes: udal-webgunea eta udal-elkartearen deialdi historikoa
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1700000)
+Mirafuentes `1700000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `c8a90df3115fe0d6ffab633a9574d39e5ef92d27a0d96887a564bfe01e3ad9f9`)
+eta `www.mirafuentes.es` argitaratzen du udal-webgune gisa. Udalaren
+[hasierako orria](https://www.mirafuentes.es/) (HTTP 200; SHA-256:
+`868f50b0512caffe3726eb7303d2e2a2b9a61dbd2e971d03babb935f15366933`)
+eta [albisteen aurkibidea](https://www.mirafuentes.es/portal/seccion.aspx?S=34)
+(HTTP 200; SHA-256:
+`82b951d6ba31ace178ab805ef804e23c2bcc71052c32adf6d2f7f512f2eb67ce`)
+zuzenean berrikusi dira; ez da udalaren enplegu-atalik edo hautaketa-deialdirik
+identifikatu. Webguneko [«Anuncio BON» orriak](https://www.mirafuentes.es/portal/seccion.aspx?N=479)
+(HTTP 200; SHA-256:
+`cc845051b156b7dd4ea1bddca68497437768426e85fd7a49c2db0e2e9c135886`)
+balorazio-ponentzia baten iragarkia lotzen du, ez enplegu-deialdia. Bi
+ostalarien `robots.txt` eskaerek HTTP 404 eman dute.
+
+[BONeko 2024/152/60 oinarri ofizialek](https://bon.navarra.es/es/anuncio/-/texto/2024/152/60)
+(HTTP 200; SHA-256:
+`7fef3458c2bbf8eb265d3a831e6c9ef9e0ab9b4a7a4e6422acab39cf3f4512fc`)
+administrari laguntzaile plaza bakarreko deialdi historikoa egiaztatzen dute,
+baina **Mendaza, Mirafuentes eta Nazar udalerrien elkartea** da deitzailea.
+Ez da Mirafuentesko Udalaren beraren deialdi gisa esleitu. Ez da udal-scraperrik
+edo katalogoko fitxarik gehitu; zuzeneko estaldura `pending` da. Berrikuspenak
+ez du lanpostu hutsik eza edo udal-enpleguaren estaldura osoa frogatzen.
+HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
+2026-12-01eko inbentario-auditoriak 2.490 katalogo-fitxa eta 895 sarrera
+aztertu ditu; ez du Mirafuentesko Udalarekin bat datorren fitxarik aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
