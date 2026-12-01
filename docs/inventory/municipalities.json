@@ -5758,6 +5758,13 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T02:02:08Z",
+      "url": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2166",
+      "outcome": "official-selection-document-unavailable",
+      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256: 47631bce585e1026da6f8268ef1349748fedfec6f13ad2476426e61a63db5f58), identifies Güesa / Gorza as municipality 1190000, and publishes no municipal website. An indexed Navarra government PDF appears to describe a 2024 auxiliary administrative selection shared with Esparza de Salazar, but a direct request to https://www.navarra.es/documents/48192/35030164/71.pdf redirected to /es/documents/48192/35030164/71.pdf and returned HTTP 404, so its contents and any current selection status could not be verified from the live official document. The candidate guesa.sedelectronica.es homepage and /info each returned HTTP 200 but only the generic 'Sede Electrónica Indeterminada' page (SHA-256: d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f); they do not establish an official municipal notice board. Its robots.txt (HTTP 200; SHA-256: d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only home and info pages, so no other path was crawled. No live municipal call and its official selection documents were verified; no scraper was added. Direct coverage remains pending, and zero catalogue matches plus limited BON monitoring do not establish absence of vacancies.",
+      "error": "The indexed official PDF returns HTTP 404; the electronic-office candidate does not identify a municipality and its other paths are disallowed by robots.txt."
     }
   },
   {

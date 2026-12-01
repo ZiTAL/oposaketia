@@ -4104,3 +4104,29 @@ deialdi guztien estaldura frogatzen. Ez da hautaketa-agiri ofizialak dituen
 udal-deialdirik egiaztatu, eta ez da scraper berririk gehitu. Zuzeneko estaldura
 `pending` mantendu da; katalogoko zero bat-etortzeak eta BONeko jarraipen
 mugatuak ez dute lanposturik eza frogatzen.
+
+## Güesa / Gorza: hautaketa-agiria eskuratu ezinik
+
+2026-12-01ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2166)
+HTTP 200 itzuli du (SHA-256:
+`47631bce585e1026da6f8268ef1349748fedfec6f13ad2476426e61a63db5f58`),
+Güesa / Gorza `1190000` kodeko udalerri konposatu gisa identifikatu du, eta
+ez du udal-webgunerik argitaratzen. Bilatzaileak Nafarroako Gobernuaren
+[2024ko administrari laguntzaileen hautaketa-oinarrien PDF bat](https://www.navarra.es/documents/48192/35030164/71.pdf)
+indexatuta dauka, Güesa eta Esparza de Salazar aipatuta. Zuzeneko kontsultak,
+ordea, `/es/documents/48192/35030164/71.pdf` helbidera birbideratu eta
+HTTP 404 eman du. Ezin izan dira agiria eta deialdiaren egungo egoera iturri
+ofizial bizian egiaztatu.
+
+`guesa.sedelectronica.es` egoitza-hautagaiaren hasierak eta `/info` orriak
+HTTP 200 itzuli dute, baina biek «Sede Electrónica Indeterminada» orri generikoa
+erakutsi dute (SHA-256:
+`d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f`).
+Ez da udalaren egoitza gisa identifikatu. Haren [`robots.txt`](https://guesa.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasierako eta informazio-orriak baino ez ditu baimentzen; beste bideak ez dira
+arakatu. Ez da udalaren deialdi bizirik eta hautaketa-agiri ofizialik egiaztatu,
+eta ez da scraper berririk gehitu. Zuzeneko estaldura `pending` mantendu da;
+katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez dute lanposturik
+eza frogatzen.
