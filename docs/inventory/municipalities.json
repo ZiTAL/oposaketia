@@ -4722,6 +4722,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T13:49:11Z",
+      "url": "https://aytoespronceda.es/",
+      "outcome": "municipal-site-403-historical-notice-without-bases-joint-call-not-attributable",
+      "note": "The official Navarra directory lists www.aytoespronceda.es for Espronceda. Direct HTTPS requests with the configured CA to the municipal home page and bando archive returned HTTP 403 (SHA-256 dbb45726522e91572c40c8084130a74533629af174b2c91d84d679e03d0dafa4); robots.txt also returned 403 (SHA-256 0add2dfd30c665a1b85e6a8e7f1caab7698d4c1c43b8278f15476e8ae2). The indexed municipal bando at https://aytoespronceda.es/index.php/2022/02/15/bando-oferta-de-empleo-peon-de-servicios-multiples-espronceda/ describes a five-month temporary municipal labourer hire, but links no selection-bases document. The indexed official PDF at https://aytoespronceda.es/wp-content/uploads/2024/10/CONDICIONADO-FINAL-AGRUPACION-DE-AYUNTAMIENTOS-DE-TORRALBA-DEL-RIO-AZUELO-Y-ESPRONCEDA.pdf names the grouping of Torralba del Río, Azuelo and Espronceda as the body for a temporary secretary/intervention call and directs applications to Torralba del Río. Its direct fetch returned HTTP 403 (response SHA-256 52d161a3d9f74c1fcccf4e56fcf1b1d32758b630331b048e59c341681b52af6c). The joint call is not attributed to Espronceda alone. No directly retrievable municipal call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this does not prove absence of vacancies."
     }
   },
   {
