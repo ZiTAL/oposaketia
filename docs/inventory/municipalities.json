@@ -4691,6 +4691,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T15:26:00Z",
+      "url": "https://www.esparzadesalazar.es/",
+      "outcome": "municipal-site-verified-notice-board-403-shared-historical-bases-404",
+      "note": "The municipal home page and legal notice were fetched directly (HTTP 200); the legal notice identifies the Ayuntamiento de Esparza de Salazar as site owner. Its visible navigation and the published post, page and news sitemaps have no employment or staff-selection link; robots.txt permits crawling. The home page links to the municipality's electronic seat at esparzadesalazar.tecsoluciones.es, but a direct request returned Cloudflare HTTP 403, so its notice board could not be reviewed. A search-index copy of an official Navarra PDF describes a temporary administrative-assistant selection shared with Esparza and administered by the Ayuntamiento de Güesa; its application deadline was 8 October 2024. The live PDF URL returned HTTP 404 in this review, so the historical bases cannot support a live scraper or a current call. No accessible current municipal call with official selection documents was verified. Direct coverage remains pending; vacancy absence is not inferred.",
+      "legalNoticeUrl": "https://www.esparzadesalazar.es/aviso-legal/",
+      "sitemapUrl": "https://www.esparzadesalazar.es/sitemap_index.xml",
+      "electronicSeatUrl": "https://esparzadesalazar.tecsoluciones.es/sede-portal/home?request_locale=es_ES",
+      "historicalBasesUrl": "https://www.navarra.es/documents/48192/35030164/71.pdf"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
