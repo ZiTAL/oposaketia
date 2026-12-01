@@ -8085,16 +8085,17 @@
     "name": "MENDAVIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31165",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "mendavia-culture-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2025eko kultura-teknikariaren udal-deialdi historikoa, haren oinarri ofizialak eta 24 gaiak egiaztatuta. Zuzeneko estaldura partziala: gainerako udal-deialdiak eta egoitzako taula ez daude konektatuta; ez da gaur egungo eskaera-eperik ondorioztatzen.",
     "aliases": [
       "Mendavia"
     ],
@@ -8118,6 +8119,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:39:12Z",
+      "url": "https://www.mendavia.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/",
+      "outcome": "verified-historical-municipal-call-connected-partial",
+      "note": "The municipal transparency page and its linked 2025 culture/deport technician bases PDF were retrieved directly over HTTPS. The page lists subsequent selection stages; the source imports one closed municipal call. Separate calls in the archive and calls of the social-services mancomunidad are outside this connector. A source page existing today does not imply applications are open."
     }
   },
   {

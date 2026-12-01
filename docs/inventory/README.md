@@ -5304,3 +5304,34 @@ gabe. HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
 2026-12-01eko inbentario-auditoriak 2.489 katalogo-fitxa eta 895 sarrera
 aztertu ditu; ez du Mélidako Udalarekin bat datorren fitxarik aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Mendavia: 2025eko kultura-teknikariaren deialdiaren estaldura partziala
+
+2026-12-01ean [udalaren enplegu-deialdien gardentasun-orria](https://www.mendavia.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/)
+zuzenean eskuratu da (HTTP 200; SHA-256:
+`b19a9e66267b75c6d5cef68236119af17abcab082983f5e1bc9436e507d42b59`).
+[`robots.txt`](https://www.mendavia.es/robots.txt) fitxategiak (HTTP 200;
+SHA-256: `3555a682963456e0c4ab3a999536d12f031e03636bc266945fdbaddfa93c2b47`)
+orrialde publikoak baimentzen ditu. Udalak lotutako [2025eko kultura-teknikariaren
+oinarriak](https://www.mendavia.es/wp-content/uploads/sites/53/2025/03/CONVOCATORIA-PLAZA-TECNICO-cultura.pdf)
+PDF ofizialean daude (HTTP 200; 13 orrialde; SHA-256:
+`110fa6c25bae85e0c625755be0f33465234589c05002a9c5fe4132b810338416`).
+Jatorrizko HTTP esteka HTTPS bidez kontsultatu da; CA ziurtagiria egiaztatu da.
+
+Oinarriek Mendaviako Udalaren kultura-teknikari plaza bat, kirol-eginkizunekin,
+lehiaketa-oposizio eta errelebo-kontratuaren bidez, egiaztatzen dute. Diplomatura
+edo unibertsitate-gradua, ingeniaritza edo arkitektura teknikoa edo baliokidea,
+eta B1 gidabaimena eskatzen dituzte. II. eranskinean 24 gai argitaratzen dira.
+Eskabideetarako 30 egun naturaleko epe erlatiboa ez da azken egun absolutu
+bihurtu. Udal-orriak ondorengo hautaketa-faseak argitaratu ditu; deialdia
+historiko eta itxitzat gordetzen da.
+
+`mendavia-culture-2025` konektoreak deialdi bakarra eta PDF egiaztatua lotzen
+ditu. Gardentasun-orri bereko beste udal-prozesuak, mankomunitatearen deialdiak
+eta egoitzako iragarki-taula kanpoan daude. `connected-partial` egoerak ez du
+udal-enpleguaren estaldura osoa edo egungo plaza hutsik eza frogatzen.
+Zuzeneko bilketak fitxa bat eta zero gorabehera eman ditu. Inbentario-auditoriak
+martxan den katalogoko 2.489 fitxa eta 895 sarrera aztertu ditu; oraindik ez du
+Mendaviako fitxarik bertan aurkitu, konektorea hedatu aurretik. Konektorearen
+fitxa bakarrarekin egindako auditoretza bereiziak Mendaviako parekatze bat
+egiaztatu du; ez da katalogoko egoera hedatu gisa aurkezten.
