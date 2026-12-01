@@ -4760,3 +4760,36 @@ horrekin egindako inbentario-auditoriak Lakuntzarekin bat-etortzea baieztatu
 du (895 sarreretatik 1; ez da katalogo osoaren auditoria). Ez ditu udalaren
 beste deialdiak edo iragarki-taula estaltzen; berrikuspenak ez du gaurko
 lanposturik eza frogatzen.
+
+## Lana: udal-webgunerik ez direktorioan, plantilla ez da deialdia
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko Lana
+fitxa](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2303)
+irakurri da (HTTP 200; SHA-256:
+`b7e241056a202240bbd45680aaa0695a8acb2ce12094c1d9b9163385711a86c0`).
+Lana `1390000` kodeko udalerri konposatua da; fitxak ez du udal-webgunerik
+argitaratzen.
+
+[BON 2026/40/46ko 2026ko plantilla
+organikoak](https://bon.navarra.es/es/anuncio/-/texto/2026/40/46)
+(HTTP 200; SHA-256:
+`d47c5f866ac54aaeb4c6d935e60b7ba8aed14a0626e9c76708eb5ef2d60a401b`)
+Lana, Mues, Sorlada eta Piedramillerako lanpostu partekatuak jasotzen ditu.
+Idazkariaren plaza huts gisa ageri da, baina plantillak ez du hautaketa-deialdi
+edo eskabide-eperik argitaratzen. [BON 2024/213/18ko
+iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/213/18)
+(HTTP 200; SHA-256:
+`1865c9ccfacac497f4fdfe028b0e504816d1ab94f510fca6f5219c3fe674a409`)
+bake-epaile ordezkoaren lau urteko izendapenerako hutsunea iragartzen du;
+ez da udal-langilearen deialdi gisa katalogatu.
+
+Ingurune honetako HTTPS ziurtagiriaren egiaztapenak huts egin du hiru orri
+ofizialak zuzenean irakurtzean; orrien URLak eta nortasuna web-bilaketan ere
+egiaztatu dira. Ez da hautaketa-oinarri ofizialak dituen udal-langileen
+deialdirik edo zuzeneko enplegu-ataririk egiaztatu. Ez da scraper edo katalogoko
+fitxarik gehitu; zuzeneko estaldura `pending` da. Berrikuspenak ez du
+lanposturik eza frogatzen.
+
+2026-12-01eko katalogo-auditoriak 2.461 fitxa aztertu ditu eta ez du
+Lanarekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
+udal-deialdirik eza frogatzen.
