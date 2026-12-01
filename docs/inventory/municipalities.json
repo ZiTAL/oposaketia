@@ -6133,6 +6133,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T04:06:18Z",
+      "url": "https://iraneta.egoitzaelektronikoa.eus/",
+      "outcome": "official-seat-inaccessible-directory-website-belongs-to-neighbouring-council",
+      "note": "The Navarra directory lists www.uhartearakil.com for Irañeta, but the live Uharte Arakil website's legal notice identifies the Ayuntamiento de Uharte Arakil as its owner; its employment pages cannot be attributed to Irañeta without call-specific evidence. Irañeta's own electronic seat is https://iraneta.egoitzaelektronikoa.eus/. Its robots.txt returned HTTP 200 and disallows /* except /, /info and /info.0, so its notice board was not crawled. The permitted /info request redirected to /info.0, which timed out; no selection notice or official bases were verified. A November 2026 BON notice concerns an initial staffing-plan amendment, not a selection call. Direct employment coverage remains pending; vacancy absence is not inferred."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

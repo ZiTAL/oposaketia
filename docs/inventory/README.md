@@ -4388,3 +4388,27 @@ Imotzen udal-deialdi esklusibo gisa esleitu. `imotz-gardeners-2026`
 konektoreak lehen bando historiko bakarra eta haren PDFa egiaztatzen ditu.
 Ez du udalaren deialdi-artxibo osoa edo egoitza elektronikoko iragarki-taula
 estaltzen.
+
+## Irañeta: direktorioko webaren nortasuna eta egoitzako sarbide-muga
+
+2026-12-01ean Nafarroako [toki-entitateen direktorioan](https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra)
+Irañetarako gordetako `www.uhartearakil.com` erreferentzia berrikusi da.
+[Uharte Arakilgo webaren legezko oharrak](https://www.uhartearakil.eus/index.asp?idi=ES&p1=aviso-legal)
+(HTTP 200; SHA-256:
+`5ead1aad1ecc546203d778f9c2732c3126a5f9d2ebdb0e7f4217770681462064`)
+Uharte Arakilgo Udala identifikatzen du webaren arduradun. Bertako «Bolsa de
+empleo» ez da Irañetaren deialdi-iturritzat hartu; elkarrekin egindako
+deialdirik ezin da udal bakar bati esleitu egileak eta agiriak egiaztatu gabe.
+
+Irañetako [egoitza elektroniko propioaren](https://iraneta.egoitzaelektronikoa.eus/)
+[`robots.txt`](https://iraneta.egoitzaelektronikoa.eus/robots.txt) fitxategiak
+(HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/*` baztertzen du, `/`, `/info` eta `/info.0` salbu. Baimendutako `/info`
+eskaerak `/info.0` helbidera birbideratu du, baina honek ez du edukirik
+itzuli 10 segundoko mugan. Iragarki-taula ez da arakatu. [2026ko azaroaren
+16ko BONen 228. zenbakiko 74. orrian](https://bon.navarra.es/eu/hasiera?_es_navarra_bon_detalle_portlet_boletin_DetalleBoletinPortlet_anyo=2026&_es_navarra_bon_detalle_portlet_boletin_DetalleBoletinPortlet_idioma=eu_ES&_es_navarra_bon_detalle_portlet_boletin_DetalleBoletinPortlet_numero=228&p_p_cacheability=cacheLevelPage&p_p_id=es_navarra_bon_detalle_portlet_boletin_DetalleBoletinPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=descargarArchivo&p_p_state=normal#page=74)
+ageri den Irañetako iragarkia plantilla organikoaren aldaketaren hasierako
+onespena da, ez langileen hautaketa-deialdia. Ez da Irañetaren deialdirik eta
+hautaketa-agiri ofizialik egiaztatu; scraper berririk ez da gehitu. Zuzeneko
+estaldura `pending` mantendu da, lanpostu hutsik ez dagoela ondorioztatu gabe.
