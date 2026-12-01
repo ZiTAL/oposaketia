@@ -2853,6 +2853,17 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T02:20:33Z",
+      "url": "http://www.burguete.es/convocatoria-mediante-concurso-de-meritos-derivada-del-proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "historical-call-verified-https-unavailable",
+      "note": "The directory-listed municipal website, robots.txt, employment search result and linked call page were retrieved directly over HTTP (200); robots.txt has an empty Disallow rule and the post sitemap lists the call. The call page links the 2022 merits-competition announcement in the BON, two municipal application annexes and subsequent municipal selection documents. Both annex PDFs and municipal Resolution 157/2024 were retrieved directly (HTTP 200). The resolution identifies the municipality as employer, confirms the technician of Basque post, cites the 2022 published bases and appoints the successful candidate with a 17 December 2024 start date. This is a completed historical process, not an open vacancy. Direct HTTPS requests to the municipal site reset the connection, and the linked electronic-office HTTPS certificate could not be validated. The current scraper client requires HTTPS; no municipal scraper was added. Keep direct coverage pending; this review does not cover every bulletin notice or establish absence of other vacancies.",
+      "historicalBonUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/231/2",
+      "applicationAnnexUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2022/11/ANEXO-II.pdf",
+      "meritsAnnexUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2022/11/ANEXO-III.pdf",
+      "appointmentResolutionUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2024/10/RESOLUCION-nombramiento-157-2024.pdf",
+      "electronicOfficeUrl": "https://burguete.tecsoluciones.es/"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

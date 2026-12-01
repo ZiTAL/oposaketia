@@ -4060,6 +4060,38 @@ egiaztatu, eta ez da scraper berririk gehitu. Zuzeneko estaldura `pending`
 mantendu da; katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez
 dute egungo lanposturik eza frogatzen.
 
+## Auritz / Burguete: amaitutako 2022ko merezimendu-lehiaketa
+
+2026-12-01ean Nafarroako udal-direktorioan agertzen den
+[udal-webgunea](http://www.burguete.es/) eta haren
+[`robots.txt`](http://www.burguete.es/robots.txt) zuzenean irakurri dira
+(HTTP 200); azkenak ez du biderik baztertzen. HTTPS aldaerak konexioa eten du.
+[Udalaren deialdi-orriak](http://www.burguete.es/convocatoria-mediante-concurso-de-meritos-derivada-del-proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+(HTTP 200; SHA-256:
+`9c6547326025cb707fc4c8b061686712335b158d672897806d69fb2ea98a5411`)
+2022ko egonkortze-prozesuko merezimendu-lehiaketa, [BONeko
+iragarkiaren esteka](https://bon.navarra.es/es/anuncio/-/texto/2022/231/2)
+eta udal-agiriak argitaratzen ditu. BONeko orria ezin izan da zuzenean irakurri
+TLS ziurtagiriaren erroreagatik; esteka udal-orrian bertan egiaztatu da.
+
+[Eskabidearen II. eranskina](http://www.burguete.es/wp-content/uploads/sites/85/2022/11/ANEXO-II.pdf)
+(HTTP 200; SHA-256:
+`62a7ecc892e9969edbb6ab5d775e3eb0c45e45b98bc8e3f12650e2a7bf9afea4`)
+eta [merezimenduen III. eranskina](http://www.burguete.es/wp-content/uploads/sites/85/2022/11/ANEXO-III.pdf)
+(HTTP 200; SHA-256:
+`8e57813952016d484ed1fa76605b5dd6631ea5fe11952ab7c8208f007381f360`)
+irakurri dira. [Udalaren 157/2024 ebazpenak](http://www.burguete.es/wp-content/uploads/sites/85/2024/10/RESOLUCION-nombramiento-157-2024.pdf)
+(HTTP 200; SHA-256:
+`0c566ea4464edabf2644885c37f5a284e5530e747b9c2fe26ea9dadebe3dd1ef`)
+deitzailea Auritz/Burgueteko Udala dela, lanpostua euskarako teknikaria dela
+eta 2024-12-17an lanpostua hartzeko izendapena egin zela baieztatzen du.
+Prozesu historikoa amaituta dago; ez da irekita dagoen deialditzat hartu.
+Udalak lotutako egoitza elektronikoaren HTTPS ziurtagiria ere ezin izan da
+baliozkotu. `OfficialClient`-ek HTTPS eskatzen duenez, ez da HTTP hutseko
+iturriarentzat scraperra gehitu. Zuzeneko estaldura `pending` mantendu da;
+berrikuspenak ez du beste deialdirik ez dagoela edo artxibo osoa estalita
+dagoela frogatzen.
+
 ## Goizueta: 2026ko administrari laguntzaileen zerrenda
 
 2026-12-01ean [Goizuetako Udalaren deialdi-orriak](https://goizueta.eus/eu/orria/deialdia-administrari-laguntzailea-behin-behineko-kontrataziorako-zerrendak)
