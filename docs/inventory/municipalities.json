@@ -11661,16 +11661,17 @@
     "name": "IGANTZI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31259",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "igantzi-services-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "BON 2025/122/26ko zerbitzu anitzeko plaza eta udaleko prozesu-orria egiaztatuta. igantzi-services-2025 konektoreak deialdi bakarra eta oinarrien zuzenketa jasotzen ditu; gainerako udal-deialdiak eta egoitzako taula ez dira estaltzen.",
     "aliases": [
       "Igantzi"
     ],
@@ -11682,6 +11683,12 @@
       "checkedAt": "2026-11-18T15:00:27.352Z",
       "candidates": [],
       "error": "The operation was aborted due to timeout"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T03:21:48Z",
+      "url": "https://www.igantzi.eus/deialdia/",
+      "outcome": "single-call-connected",
+      "note": "The municipal homepage and call page returned HTTP 200. The call page links the original BON 2025/122/26 bases and syllabus PDF and the BON 2025/145/16 correction PDF, both HTTP 200. The correction changes the language profile from B1 oral/B1 written to B2 oral/B1 written; the base requirement also mentions a B2 certificate, so no single CEFR filter is assigned. The page publishes theoretical-exam acts, showing registration has closed, but an absolute application deadline was not verified. The electronic seat homepage returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not crawled. One call only; no full municipal employment coverage is claimed."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

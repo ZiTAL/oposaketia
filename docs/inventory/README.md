@@ -4299,3 +4299,34 @@ hautaketa-deialdi eta agiri propiorik ez da egiaztatu, eta ez da scraper
 berririk gehitu. Zuzeneko estaldura `pending` mantendu da; berrikusitako
 orrietan deialdirik ez aurkitzeak eta katalogoko zero bat-etortzeak ez dute
 lanpostu hutsik eza frogatzen.
+
+## Igantzi: zerbitzu anitzeko langilearen deialdi bakarra
+
+2026-12-01ean [udalaren hasiera-orria](https://www.igantzi.eus/) (HTTP 200;
+SHA-256: `9a3e7bd4323b4ddb8750f78764ccf12d59e10b7c89d36c8c8308ea07f5542afd`)
+eta [deialdiaren udal-fitxa](https://www.igantzi.eus/deialdia/) (HTTP 200;
+SHA-256: `86470f4e9648e9217b2136a99651e7a0f3c7ec7d5c2707c4668e2a0bf5a70bee`)
+irakurri dira HTTPS bidez. [Udalaren `robots.txt`](https://www.igantzi.eus/robots.txt)
+(HTTP 200; SHA-256: `8e8dfd6b9b1a834034392aeffad220189ef6158176a472dd87652e5045cff83d`)
+fitxategiak ez ditu orri edo agiri horiek baztertzen.
+
+Udal-fitxak [BON 2025/122/26ko oinarriak eta II. eranskineko gai-zerrenda](https://bon.navarra.es/eu/iragarkia/-/texto/2025/122/26)
+lotzen ditu (BON HTMLa HTTP 200; SHA-256:
+`b0b8f68fff229cb40fe15ef9555df84a548f707c24a1e50f2fc42fe69a79898d`;
+[udalak lotutako PDFa](https://www.igantzi.eus/wp-content/uploads/sites/97/2025/06/11.-NAO-iragark-deialdia.pdf)
+HTTP 200; SHA-256: `b3d618bdfdf75f7cea6f9aa2f2c9876d67cf2e6b9770ced3130f6420b34d30ac`).
+Oinarriek txanda irekiko funtzionario-plaza bat, D maila, Eskola Graduatua,
+DBH, lehen mailako LH edo baliokidea, eta B gidabaimena zehazten dituzte.
+[BON 2025/145/16ko zuzenketak](https://bon.navarra.es/eu/iragarkia/-/texto/2025/145/16)
+(HTTP 200; [udaleko PDFa](https://www.igantzi.eus/wp-content/uploads/sites/97/2025/06/13.-NAO-iragarki-deialdi-akats-zuzenketa.pdf)
+HTTP 200; SHA-256: `ee09c915a17368775c6a4e318e1ae46157658849cd517423817466f947434857`)
+euskara-eskakizuna B2 ahoz eta B1 idatziz dela argitzen du. Oinarrietako
+2.1(h) atalak B2 ziurtagiria aipatzen du; ez da profil mistoa maila bakarreko
+iragazkira bihurtu.
+
+Udal-fitxak azterketa teorikoaren aktak argitaratu ditu; izen-ematea amaituta
+dago, baina ez da azken egun absoluturik egiaztatu. `igantzi-services-2025`
+konektoreak deialdi hau eta bi agiri horiek bakarrik egiaztatzen ditu; ez du
+udaleko beste deialdien estaldura osoa adierazten. [Egoitza elektronikoa](https://sedeelectronica.igantzi.eus/)
+HTTP 200 bidez irakurri da, baina [haren `robots.txt`](https://sedeelectronica.igantzi.eus/robots.txt)
+fitxategiak (HTTP 200) `/tablondeanuncios` baztertzen du; ez da taula arakatu.
