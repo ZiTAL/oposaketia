@@ -2883,16 +2883,17 @@
     "name": "BURGUI / BURGI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31059",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "burgui-services-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Burgiko 2025eko zerbitzu anitzeko udal-deialdi historikoa BONeko oinarri eta 12 gaiekin egiaztatu da. Zuzeneko estaldura partziala da; udalaren beste deialdiak eta egoitzako iragarki-taula berrikusteko daude.",
     "aliases": [
       "Burgui / Burgi"
     ],
@@ -2912,10 +2913,21 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-01T06:08:15Z",
+      "calls": 1,
+      "sourceIds": [
+        "burgui-services-2025"
+      ],
+      "matching": "One historical Burgui municipal call with official BON bases, 12 syllabus topics, and a later closed-admission notice. Partial direct coverage only; this does not attest to other municipal calls."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T06:08:15Z",
+      "url": "https://www.burgui.es/noticias/puesto-de-alguacil-media-jornada/",
+      "outcome": "historical-call-and-official-bases-verified",
+      "note": "Municipal page and linked tribunal-act PDF, BON 2025/62/25 full bases and 12-topic syllabus, and BON 2025/90/27 final admission notice were fetched directly over HTTPS (HTTP 200). The BON identifies the municipality as issuer, one 50% permanent services post plus a temporary list, and a 15-calendar-day relative application period. The later BON says the application period had ended and sets the June 2025 exam. The tribunal-act PDF is scanned; its text was not interpreted. No absolute deadline is inferred. This one historical call does not establish full municipal employment coverage or absence of newer calls.",
+      "basesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/62/25",
+      "admissionNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/90/27",
+      "tribunalActUrl": "https://www.burgui.es/wp-content/uploads/2025/06/Acta-del-Tribunal-ESM-firmada-Burgui.pdf"
     }
   },
   {

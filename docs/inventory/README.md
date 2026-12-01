@@ -4621,3 +4621,27 @@ Ez da Euskotren Participacionesi berariaz egotzitako hautaketa-deialdirik
 eta haren oinarririk egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
 erakundearen zuzeneko enplegu-estaldura `pending` da. Orrialde partekatua eta
 berrikusitako dokumentuak ez dira deialdirik ezaren edo estaldura osoaren froga.
+
+## Burgui / Burgi: 2025eko zerbitzu anitzeko udal-deialdi historikoa
+
+2026-12-01ean [udal-albistea](https://www.burgui.es/noticias/puesto-de-alguacil-media-jornada/)
+eta bertan lotutako [tribunalaren aktaren PDFa](https://www.burgui.es/wp-content/uploads/2025/06/Acta-del-Tribunal-ESM-firmada-Burgui.pdf)
+HTTPS bidez irakurri dira (HTTP 200; PDFaren SHA-256:
+`823423ceb4919ce7697512de925599413eb37d153aeffeae02f29d2b03f7e826`).
+PDFa eskaneatua da; ez da haren irudiko testua baldintzak ateratzeko erabili.
+Udalaren `robots.txt` fitxategiak (HTTP 200) bide horiek baimentzen ditu.
+
+[BON 2025/62/25eko deialdiak eta oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2025/62/25)
+(HTTP 200) Burgiko Udala izendatzen dute deitzaile: lanaldiaren %50eko
+zerbitzu anitzeko plaza laboral finko bat eta aldi baterako kontrataziorako
+zerrenda. Eskola Graduatua, DBH edo lehen mailako LH, eta **B1** gidabaimena
+hitzez hitz eskatzen dituzte. Euskara meritu gisa baloratzen da. II. eranskineko
+12 gaiak egiaztatu dira; 8. gaiaren jarraipena hurrengo paragrafoan dago.
+Eskabideetarako 15 egun naturaleko epe erlatiboa ez da azken egun absolutu
+bihurtu. [BON 2025/90/27ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2025/90/27)
+(HTTP 200) epea amaituta zegoela eta 2025-06-16ko proba baieztatzen ditu.
+
+`burgui-services-2025` konektoreak deialdi historiko hori bakarrik jasotzen du;
+zuzeneko bilketan fitxa bat itzuli du, itxita. Ez ditu udalaren beste deialdiak,
+egoitzako iragarki-taula edo beste enplegatzaile batzuen Burgiko lanpostuak
+estaltzen. Berrikuspen honek ez du gaurko lanposturik eza frogatzen.
