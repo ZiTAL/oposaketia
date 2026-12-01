@@ -4412,3 +4412,35 @@ ageri den Irañetako iragarkia plantilla organikoaren aldaketaren hasierako
 onespena da, ez langileen hautaketa-deialdia. Ez da Irañetaren deialdirik eta
 hautaketa-agiri ofizialik egiaztatu; scraper berririk ez da gehitu. Zuzeneko
 estaldura `pending` mantendu da, lanpostu hutsik ez dagoela ondorioztatu gabe.
+
+## Irurtzun: udal-deialdi egiaztatua, zuzeneko webaren TLS muga
+
+2026-12-01ean [Irurtzungo udal-webgunea](https://www.irurtzun.eus/)
+HTTPS bidez kontsultatzen saiatu da. TLS ziurtagiriaren balidazioak huts egin du
+ingurune honetako proxyan (`Bad Server Certificate` jaulkitzailea); ez da
+ziurtagiriaren egiaztapena desgaitu bilketa-iturria egiaztatutzat emateko.
+[Udalaren egoitza elektronikoa](https://sedeelectronica.irurtzun.eus/)
+HTTP 200 bidez irakurri da (SHA-256:
+`5940334f024607f11b4dd3178ed6d49b314c599d6fc2d5633b0cc226b2a17f02`).
+Hasierako orriak garbiketako lehiaketa-oposizioaren iragarkia erakusten du,
+baina [egoitzako `robots.txt`](https://sedeelectronica.irurtzun.eus/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` eta haren azpibideak baztertzen ditu; ez da taula arakatu.
+
+[BON 2026/180/43ko udal-deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/180/43)
+zuzenean irakurri dira (HTTP 200; SHA-256:
+`8d877b25419f7e01ef3a141895362a1267a4ab0c486a6e369b8cc464c0dc6b6c`).
+Irurtzungo Udalak eraikin eta instalazio publikoak garbitzeko lan-kontratu
+finko etenduneko plaza bat iragarri zuen, A2 euskarako derrigorrezko
+profilarekin. [BON 180ko aurkibideak](https://bon.navarra.es/es/inicio/-/sumario/2026/180)
+deialdia IRURTZUN izenpean lotzen du. Irurtzungo izena daraman
+[2026/224ko mankomunitatearen garbiketa-deialdia](https://bon.navarra.es/es/inicio/-/sumario/2026/224)
+beste erakunde batena da; ez da udalaren deialdi gisa esleitu.
+
+BONeko deialdi historikoak lehendik martxan dauden iturri agregatuen
+estaldura partzialari testuingurua ematen dio. Udal-webguneko TLS akatsa eta
+egoitzako taularen `robots.txt` muga direla eta, ez da zuzeneko scraper
+berririk gehitu.
+Udal-atariaren estaldura `pending` mantendu da; horrek ez du deialdirik ez
+dagoela esan nahi.

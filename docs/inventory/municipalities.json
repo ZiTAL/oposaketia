@@ -12174,6 +12174,14 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T04:21:01Z",
+      "url": "https://sedeelectronica.irurtzun.eus/",
+      "outcome": "municipal-call-verified-direct-source-inaccessible",
+      "note": "The electronic seat homepage returned HTTP 200 and lists the municipal cleaning competition, but its robots.txt disallows /tablondeanuncios and descendants; the board was not crawled. The council website at https://www.irurtzun.eus/ failed TLS certificate validation through this environment's proxy (Bad Server Certificate issuer), so it is not a verified machine-readable direct source here. Official BON 2026/180/43 returned HTTP 200 and contains the Irurtzun council call and bases for one fixed-discontinuous municipal cleaning post with mandatory A2 Basque; the BON 180 index confirms the issuing entity. The 2026/224 cleaning call belongs to the separately constituted social-services mancomunidad. Existing aggregate monitoring is partial, direct coverage remains pending, and no absence of other vacancies is inferred.",
+      "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/180/43",
+      "officialCallSha256": "8d877b25419f7e01ef3a141895362a1267a4ab0c486a6e369b8cc464c0dc6b6c"
     }
   },
   {
