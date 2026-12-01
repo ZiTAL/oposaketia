@@ -5435,3 +5435,39 @@ HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
 2026-12-01eko inbentario-auditoriak 2.490 katalogo-fitxa eta 895 sarrera
 aztertu ditu; ez du Mirafuentesko Udalarekin bat datorren fitxarik aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Miranda de Arga: 2026ko zerbitzu anitzeko aldi baterako zerrenda
+
+2026-12-01ean [udalaren deialdi-orria](https://www.mirandadearga.es/portal/seccion.aspx?N=754)
+zuzenean eskuratu da (HTTP 200; SHA-256:
+`a775168b29b2e67cdd99937e5b6943355c8b62cad4f616b94935eedce69f1421`).
+[`robots.txt`](https://www.mirandadearga.es/robots.txt) fitxategiak (HTTP 200;
+SHA-256: `0e148f5e1432fee831e2e99f925bf566fa7245b01263520d800e63d9f3438a25`)
+orria eta `/docs` bidea baimentzen ditu. Udal-orriak
+[sinatutako oinarriak](https://www.mirandadearga.es/docs/Bases_diligenciado_-_SEFYCU_391584.pdf)
+(HTTP 200; 12 orrialde; SHA-256:
+`96b7a67e5f68b829a56d0071eed5bfd000d17a828aade60096fcc9bfd1a6c0c2`)
+eta [BON 204/2026ko iragarkia](https://www.mirandadearga.es/docs/Anuncio_-_Boletin_Oficial_de_Navarra(1).pdf)
+(HTTP 200; SHA-256:
+`dd1e1b86a4595c707d5cb493496d0fffe96981f70ac38454c9f17043b152014e`)
+lotzen ditu. HTTPS kontsultetan CA ziurtagiria egiaztatu da.
+
+Oinarriek Miranda de Argako Udalaren zerbitzu anitzeko langileentzako aldi
+baterako kontratazio-zerrenda, D maila, DBHko edo Eskola Graduatuko titulua,
+erdi-mailako LH edo baliokidea, B gidabaimena eta II. eranskineko sei gaiak
+egiaztatzen dituzte. Hamar egun naturaleko eskaera-epe erlatibotik ez da
+azken egun absoluturik kalkulatu. Udal-orriak epaimahaiaren akta eta ondorengo
+kalifikazioak lotzen ditu; izen-ematea itxitzat hartu da. Oinarriek plantillako
+3. eta 6. lanpostuak aipatzen dituzte, baina zerrendarako plaza kopuru jakinik
+ez dute ezartzen; kopurua ezezagun gordetzen da.
+
+`miranda-de-arga-services-2026` konektoreak deialdi bakarra eta agiri
+egiaztatuak irakurtzen ditu; zuzeneko kontsultan fitxa bat eta zero gorabehera
+eman ditu. Udaleko gainerako albisteak eta bertan argitaratutako Valdizarbeko
+Mankomunitatearen deialdiak kanpoan daude. `connected-partial` egoerak ez du
+udal-enpleguaren estaldura osoa edo egungo plaza hutsik eza frogatzen.
+2026-12-01eko inbentario-auditoriak martxan den katalogoko 2.490 fitxa eta
+895 sarrera aztertu ditu; Miranda de Argaren izenarekin bat datorren
+`bon-local` fitxa bat aurkitu du. Konektorearen fitxa bakarrarekin egindako
+auditoretza bereiziak udal-parekatze bat egiaztatu du; ez da katalogoko egoera
+hedatu gisa aurkezten.

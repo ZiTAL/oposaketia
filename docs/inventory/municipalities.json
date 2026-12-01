@@ -8361,16 +8361,17 @@
     "name": "MIRANDA DE ARGA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31171",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "miranda-de-arga-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko zerbitzu anitzeko aldi baterako zerrenda bakarra udal-webguneko agiri sinatuekin konektatuta; gainerako udal-deialdien estaldura ez dago egiaztatuta.",
     "aliases": [
       "Miranda de Arga"
     ],
@@ -8390,12 +8391,18 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-01T20:09:08.670Z",
       "calls": 1,
       "sourceIds": [
         "bon-local"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T20:08:41Z",
+      "url": "https://www.mirandadearga.es/portal/seccion.aspx?N=754",
+      "outcome": "municipal-call-connected-partial",
+      "note": "The municipal call page returned HTTP 200 (SHA-256 a775168b29b2e67cdd99937e5b6943355c8b62cad4f616b94935eedce69f1421). Its robots.txt returned HTTP 200 (SHA-256 0e148f5e1432fee831e2e99f925bf566fa7245b01263520d800e63d9f3438a25) and does not disallow the call or /docs paths. The page links signed bases (HTTP 200; 12 pages; SHA-256 96b7a67e5f68b829a56d0071eed5bfd000d17a828aade60096fcc9bfd1a6c0c2) and the BON 204/2026 notice PDF (HTTP 200; SHA-256 dd1e1b86a4595c707d5cb493496d0fffe96981f70ac38454c9f17043b152014e). The signed bases establish a municipal temporary services recruitment list, level D, ESO/Graduado Escolar/FP grado medio or equivalent, B driving licence, ten-day relative application window, and six annex II topics. They mention plantilla positions 3 and 6 as context but do not set a fixed number of appointments for the list. Later tribunal and candidate-result links on the municipal page establish that applications have closed. The connector covers only this call. The same municipal home page also posts Valdizarbe mancomunidad calls that must not be assigned to this municipality. No complete municipal employment archive or absence of current vacancies is inferred."
     }
   },
   {
