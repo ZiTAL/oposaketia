@@ -8212,6 +8212,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01",
+      "url": "https://www.mendigorria.eus/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-empleado-de-servicios-multiples/",
+      "outcome": "official-calls-found-documents-inaccessible",
+      "note": "The municipal .eus site identifies Ayuntamiento de Mendigorria and links its electronic notice board. Its 2025 multi-service employee call names the council, one post, and links the bases at sedeelectronica.mendigorria.es/sefycu/detalle_docufirma.aspx?id=132151; that link redirects an anonymous reader to SEFYCU login. A linked official notice records appointment of the employee in April 2026, so this is historical, not an open application. Direct verified-CA HTTPS requests to the directory-listed www.mendigorria.es were reset; requests to www.mendigorria.eus and sedeelectronica.mendigorria.es failed certificate validation in this environment. The municipal pages were inspectable only through indexed public web results. The bases and any current open call documents were not verified, so no scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred."
     }
   },
   {

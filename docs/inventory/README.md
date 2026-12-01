@@ -5305,6 +5305,31 @@ gabe. HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
 aztertu ditu; ez du Mélidako Udalarekin bat datorren fitxarik aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
 
+## Mendigorria: udal-deialdi historikoa eta agirietarako sarbide-muga
+
+2026-12-01eko berrikuspenean, Nafarroako direktorioan agertzen den
+`www.mendigorria.es` helbiderako HTTPS konexioa berrezarri da. Udalak bere burua
+identifikatzen duen [`.eus` webgunea](https://www.mendigorria.eus/) eta
+[egoitza elektronikoa](https://sedeelectronica.mendigorria.es/) bilaketa
+publikoko indizean eskuragarri daude. Udalaren [2025eko zerbitzu anitzeko
+langilearen deialdi-orriak](https://www.mendigorria.eus/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-empleado-de-servicios-multiples/)
+Mendigorriko Udala deitzaile gisa eta plaza bat aipatzen ditu. Orritik
+lotutako [oinarrien estekak](https://sedeelectronica.mendigorria.es/sefycu/detalle_docufirma.aspx?id=132151)
+saioa hasteko orrira birbideratzen du irakurle anonimoa. Lotutako
+[izendapen-iragarkiak](https://sedeelectronica.mendigorria.es/tablondeanuncios/anuncio.aspx?id=22734)
+2026-04-23tik 2026-06-23ra arteko erakusketa adierazten du; prozesua
+historikoa da, ez izen-emate irekia.
+
+Ingurune honetako CA egiaztapenarekin egindako HTTPS kontsultak `.eus` webgunean
+eta egoitzan ziurtagiri-errorearekin amaitu dira. Goiko orrien edukia bilaketa
+publikoaren indizearen bidez bakarrik ikusi da; oinarrien agiria ezin izan da
+egiaztatu. Ez da baldintza, epe edo gai-zerrendarik atera, eta ez da scraper
+edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da; berrikuspen
+honek ez du egungo deialdirik edo plaza hutsik ez dagoenik frogatzen.
+Inbentario-auditoriak 2.491 katalogo-fitxa eta 895 sarrera aztertu ditu;
+Mendigorriarekin bat datorren fitxarik ez du aurkitu. Izen-parekatzearen zero
+emaitzak ez du deialdirik eza frogatzen.
+
 ## Mendavia: 2025eko kultura-teknikariaren deialdiaren estaldura partziala
 
 2026-12-01ean [udalaren enplegu-deialdien gardentasun-orria](https://www.mendavia.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/)
