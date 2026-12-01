@@ -4535,3 +4535,38 @@ Udalaren hautaketa-deialdirik eta oinarri ofizialik ez da egiaztatu; ez da
 scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` mantendu
 da. Aurreko auditorian udal-izenarekin bat datorren fitxa batek ez du
 udal-deialdi egiaztaturik edo atari osoaren estaldurarik frogatzen.
+
+## Izagaondoa: mankomunitateko deialdia udal-taulan partekatuta
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2257)
+(HTTP 200) Izagaondoa `1320000` kodeko udalerri gisa identifikatu du eta
+`www.izaga.es` webgunea adierazi du. Webgune partekatuaren HTTPS konexioa
+eten da, baina [udalaren taula](http://www.izaga.es/izagaondoa/tablon/)
+HTTP bidez irakurri da (HTTP 200; SHA-256:
+`004c9c2732b18461b216ba15e742da702a4a7c6f130f711b2af1cffa20cb130c`).
+Ikusgai zegoen sarrera udal-mugen iragarkia zen. Udalaren aurkezpenetik
+lotutako `/actualidad/tablon-de-izagaondoa/` bide zaharrak HTTP 404 eman du;
+taula horren bidez ez da estaldura osoa baieztatu.
+
+[Izagaondoako kategoriak](http://www.izaga.es/category/izagaondoa-tablon/)
+(HTTP 200; SHA-256:
+`59f9c3b14792ffb6d21eaa25d75b46194318e1a4a05fe8e6848c619bde3a81ab`)
+2026ko [zerbitzu anitzeko langilearen iragarkia](http://www.izaga.es/anuncio-aprobacion-de-convocatoria-provision-temporal-por-tres-meses-de-empleado-para-brigada-de-servicios-multiples-y-bases-para-la-eleboracion-de-bolsa-de-empleo-de-contrataciones-temporales-para-m/)
+ere badu (HTTP 200). Hala ere, [lotutako oinarri ofizialen
+PDFak](http://www.izaga.es/wp-content/uploads/sites/70/2026/05/1.-Bases-operario.a-de-servicios-multiples.refuerzo-brigada-2026.-Def.pdf)
+(HTTP 200, 7 orrialde; SHA-256:
+`dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9`)
+Izagako Administrazio Zerbitzuen Mankomunitatea izendatzen du enplegatzaile,
+ez Izagaondoako Udala. Udalerri anitzen kategorietan argitaratuta egoteak
+ez du udal bakoitza deitzaile bihurtzen.
+
+[Udal-egoitzaren hasiera](https://sedeelectronica.izagaondoa.es/) HTTPS bidez
+irakurri da (HTTP 200; SHA-256:
+`6b605b3ef6400c3baff20be4791bc007af8a7761f4f990307000db43fa96a32a`).
+Haren [`robots.txt`](https://sedeelectronica.izagaondoa.es/robots.txt)
+(HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+fitxategiak `/tablondeanuncios` baztertzen du; ez da egoitzako taula arakatu.
+Ez da udalaren beraren hautaketa-deialdirik eta oinarririk egiaztatu, eta ez
+da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da;
+berrikusitako orriek ez dute lanposturik eza frogatzen.

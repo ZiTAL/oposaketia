@@ -6369,6 +6369,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T05:20:57Z",
+      "url": "http://www.izaga.es/izagaondoa/tablon/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity register identifies Izagaondoa as municipality 1320000 and lists www.izaga.es. The shared Mancomunidad de Izaga site and the Izagaondoa bulletin returned HTTP 200 over HTTP; the HTTPS host reset the connection. The municipal bulletin showed a boundary notice. The wider Izagaondoa bulletin category also carries a 2026 multi-service recruitment notice, but its linked official bases (HTTP 200 PDF, SHA-256 dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) explicitly name the Mancomunidad de Servicios Administrativos de Izaga as employer, not Izagaondoa council. The Izagaondoa electronic-office homepage returned HTTP 200 over HTTPS, but its robots.txt disallows /tablondeanuncios, so that board was not crawled. No Izagaondoa council selection call with its own bases was verified. No scraper or catalogue record was added; direct coverage remains pending, and the reviewed pages do not prove absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
