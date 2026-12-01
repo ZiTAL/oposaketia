@@ -4444,3 +4444,32 @@ egoitzako taularen `robots.txt` muga direla eta, ez da zuzeneko scraper
 berririk gehitu.
 Udal-atariaren estaldura `pending` mantendu da; horrek ez du deialdirik ez
 dagoela esan nahi.
+
+## Beriáin: kultura eta kirol koordinatzailearen aldi baterako zerrenda
+
+2026-12-01ean [Beriáingo egoitza elektronikoaren hasiera](https://sedeelectronica.beriain.es/default.aspx)
+eta [2026ko koordinatzailearen izapidea](https://sedeelectronica.beriain.es/carpetaciudadana/tramite.aspx?idtramite=11194)
+HTTPS bidez irakurri dira (biak HTTP 200; izapidearen SHA-256:
+`692c3f8bf199c26ec3a3ffd155b6469a765b8ad17da5fada414c6666ffddeb11`).
+[Egoitzako `robots.txt`](https://sedeelectronica.beriain.es/robots.txt)
+(HTTP 200) izapidea eta agiriak baimentzen ditu, baina `/tablondeanuncios`
+baztertzen du; ez da taula arakatu. Udal-webguneko hasiera-orria ere HTTP 200
+izan da; aurreko prospekzioak ez zuen bertan enplegu-estekarik aurkitu, eta
+horrek ez zuen egoitza bereizi hau estaltzen.
+
+Izapideak [BON 2026/211/30eko udal-iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/211/30)
+(HTTP 200; SHA-256: `b7c930a458e7dc41aacc15a6d46956cfaa30c2c51b28eea31faa6a78281af226`)
+eta [udaleko oinarri eta gai-zerrenden PDFa](https://sedeelectronica.beriain.es/carpetaciudadana/documentoinformativo.aspx?id=1481&abrir=True&idioma=es)
+(HTTP 200, 18 orrialde; SHA-256:
+`585fb28c7c2c663379d1ca60a7cbc43d996bae52f31745f87ef85b7b58397a29`)
+lotzen ditu. BONek 2026-10-08ko 457. alkate-ebazpena eta kultura eta kirol
+koordinatzailearen aldi baterako hautagai-zerrenda baieztatzen ditu. Oinarriek
+B maila, unibertsitateko gradu/diplomatura/ingeniaritza tekniko/arkitektura
+tekniko edo baliokidea, B gidabaimena eta II. eranskineko 16 gaiak jasotzen
+dituzte. Euskara meritua da, ez sarbide-baldintza. Egoitzak 2026-10-23tik
+2026-11-06ra arteko eskaera-epea adierazten du; itxita dago.
+
+`beriain-coordinator-2026` konektoreak deialdi historiko bakarra eta bi agiri
+ofizialak egiaztatzen ditu. Ez da lanpostu finkorik edo egungo kontrataziorik
+ondorioztatzen. Udalaren beste deialdiak eta egoitzako iragarki-taula kanpoan
+daude; estaldura partziala da.
