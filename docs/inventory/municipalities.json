@@ -6449,16 +6449,17 @@
     "name": "JAURRIETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31134",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "jaurrieta-services-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Jaurrietako 2022ko zerbitzu anitzeko udal-deialdi historikoa BONeko oinarriekin egiaztatu da. Zuzeneko estaldura partziala da; udalaren beste deialdiak eta egoitzako fitxak berrikusteko daude.",
     "aliases": [
       "Jaurrieta"
     ],
@@ -6478,10 +6479,20 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-01T07:28:45Z",
+      "calls": 1,
+      "sourceIds": [
+        "jaurrieta-services-2022"
+      ],
+      "matching": "One historical Jaurrieta council call with full official BON bases. Partial direct coverage only; this does not attest to other municipal calls."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T07:27:06Z",
+      "url": "https://www.valledesalazar.com/convocatorias/",
+      "outcome": "historical-call-and-official-bases-verified",
+      "note": "The Navarra local-entity register (HTTP 200; SHA-256 7f2b9c760ff5c9bb5bd81cc756003a42be41829610ed6306d9e7a4745a8c40d0) identifies Jaurrieta as municipality 1340000 and lists www.valledesalazar.com. Its home and Convocatorias page returned HTTP 200, but the latter exposed no call detail. BON 2022/247/31 (HTTP 200; SHA-256 a92d862f654cf9c0ca9615c601be7232e83af9ba1307d07dc2812799754f4b34) names Ayuntamiento de Jaurrieta as caller and destination and publishes full bases for one permanent full-time multi-service post by merit contest. Annex I requires Graduado Escolar, first-degree vocational training or equivalent; Euskera is listed as merit. The 15-calendar-day application period is relative to bulletin publication and long closed; no absolute deadline or exam syllabus is inferred. The separate Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz call in the same bulletin is not attributed to the council. This historical notice does not establish complete current municipal coverage or absence of newer vacancies.",
+      "basesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/31",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2277"
     }
   },
   {

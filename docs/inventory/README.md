@@ -4645,3 +4645,30 @@ bihurtu. [BON 2025/90/27ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto
 zuzeneko bilketan fitxa bat itzuli du, itxita. Ez ditu udalaren beste deialdiak,
 egoitzako iragarki-taula edo beste enplegatzaile batzuen Burgiko lanpostuak
 estaltzen. Berrikuspen honek ez du gaurko lanposturik eza frogatzen.
+
+## Jaurrieta: 2022ko udal-deialdi historikoaren oinarriak
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko Jaurrietako
+fitxa](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2277)
+irakurri da (HTTP 200; SHA-256:
+`7f2b9c760ff5c9bb5bd81cc756003a42be41829610ed6306d9e7a4745a8c40d0`).
+`1340000` kodeko udalerria da, eta `www.valledesalazar.com` webgunea
+adierazten du. Webgune horren [Convocatorias
+orria](https://www.valledesalazar.com/convocatorias/) eskuragarri zegoen
+(HTTP 200), baina ez zuen deialdiaren xehetasunik erakusten.
+
+[BON 2022/247/31ko deialdiak eta oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2022/247/31)
+(HTTP 200; SHA-256:
+`a92d862f654cf9c0ca9615c601be7232e83af9ba1307d07dc2812799754f4b34`)
+Jaurrietako Udala izendatzen dute deitzaile eta destino. I. eranskinean
+lanaldi osoko zerbitzu anitzeko lanpostu laboral finko bat argitaratzen dute,
+merezimendu-lehiaketa bidez. Eskola Graduatua, lehen mailako LH edo baliokidea
+eskatzen da; euskara meritu gisa ageri da. Eskabideetarako 15 egun naturaleko
+epe erlatiboa ez da azken egun absolutu bihurtu. Ez dago azterketako
+gai-zerrendarik. Aldizkari bereko Ezcároz, Jaurrieta eta Oronzko udalen
+**agrupazioaren** beste deialdi bat ez zaio Jaurrietako Udalari egotzi.
+
+`jaurrieta-services-2022` konektoreak deialdi historiko hori bakarrik jasotzen
+du; zuzeneko irakurketan fitxa bat itzuli du, itxita. Udalaren beste deialdiak
+eta egoitzako fitxak ez ditu estaltzen. Berrikuspenak ez du gaurko lanposturik
+eza frogatzen.
