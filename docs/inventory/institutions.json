@@ -2761,8 +2761,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "Aparkabisaren enplegu-orri ofizialeko 2026ko obren arduradunaren hautaketa eta oinarri PDFa egiaztatu dira. Konektoreak fitxa historiko hori bakarrik jasotzen du; beste hautaketak eta egungo lanpostuak ez daude estalita.",
     "websiteFromDirectory": "https://aparkabisa.com/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/aparkabisa-centro-de-transportes-de-bizkaia-s-a/web01-a2ogafin/es/",
     "websiteDirectoryName": "APARKABISA Centro de Transportes de Bizkaia, S.A.",
@@ -2775,16 +2775,32 @@
       "error": "The operation was aborted due to timeout"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-01T14:54:52Z",
+      "calls": 1,
+      "sourceIds": [
+        "aparkabisa-works-2026"
+      ],
+      "matching": "Scraper-eko fitxaren Aparkabisa erakunde-izena; fitxa historiko bakarraren presentzia partziala, ez enplegu-atari osoaren estaldura."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "website-verified",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "aparkabisa-works-2026"
+    ],
+    "employmentReview": {
+      "checkedAt": "2026-12-01T14:54:52Z",
+      "status": "official-call-and-bases-verified",
+      "officialHomepageUrl": "https://www.aparkabisa.com/",
+      "officialRobotsUrl": "https://www.aparkabisa.com/robots.txt",
+      "officialSitemapUrl": "https://www.aparkabisa.com/empleo-sitemap.xml",
+      "officialEmploymentUrl": "https://www.aparkabisa.com/empleos/",
+      "callUrl": "https://www.aparkabisa.com/empleo/seleccion-de-responsable-de-obras-en-infraestructuras-e-instalaciones/",
+      "basesUrl": "https://www.aparkabisa.com/wp-content/uploads/2026/03/BASES.pdf",
+      "note": "Atariaren enplegu-artxiboak hiru prozesu erakutsi ditu: 2026ko obren arduraduna eta 2024/2022ko bi prozesu amaitu. 2026ko fitxak Aparkabisa deitzaile gisa identifikatzen du eta oinarri PDFa lotzen du. PDFaren SHA-256 406f91a04c85cf94d3c84ff673b5cbb4dd850cbfc509baa77e923fe0de54863e da. Gutxieneko Ingeniero/a Técnico/a titulazioa eta bi esperientzia-baldintzak egiaztatu dira. Martxoaren 6ko 20:00etako epeak ez du urterik dokumentuan; ez da egun absoluturik ondorioztatu. Orrialdeak azken puntuazioak ere lotzen ditu, baina ez dira hautagaien datuak inportatu. Lanpostuaren kokapen zehatza, plaza-kopurua eta gai-zerrenda ez daude baieztatuta. HTTPS ziurtagiriaren egiaztapenak huts egin du Python sistemako CArekin; scraper-aren OfficialClient bidezko kontsulta arrakastatsua izan da."
     }
   },
   {

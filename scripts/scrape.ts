@@ -142,6 +142,7 @@ import {scrapeLezaunServices2025} from './scrapers/lezaun-services-2025';
 import {scrapeZiordiaStabilization2022} from './scrapers/ziordia-stabilization-2022';
 import {scrapeBurladaTreasury2025} from './scrapers/burlada-treasury-2025';
 import {scrapeEsteribarSecretary2025} from './scrapers/esteribar-secretary-2025';
+import {scrapeAparkabisaWorks2026} from './scrapers/aparkabisa-works-2026';
 import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
 export async function recordReport(report:SourceReport) {
@@ -257,6 +258,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'ziordia-stabilization-2022':()=>scrapeZiordiaStabilization2022(client,now),
           'burlada-treasury-2025':()=>scrapeBurladaTreasury2025(client,now),
           'esteribar-secretary-2025':()=>scrapeEsteribarSecretary2025(client,now),
+          'aparkabisa-works-2026':()=>scrapeAparkabisaWorks2026(client,now),
           euskalmet:()=>scrapeEuskalmet(client,now,warn),
           neiker:()=>scrapeNeiker(client,now),
           maneru:()=>scrapeManeru(client,now,warn),
