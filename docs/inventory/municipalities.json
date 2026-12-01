@@ -7719,7 +7719,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren albisteen atala berrikusi da: 2026ko administrari-deialdi partekatuan Arce-Artzibar da enplegatzailea, eta Lónguida zerbitzuaren kokalekua. Lónguida deitzaile duen deialdiaren jatorrizko oinarriak ez dira egiaztatu; zuzeneko estaldura pending da.",
     "aliases": [
       "Lónguida / Longida"
     ],
@@ -7738,6 +7738,23 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:16:58Z",
+      "url": "https://valledelonguida.com/convocatoria-de-empleo-publico-oficial-administrativo-a/",
+      "outcome": "shared-service-call-other-employer",
+      "note": "The Navarra local-entity registry identifies Lónguida / Longida as municipality 1580000; its website field is empty. The municipal site's legal notice identifies the Ayuntamiento de Longuida as owner. Its public homepage, post sitemap and current employment announcement were accessible. The linked official selection-bases PDF expressly names the Ayuntamiento del Valle de Arce-Artzibar as employer and contracting authority; Lónguida and Oroz-Betelu are shared service locations. The municipal site also has 2024 stages of an older Lónguida services-multiple stabilization process, but its original selection bases were not verified in this review. No call was attributed to Lónguida or scraper added. The electronic seat's robots.txt disallows the notice board, which was not crawled. HTTPS certificate verification failed for the registry and municipal site in this environment; their pages were retrieved with verification disabled. Direct coverage remains pending; no absence of vacancies is inferred.",
+      "directoryEvidenceUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1580000",
+      "directorySha256": "c0027946d035e08ff86a5798f7ba1e448b225cabe13a0ec5e30e376ec889f24b",
+      "legalNoticeUrl": "https://valledelonguida.com/aviso-legal/",
+      "legalNoticeSha256": "9ad58a5c21f9a6562846f0258fb61178fb7a0ee762aca2cdb44a7120187c6449",
+      "postSitemapUrl": "https://valledelonguida.com/post-sitemap.xml",
+      "postSitemapSha256": "30250f7f3f3576db399e78138ea4d55ab82da8ec5eafc9580a9b082087ad9692",
+      "employmentPageSha256": "13d1e3966d9210fe8f300de6d75c440fc095b653ae1be1e6bb3943309a310efb",
+      "basesUrl": "https://valledelonguida.com/wp-content/uploads/2026/12/CONVOCATORIA-PARA-LA-CONSTITUCION-DE-UNA-LISTA-DE-ASPIRANTES-Y-LA-CONTRATACION-TEMPORAL_OFICIAL-ADMINISTRATIVO-A_2026.pdf",
+      "basesSha256": "ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d",
+      "municipalRobotsSha256": "b5698355b638dfa8ab7ab6b4c4369bf469e9dda567b93aba192439c45bf0f7cb",
+      "seatRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a"
     }
   },
   {
