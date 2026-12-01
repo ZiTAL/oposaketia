@@ -7059,6 +7059,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T09:24:49Z",
+      "url": "https://sedeelectronica.leache.es/default.aspx",
+      "outcome": "access-limited-no-municipal-call-verified",
+      "note": "The official local-entity registry identifies Leache / Leatxe as municipality 1460000 and lists www.leache.es. Requests to the municipal website and robots.txt reset the connection. The electronic-seat home page and service catalogue were read (HTTP 200); both link to a notice board, but its robots.txt disallows /tablondeanuncios/. An official Aibar resolution confirms a shared Aibar/Oibar–Leache/Leatxe secretary selection process and final candidates, but original selection bases were not verified. HTTPS certificate verification failed in this environment; the seat identity was also confirmed by web search. No direct municipal employment feed or staff call with official bases was verified. Direct coverage remains pending; no absence of vacancies is inferred."
     }
   },
   {

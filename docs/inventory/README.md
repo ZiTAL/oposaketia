@@ -4886,3 +4886,36 @@ historian edo beste kanaletan deialdirik ez dagoela frogatzen.
 2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
 Lazagurríarekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
 udal-deialdirik eza frogatzen.
+
+## Leache / Leatxe: udal-atarirako sarbidea mugatuta
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2341)
+Leache / Leatxe `1460000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
+SHA-256: `62a3ee802a81c130f80532f0a9fc1f279256052181747b474814fa7d59d99c59`),
+eta `www.leache.es` webgunea adierazten du. Webgune horrek eta bere
+`robots.txt` fitxategiak konexioa berrezarri dute ingurune honetan.
+
+[Udalaren egoitza elektronikoaren hasierako orria](https://sedeelectronica.leache.es/default.aspx)
+(HTTP 200; SHA-256:
+`dc676833f644240bf1197606f64b9c83664d4291da6a595664d00853272a4c2c`)
+eta [zerbitzu-katalogoa](https://sedeelectronica.leache.es/catalogoservicios.aspx)
+(HTTP 200; SHA-256:
+`55b413ec01e10d76a1f161487f93daa4599ce8db45ab583e7707b37329c547bb`)
+irakurri dira. Biek iragarki-taulara lotzen dute, baina egoitzako
+`robots.txt` fitxategiak `/tablondeanuncios/` bidea baztertzen du; ez da
+taula arakatu. HTTPS ziurtagiriaren egiaztapenak huts egin du ingurune
+honetan; zuzenean irakurritako orrien nortasuna web-bilaketan ere baieztatu da.
+
+[Aibarko Udalak argitaratutako 2024ko abenduko ebazpenak](https://aibar-oibar.org/wp-content/uploads/2025/01/Resolucion_316_de_27122024_LISTA_DEFINITIVA_ASPIRANTES_Y_FECHA_EXAMEN.pdf)
+(HTTP 200; SHA-256:
+`b6d26eac2bb3d05b23d7364967720a63a2f925ffa8c05a905d1ed0c4e043c859`)
+Aibar/Oibar eta Leache/Leatxeko udalen idazkaritza-plaza partekatuaren
+behin betiko onartuen zerrenda eta azterketa-data jasotzen ditu. Ez da
+deialdiaren jatorrizko oinarririk egiaztatu, eta ebazpen hori ez da
+Leacheko udal-enplegu atari osoaren froga. Ez da scraper edo katalogoko
+fitxarik gehitu; zuzeneko estaldura `pending` da. Sarbide-mugek ez dute
+gaurko lanposturik eza frogatzen.
+
+2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
+Leache / Leatxerekin bat datorrenik aurkitu; zero emaitzak ez du
+udal-deialdirik eza frogatzen.
