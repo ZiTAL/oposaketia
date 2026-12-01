@@ -8141,7 +8141,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Direktorioko mendaza.org domeinuak berritze-orria erakusten du; mendaza.es udal-webgunean ageri den 2024ko deialdia Mendaza, Mirafuentes eta Nazar udalerrien elkartearena da. Mendazako Udalaren zuzeneko enplegu-estaldura pending dago.",
     "aliases": [
       "Mendaza"
     ],
@@ -8165,6 +8165,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T19:50:24Z",
+      "url": "https://www.mendaza.es/portal/seccion.aspx?N=453",
+      "outcome": "official-site-verified-grouping-call-not-municipal",
+      "note": "The directory-listed www.mendaza.org returns an HTTP 200 Namecheap domain-renewal page (SHA-256 2a3a28951d5ad48ee8c6bf8ae5bf9667f11e452837ed6c6de3c9d889d05622d7), not a usable municipal site. The accessible www.mendaza.es home page identifies Ayuntamiento del Distrito de Mendaza (HTTP 200; SHA-256 98419e5f10b79339eae63dc34017cbfb803428c61660c77d8aa87b69f367c3cf). Its 2024 auxiliary-administrative call page (HTTP 200; SHA-256 0a52bd5efac1e75c3a2e53f3aad7be5ba3d822a0f663d85eaca39932ba412064) links BON 2024/152/60 (HTTP 200; SHA-256 ac252d9ea9b1413d78da49f2584c0c4c2a1d34a30c7e9e8d42eaf2613be2b2b4). The official bases identify Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer of the one post, not Mendaza council alone. The municipal site also publishes an explanatory notice and exam results for this historical process. Both site robots.txt requests returned 404; only public web pages and the linked BON announcement were read, not the electronic-office notice board. No Mendaza council call or complete ongoing employment source was verified. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
     }
   },
   {

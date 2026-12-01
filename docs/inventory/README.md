@@ -5335,3 +5335,32 @@ martxan den katalogoko 2.489 fitxa eta 895 sarrera aztertu ditu; oraindik ez du
 Mendaviako fitxarik bertan aurkitu, konektorea hedatu aurretik. Konektorearen
 fitxa bakarrarekin egindako auditoretza bereiziak Mendaviako parekatze bat
 egiaztatu du; ez da katalogoko egoera hedatu gisa aurkezten.
+
+## Mendaza: direktorioko domeinu iraungia eta udal-elkartearen deialdia
+
+2026-12-01ean Nafarroako udal-direktorioak Mendazarentzat argitaratutako
+[`www.mendaza.org`](https://www.mendaza.org/) helbidea zuzenean eskuratu da
+(HTTP 200; SHA-256: `2a3a28951d5ad48ee8c6bf8ae5bf9667f11e452837ed6c6de3c9d889d05622d7`),
+baina Namecheap-en domeinua berritzeko orria erakusten du; ez da gaur egungo
+udal-atari erabilgarri bat. [`www.mendaza.es`](https://www.mendaza.es/)
+webguneak, aldiz, «Ayto del Distrito de Mendaza» identitatea eta udalaren
+kontaktuak erakusten ditu (HTTP 200; SHA-256:
+`98419e5f10b79339eae63dc34017cbfb803428c61660c77d8aa87b69f367c3cf`).
+Bi ostalarien `robots.txt` eskaerek HTTP 404 eman dute; orri publikoak soilik
+kontsultatu dira, egoitzaren iragarki-taula arakatu gabe.
+
+[Udal-webguneko 2024ko iragarkiak](https://www.mendaza.es/portal/seccion.aspx?N=453)
+(HTTP 200; SHA-256: `0a52bd5efac1e75c3a2e53f3aad7be5ba3d822a0f663d85eaca39932ba412064`)
+[BONeko oinarri ofizialetara](https://bon.navarra.es/es/anuncio/-/texto/2024/152/60)
+eramaten du (HTTP 200; SHA-256: `ac252d9ea9b1413d78da49f2584c0c4c2a1d34a30c7e9e8d42eaf2613be2b2b4`).
+Deialdia administrari laguntzaile plaza bakarrerako lehiaketa-oposizioa da,
+baina **Mendaza, Mirafuentes eta Nazar udalerrien elkartea** da deitzailea,
+ez Mendazako Udala bakarrik. Udalak [azalpen-oharra](https://www.mendaza.es/portal/seccion.aspx?N=454)
+eta [proben emaitzak](https://www.mendaza.es/portal/seccion.aspx?N=455)
+argitaratu ditu; 2024ko iragarkia ez da egungo izen-emate irekitzat hartu.
+Ez da Mendazako Udalaren beraren hautaketa-deialdirik egiaztatu, ezta
+enplegu-iturri oso bat ere. Ez da scraper edo katalogoko fitxarik gehitu;
+zuzeneko estaldura `pending` da, lanpostu hutsik eza ondorioztatu gabe.
+2026-12-01eko inbentario-auditoriak katalogoko 2.490 fitxa eta 895 sarrera
+aztertu ditu; ez du Mendazako Udalarekin bat datorren fitxarik aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
