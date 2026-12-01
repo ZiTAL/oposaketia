@@ -4672,3 +4672,36 @@ gai-zerrendarik. Aldizkari bereko Ezcároz, Jaurrieta eta Oronzko udalen
 du; zuzeneko irakurketan fitxa bat itzuli du, itxita. Udalaren beste deialdiak
 eta egoitzako fitxak ez ditu estaltzen. Berrikuspenak ez du gaurko lanposturik
 eza frogatzen.
+
+## Javier: 2022ko administrari-ofizialaren egonkortze-deialdia
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko Javierko
+fitxa](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2279)
+irakurri da (HTTP 200; SHA-256:
+`cb03cf1f7bcbf1de22bc5de405cdc63975d179a783e4b682a970ed36291d1028`).
+`1350000` kodeko udalerri soil gisa identifikatzen du. [Udalaren hasierako
+orria](https://www.javier.es/) eta [egonkortze-prozesuen
+zerrenda](https://www.javier.es/Table/PROCESO-ESTABILIZACION/) HTTP 200 bidez
+irakurri dira; zerrendak deialdiaren eta izendapenaren orriak lotzen ditu.
+Deialdiaren orriak PDF bat `/images/` bidean lotzen du, baina udalaren
+`robots.txt` fitxategiak bide hori baztertzen du; ez da PDFa deskargatu.
+
+[BON 2022/225/10eko deialdiak eta oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2022/225/10)
+(HTTP 200; SHA-256:
+`49c8cb25699e6e229239fd22582107fda9b6cff812979523728b350e3f3bd7f5`)
+Javierko Udala izendatzen dute deitzaile. I. eranskinean %30eko lanaldiko
+administrari-ofizial funtzionario plaza bakarra ageri da, merezimendu-lehiaketa
+bidez. Batxilergoa, bigarren mailako LH edo baliokidea, B gidabaimena eta
+espainiar nazionalitatea eskatzen dira. Eskabideetarako 15 egun naturaleko epe
+erlatiboa ez da azken egun absolutu bihurtu; ez dago azterketako gai-zerrendarik.
+[BON 2023/220/16ko izendapenak](https://bon.navarra.es/es/anuncio/-/texto/2023/220/16)
+(HTTP 200; SHA-256:
+`1599d16ba576faf64cca3e8ea6567bc47d9b7403d275d024fd1f8dbad4c02216`)
+prozesua amaitu zela baieztatzen du.
+
+`javier-admin-2022` konektoreak deialdi historiko hori bakarrik jasotzen du,
+itxita; zuzeneko bilketan fitxa bat itzuli du, gorabeherarik gabe. Fitxa
+horrekin bakarrik egindako inbentario-auditoriak Javierrekin bat-etortzea
+baieztatu du (895 sarreretatik 1; ez da katalogo osoaren auditoria). Ez ditu
+udalaren beste deialdiak edo egoitzako fitxak estaltzen.
+Berrikuspenak ez du gaurko lanposturik eza frogatzen.
