@@ -4081,3 +4081,26 @@ egun naturalekoa zen; ez da azken egun absoluturik ondorioztatu. Azaroaren
 berriro irakurriz. Ez du udalaren enplegu-artxibo osoa edo deialdi berriak
 estaltzen. Aurreko prospekzioko «URL fuera de las fuentes oficiales permitidas»
 errorea URL baimenduen zerrendaren muga zen, ez udal-webgunearen akatsa.
+
+## Val de Goñi / Goñerri: iragarki-taula arakatu ezinik
+
+2026-12-01ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2160)
+Val de Goñi / Goñerri `1180000` kodeko udalerri konposatu gisa identifikatu du;
+ez du udal-webgunerik argitaratzen. [Udalaren egoitza elektronikoaren hasierak](https://sedeelectronica.valledegoni.es/)
+HTTP 200 itzuli du (SHA-256:
+`f5166ade1b829edc7c8006755d42436ca68417e16c57ae46388fbabc8987270e`),
+udalerria eta `P3111700E` IFZa identifikatu ditu, eta iragarki-taulara esteka
+erakutsi du. Baina egoitzako [`robots.txt`](https://sedeelectronica.valledegoni.es/robots.txt)
+fitxategiak (HTTP 200) `/tablondeanuncios` bidea baztertzen du; ez da taula
+arakatu.
+
+Udal-webgune hautagaiaren [sitemapak](https://xn--valdegoi-j3a.es/sitemap.xml)
+HTTP 200 itzuli du (SHA-256:
+`d683a856179cd03f095c8300ed83ab0059715445ccddd575fe95183ba475a990`):
+14 URLetan ez da enplegu-orririk edo hautaketa-agiririk ageri. Haren
+`robots.txt` fitxategiak `Allow: /` adierazten du, baina hasiera-orriak tokiko
+proxyaren kategorizazio-blokeoa jaso du (HTTP 403). Sitemapak ez du udalaren
+deialdi guztien estaldura frogatzen. Ez da hautaketa-agiri ofizialak dituen
+udal-deialdirik egiaztatu, eta ez da scraper berririk gehitu. Zuzeneko estaldura
+`pending` mantendu da; katalogoko zero bat-etortzeak eta BONeko jarraipen
+mugatuak ez dute lanposturik eza frogatzen.

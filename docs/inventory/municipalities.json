@@ -5716,6 +5716,13 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T01:06:13Z",
+      "url": "https://sedeelectronica.valledegoni.es/",
+      "outcome": "official-notice-board-disallowed",
+      "note": "The Navarra local-entity registry identifies Val de Goñi / Goñerri as municipality 1180000 and lists no municipal website. The municipal electronic-office homepage returned HTTP 200, identifies Val de Goñi / Goñerri with NIF P3111700E, and links its Tablón de anuncios. Its robots.txt returned HTTP 200 and explicitly disallows /tablondeanuncios, so the notice board was not crawled. A candidate municipal domain (xn--valdegoi-j3a.es) returned HTTP 200 for robots.txt (Allow: /) and its sitemap, whose 14 URLs include no employment page or selection document; its homepage returned a proxy 403 categorization block. The sitemap alone cannot establish that the domain publishes all municipal calls. No municipal employment call with official selection documents was verified, so no scraper was added. Direct coverage remains pending; zero catalogue matches and limited BON monitoring do not establish absence of vacancies. Registry: https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2160 ; electronic-office robots.txt: https://sedeelectronica.valledegoni.es/robots.txt ; candidate sitemap: https://xn--valdegoi-j3a.es/sitemap.xml . Electronic-office homepage SHA-256: f5166ade1b829edc7c8006755d42436ca68417e16c57ae46388fbabc8987270e; candidate sitemap SHA-256: d683a856179cd03f095c8300ed83ab0059715445ccddd575fe95183ba475a990.",
+      "error": "The electronic-office notice board is disallowed by robots.txt; the candidate municipal homepage is blocked by the local proxy."
     }
   },
   {
