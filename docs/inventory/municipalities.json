@@ -6561,7 +6561,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren enplegu-iturri zuzena ezin izan da osorik berrikusi; BONeko mankomunitatearen deialdia ez da udalaren deialdia.",
     "aliases": [
       "Juslapeña / Txulapain"
     ],
@@ -6587,7 +6587,15 @@
       "sourceIds": [
         "bon-local"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The audit found one bon-local name match, but this is not evidence of a Juslapeña council call. BON 2026/224/21 explicitly names the separate social-services mancomunidad as the employer; keep municipal attribution and direct coverage pending."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T07:50:10Z",
+      "url": "https://sedeelectronica.juslapena.es/default.aspx",
+      "outcome": "direct-source-inaccessible-no-municipal-call-verified",
+      "note": "The Navarra local-entity register identifies Juslapeña / Txulapain as municipality 1360000 (HTTP 200; SHA-256 2edb248b0dbaeb878078517603bf59074cfa03d320233bf70e94700f7b6eeee0). Direct requests to the directory-listed www.juslapena.es homepage and robots.txt failed with connection resets. The municipal electronic-office homepage returned HTTP 200 (SHA-256 fe171f7c4bb4aa4f108a2c786e7fc5a7dc50abeb390023a46710ea3e71e47a31), but certificate verification failed in this environment, so this response was inspected without TLS verification. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths; the notice board was not crawled. BON 2026/224/21 (HTTP 200; SHA-256 96b9d8584e70887e61584987d04cfb81d483cdc93080883265696e91be1b29a9; read without TLS verification in this environment) publishes full bases for two social-worker posts, but explicitly names the separate Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña as employer. It cannot be attributed to the council. No council selection call with official bases was verified. No scraper or catalogue record was added; direct coverage remains pending, and vacancy absence is not inferred.",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2282",
+      "excludedCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/224/21"
     }
   },
   {

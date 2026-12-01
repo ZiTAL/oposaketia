@@ -4705,3 +4705,29 @@ horrekin bakarrik egindako inbentario-auditoriak Javierrekin bat-etortzea
 baieztatu du (895 sarreretatik 1; ez da katalogo osoaren auditoria). Ez ditu
 udalaren beste deialdiak edo egoitzako fitxak estaltzen.
 Berrikuspenak ez du gaurko lanposturik eza frogatzen.
+
+## Juslapeña / Txulapain: udalaren eta mankomunitatearen deialdiak bereiztea
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2282)
+Juslapeña / Txulapain `1360000` kodeko udalerri gisa identifikatu du
+(HTTP 200; SHA-256: `2edb248b0dbaeb878078517603bf59074cfa03d320233bf70e94700f7b6eeee0`).
+Direktorioko `www.juslapena.es` webgunearen hasierako orriak eta `robots.txt`
+fitxategiak konexioa eten dute kontsultan. [Udalaren egoitza
+elektronikoaren](https://sedeelectronica.juslapena.es/default.aspx) hasierako
+orria HTTP 200 bidez irakurri da (SHA-256:
+`fe171f7c4bb4aa4f108a2c786e7fc5a7dc50abeb390023a46710ea3e71e47a31`),
+baina ingurune honetan ziurtagiria ezin izan da egiaztatu. Egoitzako
+`robots.txt` fitxategiak `/tablondeanuncios` bidea baztertzen du; ez da
+iragarki-taula arakatu.
+
+[BON 2026/224/21eko deialdiak eta oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2026/224/21)
+(HTTP 200; SHA-256:
+`96b9d8584e70887e61584987d04cfb81d483cdc93080883265696e91be1b29a9`)
+bi gizarte-langile plazaren deitzailea **Ansoáin, Berrioplano, Berriozar,
+Iza eta Juslapeñako Oinarrizko Gizarte Zerbitzuen Mankomunitatea** dela dio.
+BONeko erantzuna ere ziurtagiria egiaztatu gabe irakurri da ingurune honetan;
+aldizkariaren orri ofiziala web-bilaketan ere baieztatu da. Inbentarioko
+`bon-local` izen-parekatzearen fitxa bakarrak ez du udalaren enplegu-deialdia
+frogatzen. Ez da udalaren deialdirik eta haren oinarririk egiaztatu; ez da
+scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da,
+eta berrikuspenak ez du lanposturik eza frogatzen.
