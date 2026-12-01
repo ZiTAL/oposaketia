@@ -3657,6 +3657,13 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T15:22:00Z",
+      "url": "http://www.zirauki.eus/castellano-convocatoria-para-la-provision-mediante-concurso-de-meritos-de-vacantes-de-puestos-correspondientes-al-proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal-segun-2-2/",
+      "outcome": "historical-municipal-call-and-bases-verified-https-unavailable",
+      "note": "The Navarra local-entity registry identifies Cirauqui / Zirauki as a simple municipality, code 0740000, and publishes www.zirauki.eus (HTTP 200; SHA-256 ee963c4aa12e231bae265effdcd841b27441552738a2a81e9c92f69aca304636). HTTPS to the municipal site reset the connection, but its HTTP homepage (200; SHA-256 55cf436f027c7b5ac7c7385406142b968b5574359636af567ded2b85055fb657), robots.txt (200; SHA-256 f85920161407cfc4883707ef0d9d4315593e823d9fe474f08cda13d68d5d5b4e; no disallow rule), and 2022 employment notice (200; SHA-256 78ac2af29684ad6e2a92170f7b04319e134dded08f7915273dfc39e82fc9d5e8) were fetched directly. Its linked 13-page PDF is a scanned copy of BON extraordinary issue 237/2022, section 2.1, with Cirauqui municipal resolution and full bases (HTTP 200; SHA-256 4c72dd8e8be9e5658cd83160bdef24b4bb0ce3e7d519080693bad2ac5f066358). Annex I identifies the municipality as issuer and one C-level labor library post at 49.10% hours, with Bachiller or FP Segundo Grado; the scanned table cuts off the language detail in the rendered page, so no language level is claimed. This historical merit competition is not a current opening. The official electronic-office homepage was reachable (HTTP 200; SHA-256 501fde4cf1fdd1056d763700496b10bf6559e1e7cf14eb1d16ca19c8ff18e20b), but robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the board was not crawled. The scraper client requires HTTPS and the municipal source did not provide it in this environment. No scraper or catalog record was added; direct coverage remains pending and other calls/current vacancies are unverified.",
+      "basesUrl": "http://www.zirauki.eus/wp-content/uploads/sites/78/2022/11/ANUNCIO-BON-CONVOCATORIA.pdf"
     }
   },
   {
