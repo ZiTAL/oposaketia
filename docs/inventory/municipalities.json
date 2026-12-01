@@ -7551,6 +7551,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T13:07:20Z",
+      "url": "http://www.izaga.es/lizoain-arriasgoiti/tablon/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity registry identifies Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti as municipality 1560000 and lists www.izaga.es. The shared Izaga site is reachable over HTTP (HTTPS reset the connection here); four pages of the Lizoain municipal notice board returned HTTP 200. Its May 2026 services-worker call is cross-posted on several municipal boards, but the linked official bases explicitly name the Izaga Administrative Services Mancomunidad as employer, not this municipality. The shared site's employment page likewise concerns the mancomunidad. The municipal electronic seat returned HTTP 200, but robots.txt disallows /tablondeanuncios, so its full board was not crawled. No Lizoain-issued staff call with official selection documents was verified in this bounded review. Keep direct coverage pending; this does not establish an absence of vacancies."
     }
   },
   {
