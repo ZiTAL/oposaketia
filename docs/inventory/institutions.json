@@ -1215,7 +1215,21 @@
       "followupCheckedAt": "2026-11-30",
       "grantsPortalUrl": "https://becas.basqueteam.eus/",
       "officialGrantOrderUrl": "https://www.euskadi.eus/bopv2/datos/2026/05/2601837a.pdf",
-      "officialGrantOrderSha256": "a5d2d281577fd553473c1d180267fa2bb2be99a3c4cc50d545a16733622a53d0"
+      "officialGrantOrderSha256": "a5d2d281577fd553473c1d180267fa2bb2be99a3c4cc50d545a16733622a53d0",
+      "latestReview": {
+        "checkedAt": "2026-12-01",
+        "officialIdentityUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/entidad/entity25ec1ee8/es_def/index.shtml",
+        "homepageUrl": "https://basqueteam.eus/",
+        "homepageSha256": "2a95dd35f8725ca99a364376656314059f56ad141df157519865bf61c3a1823d",
+        "foundationPageSha256": "659899f4776cc2c7aec4e2b376a3a37cfb812f438d8a4d09452427994e022127",
+        "procurementPageUrl": "https://basqueteam.eus/perfil-de-contratante/",
+        "procurementPageSha256": "f93672ec25de0724990c029f489d8f07c03125b7700bc7f379fd702e2137acc9",
+        "grantsPortalSha256": "54e7574fc8c427eb8c00960aeee15578b3a8fe1f736bf2da791cbeac5aa820a2",
+        "robotsUrl": "https://basqueteam.eus/robots.txt",
+        "robotsSha256": "fd3af3b21fc475c4d367e19198e06cff0b7f5990a727083d99ef79a1e6075c1c",
+        "unverifiedThirdPartyListingUrl": "https://buscaycurra.es/empleo/oferta/4735b2f6109ceb7da12868fe",
+        "note": "The official identity page links to basqueteam.eus. The homepage, foundation page, procurement page, grants portal and robots.txt returned HTTP 200. The reviewed public navigation did not expose a staff-recruitment source. A recent coordinator listing exists on a third-party board, but no matching official call with selection documents was verified; it is excluded. The foundation page and procurement page concern institutional information and purchased services, while the grants portal concerns athletes. TLS certificate verification failed in this environment for basqueteam.eus, so the HTTP responses and hashes were obtained with certificate checking disabled; this limits independent origin assurance. No vacancy absence or full coverage is inferred."
+      }
     }
   },
   {
