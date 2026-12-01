@@ -3574,16 +3574,17 @@
     "name": "ZIORDIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31073",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ziordia-stabilization-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 2022/247/66ko bi plaza historikoak lotuta daude; udalaren beste deialdiak eta egoitzako iragarki-taula ez daude estalita.",
     "aliases": [
       "Ziordia"
     ],
@@ -3602,6 +3603,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T10:54:06Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/66",
+      "outcome": "connected-historical-municipal-call-partial",
+      "note": "The Navarra local-entity registry (https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1911; HTTP 200; SHA-256 d41a369ad00faa1182644b7ad7eec1418d11166f7c1b45034709cab6dd5efb81) identifies Ziordia as municipality 0730000 and publishes no municipal website. The official BON 2022/247/66 announcement and its complete bases (HTTP 200; raw-response SHA-256 e1d692a4b23740cffb01917f27491765e79cb4cd414a247c2145a07084b24569) publish two fixed labor posts by merit contest: multi-services employee, level D, 50% time, Graduado Escolar/FPI or equivalent, mandatory B1 Basque and B driving licence; library employee, level C, 54.55% time, Bachillerato/FPII or equivalent and mandatory C1 Basque. The bases set a relative 15-calendar-day application window from BON publication; no absolute deadline or exam syllabus is inferred. The annex points its process web field and merit self-assessment form to urdiain.eus, which is not treated as a Ziordia-wide employment source. The Ziordia electronic office returned HTTP 200, but its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the board was not crawled. Direct HTTPS certificate verification failed in this environment; the BON announcement was corroborated in its official issue index and the electronic office identity in its legal notice. The scraper returned two historical calls from the BON bases, but other municipal calls, board notices and current vacancies remain unverified."
     }
   },
   {
