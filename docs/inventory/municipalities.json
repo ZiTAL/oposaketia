@@ -4661,6 +4661,13 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T15:00:11Z",
+      "url": "https://eslava.es/",
+      "outcome": "no-municipal-staff-call-verified",
+      "note": "The municipal home page and news archive were fetched directly (HTTP 200); their visible navigation has no employment or staff-selection section. The site's robots.txt permits crawling, but its advertised sitemap returned HTTP 403. The likely electronic-sede host returned an indeterminate sede-selection page, and its robots.txt allows only the home and /info pages; it did not provide a usable municipal notice board. BON 2025/74/28 is an official Eslava notice for justice-of-the-peace positions, not a municipal staff-selection call with bases. HTTPS certificate verification failed for the municipal site and BON in this environment; the pages were retrieved with verification disabled and their identities cross-checked against the search index and BON issue. No municipal call with official selection documents was verified; direct coverage stays pending, without inferring an absence of vacancies.",
+      "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/74/28"
     }
   },
   {
