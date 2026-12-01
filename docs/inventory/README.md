@@ -5268,3 +5268,39 @@ eza ondorioztatu gabe. 2026-12-01eko inbentario-auditoriak 2.489 katalogo-fitxa
 eta 895 erakunde/udalerri aztertu ditu; ez du Marañónekin bat datorren
 fitxarik aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza
 frogatzen.
+
+## Mélida: udal-taulan argitaratutako beste enplegatzaile baten hautaketak
+
+2026-12-01ean [Mélidako udaleko iragarki-taula](https://melida.es/category/tablon-de-anuncios/)
+eta [bigarren orria](https://melida.es/category/tablon-de-anuncios/page/2/)
+zuzenean eskuratu dira (HTTP 200; SHA-256, hurrenez hurren,
+`2d421ad8bd73010a8185b52f36c259b3bb34c235994ab2fedeab1f3f6dfb87cd`
+eta `c14dc23034a1a37046199f0c7e8e19720f2d2c325d4ee10fff08acc7e6e2af3f`).
+Webguneko [`robots.txt`](https://melida.es/robots.txt) fitxategiak orriok
+baimentzen ditu. [Udal-egoitzako `robots.txt`](https://melida.sedelectronica.es/robots.txt)
+fitxategiak, ordea, iragarki-taularen bidea baztertzen du; ez da arakatu.
+
+[Familia-langilearen iragarkiak](https://melida.es/pruebas-selectivas-trabajador-familiar-temporal/)
+[oinarrien PDFa](https://melida.s3.eu-west-3.amazonaws.com/wp-content/uploads/2026/05/22095844/BASES-TF.pdf)
+lotzen du (HTTP 200; SHA-256:
+`f10ecbf096afa76ebe784ab583486a47e27d7aacc01c064faee43d3e23fc6237`).
+Iragarkiaren testuak gizarte-langilea aipatzen du, baina sinatutako oinarriek
+familia-langileen behin-behineko zerrenda dela eta deitzailea **Carcastilloko
+Eremuko Oinarrizko Gizarte Zerbitzuen Mankomunitatea** dela egiaztatzen dute.
+[Gizarte-langilearen iragarkiaren](https://melida.es/convocatoria-para-la-contratacion-temporal-de-trabajador-a-social/)
+[oinarriek](https://melida.s3.eu-west-3.amazonaws.com/wp-content/uploads/2026/05/15081116/BASES-TS.pdf)
+ere mankomunitate bera izendatzen dute (HTTP 200; SHA-256:
+`f7bf31c60a70e7115f3fa1c99076d350674605c02b065d5e05d9884a526647f9`).
+[Administrari-ofizialaren postak](https://melida.es/pruebas-selectivas-para-contratacion-del-puesto-de-oficial-administrativo/)
+azken emaitzaren agiria soilik lotzen du; [agiriak](https://melida.s3.eu-west-3.amazonaws.com/wp-content/uploads/2026/07/07133152/RESULTADO-FINAL-PRUEBAS-OA.pdf)
+ere mankomunitatea identifikatzen du (HTTP 200; SHA-256:
+`516bbc3f12eaebe3db51d3cde2bf72936c77c25d1b1755971e07bbf63386e448`).
+Azken emaitzak ez du izen-emate irekirik frogatzen.
+
+Ez da Mélidako Udalaren beraren hautaketa-deialdia eta haren agiri ofizialak
+egiaztatu; ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
+`pending` da, lanpostu hutsik eza edo artxibo osoaren estaldura ondorioztatu
+gabe. HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
+2026-12-01eko inbentario-auditoriak 2.489 katalogo-fitxa eta 895 sarrera
+aztertu ditu; ez du Mélidako Udalarekin bat datorren fitxarik aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
