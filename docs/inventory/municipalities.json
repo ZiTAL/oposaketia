@@ -7226,6 +7226,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-01T09:51:37Z",
+      "url": "https://leoz.sedipualba.es/",
+      "outcome": "access-limited-no-municipal-call-verified",
+      "note": "The Navarra local-entity registry identifies Leoz / Leotz as a composite municipality (registry code 1500000) and lists www.leoz.es. That website and its robots.txt reset the connection in this environment. The municipal electronic seat returned HTTP 200, but its robots.txt disallows automated crawling of /tablondeanuncios, so no scraper can rely on that board. An official 2025 Navarra resolution records a temporary Secretary appointment from an existing candidate list; it is not an open municipal call with selection bases. Searches of the official BON did not verify such a call. No scraper or catalogue record was added. Direct coverage remains pending; inaccessible sources and this bounded review do not establish absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

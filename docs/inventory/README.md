@@ -4947,3 +4947,34 @@ Berrikuspen honek ez du gaurko edo iraganeko lanposturik eza frogatzen.
 2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
 Legariarekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak ez du
 udal-deialdirik eza frogatzen.
+
+## Leoz / Leotz: iragarki-taularako sarbidea mugatuta
+
+2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2356)
+Leoz / Leotz udalerri konposatu gisa identifikatu du (erregistroko kodea
+`1500000`; HTTP 200; SHA-256:
+`f1b946c2e5bcb5f80e7675f0d2a63a94ea7d66027eec9ecc112b35ef49e646f7`),
+eta `www.leoz.es` webgunea adierazten du. Webgune horrek eta bere
+`robots.txt` fitxategiak konexioa berrezarri dute ingurune honetan.
+
+[Udalaren egoitza elektronikoaren hasierako orria](https://leoz.sedipualba.es/)
+eskuragarri dago (HTTP 200), baina [egoitzako `robots.txt` fitxategiak](https://leoz.sedipualba.es/robots.txt)
+`/tablondeanuncios` bidea baztertzen du (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`).
+Ezin da iragarki-taula scraper bidez bildu. Ingurune honetako HTTPS ziurtagiriaren
+egiaztapenak huts egin du zuzeneko kontsultan; egoitzaren nortasuna
+web-bilaketan ere baieztatu da.
+
+[Nafarroako Gobernuaren 292/2025 Ebazpenak](https://cpi.navarra.es/documents/22723707/49739251/R_292-2025_EXP_030.25.011-%2BDESIGNACION%2BLEOZ.pdf/20deaedd-aa6d-2747-0946-eea7e6029854?t=1758875573785)
+(HTTP 200; PDFaren SHA-256:
+`4c44f17936cb81ea14e277bcf099ace51b8a08efa93959ac9130240228c4951c`)
+udalak eskatutako idazkaritza-plazaren 2025eko behin-behineko izendapena
+jasotzen du, lehendik zegoen izangaien zerrendatik. Ez da hautaketa-oinarriak
+dituen udal-deialdi irekia. BONeko bilaketak ere ez du halakorik egiaztatu.
+Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko estaldura `pending` da.
+Sarbide-mugek eta berrikuspen mugatu honek ez dute lanpostu hutsik eza
+frogatzen.
+
+2026-12-01eko katalogo-auditoriak 2.463 fitxa aztertu ditu eta ez du
+Leoz / Leotzekin bat datorrenik aurkitu; izen-parekatzearen zero emaitzak
+ez du udal-deialdirik eza frogatzen.
