@@ -10948,6 +10948,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T16:02:10Z",
+      "url": "https://sartaguda.net/convocatoria-centro-dia/",
+      "outcome": "verified-day-centre-calls-tls-unverified-direct-municipal-coverage-pending",
+      "note": "The Navarra IDECAL record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2230000 and listed municipal site were consulted. The municipal Centro Dia page returned HTTP 200 (HTML SHA-256 f8cb3c07d2c9b5835bc2b4581d6e1cb3e94ced9494b36a664089ef955bbd8a13) and links three real 2025 selection bases: direction/technical (PDF SHA-256 7e7f468948e7ed1a0a0d28ce71ba59e72adca0d769f4c3ac85dd4a28146dbc8a), gerocultor (fbf584a77bf427b1f3abe005bc5486829a2fe05087cde6d40765b31abd306c62), and cleaning/general services (c5ec6d149262adba2e360cb171c74122d7e32158441b62a1a65b8b23fd2aff42). The direction bases explicitly call the day centre an autonomous body dependent on the council; the page has April 2026 successful-candidate and appointment-proposal acts, not evidence of open applications. Ordinary HTTPS verification failed on the municipal site, robots.txt and S3 documents in this environment; HTTP 200 responses and hashes were obtained only with certificate verification disabled. The municipal robots.txt (SHA-256 7d181390a87e95b3abf6a71f2a6f335d97bb191b42d10ee4244aa5a366772cf3) does not exclude the call page. Municipal notices also republish LASEME private-sector jobs, which are not Sartaguda public calls. Three name-matched Euskadi catalogue records prove partial presence only. No scraper was added; direct municipal coverage remains pending."
     }
   },
   {

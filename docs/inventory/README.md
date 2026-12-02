@@ -6824,3 +6824,38 @@ edo katalogo-fitxarik gehitu. Zuzeneko enplegu-estaldurak `pending` jarraitzen
 du; sarbide-mugak eta bilaketak ez dute lanpostu hutsik eza frogatzen.
 2026-12-02ko inbentario-auditoriak 2.514 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Sarriés / Sartzen ez du bat datorren fitxarik aurkitu.
+
+## Sartaguda: eguneko zentroko deialdiak eta ziurtagiri-muga
+
+2026-12-02an Nafarroako [IDECAL direktorioko Sartagudako fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2230000)
+eta direktorioan agertzen den [udal-webgunea](https://sartaguda.net/) kontsultatu
+dira. Udalaren [«Convocatoria Centro Día» orriak](https://sartaguda.net/convocatoria-centro-dia/)
+(HTTP 200; HTMLaren SHA-256
+`f8cb3c07d2c9b5835bc2b4581d6e1cb3e94ced9494b36a664089ef955bbd8a13`)
+hiru hautaketa-prozesu historiko erakusten ditu, oinarri ofizialekin:
+[zuzendaritza/teknikaria](https://sartaguda.s3.eu-west-3.amazonaws.com/wp-content/uploads/2025/12/22080616/20251124_Publicacion_BASES-CONVOCATORIA-DIRECCION-1.pdf)
+(SHA-256 `7e7f468948e7ed1a0a0d28ce71ba59e72adca0d769f4c3ac85dd4a28146dbc8a`),
+[zaintzailea/gerokultorea](https://sartaguda.s3.eu-west-3.amazonaws.com/wp-content/uploads/2025/12/22080615/20251124_Publicacion_BASES-CONVOCATORIA-CUIDADOR-GEROCULTOR.pdf)
+(SHA-256 `fbf584a77bf427b1f3abe005bc5486829a2fe05087cde6d40765b31abd306c62`)
+eta [garbiketa eta zerbitzu orokorrak](https://sartaguda.s3.eu-west-3.amazonaws.com/wp-content/uploads/2025/12/22080611/20251124_Publicacion_BASES-CONVOCATORIA-LIMPIEZA-SERVICIOS-GENERALES.pdf)
+(SHA-256 `c5ec6d149262adba2e360cb171c74122d7e32158441b62a1a65b8b23fd2aff42`).
+Hiru PDFak HTTP 200 bidez deskargatu eta testua zuzenean irakurri dira.
+Zuzendaritzako oinarriek eguneko zentroa udalaren mendeko organismo autonomo
+gisa izendatzen dute. Orriak 2026ko apirileko gaindituen zerrenda eta
+izendapen-proposameneko aktak estekatzen ditu; ez da izen-emate irekirik ondorioztatu.
+
+Lan-ingurune honetako HTTPS eskaera arruntek ziurtagiri-katea ezin izan dute
+egiaztatu, udal-webgunean, haren `robots.txt` fitxategian eta S3ko agirietan.
+Goiko HTTP 200 erantzunak ziurtagiri-egiaztapena desgaituta jaso dira;
+hashak une horretako edukia identifikatzen du soilik. [Udalaren robots.txt](https://sartaguda.net/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`7d181390a87e95b3abf6a71f2a6f335d97bb191b42d10ee4244aa5a366772cf3`)
+ez du deialdi-orria baztertzen. [Udal-iragarkien orrian](https://sartaguda.net/avisos-municipales/)
+agertzen diren LASEMEren enpresa-eskaintzak ez dira udalaren enplegu publikoko
+deialditzat hartu. Katalogoko Euskadiko iturriak Sartagudaren izenarekin
+parekatutako hiru fitxa ditu, baina izenaren bat-etortzeak ez du eguneko zentroaren
+eta udalaren enplegu-estaldura osoa frogatzen. Ez da scraper berririk gehitu;
+zuzeneko udal-estaldurak `pending` jarraitzen du.
+
+2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Sartagudarekin bat datozen hiru fitxak `euskadi` iturrikoak dira.
