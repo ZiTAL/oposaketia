@@ -2162,7 +2162,7 @@
     "province": null,
     "reportLine": 29,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Txosteneko Agencia Vasca de Protección de Datos izena 16/2023 Legeak sortutako Autoridad Vasca de Protección de Datos izenarekin lotu da. 2024ko OPEa 2026an iraungi zen; 2026ko letraduen merezimendu-lehiaketa karrerako funtzionarioentzat bakarrik da. Ez da txanda irekiko deialdi eta oinarri bikoterik egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -2174,6 +2174,26 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "aliases": [
+      "Autoridad Vasca de Protección de Datos"
+    ],
+    "employmentPageReview": {
+      "url": "https://www.avpd.eus/webavpd01-emppub/es/",
+      "status": "official-employment-page-reviewed-no-open-access-call-verified",
+      "checkedAt": "2026-12-03",
+      "homepageUrl": "https://www.avpd.eus/webavpd01-content/es/",
+      "homepageSha256": "75488dee421e29fb318c2bd59e89027b6db892f7288408228e0f927cfb2c50fc",
+      "employmentPageSha256": "1db09e937a673a7bb04709c1b89268f2076b558891490488b22f8e46216e8ff9",
+      "robotsUrl": "https://www.avpd.eus/robots.txt",
+      "robotsSha256": "eda26603bfade60dfa21c0e679abfa066f2618b735b6ca7d782af73872b73486",
+      "officialOfferUrl": "https://www.euskadi.eus/bopv2/datos/2024/12/2405865a.pdf",
+      "officialOfferSha256": "0993d647a85d3b5779850912dd5be90ce4f9f0e280a92b3fc6509bea24eff53a",
+      "officialExpiryUrl": "https://www.euskadi.eus/bopv2/datos/2026/07/2603104a.pdf",
+      "officialExpirySha256": "76421e7d253b8cf4a26055df1051f9bce6e37ab8ad559699ea98c01022232be4",
+      "internalCompetitionUrl": "https://www.euskadi.eus/bopv2/datos/2026/09/2603815a.shtml",
+      "internalCompetitionSha256": "84898f5240397a23ef4940456a9581623a1004fa14b7092444296d7edfa33cac",
+      "note": "The 2024 official offer identifies the current Autoridad Vasca de Protección de Datos as successor to the Agencia named in the report. The official homepage links to its Empleo público page; both returned HTTP 200 over verified HTTPS, but the retrieved employment-page HTML provided no call records. The 2024 offer of five posts was declared expired by BOPV 2026/3104 and did not itself contain individual selection bases. BOPV 2026/3815 contains full bases for two legal inspector posts but is a merit contest restricted to career civil servants, so it is excluded from the public-entry catalogue. The reviewed paths are permitted by robots.txt. No open-access staff call with official selection documents was verified; no scraper or call was added. This does not prove vacancy absence or complete employment coverage."
     }
   },
   {

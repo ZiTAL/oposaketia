@@ -7532,3 +7532,23 @@ Ez da sozietatearen lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik
 egiaztatu, eta ez da scraper-rik gehitu. 2025eko langilerik ezaren
 adierazpenak ez du 2026ko edo etorkizuneko lanposturik eza frogatzen;
 zuzeneko enplegu-estalduraren egoera `pending` mantentzen da.
+
+## Datuak Babesteko Euskal Agintaritza: 2024ko OPE iraungia (2026-12-03)
+
+Jatorrizko txostenak «Agencia Vasca de Protección de Datos» izena darabil.
+[2024ko EHAAn argitaratutako OPE ebazpenak](https://www.euskadi.eus/bopv2/datos/2024/12/2405865a.pdf)
+azaltzen du 16/2023 Legeak agentziaren 2/2004 Legea indargabetu eta egungo
+Autoridad Vasca de Protección de Datos sortu zuela. [Agintaritzaren webguneak](https://www.avpd.eus/webavpd01-content/es/)
+[«Empleo público» atala](https://www.avpd.eus/webavpd01-emppub/es/) lotzen du;
+bi orriak HTTP 200 bidez eskuratu dira. Bigarrenaren jasotako HTMLak ez du
+deialdi-fitxarik ematen; ezin da horregatik deialdirik ez dagoela ondorioztatu.
+
+2024ko OPEk bost plaza iragartzen zituen, baina ez zituen banakako hautaketa-
+oinarriak ezartzen. [2026ko uztailaren 8ko EHAAko ebazpenak](https://www.euskadi.eus/bopv2/datos/2026/07/2603104a.pdf)
+OPE hura iraungitzat jo zuen antolaketa-arrazoiengatik. [2026ko irailaren 7ko
+deialdiak eta oinarriek](https://www.euskadi.eus/bopv2/datos/2026/09/2603815a.shtml)
+bi letradu/instruktore/ikuskatzaile lanpostu hornitzeko merezimendu-lehiaketa
+jasotzen dute, karrerako funtzionarioentzat soilik; ez da txanda irekiko
+hautaketa. Edukien SHA-256 balioak `institutions.json` fitxategian daude.
+Ez da scraper-rik edo lanpostu-fitxarik gehitu. Egungo eta etorkizuneko
+txanda irekiko deialdien estaldura egiaztatzeko dago; egoera `pending` da.
