@@ -5887,3 +5887,37 @@ HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.498 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Nazarren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Obanos: enplegu-orriak egoitzako taulara bidaltzen du
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1830000)
+zuzenean egiaztatu da (HTTP 200; SHA-256:
+`7e42d0e870e9f7b6d80f236f1709480b64e495f178e2e241dc35e47528543db6`).
+Obanos udalerri soil gisa identifikatzen du eta `www.obanos.es` argitaratzen du.
+[Udalaren enplegu-orriak](https://www.obanos.es/portal/seccion.aspx?N=545&P=543)
+(HTTP 200; SHA-256:
+`4fc0b0939ae54a5516b03ae4472df457966a556fad8a6c237dee1634f016111a`)
+[egoitza elektronikoko iragarki-taulara](https://obanos.sedelectronica.es/board)
+bidaltzen du. Baina egoitzako [`robots.txt`](https://obanos.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+taularen irakurketa automatikoa baztertzen du; ez da bertako iragarki edo
+agiririk erabili.
+
+Udal-webguneko [harreragilearen eskaintzak](https://www.obanos.es/portal/seccion.aspx?N=555&P=543)
+(HTTP 200; SHA-256:
+`9bcf7f6bd3897f2928fcc29467a9178679568edafd7f38f1ee824ccf3c602515`)
+[PDF bat](https://www.obanos.es/docs/Pdfs/RECEPCIONISTA.pdf) lotzen du
+(HTTP 200; SHA-256:
+`1e1d2999f38241df1a2a2e67b9f527bb0365d155d99ee5aecb8fd04ac01d4b`).
+PDFak enplegatzailea turismo-negozio bat dela eta lantokia Garesen dagoela
+adierazten du; ez da Obanos Udalaren lanpostua. Ez da udal-langileen deialdirik
+eta haren hautaketa-agiri ofizialik egiaztatu. Ez da scraper edo katalogoko
+fitxarik gehitu, eta zuzeneko estaldura `pending` da. BONeko 2.1 atalaren
+azken 90 eguneko jarraipen agregatuak ez du zuzeneko estaldura osoa frogatzen;
+berrikuspenak ez du lanpostu hutsik eza frogatzen. HTTPS eskaeretan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.499 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Obanosen izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

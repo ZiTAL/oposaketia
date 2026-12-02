@@ -8974,7 +8974,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren enplegu-orriak egoitza elektronikoko iragarki-taulara bidaltzen du, baina taula robots.txt arauek baztertzen dute. Udalaren zuzeneko enplegu-estaldura pending dago.",
     "aliases": [
       "Obanos"
     ],
@@ -8992,10 +8992,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:32.636Z",
+      "reviewedAt": "2026-12-02",
       "url": "https://www.obanos.es/portal/seccion.aspx?N=545&P=543",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "official-board-robots-blocked-private-employer-offer",
+      "note": "The Navarra local-entity registry identifies Obanos as a simple municipality and lists www.obanos.es (HTTP 200; SHA-256 7e42d0e870e9f7b6d80f236f1709480b64e495f178e2e241dc35e47528543db6). The official municipal employment page (HTTP 200; SHA-256 4fc0b0939ae54a5516b03ae4472df457966a556fad8a6c237dee1634f016111a) directs readers to https://obanos.sedelectronica.es/board. The seat robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows that board, so board notices and documents were not used. A separate municipal receptionist offer page (HTTP 200; SHA-256 9bcf7f6bd3897f2928fcc29467a9178679568edafd7f38f1ee824ccf3c602515) links a PDF (HTTP 200; SHA-256 1e1d2999f38241df1a2a2e67b9f527bb0365d155d99ee5aecb8fd04ac01d4b) identifying the employer as a tourism business with the workplace in Puente la Reina, not Obanos council. No municipal public-employment call with official selection documents was verified. No scraper or catalogue record was added; direct coverage remains pending, and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
