@@ -148,6 +148,7 @@ import {scrapeMendaviaCulture2025} from './scrapers/mendavia-culture-2025';
 import {scrapeMirandaDeArgaServices2026} from './scrapers/miranda-de-arga-services-2026';
 import {scrapeMonteagudoServices2026} from './scrapers/monteagudo-services-2026';
 import {scrapeMurchanteServices2026} from './scrapers/murchante-services-2026';
+import {scrapePitillasServices2024} from './scrapers/pitillas-services-2024';
 import {scrapeMurilloFrutoDining2025} from './scrapers/murillo-fruto-dining-2025';
 import {scrapeAparkabisaWorks2026} from './scrapers/aparkabisa-works-2026';
 import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
@@ -285,6 +286,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'miranda-de-arga-services-2026':()=>scrapeMirandaDeArgaServices2026(client,now),
           'monteagudo-services-2026':()=>scrapeMonteagudoServices2026(client,now),
           'murchante-services-2026':()=>scrapeMurchanteServices2026(client,now),
+          'pitillas-services-2024':()=>scrapePitillasServices2024(client,now),
           'murillo-fruto-dining-2025':()=>scrapeMurilloFrutoDining2025(client,now),
           'aparkabisa-works-2026':()=>scrapeAparkabisaWorks2026(client,now),
           euskalmet:()=>scrapeEuskalmet(client,now,warn),

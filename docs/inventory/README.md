@@ -6476,3 +6476,34 @@ agregatuak eta berrikuspen honek ez dute lanpostu hutsik eza frogatzen, eta ez
 dute BONeko artxibo osoa estaltzen. Inbentario-auditoriak 2.508 katalogo-fitxa
 eta 895 sarrera aztertu ditu; Piedramillerarekin bat datorren fitxarik ez du
 aurkitu. Zero emaitzak ez du deialdirik eza frogatzen.
+
+## Pitillas: 2024ko zerbitzu anitzeko udal-deialdia
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2050000)
+(HTTP 200; SHA-256: `dcf0e6d66f8e9f66cd36db648401eca4d1a8d8566fbe70b1e351ce24d228e245`)
+eta [udaleko kontratazio-orria](https://www.pitillas.es/portal/seccion.aspx?N=290)
+(HTTP 200; SHA-256: `eabb01072e35acce830f166dd0208c9ef1e36b2396cf7d2ee115ac090b333fb3`)
+zuzenean kontsultatu dira. Udal-orriak [31/2024 ebazpenaren oinarri sinatuak](https://www.pitillas.es/docs/Pdfs/20240425_Otros_Bases_Bases_contratacion_de_empleado_servicios_multiples.pdf)
+lotzen ditu (HTTP 200; SHA-256: `5642cba06b3e81a317b9d80387f8d433aa39e0b2be156f3582c91af62ce2918d`).
+Oinarriek udaleko zerbitzu anitzeko langilearen aldi baterako plaza bat,
+D maila, DBHko, Eskola Graduatuko edo lehen mailako LH titulua, edo baliokidea,
+DARDE agiria eta B gidabaimena zehazten dituzte. Eskaerak 2024-05-17ko
+23:59ak arte aurkez zitezkeen. II. eranskinak 16 gai ditu; PDF osoa
+gai-zerrenda gisa lotzen da, gaiak katalogoko testu-eremura kopiatu gabe.
+Udal-orriak ondorengo onarpen- eta epaimahai-agiriak ere lotzen ditu; epea
+itxita dago.
+
+`pitillas-services-2024` konektoreak fitxa historiko bakarra eman du zuzeneko
+kontsultan, gorabeherarik gabe. Oinarri PDFaren hash-a, udalaren nortasuna eta
+epe espresua egiaztatzen ditu. Webgune bereko Beire-Pitillasko
+mankomunitatearen idazkaritza-kontuhartzailetzako deialdia eta ORVE Tafallako
+administrarien kontratazioa beste deitzaile batzuenak dira. Ez ditu udalaren
+beste deialdiak estaltzen. [Egoitza elektronikoaren robots.txt](https://pitillas.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256: `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+iragarki-taula baztertzen du; ez da taula kontsultatu. HTTPS kontsultetan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+Fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Pitillasen
+bat-etortze bakarra erakutsi du. Iturri bakarraren esportazioaren emaitza da, ez
+martxan den katalogo osoarena; aurreko katalogo-auditoriako `recordEvidence`
+eremua ez da emaitza horrekin ordezkatu.

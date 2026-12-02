@@ -10109,16 +10109,17 @@
     "name": "PITILLAS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31205",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "pitillas-services-2024"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2024ko zerbitzu anitzeko aldi baterako udal-deialdi historiko bat eta oinarri sinatuak konektatuta; gainerako udal-deialdien zuzeneko estaldura falta da.",
     "aliases": [
       "Pitillas"
     ],
@@ -10142,6 +10143,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentSourceReview": {
+      "checkedAt": "2026-12-02",
+      "status": "connected-partial",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2050000",
+      "officialDirectorySha256": "dcf0e6d66f8e9f66cd36db648401eca4d1a8d8566fbe70b1e351ce24d228e245",
+      "sourceUrl": "https://www.pitillas.es/portal/seccion.aspx?N=290",
+      "sourceSha256": "eabb01072e35acce830f166dd0208c9ef1e36b2396cf7d2ee115ac090b333fb3",
+      "basesUrl": "https://www.pitillas.es/docs/Pdfs/20240425_Otros_Bases_Bases_contratacion_de_empleado_servicios_multiples.pdf",
+      "basesSha256": "5642cba06b3e81a317b9d80387f8d433aa39e0b2be156f3582c91af62ce2918d",
+      "noticeBoardRobotsUrl": "https://pitillas.sedelectronica.es/robots.txt",
+      "noticeBoardRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "note": "The official local-entity registry identifies Pitillas (code 2050000) and its municipal website. The municipal page and signed Resolution 31/2024 bases were retrieved directly (HTTP 200). They establish one temporary services-multiple post, level D, ESO/Graduado Escolar/first-degree vocational qualification or equivalent, DARDE registration and driving licence B, with applications closing 2024-05-17 at 23:59. Annex II contains 16 topics; the PDF is linked as the syllabus. The page links later admissions and tribunal documents, so this is historical, not an open application. The same municipal site also publishes a Beire-Pitillas Mancomunidad secretary/intervention call and ORVE Tafalla hiring, neither attributed to this municipality. The electronic notice board is excluded by robots.txt and was not accessed. The source covers only this municipal call; no completeness or absence of other vacancies is inferred. HTTPS requests used the configured CA."
     }
   },
   {
