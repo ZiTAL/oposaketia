@@ -8773,16 +8773,17 @@
     "name": "MURILLO EL FRUTO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31179",
     "type": "municipality",
     "sourceIds": [
+      "murillo-fruto-dining-2025",
       "navarra",
       "lanbide"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2025/2026 ikasturteko udal-jantokiko bi aldi baterako lanpostuak udal-albistean eta sinatutako oinarrietan egiaztatuta; beste deialdiak eta egoitzako iragarki-taula ez dira estaltzen.",
     "aliases": [
       "Murillo el Fruto"
     ],
@@ -8806,6 +8807,23 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-02",
+      "status": "connected-partial",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1790000",
+      "officialDirectorySha256": "01f64b44cf1228ef132d497e38c9e356e23eec45059767831a58ff5e8c187b19",
+      "officialWebsite": "https://www.murilloelfruto.es/",
+      "officialWebsiteSha256": "058b273b4a91891cdb2592781331999453b4a27f758836f9c2c820bdd77c7eff",
+      "officialWebsiteRobots": "https://www.murilloelfruto.es/robots.txt",
+      "officialWebsiteRobotsSha256": "2259c3e7420538dae131c94d5ab906a9de9b8988a386528ca283e0f6150fd7a0",
+      "callPage": "https://www.murilloelfruto.es/convocatoria-de-empleo-temporal-para-dos-puestos-de-trabajo-con-destino-al-comedor-escolar/",
+      "callPageSha256": "cfd3e0c84676356edbed8bcb21bebdbdbaa4a5c9af52521e27eb45535137654e",
+      "bases": "https://www.murilloelfruto.es/wp-content/uploads/sites/43/2025/09/Convocatoria-de-empleo-dos-puestos-para-comedor-escolar.pdf",
+      "basesSha256": "2863559981b05505cb2261dd83cc180b1c5bf71e804737c6941043a52dbcd9de",
+      "sourceId": "murillo-fruto-dining-2025",
+      "verifiedCalls": 2,
+      "note": "The signed resolution and bases verify two distinct municipal posts, their qualifications and the 2025-09-11 application deadline. Both are closed. Live scrape produced two records without warnings. Coverage is limited to this linked 2025/2026 dining call; other municipal notices and the electronic board are not covered. The municipal 2026 mancomunidad notices have a different employer. No syllabus was published. HTTPS requests used the configured CA certificate."
     }
   },
   {

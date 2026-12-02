@@ -5759,3 +5759,37 @@ konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.496 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Murillo el Cuenderen izenarekin bat datorren fitxarik ez du
 aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Murillo el Fruto: 2025/2026ko eskola-jantokiko bi lanpostuak
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1790000)
+(HTTP 200; SHA-256: `01f64b44cf1228ef132d497e38c9e356e23eec45059767831a58ff5e8c187b19`)
+egiaztatu da: Murillo el Fruto udalerri soil gisa identifikatzen du eta
+`www.murilloelfruto.es` argitaratzen du. [Udalaren hasierako orria](https://www.murilloelfruto.es/)
+(HTTP 200; SHA-256: `058b273b4a91891cdb2592781331999453b4a27f758836f9c2c820bdd77c7eff`)
+eskuragarri dago. Udaleko [`robots.txt`](https://www.murilloelfruto.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`2259c3e7420538dae131c94d5ab906a9de9b8988a386528ca283e0f6150fd7a0`)
+ez du deialdiaren irakurketa baztertzen.
+
+[Udal-albisteak](https://www.murilloelfruto.es/convocatoria-de-empleo-temporal-para-dos-puestos-de-trabajo-con-destino-al-comedor-escolar/)
+(HTTP 200; SHA-256: `cfd3e0c84676356edbed8bcb21bebdbdbaa4a5c9af52521e27eb45535137654e`)
+2025/2026 ikasturteko eskola-jantokirako bi aldi baterako lanpostuak iragartzen
+ditu eta [alkateak sinatutako ebazpena eta oinarriak](https://www.murilloelfruto.es/wp-content/uploads/sites/43/2025/09/Convocatoria-de-empleo-dos-puestos-para-comedor-escolar.pdf)
+lotzen ditu (PDF, HTTP 200; SHA-256:
+`2863559981b05505cb2261dd83cc180b1c5bf71e804737c6941043a52dbcd9de`).
+Oinarriek **garbiketa eta janari-zerbitzuko E mailako lanpostu bat** eta
+**D mailako eskola-monitore lanpostu bat** bereizten dituzte. Lehenengoak
+Graduado Escolar edo baliokidea eskatzen du; bigarrenak ESO edo baliokidea,
+sexu-delituei buruzko ziurtagiri negatiboa, B gidabaimena eta norberaren
+ibilgailua. Bigarrenaren haur-hezkuntzako prestakuntza osagarria merezimendua
+da, ez sarbide-baldintza. Eskabideak aurkezteko azken eguna **2025-09-11** izan
+zen; bi prozesuak itxita daude. Ez da gai-zerrendarik argitaratu.
+
+`murillo-fruto-dining-2025` konektoreak albistea eta PDFaren SHA-256a
+egiaztatzen ditu, eta zuzeneko bilketan bi fitxa eta zero gorabehera eman ditu.
+`connected-partial` egoerak deialdi hori bakarrik estaltzen du. Udalaren 2024ko
+beste albisteak eta egoitzako iragarki-taula ez dira konektore honetan sartu;
+2026ko mankomunitatearen enplegu-albisteak beste enplegatzaile bati dagozkio.
+HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da. Konektorearen bi
+fitxekin egindako inbentario-auditoria bereizia ez da katalogo osoaren egoera.
