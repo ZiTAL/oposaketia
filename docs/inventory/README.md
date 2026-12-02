@@ -7552,3 +7552,24 @@ jasotzen dute, karrerako funtzionarioentzat soilik; ez da txanda irekiko
 hautaketa. Edukien SHA-256 balioak `institutions.json` fitxategian daude.
 Ez da scraper-rik edo lanpostu-fitxarik gehitu. Egungo eta etorkizuneko
 txanda irekiko deialdien estaldura egiaztatzeko dago; egoera `pending` da.
+
+## Bayonneko sous-prefektura: departamenduko enplegu-iturriaren muga (2026-12-03)
+
+[Estatuko zerbitzuen orri ofizialaren](https://www.pyrenees-atlantiques.gouv.fr/Services-de-l-Etat/Prefecture-et-sous-prefectures/Sous-prefectures-de-Bayonne-et-d-Oloron-Sainte-Marie/Sous-prefecture-de-Bayonne)
+bilaketa-indizeak Bayonneko sous-prefektura prefetaren menpeko zerbitzu gisa
+identifikatzen du. [Departamenduko kontratazio-orriak](https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours)
+prefektura, sous-prefektura eta estatuko beste zerbitzuetako eskaintzak
+[Choisir le service public](https://choisirleservicepublic.gouv.fr/) atarira
+bideratzen ditu. Bi departamendu-orrien zuzeneko HTTPS kontsultak proxyan
+huts egin du; ezin izan da haien uneko edukia edo hash-a egiaztatu.
+
+[Atariko mantentze-lanetako eskaintza](https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-maintenance-et-de-manutention-reference-MINT_BS064ATC-120321/)
+zuzenean eskuratu da (HTTP 200; SHA-256
+`ec36f4c2cf0417498b378e249761149ba3aba0abac0045036baf43f3c52d0ce0`).
+Fitxak enplegatzaile gisa *Préfecture des Pyrénées Atlantiques* eta lanpostuaren
+kokapen gisa Pau adierazten ditu. Zerbitzuak Bayonneko eta Olorongo
+sous-prefekturak artatzen ditu, baina horrek ez du lanpostua Bayonneko
+sous-prefekturaren deialdi bihurtzen. Ez da sous-prefektura horri esleitzeko
+moduko deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu; ez da scraper
+edo fitxarik gehitu. Sarrera `pending` mantentzen da, eta berrikuspenak ez du
+gaur egungo lanposturik eza frogatzen.

@@ -5111,12 +5111,27 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Sous-prefekturaren nortasuna eta departamenduko enplegu-iturri ofiziala egiaztatu dira; ez da Bayonneko sous-prefekturari eslei dakiokeen deialdi eta hautaketa-agiri bikoterik egiaztatu. Estaldura pending.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "officialWebsiteReview": {
+      "url": "https://www.pyrenees-atlantiques.gouv.fr/Services-de-l-Etat/Prefecture-et-sous-prefectures/Sous-prefectures-de-Bayonne-et-d-Oloron-Sainte-Marie/Sous-prefecture-de-Bayonne",
+      "checkedAt": "2026-12-03",
+      "status": "indexed-page-live-access-blocked",
+      "note": "Official search index identifies the Bayonne sous-prefecture as a state service directed by the sous-préfet. Direct HTTPS retrieval failed through the available proxy; the live page content could not be independently hashed."
+    },
+    "employmentPageReview": {
+      "url": "https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours",
+      "checkedAt": "2026-12-03",
+      "status": "official-referral-live-access-blocked",
+      "refersTo": "https://choisirleservicepublic.gouv.fr/",
+      "exampleUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-maintenance-et-de-manutention-reference-MINT_BS064ATC-120321/",
+      "exampleSha256": "ec36f4c2cf0417498b378e249761149ba3aba0abac0045036baf43f3c52d0ce0",
+      "note": "Official recruitment page search index refers prefecture and sous-prefecture vacancies to Choisir le service public. The example listing is directly accessible, but names Préfecture des Pyrénées Atlantiques as employer and places the job in Pau; its service covers both sous-prefectures. It is not evidence of a Bayonne sous-prefecture vacancy. No attributable call plus official selection documents verified; no scraper or vacancy imported. Direct department-page retrieval failed through the available proxy, so coverage remains pending."
     }
   },
   {
