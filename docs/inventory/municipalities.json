@@ -9779,6 +9779,12 @@
       "checkedAt": "2026-11-18T08:39:07.212Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T06:39:26Z",
+      "url": "https://www.oronz.com/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity registry confirms Oronz / Orontze (code 1980000) and lists the shared www.valledesalazar.com website (HTTP 200). The municipal site's legal notice identifies the Ayuntamiento de Oronz as owner. Its home, Ayuntamiento page, and WordPress page and news sitemaps returned HTTP 200; no municipal employment or selection page was found in those published links. The site's electronic-office link, oronz.tecsoluciones.es/sede-portal/home, returned HTTP 403, so its notice board and selection documents were not inspected. HTTPS requests to the shared Salazar Valley site failed at the proxy. BON 2022/247/80 publishes selection bases for the Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz, a distinct calling entity, not an Oronz municipal call. No separate Oronz staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review neither proves an absence of vacancies nor exhausts the BON archive."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

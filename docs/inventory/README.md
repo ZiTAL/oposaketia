@@ -6288,3 +6288,35 @@ egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko estaldura
 estaldura osoa frogatzen. Sarbide-mugek ez dute lanpostu hutsik eza frogatzen,
 eta BONeko artxibo osoa ez da berrikusi. HTTPS eskaeretan konfiguratutako CA
 ziurtagiria egiaztatu da.
+
+## Oronz / Orontze: udal-webgunea eta elkargoaren deialdia
+
+2026-12-02an [Nafarroako toki-entitateen erregistro ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1980000)
+(HTTP 200; SHA-256 `8649119e1560a3e41b20878e656e4dcf6be124bc713dc15ccb07a513875f82e5`)
+Oronz / Orontze udalerria (1980000 kodea) eta `www.valledesalazar.com`
+webgune partekatua berretsi ditu. Webgune partekatu horren HTTPS eskaerak,
+`robots.txt` eta `convocatorias` orria barne, proxyan eten dira.
+
+[Oronzko udal-webgunearen lege-oharrak](https://www.oronz.com/aviso-legal/)
+(HTTP 200; SHA-256 `6d4eef7579fcd8d80eaea960a0857b8725f8be42351ae8efa2ff4dc085a0b1ec`)
+udala identifikatzen du titular gisa. [Hasiera](https://www.oronz.com/)
+(HTTP 200; SHA-256 `eca26e7720e50c367bf3eec22492764712066cb8cb6552b9c50162f5ae239289`),
+[Ayuntamiento orria](https://www.oronz.com/ayuntamiento/) eta
+[orri](https://www.oronz.com/wp-sitemap-posts-page-1.xml) eta
+[albisteen](https://www.oronz.com/wp-sitemap-posts-noticias-1.xml)
+sitemapak eskuratu dira; argitaratutako esteketan ez da udal-enpleguaren
+atalik identifikatu. [Webguneko `robots.txt`](https://www.oronz.com/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`bd3fd579f9a492c3eb60030674d37eadb744536c9f90394f323e1a7f5ef91c9b`)
+ez ditu orri horiek baztertzen. Webguneak lotzen duen
+[egoitza elektronikoaren hasierak](https://oronz.tecsoluciones.es/sede-portal/home)
+HTTP 403 itzuli du; ez dira bertako iragarki-taula edo agiriak irakurri.
+
+[BON 2022/247/80ko oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2022/247/80)
+(HTTP 200; SHA-256 `586f3609fad0bc556d643a91f9be7c804d51f7cb57761a494df51f07cdb2636c`)
+Ezcároz, Jaurrieta eta Oronzko **udalen elkargoa** izendatzen dute deitzaile;
+ez da Oronzko Udalaren deialdi bereizia. Ez da udalaren berezko hautaketa-
+deialdirik eta haren agiri ofizialik egiaztatu. Ez da scraper edo katalogo-
+fitxarik gehitu; zuzeneko estaldura `pending` da. Berrikuspenak ez du
+lanpostu hutsik eza frogatzen, eta BONeko artxibo osoa ez da berrikusi.
+HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
