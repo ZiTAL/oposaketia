@@ -3597,7 +3597,7 @@
     "province": "Navarra",
     "reportLine": 41,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Kontseiluaren webgune ofiziala, plantilla organikoa eta lotutako BONeko 2025eko bi erabakiak egiaztatu dira. Plantilla eta letradu nagusiaren lanpostua sortzeko aldaketa ez dira langileen hautaketa-deialdiak. Deialdi eta oinarri ofizialen pare egiaztaturik gabe, zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "websiteFromDirectory": "https://consejonavarra.navarra.es/es/",
     "websiteDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sector-publico-foral",
     "websiteDirectoryName": "Consejo de Navarra",
@@ -3610,11 +3610,19 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "url": "https://consejonavarra.navarra.es/es/transparencia",
-      "status": "personnel-roster-link-only",
-      "checkedAt": "2026-11-20T16:02:55.011997Z",
-      "sha256": "2939accbf84dc6e3ae186595986e0e4e8d2cd01b3d292f726f577c55d7919b45",
-      "note": "Published transparency page links to plantilla orgánica, not an identified recruitment call. This is not proof of absence of vacancies."
+      "url": "https://consejonavarra.navarra.es/es/plantilla-organica",
+      "status": "official-roster-only-no-selection-call-verified",
+      "checkedAt": "2026-12-02",
+      "sha256": "0ada21be19491b2709ca9c6d29e14dd1d4dea46e1aad521ce47da358a854a460",
+      "homepageUrl": "https://consejonavarra.navarra.es/es/inicio",
+      "transparencyUrl": "https://consejonavarra.navarra.es/es/transparencia",
+      "robotsUrl": "https://consejonavarra.navarra.es/robots.txt",
+      "robotsSha256": "99454e84c95ce0841fc9d849e6c7b2a7c9d108b94b21feac4317862a3981f9ad",
+      "officialRosterUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/73/22",
+      "officialRosterSha256": "24c4eb28d10ac661e4cafcab982ceeead1e10a4b9b5e0b094834b15abe11b921",
+      "officialAmendmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/120/7",
+      "officialAmendmentSha256": "1b5ffc0d4bc90b1eedc688c266ab015b2b04e51d133b50b2a0510156e74844c2",
+      "note": "The official homepage and transparency navigation link to the organic staffing roster. The roster page links to two official 2025 BON agreements; the later agreement creates the senior counsel post in the roster, but neither document is a public staff selection call with application rules. All reviewed pages returned HTTP 200 over HTTPS with the configured CA certificate verified; robots.txt permits these paths. No dedicated recruitment source or attributable call with selection documents was verified on the reviewed pages. No scraper or call was added. This does not prove vacancy absence or complete employment coverage."
     },
     "officialWebsiteReview": {
       "url": "https://consejonavarra.navarra.es/es/inicio",

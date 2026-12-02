@@ -5579,3 +5579,28 @@ aztertu ditu; Monteagudoren izenarekin bat datorren lehendik zegoen fitxa bat
 aurkitu du. Konektore berriaren fitxa bakarrarekin egindako auditoretza
 bereiziak Monteagudorako bat-etortze bat egiaztatu du; ez da katalogoko egoera
 hedatu gisa aurkezten.
+
+## Nafarroako Kontseilua: plantilla organikoaren berrikuspena
+
+2026-12-02an [webgune ofiziala](https://consejonavarra.navarra.es/es/inicio)
+eta [gardentasun-orria](https://consejonavarra.navarra.es/es/transparencia)
+zuzenean kontsultatu dira (HTTP 200). [`robots.txt`](https://consejonavarra.navarra.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`99454e84c95ce0841fc9d849e6c7b2a7c9d108b94b21feac4317862a3981f9ad`)
+ez du bide hauen kontsulta automatikoa debekatzen. Nabigazio publikoak
+[plantilla organikora](https://consejonavarra.navarra.es/es/plantilla-organica)
+eramaten du (HTTP 200; SHA-256:
+`0ada21be19491b2709ca9c6d29e14dd1d4dea46e1aad521ce47da358a854a460`),
+baina ez da langileak hautatzeko atal edo deialdirik identifikatu.
+
+Plantilla-orriak [2025-02-26ko erabakia](https://bon.navarra.es/es/anuncio/-/texto/2025/73/22)
+eta [2025-05-20ko aldaketa](https://bon.navarra.es/es/anuncio/-/texto/2025/120/7)
+lotzen ditu; biak BONeko agiri ofizialak dira (HTTP 200; SHA-256, hurrenez hurren:
+`24c4eb28d10ac661e4cafcab982ceeead1e10a4b9b5e0b094834b15abe11b921`
+eta `1b5ffc0d4bc90b1eedc688c266ab015b2b04e51d133b50b2a0510156e74844c2`).
+Bigarrenak letradu nagusiaren lanpostua sortzen du plantillan, baina ez du
+hautaketa-prozesu irekiaren oinarririk argitaratzen. Plantilla eta
+funtzionarioen zerrenda ez dira deialdiak. Ez da fitxarik edo scraper-rik
+gehitu; zuzeneko enplegu-estaldurak `pending` jarraitzen du. Berrikuspenak
+ez du deialdirik edo lanpostu hutsik eza frogatzen. HTTPS kontsultetan
+konfiguratutako CA ziurtagiria egiaztatu da.
