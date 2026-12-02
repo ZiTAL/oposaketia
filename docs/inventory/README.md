@@ -5947,3 +5947,38 @@ frogatzen. HTTPS kontsultetan konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.499 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Ocoren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Ochagavía / Otsagabia: 2025eko zerbitzu anitzeko deialdia
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1850000)
+(HTTP 200; SHA-256: `d0432deed6de508d3fa589c74c14ccc0eefe8927b079b7ceb8fa97044af10cb7`)
+egiaztatu da. Udalerria `1850000` kodearekin identifikatzen du eta
+`www.ochagavia.com` argitaratzen du. [Udalaren hasierako orriak](https://www.ochagavia.com/)
+(HTTP 200; SHA-256: `580ccf53602be033ac460e61764af7cac321148c76662fe7f5e04131861cad1b`)
+2026ko hautaketa-prozesuaren faseak lotzen ditu. Webguneko
+[`robots.txt`](https://www.ochagavia.com/robots.txt) fitxategiak (HTTP 200;
+SHA-256: `42c8669b3f2aa411084fda0c1bb5180a2525691af7c7afcb92f41cbb03a54971`)
+orri publikoen irakurketa baimentzen du.
+
+[BON 2025/227/17ko jatorrizko deialdi eta oinarrietan](https://bon.navarra.es/es/anuncio/-/texto/2025/227/17)
+(HTTP 200; SHA-256: `4d161d686352a7d37aa081c7802d6928c94f73a372df5eed8d5c77a7bb39abeb`)
+Udalaren zerbitzu anitzeko **funtzionario-plaza bat** eta aldi baterako
+kontratazio-zerrenda argitaratzen dira. DBH, Eskola Graduatua edo lehen mailako
+FP, euskararen B2 maila eta B kategoriako gidabaimena eskatzen dira. II.
+eranskinean 15 gai daude. Eskaera-epea argitalpenaren biharamunetik 20 egun
+naturalekoa da; ez da amaiera-data absoluturik ondorioztatu.
+[Udalaren izendapen-proposamenaren orriak](https://www.ochagavia.com/propuesta-de-nombramiento-empleado-a-de-servicios-multiples/)
+(HTTP 200; SHA-256: `b963f1b39f72e186e9d68af6c594906598668cf14b3a18202a8867f36c752fb8`)
+[PDF eskaneatu ofiziala](https://www.ochagavia.com/wp-content/uploads/2026/06/propuesta-nombramiento.pdf)
+lotzen du (HTTP 200; SHA-256:
+`198bfc39e7f0ceb1a5e3b89cc01362480f74bcab925a8f1b27c21a2c23746ef0`),
+eta izen-ematea amaitu dela baieztatzen du. Hautagaien datuak ez dira
+inportatzen.
+
+`ochagavia-services-2025` konektorearen benetako kontsultak fitxa historiko
+itxi **bat** eman du, gorabeherarik gabe. Konektoreak BONeko oinarriak eta
+15 gaiak egiaztatzen ditu, baita udalaren izendapen-proposamenaren esteka ere.
+Prozesu hori bakarrik estaltzen du; ez udal-albisteen artxibo osoa, egoitza
+elektronikoko taula edo BONeko beste deialdiak. Lehengo Euskadiko katalogoko
+izen-parekatzeak estaldura agregatu partziala bakarrik adierazten du. HTTPS
+kontsultetan konfiguratutako CA ziurtagiria egiaztatu da.

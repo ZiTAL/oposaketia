@@ -9062,16 +9062,17 @@
     "name": "OCHAGAVÍA / OTSAGABIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31185",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ochagavia-services-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 227/2025eko zerbitzu anitzeko plaza historikoa eta udalaren 2026ko izendapen-proposamena konektatuta; zuzeneko estaldura partziala da.",
     "aliases": [
       "Ochagavía / Otsagabia"
     ],
@@ -9101,10 +9102,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:35.252Z",
-      "url": "https://www.ochagavia.com/puntuacion-definitiva-de-la-prueba-teorica-correspondiente-a-la-fase-de-oposicion-del-puesto-de-empleado-a-de-servicios-multiples/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-02",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/227/17",
+      "outcome": "connected-historical-municipal-call-partial",
+      "note": "The Navarra local-entity registry identifies Ochagavía / Otsagabia as municipality 1850000 and lists www.ochagavia.com (HTTP 200; SHA-256 d0432deed6de508d3fa589c74c14ccc0eefe8927b079b7ceb8fa97044af10cb7). Municipal robots.txt allows public posts (HTTP 200; SHA-256 42c8669b3f2aa411084fda0c1bb5180a2525691af7c7afcb92f41cbb03a54971). The municipal home (HTTP 200; SHA-256 580ccf53602be033ac460e61764af7cac321148c76662fe7f5e04131861cad1b) links the 2026 selection stages. The original BON 2025/227/17 announcement (HTTP 200; SHA-256 4d161d686352a7d37aa081c7802d6928c94f73a372df5eed8d5c77a7bb39abeb) publishes a single municipal civil-service multi-services post, temporary list, ESO/Graduado Escolar/first-degree FP alternative, B2 Euskera, category B driving licence, 20-calendar-day relative application period, and all 15 Annex II topics. The municipal appointment-proposal post (HTTP 200; SHA-256 b963f1b39f72e186e9d68af6c594906598668cf14b3a18202a8867f36c752fb8) links its official scanned PDF (HTTP 200; SHA-256 198bfc39e7f0ceb1a5e3b89cc01362480f74bcab925a8f1b27c21a2c23746ef0), confirming that admissions are over; the PDF’s candidate data is not imported. A live OfficialClient scrape returned one closed historical call with zero warnings. The absolute deadline is not inferred from the relative period. The source covers this one verified process only, not the municipal news archive, electronic board, or all BON notices; the earlier Euskadi catalogue match proves partial aggregate presence only. HTTPS requests verified the configured CA certificate."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

@@ -151,6 +151,7 @@ import {scrapeMurchanteServices2026} from './scrapers/murchante-services-2026';
 import {scrapeMurilloFrutoDining2025} from './scrapers/murillo-fruto-dining-2025';
 import {scrapeAparkabisaWorks2026} from './scrapers/aparkabisa-works-2026';
 import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
+import {scrapeOchagaviaServices2025} from './scrapers/ochagavia-services-2025';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
 export async function recordReport(report:SourceReport) {
   if(!process.env.DATABASE_URL)return;
@@ -240,6 +241,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'erro-2026':()=>scrapeErro2026(client,now),
           'ezprogui-2022':()=>scrapeEzprogui2022(client,now),
           'burgui-services-2025':()=>scrapeBurguiServices2025(client,now),
+          'ochagavia-services-2025':()=>scrapeOchagaviaServices2025(client,now),
           'jaurrieta-services-2022':()=>scrapeJaurrietaServices2022(client,now),
           'javier-admin-2022':()=>scrapeJavierAdmin2022(client,now),
           'lakuntza-library-2024':()=>scrapeLakuntzaLibrary2024(client,now),
