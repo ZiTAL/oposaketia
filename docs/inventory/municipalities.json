@@ -9382,16 +9382,17 @@
     "name": "OLITE / ERRIBERRI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31191",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "olite-music-2023"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2023ko udal-musika deialdiko bi zerrenda historikoak agiri ofizialarekin konektatuta; zuzeneko estaldura partziala.",
     "aliases": [
       "Olite / Erriberri"
     ],
@@ -9415,6 +9416,20 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-02",
+      "status": "connected-partial",
+      "officialSource": "https://www.olite.es/noticias/convocatoria-pruebas-contratacion-temporal-escuela-musica-gaita-tambor-y-trompeta/",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1910000",
+      "employmentPage": "https://www.olite.es/general/bolsa-de-trabajo/",
+      "documentUrl": "https://www.olite.es/wp-content/uploads/2023/09/BASES_CONTRATACION.pdf",
+      "documentSha256": "2410e8a04da56b7ad2033b2f1bc42ca1f1a49167af753485d8780511ae481aa7",
+      "robotsUrl": "https://www.olite.es/robots.txt",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.olite.es/robots.txt",
+      "auditCalls": 2,
+      "auditSourceId": "olite-music-2023",
+      "note": "The Navarra local-entity registry identifies Olite / Erriberri and publishes www.olite.es. The municipal news article and linked bases PDF returned HTTP 200; the PDF signature and SHA-256 were verified. The article and bases describe two separate lists for temporary music teachers, with applications closed on 2023-09-20. The focused two-call export matched this municipality in the inventory audit. The current Bolsa de trabajo page lists outside employers and was not treated as municipal calls. The municipal electronic-office robots.txt excludes /tablondeanuncios, which was not accessed. This connector covers only the 2023 article, not all municipal employment or later selection activity. TLS was verified with the configured proxy CA."
     }
   },
   {

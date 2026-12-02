@@ -6133,3 +6133,29 @@ dute lanpostu hutsik eza frogatzen. HTTPS eskaeretan konfiguratutako CA
 ziurtagiria edo sistemako konfiantza-biltegia erabiliz TLS egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.502 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Olejuaren izenarekin bat datorren fitxarik ez du aurkitu.
+
+## Olite / Erriberri: 2023ko musika-irakasleen bi zerrenda
+
+2026-12-02an [Nafarroako toki-entitateen erregistroak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1910000)
+Olite / Erriberri udalerri soil gisa identifikatu eta `www.olite.es` argitaratu du
+(HTTP 200). [Udalaren 2023ko albisteak](https://www.olite.es/noticias/convocatoria-pruebas-contratacion-temporal-escuela-musica-gaita-tambor-y-trompeta/)
+(HTTP 200; SHA-256 `2d41e69854b16a0ace7842cd1436ee0662a5173761f97983c7fe0e78837e93c8`)
+trompeta eta gaita/tanbor espezialitateetako aldi baterako bi izangai-zerrenda
+deitzen ditu. Irailaren 20ko epea 2023ko argitalpenaren testuinguruan dago;
+bi zerrendak itxita daude. [Oinarrien PDF ofiziala](https://www.olite.es/wp-content/uploads/2023/09/BASES_CONTRATACION.pdf)
+HTTP 200 bidez irakurri da, PDF sinadura eta SHA-256
+`2410e8a04da56b7ad2033b2f1bc42ca1f1a49167af753485d8780511ae481aa7`
+egiaztatuta. Oinarriek bi espezialitateen titulazio musikal desberdinak eta
+udalaren nortasuna berresten dituzte; ez dute plaza finkoen kopururik ematen.
+
+`olite-music-2023` konektoreak albistea eta PDFaren identitatea egiaztatzen
+ditu, eta bi fitxa historiko sortzen ditu. Bi fitxen esportazioarekin egindako
+inbentario-auditoriak udalerri honetan bi erregistro aurkitu ditu; ez da
+katalogo osoaren auditoria. [Egungo lan-poltsako orriak](https://www.olite.es/general/bolsa-de-trabajo/)
+kanpoko enplegatzaileen eskaintzak erakusten ditu, ez udal-deialdi horien
+jarraipena. [Udal-webguneko robots.txt](https://www.olite.es/robots.txt)
+arakatzea baimentzen du; [egoitza elektronikoaren robots.txt](https://sedeelectronica.olite.es/robots.txt)
+fitxategiak `/tablondeanuncios` baztertzen du, eta ez da taula kontsultatu.
+Estaldura 2023ko albiste horretara mugatzen da; ez da udalaren deialdi guztien
+edo gaur egungo eskaintzen estaldura. HTTPS konexioak konfiguratutako proxyaren
+CA ziurtagiriarekin egiaztatu dira.
