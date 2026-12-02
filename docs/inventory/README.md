@@ -6409,3 +6409,28 @@ egoitzako ondorengo agiriak kanpoan daude. Fitxa bakarreko esportazioarekin
 egindako inbentario-auditoriak 895 sarrera aztertu eta Pamplonan bat aurkitu
 du; ez da katalogo osoaren auditoria. Erabilitako bideak `robots.txt` arauek
 baimentzen dituzte, eta HTTPS ziurtagiria konfiguratutako CArekin egiaztatu da.
+
+## Petilla de Aragón: 2022ko egonkortze-deialdi historikoa
+
+2026-12-02an [Nafarroako toki-entitateen erregistroak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2030000)
+(HTTP 200; SHA-256 `216f06c3d6956e3dd6faa358bc642b407ed74d57e0bbd12799e6f6b3cd1142c3`)
+Petilla de Aragón udalerri soila dela eta `www.petilladearagon.org` webgunea
+argitaratzen duela berretsi du. [Udalaren egonkortze-orriak](https://www.petilladearagon.org/proceso-estabilizacion/)
+(HTTP 200; SHA-256 `3ddbd02bd286cd854c7f2610efee395051a1db8528ea3b546cb454c87eed8056`)
+14/2022 deialdia eta 2023ko behin betiko merezimendu-balorazioa lotzen ditu.
+[2022ko udal-iragarkiak](https://www.petilladearagon.org/noticias/convocatoria-estabilizacion-empleo/)
+(HTTP 200; SHA-256 `21337185171598a2d73d2ba2e5b06586fb68cf8f28c9a4ab10169f42a998a7f3`)
+[oinarrien PDF ofiziala](https://www.petilladearagon.org/wp-content/uploads/2022/11/CONVOCATORIA-ESTABILIZACION-y-CONSOLIDACION-DEL-EMPLEO-TEMPORAL-PETILLA-DE-ARAGON-2022.pdf)
+lotzen du (HTTP 200; SHA-256 `5f47194d7023a00f6bd30767c9161755e61b61a8388678f87b264b499a101c1b`).
+
+I. eranskinak administrari ofizialaren C mailako funtzionario-plaza bakarra,
+% 20,5eko lanaldia, Batxilergoa/LH II edo baliokidea eta B gidabaimena
+egiaztatzen ditu. Merezimendu-lehiaketa da; ez da azterketako gai-zerrendarik
+argitaratzen oinarri horietan. 15 egun naturaleko epe erlatibotik ez da amaiera-
+data absolutua kalkulatu. 2023ko behin betiko balorazioaren ondorioz prozesua
+itxitzat jasotzen da. `petilla-stabilization-2022` konektoreak fitxa bat eman
+du gorabeherarik gabe. Fitxa bakarreko esportazioaren auditoriak 895 sarreratik
+Petillako bat parekatu du; ez da katalogo osoaren auditoria. Udaleko gainerako
+deialdiak eta iragarki-artxibo osoa kanpoan daude. Erabilitako bideak udaleko
+`robots.txt` arauek baimentzen dituzte, eta HTTPS ziurtagiria konfiguratutako
+CArekin egiaztatu da.
