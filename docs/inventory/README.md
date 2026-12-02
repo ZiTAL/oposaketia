@@ -5604,3 +5604,43 @@ funtzionarioen zerrenda ez dira deialdiak. Ez da fitxarik edo scraper-rik
 gehitu; zuzeneko enplegu-estaldurak `pending` jarraitzen du. Berrikuspenak
 ez du deialdirik edo lanpostu hutsik eza frogatzen. HTTPS kontsultetan
 konfiguratutako CA ziurtagiria egiaztatu da.
+
+## Morentin: 2026ko kontratazio-bandoak eta egoitzako sarbide-muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistroak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1740000)
+Morentin `1740000` kodeko udalerri soil gisa eta `www.morentin.es` haren
+webgune gisa identifikatu ditu (HTTP 200; SHA-256:
+`6a0d7bfe1c053a3badfb26ef63deb35d3a1a6f10d463b86b116c88fb9d3133fe`).
+[Udalaren hasierako orriak](https://www.morentin.es/) (HTTP 200; SHA-256:
+`09a9e3f07b4951dda91ac6257766ab9bfc788018fc1122662df3a039306e095d`)
+[martxoko](https://www.morentin.es/?p=506) eta
+[iraileko](https://www.morentin.es/?p=535) 2026ko peoi-kontratazioaren
+albisteak lotzen ditu (biak HTTP 200). Bi albisteetako udalaren
+[martxoko bando sinatua](https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES-1.png)
+(HTTP 200; SHA-256:
+`b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc`)
+eta [irailekoa](https://www.morentin.es/wp-content/uploads/2026/09/BANDO-OFERTA-PEONES.png)
+(HTTP 200; SHA-256:
+`8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8`)
+egiaztatu dira; irudiak eskuratzeko orriko `Referer` goiburua behar izan da.
+
+Bandoek pertsona bakarreko, urtebeteko, lanaldi osoko zerbitzu anitzeko peoiaren
+aldi baterako kontratazioa aurreikusten dute. Nafarroako Enplegu Zerbitzuari
+langabeen zerrenda eskatzeko asmoa adierazten dute; interesdunei martxoaren
+20a edo urriaren 9a baino lehen zerbitzuan izena emanda egoteko eskatzen
+diete. Data horiek **enplegu-zerbitzuko inskripzio-datak** dira, ez egiaztatutako
+hautagaitza-epeak. Albisteek ez dute hautaketa-oinarririk, eskabiderik edo
+gai-zerrendarik lotzen. Udalak lotutako
+[egoitza elektronikoak](https://morentin.tecsoluciones.es/sede-portal/home)
+HTTP 403 itzuli du (Cloudflare); haren `robots.txt` fitxategiak bide publikoak
+baimentzen ditu, eta udalaren `robots.txt` fitxategiak HTTP 404 itzuli du.
+HTTPS kontsultetan konfiguratutako CA ziurtagiria erabili da.
+
+Bando sinatuek udalaren kontratazio-asmoa egiaztatzen dute, baina ez dute
+hautaketa-prozesuaren oinarri ofizialak egiaztatzeko aukerarik eman. Ez da
+scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da;
+berrikuspenak ez du lanpostu hutsik eza frogatzen.
+
+2026-12-02ko inbentario-auditoriak 2.491 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Morentinen izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

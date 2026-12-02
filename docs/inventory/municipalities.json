@@ -8526,7 +8526,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalak 2026ko martxoan eta irailean peoiak kontratatzeko bi bando sinatu argitaratu ditu, baina ez dira hautaketa-oinarriak egiaztatu eta egoitza elektronikoa blokeatuta dago. Zuzeneko estaldura pending da.",
     "aliases": [
       "Morentin"
     ],
@@ -8550,6 +8550,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://www.morentin.es/",
+      "outcome": "municipal-hiring-notices-found-selection-documents-unverified",
+      "note": "The Navarra local-entity registry identifies Morentin as a simple municipality, code 1740000, and lists www.morentin.es (HTTP 200; SHA-256 6a0d7bfe1c053a3badfb26ef63deb35d3a1a6f10d463b86b116c88fb9d3133fe). The municipal home page (HTTP 200; SHA-256 09a9e3f07b4951dda91ac6257766ab9bfc788018fc1122662df3a039306e095d) links two municipal hiring posts, dated 16 March and 28 September 2026 (HTTP 200; SHA-256 16e9426b38efd9c229c68a782ee32fed5ccbf3149863c0e9f51d4341b56d005c and 1798bf538143db9a1ca61bd0e9fc91085f1fd6493ce884af05bb337c9a32dfbf). Their embedded, signed town-hall notice images were retrieved with a same-site Referer (HTTP 200; SHA-256 b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc and 8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8). They describe a prospective one-person, full-time, one-year temporary multi-service worker hiring through a request to the Navarra employment service for registered unemployed people. The March notice asks interested people to be registered before 20 March; the September notice says before 9 October. These are employment-service registration dates, not verified application deadlines. Neither post links selection bases, an application form, or a syllabus. The linked electronic office returned HTTP 403 (Cloudflare); its robots.txt allows public paths, while municipal robots.txt returned HTTP 404. The notices establish municipal hiring intent, but do not verify a complete public selection call and its official selection documents. No scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate.",
+      "marchNoticeUrl": "https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES-1.png",
+      "marchNoticeSha256": "b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc",
+      "septemberNoticeUrl": "https://www.morentin.es/wp-content/uploads/2026/09/BANDO-OFERTA-PEONES.png",
+      "septemberNoticeSha256": "8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8"
     }
   },
   {
