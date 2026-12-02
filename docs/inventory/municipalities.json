@@ -10084,6 +10084,12 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T10:59:54Z",
+      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2040000",
+      "outcome": "no-municipal-staff-call-verified",
+      "note": "The Navarra local-entity registry directly confirms Piedramillera (code 2040000) as a simple municipality and publishes no municipal website (HTTP 200; SHA-256 de153639fb843a6a863962a9c2bcb60df942853403a53cee976bdcdaf1d4ef34). The official BON 2026/40/46 staffing plan, verified for the Lana review on 2026-12-01, includes the secretary post shared by Lana, Mues, Sorlada and Piedramillera; a vacant post in a staffing plan is not a public selection call or application period. A fresh BON request on 2026-12-02 timed out, so its current page was not re-verified. No Piedramillera municipal staff call with official selection bases or direct employment portal was verified. No scraper or catalogue record is added; direct coverage remains pending. The 90-day BON aggregate window and this review do not prove absence of vacancies or exhaust the BON archive. The registry request used the configured CA for HTTPS validation."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

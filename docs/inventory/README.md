@@ -6452,3 +6452,27 @@ saioak ez du edukirik itzuli 12 segundoan. Hortaz, ez dira ebazpenaren oinarriak
 hautagai-baldintzak, epea edo prozesuaren egungo egoera egiaztatu. Ez da fitxarik
 edo konektorerik gehitu. OANAren enplegu-estaldurak `pending` jarraitzen du;
 atariko mantentze-orriak ez du deialdirik eza frogatzen.
+
+## Piedramillera: udal-webgunerik ez direktorio ofizialean
+
+2026-12-02an [Nafarroako toki-entitateen erregistro ofizialeko
+fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2040000)
+(HTTP 200; SHA-256 `de153639fb843a6a863962a9c2bcb60df942853403a53cee976bdcdaf1d4ef34`)
+Piedramillera `2040000` kodeko udalerri soila dela baieztatu du; ez du udal-
+webgunerik argitaratzen. HTTPS ziurtagiria konfiguratutako CArekin egiaztatu da.
+
+[BON 2026/40/46ko plantilla organikoa](https://bon.navarra.es/es/anuncio/-/texto/2026/40/46)
+Lanarako berrikuspenean zuzenean egiaztatu zen 2026-12-01ean (HTTP 200;
+SHA-256 `d47c5f866ac54aaeb4c6d935e60b7ba8aed14a0626e9c76708eb5ef2d60a401b`).
+Lana, Mues, Sorlada eta Piedramillerako idazkari-postu partekatua jasotzen
+du. Plantillako plaza hutsa ez da hautaketa-deialdia edo eskabide-epea.
+2026-12-02ko BONera egindako zuzeneko eskaera berriak denbora-muga gainditu
+du; ez da egun horretako edukia berriro egiaztatutzat jo.
+
+Ez da Piedramillerako udal-langileen deialdirik eta haren hautaketa-oinarri
+ofizialik edo zuzeneko enplegu-ataririk egiaztatu. Ez da scraper edo katalogo-
+fitxarik gehitu; zuzeneko estaldura `pending` da. BONeko 90 eguneko jarraipen
+agregatuak eta berrikuspen honek ez dute lanpostu hutsik eza frogatzen, eta ez
+dute BONeko artxibo osoa estaltzen. Inbentario-auditoriak 2.508 katalogo-fitxa
+eta 895 sarrera aztertu ditu; Piedramillerarekin bat datorren fitxarik ez du
+aurkitu. Zero emaitzak ez du deialdirik eza frogatzen.
