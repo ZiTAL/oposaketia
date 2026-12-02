@@ -1979,7 +1979,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko erakunde-fitxa ofizialak EEEren SHESA gardentasun-orrira lotzen du. Orriak «Langileak: Langilerik gabe» dio 2026-12-02ko kontsultan; ez da langile-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu. shesa.es ezin izan da eskuratu; zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://shesa.es/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/sociedad-de-hidrocarburos-de-euskadi-s-a-shesa/web01-a2ogafin/es/",
     "websiteDirectoryName": "Sociedad de Hidrocarburos de Euskadi, S.A.U. (SHESA)",
@@ -1990,6 +1990,15 @@
       "checkedAt": "2026-11-19T08:27:11.568Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-02T12:23:00Z",
+      "status": "official-transparency-no-staff-listed",
+      "officialIdentityUrl": "https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/",
+      "officialIdentitySha256": "38aa9c7f77ace5a8b10eb766177760feea80f1e72dac1d05ff41dcb45eeed1d2",
+      "officialTransparencyUrl": "https://www.eve.eus/eu/gardentasun-ataria/shesa/",
+      "officialTransparencySha256": "e7709644e92ea1c9bfd09c2513767364a9b7a95d81b71f48cdd429439ac9af71",
+      "note": "Bi orri ofizialek HTTP 200 itzuli dute. Euskadiko fitxak EEEren SHESA gardentasun-orrira lotzen du; bertako Langileak errenkadak Langilerik gabe dio. shesa.es helbideak proxyaren CONNECT 502 errorea eman du. EEEren orriko kontratuen esteka erosketei dagokie, ez langileen hautaketari. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraper edo fitxarik gehitu. Uneko gardentasun-adierazpena ez da etorkizuneko deialdirik ezaren edo atari guztien estalduraren froga."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

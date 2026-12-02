@@ -6683,3 +6683,9 @@ gainerako deialdiak, enplegu-artxibo osoa edo egungo lanpostu hutsak estaltzen.
 Fitxa bakarraren esportazioarekin egindako inbentario-auditoriak 895 sarreretatik
 San Adriánen bat-etortze bakarra erakutsi du; ez da katalogo osoaren auditoria,
 eta ez du aurreko `recordEvidence` eremua ordezkatu.
+
+## SHESA: langileen egoeraren iturri ofiziala
+
+2026-12-02an [Euskadiko SHESAren erakunde-fitxa ofiziala](https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/) zuzenean eskuratu da (HTTP 200; SHA-256: `38aa9c7f77ace5a8b10eb766177760feea80f1e72dac1d05ff41dcb45eeed1d2`). Fitxak [Energiaren Euskal Erakundearen SHESA gardentasun-orrira](https://www.eve.eus/eu/gardentasun-ataria/shesa/) lotzen du (HTTP 200; SHA-256: `e7709644e92ea1c9bfd09c2513767364a9b7a95d81b71f48cdd429439ac9af71`). Bertako `Langileak` errenkadak `Langilerik gabe` dio. Kontratuen atala erosketa publikoari dagokio, ez langileen hautaketari.
+
+Direktorioan agertzen den [`shesa.es` webguneak](https://shesa.es/) proxyaren CONNECT 502 errorea eman du; ezin izan da zuzenean berrikusi. Ez da SHESAren lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraperrik edo fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estalduraren muga adierazten du; gardentasun-orriaren uneko langile-adierazpenak ez du etorkizuneko deialdirik eza frogatzen.
