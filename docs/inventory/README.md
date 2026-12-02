@@ -7146,3 +7146,33 @@ bere dokumentu ofizialekin egiaztatu, eta ez da konektorerik gehitu. Aurreko
 prospekzioaren birbideratze-begizta ez da oraingo orri baimenduaren egoera;
 zuzeneko enplegu-estaldurak `pending` jarraitzen du. Agregatuetako zero
 bat-etortzeak ez du lanpostu hutsik eza frogatzen.
+
+## Ujué / Uxue: 2024ko zerbitzu anitzeko lanpostua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2350000)
+kontsultatu da (HTTP 200; SHA-256 `6a7de70cc508c8b2969e33e5a0bd26e30fd427536b3152caaf997fa67e48ed4c`).
+Udalerri soila, `P3123500E` NIFa eta `www.ujue.es` webgunea argitaratzen ditu.
+Udal-webguneko HTTPS eskaerak konexioa berrezarri du (curl 35, HTTP 000).
+[Egoitza elektronikoaren hasierako orria](https://ujue.sedipualba.es/default.aspx)
+eskuragarri dago (HTTP 200; SHA-256 `cfac06b0dfdeb7d639628f4416e0f1ad2d1878e1093360ebec898bd9be8cf85f`),
+baina [robots.txt](https://ujue.sedipualba.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez da taula kontsultatu.
+
+[BON 2024/176/36ko deialdiak](https://bon.navarra.es/es/anuncio/-/texto/2024/176/36)
+(HTTP 200; SHA-256 `89b4e3d195a23d4cca06dbacb701e3e6dede46e01e614a7bd8aa49fb09f2f0e6`)
+oinarri osoak eta II. eranskineko 15 gaiak ditu. Zerbitzu anitzeko lan-kontratu
+finkoko plaza bat, D taldea, DBHko edo Eskola Graduatuko titulua edo lehen
+mailako LH, eta **B1 gidabaimena** eskatzen ditu. C gidabaimena eta beste
+titulazioak merezimenduak dira. Eskaerak 30 egun naturaleko epe erlatiboan
+aurkeztu behar ziren; ez da azken egun absoluturik kalkulatu. `ujue-services-2024`
+konektoreak itxitako fitxa historiko bakarra berreskuratzen du.
+Fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Ujué/Uxue
+bakarrik parekatu du; hori ez da katalogo osoaren auditoretza.
+
+[BON 2024/257/33ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/257/33)
+(HTTP 200; SHA-256 `9e5c24463fb77eb4706542563078e68bf7bd8f13de6c8dfebfae36ac1833b8a5`)
+administrari ofizialen aldi baterako zerrenda bat aipatzen du, baina oinarriak
+udal-webgunean daude eta ezin izan dira eskuratu. Ez da fitxa hori inportatu.
+Konektoreak ez ditu udalaren gainerako prozesuak edo egoitzako iragarki-taula
+estaltzen; ez da gaur egungo inskripzio irekirik ondorioztatzen.

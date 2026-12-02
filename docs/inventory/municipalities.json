@@ -11507,16 +11507,17 @@
     "name": "UJUÉ / UXUE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31235",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ujue-services-2024"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Nafarroako toki-entitateen erregistroak Ujué / Uxue udalerri soila, P3123500E NIFa eta www.ujue.es argitaratzen ditu (HTTP 200; SHA-256 6a7de70cc508c8b2969e33e5a0bd26e30fd427536b3152caaf997fa67e48ed4c). Udal-webguneko HTTPS eskaerak konexioa berrezarri du; Sedipualbaren egoitza eskuragarri dago, baina robots.txt fitxategiak iragarki-taula baztertzen du. BON 2024/176/36ko deialdi eta oinarri osoek zerbitzu anitzeko lan-kontratu finkoko plaza bat, DBH/Eskola Graduatua/FP1, B1 gidabaimena, 30 egun naturaleko epe erlatiboa eta 15 gai egiaztatzen dituzte (HTTP 200; SHA-256 89b4e3d195a23d4cca06dbacb701e3e6dede46e01e614a7bd8aa49fb09f2f0e6). Konektoreak itxitako fitxa historiko bakarra berreskuratzen du; ez du udalaren enplegu osoa estaltzen.",
     "aliases": [
       "Ujué / Uxue"
     ],
@@ -11537,10 +11538,23 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-02T17:24:01.602Z",
+      "calls": 1,
+      "sourceIds": [
+        "ujue-services-2024"
+      ],
+      "matching": "Isolated inventory audit of the single verified scraper call against 895 entities matched only Ujué/Uxue. This is not a full live-catalogue audit and does not prove complete municipal coverage."
+    },
+    "officialEmploymentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/176/36",
+    "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/176/36",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://www.ujue.es/",
+      "outcome": "verified-historical-bon-call-connected-partial",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2350000",
+      "officialSedeUrl": "https://ujue.sedipualba.es/default.aspx",
+      "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/176/36",
+      "note": "The municipal website reset the HTTPS connection (curl error 35, HTTP 000); no pages or municipal bases could be inspected there. The official sede home returned HTTP 200 (SHA-256 cfac06b0dfdeb7d639628f4416e0f1ad2d1878e1093360ebec898bd9be8cf85f), but its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the board was not crawled. BON 2024/176/36 itself contains the full bases and 15-topic annex for one closed services post. A separate BON 2024/257/33 notice for a temporary administrative list (HTTP 200; SHA-256 9e5c24463fb77eb4706542563078e68bf7bd8f13de6c8dfebfae36ac1833b8a5) points to inaccessible municipal bases and is not imported. No current opening or full archive coverage is inferred."
     }
   },
   {
