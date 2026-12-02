@@ -7280,3 +7280,32 @@ egiaztatuta; inbentarioko egoera `connected-partial` da.
 2026-12-02an [BON 2022/247/60ko deialdia eta oinarri osoak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/60) kontsultatu dira (HTTP 200; SHA-256 `d9c49d1ba0ce7fc3866ab9e83e16e5ce95a81d0f2570fbc7d74d1b8cdf87253c`). I. eranskinak Urdiaingo Udala deitzaile gisa eta txanda irekiko hiru lanpostu finko argitaratzen ditu, meritu-lehiaketaz: zerbitzu anitzetako langilea (D maila, % 50, Graduado Escolar/FPI edo baliokidea, B1 euskara eta B gidabaimena), liburutegiko langilea (C maila, % 40, Bachillerato/FPII edo baliokidea eta C1 euskara) eta garbitzailea (E maila, % 56, Certificado de Escolaridad edo baliokidea eta B1 euskara). Eskaerak BON argitalpenaren biharamunetik 15 egun naturaletan aurkezteko epea zuten. Prozesu historikoa itxita dago; ez da azken egun absoluturik edo azterketa-gai zerrendarik asmatu.
 
 [Udal-webguneko hasierako orria](https://urdiain.eus/) eskuragarri dago (HTTP 200; SHA-256 `1166917d42e9d73f817dd87256d0ea045798aa80896a8ffd89f3ba47a4809b15`). Haren [`robots.txt`](https://urdiain.eus/robots.txt) fitxategiak (HTTP 200; SHA-256 `6761a1d58d1135dadec1bcb3086f98c4e92f7190a91af9739a6031f579efed60`) `/wp-admin/` bakarrik baztertzen du. Webgunean [Urdiain eta Ziordiko idazkaritza-kontuhartzailetzaren 2025eko oinarri partekatuak](https://urdiain.eus/wp-content/uploads/2025/03/Bases-convocatoria.pdf) ere egiaztatu dira (HTTP 200; SHA-256 `8d9f4b4abd99d91134361d07f64abe3c87f00f9abcfacb01ec6b5ba7525ebb1b`); gehikuntza honek Urdiaingo 2022ko hiru udal-plazak bakarrik inportatzen ditu. `urdiain-stabilization-2022` konektoreak BONeko oinarri egiaztatuak irakurtzen ditu. Udal-webguneko beste deialdiak eta gaurko lanpostu hutsak ez dira egiaztatu; egoera `connected-partial` da.
+
+## Urraúl Alto: 2022ko administrari laguntzailearen plaza historikoa
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2410000)
+kontsultatu da (HTTP 200; SHA-256 `5d5de07491977d0ba4900f9c75b289c7001c7e794f012edc63b22d560157512c`).
+`www.urraulalto.es` udal-webgunea eta `P3124100C` IFZa argitaratzen ditu. Webguneko
+HTTPS konexioa berrezarri da (curl 35), eta ez da enplegu-atala egiaztatu.
+[Egoitza elektronikoaren hasierako orria](https://sedeelectronica.urraulalto.es/)
+eskuragarri dago (HTTP 200; SHA-256 `bfa6e0d921c4ffc96dd98cf72d3f9ad0688af747f4950b9211251209635d50f4`).
+Haren [`robots.txt`](https://sedeelectronica.urraulalto.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez dira hango iragarkiak edo agiriak
+arakatu.
+
+[BON 2022/247/61ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/61)
+(HTTP 200; SHA-256 `6b5b5673c96541cc9ded7b2e239823b82a24da720f049bb0ebc86445dc28de8d`)
+29/2022 Ebazpena eta oinarri osoak argitaratzen ditu. Txanda irekiko plaza
+bakarra da: administrari laguntzailea, D mailako lan-kontratu finkoa, % 50eko
+lanaldian, egonkortzeko merezimendu-lehiaketa bidez. I. eranskinak Eskola
+Graduatua, lehen mailako lanbide-heziketa edo baliokidea eskatzen du;
+ingelesa, frantsesa, alemana eta euskara merezimenduak dira, ez derrigorrezko
+baldintzak. Eskaerak BON argitalpenaren biharamunetik 15 egun naturaletan
+aurkezteko epea zuen. Prozesu historikoa itxita dago; ez da azken egun
+absoluturik edo azterketa-gairik asmatu. `urraul-alto-stabilization-2022`
+konektoreak fitxa hori soilik inportatzen du. Udalaren beste deialdiak eta
+gaurko lanpostu hutsak ez daude egiaztatuta; egoera `connected-partial` da.
+
+Fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Urraúl
+Alto bakarrik parekatu du; hori ez da katalogo osoaren auditoretza.
