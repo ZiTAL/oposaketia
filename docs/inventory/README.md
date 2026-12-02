@@ -6212,3 +6212,30 @@ deialdiak, ondorengo emaitzak eta egoitza elektronikoa kanpoan daude. Fitxa
 bakar horren esportazioarekin egindako inbentario-auditoriak 895 sarrera
 aztertu eta udalerri honetan erregistro bat aurkitu du; ez da katalogo osoaren
 auditoria.
+
+## Orbaizeta: 2025eko zerbitzu anitzeko plaza
+
+2026-12-02an [BON 2025/202/16ko jatorrizko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2025/202/16)
+zuzenean egiaztatu dira (HTTP 200; SHA-256
+`4c36c6fff2adaa3607a91cf85894c6ebefdb443c3c02e19cacf1ffbaf60ca50c`).
+[2025eko 202. zenbakiaren sumarioak](https://bon.navarra.es/es/inicio/-/sumario/2025/202)
+Orbaizeta 2.1 enplegu-atalean kokatzen du. [BONeko robots.txt](https://bon.navarra.es/robots.txt)
+fitxategiak `/texto/` baztertzen du, baina ez erabilitako `/es/anuncio/-/texto/`
+bidea. HTTPS konexioaren ziurtagiria egiaztatu da.
+
+Oinarriek udaleko zerbitzu anitzeko funtzionario-plaza bat, lehiaketa-oposizioa
+eta aldi baterako kontratazio-zerrenda argitaratzen dituzte. DBH, Eskola
+Graduatua edo erdi-mailako LH eta B gidabaimena eskatzen dira; euskara
+meritua da. II. eranskinean hogei gai daude. Eskabideetarako epea BONen
+argitaratu eta biharamunetik 30 egun naturalekoa zen, azken eguna baliogabea
+bada hurrengo egun baliodunera luzatuta; ez da amaiera-data absoluturik
+ondorioztatu. Epea itxita dago.
+
+`orbaizeta-services-2025` konektorearen benetako kontsultak fitxa historiko
+bat eman du, gorabeherarik gabe. Konektoreak BONeko deitzailea, oinarriak eta
+hogei gaiak egiaztatzen ditu. Direktorioak `www.aezkoa.org` webgune partekatua
+adierazten du, eta oinarriek `sedeelectronica.orbaizeta.com` udal-egoitza
+izendatzen dute; ez dira gainerako udal-deialdiak edo egoitzako ondorengo
+iragarkiak estaltzen. Fitxa bakarraren esportazioarekin egindako
+inbentario-auditoriak 895 sarrera aztertu eta Orbaizetan erregistro bat
+aurkitu du; ez da katalogo osoaren auditoria.

@@ -9600,16 +9600,17 @@
     "name": "ORBAIZETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31195",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "orbaizeta-services-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 2025/202/16ko zerbitzu anitzeko funtzionario-plaza historikoa eta hogei gaiak konektatuta; gainerako udal-deialdiak eta egoitza berrikusteko daude.",
     "aliases": [
       "Orbaizeta"
     ],
@@ -9633,6 +9634,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-02",
+      "status": "connected-partial",
+      "officialSource": "https://bon.navarra.es/es/anuncio/-/texto/2025/202/16",
+      "bulletinIssue": "https://bon.navarra.es/es/inicio/-/sumario/2025/202",
+      "municipalWebsiteFromDirectory": "https://www.aezkoa.org/",
+      "electronicOffice": "https://sedeelectronica.orbaizeta.com/",
+      "robotsUrl": "https://bon.navarra.es/robots.txt",
+      "scraperId": "orbaizeta-services-2025",
+      "verifiedCalls": 1,
+      "sha256": "4c36c6fff2adaa3607a91cf85894c6ebefdb443c3c02e19cacf1ffbaf60ca50c",
+      "note": "BON 2025/202/16 returned HTTP 200 and publishes the Orbaizeta council's original selection rules for one permanent civil-service multi-service post, a temporary hiring list, and 20 syllabus topics. ESO/Graduado Escolar/FP Grado Medio and driving permit B are requirements; Basque is a merit. The relative 30-calendar-day application period is closed without deriving an absolute deadline. The directory-listed aezkoa.org is a shared valley site, not proof of complete Orbaizeta municipal coverage. The notice identifies sedeelectronica.orbaizeta.com as the council electronic office; its later notices were not reviewed. BON robots.txt disallows /texto/ but permits /es/anuncio/-/texto/. This scraper covers only this historical BON call. TLS was verified for the BON response."
     }
   },
   {
