@@ -5644,3 +5644,30 @@ berrikuspenak ez du lanpostu hutsik eza frogatzen.
 2026-12-02ko inbentario-auditoriak 2.491 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Morentinen izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Mues: udal-webgunerik gabeko erregistroa eta bake-epailearen iragarkia
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1750000)
+zuzenean kontsultatu da (HTTP 200; SHA-256:
+`370b72fb4abe7fee592f14f1a06e41e0f1e000e51d924c4606cfba5bbf177c30`).
+Mues udalerri soil gisa identifikatzen du, baina ez du udal-webgunerik
+argitaratzen. [Estatuko administrazioaren direktorioak](https://administracion.gob.es/espanaadmon/quienesquien/entidades-locales-ayuntamientos-estructuras-y-directorios?idProvincia=31&idUniOrganica=L01311751)
+Muesko Udala identifikatzen du; han ere ez da udalaren webgune edo enplegu-ataririk
+adierazten.
+
+[2025-09-29ko BON iragarki ofiziala](https://bon.navarra.es/es/anuncio/-/texto/2025/194/29)
+zuzenean irakurri da (HTTP 200; SHA-256:
+`30abfc72e943e8f7fac2de29f9c3b15a4f957b2f9e5ac9638a69b284e68dfb7a`).
+Bake-epaile titularraren eta ordezkoaren lau urterako kargu hutsak iragartzen
+ditu, BONeko **2.2, herriz herriko xedapen eta iragarkiak** atalean. Ez da
+udal-langileen hautaketa-deialdia, eta ez du udal-enpleguaren scraper berri bat
+justifikatzen. BONeko 2.1 tokiko enplegu atalaren azken 90 eguneko jarraipen
+agregatua lehendik dago inbentarioan; ez du udalaren zuzeneko estaldura osoa
+frogatzen. Ez da Muesko udal-langileen deialdirik eta haren hautaketa-agiri
+ofizialik egiaztatu; egoerak `pending` jarraitzen du. Berrikuspenak ez du
+lanpostu hutsik eza frogatzen. HTTPS kontsultetan konfiguratutako CA
+ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.491 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Muesen izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
