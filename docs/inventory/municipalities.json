@@ -9593,6 +9593,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T06:33:42Z",
+      "url": "https://sedeelectronica.ollo.es/",
+      "outcome": "municipal-site-inaccessible-notice-board-robots-excluded",
+      "note": "The Navarra local-entity registry returned HTTP 200 and identifies Valle de Ollo / Ollaran (code 1940000) with website www.ollo.es. The listed www host reset the HTTPS connection and the apex host returned proxy CONNECT 502. The official electronic-office home page returned HTTP 200 and links to /tablondeanuncios/, but its robots.txt (HTTP 200) disallows that path and descendants, so the notice board and any selection documents there were not fetched. A targeted search of the official BON did not verify a municipal staff selection call with original documents. The existing BON section 2.1 monitor covers only a 90-day window. Direct employment coverage remains pending; no absence of vacancies is inferred.",
+      "officialDirectoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1940000",
+      "officialDirectorySha256": "dac79fd1742f4e69107fb0658dbda01cb91bc2d807fd1b1a706b9dae231e38a0",
+      "electronicOfficeSha256": "dcd23bca307708e9e79e36480c91f81c21602949b7c6b1506a602c5abc91c549",
+      "robotsUrl": "https://sedeelectronica.ollo.es/robots.txt",
+      "robotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600"
     }
   },
   {
