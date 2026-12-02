@@ -2568,7 +2568,22 @@
     "province": "Araba / Álava",
     "reportLine": 31,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko erakunde-fitxa eta VIAren webgune ofiziala egiaztatu dira. Berrikusitako nabigazioan ez da langileen hautaketa-atalik aurkitu; kontratatzailearen profila zerbitzu-kontratazioari dagokio. Deialdi eta hautaketa-agiri ofizialen pare egiaztaturik gabe, zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-site-reviewed-no-staff-call-documents",
+      "identityUrl": "https://www.euskadi.eus/entidad/via-promocion-del-aeropuerto-de-vitoria-s-a/web01-a2ogafin/es/",
+      "identitySha256": "d06b1e4361c4c4a811aaa4b024be7c2c3e42cdbfe55d6721165e370e479225b6",
+      "homepageUrl": "https://www.via.aero/es/",
+      "homepageSha256": "0719567afa50b724279d8d77955f3ade30f9f538f68ad3cc999408ea9d3a2b4c",
+      "societyUrl": "https://www.via.aero/es/sociedad",
+      "societySha256": "5f63ab686fcdc214463ebf05e87ae6ecdcdf6c35cc8f57288486e75c65bdce3f",
+      "procurementUrl": "https://www.via.aero/es/perfil-contratante",
+      "procurementSha256": "e74de0e638430accde14f4b62db0380ebc8ac652af36ed55fa3e7a64143dc4bf",
+      "robotsUrl": "https://www.via.aero/robots.txt",
+      "robotsSha256": "a275084a2575ee701fde06687e93ed5bdcb734b3ca94b50219eabe6317c3d546",
+      "note": "The Euskadi public-sector profile identifies VIA, Promoción del Aeropuerto de Vitoria, S.A. and links its official website. The homepage and society page expose promotion, airport, tourism and news navigation; the society page links to a contractor profile containing service-procurement instructions and corporate information, not staff selection bases. The reviewed public navigation and targeted official-site search did not identify a recruitment section or an attributable staff call with official selection documents. All recorded pages returned HTTP 200 over verified HTTPS; robots.txt permits them. No scraper or call was added. This does not prove vacancy absence or complete employment-source coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

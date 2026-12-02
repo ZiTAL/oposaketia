@@ -7643,3 +7643,23 @@ ofizialekin batera egiaztatu; ez da scraper edo fitxarik gehitu. `pending`
 egoerak estalduraren egiaztapena falta dela adierazten du, ez lanposturik eza.
 2026-12-03ko katalogo biziaren auditorian 2.540 fitxetatik ez dago erakundearen
 izenarekin parekatutako fitxarik; horrek ere ez du lanposturik eza frogatzen.
+
+## VIA Promoción del Aeropuerto de Vitoria: enplegu-iturriaren berrikuspena (2026-12-03)
+
+[Euskadiko sektore publikoaren fitxak](https://www.euskadi.eus/entidad/via-promocion-del-aeropuerto-de-vitoria-s-a/web01-a2ogafin/es/)
+VIA, Promoción del Aeropuerto de Vitoria, S.A. identifikatzen du eta
+[erakundearen webgune ofiziala](https://www.via.aero/es/) lotzen du. Fitxa,
+hasierako orria, [sozietatearen orria](https://www.via.aero/es/sociedad),
+[kontratatzailearen profila](https://www.via.aero/es/perfil-contratante) eta
+[`robots.txt`](https://www.via.aero/robots.txt) zuzenean eskuratu dira HTTPS
+egiaztatuarekin (HTTP 200). Edukien SHA-256 balioak `institutions.json`
+fitxategian daude; `robots.txt` fitxategiak berrikusitako bideak baimentzen ditu.
+
+Webguneko nabigazio publikoan aireportuaren sustapena, turismoa eta albisteak
+daude. Sozietatearen orriak kontratatzailearen profilera darama, baina horko
+argibideak zerbitzuak kontratatzeko dira, ez langileak hautatzeko oinarriak.
+Berrikusitako nabigazioan eta webgune ofizialaren bilaketa zehatzean ez da
+langileen hautaketa-atalik edo VIAri egotz dakiokeen deialdiaren eta hautaketa-
+agirien pare egiaztaturik aurkitu. Ez da scraper edo fitxarik gehitu; `pending`
+egoerak zuzeneko enplegu-estaldura egiaztatu gabe dagoela adierazten du, ez
+lanposturik ez dagoela.
