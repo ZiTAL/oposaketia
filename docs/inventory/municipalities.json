@@ -11467,7 +11467,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Nafarroako toki-entitateen erregistroak Úcar udalerri soila, P3123400H NIFa eta ucar.sedelectronica.es/info.0 argitaratzen ditu (HTTP 200; SHA-256 aa0f081da94bdd008d1a9b1c915e46fe130b9af37ec6a7ef526ff79376b928d6). Egoitzaren hasierako orria eskuragarri dago, baina robots.txt fitxategiak /board eta dokumentuen bideak baztertzen ditu. Ez da udalaren deialdirik eta haren dokumentu ofizialik egiaztatu; zuzeneko enplegu-estaldura pendiente dago.",
     "aliases": [
       "Úcar"
     ],
@@ -11492,6 +11492,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://ucar.sedelectronica.es/info.0",
+      "outcome": "official-notice-board-robots-disallowed-no-call-verified",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2340000",
+      "electronicOfficeRobotsUrl": "https://ucar.sedelectronica.es/robots.txt",
+      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 aa0f081da94bdd008d1a9b1c915e46fe130b9af37ec6a7ef526ff79376b928d6) and identifies Úcar as a simple municipality, NIF P3123400H, with this electronic office as its website. The permitted /info.0 landing page returned HTTP 200 (SHA-256 57868a0b4c160c126ca1f669d8cb74fabd781a5d1edf6c37f7335b975ca2c00e) and links to the notice board at /board, but showed no identifiable employment call in its notice preview. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0 for general crawlers; /board and document paths were not requested. No call with its official selection documents was verified. The earlier discovery redirect-loop result does not describe the current permitted landing page. Aggregate monitoring and a zero-record name match do not establish an absence of vacancies or full direct coverage."
     }
   },
   {

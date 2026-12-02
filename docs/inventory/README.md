@@ -7126,3 +7126,23 @@ udal-elkartearen deialdiak estaltzen. Berrikuspenak ez du egungo inskripzioa ire
 dagoela edo udal-artxibo osoa estalita dagoela frogatzen. Konektorearen fitxa
 bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Tulebras bakarrik
 parekatu du; hori ez da katalogo osoaren auditoretza.
+
+## Úcar: egoitzako iragarki-taularen sarbide-muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2340000)
+kontsultatu da (HTTP 200; SHA-256 `aa0f081da94bdd008d1a9b1c915e46fe130b9af37ec6a7ef526ff79376b928d6`).
+Úcar udalerri soila dela, `P3123400H` NIFa duela eta
+[`ucar.sedelectronica.es/info.0`](https://ucar.sedelectronica.es/info.0)
+udal-webgune gisa argitaratzen du. Egoitzako orriak HTTP 200 eman du
+(SHA-256 `57868a0b4c160c126ca1f669d8cb74fabd781a5d1edf6c37f7335b975ca2c00e`)
+eta `/board` iragarki-taulara esteka du, baina ez du enplegu-deialdi
+identifikagarririk erakutsi hasierako iragarkien artean.
+
+[Egoitzako `robots.txt`](https://ucar.sedelectronica.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/`, `/info` eta `/info.0` bakarrik baimentzen ditu arakatzaile orokorrentzat.
+Ez dira iragarki-taula edo dokumentuak kontsultatu. Ez da udalaren deialdirik
+bere dokumentu ofizialekin egiaztatu, eta ez da konektorerik gehitu. Aurreko
+prospekzioaren birbideratze-begizta ez da oraingo orri baimenduaren egoera;
+zuzeneko enplegu-estaldurak `pending` jarraitzen du. Agregatuetako zero
+bat-etortzeak ez du lanpostu hutsik eza frogatzen.
