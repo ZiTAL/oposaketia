@@ -5698,3 +5698,35 @@ HTTPS kontsultetan konfiguratutako CA ziurtagiria egiaztatu da.
 Konektorearen fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreratik
 Murchanteren bat-etortze bakarra erakutsi du; emaitza hori ez da martxan den
 katalogo osoaren egoera gisa aurkezten.
+
+## Murieta: udal-webgunea eta egoitzako iragarki-taularen muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1770000)
+zuzenean kontsultatu da (HTTP 200; SHA-256:
+`cbcf3a71c25c78be7b435062cec865fb91d6f27106a739852d895c6c612d9876`).
+Murieta udalerri soil gisa identifikatzen du eta `www.murieta.org` argitaratzen
+du. [Udalaren hasierako orria](https://www.murieta.org/) (HTTP 200;
+SHA-256: `3dbf6eddc49a9dc62f29c4f3335b7b8109e2a8345c98d8aae04f81ad7ee095fb`)
+eta [orri-mapak](https://www.murieta.org/page-sitemap.xml) (HTTP 200;
+SHA-256: `656e267568af3f8dbe8ec4d29d148d769465824f7e4cd93321671650d1ca03b`)
+ez dute enplegu-atalik erakusten. Udalak [egoitza elektronikoaren
+iragarki-taulara](https://murieta.sedelectronica.es/board/) esteka argitaratzen
+du. Egoitzako [`robots.txt`](https://murieta.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+taularen kontsulta automatikoa baztertzen du; ez da taula kontsultatu.
+
+[BON 164/2026ko udal-iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/164/38)
+(HTTP 200; SHA-256:
+`976d52b842ab718c8f5eef2806f3b9f07f76a65bfc8998e676136a4847d6da5b`)
+taxi-zerbitzuko lizentzia bat esleitzeko lehiaketa eta haren oinarriak jasotzen
+ditu. Ez da udal-langileen hautaketa-deialdia. Ez da udal-enpleguko deialdirik
+eta haren agiri ofizialik egiaztatu; ez da scraper edo katalogoko fitxarik
+gehitu, eta zuzeneko estaldura `pending` da. BONeko 2.1 atalaren azken 90
+eguneko jarraipen agregatuak ez du zuzeneko estaldura osoa frogatzen.
+Berrikuspen honek ez du lanpostu hutsik eza frogatzen. HTTPS kontsultetan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.496 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Murietaren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
