@@ -7447,3 +7447,33 @@ egiaztatuta. Benetako bilketak fitxa bat eman du, gorabeherarik gabe;
 895 erakunderen aurkako auditoria isolatuak Uztárroz / Uztarroze bakarrik
 parekatu du. Ez da katalogo bizi osoaren auditoria, eta ez ditu udalaren beste
 deialdiak edo gaurko hutsuneak estaltzen.
+
+## Valle de Yerri / Deierri: 2026ko animatzaile soziokulturalaren plaza
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2600000)
+zuzenean kontsultatu da (HTTP 200; SHA-256 `2ad478a7e705be596596c4bfe8c752f4a7291cdb51951f4e5b365af28a24dad1`).
+`www.yerri.es` eta `P3126000C` IFZa argitaratzen ditu. [Udalaren enplegu-orria](https://www.yerri.es/empleo/ofertas-y-demandas/)
+eskuragarri dago (HTTP 200; SHA-256 `579cbcd762a2bec5b2d63759573efbbc5c3d7aaacbc839bf9fb85fbc9ddf95a5`),
+eta 2026ko animatzaile soziokulturalaren lanpostua aipatzen du. Webguneko
+[`robots.txt`](https://www.yerri.es/robots.txt) fitxategiak (HTTP 200; SHA-256
+`0f775634245d4bb863c8d4079ba18be6ab4535913975947fd67ac5abafaba20f`)
+ez du argitalpen publikoa baztertzen.
+
+[BON 2026/128/28 iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2026/128/28)
+(HTTP 200; SHA-256 `e30d65459bcaf1087e50d19b3d64c10fae67eba03ea94b5c76be4550ab20e68f`)
+oinarri osoak eta II. eranskineko 16 gaiak jasotzen ditu. Txanda irekiko
+animatzaile soziokulturalaren plaza bakarra da, C mailako funtzionarioa,
+lehiaketa-oposizio bidez. Batxilergoa, bigarren mailako lanbide-heziketa edo
+baliokidea eta B gidabaimena eskatzen dira; euskara merezimendua da. Adingabeekin
+ohiko kontaktua duen lanpostuaren sexu-delituen erregistroko ziurtagiri negatiboa
+ere eskatzen da. BON 2026-07-02an argitaratu zen eta eskaerak aurkezteko hogei
+egun natural ezartzen ditu biharamunetik; ez da azken egun absoluturik kalkulatzen.
+Prozesu historikoaren epea itxita dago.
+
+`yerri-animador-2026` konektoreak BONeko fitxa hori bakarrik irakurtzen du;
+benetako bilketak fitxa bat eman du, gorabeherarik gabe. 895 erakunderen aurkako
+auditoria isolatuak Valle de Yerri / Deierri bakarrik parekatu du; ez da katalogo
+bizi osoaren auditoria. Udalaren enplegu-orriak Montejurrako
+teknikariaren eskaintza ere berrargitaratzen du: beste deitzaile bat da eta ez
+zaio udalaren fitxari gehitzen. Beste udal-deialdiak eta gaurko lanpostu hutsak
+ez dira egiaztatu; egoera `connected-partial` da.
