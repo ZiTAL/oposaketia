@@ -9733,6 +9733,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T06:35:38Z",
+      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1970000",
+      "outcome": "unavailable",
+      "note": "The Navarra local-entity register confirms Orísoain (code 1970000) and publishes www.agrupacionvaldorba.es (HTTP 200). HTTPS requests to that shared website and its robots.txt were reset, so its employment pages could not be inspected. The Orísoain electronic office landing page was accessible (HTTP 200) and links to a notice board and Human Resources, but its robots.txt only allows the root, /info and /info.0 for general crawlers; those sections were not fetched. No municipal staff call with official selection documents was verified. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

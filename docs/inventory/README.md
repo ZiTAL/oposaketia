@@ -6263,3 +6263,28 @@ estaldura `pending` da. Berrikuspen honek ez du hutsik dagoen lanposturik ez
 dagoela frogatzen, ezta BONeko artxibo osoa estaltzen ere. Inbentario-auditoriak
 2.506 katalogo-fitxa eta 895 sarrera aztertu ditu; Orbararekin bat datorren
 fitxarik ez du aurkitu.
+
+## Orísoain: Valdorbako webgune partekatua eskuratu ezina
+
+2026-12-02an [Nafarroako toki-entitateen erregistro ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1970000)
+(HTTP 200; SHA-256 `e3b2f63a751b269dd520b64387454cfeba92d52135e8757cebc90f45ee13a98b`)
+Orísoain udalerria (1970000 kodea) eta `www.agrupacionvaldorba.es` webgune
+partekatua berretsi ditu. Webgune horren hasierako orriko eta `robots.txt`
+fitxategiko HTTPS konexioak eten dira; domeinu hutsak proxyko konexio-errorea
+eman du. Ez da bertako enplegu-orririk irakurritzat jo.
+
+[Orísoaingo egoitza elektronikoaren hasierako orria](https://orisoain.sedelectronica.es/info.0)
+(HTTP 200; SHA-256 `5abedda98982bfedf6be4f714659890317770d3f9c26eb8ad6e74688758cbb66`)
+eskuratu da, eta iragarki-taularako eta Giza Baliabideetarako estekak ditu.
+Baina [egoitzako `robots.txt`](https://orisoain.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+arakatzaile orokorrentzat erroa, `/info` eta `/info.0` bakarrik baimentzen
+ditu. Ez dira iragarki-taula edo Giza Baliabideen azpi-orriak kontsultatu.
+
+Ez da Orísoaingo langileen deialdirik eta haren hautaketa-agiri ofizialik
+egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko estaldura
+`pending` da. BONeko azken 90 eguneko jarraipen agregatuak ez du udalaren
+estaldura osoa frogatzen. Sarbide-mugek ez dute lanpostu hutsik eza frogatzen,
+eta BONeko artxibo osoa ez da berrikusi. HTTPS eskaeretan konfiguratutako CA
+ziurtagiria egiaztatu da.
