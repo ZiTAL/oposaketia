@@ -10900,6 +10900,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:54:03Z",
+      "url": "https://www.valledesalazar.com/",
+      "outcome": "directory-site-unavailable-no-municipal-selection-documents-verified",
+      "note": "The Navarra IDECAL local-entity record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2220000 returned HTTP 200 (SHA-256 4bd29b80e4fdee154d903b7ff958abe73c36bffb79345e7d1446d585a7164991), identifies Sarriés / Sartze as a municipio compuesto with NIF P3122200C, and lists www.valledesalazar.com as its website. Verified HTTPS requests to the listed host and its robots.txt ended with the proxy closing the connection; the bare HTTPS host failed likewise. Both HTTP host variants returned a 504 Gateway Timeout. Targeted searches of the official BON did not verify a Sarriés municipal staff call with its selection documents. A reference to the shared Esparza, Sarriés, Gallués and Güesa secretary grouping is not a call attributable to Sarriés alone. No scraper or catalogue record was added. Direct employment coverage remains pending; these access and search limits do not establish absence of vacancies."
     }
   },
   {

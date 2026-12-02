@@ -6802,3 +6802,25 @@ Ez da produkzioko scraperrik edo katalogo-fitxarik gehitu, ohiko
 ziurtagiri-egiaztapenarekin BONeko edukia eta udalaren webgunea eskuratu ezin
 izan direlako. Zuzeneko estaldurak `pending` jarraitzen du. Deialdi historiko
 horrek ez du udalaren enplegu-iturri osoa edo egungo lanpostu hutsak frogatzen.
+
+## Sarriés / Sartze: direktorioko webgunea eskuratu ezina
+
+2026-12-02an Nafarroako [IDECAL toki-entitateen fitxa ofiziala](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2220000)
+zuzenean eskuratu da, ziurtagiria egiaztatuta (HTTP 200; SHA-256
+`4bd29b80e4fdee154d903b7ff958abe73c36bffb79345e7d1446d585a7164991`).
+Sarriés / Sartze `municipio compuesto` gisa identifikatzen du, NIF
+`P3122200C` duela, eta `www.valledesalazar.com` webgunea adierazten du.
+[Webgunearen](https://www.valledesalazar.com/) eta haren `robots.txt`
+fitxategiaren HTTPS eskaeretan proxyak konexioa itxi du; `www` gabeko HTTPS
+hostak ere huts egin du. Bi hosten HTTP eskaerek 504 Gateway Timeout itzuli
+dute. Hortaz, ezin izan da udalaren enplegu-atalik edo agiririk zuzenean
+berrikusi.
+
+[BON ofizialean](https://bon.navarra.es/es/) egindako bilaketa zuzenduek ez
+dute Sarriésen udal-langileen deialdi bat haren hautaketa-agiri ofizialekin
+batera egiaztatu. Esparza, Sarriés, Gallués eta Güesako idazkaritza-taldearen
+aipamena ez da Sarriés udalaren beraren deialdi gisa esleitu. Ez da scraper
+edo katalogo-fitxarik gehitu. Zuzeneko enplegu-estaldurak `pending` jarraitzen
+du; sarbide-mugak eta bilaketak ez dute lanpostu hutsik eza frogatzen.
+2026-12-02ko inbentario-auditoriak 2.514 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Sarriés / Sartzen ez du bat datorren fitxarik aurkitu.
