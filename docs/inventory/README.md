@@ -6586,3 +6586,24 @@ BONeko `robots.txt` arauek kontsultatutako bideak baimentzen dituzte.
 Fitxa bakarreko esportazioarekin egindako inbentario-auditoriak 895 sarreretatik
 Romanzadon bat-etortze bakarra erakutsi du; ez da katalogo osoaren auditoria,
 eta ez du aurreko `recordEvidence` eremua ordezkatu.
+
+## Sada (Nafarroa): udal-webgunearen erantzun hutsak
+
+2026-12-02an Nafarroako direktorio ofizialean agertzen den
+[udal-webgunea](https://www.villadesada.es/), haren
+[`wp-sitemap.xml`](https://www.villadesada.es/wp-sitemap.xml) eta
+[kontaktu-orria](https://www.villadesada.es/contacto-ayuntamiento-sada/)
+zuzenean kontsultatu dira. Hirurek HTTP 200 baina **0 byteko** gorputza itzuli
+dute (SHA-256: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`).
+[`robots.txt`](https://www.villadesada.es/robots.txt) fitxategiak HTTP 200
+eta 448 byte itzuli ditu (SHA-256:
+`3cc7c0a3e033b1c2cc47a88ba5e4bb6ca6baf04801c72cdfddb1962167914d11`);
+ez ditu kontsultatutako bideak debekatzen. Erantzun hutsetatik ezin izan da
+udal-enplegu ataririk edo hautaketa-oinarririk egiaztatu.
+
+Bilaketan agertzen den [sada.gal enplegu-ataria](https://www.sada.gal/empleo-publico-3)
+**A Coruñako** beste Sada udalerriari dagokio; ez zaio Nafarroako 31212 kodeko
+udalerriari esleitu. Ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko
+estaldurak `pending` jarraitzen du. 2026-12-02ko inbentario-auditoriak 2.511
+katalogo-fitxa eta 895 sarrera aztertu ditu; Sadarako zero bat-etortze aurkitu
+ditu. Erantzun hutsek eta zero bat-etortzeek ez dute deialdirik eza frogatzen.

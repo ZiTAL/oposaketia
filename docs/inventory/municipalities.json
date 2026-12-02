@@ -10457,6 +10457,12 @@
       "checkedAt": "2026-11-18T08:39:55.632Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T11:57:37Z",
+      "url": "https://www.villadesada.es/",
+      "outcome": "official-site-empty-response",
+      "note": "The Navarra municipal website listed by the official directory returned HTTP 200 with a zero-byte body for /, /wp-sitemap.xml and /contacto-ayuntamiento-sada/ (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855). Its /robots.txt returned HTTP 200 with 448 bytes and did not disallow those paths. No municipal employment page or selection documents could be verified from these responses. Search results for sada.gal belong to the separate Ayuntamiento de Sada in A Coruña and must not be assigned to this Navarra municipality (official code 31212). Keep direct employment coverage pending; neither the empty responses nor the existing zero catalogue matches prove absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
