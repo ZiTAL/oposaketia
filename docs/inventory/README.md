@@ -6531,3 +6531,31 @@ udalaren beste deialdien estaldura edo lanpostu hutsik eza frogatzen.
 Inbentario-auditoriak 2.509 katalogo-fitxa eta 895 sarrera aztertu ditu;
 Pueyorekin bat datorren fitxarik ez du aurkitu. Zero emaitzak ez du
 deialdirik eza frogatzen.
+
+## Ribaforada: 2025eko udal-peoien deialdi historikoa
+
+2026-12-02an [udalaren enplegu-etiketa](https://www.ribaforada.es/tag/empleo/)
+(HTTP 200; SHA-256 `dde9bea976b89d8986ea6539e34153076d44bd7c090f484b6c0a3815e5a8feca`)
+eta [2025eko oinarri sinatuak](https://www.ribaforada.es/wp-content/uploads/2025/01/Bases-convocatoria-seleccion-6-peones.pdf)
+(HTTP 200; SHA-256 `62058cbb2b05fa7149e73c12f22cc6b5cf76bd3790654d7f0ae6214e768038af`)
+zuzenean kontsultatu dira. `robots.txt` fitxategiak kontsulta baimentzen du;
+HTTPS ziurtagiria egiaztatu da.
+
+PDFaren goiburuak eta fitxategi-izenak gehienez sei peoi aipatzen dituzte,
+baina 2025-01-20an onartutako oinarrietako xedeak eta lehen oinarriak **lau**
+lanpostu zehazten dituzte. Aldi baterako udal-kontratuak eta hautagaien zerrenda
+dira. Tuterako enplegu-bulegoan adierazitako okupazioetan izena ematea,
+Ribaforadan bizitzea eta B gidabaimena eskatzen dira. SNEko aurretiko
+izena-ematea 2025-01-24an amaitu zen; udal-eskaeraren epea **2025-02-05eko
+14:00etan** amaitu zen. Fitosanitarioen txartela merezimendua da. II.
+eranskinean zortzi gai daude, eta PDFa gai-zerrenda gisa lotzen da.
+
+`ribaforada-peones-2025` konektoreak fitxa historiko bakarra eman du zuzeneko
+kontsultan, gorabeherarik gabe. Oinarrien hash-a, deitzailea, lau postuak,
+eskakizunak eta epea egiaztatzen ditu. Udal-webgunean musika-eskolako,
+kirol-kontseiluko eta kirol-mankomunitateko iragarkiak ere badaude; ez dira
+udal honen fitxara esleitu. Ez du udalaren enplegu-artxibo osoa edo egungo
+lanpostu hutsak estaltzen. Fitxa bakarraren esportazioarekin egindako
+inbentario-auditoriak 895 sarreretatik Ribaforadan bat-etortze bakarra
+erakutsi du; emaitza ez da katalogo osoaren auditoria, eta ez du lehengo
+`recordEvidence` eremua ordezkatu.
