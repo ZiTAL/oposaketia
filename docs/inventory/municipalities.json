@@ -10504,6 +10504,12 @@
       "candidates": [],
       "error": "Demasiadas redirecciones"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:00:28Z",
+      "url": "https://saldias.egoitzaelektronikoa.eus/info.0",
+      "outcome": "official-sede-redirect-loop-group-call-bases-unavailable",
+      "note": "The Navarra directory's Saldias electronic office was checked directly over HTTPS. / redirects to /info, /info to /info.0, and /info.0 redirects to itself (HTTP 302, empty bodies). Its robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only those public entry paths; the notice board was not crawled. BON 2026/169/20 (HTTP 200; HTML SHA-256 d47d3ad757d8b81d09fa736747dce6027e853fa38d77bd6a72221f2abca7380e) announces a temporary auxiliary administrative candidate list by the grouping of Ezkurra, Eratsun and Saldias municipalities, not a Saldias-only call. BON points to eratsun.egoitzaelektronikoa.eus/info.0 for the complete bases, but that office has the same HTTP 302 loop. The complete rules, application deadline, requirements and syllabus could not be verified; no scraper or catalogue record was added. Direct Saldias employment coverage remains pending. The prior single BON catalogue match may refer to this grouping and proves neither a Saldias-only call nor complete coverage or vacancy absence."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

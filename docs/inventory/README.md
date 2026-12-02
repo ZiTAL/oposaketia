@@ -6607,3 +6607,27 @@ udalerriari esleitu. Ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko
 estaldurak `pending` jarraitzen du. 2026-12-02ko inbentario-auditoriak 2.511
 katalogo-fitxa eta 895 sarrera aztertu ditu; Sadarako zero bat-etortze aurkitu
 ditu. Erantzun hutsek eta zero bat-etortzeek ez dute deialdirik eza frogatzen.
+
+## Saldias: udal-egoitzaren birbideratze-begizta eta elkargoaren iragarkia
+
+2026-12-02an Nafarroako direktorioan agertzen den
+[Saldiasen egoitza elektronikoa](https://saldias.egoitzaelektronikoa.eus/info.0)
+zuzenean kontsultatu da. Hasierak `/info` helbidera, horrek `/info.0`
+helbidera eta azken horrek bere burura birbideratu dute (HTTP 302, gorputz
+hutsak). [`robots.txt`](https://saldias.egoitzaelektronikoa.eus/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+bide horiek soilik baimentzen ditu; ez da iragarki-taula arakatu.
+
+[BON 2026/169/20ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/169/20)
+(HTTP 200; HTMLaren SHA-256:
+`d47d3ad757d8b81d09fa736747dce6027e853fa38d77bd6a72221f2abca7380e`)
+aldi baterako administrari laguntzaileen zerrendarako hautaketa aipatzen du.
+Deitzailea **Ezkurra, Eratsun eta Saldiasko udalen elkargoa** da, ez Saldias
+bakarrik. Oinarri osoak Eratsungo egoitzara bidaltzen ditu, baina egoitza
+horretako `/`, `/info` eta `/info.0` bideek HTTP 302ko begizta bera eman dute.
+Ezin izan dira oinarriak, izen-emate epea, eskakizunak edo gai-zerrenda
+egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko estaldurak
+`pending` jarraitzen du. Aurreko katalogo-auditoriako BONeko bat-etortze
+bakarrak ez du Saldiasen deialdi propioa, estaldura osoa edo lanposturik eza
+frogatzen.
