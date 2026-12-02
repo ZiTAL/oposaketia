@@ -7062,3 +7062,38 @@ Ez du gaurko deialdirik edo udalaren enplegu-estaldura osoa frogatzen.
 2026-12-02ko katalogo-auditoriak 2.519 fitxa eta 895 sarrera aztertu ditu;
 Torres del Ríoren izenarekin ez du bat datorren fitxarik aurkitu konektorea
 inportatu aurretik. Emaitza horrek ez du lanpostu hutsik eza frogatzen.
+
+## Tudela: 2026ko zerbitzu anitzeko lanpostuak
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko Tudelaren fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2320000)
+kontsultatu da (HTTP 200; SHA-256
+`354ae095b0f0de18b797088bf8ecf3d6ab5fac68dbe2fc14f5f568310eec95ea`).
+Erregistroak `www.tudela.es` argitaratzen du. [Udalaren enplegu-orriak](https://www.tudela.es/empleos)
+(HTTP 200; SHA-256 `8875988eb98003a8fada18c6b6c34d14461b441cd7bbbb664f2c10ca55fb5f2a`)
+egoitza elektronikora eramaten du. [Egoitzako enplegu-zerrendak](https://sede.tudela.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=SOLS_EMPLEOPUB)
+26 prozedura erakusten ditu (HTTP 200; SHA-256
+`8db86f25df98648514b852b02d07675b6fe000d7cb01608e432a266f8ec04c1c`).
+Egoitzako `robots.txt` eskaerak HTTP 404 eman du; ez da sarbide-murrizketa argitaraturik aurkitu.
+
+[Zerbitzu anitzeko 2026ko deialdiaren fitxak](https://sede.tudela.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269007754155577706002)
+(HTTP 200; SHA-256 `addec903e8f469727f14152fcb76f7cb29d7b4d970fbe40920abf4bcbcda2b66`)
+15 plaza, D maila, Eskola Graduatua/DBH edo baliokidea eta 2026-06-01eko
+23:59ko eskabide-epea ematen ditu. [1964/2026 Alkatetzaren ebazpena](https://sede.tudela.es/sta/docs/GetDocumentServlet?CUD=16342122251236270530&HASH_CUD=902fe6b173c3dcc869c9b8c46150ed2dc52cf50f&APP_CODE=STA)
+(PDF, HTTP 200; SHA-256 `35c8ff332cc946acf828ea07e8114d9abde6771cabc6d0c3d81fd0fd9acf9544`)
+eta [oinarriak](https://sede.tudela.es/sta/docs/GetDocumentServlet?CUD=16342122457345041616&HASH_CUD=50bdb2fa7c119dd62e71d2fb8c2358ff54748640&APP_CODE=STA)
+(PDF, HTTP 200; SHA-256 `d9822617adac5d5600d3412e4ad64601eb88a12842e46ca1e25103f9e766c4bb`)
+eskuratu dira. Ebazpenak jatorrizko hutsuneetan 14 udal-plaza eta
+Tudela-Culturako plaza bat zenbatzen ditu; azken kodeak aurreko lekualdatze-lehiaketaren
+emaitzaren araberakoak dira. Oinarrien PDFa irudiz osatua da eta ez du testu
+erabilgarririk `pdftotext` bidez. Ez da handik titulazio gehigarririk edo
+programarik ondorioztatu.
+
+`tudela-services-2026` konektoreak fitxa eta bi PDF ofizialak egiaztatzen ditu,
+haien SHA-256 balioekin. Kontsulta isolatuan itxitako fitxa historiko bakarra
+berreskuratu du, lau HTTP eskaerarekin eta intzidentziarik gabe. Konektoreak ez
+ditu egoitzako beste 25 prozedurak edo gaurko lanpostu huts guztiak estaltzen.
+2026-12-02ko katalogo-auditoriak 2.521 fitxa eta 895 sarrera aztertu ditu.
+Tudelaren izenarekin 52 fitxa parekatu ditu konektore berria inportatu aurretik.
+Izen-parekatzeak argitaratzailea edo lanlekua ere adieraz dezake, eta CPENeko
+parekatzeak banan-banan egiaztatu behar dira. Kopuruak ez du zuzeneko udal-atariaren
+estaldura osoa frogatzen.
