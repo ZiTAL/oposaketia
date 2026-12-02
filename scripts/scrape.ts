@@ -141,6 +141,7 @@ import {scrapeLesakaPeoi2026} from './scrapers/lesaka-peoi-2026';
 import {scrapeLezaunServices2025} from './scrapers/lezaun-services-2025';
 import {scrapeZiordiaStabilization2022} from './scrapers/ziordia-stabilization-2022';
 import {scrapeUrdazubiStabilization2022} from './scrapers/urdazubi-stabilization-2022';
+import {scrapeUrdiainStabilization2022} from './scrapers/urdiain-stabilization-2022';
 import {scrapeBurladaTreasury2025} from './scrapers/burlada-treasury-2025';
 import {scrapeEsteribarSecretary2025} from './scrapers/esteribar-secretary-2025';
 import {scrapeEulateStabilization2022} from './scrapers/eulate-stabilization-2022';
@@ -294,6 +295,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'lezaun-services-2025':()=>scrapeLezaunServices2025(client,now),
           'ziordia-stabilization-2022':()=>scrapeZiordiaStabilization2022(client,now),
           'urdazubi-stabilization-2022':()=>scrapeUrdazubiStabilization2022(client,now),
+          'urdiain-stabilization-2022':()=>scrapeUrdiainStabilization2022(client,now),
           'burlada-treasury-2025':()=>scrapeBurladaTreasury2025(client,now),
           'esteribar-secretary-2025':()=>scrapeEsteribarSecretary2025(client,now),
           'eulate-stabilization-2022':()=>scrapeEulateStabilization2022(client,now),
