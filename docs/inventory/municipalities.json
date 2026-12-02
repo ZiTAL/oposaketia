@@ -11571,7 +11571,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren enplegu-orria eskuragarri dago, baina robots.txt fitxategiak deialdien /files/ dokumentuak baztertzen ditu; lotutako hautaketa-egoitzak ez du erantzun. Zuzeneko deialdi-dokumentuen estaldura pendiente dago.",
     "aliases": [
       "Ultzama"
     ],
@@ -11595,6 +11595,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "officialEmploymentUrl": "https://ultzama.eus/es/pagina/oferta-publica-de-empleo",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://ultzama.eus/es/pagina/oferta-publica-de-empleo",
+      "outcome": "official-calls-listed-documents-robots-disallowed",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2360000",
+      "officialRobotsUrl": "https://ultzama.eus/robots.txt",
+      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 44107d5a432de6a4f332047173912304177f855063822cc78584c57981e10568) and identifies Ultzama and ultzama.eus. The municipal public-employment page returned HTTP 200 (SHA-256 7d0de33d48062a4b960d127bc8c5bb1e77e115e4af78c5d20a049ab5755963d3) and lists the 2022 stabilization concurso-oposición and concurso de méritos, linking their bases and annexes under /files/documents/. A 2026 temporary cleaning-personnel call page returned HTTP 200 (SHA-256 fb36e8f3749497d56262be35e2135de93251b4c531d3452c171380a3c3923c8f) and links its call PDF under /files/posts/. Municipal robots.txt returned HTTP 200 (SHA-256 78560520b025d587ae61599048314560ea83dc9ae76f3081af491c298c096a20) and disallows /files/* for all crawlers; those PDFs were not requested. The linked municipal selection portal at ultzama.clmtec.es timed out when requesting robots.txt, so its call details were not crawled. No call with its official selection documents was verified for a scraper. This review does not establish current registration or complete municipal coverage; aggregate monitoring and a zero-record name match do not establish absence of vacancies."
     }
   },
   {

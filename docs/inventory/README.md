@@ -7176,3 +7176,26 @@ administrari ofizialen aldi baterako zerrenda bat aipatzen du, baina oinarriak
 udal-webgunean daude eta ezin izan dira eskuratu. Ez da fitxa hori inportatu.
 Konektoreak ez ditu udalaren gainerako prozesuak edo egoitzako iragarki-taula
 estaltzen; ez da gaur egungo inskripzio irekirik ondorioztatzen.
+
+## Ultzama: udal-agirien arakatze-muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2360000)
+kontsultatu da (HTTP 200; SHA-256 `44107d5a432de6a4f332047173912304177f855063822cc78584c57981e10568`),
+eta `ultzama.eus` udal-webgunea baieztatu da. Udalaren
+[enplegu publikoaren orriak](https://ultzama.eus/es/pagina/oferta-publica-de-empleo)
+(HTTP 200; SHA-256 `7d0de33d48062a4b960d127bc8c5bb1e77e115e4af78c5d20a049ab5755963d3`)
+2022ko egonkortzeko lehiaketa-oposizioa eta merezimendu-lehiaketa aipatzen
+ditu, oinarrien eta eranskinen PDFekin. [2026ko aldi baterako garbiketa-
+langileen deialdiaren orriak](https://ultzama.eus/es/seccion/noticias/convocatoria-para-la-constitucion-a-traves-de-pruebas-selectivas-de-una-relacion-de-personas-para-su-posterior-contratacion-temporal-como-personal-de-limpieza-para-el-ayuntamiento-de-ultzama-1)
+ere (HTTP 200; SHA-256 `fb36e8f3749497d56262be35e2135de93251b4c531d3452c171380a3c3923c8f`)
+deialdiaren PDFa lotzen du.
+
+Udalaren [`robots.txt`](https://ultzama.eus/robots.txt) fitxategiak (HTTP 200;
+SHA-256 `78560520b025d587ae61599048314560ea83dc9ae76f3081af491c298c096a20`)
+`/files/*` bidea baztertzen du arakatzaile guztientzat; ez dira PDF horiek
+kontsultatu. Enplegu-orritik lotutako `ultzama.clmtec.es` hautaketa-egoitzaren
+`robots.txt` eskaerak 12 segundoren buruan timeouta eman du (curl 28; HTTP 000),
+eta ez dira haren fitxak kontsultatu. Deialdi baten agiri ofizialak egiaztatu
+ezin direnez, ez da konektorerik gehitu. Berrikuspen honek ez du gaurko
+izen-emate egoera edo udalaren enplegu osoa frogatzen; inbentarioko egoerak
+`pending` jarraitzen du.
