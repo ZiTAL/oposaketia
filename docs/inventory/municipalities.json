@@ -12742,16 +12742,17 @@
     "name": "YESA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31261",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "yesa-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "BON 2026/57/56ko zerbitzu anitzetako udal-plaza historikoa, oinarriak eta 15 gaiak egiaztatuta. Beste udal-deialdien zuzeneko estaldura egiteke dago; udal-webgunea ez dago eskuragarri eta egoitzako iragarki-taula robots.txt-ek baztertzen du.",
     "aliases": [
       "Yesa"
     ],
@@ -12778,6 +12779,17 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T22:56:38Z",
+      "url": "https://www.yesa.es/",
+      "outcome": "connected-partial",
+      "officialSourceUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/57/56",
+      "sourceIds": [
+        "yesa-services-2026"
+      ],
+      "count": 1,
+      "note": "Udal-webguneko HTTPS eskaerak konexioa berrezarri du. Sedeelectronica.yesa.es egoitzaren hasiera eta robots.txt eskuratu dira (HTTP 200); /tablondeanuncios bidea robots.txt-ek baztertzen du. BON 2026/57/56ko udalaren oinarriak zuzenean irakurri dira (HTTP 200), D mailako plaza, titulazioa, B gidabaimena, 20 egun naturaleko epe erlatiboa eta II. eranskineko 15 gaiak egiaztatuta. Deialdi historikoa itxita dago; ez da beste deialdien edo gaurko hutsuneen estaldura osoa."
     }
   },
   {

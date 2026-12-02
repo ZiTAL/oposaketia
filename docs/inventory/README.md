@@ -7477,3 +7477,22 @@ bizi osoaren auditoria. Udalaren enplegu-orriak Montejurrako
 teknikariaren eskaintza ere berrargitaratzen du: beste deitzaile bat da eta ez
 zaio udalaren fitxari gehitzen. Beste udal-deialdiak eta gaurko lanpostu hutsak
 ez dira egiaztatu; egoera `connected-partial` da.
+## Yesako udal-deialdi historikoa (2026-12-02)
+
+[BON 2026/57/56 iragarki ofizialean](https://bon.navarra.es/es/anuncio/-/texto/2026/57/56)
+Yesa udalak 2026ko martxoaren 20an argitaratutako oinarriak eta II. eranskineko
+15 gaiak zuzenean eskuratu dira (HTTP 200; scraper-aren HTML SHA-256:
+`45a3a5f7d180b5a7c604faf63d356841738eaeca495b3effe5c8cc9a6c277afb`).
+Deialdia D mailako, lanaldi osoko zerbitzu anitzetako peoi funtzionarioaren
+plaza baterako da. Oinarriek DBHko edo Eskola Graduatuko titulua, erdi mailako
+LH edo baliokidea, eta B gidabaimena eskatzen dituzte. Eskaerak aurkezteko
+20 egun naturaleko epe erlatiboa argitaratzen dute; deialdi historikoa itxita
+dago eta ez da azken egun absoluturik kalkulatzen. Azterketa gainditu eta
+plazarik lortzen ez dutenentzat lan-poltsa eratzea aurreikusten da.
+
+`yesa-services-2026` konektoreak deialdi hori bakarrik irakurtzen du eta
+oinarriak aldatzen badira huts egiten du. [Udal-webguneko](https://www.yesa.es/)
+HTTPS eskaerak konexioa berrezarri du. [Udal-egoitzaren](https://sedeelectronica.yesa.es/)
+hasiera eta `robots.txt` eskuragarri daude, baina iragarki-taularen
+`/tablondeanuncios` bidea robots.txt-ek baztertzen du. Horregatik, udalaren
+beste prozesuak eta gaur egungo eskaintzak egiaztatu gabe daude.
