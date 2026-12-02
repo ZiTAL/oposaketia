@@ -9235,6 +9235,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://sedeelectronica.olaibar.es/",
+      "outcome": "official-notice-board-robots-excluded-municipal-site-unavailable",
+      "note": "The Navarra local-entity registry identifies Oláibar as municipality 1880000 and publishes www.olaibar.es (HTTP 200; SHA-256 a4767cde0887ea0910c5abaec8e292b201d50c6dbc6d5077ccddabc3ece39f2c). HTTPS requests to www.olaibar.es/ and its robots.txt were reset by the connection; olaibar.es/ returned a proxy HTTP 502. The legal notice identifies Oláibar as the owner of sedeelectronica.olaibar.es (HTTP 200; SHA-256 d8dd51287fdc51168eb5ff46c0955b1a45c42871024a46bc14a4fcab972518c9). The electronic-office home page is reachable (HTTP 200; SHA-256 66675776e1c271c61bdd1548481129b99e388ae558fd87b7f1ceeeab89d8c828) and links its notice board, but robots.txt explicitly disallows /tablondeanuncios (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600). The board was not fetched. No municipal employment call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; neither the inaccessible site nor the 90-day BON aggregate window proves that no vacancies exist. HTTPS requests used the configured CA certificate.",
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1880000",
+      "legalNoticeUrl": "https://sedeelectronica.olaibar.es/aviso-legal.aspx",
+      "robotsUrl": "https://sedeelectronica.olaibar.es/robots.txt"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

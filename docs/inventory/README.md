@@ -6051,3 +6051,35 @@ HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.500 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Oizen izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Oláibar: udal-webgunea eskuratu ezina eta iragarki-taula baztertua
+
+2026-12-02an [Nafarroako tokiko entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1880000)
+egiaztatu da (HTTP 200; SHA-256:
+`a4767cde0887ea0910c5abaec8e292b201d50c6dbc6d5077ccddabc3ece39f2c`).
+Oláibar `1880000` kodearekin identifikatzen du eta `www.olaibar.es`
+argitaratzen du. Helbide horren hasierako orriko eta `robots.txt` fitxategiko
+HTTPS konexioak eten dira; `olaibar.es` domeinu hutsak proxyko HTTP 502 eman du.
+Ez da udal-webguneko edukirik irakurritzat jo.
+
+[Egoitza elektronikoaren lege-oharrak](https://sedeelectronica.olaibar.es/aviso-legal.aspx)
+Oláibar [`sedeelectronica.olaibar.es`](https://sedeelectronica.olaibar.es/)
+webgunearen titularra dela baieztatzen du (HTTP 200; SHA-256:
+`d8dd51287fdc51168eb5ff46c0955b1a45c42871024a46bc14a4fcab972518c9`).
+Egoitzako hasierako orria eskuratu da (HTTP 200; SHA-256:
+`66675776e1c271c61bdd1548481129b99e388ae558fd87b7f1ceeeab89d8c828`)
+eta iragarki-taularako esteka du. Baina egoitzako
+[`robots.txt`](https://sedeelectronica.olaibar.es/robots.txt) fitxategiak (HTTP
+200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez da taula kontsultatu.
+
+Ez da udal-langileen deialdirik eta haren hautaketa-agiri ofizialik egiaztatu.
+Ez da scraper edo katalogo-fitxarik gehitu, eta zuzeneko estaldura `pending`
+da. BONeko 2.1 atalaren azken 90 eguneko jarraipen agregatuak ez du udalaren
+estaldura osoa frogatzen; sarbide-mugek ere ez dute lanpostu hutsik eza frogatzen.
+HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.500 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Oláibarren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
