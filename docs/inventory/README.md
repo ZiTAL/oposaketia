@@ -6928,3 +6928,42 @@ BONeko azken 90 eguneko bilketak, bilaketak eta berrikuspen honek ez dute
 deialdirik eza frogatzen, ezta artxibo osoa estaltzen ere. 2026-12-02ko
 inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera aztertu ditu;
 Sorlada izenarekin ez du bat datorren fitxarik aurkitu.
+
+## Tiebas-Muruarte de Reta: 2017ko deialdia eta udal-webgunearen TLS muga
+
+2026-12-02an Nafarroako [toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2280000)
+kontsultatu da (HTTP 200; SHA-256
+`7c9a0a5d29cb79ac2e04e3001b7c6f13dd907f8fe69f3526ad7de9ac38950d2c`).
+Udalerri konposatua dela, NIF `P3122800J` duela eta
+`www.tiebas-muruarte.es` webgunea duela baieztatzen du.
+[BON 2017/219/7ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2017/219/7)
+(HTTP 200; SHA-256
+`c229b28d710ae93a5ee95cc5b890b67bee509d5932228b87692f82817bb3211e`)
+udalaren 73/2017 ebazpeneko oinarriak eta II. eranskineko bederatzi gaiak
+jasotzen ditu: ofizial administrariak aldi baterako kontratatzeko zerrenda,
+Batxilergoa/LH 2 edo baliokidea, A-1 edo B-1 gidabaimena eta BONen
+argitaratu ondorengo 15 egun naturaleko eskabide-epea. 2017ko deialdia
+historikoa da; ez da egungo inskripzioa irekita dagoela ondorioztatu.
+
+[Udalaren hasierako orriak](https://www.tiebas-muruarte.es/),
+[iragarki-taulak](https://www.tiebas-muruarte.es/actualidad/tablon/) eta
+[`robots.txt` fitxategiak](https://www.tiebas-muruarte.es/robots.txt)
+HTTP 200 eman dute ziurtagiri-egiaztapena desgaituta soilik; ohiko HTTPS
+eskaerek ziurtagiri-katea ezin izan dute egiaztatu. Iragarki-taularen
+HTMLaren SHA-256 `849ea52adda8812dbec39d185a7f593a34d5f9789cb4482e4d6579902c23b2c2`
+da, eta `robots.txt`-arena
+`e692e2e4e7ac03cc570ac4a3587401c623de72f994e0c0fb81bd0bebecee7c18`.
+Taulan ez da egungo enplegu-deialdi egiaztagarririk aurkitu.
+[Egoitza elektronikoaren `robots.txt`](https://tiebas-muruarte.sedelectronica.es/robots.txt)
+(HTTP 200; SHA-256
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+fitxategiak hasierako eta informazio-orriak salbu gainerako bideak baztertzen
+ditu; ez da bertako iragarki-taula arakatu. Erregistroa eta BONeko oinarriak
+konfiguratutako CA erabiliz egiaztatu dira.
+
+Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko udal-estaldurak `pending`
+jarraitzen du. BONeko 90 eguneko leihoak eta berrikuspen honek ez dute gaurko
+lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
+2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Tiebas-Muruarte de Reta izenarekin ez du bat datorren fitxarik
+aurkitu.
