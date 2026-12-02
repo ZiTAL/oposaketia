@@ -6507,3 +6507,27 @@ Fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Pitillasen
 bat-etortze bakarra erakutsi du. Iturri bakarraren esportazioaren emaitza da, ez
 martxan den katalogo osoarena; aurreko katalogo-auditoriako `recordEvidence`
 eremua ez da emaitza horrekin ordezkatu.
+
+## Pueyo / Puiu: 2025eko deialdiaren udal-orria, BONeko oinarriak eskuratu gabe
+
+2026-12-02an [udalaren albiste-orria](https://pueyonavarra.es/index.php/noticias?start=3)
+zuzenean kontsultatu da (HTTP 200; SHA-256
+`9d223dbe5757e012b981c345270fa901d38e215541754752c736e5ecb6987da4`).
+Orrialdeak 2025eko zerbitzu anitzeko langilearen plaza baten
+lehiaketa-oposizioa aipatzen du eta [BON 2025/40/32ko iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2025/40/32)
+lotzen du. [Udalaren ondorengo emaitza-orriak](https://www.pueyonavarra.es/index.php/noticias/166-nombramiento-de-empleado-de-servicios-multiples-de-pueyo)
+(HTTP 200; SHA-256
+`4d03e2e9efec32152a60bd32b496f7d8af89fadd4d728f348823c70177efce6b`)
+hautaketa amaitu zela baieztatzen du. Ez dira hautagaien datuak inbentarioan
+gorde.
+
+BONeko oinarrietarako HTTPS eskaera zuzenek denbora-muga gainditu dute;
+hortaz, ezin izan dira oinarriak, sarbide-baldintzak, eskabide-epea edo
+gai-zerrenda inportatzeko egiaztatu. Direktorioan agertzen den
+`www.pueyo.es` helbideak TLS konexioa berrezarri du; goiko udal-albisteen
+webgunea eskuragarri dago. Ez da scraper edo katalogo-fitxarik gehitu.
+Zuzeneko enplegu-estaldurak `pending` jarraitzen du; berrikuspen honek ez du
+udalaren beste deialdien estaldura edo lanpostu hutsik eza frogatzen.
+Inbentario-auditoriak 2.509 katalogo-fitxa eta 895 sarrera aztertu ditu;
+Pueyorekin bat datorren fitxarik ez du aurkitu. Zero emaitzak ez du
+deialdirik eza frogatzen.

@@ -10227,6 +10227,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T11:21:50Z",
+      "url": "https://pueyonavarra.es/index.php/noticias?start=3",
+      "outcome": "municipal-call-verified-bases-inaccessible",
+      "note": "The municipal news page was retrieved directly (HTTP 200; SHA-256 9d223dbe5757e012b981c345270fa901d38e215541754752c736e5ecb6987da4). It reports a 2025 competition for one civil-service employee of multiple services and links BON 2025/40/32 as its official notice. The later municipal results page (https://www.pueyonavarra.es/index.php/noticias/166-nombramiento-de-empleado-de-servicios-multiples-de-pueyo; HTTP 200; SHA-256 4d03e2e9efec32152a60bd32b496f7d8af89fadd4d728f348823c70177efce6b) confirms the selection concluded. Direct HTTPS requests for the linked BON bases timed out, so the official bases, requirements, application deadline and syllabus were not verified for import. The directory-listed www.pueyo.es reset the TLS connection; the municipal news site is reachable. No scraper or catalogue call was added; direct coverage remains pending."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
