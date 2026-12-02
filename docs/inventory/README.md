@@ -6320,3 +6320,40 @@ deialdirik eta haren agiri ofizialik egiaztatu. Ez da scraper edo katalogo-
 fitxarik gehitu; zuzeneko estaldura `pending` da. Berrikuspenak ez du
 lanpostu hutsik eza frogatzen, eta BONeko artxibo osoa ez da berrikusi.
 HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
+
+## Oroz-Betelu / Orotz-Betelu: udal-webgunea itxita, partekatutako deialdia Arcerena
+
+2026-12-02an [Nafarroako toki-entitateen erregistro ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1990000)
+(HTTP 200; SHA-256 `d936a2b1979c3536cd23462b8d98c54f609da05adfecec94915c87e430b5115c`)
+Oroz-Betelu / Orotz-Betelu udalerri soila dela eta `www.oroz-betelu.com`
+webgunea argitaratzen duela baieztatu du. Udal-webguneko `www` eta domeinu
+hutseko [hasierako orriek](https://www.oroz-betelu.com/) eta `robots.txt`
+fitxategiek HTTP 403 itzuli dute (146 byte; SHA-256
+`32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864`).
+Ez da bertako enplegu-orririk irakurritzat jo.
+
+[Udalaren egoitza elektronikoaren hasiera](https://oroz-betelu.sedelectronica.es/info.0)
+eskuratu da (HTTP 200; SHA-256
+`a19d67aba56c3cc9c0ad3da6cd57cc7745e08b407019eec9c6507b9fcfd62008`),
+baina [egoitzako `robots.txt`](https://oroz-betelu.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasierako orriak bakarrik baimentzen ditu; ez da iragarki-taula arakatu.
+
+[Nafarroako enplegu-atari ofizialeko 15/2026/005714 eskaintzak](https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/20152)
+(HTTP 200; SHA-256 `af404726caf98faa9c4fbfa864f3afe2be41b510546ab41b4f532c4347b181f7`)
+Oroz-Betelu zerbitzu partekatuaren kokaleku gisa aipatzen du, baina Arceko
+Udala izendatzen du enplegatzaile. [Lónguida udalaren iragarkiak](https://valledelonguida.com/convocatoria-de-empleo-publico-oficial-administrativo-a/)
+(HTTP 200; SHA-256 `852f8ac594fd242a8c4f0fcffdc6b858b94797cd2b490182f2c399313eb7336c`)
+lotutako [hautaketa-oinarrien PDFak](https://valledelonguida.com/wp-content/uploads/2026/12/CONVOCATORIA-PARA-LA-CONSTITUCION-DE-UNA-LISTA-DE-ASPIRANTES-Y-LA-CONTRATACION-TEMPORAL_OFICIAL-ADMINISTRATIVO-A_2026.pdf)
+(HTTP 200; SHA-256 `ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d`)
+Arce-Artzibarko Udala berresten du plaza duen enplegatzaile eta kontratazio-agintari
+gisa. Beraz, ez da Oroz-Beteluko Udalaren berezko deialdi gisa esleitu.
+
+Ez da Oroz-Beteluren udal-langileen deialdi propioa eta haren hautaketa-agiri
+ofizialik egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko
+estaldura `pending` da. Berrikuspen honek ez du lanpostu hutsik eza frogatzen,
+eta ez du BONeko artxibo osoa estaltzen. HTTPS eskaeretan konfiguratutako CA
+ziurtagiria egiaztatu da. Inbentario-auditoriak 2.506 katalogo-fitxa eta
+895 sarrera aztertu ditu; Oroz-Beteluren izenarekin bat datorren fitxarik
+ez du aurkitu. Zero emaitzak ez du deialdirik eza frogatzen.

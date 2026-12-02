@@ -9838,6 +9838,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T06:42:54Z",
+      "url": "https://www.oroz-betelu.com/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity registry confirms Oroz-Betelu / Orotz-Betelu as a municipality and lists www.oroz-betelu.com (HTTP 200). Both hostname variants of the municipal homepage and robots.txt returned HTTP 403; their employment content could not be inspected. The electronic-office homepage returned HTTP 200, but its robots.txt allows only home/info pages, so the notice board was not crawled. Navarra employment offer 15/2026/005714 and the linked official selection bases published by Lónguida confirm a shared administrative post serving Oroz-Betelu, with the Valle de Arce-Artzibar municipality as employer and contracting authority. It is not a separate Oroz-Betelu municipal call. No own municipal call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive."
     }
   },
   {
