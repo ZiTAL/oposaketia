@@ -11296,16 +11296,17 @@
     "name": "TORRES DEL RÍO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31231",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "torres-del-rio-admin-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "The Navarra local-entity registry identifies Torres del Río as a simple municipality (NIF P3123100D) and publishes www.torresdelrio.es (HTTP 200; SHA-256 f8c9d144976d11e87d1f9b01227a7e6682ac5f6e36e312cc25570ddd331234ed). The municipal home page was fetched over verified HTTPS (HTTP 200; SHA-256 988cedbcb267fcc7df26f253ec543567b822f5552c7f07a920841f5afff82b91) but currently displays unrelated software-download posts. Its 767-URL sitemap (HTTP 200; SHA-256 44c0cadf6dc182860e5bd3a3a04402becfbc57576ef6418e413bfbd1041b05cd) has no URL visibly labelled as employment. The municipal sede robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) excludes the notice board from automated access. BON 2022/247/53 publishes the official call, bases and 15-topic programme for one permanent auxiliary administrative post, with destination in Torres del Río, Armañanzas and Lazagurría (HTTP 200; SHA-256 f90e55c7dc29ba1f4887ea97d4f175368bf656fed54950adfc532355d38d7737). A dedicated scraper retrieved this closed historical call without incident. This does not establish a current opening or complete municipal coverage.",
     "aliases": [
       "Torres del Río"
     ],
@@ -11325,10 +11326,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The live catalogue audit of 2519 calls and 895 entities found no Torres del Río match before this scraper is imported. The isolated scraper returned one verified closed historical call. Zero catalogue matches do not prove absence of municipal vacancies."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://torresdelrio.es/",
+      "outcome": "verified-historical-bon-call-connected-partial",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2310000",
+      "municipalSitemapUrl": "https://torresdelrio.es/wp-sitemap.xml",
+      "officialBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/53",
+      "note": "The municipal home page currently displays unrelated download posts, the sitemap does not identify an employment listing and sede robots.txt prevents notice-board crawling. The BON itself verifies one closed 2022 stabilization call with bases and 15 topics. Direct municipal employment coverage remains unverified."
     }
   },
   {

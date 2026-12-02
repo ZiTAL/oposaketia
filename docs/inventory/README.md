@@ -7027,3 +7027,38 @@ guztien estaldura frogatzen.
 Torralbaren izenarekin ez du bat datorren fitxarik aurkitu, konektore berria
 inportatu aurretik. Elkartearen izenarekin argitaratutako fitxak izen hutsezko
 parekatzean gal daitezke. Emaitza horrek ez du egungo deialdirik eza frogatzen.
+
+## Torres del Río: 2022ko administrari laguntzailearen oinarriak
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2310000)
+kontsultatu da (HTTP 200; SHA-256
+`f8c9d144976d11e87d1f9b01227a7e6682ac5f6e36e312cc25570ddd331234ed`).
+Torres del Río udalerri soila dela, NIF `P3123100D` duela eta
+`www.torresdelrio.es` argitaratzen duela baieztatzen du. [Udalaren hasierako
+orriak](https://torresdelrio.es/) HTTP 200 eman du HTTPS egiaztatuarekin
+(SHA-256 `988cedbcb267fcc7df26f253ec543567b822f5552c7f07a920841f5afff82b91`),
+baina gaur egun udal-enpleguarekin zerikusirik ez duten software-deskarga
+argitalpenak erakusten ditu. [Sitemapak](https://torresdelrio.es/wp-sitemap.xml)
+767 URL ditu (HTTP 200; SHA-256
+`44c0cadf6dc182860e5bd3a3a04402becfbc57576ef6418e413bfbd1041b05cd`),
+eta ez da enplegu-izeneko URLa identifikatu. [Egoitza elektronikoaren
+`robots.txt`](https://torresdelrio.sedelectronica.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+iragarki-taularen arakatze automatikoa baztertzen du; ez da taula kontsultatu.
+
+[BON 2022/247/53ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/53)
+(HTTP 200; SHA-256
+`f90e55c7dc29ba1f4887ea97d4f175368bf656fed54950adfc532355d38d7737`)
+Torres del Ríoko udalak deitutako administrari laguntzailearen lanaldi osoko
+lanpostu finko baten oinarriak argitaratzen ditu. Destinoa Torres del Río,
+Armañanzas eta Lazagurría da; Eskola Graduatua, lehen mailako LH edo
+baliokidea eta B gidabaimena eskatzen ditu. Gai-zerrendak 15 gai ditu.
+Eskabideetarako 15 egun natural ematen ditu argitalpenaren biharamunetik;
+ez da azken egun absoluturik kalkulatu. `torres-del-rio-admin-2022`
+konektoreak itxitako fitxa historiko bakarra berreskuratu du, intzidentziarik gabe.
+Ez du gaurko deialdirik edo udalaren enplegu-estaldura osoa frogatzen.
+
+2026-12-02ko katalogo-auditoriak 2.519 fitxa eta 895 sarrera aztertu ditu;
+Torres del Ríoren izenarekin ez du bat datorren fitxarik aurkitu konektorea
+inportatu aurretik. Emaitza horrek ez du lanpostu hutsik eza frogatzen.
