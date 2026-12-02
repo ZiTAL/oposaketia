@@ -9188,6 +9188,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://sedeelectronica.oitz.org/",
+      "outcome": "official-notice-board-robots-excluded-municipal-site-unavailable",
+      "note": "The Navarra local-entity registry identifies Oiz as municipality 1870000 and publishes www.oitz.eus (HTTP 200; SHA-256 1025e0f49d5ea3595b99fef17d2adab168667b1c7b2df9cd589a31416c20e3f5). HTTPS requests to www.oitz.eus/ and its robots.txt were reset by the connection; oitz.eus/ returned a proxy HTTP 502. BON 2020/145/15 confirms that https://sedeelectronica.oitz.org is the municipality-owned official electronic office (HTTP 200; SHA-256 996c5dbf8b8a1dbf280ad3cfe107957490d3ce7c60ffb5d2b6484d26492faa36). Its home page is reachable (HTTP 200; SHA-256 f4a4a9ae8296292dab085ab65507e58e3bcf1ed3f2cfd1c888d5f140798ff51a) and links a notice board, but robots.txt explicitly disallows /tablondeanuncios (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600). The board was not fetched. No municipal employment call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; neither the inaccessible site nor the 90-day BON aggregate window proves that no vacancies exist. HTTPS requests used the configured CA certificate."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

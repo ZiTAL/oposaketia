@@ -6018,3 +6018,36 @@ konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.500 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Odietaren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Oiz / Oitz: udal-webgunea eskuratu ezina eta iragarki-taula baztertua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1870000)
+egiaztatu da (HTTP 200; SHA-256:
+`1025e0f49d5ea3595b99fef17d2adab168667b1c7b2df9cd589a31416c20e3f5`).
+Oiz udalerri soil gisa identifikatzen du (`1870000`) eta `www.oitz.eus`
+argitaratzen du. Helbide horren hasierako orriko eta `robots.txt` fitxategiko
+HTTPS konexioak eten dira; `oitz.eus` domeinu hutsaren eskaerak
+proxyko HTTP 502 eman du. Ez da udal-webguneko edukirik irakurritzat jo.
+
+[BON 2020/145/15eko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2020/145/15)
+(HTTP 200; SHA-256:
+`996c5dbf8b8a1dbf280ad3cfe107957490d3ce7c60ffb5d2b6484d26492faa36`)
+[`sedeelectronica.oitz.org`](https://sedeelectronica.oitz.org/) Oiz Udalaren
+egoitza elektroniko ofiziala dela baieztatzen du. Egoitzako hasierako orria
+eskuratu da (HTTP 200; SHA-256:
+`f4a4a9ae8296292dab085ab65507e58e3bcf1ed3f2cfd1c888d5f140798ff51a`)
+eta iragarki-taularako esteka du. Baina egoitzako
+[`robots.txt`](https://sedeelectronica.oitz.org/robots.txt) fitxategiak (HTTP
+200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez da taula kontsultatu.
+
+Ez da udal-langileen deialdirik eta haren hautaketa-agiri ofizialik egiaztatu.
+Ez da scraper edo katalogo-fitxarik gehitu, eta zuzeneko estaldura `pending`
+da. BONeko 2.1 atalaren azken 90 eguneko jarraipen agregatuak ez du udalaren
+estaldura osoa frogatzen; sarbide-mugek ere ez dute lanpostu hutsik eza frogatzen.
+HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.500 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Oizen izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
