@@ -7199,3 +7199,28 @@ eta ez dira haren fitxak kontsultatu. Deialdi baten agiri ofizialak egiaztatu
 ezin direnez, ez da konektorerik gehitu. Berrikuspen honek ez du gaurko
 izen-emate egoera edo udalaren enplegu osoa frogatzen; inbentarioko egoerak
 `pending` jarraitzen du.
+
+## Unciti: udal-egoitzako iragarki-taularen muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2370000)
+kontsultatu da (HTTP 200; SHA-256 `ce51e42993eb9e1ea7e9dc94bb47814d5597ab93dd822f9bee57c8f76a0b8d5d`).
+Uncitiren NIFa `P3123700A` eta `www.izaga.es` web-erreferentzia argitaratzen
+ditu. Webgune horren HTTPS konexioa berrezarri da (curl 35, HTTP 000), eta
+`izaga.es` domeinuaren konexio-tunelak 502 eman du. Bilaketa-indizean
+Izagako Mankomunitatearen webgune gisa agertzen da; haren enplegu-atala ez
+da Uncitiren udal-deialditzat hartu.
+
+[BON 2023/118/54ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2023/118/54)
+(HTTP 200; SHA-256 `dbf055f69090b003f472ea27522c667c6aa0072b5be7113ef94513de79c4d19b`)
+[`sedeelectronica.unciti.es`](https://sedeelectronica.unciti.es/) udalaren egoitza
+elektroniko ofiziala dela baieztatzen du. Hasierako orriak HTTP 200 eman du
+(SHA-256 `69e356379ef1a1d4956633c88a7595ec3f56bb22d7b551c675d49919b30a31a3`)
+eta iragarki-taulara esteka du. Baimendutako aurrebistan ez da enplegu-deialdi
+identifikagarririk agertu. [Egoitzako `robots.txt`](https://sedeelectronica.unciti.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du arakatzaile guztientzat; ez dira taula
+edo hango agiriak kontsultatu. Ez da udal-deialdirik haren hautaketa-agiri
+ofizialekin egiaztatu, eta ez da konektorerik gehitu. Aurreko prospekzioaren
+akats orokorra egoitzako orri baimenduarekin zehaztu da; zuzeneko enplegu-
+estaldurak `pending` jarraitzen du. Agregatuetako zero bat-etortzeak ez du
+lanpostu hutsik eza frogatzen.

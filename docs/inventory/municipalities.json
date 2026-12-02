@@ -11645,6 +11645,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://sedeelectronica.unciti.es/",
+      "outcome": "official-notice-board-robots-disallowed-no-call-verified",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2370000",
+      "officialSedePublicationUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/118/54",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.unciti.es/robots.txt",
+      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 ce51e42993eb9e1ea7e9dc94bb47814d5597ab93dd822f9bee57c8f76a0b8d5d) and identifies Unciti, NIF P3123700A, with www.izaga.es as its published website. That host reset the HTTPS connection (curl error 35, HTTP 000); the apex host's CONNECT tunnel returned 502. The indexed site identifies itself as Mancomunidad de Izaga, so its employment section cannot be attributed to the municipality. BON 2023/118/54 returned HTTP 200 (SHA-256 dbf055f69090b003f472ea27522c667c6aa0072b5be7113ef94513de79c4d19b) and identifies sedeelectronica.unciti.es as Unciti's municipal electronic office. Its home returned HTTP 200 (SHA-256 69e356379ef1a1d4956633c88a7595ec3f56bb22d7b551c675d49919b30a31a3) and links the notice board at /tablondeanuncios/, but the visible notice preview showed no identifiable employment call. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios for all crawlers; the board and its documents were not requested. No municipal call with official selection documents was verified. The permitted electronic-office home updates the earlier generic discovery failure, but direct employment coverage remains pending; aggregate monitoring and zero matching records do not establish vacancy absence."
     }
   },
   {
