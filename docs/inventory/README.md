@@ -5847,3 +5847,43 @@ konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.498 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Navascués / Nabaskozerako izenarekin bat datorren fitxarik ez du
 aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Nazar: udal-webgunea eta udal-elkartearen deialdi historikoa
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1820000)
+zuzenean egiaztatu da (HTTP 200; SHA-256:
+`5f5d6c94f1c0d0095c7f428302f690ebff53f1d74160b2a9c8238162a3c6a934`).
+Nazar `1820000` kodeko udalerri gisa identifikatzen du, eta
+`www.nazar.es` argitaratzen du. [Udalaren hasierako orriak](https://www.nazar.es/)
+(HTTP 200; SHA-256:
+`c997e34a8958b27395ce162daf3f98a1e712c37674659013c732592de52289b4`)
+eta [albisteen aurkibideak](https://www.nazar.es/portal/seccion.aspx?S=34)
+(HTTP 200; SHA-256:
+`3e2af1ae814a4c4ff395fe1e906a3c274bc3fe330cfad8d62dc8e385bd715afe`)
+ez dute udal-langileen hautaketa-atalik edo deialdirik erakusten.
+[«Anuncio BON» orriak](https://www.nazar.es/portal/seccion.aspx?N=484)
+(HTTP 200; SHA-256:
+`11665e945658296d16579496ba3aabe0721bb2c9a08676ecabb8ddd00b23f09a`)
+[BON 249/2025eko iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2025/249/77)
+lotzen du (HTTP 200; SHA-256:
+`6ff21b7a0163a912b6b7ba1696269c283341556ed1c6db1cf2936c59988062a6`):
+ondasun higiezinen balorazio-ponentziaren jendaurreko informazioa da, ez
+enplegu-deialdia.
+
+[BON 152/2024ko oinarri ofizialek](https://bon.navarra.es/es/anuncio/-/texto/2024/152/60)
+(HTTP 200; SHA-256:
+`c1322cf214e19c9f13299e57afc70af83827c5502d3b5aaa131f3f1cd0a5e178`)
+administrari laguntzailearen lanpostu bat arautzen dute, baina **Mendaza,
+Mirafuentes eta Nazar udalerrien elkartea** da enplegatzailea, ez Nazar Udala
+bakarrik. Udal-webguneko egoitza elektronikorako estekak Cloudflareren HTTP 403
+erronka batera eraman du; ezin izan da iragarki-taula berrikusi. Webguneko
+`robots.txt` eskaerak HTTP 404 eman du. Ez da Nazar Udalaren beraren deialdirik
+eta hautaketa-agiri ofizialik egiaztatu; ez da scraper edo katalogoko fitxarik
+gehitu, eta zuzeneko estaldura `pending` da. BONeko 2.1 atalaren azken 90
+eguneko jarraipen agregatuak ez du udal-estaldura osoa frogatzen. Berrikuspenak
+ez du lanpostu hutsik eza frogatzen, ezta BONeko artxibo osoa estaltzen ere.
+HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.498 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Nazarren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

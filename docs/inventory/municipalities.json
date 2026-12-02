@@ -8940,6 +8940,12 @@
       "checkedAt": "2026-11-18T08:39:46.240Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T02:01:16Z",
+      "url": "https://www.nazar.es/",
+      "outcome": "no-municipal-call-verified",
+      "note": "The Navarra local-entity registry identifies Nazar as municipality 1820000 and lists www.nazar.es (HTTP 200; SHA-256 5f5d6c94f1c0d0095c7f428302f690ebff53f1d74160b2a9c8238162a3c6a934). The municipal home page (HTTP 200; SHA-256 c997e34a8958b27395ce162daf3f98a1e712c37674659013c732592de52289b4) and news index (HTTP 200; SHA-256 3e2af1ae814a4c4ff395fe1e906a3c274bc3fe330cfad8d62dc8e385bd715afe) show no staff-selection section or call. Its 'Anuncio BON' page (HTTP 200; SHA-256 11665e945658296d16579496ba3aabe0721bb2c9a08676ecabb8ddd00b23f09a) links BON 2025/249/77, a property-valuation consultation, not employment. BON 2024/152/60 (HTTP 200; SHA-256 c1322cf214e19c9f13299e57afc70af83827c5502d3b5aaa131f3f1cd0a5e178) contains official bases for one auxiliary administrative post, but expressly names the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer, not Nazar council alone. The website's electronic-office link reaches a Cloudflare HTTP 403 challenge; its notice board was not reviewed. Municipal robots.txt returned HTTP 404. No Nazar council staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review does not establish absence of vacancies or cover the full bulletin archive. HTTPS requests used the configured CA certificate."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
