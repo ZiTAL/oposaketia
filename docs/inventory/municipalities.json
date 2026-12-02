@@ -9898,16 +9898,17 @@
     "name": "PAMPLONA / IRUÑA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31201",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "pamplona-emad-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 2026/236/19ko EMADeko plaza bakarra konektatuta; udaleko gainerako deialdien estaldura falta da.",
     "aliases": [
       "Pamplona / Iruña"
     ],
@@ -9936,6 +9937,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentSourceReview": {
+      "checkedAt": "2026-12-02",
+      "status": "connected-partial",
+      "sourceUrl": "https://www.pamplona.es/izapideak-eta-lizitazioak/ofertas-de-trabajo",
+      "note": "The municipal employment landing page (HTTP 200; SHA-256 14586bdafa7523d0cfaede924ac29afa530e05e129c9cfbf0136490e3f808a6b) links the public-employment convocations in the electronic office. The municipal EMAD call page (HTTP 200; SHA-256 07956208f1ee2caa0494c19471a9551cd12d11bee1310e2b402cce5851f10210) explicitly gives registration 27 November–16 December 2026 at 12:00 and links its bases. BON 2026/236/19 (HTTP 200; SHA-256 e5082537f7fb5f026ee887dc3c1af0897ec6b3149a13a7d3a3ea9e83fb6bdfb1) identifies Pamplona as issuer, one permanent civil-service level-A EMAD post by concurso-oposición, a general university degree/engineering/architecture or equivalent requirement, and 53 topics in annex I. The municipal bases PDF was also read (HTTP 200; SHA-256 bdab87ca1887c29958fb658c54c89a19e54af352aa69c59a06beb1a202b90e3c). The scraper rereads and validates the BON notice and municipal date, and yielded one call with no warnings. Its one-call export audited against all 895 inventory entries matched Pamplona once; it is not a full-catalogue audit. This connector covers only that call, not the other municipal or autonomous-body processes, future updates, or all documents in the office. The BON and municipal robots.txt files allow the paths used; TLS certificate validation used the configured CA."
     }
   },
   {

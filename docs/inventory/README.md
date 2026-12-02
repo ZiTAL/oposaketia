@@ -6385,3 +6385,27 @@ estaldura `pending` da. Berrikuspen honek ez du hutsik dagoen lanposturik ez
 dagoela frogatzen, eta ez du BONeko artxibo osoa estaltzen. Inbentario-auditoriak
 2.506 katalogo-fitxa eta 895 sarrera aztertu ditu; Oteizarekin bat datorren
 fitxarik ez du aurkitu. Zero emaitzak ez du deialdirik eza frogatzen.
+
+## Pamplona / Iruña: 2026ko EMAD arduradunaren plaza
+
+2026-12-02an [udalaren lan-eskaintzen orriak](https://www.pamplona.es/izapideak-eta-lizitazioak/ofertas-de-trabajo)
+(HTTP 200; SHA-256 `14586bdafa7523d0cfaede924ac29afa530e05e129c9cfbf0136490e3f808a6b`)
+enplegu publikoaren deialdietara lotzen du. [EMAD deialdiaren udal-fitxak](https://www.pamplona.es/node/80756)
+(HTTP 200; SHA-256 `07956208f1ee2caa0494c19471a9551cd12d11bee1310e2b402cce5851f10210`)
+2026ko azaroaren 27tik abenduaren 16ko 12:00ak arteko izen-ematea argitaratzen du.
+[BON 2026/236/19ko oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2026/236/19)
+(HTTP 200; SHA-256 `e5082537f7fb5f026ee887dc3c1af0897ec6b3149a13a7d3a3ea9e83fb6bdfb1`)
+udalak lehiaketa-oposizio bidez deitutako A mailako funtzionario-plaza bakarra,
+unibertsitateko gradua, ingeniaritza, arkitektura edo titulu baliokidea, eta
+I. eranskineko 53 gaiak baieztatzen dituzte. Udal-fitxak lotutako
+[gaztelaniazko oinarri PDFa](https://www.pamplona.es/system/files/files-migrated/CONVOCATORIAS/26_convocatoria_concurso_oposicion_emad.pdf)
+ere irakurri da (HTTP 200; SHA-256 `bdab87ca1887c29958fb658c54c89a19e54af352aa69c59a06beb1a202b90e3c`).
+
+`pamplona-emad-2026` konektoreak BONeko deitzailea, oinarriak eta gaiak
+egiaztatzen ditu, eta udal-fitxako epe esplizitua erabiltzen du. Benetako
+kontsultan fitxa bat atera du, gorabeherarik gabe. Konektoreak prozesu hori
+bakarrik estaltzen du; udalaren beste deialdiak, erakunde autonomoenak eta
+egoitzako ondorengo agiriak kanpoan daude. Fitxa bakarreko esportazioarekin
+egindako inbentario-auditoriak 895 sarrera aztertu eta Pamplonan bat aurkitu
+du; ez da katalogo osoaren auditoria. Erabilitako bideak `robots.txt` arauek
+baimentzen dituzte, eta HTTPS ziurtagiria konfiguratutako CArekin egiaztatu da.
