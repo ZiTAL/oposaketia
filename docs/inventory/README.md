@@ -6658,3 +6658,28 @@ scraper edo katalogo-fitxarik gehitu. Eskakizunak, epea eta gai-zerrenda
 ez dira ondorioztatu. Zuzeneko estaldurak `pending` jarraitzen du. Aurreko
 auditoriako zero bat-etortzeek eta sarbide-mugek ez dute lanpostu hutsik eza
 frogatzen.
+
+## San Adrián: 2026ko haur-eskolako sukaldari-ofiziala
+
+2026-12-02an [udalaren 2026ko enplegu-orria](https://sanadrian.es/oferta-publica-de-empleo-2026/)
+(HTTP 200; SHA-256 `028874eaa122a396fcc02697e8f946d5d44e52156af786eb265965f715ab4065`)
+eta haren bidez lotutako [BON 113/2026ko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/113/20)
+(HTTP 200; HTMLaren SHA-256 `ef96f352685e965872588d9a60b6f2945c1da1ceb7984fe2d05cefe38a6a1e19`)
+zuzenean kontsultatu dira. Udalaren `robots.txt` fitxategiak enplegu-orria
+baimentzen du. BONeko oinarriek haur-eskolako **C mailako sukaldari-ofizialaren
+lan-erregimen finkoko plaza bat** eta II. eranskineko gai-zerrenda jasotzen
+dituzte. Sukaldaritza Zuzendaritzako Goi Mailako Teknikaria, Jatetxe
+Arloko Goi Mailako Teknikaria, Ostalaritzako Teknikari Espezialista edo titulu
+baliokidea eskatzen da. Eskaerak aurkezteko epea BONeko argitalpenaren
+biharamunetik hogei egun naturalekoa zen; ez da azken egun absoluturik
+kalkulatu.
+
+[BON 212/2026ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/212/24)
+(HTTP 200; HTMLaren SHA-256 `e47259936c467f844e827a05750c87195427efe0ff8d7c66d6f49787ed0444db`)
+kontratazio-erabakia argitaratu du; prozesua itxita dago. Bi BON orriak
+egiaztatzen dituen `san-adrian-cocina-2026` konektoreak fitxa historiko
+bakarra eman du zuzeneko kontsultan, gorabeherarik gabe. Ez ditu udalaren
+gainerako deialdiak, enplegu-artxibo osoa edo egungo lanpostu hutsak estaltzen.
+Fitxa bakarraren esportazioarekin egindako inbentario-auditoriak 895 sarreretatik
+San Adriánen bat-etortze bakarra erakutsi du; ez da katalogo osoaren auditoria,
+eta ez du aurreko `recordEvidence` eremua ordezkatu.

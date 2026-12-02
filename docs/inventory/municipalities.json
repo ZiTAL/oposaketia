@@ -10578,16 +10578,17 @@
     "name": "SAN ADRIÁN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31215",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "san-adrian-cocina-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko sukaldari-ofizialaren deialdi historiko bat konektatuta; udaleko gainerako enplegu-iturriak berrikusteko daude.",
     "aliases": [
       "San Adrián"
     ],
@@ -10599,6 +10600,12 @@
       "checkedAt": "2026-11-18T15:00:22.749Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:10:26Z",
+      "url": "https://sanadrian.es/oferta-publica-de-empleo-2026/",
+      "outcome": "connected-partial",
+      "note": "The municipal site and its 2026 public-employment article were retrieved over HTTPS (article HTTP 200; SHA-256 028874eaa122a396fcc02697e8f946d5d44e52156af786eb265965f715ab4065). The municipal robots.txt permits the article. The article links the official BON copy of the kitchen-officer call. The canonical BON 2026/113/20 notice and complete bases were retrieved directly (HTTP 200; HTML SHA-256 ef96f352685e965872588d9a60b6f2945c1da1ceb7984fe2d05cefe38a6a1e19). They establish one permanent level-C kitchen-officer post at the municipal nursery, the specified higher vocational qualifications, twenty calendar days from publication for applications, and an Annex II syllabus. No absolute deadline is inferred. BON 2026/212/24 (HTTP 200; HTML SHA-256 e47259936c467f844e827a05750c87195427efe0ff8d7c66d6f49787ed0444db) records the hiring decision, confirming that this historical process is closed. The dedicated scraper returned one call without incident. Other municipal notices, the complete employment archive and current vacancies are not covered. The prior catalogue match is partial evidence only."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
