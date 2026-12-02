@@ -8728,7 +8728,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea ezin izan da HTTPS bidez eskuratu; egoitzako iragarki-taula robots.txt bidez baztertuta dago. Zuzeneko enplegu-estaldura pending da.",
     "aliases": [
       "Murillo el Cuende"
     ],
@@ -8753,6 +8753,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-02",
+      "status": "pending",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1780000",
+      "officialDirectorySha256": "113482214ff9cb5a9a2b227c9211346b7cda40dd2ddab6f42508bcf6473a8c16",
+      "officialWebsite": "https://www.murilloelcuende.es/",
+      "electronicOffice": "https://sedeelectronica.murilloelcuende.es/",
+      "electronicOfficeSha256": "b7253c0c2106e495be685d8a0266d049bf029363928aedb2dad202d1d0f6a23f",
+      "noticeBoard": "https://sedeelectronica.murilloelcuende.es/tablondeanuncios/",
+      "noticeBoardRobotsUrl": "https://sedeelectronica.murilloelcuende.es/robots.txt",
+      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "note": "The Navarra local-entity registry identifies this municipality as a composite municipality and publishes its website (HTTP 200). The municipal website HTTPS request failed with a connection reset; the apex HTTPS request failed with a proxy 502. The electronic office was accessible (HTTP 200) and links to its notice board, but robots.txt disallows /tablondeanuncios, so the board and any selection documents there were not fetched. No municipal staff selection call with official documents was verified; no scraper or catalogue record was added. Existing BON section 2.1 monitoring is limited to 90 days and does not establish direct coverage or absence of vacancies. HTTPS requests used the configured CA certificate."
     }
   },
   {

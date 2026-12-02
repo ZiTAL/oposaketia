@@ -5730,3 +5730,32 @@ konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.496 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Murietaren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Murillo el Cuende: udal-webgunearen eta iragarki-taularen sarbide-mugak
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1780000)
+zuzenean kontsultatu da (HTTP 200; SHA-256:
+`113482214ff9cb5a9a2b227c9211346b7cda40dd2ddab6f42508bcf6473a8c16`).
+Murillo el Cuende udalerri konposatu gisa identifikatzen du eta
+`www.murilloelcuende.es` argitaratzen du. [Udal-webguneko](https://www.murilloelcuende.es/)
+HTTPS eskaerak konexioa berrezarri du; domeinu erroko HTTPS eskaerak proxyaren
+502 erantzuna jaso du. Ez da udalaren web-edukia egiaztatu.
+
+[Egoitza elektronikoa](https://sedeelectronica.murilloelcuende.es/) eskuragarri
+egon da (HTTP 200; SHA-256:
+`b7253c0c2106e495be685d8a0266d049bf029363928aedb2dad202d1d0f6a23f`)
+eta [iragarki-taulara](https://sedeelectronica.murilloelcuende.es/tablondeanuncios/)
+lotzen du. Baina egoitzako [`robots.txt`](https://sedeelectronica.murilloelcuende.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez da taula edo hango agiririk
+kontsultatu. Ez da udal-langileen deialdirik eta haren hautaketa-agiri
+ofizialik egiaztatu; ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko
+estaldurak `pending` jarraitzen du. BONeko 2.1 atalaren azken 90 eguneko
+jarraipen agregatuak ez du zuzeneko estaldura osoa frogatzen, eta berrikuspen
+honen emaitzak ez du lanpostu hutsik eza frogatzen. HTTPS kontsultetan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.496 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Murillo el Cuenderen izenarekin bat datorren fitxarik ez du
+aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
