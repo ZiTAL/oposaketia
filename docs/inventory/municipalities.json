@@ -10628,16 +10628,17 @@
     "name": "SANGÜESA / ZANGOZA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31216",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sanguesa-culture-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko kultura-, turismo- eta jai-laguntzako udal-eskaintza historiko bakarra konektatuta; zuzeneko enplegu-artxiboaren eta egoitzaren gainerako estaldura falta da.",
     "aliases": [
       "Sangüesa / Zangoza"
     ],
@@ -10664,6 +10665,12 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:32:54Z",
+      "url": "https://www.sanguesa.es/noticias/oferta-de-empleo-temporal-para-apoyo-de-la-actividad-cultural-turistica-y-de-festejos-en-sanguesa-zangoza-2/",
+      "outcome": "connected-partial",
+      "note": "The official municipal page (HTTP 200; SHA-256 8709bb80f3378e32915f47a70d73e62cd0677394e3ff59ec4e42a8e9209228d6) names the Ayuntamiento as employer, describes a temporary cultural/tourism/festival support post without an explicit vacancy count, requires SNE-NL registration before 2026-05-21, and gives a separate documented-CV window of 2026-05-25 to 2026-06-02. Its linked selection process and scoring document is a retrieved Word .doc (SHA-256 59548512123ea6f8d4040773ad61f75c6b9e95cbae758090371f78937956c6df); the linked announcement is a retrieved .docx (SHA-256 a7e78b55efffecb368a029081e0d7b2551058da3ac5d67313761704e03a1d2a7). The official /tablon/ page (HTTP 200; SHA-256 632a4c4495e359caf23e9386f447b03bd68ba8247c303c5109ca5a3af0fd7833) separately lists 2024 selections whose issuer is the autonomous municipal residence; they are excluded from this municipality call. robots.txt permits retrieval. The connector covers only this historical call, with unknown formal education and no invented syllabus; current vacancies or complete coverage are not inferred."
     }
   },
   {

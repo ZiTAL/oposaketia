@@ -6714,3 +6714,30 @@ jarraitzen du. Aurreko katalogo-auditoriako zero bat-etortzeek eta webguneko
 emaitzak ez dute deialdirik eza frogatzen.
 2026-12-02ko inbentario-auditoriak 2.513 katalogo-fitxa eta 895 sarrera
 aztertu ditu; San Martín de Unxen bat-etortzerik ez du aurkitu.
+
+## Sangüesa / Zangoza: 2026ko kultura-laguntzako udal-eskaintza
+
+2026-12-02an [udalaren 2026ko maiatzaren 8ko eskaintza](https://www.sanguesa.es/noticias/oferta-de-empleo-temporal-para-apoyo-de-la-actividad-cultural-turistica-y-de-festejos-en-sanguesa-zangoza-2/)
+zuzenean eskuratu da (HTTP 200; SHA-256
+`8709bb80f3378e32915f47a70d73e62cd0677394e3ff59ec4e42a8e9209228d6`).
+Udalak kultura, turismo eta jaietako laguntzaile teknikoaren aldi baterako
+lanpostua eskaintzen du. SNE-NLn izena emateko azken eguna 2026-05-21 zen;
+curriculum dokumentatua 2026-05-25etik 2026-06-02ra aurkeztu behar zen.
+[Hautaketa-prozesuaren eta baremoaren Word agiria](https://www.sanguesa.es/wp-content/uploads/2026/05/PROCESO-DE-SELECCION-Y-BAREMO.doc)
+(SHA-256 `59548512123ea6f8d4040773ad61f75c6b9e95cbae758090371f78937956c6df`)
+eta [eskaintzaren iragarkiaren DOCX agiria](https://www.sanguesa.es/wp-content/uploads/2026/05/Anuncio-Presentacion-Oferta-Empleo.docx)
+(SHA-256 `a7e78b55efffecb368a029081e0d7b2551058da3ac5d67313761704e03a1d2a7`)
+udal-orriko esteketatik eskuratu dira. `robots.txt` arauek orri eta agiri horien
+kontsulta baimentzen dute.
+
+`sanguesa-culture-2026` konektoreak fitxa historiko bakarra eman du zuzeneko
+kontsultan. Orriaren identitatea, bi epe desberdinak eta bi agirien hashak
+egiaztatzen ditu. Ez da gutxieneko titulaziorik edo gai-zerrenda zenbakiturik
+ondorioztatzen; Word formatuko hautaketa-agiriaren gainerako baldintzak
+jatorrizko agirian kontsultatzeko gelditzen dira. [Udal-iragarki taulak](https://www.sanguesa.es/tablon/)
+2024ko bi hautaketa ere zerrendatzen ditu, baina San Vicente de Paúl udal
+egoitza autonomoa da haien deitzailea; ez dira konektore honen udal-fitxetan
+sartu. Udalaren gainerako deialdien eta egoitzako iragarkien estaldura oraindik
+egiaztatzeko dago. Fitxa bakarraren esportazioarekin egindako inbentario-auditoriak
+895 sarreretatik Sangüesan bat-etortze bakarra erakutsi du; ez da katalogo
+osoaren auditoria, eta ez du aurreko `recordEvidence` eremua ordezkatu.
