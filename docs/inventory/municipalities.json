@@ -8502,7 +8502,7 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
+      "reviewedAt": "2026-12-02T22:07:53Z",
       "url": "https://ayuntamiento.monteagudo.es/category/empleo/",
       "outcome": "municipal-call-connected-partial-other-employers-excluded",
       "note": "The Navarra local-entity registry returned HTTP 200 and identifies the town hall website. The municipal home page, employment category, 2026 municipal notice, its signed bases PDF, and robots.txt returned HTTP 200 with verified TLS. The notice links the signed PDF, which explicitly names Ayuntamiento de Monteagudo as employer, two temporary auxiliary-services workers, B driving licence, and the 1 June 2026 13:45 application deadline; no minimum academic qualification or syllabus was published. The category also lists a 2026 lifeguard call; its official bases name the Barillas–Monteagudo–Tulebras grouping as employer, not the municipality alone. Calibus entries are likewise a separate administrative-services grouping. This connector covers the one verified municipal call only, not the complete archive or current vacancies.",
@@ -11881,6 +11881,12 @@
       "checkedAt": "2026-11-18T15:00:25.462Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://sedeelectronica.urraulbajo.es/",
+      "outcome": "source-access-limited",
+      "note": "The municipal website https://www.urraulbajo.es/ reset the HTTPS connection (curl 35). The official electronic-office home returned HTTP 200 (SHA-256 8195b8024e5357551357ced92684d68a3d8b34bdec9247a7b133d7fda93aa3a0) and identifies Urraúl Bajo, NIF P3124200A. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the board and its documents were not crawled. An indexed official Navarra PDF records a joint Urraúl Alto/Urraúl Bajo temporary secretariat/intervention selection with applications ending 27 November 2023, but direct retrieval of that PDF returned HTTP 502, so it is not a dependable scraper source. Navarra Resolution 237/2026 records an appointment from existing applicant lists for the joint secretariat post, not a new public application call. No current municipal call and its official selection documents could be directly verified. Direct employment coverage remains pending; this does not establish an absence of vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

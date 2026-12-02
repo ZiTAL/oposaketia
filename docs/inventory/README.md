@@ -7309,3 +7309,24 @@ gaurko lanpostu hutsak ez daude egiaztatuta; egoera `connected-partial` da.
 
 Fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Urraúl
 Alto bakarrik parekatu du; hori ez da katalogo osoaren auditoretza.
+
+## Urraúl Bajo: udal-iturrien sarbide mugatua
+
+2026-12-02an [udal-webguneak](https://www.urraulbajo.es/) HTTPS konexioa
+berrezarri du (curl 35). [Egoitza elektronikoaren hasierako orria](https://sedeelectronica.urraulbajo.es/)
+eskuragarri egon da (HTTP 200; SHA-256 `8195b8024e5357551357ced92684d68a3d8b34bdec9247a7b133d7fda93aa3a0`)
+eta Urraúl Bajo, `P3124200A` IFZa, identifikatzen ditu. Egoitzako
+[`robots.txt`](https://sedeelectronica.urraulbajo.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez dira iragarki-taula edo hango
+agiriak arakatu.
+
+[Nafarroako Gobernuaren 2023ko oinarri historikoen PDFak](https://www.navarra.es/NR/rdonlyres/00077654/fikbyujvotoidhhxvkojtxtikvhfopol/CONDICIONADOBASESURRAULALTOYURRAULBAJO.pdf)
+Urraúl Alto eta Urraúl Bajoko idazkaritza-kontuhartzailetzaren aldi baterako
+hautaketa bateratua jasotzen du, 2023-11-27ko eskaera-epearekin. PDFaren
+indexatutako testua egiaztatu da, baina zuzeneko kontsultak HTTP 502 itzuli du;
+ez da bilketa automatiko fidagarritzat hartu. [237/2026 Ebazpenak](https://cpi.navarra.es/documents/22723707/49739251/-R%2B237_2026%2BDesignaci%C3%B3n%2BAgrupaci%C3%B3n%2Bde%2Bayuntamientos%2B%2BUrr%C3%A1ul%2BAlto%2By%2BUrra%C3%BAl%2BBajo%2B%281%29.pdf/04a7fbbd-69e1-f318-d572-6f00cd26d478?t=1787233680666)
+aurreko izangaien zerrendetatik egindako izendapena jasotzen du, ez eskaera
+irekiko deialdi berria. Gaurko udal-deialdi bat eta haren agiri ofizialak ezin
+izan dira zuzenean egiaztatu; egoera `pending` da, eta ez da hutsunerik ez
+dagoela ondorioztatzen.
