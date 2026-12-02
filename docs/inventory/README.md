@@ -6186,3 +6186,29 @@ ez da gehitu eta zuzeneko estaldura `pending` da. 2026-12-02ko
 inbentario-auditoriak 2.504 katalogo-fitxa eta 895 sarrera aztertu ditu;
 Olórizekin bat datorren fitxarik ez du aurkitu. Horrek ez du lanpostu hutsik
 eza frogatzen.
+
+## Cendea de Olza / Oltza Zendea: 2025eko lorezaintza-plaza
+
+2026-12-02an [udalaren hautaketa-orria](https://www.ayuntamientoolza.com/convocatoria-para-la-provision-por-concurso-oposicion-de-una-plaza-del-puesto-de-trabajo-de-servicios-multiples-jardineria/)
+(HTTP 200; SHA-256 `39f0457a9b227c254a0b464e367ec53c10f4f3b72fe9447e806210c1113802d8`)
+eta [BON 2025/159/10eko jatorrizko oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2025/159/10)
+(HTTP 200; SHA-256 `ef04c7ca426c2d61df27a3b7fcc83847e1398d8d259081794e58778deeff238b`)
+zuzenean egiaztatu dira. [Udalaren robots.txt](https://www.ayuntamientoolza.com/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `ca7204c1a5c595e4c282577629f848a6cf89a813d3fdd33d98128b7133743426`)
+orri publikoak baimentzen ditu. HTTPS kontsultetan konfiguratutako CA ziurtagiria
+egiaztatu da.
+
+BONek zerbitzu anitzetako lorezaintza-peoiaren lan-kontratu finkoko plaza bat,
+txanda librea eta aldi baterako zerrendak argitaratzen ditu. DBH, Eskola
+Graduatua edo erdi-mailako LH eta B gidabaimena eskatzen dira; euskara meritua
+da. II. eranskinean hamar gai daude. Eskaerak aurkezteko epea argitalpenaren
+biharamunetik 20 egun naturalekoa zen; ez da amaiera-data absoluturik
+ondorioztatu. Epea itxita dago.
+
+`olza-gardening-2025` konektorearen benetako kontsultak fitxa historiko bat
+eman du, gorabeherarik gabe. Konektoreak BONeko erakundea, oinarriak eta hamar
+gaiak egiaztatzen ditu. Prozesu hori bakarrik estaltzen du: udal-orriko beste
+deialdiak, ondorengo emaitzak eta egoitza elektronikoa kanpoan daude. Fitxa
+bakar horren esportazioarekin egindako inbentario-auditoriak 895 sarrera
+aztertu eta udalerri honetan erregistro bat aurkitu du; ez da katalogo osoaren
+auditoria.

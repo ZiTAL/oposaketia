@@ -154,6 +154,7 @@ import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
 import {scrapeOchagaviaServices2025} from './scrapers/ochagavia-services-2025';
 import {scrapeOlazti} from './scrapers/olazti';
 import {scrapeOliteMusic2023} from './scrapers/olite-music-2023';
+import {scrapeOlzaGardening2025} from './scrapers/olza-gardening-2025';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
 export async function recordReport(report:SourceReport) {
   if(!process.env.DATABASE_URL)return;
@@ -180,6 +181,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
         const extractors:Record<string,()=>Promise<Call[]>>={
           olazti:()=>scrapeOlazti(client,now),
           'olite-music-2023':()=>scrapeOliteMusic2023(client,now),
+          'olza-gardening-2025':()=>scrapeOlzaGardening2025(client,now),
           ...Object.fromEntries(Object.keys(accordionMunicipalities).map(id=>[id,()=>scrapeMunicipalAccordions(client,id as AccordionMunicipality,now,warn)])),
           ribera:()=>scrapeRibera(client,now,warn),
           mairaga:()=>scrapeMairaga(client,now,warn),
