@@ -7418,3 +7418,32 @@ Bilaketa ofizialetan ez da Utergaren udal-deialdi bat eta haren hautaketa-agiri
 zuzenean egiaztagarriak identifikatu. Ez da konektorerik gehitu; zuzeneko
 estaldurak `pending` jarraitzen du, eta horrek ez du lanpostu hutsik ez dagoela
 frogatzen.
+
+## Uztárroz / Uztarroze: 2026ko zerbitzu anitzetako kontratazio-zerrenda
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2470000)
+zuzenean kontsultatu da (HTTP 200; SHA-256 `4d657923889c4d5054e86e3a4192401be1c6e7f6d358a349f8b5f8d804ad2f8a`).
+Uztárroz / Uztarroze, `2470000` kodea eta `P3124700J` IFZa baieztatzen ditu;
+web-eremua hutsik dago. [Udalaren hasierako orria](https://uztarroz.es/)
+eskuragarri dago (HTTP 200; SHA-256 `c98e9c3c70d1772d2d900ebb328e81d1555671878bbfcc6c380b28b86a5d5b8d`).
+`robots.txt` fitxategiak (HTTP 200) argitalpen publikoa eta PDFa irakurtzea
+baimentzen du; postuen sitemapak deialdiaren orria zerrendatzen du.
+
+[2026-04-16ko udal-iragarkiak](https://uztarroz.es/2026/04/16/concurso-oposicion-para-creacion-de-listas-de-contratacion-puesto-de-servicios-multiples/)
+(HTTP 200; SHA-256 `e69a50044469b37dd6572e9dfab599db4e01c9f0c201cc938b7f54eed71a6615`)
+[udal-oinarri PDFa](https://uztarroz.es/wp-content/uploads/2026/04/CONVOCATORIA-SERV.MULTIPLES.-UZTARROZ.pdf)
+(HTTP 200; SHA-256 `97629f151a561c167e5d1041594b08dace18b6bb5d67650c59820214898c0697`)
+eta [BON 2026/73/18 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/73/18)
+(HTTP 200; SHA-256 `d901a8d711e358d56357c097ffcc1dcc6e630458ce59c9f3461f38fc3f8f3448`)
+lotzen ditu. Oinarriek E mailako lanaldi osoko aldi baterako kontratazio-zerrenda,
+Eskola Graduatua/DBH/FPI, B gidabaimena eta II. eranskineko 12 gaiak jasotzen
+dituzte. BON 2026-04-16an argitaratu da eta zazpi egun naturaleko eskaera-epea
+ezartzen du; ez da azken egun absoluturik kalkulatzen. Zerrendaren bost urteko
+indarraldia ez da izen-emate irekia, eta ez da plaza kopururik ondorioztatzen.
+
+`uztarroz-services-2026` konektoreak itxitako deialdi historiko hori bakarrik
+jasotzen du, hiru iturriak berriro irakurrita eta oinarrien PDFaren egitura
+egiaztatuta. Benetako bilketak fitxa bat eman du, gorabeherarik gabe;
+895 erakunderen aurkako auditoria isolatuak Uztárroz / Uztarroze bakarrik
+parekatu du. Ez da katalogo bizi osoaren auditoria, eta ez ditu udalaren beste
+deialdiak edo gaurko hutsuneak estaltzen.
