@@ -11205,7 +11205,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "The Navarra local-entity registry identifies Tirapu as a simple municipality (NIF P3122900H) and publishes its electronic office as the website (HTTP 200; SHA-256 5900ab4a9ae16af9df4e8330953d21f2ac4f2e97e43f0460b9b96c5806ba6d62). The office /info.0 self-redirects with HTTP 302, and / and /info lead to the same loop; 50 redirects yielded no page content. Its robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only the landing and information paths, so the notice board was not crawled. BON 2022/246/38 (HTTP 200; SHA-256 c5d4bb5fe75c4f43cf878d3e2b7c3aad591a0debde1ca4bae94e7cc9b98b002d) is a 2023 staffing record stating that four administrative posts are held by Valdizarbe administrative-association personnel; it is not a selection call or application document. Targeted BON searches did not verify a Tirapu municipal staff call with official selection bases. No scraper or catalogue record was added; direct coverage remains pending. Neither this review nor the 90-day BON aggregate window proves no vacancies or complete historical coverage.",
     "aliases": [
       "Tirapu"
     ],
@@ -11226,10 +11226,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live audit of 2519 catalogue calls against all 895 inventory entities found no Tirapu match. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://tirapu.sedelectronica.es/info.0",
+      "outcome": "municipal-employment-source-redirect-loop",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2290000",
+      "electronicOfficeRobotsUrl": "https://tirapu.sedelectronica.es/robots.txt",
+      "officialStaffingNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/246/38",
+      "note": "The official electronic office self-redirects on /info.0; / and /info also lead there. robots.txt disallows notice-board crawling. The verified BON staffing notice is not a call. No municipal call with official selection documents was verified; direct coverage remains pending."
     }
   },
   {

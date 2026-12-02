@@ -6967,3 +6967,33 @@ lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
 2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Tiebas-Muruarte de Reta izenarekin ez du bat datorren fitxarik
 aurkitu.
+
+## Tirapu: egoitza elektronikoaren birbideratze-begizta
+
+2026-12-02an Nafarroako [toki-entitateen erregistroko Tirapuren fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2290000)
+zuzenean kontsultatu da (HTTP 200; SHA-256
+`5900ab4a9ae16af9df4e8330953d21f2ac4f2e97e43f0460b9b96c5806ba6d62`).
+Udalerri soil gisa identifikatzen du, NIF `P3122900H` duela, eta
+[`https://tirapu.sedelectronica.es/info.0`](https://tirapu.sedelectronica.es/info.0)
+argitaratzen du webgune gisa. Egoitzako `/info.0` eskaerak bere burura
+birbideratzen du (HTTP 302); `/` → `/info` → `/info.0` bideak ere begizta
+berean amaitzen du. Gehienezko 50 birbideratzetara iritsi da, edukirik jaso
+gabe. [Egoitzako `robots.txt`](https://tirapu.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasierako eta informazio-orriak bakarrik baimentzen ditu; ez da iragarki-taula
+arakatu.
+
+[BON 2022/246/38ko plantilla organikoak](https://bon.navarra.es/es/anuncio/-/texto/2022/246/38)
+(HTTP 200; SHA-256
+`c5d4bb5fe75c4f43cf878d3e2b7c3aad591a0debde1ca4bae94e7cc9b98b002d`)
+idazkaritza, kontu-hartzailetza eta bi ofizial administrari lanpostu
+Valdizarbeko Zerbitzu Administratiboen Mankomunitateko langileek betetzen
+dituztela dio. Plantilla ez da hautaketa-deialdia, eta ez du eskabide-eperik
+edo hautaketa-oinarririk ematen. BONeko bilaketa zuzenduek ez dute Tirapu
+udalaren langile-deialdi bat haren oinarri ofizialekin batera egiaztatu.
+Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko estaldurak `pending`
+jarraitzen du. Berrikuspen honek eta BONeko 90 eguneko bilketak ez dute
+lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
+2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Tirapurekin ez du bat datorren fitxarik aurkitu.
