@@ -10299,12 +10299,13 @@
     "name": "ROMANZADO / ERROMANTZATUA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31209",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "romanzado-admin-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -10330,10 +10331,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:35.047Z",
-      "url": "https://romanzado-erromantzatua.eus/ofertas-de-empleo",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-02T11:44:19Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/45",
+      "outcome": "connected-partial",
+      "note": "The municipal employment pages /ofertas-de-empleo (HTTP 200; SHA-256 35561cd1ecbc44da18434e30a6dc01500408df1e4d7d29c313ce758becf218df) and /ofertas-de-empleo-2 (HTTP 200; SHA-256 4a0d69499806bab8b5f6e426e8d4579226ab02c55e779ab45993ce348860407e) were retrieved over HTTPS. The first is empty; the second republishes regional, private and other municipalities' jobs and does not establish Romanzado as their employer. The official BON 2022/247/45 notice and its bases were retrieved directly (HTTP 200; SHA-256 bc3697d7b73d049d7c48278802bdf4b48d74d351f4c774a034eed3718c1b39a3). Resolution 43/2022 approves a merit competition for one permanent municipal auxiliary administrative post at 50% working time, level D, requiring Graduado Escolar, first-degree vocational training or equivalent. Applications had 15 calendar days from the day after BON publication; no absolute deadline is inferred. Annexes II and III are application and merit forms, not an exam syllabus. The single historic call was scraped with no incident. This does not cover other municipal calls or establish current vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

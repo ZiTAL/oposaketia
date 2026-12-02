@@ -6559,3 +6559,30 @@ lanpostu hutsak estaltzen. Fitxa bakarraren esportazioarekin egindako
 inbentario-auditoriak 895 sarreretatik Ribaforadan bat-etortze bakarra
 erakutsi du; emaitza ez da katalogo osoaren auditoria, eta ez du lehengo
 `recordEvidence` eremua ordezkatu.
+
+## Romanzado / Erromantzatua: 2022ko administrari laguntzailearen egonkortzea
+
+2026-12-02an [udalaren enplegu-orria](https://romanzado-erromantzatua.eus/ofertas-de-empleo)
+(HTTP 200; SHA-256 `35561cd1ecbc44da18434e30a6dc01500408df1e4d7d29c313ce758becf218df`)
+eta [bigarren enplegu-orria](https://romanzado-erromantzatua.eus/ofertas-de-empleo-2)
+(HTTP 200; SHA-256 `4a0d69499806bab8b5f6e426e8d4579226ab02c55e779ab45993ce348860407e`)
+zuzenean kontsultatu dira. Lehena hutsik dago; bigarrenak inguruko,
+beste udal batzuetako eta enpresa pribatuetako eskaintzak ere biltzen ditu.
+Webgunean argitaratzeak ez du Romanzado deitzailea dela frogatzen.
+
+[BON 2022/247/45eko udal-deialdiak eta oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2022/247/45)
+(HTTP 200; SHA-256 `bc3697d7b73d049d7c48278802bdf4b48d74d351f4c774a034eed3718c1b39a3`)
+43/2022 ebazpena eta I. eranskina dituzte: administrari laguntzailearen
+lan-erregimen finkoko plaza bat, % 50eko lanaldia eta D maila. Eskola
+Graduatua, lehen mailako LH edo baliokidea eskatzen da. Merezimendu-lehiaketa
+da; II. eta III. eranskinak eskabide- eta merezimendu-formularioak dira,
+ez azterketako gai-zerrenda. Eskabideetarako 15 egun naturaleko epe erlatiboa
+amaitu da; ez da azken egun absoluturik kalkulatu.
+
+`romanzado-admin-2022` konektoreak fitxa historiko bakarra eman du zuzeneko
+kontsultan, gorabeherarik gabe. Ez ditu udaleko beste deialdiak, enplegu-
+orriko beste deitzaileak edo egungo lanpostu hutsak estaltzen. Webguneko eta
+BONeko `robots.txt` arauek kontsultatutako bideak baimentzen dituzte.
+Fitxa bakarreko esportazioarekin egindako inbentario-auditoriak 895 sarreretatik
+Romanzadon bat-etortze bakarra erakutsi du; ez da katalogo osoaren auditoria,
+eta ez du aurreko `recordEvidence` eremua ordezkatu.
