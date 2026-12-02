@@ -6859,3 +6859,42 @@ zuzeneko udal-estaldurak `pending` jarraitzen du.
 
 2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Sartagudarekin bat datozen hiru fitxak `euskadi` iturrikoak dira.
+
+## Sesma: 2019ko udal-deialdi historikoa, HTTPS ziurtagiriaren muga
+
+2026-12-02an [Nafarroako toki-entitateen direktorioko Sesmaren fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2240000)
+(HTTP 200; SHA-256 `de83a23fea22b4eccc46e7ec0adc9e82bfb93e1fac7d6430382713741df76570`)
+eta bertan adierazitako [udal-webgunea](https://www.aytosesma.es/) (HTTP 200;
+SHA-256 `9a3e35ee286aa7c8bc40ec19891772f37b5fa86fdfdd56fd724218639c331303`)
+berrikusi dira. [Albisteen artxiboak](https://www.aytosesma.es/noticias.php)
+(HTTP 200; SHA-256 `24c9b9b2a4b9c1d30fd15178b4f939f30d4f48255748e0f77be76e62097bb151`)
+2019-11-11ko [udal-deialdiaren albistea](https://www.aytosesma.es/noticia.php?id=425)
+lotzen du (HTTP 200; SHA-256 `0a5aeaf7fdf9e4a3e77a352b57a9c412105fa08f0a7eae7f2f464e32ba7c96c5`).
+Albisteak [sinatutako hautaketa-oinarrien PDFa](https://www.aytosesma.es/img/noticias/adjunto425.pdf)
+eskaintzen du (HTTP 200; SHA-256 `77730faf84bb06891fddf70225e93967955e1eaeb169771ed6b0761850867910`).
+Agiriak udalaren zerbitzu anitzeko langilearen aldi baterako plaza bat,
+lehiaketa-oposizioa, DBHko graduatua, Eskola graduatua, erdi-mailako LH edo
+baliokidea, B gidabaimena eta III. eranskineko gai-zerrenda jasotzen ditu.
+Eskabideetarako epea BONeko
+argitalpenaren biharamunetik 30 egun naturalekoa zen; ez da azken egun
+absoluturik ondorioztatu. Albiste hau historikoa da, eta ez du gaurko
+izen-emate irekirik adierazten.
+
+Ohiko HTTPS eskaerek ziurtagiri-katea ezin izan dute egiaztatu, udal-webgunean
+eta direktorioan. Goiko HTTP erantzunak ziurtagiri-egiaztapena desgaituta
+eskuratu dira; hashak erantzunen edukia identifikatzen du soilik. Udalaren
+`robots.txt` eskaerak 404 eman du (SHA-256
+`d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3`).
+Egoitzako [`robots.txt`](https://aytosesma.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+hasierako orritik kanpoko bideak baztertzen
+dituzte; ez da iragarki-taula arakatu. Udal-artxiboko egoitzaz kanpoko
+albisteak ere LASEMEren enpresa-eskaintzak eta udalaz bestelako egoitza baten
+eskaintza jasotzen ditu; ez dira udal-deialdi gisa esleitu. Ziurtagiriaren
+mugagatik eta egungo deialdi egiaztaturik gabe, ez da produkzioko scraperrik
+edo katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending` jarraitzen du;
+berrikuspen honek ez du gaurko lanpostu hutsik eza frogatzen.
+
+2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Sesmarekin ez du bat datorren fitxarik aurkitu.

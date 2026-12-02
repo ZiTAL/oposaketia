@@ -10990,10 +10990,18 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02T16:05:52.296Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live audit of 2519 catalogue calls against all 895 inventory entities found no Sesma match. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T16:06:21Z",
+      "url": "https://www.aytosesma.es/noticia.php?id=425",
+      "outcome": "historical-call-verified-access-limited",
+      "note": "The official local-entity directory identifies www.aytosesma.es as Sesma’s site (HTTP 200; SHA-256 de83a23fea22b4eccc46e7ec0adc9e82bfb93e1fac7d6430382713741df76570). The municipal news archive (HTTP 200; SHA-256 24c9b9b2a4b9c1d30fd15178b4f939f30d4f48255748e0f77be76e62097bb151) dates the linked call to 2019-11-11. The municipal article (HTTP 200; SHA-256 0a5aeaf7fdf9e4a3e77a352b57a9c412105fa08f0a7eae7f2f464e32ba7c96c5) links signed selection bases (PDF HTTP 200; SHA-256 77730faf84bb06891fddf70225e93967955e1eaeb169771ed6b0761850867910) for one temporary multi-service employee vacancy, with ESO graduate, school graduate, intermediate vocational training or equivalent, B driving licence, a 30-calendar-day period from the day after BON publication, and syllabus in annex III. No absolute deadline or current open application is inferred. Normal HTTPS certificate verification failed for the municipal site and the directory in this environment; the stated responses were obtained only with verification disabled. The municipal robots.txt returned 404 (SHA-256 d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3). Sede robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows paths beyond its home page, so no notices board was crawled. Other archive items include a private-sector LASEME offer and a separate residence offer, not assigned to the municipality. No production scraper or catalogue record is added; direct coverage remains pending and absence of current vacancies is not established.",
+      "archiveUrl": "https://www.aytosesma.es/noticias.php",
+      "basesUrl": "https://www.aytosesma.es/img/noticias/adjunto425.pdf"
     }
   },
   {
