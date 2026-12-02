@@ -6772,3 +6772,33 @@ deialdirik eza frogatzen.
 
 2026-12-02ko inbentario-auditoriak 2.514 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Sansolen bat-etortzerik ez du aurkitu.
+
+## Santacara: BONeko oinarriak egiaztatuta, zuzeneko sarbide mugatua
+
+2026-12-02an [BON 2025/202/22ko udal-deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2025/202/22)
+kontsultatu dira (HTTP 200; HTMLaren SHA-256
+`ba3236c84aeaab37da4efd55fd8174979910bb158f5a8c88a675ac0e31373d1f`).
+2025eko urriaren 9an argitaratutako deialdiak zerbitzu anitzeko bi lanpostu
+bereizten ditu: D mailako funtzionario-plaza bat, Graduado Escolar, LH I edo
+baliokidea eskatzen duena, eta E mailako lan-kontratu finkoko plaza bat,
+Certificado de Escolaridad edo baliokidea eskatzen duena. B gidabaimena
+biendako baldintza da. 15. atalak gai-zerrenda jasotzen du, eta I. eranskinak
+plazen ezaugarriak zehazten ditu. Eskaerak aurkezteko epea argitalpenaren
+biharamunetik 30 egun naturalekoa zen; ez da azken egun absoluturik kalkulatu.
+
+BONeko edukia bilatzailearen arakatzean ere ikusgai zegoen. Lan-ingurune
+honetako zuzeneko HTTPS kontsultak, ordea, proxyaren ziurtagiri-katea ezin
+egiaztatuta gelditu dira; goiko HTTP erantzuna ziurtagiri-egiaztapena
+desgaituta jaso da. [BONeko robots.txt](https://bon.navarra.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256
+`8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32`)
+ez du `/es/anuncio/` bidea baztertzen.
+[Direktorioan agertzen den udal-webguneak](https://www.santacara.es/)
+konexioa berrezarri du. [Udalaren egoitza elektronikoak](https://santacara.sedelectronica.es/)
+hasierako orria erakutsi du, baina haren `robots.txt` arauek gainerako
+bideak baztertzen dituzte; ez da iragarki-taula arakatu.
+
+Ez da produkzioko scraperrik edo katalogo-fitxarik gehitu, ohiko
+ziurtagiri-egiaztapenarekin BONeko edukia eta udalaren webgunea eskuratu ezin
+izan direlako. Zuzeneko estaldurak `pending` jarraitzen du. Deialdi historiko
+horrek ez du udalaren enplegu-iturri osoa edo egungo lanpostu hutsak frogatzen.
