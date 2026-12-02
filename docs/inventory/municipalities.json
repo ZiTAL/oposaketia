@@ -10553,6 +10553,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:03:59Z",
+      "url": "https://sedeelectronica.salinasdeoro.es/",
+      "outcome": "official-sede-notice-board-disallowed-no-selection-bases-verified",
+      "note": "The Navarra local-entity directory directly confirmed official code 2140000 and www.salinasdeoro.es (HTTP 200). HTTPS requests to the listed www site reset the connection; the bare domain returned a proxy HTTP 502. The municipality's electronic office home page and service catalogue were directly retrieved (HTTP 200), identifying SALINAS DE ORO / JAITZ, but neither showed an employment selection call. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the linked notice board was not crawled. BON 2022/246/36 (HTTP 200; HTML SHA-256 a3e320f0d000cd720d2443f1e5a9a840bfae1875483f1ea0ff74ea97cbd03683) is the municipality's initial 2023 staffing-list notice, not selection rules. No municipal call with complete official selection documents, deadline, requirements or syllabus was verified. No scraper or catalogue record was added. Direct employment coverage remains pending; this review and the existing zero catalogue matches do not prove absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

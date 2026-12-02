@@ -6631,3 +6631,30 @@ egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko estaldurak
 `pending` jarraitzen du. Aurreko katalogo-auditoriako BONeko bat-etortze
 bakarrak ez du Saldiasen deialdi propioa, estaldura osoa edo lanposturik eza
 frogatzen.
+
+## Salinas de Oro / Jaitz: egoitzako iragarki-taula ezin da arakatu
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko
+fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2140000)
+udalerria eta direktorioan agertzen den `www.salinasdeoro.es` helbidea
+baieztatu ditu (HTTP 200). Webgune horretarako HTTPS konexioa berrezarri da;
+`salinasdeoro.es` domeinu hutsak proxyaren HTTP 502 erantzuna eman du.
+
+Udalaren [egoitza elektronikoaren hasierako orria](https://sedeelectronica.salinasdeoro.es/)
+eta [zerbitzuen katalogoa](https://sedeelectronica.salinasdeoro.es/catalogoservicios.aspx)
+zuzenean eskuratu dira (HTTP 200). Biek Salinas de Oro / Jaitz identifikatzen
+dute, baina ez dute egiaztatutako hautaketa-deialdirik erakusten.
+[Egoitzako `robots.txt` fitxategiak](https://sedeelectronica.salinasdeoro.es/robots.txt)
+(HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea debekatzen du; ez da estekatutako iragarki-taula
+arakatu. HTTPS ziurtagiria konfiguratutako CArekin egiaztatu da.
+
+[BON 2022/246/36ko udal-iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2022/246/36)
+zuzenean eskuratu da (HTTP 200; HTMLaren SHA-256
+`a3e320f0d000cd720d2443f1e5a9a840bfae1875483f1ea0ff74ea97cbd03683`).
+2023ko plantilla organikoaren hasierako onespena da, ez hautaketa-oinarriak.
+Ez da udal-deialdirik egiaztatu oinarri ofizial osoekin; hortaz, ez da
+scraper edo katalogo-fitxarik gehitu. Eskakizunak, epea eta gai-zerrenda
+ez dira ondorioztatu. Zuzeneko estaldurak `pending` jarraitzen du. Aurreko
+auditoriako zero bat-etortzeek eta sarbide-mugek ez dute lanpostu hutsik eza
+frogatzen.
