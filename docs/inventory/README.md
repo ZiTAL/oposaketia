@@ -7097,3 +7097,32 @@ Tudelaren izenarekin 52 fitxa parekatu ditu konektore berria inportatu aurretik.
 Izen-parekatzeak argitaratzailea edo lanlekua ere adieraz dezake, eta CPENeko
 parekatzeak banan-banan egiaztatu behar dira. Kopuruak ez du zuzeneko udal-atariaren
 estaldura osoa frogatzen.
+
+## Tulebras: 2024ko zerbitzu anitzeko lanpostua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2330000)
+kontsultatu da (HTTP 200; SHA-256 `0acb73eb771c3db5001f2302095985990aa84ec69fe7891c3ed4d015b93f1b26`).
+Tulebrasko udalaren NIF `P3123300J` eta `www.tulebras.es` webgunea argitaratzen
+ditu. [Udalaren `decreto-resolucion` orriak](https://www.tulebras.es/decreto-resolucion/)
+(HTTP 200; SHA-256 `d2bad4f87ce7bed0bbf2449a5fbfc63fc487e3048675eca11b6ea74d21e08506`)
+[oinarrien PDF ofiziala](https://www.tulebras.es/wp-content/uploads/Pliego-Bases-Convocatoria-Concurso-Oposicion-Servicios-Multiples-Tulebras.pdf)
+lotzen du (HTTP 200; SHA-256 `af144ac2ce7db86614bd4c2c8ce31512b797acadd9a401e93fbd768eeb78b309`).
+Udalaren [`robots.txt`](https://www.tulebras.es/robots.txt) fitxategiak (HTTP 200;
+SHA-256 `ebd575809c0ab9dd0b80519f9f3d3f503d14845847e4917fb08d1bb6b6d88a6a`)
+arakatzea baimentzen du. Kontsultetan konfiguratutako CArekin TLS egiaztatuta zegoen.
+
+[BON 2024/150/21eko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/150/21)
+(HTTP 200; SHA-256 `61508440b1521512cb7d09319e0a1c3e5212ad984a5464f72dfe7037e66e58a6`)
+2024-06-25eko alkatetza-dekretua, zerbitzu anitzeko lanpostu laboral finko bat
+(D maila), izangaien aldi baterako zerrenda, DBHko edo Eskola Graduatuko titulua,
+erdi-mailako LH edo baliokidea, B gidabaimena eta II. eranskineko 18 gaiak jasotzen
+ditu. Eskabideetarako 15 egun natural ematen ditu argitalpenaren biharamunetik;
+ez da azken egun absoluturik kalkulatu. `tulebras-services-2024` konektoreak
+BON eta udalaren PDFa egiaztatu eta itxitako fitxa historiko bakarra berreskuratu
+du, intzidentziarik gabe.
+
+Konektoreak ez ditu Tulebrasko beste prozesuak edo Monteagudo-Barillas-Tulebras
+udal-elkartearen deialdiak estaltzen. Berrikuspenak ez du egungo inskripzioa irekita
+dagoela edo udal-artxibo osoa estalita dagoela frogatzen. Konektorearen fitxa
+bakarrarekin egindako inbentario-auditoriak 895 sarreretatik Tulebras bakarrik
+parekatu du; hori ez da katalogo osoaren auditoretza.
