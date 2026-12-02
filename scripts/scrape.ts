@@ -147,6 +147,7 @@ import {scrapeElortzibarPolice2026} from './scrapers/elortzibar-police-2026';
 import {scrapeMendaviaCulture2025} from './scrapers/mendavia-culture-2025';
 import {scrapeMirandaDeArgaServices2026} from './scrapers/miranda-de-arga-services-2026';
 import {scrapeMonteagudoServices2026} from './scrapers/monteagudo-services-2026';
+import {scrapeMurchanteServices2026} from './scrapers/murchante-services-2026';
 import {scrapeAparkabisaWorks2026} from './scrapers/aparkabisa-works-2026';
 import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
@@ -268,6 +269,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'mendavia-culture-2025':()=>scrapeMendaviaCulture2025(client,now),
           'miranda-de-arga-services-2026':()=>scrapeMirandaDeArgaServices2026(client,now),
           'monteagudo-services-2026':()=>scrapeMonteagudoServices2026(client,now),
+          'murchante-services-2026':()=>scrapeMurchanteServices2026(client,now),
           'aparkabisa-works-2026':()=>scrapeAparkabisaWorks2026(client,now),
           euskalmet:()=>scrapeEuskalmet(client,now,warn),
           neiker:()=>scrapeNeiker(client,now),

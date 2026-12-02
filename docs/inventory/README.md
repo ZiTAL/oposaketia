@@ -5671,3 +5671,30 @@ ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.491 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Muesen izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Murchante: 2026ko zerbitzu anitzeko bi udal-plaza
+
+2026-12-02an [udalaren 2026ko zerbitzu anitzeko iragarkia](https://www.murchante.es/convocatoria-plazas-funcionario-empleado-servicios-multiples-ayuntamiento-de-murchante/)
+eta [BON 103/2026ko oinarri ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2026/103/31)
+zuzenean kontsultatu dira (biak HTTP 200). BONeko agiriaren SHA-256:
+`12131dc7c52f63a3e9caf6a4653d5813cd3537887de2d5f7116424d3f31b1c1f`.
+Udal-iragarkiak izenburua bakarrik dauka, baina BONek Murchanteko Udala
+identifikatzen du deitzaile, eta hautaketa-oinarri osoak argitaratzen ditu:
+bi zerbitzu anitzeko langile funtzionario, plaza bat txanda irekian eta bestea
+igoera-txandan, D maila, DBHko edo Eskola Graduatuko titulua edo oinarrietan
+zerrendatutako LH baliokideak, B gidabaimena eta II. eranskineko 26 gai.
+Hogei egun naturaleko eskaera-epe erlatibotik ez da amaiera-data absoluturik
+kalkulatu; epea itxita dago 2026-12-02an.
+
+`murchante-services-2026` konektoreak BONeko deialdi bakarra irakurtzen du;
+zuzeneko bilketan fitxa bat eta zero gorabehera eman ditu. Udalak
+[bi administrari-ofizialen albistea](https://www.murchante.es/oferta-empleo-dos-plazas-funcionario-oficial-administrativo-ayuntamiento-murchante/)
+ere argitaratu du, baina orri horrek ez du edukirik edo oinarrien estekarik;
+ez da konektore honetan sartu. Udalak lotutako egoitza elektronikoaren
+[`robots.txt`](https://murchante.sedipualba.es/robots.txt) fitxategiak
+`/tablondeanuncios` bidea baztertzen du; ez da taula kontsultatu.
+`connected-partial` egoerak ez du udal-enplegu osoaren estaldura frogatzen.
+HTTPS kontsultetan konfiguratutako CA ziurtagiria egiaztatu da.
+Konektorearen fitxa bakarrarekin egindako inbentario-auditoriak 895 sarreratik
+Murchanteren bat-etortze bakarra erakutsi du; emaitza hori ez da martxan den
+katalogo osoaren egoera gisa aurkezten.
