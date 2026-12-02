@@ -6104,3 +6104,32 @@ helbideak konexioa eten du egiaztapenean. [Egoitzako lege-oharrak](https://sedee
 Estaldura hasierako bi fitxetara mugatzen da, ez udalaren deialdi guztietara.
 Bi fitxen esportazioarekin egindako inbentario-auditoriak udalerri honentzat bi
 erregistro eta `olazti` iturria aurkitu ditu; ez da katalogo osoaren auditoria.
+
+## Olejua: udal-webgunea eta egoitza elektronikoa berrikusita
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1900000)
+Olejua udalerri soil gisa identifikatu eta `www.olejua.es` argitaratu du
+(HTTP 200; SHA-256 `632905b24a56376e1273be575e3b25cc6f02cd2df3ef5b521ce8e145c9429839`).
+[Udalaren hasierako orria](https://www.olejua.es/) (HTTP 200; SHA-256
+`4c4c8879e08dfce3f17e85489c1440d681f21b11888acba8dcf5e08ba7d26545`)
+eta [albisteen zerrenda](https://www.olejua.es/portal/seccion.aspx?S=9)
+(HTTP 200; SHA-256 `1cacf4ab1f5317cbf78ce3f0ad6c7e6c9ba6546640f07f27aedebf8b693711c5`)
+kontsultatu dira; ez dute enplegu-deialdirik edo hautaketa-oinarririk erakutsi.
+
+[Udalaren pribatutasun-oharrak](https://www.olejua.es/portal/AvisoLegal.aspx?id=3)
+(HTTP 200; SHA-256 `92b15e4b661c19c041749dd280c6a18d4e06261d0c4b7a8f4e0be5045118ec36`)
+[`olejua.sedelectronica.es`](https://olejua.sedelectronica.es/) Olejuaren egoitza
+elektroniko gisa identifikatzen du. Egoitzako hasierako orriak (HTTP 200)
+iragarki-taula eta giza baliabideen atala erakusten ditu, baina
+[`robots.txt`](https://olejua.sedelectronica.es/robots.txt) fitxategiak (HTTP
+200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+arakatzaile orokorrentzat `/` eta `/info.0` bakarrik baimentzen ditu. Ez dira
+taula edo giza baliabideen azpi-orriak kontsultatu.
+
+Ez da udal-langileen deialdirik eta haren hautaketa-agiri ofizialik egiaztatu;
+ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da.
+BONeko azken 90 eguneko jarraipen agregatuak eta zerrendetako zero emaitzek ez
+dute lanpostu hutsik eza frogatzen. HTTPS eskaeretan konfiguratutako CA
+ziurtagiria edo sistemako konfiantza-biltegia erabiliz TLS egiaztatu da.
+2026-12-02ko inbentario-auditoriak 2.502 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Olejuaren izenarekin bat datorren fitxarik ez du aurkitu.
