@@ -5793,3 +5793,33 @@ beste albisteak eta egoitzako iragarki-taula ez dira konektore honetan sartu;
 2026ko mankomunitatearen enplegu-albisteak beste enplegatzaile bati dagozkio.
 HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da. Konektorearen bi
 fitxekin egindako inbentario-auditoria bereizia ez da katalogo osoaren egoera.
+
+## Muruzábal: egoitza elektronikoaren birbideratze-begizta
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1800000)
+zuzenean egiaztatu da (HTTP 200; SHA-256:
+`5f7d71544877a9250674e60bbd32da69590cfe6737f38c471d0c8099c50fda51`).
+Muruzábal udalerri soil gisa identifikatzen du, eta
+[`muruzabal.sedelectronica.es/info.0`](https://muruzabal.sedelectronica.es/info.0)
+argitaratzen du udal-webgune gisa. Egoitzako `/`, `/info` eta `/info.0`
+eskaerek 302 birbideratzeak eman dituzte; `/info.0` bere burura
+birbideratzen da, eta ezin izan da orria zuzenean irakurri.
+
+Egoitzako [`robots.txt`](https://muruzabal.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+sarrera-orriak soilik baimentzen ditu; iragarki-taula ez da berrikuspen
+automatikoan erabili. [BON 247/2023ko iragarki ofiziala](https://bon.navarra.es/es/anuncio/-/texto/2023/247/10)
+ere irakurri da (HTTP 200; SHA-256:
+`c83cab557158fdba05c052a293f68d5f89fb6b3e2b8a7743f7d146e9f521442b`):
+zerbitzu anitzeko langilearen amaitutako hautaketa-prozesuaren izendapena da,
+ez eskaera irekia edo hautaketa-oinarriak. Ez da egungo udal-langileen deialdirik
+eta haren agiri ofizialik egiaztatu; beraz, ez da scraper edo katalogoko
+fitxarik gehitu, eta zuzeneko estaldura `pending` da. BONeko 2.1 atalaren
+azken 90 eguneko jarraipen agregatuak ez du zuzeneko estaldura osoa frogatzen.
+Berrikuspenak ez du lanpostu hutsik eza frogatzen. HTTPS eskaeretan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.498 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Muruzábalen izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

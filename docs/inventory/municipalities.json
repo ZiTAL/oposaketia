@@ -8853,6 +8853,12 @@
       "candidates": [],
       "error": "Demasiadas redirecciones"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T01:54:00Z",
+      "url": "https://muruzabal.sedelectronica.es/info.0",
+      "outcome": "official-seat-inaccessible",
+      "note": "The Navarra local-entity registry identifies Muruzábal as a municipality and publishes this electronic seat (HTTP 200; SHA-256 5f7d71544877a9250674e60bbd32da69590cfe6737f38c471d0c8099c50fda51). Direct HTTPS requests to /, /info and /info.0 return 302 redirects to /info or /info.0, including a self-redirect at /info.0. The seat robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only /, /info and /info.0; the notice board is excluded from automated review. BON 2023/247/10 (HTTP 200; SHA-256 c83cab557158fdba05c052a293f68d5f89fb6b3e2b8a7743f7d146e9f521442b) records an appointment after a completed municipal services-worker selection, not an open call or its selection bases. No current municipal staff call with official selection documents was verified. Direct coverage stays pending; this does not prove absence of vacancies. HTTPS requests used the configured CA certificate."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
