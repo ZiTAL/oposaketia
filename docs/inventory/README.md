@@ -6239,3 +6239,27 @@ izendatzen dute; ez dira gainerako udal-deialdiak edo egoitzako ondorengo
 iragarkiak estaltzen. Fitxa bakarraren esportazioarekin egindako
 inbentario-auditoriak 895 sarrera aztertu eta Orbaizetan erregistro bat
 aurkitu du; ez da katalogo osoaren auditoria.
+
+## Orbara: udal-enpleguaren zuzeneko sarbide-muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistro ofizialak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2608)
+(HTTP 200; SHA-256 `c59116f0eb3c65727f11dbf5ad22c118483f4a55acb13d797f02447141f23481`)
+Orbara udalerria (1960000 kodea) eta `www.aezkoa.org` webgune partekatua
+berretsi ditu. Webgune horren HTTPS aldaera biek, `robots.txt` barne,
+HTTP 403 itzuli dute. [Orbarako egoitza elektronikoa](https://sedeelectronica.orbara.eus/)
+ezin izan da ziurtagiriaren baliozkotze-erroreagatik egiaztatu konfiguratutako
+proxyaren bidez; ez da ziurtagiri-egiaztapena saihestu.
+
+[BON 2026/63/49ko udal-iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/63/49)
+(HTTP 200; SHA-256 `ef4405ef0c967542cec25461981ac54d7274cb845f0a6c2949b69ed8b135adcf`)
+2026ko aurrekontuaren behin betiko onespena da, ez langileen hautaketa.
+[Nafarroako Gobernuaren 311/2026 Ebazpenak](https://cpi.navarra.es/documents/22723707/49739251/R_311-2026_EXP_030.26.035-Designaci%C3%B3n%2BSEC%2BOrbaizeta-%2BAitziber%2BArdanaz_.pdf/00efb957-1a91-a100-1695-7b7f6359df9a)
+(PDF, HTTP 200; SHA-256 `a4bac75c9d26b1e7cfcc79058d97460d60c11abfbb3888d1c79bfe64655d0718`)
+Orbaizeta-Orbara udal-elkarteko idazkariaren aldi baterako izendapena jasotzen
+du, lehendik onartutako izangaien zerrendetatik. Ez da hautaketa-oinarriak
+dituen deialdi publiko berria. Ez da Orbarako udal-langileen deialdirik eta
+haren agiri ofizialik egiaztatu; scraper berririk ez da gehitu eta zuzeneko
+estaldura `pending` da. Berrikuspen honek ez du hutsik dagoen lanposturik ez
+dagoela frogatzen, ezta BONeko artxibo osoa estaltzen ere. Inbentario-auditoriak
+2.506 katalogo-fitxa eta 895 sarrera aztertu ditu; Orbararekin bat datorren
+fitxarik ez du aurkitu.

@@ -9675,6 +9675,12 @@
       "checkedAt": "2026-11-18T08:38:12.784Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T06:30:17Z",
+      "url": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2608",
+      "outcome": "unavailable",
+      "note": "The Navarra local-entity register directly confirmed Orbara (code 1960000) and its published www.aezkoa.org website (HTTP 200). Both HTTPS variants of that shared website returned HTTP 403, including /robots.txt, so its employment pages could not be inspected. The Orbara electronic office could not be verified because its TLS certificate failed validation through the configured proxy. BON 2026/63/49 is the 2026 municipal budget, not a staff call. Navarra's Resolution 311/2026 designates a secretary for the Orbaizeta-Orbara grouping from existing applicant lists; it is an appointment, not a new public selection call with bases. No Orbara staff call and its official selection documents were verified. Direct coverage remains pending; this review does not establish an absence of vacancies or exhaust the BON archive."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
