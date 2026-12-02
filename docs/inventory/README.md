@@ -6083,3 +6083,24 @@ HTTPS eskaeretan konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.500 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Oláibarren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Olazti / Olazagutía: egoitza elektronikoko bi deialdi historiko
+
+2026-12-02an [udalaren egoitza elektronikoaren hasierako orriak](https://sedeelectronica.olazti.es/)
+bi deialdi estekatu ditu: [eraikinen garbiketako plaza](https://sedeelectronica.olazti.es/carpetaciudadana/tramite.aspx?idtramite=9644)
+eta [zerbitzu anitzetako baso-lanetako plaza](https://sedeelectronica.olazti.es/carpetaciudadana/tramite.aspx?idtramite=10654).
+Bi fitxek izen-ematea amaituta dagoela diote. Lehenengoak
+[BONeko iragarkiaren PDFa](https://sedeelectronica.olazti.es/carpetaciudadana/documentoinformativo.aspx?id=677&abrir=True&idioma=es)
+lotzen du (SHA-256 `05c9ff869816cd036cf538f02391eded23d79ea89c11ff2490d5d1eaf2341a7e`);
+bigarrenak [oinarrien PDFa](https://sedeelectronica.olazti.es/carpetaciudadana/documentoinformativo.aspx?id=1127&abrir=True&idioma=es)
+(SHA-256 `889dbd930d1e4c0bd900a934b2e399f2381b899127ae30532b4225ffccd857b5`).
+Bi agiriak HTTP 200 bidez eskuratu dira eta PDF sinadura egiaztatu da.
+
+`olazti` konektoreak bi fitxa eta agiriak egiaztatzen ditu. PDFen letra-tipoen
+ondorioz testu-erauzketa hondatuta dago; titulazioak, amaiera-data absolutuak eta
+gai-zerrendak ez dira katalogora transkribatu. Udal-direktorioko `www.olazti.com`
+helbideak konexioa eten du egiaztapenean. [Egoitzako lege-oharrak](https://sedeelectronica.olazti.es/aviso-legal.aspx) OLAZTI domeinu horren titularra dela dio. Egoitzako `robots.txt` fitxategiak
+`/tablondeanuncios` bidea baztertzen du; ez da iragarki-taula kontsultatu.
+Estaldura hasierako bi fitxetara mugatzen da, ez udalaren deialdi guztietara.
+Bi fitxen esportazioarekin egindako inbentario-auditoriak udalerri honentzat bi
+erregistro eta `olazti` iturria aurkitu ditu; ez da katalogo osoaren auditoria.
