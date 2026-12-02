@@ -11929,6 +11929,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://sedeelectronica.urrozvilla.es/",
+      "outcome": "source-access-limited",
+      "note": "The Navarra local-entity registry identifies Urroz Villa / Urrotz (code 2430000, NIF P3124300I) and lists www.izaga.es, whose HTTPS connection reset during direct review (curl 35). The municipality-branded site https://urroz-villa.com/ and the separate municipal electronic-office home were retrieved directly (HTTP 200). The office identifies URROZ-VILLA and NIF P3124300I; its home-page notice snapshot showed no identifiable public-employment call, although an undetailed 24 November 2026 edict was present. Its robots.txt disallows /tablondeanuncios, so the complete board and linked documents were not crawled. Mancomunidad de Servicios Administrativos de Izaga advertises its own staff selection at the same street address, under a different NIF (P3176917G); those are not Urroz Villa municipal calls. No municipal call with official selection documents was verified. Direct coverage remains pending; this is not evidence that vacancies are absent."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

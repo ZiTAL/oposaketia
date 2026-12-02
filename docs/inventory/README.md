@@ -7330,3 +7330,27 @@ aurreko izangaien zerrendetatik egindako izendapena jasotzen du, ez eskaera
 irekiko deialdi berria. Gaurko udal-deialdi bat eta haren agiri ofizialak ezin
 izan dira zuzenean egiaztatu; egoera `pending` da, eta ez da hutsunerik ez
 dagoela ondorioztatzen.
+
+## Urroz Villa / Urrotz: udal-egoitzaren sarbide mugatua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2430000)
+zuzenean kontsultatu da (HTTP 200; SHA-256 `7c0adae3196caca680d4a069c607ea082aa21e6ae6f13cf971c5412294bddf1b`).
+Urroz Villa / Urrotz, `2430000` kodea, `P3124300I` IFZa eta `www.izaga.es`
+web-erreferentzia argitaratzen ditu. Azken domeinuko HTTPS konexioa berrezarri
+da (curl 35). [Udalaren webgunea](https://urroz-villa.com/) eskuragarri egon
+da (HTTP 200; SHA-256 `9529855f751aaf25b8ffe2f1edffdafad1a67472ee0ba974a6f8721c1f3cfc0d`),
+baina hasierako orriko esteketan ez da enplegu-atala identifikatu.
+
+[Udal-egoitza elektronikoaren hasierako orria](https://sedeelectronica.urrozvilla.es/)
+eskuragarri dago (HTTP 200; SHA-256 `47bc218678ce8993114068f25a7995ef6e1498b8a612b0a0bf753b324edd01d4a`)
+eta `P3124300I` IFZarekin identifikatzen du udala. Hasierako orriko iragarkien
+laburpenean ez da enplegu-deialdi identifikagarririk agertu; 2026-11-24ko
+ediktuaren edukia ez da laburpenean zehazten. Egoitzako
+[`robots.txt`](https://sedeelectronica.urrozvilla.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez dira taula osoa edo hango agiriak
+arakatu. [Izagako Mankomunitatearen egoitzan](https://sedeelectronica.izaga.es/)
+langileen hautaketa-iragarkiak daude, baina erakunde horrek `P3176917G` IFZ
+desberdina du, nahiz eta Urroz Villako helbide berean egon. Ez zaizkio
+udalari esleitu. Udalaren deialdi bat eta bere hautaketa-agiri ofizialak ezin
+izan dira egiaztatu; `pending` egoerak ez du lanpostu hutsik ez dagoela esan nahi.
