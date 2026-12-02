@@ -5823,3 +5823,27 @@ konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.498 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Muruzábalen izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Navascués / Nabaskoze: udal-webgunerik ez direktorio ofizialean
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2518)
+zuzenean egiaztatu da (HTTP 200; SHA-256:
+`32fe97431880f85394e6e71c8b9ba32198ff0b4e222770d82b08617bfcf66344`).
+Navascués / Nabaskoze 1810000 kodeko udalerri konposatu gisa ageri da, baina
+ez du udal-webgunerik argitaratzen. [IDECALeko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1810000)
+ere «Página web» eremua hutsik dauka (HTTP 200; SHA-256:
+`4fa3d6e062cd85867728d7aca423ebc846873aff976bee48f920fa4355f06a5c`).
+
+Erregistroko posta elektronikoaren `ayuntamientodenavascues.net` domeinuan
+HTTPS bidez egindako bi saiakerek, `www`-rekin eta gabe, konexio-berrezarpena jaso dute. Domeinu hori ez da
+direktorioan udal-webgune gisa argitaratzen, eta ezin izan da bertako
+enplegu-atala egiaztatu. Ez da udal-langileen deialdirik eta haren hautaketa-agiri
+ofizialik egiaztatu; beraz, ez da scraper edo katalogoko fitxarik gehitu.
+Zuzeneko estaldurak `pending` jarraitzen du. BONeko 2.1 atalaren azken 90
+eguneko jarraipen agregatuak ez du zuzeneko estaldura osoa frogatzen;
+berrikuspenak ez du lanpostu hutsik eza frogatzen. HTTPS kontsultetan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.498 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Navascués / Nabaskozerako izenarekin bat datorren fitxarik ez du
+aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
