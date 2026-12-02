@@ -5921,3 +5921,29 @@ konfiguratutako CA ziurtagiria egiaztatu da.
 2026-12-02ko inbentario-auditoriak 2.499 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Obanosen izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Oco: udal-webgunean ez da enplegu-deialdirik identifikatu
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1840000)
+zuzenean egiaztatu da (HTTP 200; SHA-256:
+`967883b593dbd5ae0f82b96f3ba691d78378ae2faace74782109ea65124b6f97`).
+Oco udalerri soil gisa identifikatzen du eta `www.oco.es` argitaratzen du.
+[Udalaren hasierako orrian](https://www.oco.es/) (HTTP 200; SHA-256:
+`4a54f6df3af267e385f4401f91379b54dedb8c8d3f750c3f73a9f0b1c89586ce`)
+eta [albisteen aurkibidean](https://www.oco.es/portal/seccion.aspx?S=9)
+(HTTP 200; SHA-256:
+`4ba4d0712d973a88195490403336d34015c6d89657d891e60a9d71f5836edbee`)
+ez da enplegu-atalik edo udal-langileen deialdirik identifikatu. Hasierako
+orrian agertzen den 2024ko balorazio-ponentziaren iragarkia lur-balorazioari
+buruzkoa da, ez langileen hautaketari buruzkoa. Webguneko `robots.txt` eskaerak
+HTTP 404 eman du, eta probatutako bi orri-mapak ere ez dira aurkitu.
+
+Ez da udal-langileen deialdirik eta haren hautaketa-agiri ofizialik egiaztatu;
+ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldurak `pending`
+jarraitzen du. BONeko 2.1 atalaren azken 90 eguneko jarraipen agregatuak ez du
+udal-estaldura osoa frogatzen, eta berrikuspen honek ez du lanpostu hutsik eza
+frogatzen. HTTPS kontsultetan konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.499 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Ocoren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

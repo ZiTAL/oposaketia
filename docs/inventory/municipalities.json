@@ -9025,7 +9025,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneko hasierako orrian eta albisteen aurkibidean ez da enplegu-atalik edo udal-langileen deialdirik identifikatu; zuzeneko estaldura pending dago.",
     "aliases": [
       "Oco"
     ],
@@ -9036,6 +9036,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:39:46.856Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://www.oco.es/",
+      "outcome": "no-municipal-employment-call-verified",
+      "note": "The Navarra local-entity registry identifies Oco as a simple municipality and lists www.oco.es (HTTP 200; SHA-256 967883b593dbd5ae0f82b96f3ba691d78378ae2faace74782109ea65124b6f97). The municipal homepage (HTTP 200; SHA-256 4a54f6df3af267e385f4401f91379b54dedb8c8d3f750c3f73a9f0b1c89586ce) and news index at https://www.oco.es/portal/seccion.aspx?S=9 (HTTP 200; SHA-256 4ba4d0712d973a88195490403336d34015c6d89657d891e60a9d71f5836edbee) show no employment section or municipal staff call. The homepage's 2024 valuation-project notice concerns land valuation, not recruitment. The site robots.txt returns HTTP 404 and no sitemap was found at /sitemap_index.xml or /page-sitemap.xml. No municipal public-employment call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review does not prove that no vacancies exist or cover every bulletin notice. The existing BON local section monitoring covers only a recent 90-day window. HTTPS requests used the configured CA certificate."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
