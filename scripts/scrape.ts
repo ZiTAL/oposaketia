@@ -160,6 +160,7 @@ import {scrapeOchagaviaServices2025} from './scrapers/ochagavia-services-2025';
 import {scrapeOlazti} from './scrapers/olazti';
 import {scrapeOliteMusic2023} from './scrapers/olite-music-2023';
 import {scrapeOlzaGardening2025} from './scrapers/olza-gardening-2025';
+import {scrapeTorralbaSecretary2024} from './scrapers/torralba-secretary-2024';
 import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
 import {scrapePamplonaEmad2026} from './scrapers/pamplona-emad-2026';
 import {scrapePetillaStabilization2022} from './scrapers/petilla-stabilization-2022';
@@ -190,6 +191,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           olazti:()=>scrapeOlazti(client,now),
           'olite-music-2023':()=>scrapeOliteMusic2023(client,now),
           'olza-gardening-2025':()=>scrapeOlzaGardening2025(client,now),
+          'torralba-secretary-2024':()=>scrapeTorralbaSecretary2024(client,now),
           'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
           'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
           'petilla-stabilization-2022':()=>scrapePetillaStabilization2022(client,now),

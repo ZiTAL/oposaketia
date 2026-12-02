@@ -6997,3 +6997,33 @@ jarraitzen du. Berrikuspen honek eta BONeko 90 eguneko bilketak ez dute
 lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
 2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Tirapurekin ez du bat datorren fitxarik aurkitu.
+
+## Torralba del Río: 2024ko hiru udalen idazkaritza-deialdia
+
+2026-12-02an Nafarroako [toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2300000)
+kontsultatu da (HTTP 200; SHA-256
+`fbffd0ab1630db6dbd4bfb4e18eaf380f1a278fb1d5aea38c2fa4a95a7c307e8`).
+Torralba del Río udalerri konposatua dela, NIF `P3123000F` duela eta
+`www.torralbadelrio.com` argitaratzen duela baieztatzen du. [Udalaren hasierako
+orriak](https://torralbadelrio.com/) eta [`robots.txt`](https://torralbadelrio.com/robots.txt)
+HTTP 200 eman dute, ziurtagiria egiaztatuta (SHA-256
+`276a9bc70c315f67295654c1ad1bcc7045c6249b22fdc9a6181631a7e53235b1`
+eta `c0dbfd4ee6f1d02ddc6c3183431ea167c382f6b746b04e90b13fc23122cf31a0`).
+[Sitemap ofizialak](https://torralbadelrio.com/wp-sitemap.xml) 15 albiste eta
+16 orri erakusten ditu, baina ez enplegu-atal identifikagarririk.
+
+Azueloko udal-webguneak [2024ko sinatutako hautaketa-oinarriak](https://ayuntamientodeazuelo.com/wp-content/uploads/2024/10/CONDICIONADO-FINAL-AGRUPACION-DE-AYUNTAMIENTOS-DE-TORRALBA-DEL-RIO-AZUELO-Y-ESPRONCEDA.pdf)
+gordetzen ditu (PDF, HTTP 200; SHA-256
+`355121d73cc051c9e148d0a586c6eb83b11b1b75e1e8dacc381b0adeeaf5ee5b`).
+Deitzailea Torralba del Río, Azuelo eta Esproncedako udalen elkartea da;
+eskabideak Torralbako udalari bidaltzen zitzaizkion. Aldi baterako
+idazkaritza/kontu-hartzailetzako plaza eta izangaien zerrenda,
+2024-10-16ko 14:00etako epea eta 13 gaiak ageri dira. `torralba-secretary-2024`
+konektoreak itxitako fitxa historiko bakarra berreskuratu du, intzidentziarik
+gabe. Ez da Torralbako plaza esklusiboa, eta ez du udalaren enplegu-deialdi
+guztien estaldura frogatzen.
+
+2026-12-02ko katalogo-auditoriak 2.519 fitxa eta 895 sarrera aztertu ditu;
+Torralbaren izenarekin ez du bat datorren fitxarik aurkitu, konektore berria
+inportatu aurretik. Elkartearen izenarekin argitaratutako fitxak izen hutsezko
+parekatzean gal daitezke. Emaitza horrek ez du egungo deialdirik eza frogatzen.

@@ -11246,16 +11246,17 @@
     "name": "TORRALBA DEL RÍO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31230",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "torralba-secretary-2024"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "The Navarra local-entity registry identifies Torralba del Río as a compound municipality (NIF P3123000F) and publishes www.torralbadelrio.com (HTTP 200; SHA-256 fbffd0ab1630db6dbd4bfb4e18eaf380f1a278fb1d5aea38c2fa4a95a7c307e8). The municipal home page and robots.txt were fetched over verified HTTPS (HTTP 200; SHA-256 276a9bc70c315f67295654c1ad1bcc7045c6249b22fdc9a6181631a7e53235b1 and c0dbfd4ee6f1d02ddc6c3183431ea167c382f6b746b04e90b13fc23122cf31a0). Its published sitemap exposes 15 posts and 16 pages, with no identifiable employment listing. Azuelo municipality hosts the signed selection bases of the 2024 temporary secretary/intervention call of the grouping of Torralba del Río, Azuelo and Espronceda (PDF HTTP 200; SHA-256 355121d73cc051c9e148d0a586c6eb83b11b1b75e1e8dacc381b0adeeaf5ee5b). The bases name the grouping as the appointing body, direct applications to Torralba del Río, state a 16 October 2024 14:00 deadline and contain 13 programme items. A dedicated scraper retrieved one closed historical joint call without incident. It is not a Torralba-only vacancy or complete municipal coverage; no current opening is inferred.",
     "aliases": [
       "Torralba del Río"
     ],
@@ -11275,10 +11276,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02T16:25:59.990Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The live catalogue audit of 2519 calls and 895 entities found no Torralba del Río match before this new scraper is imported. The isolated scraper returned one verified closed joint call. Name matching may miss joint employers; zero live matches do not prove absence of municipal vacancies."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://torralbadelrio.com/",
+      "outcome": "verified-historical-joint-call-connected-partial",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2300000",
+      "municipalSitemapUrl": "https://torralbadelrio.com/wp-sitemap.xml",
+      "officialBasesUrl": "https://ayuntamientodeazuelo.com/wp-content/uploads/2024/10/CONDICIONADO-FINAL-AGRUPACION-DE-AYUNTAMIENTOS-DE-TORRALBA-DEL-RIO-AZUELO-Y-ESPRONCEDA.pdf",
+      "note": "The municipal site has no identifiable employment listing in its published sitemap. Signed bases hosted by Azuelo verify one closed 2024 call for the three-municipality grouping, with applications to Torralba del Río. The scraper covers this joint historical call only; direct Torralba-only coverage remains unverified."
     }
   },
   {
