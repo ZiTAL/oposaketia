@@ -7663,3 +7663,23 @@ langileen hautaketa-atalik edo VIAri egotz dakiokeen deialdiaren eta hautaketa-
 agirien pare egiaztaturik aurkitu. Ez da scraper edo fitxarik gehitu; `pending`
 egoerak zuzeneko enplegu-estaldura egiaztatu gabe dagoela adierazten du, ez
 lanposturik ez dagoela.
+
+## Enargi Araba: langileen eta enplegu-iturriaren berrikuspena (2026-12-03)
+
+[Arabako erakunde publikoen orriak](https://irekia.araba.eus/es/entidades-publicas)
+Enargi Araba S.A. % 100eko foru-sozietate publikoa dela baieztatzen du, eta
+[webgune ofiziala](https://enargi.araba.eus/es/home) eta
+[gardentasun-ataria](https://irekia-enargi.araba.eus/es/catalogo-informacion-publica)
+lotzen ditu. Webguneko hasierako eta «Quiénes somos» orriek energia
+berriztagarrien jarduera azaltzen dute; berrikusitako nabigazioan ez da
+enplegu-atalik ageri. Gardentasun-katalogoak hamar sarrera erakusten ditu, eta
+[langileen fitxak](https://irekia-enargi.araba.eus/es/-/personal-empleado)
+2023ko urritik sozietateak maila operatiboan langile kontrataturik ez duela dio.
+Adierazpen historiko horrek ez du gaur egun lanposturik ez dagoela frogatzen.
+
+Orri horiek guztiak HTTPS egiaztatuarekin eskuratu dira (HTTP 200); SHA-256
+balioak `institutions.json` fitxategian daude. Bi domeinuetako `robots.txt`
+arauek kontsultatutako bideak baimentzen dituzte. Domeinu ofizialetako bilaketa
+zehatzean ez da Enargiri egotz dakiokeen langile-deialdiaren eta hautaketa-agiri
+ofizialen pare egiaztaturik aurkitu. Ez da scraper edo fitxarik gehitu; sarrera
+`pending` mantentzen da, zuzeneko enplegu-iturriaren estaldura baieztatu gabe.
