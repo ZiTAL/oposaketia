@@ -7620,3 +7620,26 @@ estalduraren egiaztapena falta dela adierazten du, ez eskaintzarik eza.
 2026-12-03ko katalogo biziaren auditorian 2.538 fitxetatik ez dago erakundearen
 izenarekin parekatutako fitxarik; horrek ez du IVAPeko eskaintza historikoa
 ezeztatzen.
+
+## Consejo Económico y Social Vasco: langileen hautaketa-iturriaren berrikuspena (2026-12-03)
+
+[Euskadiko erakunde-orri ofizialak](https://www.euskadi.eus/gobierno-vasco/-/entidad/consejo-economico-y-social-del-pais-vasco/)
+Consejo Económico y Social del País Vasco identifikatzen du eta `cesegab.com`
+webgunera lotzen du (HTTP 200; SHA-256 `d491015392e595217aecc584d342e64ccee30c1b718c7d606e0dc6bf0dd9400f`).
+Helbide hori `cesegab.eus` domeinura birbideratzen da. Erakundearen
+[gardentasun-orriak](https://cesegab.eus/es/transparencia/) zazpi langile
+dituela eta hautaketa deialdi publikoen bidez egiten dela adierazten du
+(HTTP 200; SHA-256 `accb961a4465774679f295729008ed6ef555a5e5261c22807254491ee6a4c696`).
+
+[Hasierako orriaren](https://cesegab.eus/es/) nabigazioan eta sitemapeko
+orri-helbideetan ez da langileak hautatzeko atalik aurkitu. Bertako
+[kontratatzailearen profila](https://cesegab.eus/es/perfil-del-contratante/)
+zerbitzuen lizitazioei buruzkoa da; ez dira lanpostu-deialdiak. `robots.txt`
+fitxategiak kontsultatutako bideak baimentzen ditu. `cesegab.eus` domeinuaren
+TLS ziurtagiriaren egiaztapenak huts egin du ingurune honetan; domeinu horren
+HTTP erantzunak eta hashak ziurtagiria egiaztatu gabe lortu dira, eta
+jatorriaren bermea mugatua da. Ez da lanpostu-deialdi zehatzik hautaketa-agiri
+ofizialekin batera egiaztatu; ez da scraper edo fitxarik gehitu. `pending`
+egoerak estalduraren egiaztapena falta dela adierazten du, ez lanposturik eza.
+2026-12-03ko katalogo biziaren auditorian 2.540 fitxetatik ez dago erakundearen
+izenarekin parekatutako fitxarik; horrek ere ez du lanposturik eza frogatzen.

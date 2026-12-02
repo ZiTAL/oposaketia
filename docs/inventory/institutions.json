@@ -2267,12 +2267,27 @@
     "province": null,
     "reportLine": 29,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fitxa ofizialak CES Vasco identifikatzen du. Erakundearen gardentasun-orriak zazpi langile eta hautaketa-deialdi publikoen printzipioa jasotzen ditu, baina berrikusitako orrietan ez da lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu. Zuzeneko enplegu-estaldura pending dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-transparency-source-reviewed-no-call-documents",
+      "identityUrl": "https://www.euskadi.eus/gobierno-vasco/-/entidad/consejo-economico-y-social-del-pais-vasco/",
+      "identitySha256": "d491015392e595217aecc584d342e64ccee30c1b718c7d606e0dc6bf0dd9400f",
+      "officialHomepageUrl": "https://cesegab.eus/es/",
+      "officialHomepageSha256": "d78ae71cf08e375c0e2713a3d09444dbcc4c2a825e5e7885fea1d08171a23daf",
+      "transparencyUrl": "https://cesegab.eus/es/transparencia/",
+      "transparencySha256": "accb961a4465774679f295729008ed6ef555a5e5261c22807254491ee6a4c696",
+      "procurementUrl": "https://cesegab.eus/es/perfil-del-contratante/",
+      "procurementSha256": "691d75775a8bef84f01f6cb1411d63640faf196dfc64c04d26cb54bfd3a81c49",
+      "robotsUrl": "https://cesegab.eus/robots.txt",
+      "robotsSha256": "f0a53c297fe2917f1a446103b7669b374b8d688a23139a87ef50b3e39c1166aa",
+      "note": "Euskadiko orri ofizialak CES Vasco erakundea eta cesegab.com webgunea identifikatzen ditu; helbide hori cesegab.eus-era birbideratzen da. Erakundearen gardentasun-orriak zazpi langile daudela eta hautaketa deialdi publikoen bidez egiten dela dio. Hasierako orriaren nabigazioan eta sitemapeko orri-helbideetan ez da langileak hautatzeko atalik aurkitu. Kontratatzailearen profila zerbitzuen lizitazioei buruzkoa da, ez langileen hautaketari buruzkoa. Ez da lanpostu-deialdi zehatz bat haren hautaketa-agiriekin egiaztatu; ez da scraper edo fitxarik gehitu. cesegab.eus domeinuaren TLS ziurtagiriaren egiaztapenak huts egin du ingurune honetan: HTTP 200 erantzunak eta hashak ziurtagiria egiaztatu gabe lortu dira; horrek jatorriaren bermea mugatzen du. Ez da lanposturik eza edo atari osoaren estaldura ondorioztatzen."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02T23:33:53.258Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The live catalogue audit found no normalized organization-name match for this institution among 2,540 records. This does not prove absence of vacancies or full source coverage."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
