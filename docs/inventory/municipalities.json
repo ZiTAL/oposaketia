@@ -11077,6 +11077,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2260000",
+      "outcome": "municipal-employment-source-inaccessible",
+      "note": "The official Navarra local-entity registry identifies Sunbilla as a simple municipality and lists www.sunbilla.com (HTTP 200; SHA-256 9e4b788854bc8d15aebd198c1ff801c8bcfea37e11e21a2c209182a3e98f28dd). Direct HTTPS requests to the municipal home page, its robots.txt, and the indexed /pdf/convocatoria_servicios_multiples.pdf all failed because the configured proxy closed the connection. The indexed PDF is only a candidate, not a directly verified call or source of requirements. The candidate electronic office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows all paths except /, /info and /info.0, so its notice board was not crawled. No municipal call and its official selection documents were verified together. No scraper or catalogue record was added; direct coverage remains pending, and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate.",
+      "candidateDocumentUrl": "https://www.sunbilla.com/pdf/convocatoria_servicios_multiples.pdf",
+      "electronicOfficeRobotsUrl": "https://sunbilla.sedelectronica.es/robots.txt"
     }
   },
   {
