@@ -9446,7 +9446,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea ezin izan da eskuratu eta egoitza elektronikoak birbideratze-begizta du; enplegu-deialdi eta haren agiri ofizialik ez da egiaztatu. Zuzeneko estaldura egiteke dago.",
     "aliases": [
       "Olóriz / Oloritz"
     ],
@@ -9471,6 +9471,18 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-02",
+      "status": "pending",
+      "officialSource": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2567",
+      "municipalWebsite": "https://www.oloriz.es/",
+      "electronicOffice": "https://oloriz.sedelectronica.es/",
+      "robotsUrl": "https://oloriz.sedelectronica.es/robots.txt",
+      "bulletinSample": "https://bon.navarra.es/es/inicio/-/sumario/2026/126",
+      "auditCalls": 0,
+      "auditCatalogueCalls": 2504,
+      "note": "The official Navarra local-entity directory returned HTTP 200 and publishes www.oloriz.es for Olóriz / Oloritz. The HTTPS connection to www.oloriz.es reset; the bare host returned proxy HTTP 502. The electronic office root redirects to /info, /info redirects to /info.0, and /info.0 redirects to itself (HTTP 302); its robots.txt allows only these landing paths, so the notice board was not accessed. BON issue 126/2026 contains an Olóriz tax-ordinance notice, not a municipal staff selection call. No municipal staff call with official selection documents was verified. No scraper or catalogue record was added; this review and the zero matching catalogue records do not establish absence of vacancies. TLS was verified for the accessible official sources."
     }
   },
   {

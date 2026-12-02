@@ -6159,3 +6159,30 @@ fitxategiak `/tablondeanuncios` baztertzen du, eta ez da taula kontsultatu.
 Estaldura 2023ko albiste horretara mugatzen da; ez da udalaren deialdi guztien
 edo gaur egungo eskaintzen estaldura. HTTPS konexioak konfiguratutako proxyaren
 CA ziurtagiriarekin egiaztatu dira.
+
+## Olóriz / Oloritz: udal-iturrien sarbide-muga
+
+2026-12-02an [Nafarroako toki-entitateen direktorio ofizialak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2567)
+(HTTP 200; SHA-256 `f1dc99c6ad5faf0442abfdadf5cb9b46600a46a2a58c0eaea85ca47552e2f348`)
+Olóriz / Oloritz udalerriarentzat `www.oloriz.es` argitaratzen zuen.
+Helbide horretarako HTTPS konexioa eten zen; `oloriz.es` domeinurako
+proxyak HTTP 502 itzuli zuen. Ez da udalaren web-orriko edukirik egiaztatu.
+
+[`oloriz.sedelectronica.es` egoitza elektronikoaren](https://oloriz.sedelectronica.es/)
+erroak `/info` helbidera birbideratzen du (HTTP 302), `/info` helbideak
+`/info.0` helbidera (HTTP 302), eta `/info.0` helbideak bere burura
+(HTTP 302). [Egoitzako `robots.txt` fitxategiak](https://oloriz.sedelectronica.es/robots.txt)
+(HTTP 200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+arakatzaile orokorrentzat `/`, `/info` eta `/info.0` bakarrik baimentzen
+ditu; iragarki-taula ez da kontsultatu.
+
+[BONeko 2026ko 126. zenbakiaren sumarioa](https://bon.navarra.es/es/inicio/-/sumario/2026/126)
+(HTTP 200; SHA-256 `02a40c0696bb7ac9391d48bc4db655d043dd1822dd77560c31302bcb7831f4ee`)
+kontsultatu da: Olóriz izenpeko iragarkia etxebizitza hutsen gaineko zerga
+ordenantzari buruzkoa da, ez langileen hautaketari buruzkoa. Kontsulta horrek
+ez du BONeko historiaren azterketa osoa ordezkatzen. Ez da udal-langileen
+deialdirik eta haren hautaketa-agiri ofizialik egiaztatu; scraper berririk
+ez da gehitu eta zuzeneko estaldura `pending` da. 2026-12-02ko
+inbentario-auditoriak 2.504 katalogo-fitxa eta 895 sarrera aztertu ditu;
+Olórizekin bat datorren fitxarik ez du aurkitu. Horrek ez du lanpostu hutsik
+eza frogatzen.
