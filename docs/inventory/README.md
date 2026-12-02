@@ -5530,3 +5530,52 @@ Berrikuspenak ez du lanpostu hutsik eza frogatzen. HTTPS kontsultetan CA
 ziurtagiria egiaztatu da. Inbentario-auditoriak 2.491 katalogo-fitxa eta
 895 sarrera aztertu ditu; Monreal/Elo izenarekin bat datorren fitxarik ez du
 aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Monteagudo: 2026ko udaleko bi auxiliar-peoi eta beste deitzaileak
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1730000)
+zuzenean eskuratu da (HTTP 200; SHA-256:
+`8784167c06884e9e0da521d5713deaa1832c743e2583ea2d6ea24069384ae7d4`).
+Monteagudoko Udala eta `ayuntamiento.monteagudo.es` webgunea identifikatzen
+ditu. [Hasierako orriak](https://ayuntamiento.monteagudo.es/) (HTTP 200;
+SHA-256: `976d45e927ebfb4efb4af2a1cea3288aa2404f9624eb69ccbba6e1f89e6f70a7`),
+[`robots.txt`](https://ayuntamiento.monteagudo.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256:
+`3d4174423173eb5365dc288d4979b2a4bad34a34a6a49fed6da2c36f535212dc`)
+eta [enplegu kategoriak](https://ayuntamiento.monteagudo.es/category/empleo/)
+(HTTP 200; SHA-256:
+`0b4b8d35b6a1c4f3f72fbf77688b53c2723232761467f07d137ee498664f5d16`)
+zuzeneko HTTPS kontsultak baimentzen dituzte. Konfiguratutako CA
+ziurtagiria erabili da.
+
+[2026ko udal-argitalpenak](https://ayuntamiento.monteagudo.es/2026/05/13/calibus-lista-definitiva-contratacion-temporal-intervencion-2/)
+(HTTP 200; SHA-256:
+`6870dd874dc546885d9c0b3e5e454c8801ae433f0910a25e92e9d3c08cbedeaa`)
+[oinarri sinatuak](https://ayuntamiento.monteagudo.es/wp-content/uploads/2026/05/Bases-Empleado-2026.pdf)
+lotzen ditu (HTTP 200; bost orrialde; SHA-256:
+`5ca7dab17ae22e22308f861346a1011478829a7b17414115dcb7dd8fd7f96ea2`).
+Orriak izenburu orokorra du; PDFak berariaz Monteagudoko Udala izendatzen du
+bi auxiliar-peoi kontratuen deitzaile gisa. Hiru hilabeteko aldi baterako
+kontratuak, E maila, B gidabaimena eta 2026-06-01eko 13:45etako eskaera-epea
+egiaztatu dira. Ez da gutxieneko ikasketa-titulaziorik edo gai-zerrendarik
+argitaratu. Epea itxita dago.
+
+Enplegu kategoriako [2026ko sorosleen iragarkiak](https://ayuntamiento.monteagudo.es/2026/06/09/socorristas-2026/)
+(HTTP 200; SHA-256:
+`a5309810594d93defc733311050a34b723ae024aa5f191c4d5c8e43d89599043`)
+[bere oinarriak](https://ayuntamiento.monteagudo.es/wp-content/uploads/2026/06/BASES-SOCORRISTAS-2026.pdf)
+lotzen ditu (HTTP 200; SHA-256:
+`5cfd06139bc6c5db516f99f1eda15201dab670cbfecc021c922f1985638fcc3c`).
+Oinarriek **Barillas, Monteagudo eta Tulebrasko udalen elkartea** izendatzen
+dute deitzaile; bi sorosleak ezin zaizkio Monteagudoko Udalari bakarrik esleitu.
+Calibuseko iragarkiek ere beste erakunde baten izena daramate.
+
+`monteagudo-services-2026` konektoreak udaleko deialdi bakarra eta haren
+PDFaren SHA-256 egiaztatzen ditu. `connected-partial` egoerak ez du udaleko
+deialdi guztien estaldura edo gaur egungo plaza hutsik eza frogatzen.
+Zuzeneko bilketak fitxa bat eta zero gorabehera eman ditu. 2026-12-02ko
+inbentario-auditoriak martxan den katalogoko 2.491 fitxa eta 895 sarrera
+aztertu ditu; Monteagudoren izenarekin bat datorren lehendik zegoen fitxa bat
+aurkitu du. Konektore berriaren fitxa bakarrarekin egindako auditoretza
+bereiziak Monteagudorako bat-etortze bat egiaztatu du; ez da katalogoko egoera
+hedatu gisa aurkezten.

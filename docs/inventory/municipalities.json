@@ -8463,16 +8463,17 @@
     "name": "MONTEAGUDO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31173",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "monteagudo-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko udaleko bi auxiliar-peoi kontratuak eta oinarri sinatuak egiaztatu dira; udal-atari osoaren estaldura ez dago egiaztatuta.",
     "aliases": [
       "Monteagudo"
     ],
@@ -8499,6 +8500,16 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://ayuntamiento.monteagudo.es/category/empleo/",
+      "outcome": "municipal-call-connected-partial-other-employers-excluded",
+      "note": "The Navarra local-entity registry returned HTTP 200 and identifies the town hall website. The municipal home page, employment category, 2026 municipal notice, its signed bases PDF, and robots.txt returned HTTP 200 with verified TLS. The notice links the signed PDF, which explicitly names Ayuntamiento de Monteagudo as employer, two temporary auxiliary-services workers, B driving licence, and the 1 June 2026 13:45 application deadline; no minimum academic qualification or syllabus was published. The category also lists a 2026 lifeguard call; its official bases name the Barillas–Monteagudo–Tulebras grouping as employer, not the municipality alone. Calibus entries are likewise a separate administrative-services grouping. This connector covers the one verified municipal call only, not the complete archive or current vacancies.",
+      "basesUrl": "https://ayuntamiento.monteagudo.es/wp-content/uploads/2026/05/Bases-Empleado-2026.pdf",
+      "basesSha256": "5ca7dab17ae22e22308f861346a1011478829a7b17414115dcb7dd8fd7f96ea2",
+      "jointLifeguardBasesUrl": "https://ayuntamiento.monteagudo.es/wp-content/uploads/2026/06/BASES-SOCORRISTAS-2026.pdf",
+      "jointLifeguardBasesSha256": "5cfd06139bc6c5db516f99f1eda15201dab670cbfecc021c922f1985638fcc3c"
     }
   },
   {
