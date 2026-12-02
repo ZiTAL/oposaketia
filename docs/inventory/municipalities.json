@@ -11988,6 +11988,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://sedeelectronica.urrotz.org/",
+      "outcome": "source-access-limited",
+      "note": "The Navarra local-entity registry identifies Urroz (code 2440000, NIF P3124400G) and publishes www.urrotz.eus (HTTP 200; SHA-256 cd2b308dee3a2c2ce8f33effaf67eb018425a4152931228d3b5f167f1d7c9ebb). The www website reset its HTTPS connection (curl 35), and the apex HTTPS request returned proxy HTTP 502 (curl 56). The municipal electronic-office home returned HTTP 200 (SHA-256 83e1df3b529e1622389dcdf916ffa88530a3db8dc7829262422d951d416a005b), identifies Urroz with NIF P3124400G, and links to its notice board. Its visible notice summary showed no identifiable staff call. The office robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the full board and documents were not crawled. Searches of the official BON did not identify a municipal call with directly verifiable selection documents. Direct employment coverage remains pending; this does not establish an absence of vacancies. Urroz Villa / Urrotz is a separate municipality (code 2430000, NIF P3124300I)."
     }
   },
   {

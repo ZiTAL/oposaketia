@@ -7354,3 +7354,24 @@ langileen hautaketa-iragarkiak daude, baina erakunde horrek `P3176917G` IFZ
 desberdina du, nahiz eta Urroz Villako helbide berean egon. Ez zaizkio
 udalari esleitu. Udalaren deialdi bat eta bere hautaketa-agiri ofizialak ezin
 izan dira egiaztatu; `pending` egoerak ez du lanpostu hutsik ez dagoela esan nahi.
+
+## Urroz: udal-egoitzaren sarbide mugatua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2440000)
+zuzenean kontsultatu da (HTTP 200; SHA-256 `cd2b308dee3a2c2ce8f33effaf67eb018425a4152931228d3b5f167f1d7c9ebb`).
+Urroz, `2440000` kodea, `P3124400G` IFZa eta `www.urrotz.eus`
+web-erreferentzia argitaratzen ditu. Webguneko `www` HTTPS konexioa berrezarri da
+(curl 35), eta domeinu nagusirako proxyak HTTP 502 itzuli du (curl 56).
+
+[Udal-egoitza elektronikoaren hasierako orria](https://sedeelectronica.urrotz.org/)
+eskuragarri dago (HTTP 200; SHA-256 `83e1df3b529e1622389dcdf916ffa88530a3db8dc7829262422d951d416a005b`),
+eta `P3124400G` IFZarekin identifikatzen du udala. Hasierako iragarkien
+laburpenean ez da langile-hautaketako deialdi identifikagarririk agertu.
+Egoitzako [`robots.txt`](https://sedeelectronica.urrotz.org/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez dira taula osoa edo hango agiriak
+arakatu. BON ofizialeko bilaketak ere ez du udal-deialdi bat eta haren
+hautaketa-agiri egiaztagarriak identifikatu. Urroz Villa / Urrotz beste udalerri
+bat da (`2430000`, `P3124300I`); haren agiriak ez zaizkio Urrozi esleitu.
+Zuzeneko estaldurak `pending` jarraitzen du; horrek ez du lanpostu hutsik ez
+dagoela frogatzen.
