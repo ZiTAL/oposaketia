@@ -11695,6 +11695,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://unzue.sedelectronica.es/info.0",
+      "outcome": "official-board-robots-disallowed-internal-promotion-only",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2380000",
+      "officialBulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/179/14",
+      "electronicOfficeRobotsUrl": "https://unzue.sedelectronica.es/robots.txt",
+      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 1bad091b4bb5f43de19a4bb6f988731ca8d07a8fe299126f293b3a5bba9e93e4) and identifies Unzué / Untzue as a municipality with NIF P3123800I and www.unzue.es as its published website. Both www.unzue.es and unzue.es reset the HTTPS connection; the municipal employment pages could not be checked. The electronic-office home returned HTTP 200 (SHA-256 4b236fe73b63d1a4e590e62a002027364a8ee7ef59176582e479f10824d7e75d) and links its notice board. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0 for general crawlers; the board and its documents were not requested. BON 2026/179/14 returned HTTP 200 (SHA-256 a44a52b9703dfbdab47f16f7e5d526d1cb86dea47099ed232782e24e08f350c0) and publishes bases for a 2026 services-multiple post, but eligibility is restricted to fixed Unzué / Untzue municipal employees in grade E as internal promotion. It was not imported as a public-access call; no scraper was added. No other municipal call with official selection documents or vacancy absence was verified. Direct employment coverage remains pending; zero aggregate matches do not establish vacancy absence."
     }
   },
   {

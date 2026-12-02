@@ -7224,3 +7224,27 @@ ofizialekin egiaztatu, eta ez da konektorerik gehitu. Aurreko prospekzioaren
 akats orokorra egoitzako orri baimenduarekin zehaztu da; zuzeneko enplegu-
 estaldurak `pending` jarraitzen du. Agregatuetako zero bat-etortzeak ez du
 lanpostu hutsik eza frogatzen.
+
+## Unzué / Untzue: barne-sustapeneko deialdia eta udal-webgunearen sarbide-muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2380000)
+kontsultatu da (HTTP 200; SHA-256 `1bad091b4bb5f43de19a4bb6f988731ca8d07a8fe299126f293b3a5bba9e93e4`).
+Unzué / Untzue udalerri soila dela, `P3123800I` NIFa eta `www.unzue.es`
+webgunea argitaratzen ditu. `www.unzue.es` eta `unzue.es` HTTPS eskaerek
+konexioa berrezarri dute; ez da udal-webguneko enplegu-atala egiaztatu.
+
+[Udalaren egoitza elektronikoko hasierako orria](https://unzue.sedelectronica.es/info.0)
+eskuragarri dago (HTTP 200; SHA-256 `4b236fe73b63d1a4e590e62a002027364a8ee7ef59176582e479f10824d7e75d`).
+Iragarki-taulara esteka du, baina [egoitzako `robots.txt`](https://unzue.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/`, `/info` eta `/info.0` bakarrik baimentzen ditu arakatzaile orokorrentzat.
+Ez dira iragarki-taula edo hango agiriak kontsultatu.
+
+[BON 2026/179/14ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/179/14)
+(HTTP 200; SHA-256 `a44a52b9703dfbdab47f16f7e5d526d1cb86dea47099ed232782e24e08f350c0`)
+2026ko zerbitzu anitzeko lanpostu baten oinarriak argitaratzen ditu. Deialdia
+**barne-sustapen mugatua** da: Unzué / Untzue udaleko E mailako langile finko
+izatea eskatzen du. Horregatik, ez da sarbide publikoko lan-eskaintza gisa
+inportatu eta ez da konektorerik gehitu. Berrikuspenak ez du udalaren beste
+deialdirik edo lanpostu hutsik eza frogatzen; zuzeneko enplegu-estaldurak
+`pending` jarraitzen du.
