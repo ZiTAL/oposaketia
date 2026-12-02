@@ -11711,16 +11711,17 @@
     "name": "URDAZUBI / URDAX",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31239",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "urdazubi-stabilization-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 2022/247/58ko plaza historiko bat lotuta dago; udal-webgunea eta egoitzako iragarki-taula ezin izan dira osorik berrikusi.",
     "aliases": [
       "Urdazubi / Urdax"
     ],
@@ -11745,6 +11746,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/58",
+      "outcome": "connected-historical-municipal-call-partial",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2390000",
+      "electronicOfficeUrl": "https://sedeelectronica.urdax.es/",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.urdax.es/robots.txt",
+      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 6daa2378713a62904dcab26ef21377b92e05463386898f119027ef3774f3c615) and publishes www.urdax.es for municipality 2390000. The municipal website reset the HTTPS connection (curl 35); the bare host returned a 502 tunnel error, so its employment page could not be reviewed. The municipal electronic-office home returned HTTP 200 (SHA-256 b4e0b2e568f655a11ed444d29f580804c9b01d2f6154fd51f92428679ee2d36d) and identifies Urdazubi / Urdax, NIF P3123900G. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, so the board and its documents were not crawled. Official BON 2022/247/58 returned HTTP 200 (SHA-256 edf8ef70f793ff2cfb9a4934f1e10a522b63a4a60ef673126cb8ebbd783f30a8) and publishes Resolution 57/2022 and complete bases for one open-turn, full-time permanent urban-maintenance coordinator post, level D, by stabilization concurso-oposición. Annex I explicitly requires Graduado Escolar, first-degree vocational training or equivalent, spoken and written A2 Basque, and a B driving licence; it publishes ten exam topics. The bases set 15 calendar days from the day after BON publication for applications. The historical process is closed; no absolute deadline is inferred. The scraper imports this one verified historical call. Other municipal calls, board notices and current vacancies remain unverified."
     }
   },
   {

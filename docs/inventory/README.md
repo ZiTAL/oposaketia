@@ -7248,3 +7248,29 @@ izatea eskatzen du. Horregatik, ez da sarbide publikoko lan-eskaintza gisa
 inportatu eta ez da konektorerik gehitu. Berrikuspenak ez du udalaren beste
 deialdirik edo lanpostu hutsik eza frogatzen; zuzeneko enplegu-estaldurak
 `pending` jarraitzen du.
+
+## Urdazubi / Urdax: 2022ko egonkortze-deialdi egiaztatua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2390000)
+kontsultatu da (HTTP 200; SHA-256 `6daa2378713a62904dcab26ef21377b92e05463386898f119027ef3774f3c615`).
+`www.urdax.es` udal-webgunea argitaratzen du, baina HTTPS konexioa berrezarri da;
+`urdax.es` domeinuaren konexio-tunelak 502 eman du. Ez da udalaren enplegu-atala
+egiaztatu. [Egoitza elektronikoaren hasierako orria](https://sedeelectronica.urdax.es/)
+eskuragarri dago (HTTP 200; SHA-256 `b4e0b2e568f655a11ed444d29f580804c9b01d2f6154fd51f92428679ee2d36d`)
+eta udalaren `P3123900G` IFZa azaltzen du. Haren [`robots.txt`](https://sedeelectronica.urdax.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez dira hango iragarkiak edo agiriak
+arakatu.
+
+[BON 2022/247/58ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/58)
+(HTTP 200; SHA-256 `edf8ef70f793ff2cfb9a4934f1e10a522b63a4a60ef673126cb8ebbd783f30a8`)
+57/2022 Ebazpena eta oinarri osoak argitaratzen ditu. Txanda irekiko plaza
+bakarra da: hiri-mantentze koordinatzailea, D mailako lan-kontratu finkoa,
+lanaldi osoan, egonkortzeko lehiaketa-oposizio bidez. I. eranskinak Graduado
+Escolar, lehen mailako lanbide-heziketa edo baliokidea, ahozko eta idatzizko
+A2 euskara eta B gidabaimena eskatzen ditu; hamar azterketa-gai argitaratzen
+ditu. Eskaerak BON argitalpenaren biharamunetik 15 egun naturaletan aurkezteko
+epea zuen. Prozesu historikoa itxita dago; ez da azken egun absoluturik
+kalkulatu. `urdazubi-stabilization-2022` konektoreak fitxa hori soilik
+inportatzen du. Udalaren beste deialdiak eta gaurko lanpostu hutsak ez daude
+egiaztatuta; inbentarioko egoera `connected-partial` da.
