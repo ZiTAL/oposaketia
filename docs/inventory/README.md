@@ -6741,3 +6741,34 @@ sartu. Udalaren gainerako deialdien eta egoitzako iragarkien estaldura oraindik
 egiaztatzeko dago. Fitxa bakarraren esportazioarekin egindako inbentario-auditoriak
 895 sarreretatik Sangüesan bat-etortze bakarra erakutsi du; ez da katalogo
 osoaren auditoria, eta ez du aurreko `recordEvidence` eremua ordezkatu.
+
+## Sansol: udal-webgunearen sarbide-muga eta egoitzako iragarki-taularen robots araua
+
+2026-12-02an Nafarroako [toki-entitateen direktorioan](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2190000)
+agertzen den `www.sansol.es` helbidea berrikusi da. HTTPS bidezko hasierako
+orriaren eta `robots.txt` fitxategiaren eskaerak konexioa berrezarriz amaitu
+dira; `sansol.es` host soilak proxyaren CONNECT 502 errorea eman du.
+[SANSOLen egoitza elektronikoaren hasierako orria](https://sansol.sedipualba.es/)
+eskuratu da (HTTP 200; SHA-256
+`bb5ee523dbc7b69897c1206fb334c9038e8fea01cdab3a2cc91a9801677000ce`).
+`SANSOL - P3121900I` identifikatzen du, eta
+[iragarki-taulara](https://sansol.sedipualba.es/tablondeanuncios/) estekatzen du.
+Egoitzako [`robots.txt`](https://sansol.sedipualba.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` eta `/tablondeanuncios/*` bideak baztertzen ditu; beraz,
+ez da iragarki-taula gehiago arakatu edo bertako agiririk bildu. Hasierako
+proba bateko `/tablondeanuncios.aspx` eskaera debekatutako bidera birbideratu
+zen; haren edukia ez da erabili. Proxyaren ziurtagiri-katea
+ez zen tokiko CA multzoan egiaztatu; egoitzako HTTP erantzunak ziurtagiriaren
+egiaztapena desgaituta jaso dira, eta hashak une horretako edukia identifikatzen
+du soilik.
+
+[BON ofizialean](https://bon.navarra.es/es/) egindako bilaketa zuzenduek ez
+dute Sansolen langile-deialdi bat eta haren hautaketa-oinarriak batera
+egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
+`pending` jarraitzen du; bilaketa-emaitzek eta sarbide-mugek ez dute
+deialdirik eza frogatzen.
+
+2026-12-02ko inbentario-auditoriak 2.514 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Sansolen bat-etortzerik ez du aurkitu.

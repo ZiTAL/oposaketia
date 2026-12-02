@@ -10746,6 +10746,12 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:46:51Z",
+      "url": "https://sansol.sedipualba.es/",
+      "outcome": "municipal-site-unavailable-notice-board-robots-disallowed",
+      "note": "The Navarra local-entity directory lists www.sansol.es. Direct HTTPS requests to that home page and its robots.txt were reset; the bare sansol.es host returned a proxy CONNECT 502. The SANSOL electronic-office home page returned HTTP 200 and identifies SANSOL - P3121900I; it links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and explicitly disallows /tablondeanuncios and /tablondeanuncios/*, so the notice board was not crawled further and no selection documents were collected; an initial /tablondeanuncios.aspx probe redirected to the disallowed path and its content was not used. Targeted searches of the official BON did not verify a Sansol staff call with its selection bases. No dedicated scraper or catalogue record was added. Direct employment coverage remains pending; neither the search result nor the access limit establishes absence of vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
