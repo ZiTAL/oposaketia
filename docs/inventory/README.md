@@ -5982,3 +5982,39 @@ Prozesu hori bakarrik estaltzen du; ez udal-albisteen artxibo osoa, egoitza
 elektronikoko taula edo BONeko beste deialdiak. Lehengo Euskadiko katalogoko
 izen-parekatzeak estaldura agregatu partziala bakarrik adierazten du. HTTPS
 kontsultetan konfiguratutako CA ziurtagiria egiaztatu da.
+
+## Odieta: aldi baterako administrari-ofizialaren emaitza, jatorrizko oinarririk gabe
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1860000)
+egiaztatu da (HTTP 200; SHA-256:
+`607f62d858a739d628f5d98901510b0925c2ee9845a46092643ac6b2c3d4dd1d`).
+Odieta udalerri konposatu gisa identifikatzen du eta `www.odieta.es`
+argitaratzen du. [Udalaren `robots.txt`](https://www.odieta.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256:
+`eb00179e6763abc7c79b162d4ebd055e7fcef701a1db13fcb865562ae2a714fd`)
+orri publikoen irakurketa baimentzen du.
+
+[Udalaren albiste-sitemapak](https://www.odieta.es/noticias-sitemap.xml)
+2026ko martxoaren 27ko [administrari-ofizialaren emaitzaren orria](https://www.odieta.es/eu/noticias/administrari-ofizial-lanpostua-betetzeko-deialdia-ebazpena-eta-elkarrizketaren-balorazio-koadroa/)
+zerrendatzen du (HTTP 200; SHA-256:
+`a5bf7d9022333431989e3c580893cd611c00906c1768271217fd05073ae0aa`).
+Orriko [13/2026 udal-ebazpen eskaneatuak](https://www.odieta.es/wp-content/uploads/2026/03/RESOLUCION-EBAZPENA.pdf)
+(HTTP 200; SHA-256:
+`6d7969fd2ba4c8a9f37371271767b40a015836d1849e9f5f3679a5095262e191`)
+% 70eko lanaldiko aldi baterako ordezkapena eta kontratazio-zerrenda baieztatzen
+ditu. Jatorrizko oinarriak 2026ko martxoaren 16ko 11/2026 alkatetza-ebazpenak
+onartu zituela dio; albistean, webguneko sitemapetan eta [egonkortze-prozesuaren
+orri publikoan](https://www.odieta.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+ez dira oinarri horiek aurkitu. [Elkarrizketaren balorazio-orria](https://www.odieta.es/wp-content/uploads/2026/03/CUADRO-KUADROA.pdf)
+ere egiaztatu da (HTTP 200; SHA-256:
+`7d79af08d91cc161d360350d6e1930b35be602eb7559cb0d4dac75a8ab0c02a0`),
+baina hautagaien datuak ez dira inportatu.
+
+Jatorrizko oinarrien baldintzak, izena emateko epea eta gai-zerrenda ezin izan dira egiaztatu; ez da scraper
+edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da, eta berrikuspenak
+ez du beste deialdirik edo lanpostu hutsik eza frogatzen. HTTPS kontsultetan
+konfiguratutako CA ziurtagiria egiaztatu da.
+
+2026-12-02ko inbentario-auditoriak 2.500 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Odietaren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

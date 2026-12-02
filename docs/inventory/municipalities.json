@@ -9153,6 +9153,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://www.odieta.es/noticias/convocatoria-para-la-provision-de-un-puesto-de-oficial-administrativo-a-resolucion-y-cuadro-valoracion-entrevista/",
+      "outcome": "official-result-found-original-bases-not-verified",
+      "note": "The Navarra local-entity registry identifies Odieta as a compound municipality (1860000) and publishes www.odieta.es (HTTP 200; SHA-256 607f62d858a739d628f5d98901510b0925c2ee9845a46092643ac6b2c3d4dd1d). Municipal robots.txt permits reading public pages (HTTP 200; SHA-256 eb00179e6763abc7c79b162d4ebd055e7fcef701a1db13fcb865562ae2a714fd). The municipal news sitemap lists a 27 March 2026 administrative-officer result post. Its Spanish version was directly checked (HTTP 200; SHA-256 5cee7790effb5c33282204374fd92ddf5277018c58857352d8363b0c32dc1682), as was its Basque version (HTTP 200; SHA-256 a5bf7d9022333431989e3c580893cd611c00906c1768271217fd05073ae0aa) and links the council's scanned Resolution 13/2026 (HTTP 200; SHA-256 6d7969fd2ba4c8a9f37371271767b40a015836d1849e9f5f3679a5095262e191) and interview score sheet (HTTP 200; SHA-256 7d79af08d91cc161d360350d6e1930b35be602eb7559cb0d4dac75a8ab0c02a0). The resolution's first page confirms a real temporary 70%-time municipal administrative-officer replacement and reserve list; it states that mayoral Resolution 11/2026 approved the original bases on 16 March. The linked news post, municipal sitemaps, and public stabilization page did not expose those original bases. Candidate names and scores are not imported. No scraper or catalogue record was added because the original selection bases and their requirements, application period, and syllabus could not be verified. Direct coverage remains pending; this review does not prove that there are no other calls. HTTPS requests verified the configured CA certificate."
     }
   },
   {
