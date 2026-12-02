@@ -12051,7 +12051,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren sarbidea mugatuta dago (ikus employmentPageReview).",
     "aliases": [
       "Uterga"
     ],
@@ -12076,6 +12076,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://uterga.sedelectronica.es/info.0",
+      "outcome": "source-access-limited",
+      "note": "The Navarra local-entity registry identifies Uterga (code 2460000, NIF P3124600B) and publishes the municipal electronic office as its website (HTTP 200; SHA-256 5b8baa5b0a435f3a38a2ddaff6153814f91f3791fb2d50fc73dd107ffc20602b). The office /info.0 returned HTTP 302 to the same URL repeatedly (curl 47 after five redirects), preventing inspection of its live notice summary or selection documents. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and disallows all paths except /info, /info.0 and /. Official BON search results showed Uterga in ordinary municipal notices, but did not identify a municipal hiring call with directly verifiable selection documents. No scraper is justified; direct coverage remains pending, without inferring an absence of vacancies."
     }
   },
   {

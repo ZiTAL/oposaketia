@@ -7396,3 +7396,25 @@ horrek ez du gaurko egoera frogatzen. BON ofizialeko bilaketetan ere ez da
 udal-deialdi bat eta haren hautaketa-agiri zuzenean egiaztagarriak identifikatu.
 Ez da konektorerik gehitu; zuzeneko estaldurak `pending` jarraitzen du eta ez da
 lanpostu hutsik ez dagoela ondorioztatzen.
+
+## Uterga: udal-egoitzaren sarbide mugatua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2460000)
+zuzenean kontsultatu da (HTTP 200; SHA-256 `5b8baa5b0a435f3a38a2ddaff6153814f91f3791fb2d50fc73dd107ffc20602b`).
+Uterga, `2460000` kodea eta `P3124600B` IFZa baieztatzen ditu, eta
+`https://uterga.sedelectronica.es/info.0` argitaratzen du udal-webgune gisa.
+
+[Udal-egoitza elektronikoak](https://uterga.sedelectronica.es/info.0) HTTP 302
+bidez URL berera birbideratu du behin eta berriro (curl 47, bost birbideratzeren
+ondoren); ezin izan dira gaurko iragarkien laburpena eta hautaketa-agiriak
+irakurri. Egoitzako [`robots.txt`](https://uterga.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/info`, `/info.0` eta `/` salbu beste bide guztiak baztertzen ditu. Ez da
+iragarki-taula arakatu.
+
+[BON ofizialeko 2025eko urriaren 9ko sumarioan](https://bon.navarra.es/es/inicio/-/sumario/2025/202)
+Utergaren hirigintza-iragarki bat ageri da, ez langile-hautaketako deialdi bat.
+Bilaketa ofizialetan ez da Utergaren udal-deialdi bat eta haren hautaketa-agiri
+zuzenean egiaztagarriak identifikatu. Ez da konektorerik gehitu; zuzeneko
+estaldurak `pending` jarraitzen du, eta horrek ez du lanpostu hutsik ez dagoela
+frogatzen.
