@@ -6689,3 +6689,28 @@ eta ez du aurreko `recordEvidence` eremua ordezkatu.
 2026-12-02an [Euskadiko SHESAren erakunde-fitxa ofiziala](https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/) zuzenean eskuratu da (HTTP 200; SHA-256: `38aa9c7f77ace5a8b10eb766177760feea80f1e72dac1d05ff41dcb45eeed1d2`). Fitxak [Energiaren Euskal Erakundearen SHESA gardentasun-orrira](https://www.eve.eus/eu/gardentasun-ataria/shesa/) lotzen du (HTTP 200; SHA-256: `e7709644e92ea1c9bfd09c2513767364a9b7a95d81b71f48cdd429439ac9af71`). Bertako `Langileak` errenkadak `Langilerik gabe` dio. Kontratuen atala erosketa publikoari dagokio, ez langileen hautaketari.
 
 Direktorioan agertzen den [`shesa.es` webguneak](https://shesa.es/) proxyaren CONNECT 502 errorea eman du; ezin izan da zuzenean berrikusi. Ez da SHESAren lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraperrik edo fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estalduraren muga adierazten du; gardentasun-orriaren uneko langile-adierazpenak ez du etorkizuneko deialdirik eza frogatzen.
+
+## San Martín de Unx: udal-webgunea berrikusia, hautaketa-oinarririk egiaztatu gabe
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2170000)
+(HTTP 200; SHA-256 `1cbdfc803602db3025cd2a55bc87d6f5ff6223416f3397b9c0e7d864b6d17145`)
+kontsultatu da; `www.sanmartindeunx.es` udalaren webgune gisa ageri da.
+[Hasierako orria](https://sanmartindeunx.es/) (HTTP 200; SHA-256
+`847e31a5b5387ea857d03d80fc8801c92768b4dc17045917eea2313cac5c0684`),
+[albisteen orria](https://sanmartindeunx.es/actualidad/) (HTTP 200; SHA-256
+`0ff73ac6f2263af338e985639e4f9216731e3ac6c8dbef5b2bc533ba04b4b013`)
+eta [orrien sitemap-a](https://sanmartindeunx.es/page-sitemap.xml) (HTTP 200;
+SHA-256 `aa0cda15397993d2ada2d73a740ef26bee8e6800d4970ce0f50f77b0c85d2d05`)
+zuzenean eskuratu dira HTTPS ziurtagiria egiaztatuta. Sitemap-ak ez du
+enplegu-orririk zerrendatzen; «Sede Electrónica» menuko estekak `#` helburua
+du. [`robots.txt`](https://sanmartindeunx.es/robots.txt) fitxategiak (HTTP
+200; SHA-256 `d970c04749bb57a2daf03b210be4dba6e574ff964a74b3f1a00171bf9eb547b8`)
+kontsultatutako orriak baimentzen ditu.
+
+Ez da udalaren deialdi bat eta haren hautaketa-oinarri ofizial osoak batera
+egiaztatu; beraz, ez da scraper edo katalogo-fitxarik gehitu. Eskakizunak,
+epeak eta gai-zerrenda ez dira ondorioztatu. Zuzeneko estaldurak `pending`
+jarraitzen du. Aurreko katalogo-auditoriako zero bat-etortzeek eta webguneko
+emaitzak ez dute deialdirik eza frogatzen.
+2026-12-02ko inbentario-auditoriak 2.513 katalogo-fitxa eta 895 sarrera
+aztertu ditu; San Martín de Unxen bat-etortzerik ez du aurkitu.

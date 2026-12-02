@@ -10680,7 +10680,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-webgunea berrikusia, baina hautaketa-deialdi eta oinarri ofizialen bikoterik egiaztatu gabe.",
     "aliases": [
       "San Martín de Unx"
     ],
@@ -10692,6 +10692,12 @@
       "checkedAt": "2026-11-18T08:40:01.528Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02T12:26:50Z",
+      "url": "https://sanmartindeunx.es/",
+      "outcome": "no-verified-call",
+      "note": "The Navarra local-entity record for code 2170000 identifies this municipal website (HTTP 200; SHA-256 1cbdfc803602db3025cd2a55bc87d6f5ff6223416f3397b9c0e7d864b6d17145). The HTTPS homepage (HTTP 200; SHA-256 847e31a5b5387ea857d03d80fc8801c92768b4dc17045917eea2313cac5c0684) and news page (HTTP 200; SHA-256 0ff73ac6f2263af338e985639e4f9216731e3ac6c8dbef5b2bc533ba04b4b013) were retrieved with certificate verification. The published page sitemap (HTTP 200; SHA-256 aa0cda15397993d2ada2d73a740ef26bee8e6800d4970ce0f50f77b0c85d2d05) lists no employment page; the Sede Electrónica menu item points to #. robots.txt (HTTP 200; SHA-256 d970c04749bb57a2daf03b210be4dba6e574ff964a74b3f1a00171bf9eb547b8) permits these pages. No municipal call paired with complete official selection bases was verified, so no scraper or catalogue record was added. The website review and prior zero catalogue matches do not establish that no vacancies exist. Direct employment coverage remains pending."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
@@ -10700,7 +10706,7 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02T12:28:05.463Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
