@@ -12010,7 +12010,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren sarbidea mugatuta dago (ikus employmentPageReview).",
     "aliases": [
       "Urzainqui / Urzainki"
     ],
@@ -12029,6 +12029,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-02",
+      "url": "https://urzainqui-urzainki.sedelectronica.es/info.0",
+      "outcome": "source-access-limited",
+      "note": "The Navarra local-entity registry identifies Urzainqui / Urzainki (code 2450000, NIF P3124500D) and leaves its website field blank (HTTP 200; SHA-256 5ad31c860ee404a2b9912eb68bf47db35d705967a9c14490ec36db7a39f1d3eb). The municipal website www.urzainqui.es, listed by the Navarra federation of municipalities, reset the HTTPS connection (curl 35). The municipal electronic office /info.0 returned HTTP 302 to the same URL repeatedly (curl 47 after 50 redirects), so its live notice summary and documents could not be inspected. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and disallows all paths except /info, /info.0 and /. A cached office page showed no notice entries on 2026-08-04, but does not establish the present state. Official BON searches found no municipal employment call with directly verifiable selection documents. Direct coverage remains pending; no absence of vacancies is inferred."
     }
   },
   {

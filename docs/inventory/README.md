@@ -7375,3 +7375,24 @@ hautaketa-agiri egiaztagarriak identifikatu. Urroz Villa / Urrotz beste udalerri
 bat da (`2430000`, `P3124300I`); haren agiriak ez zaizkio Urrozi esleitu.
 Zuzeneko estaldurak `pending` jarraitzen du; horrek ez du lanpostu hutsik ez
 dagoela frogatzen.
+
+## Urzainqui / Urzainki: udal-enplegu iturriaren sarbide mugatua
+
+2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2450000)
+zuzenean kontsultatu da (HTTP 200; SHA-256 `5ad31c860ee404a2b9912eb68bf47db35d705967a9c14490ec36db7a39f1d3eb`).
+Urzainqui / Urzainki, `2450000` kodea eta `P3124500D` IFZa baieztatzen ditu;
+webgunearen eremua hutsik dago. Nafarroako Udal eta Kontzejuen Federazioaren
+[direktorioak](https://www.fnmc.es/guia-de-entidades/) `www.urzainqui.es`
+argitaratzen du, baina HTTPS konexioa berrezarri da (curl 35).
+
+[Udal-egoitza elektronikoaren hasierako orriak](https://urzainqui-urzainki.sedelectronica.es/info.0)
+HTTP 302 bidez bere URL berera birbideratu du behin eta berriro (curl 47,
+50 birbideratze); ezin izan dira gaurko iragarkien laburpena eta hautaketa-agiriak
+irakurri. Egoitzako [`robots.txt`](https://urzainqui-urzainki.sedelectronica.es/robots.txt)
+fitxategiak (HTTP 200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+`/info`, `/info.0` eta `/` salbu beste bide guztiak baztertzen ditu. Bilatzaileak
+2026-08-04an gordetako egoitza-orriko laburpenean ez zen iragarkirik agertzen;
+horrek ez du gaurko egoera frogatzen. BON ofizialeko bilaketetan ere ez da
+udal-deialdi bat eta haren hautaketa-agiri zuzenean egiaztagarriak identifikatu.
+Ez da konektorerik gehitu; zuzeneko estaldurak `pending` jarraitzen du eta ez da
+lanpostu hutsik ez dagoela ondorioztatzen.
