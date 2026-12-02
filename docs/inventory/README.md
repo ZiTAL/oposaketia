@@ -6434,3 +6434,21 @@ Petillako bat parekatu du; ez da katalogo osoaren auditoria. Udaleko gainerako
 deialdiak eta iragarki-artxibo osoa kanpoan daude. Erabilitako bideak udaleko
 `robots.txt` arauek baimentzen dituzte, eta HTTPS ziurtagiria konfiguratutako
 CArekin egiaztatu da.
+
+## OANA: ebazpenen ataria ezin da egiaztatu
+
+2026-12-02an Nafarroako [sektore publikoaren direktorioan](https://gobiernoabierto.navarra.es/es/transparencia/sector-publico-foral)
+jasotako OANAren [ebazpenen orria](https://oana.es/es/resoluciones) zuzenean
+kontsultatu da. HTTPS eskaerak HTTP 200 itzuli du, baina edukia Nafarroako
+Gobernuaren «Aplicacion en mantenimiento» orria da (35.206 byte; SHA-256
+`20bb93aa1238eb80e8be2e7e546b81875e17ad1dc5cddcd2c794ed9b940e6603`).
+Hasierako orriko eta `robots.txt` fitxategiko eskaerek proxy-konexioaren
+berrezartzea jaso dute. Konfiguratutako CArekin TLS egiaztapena aktibo zegoen.
+
+[BONeko 2026/85 sumarioaren](https://bon.navarra.es/es/inicio/-/sumario/2026/85)
+bilaketa-indizeak 20/2026 Ebazpena aipatzen du, bi inspektore juridiko plaza
+zerbitzu-eginkizunetan aldi baterako betetzeko. Sumarioa zuzenean eskuratzeko
+saioak ez du edukirik itzuli 12 segundoan. Hortaz, ez dira ebazpenaren oinarriak,
+hautagai-baldintzak, epea edo prozesuaren egungo egoera egiaztatu. Ez da fitxarik
+edo konektorerik gehitu. OANAren enplegu-estaldurak `pending` jarraitzen du;
+atariko mantentze-orriak ez du deialdirik eza frogatzen.

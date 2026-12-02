@@ -3637,7 +3637,7 @@
     "province": "Navarra",
     "reportLine": 41,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "OANAren ebazpenen ataria 2026-12-02an mantentze-orria itzulita ezin izan da egiaztatu. BONen sumarioaren indizeak 20/2026 hautaketa-ebazpena aipatzen du, baina oinarriak eta epea zuzenean egiaztatu gabe daude; enplegu-estaldurak pending jarraitzen du.",
     "websiteFromDirectory": "https://oana.es/es",
     "websiteDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sector-publico-foral",
     "websiteDirectoryName": "Oficina de Buenas Prácticas y Anticorrupción de la Comunidad Foral de Navarra",
@@ -3654,6 +3654,16 @@
       "status": "connection-failed",
       "checkedAt": "2026-11-20T16:02:34.299997Z",
       "note": "Official homepage fetch failed. No employment content or vacancy absence was established; review remains pending."
+    },
+    "employmentPageReview": {
+      "url": "https://oana.es/es/resoluciones",
+      "status": "official-resolutions-page-maintenance",
+      "checkedAt": "2026-12-02",
+      "httpStatus": 200,
+      "responseBytes": 35206,
+      "sha256": "20bb93aa1238eb80e8be2e7e546b81875e17ad1dc5cddcd2c794ed9b940e6603",
+      "indexedBulletinUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/85",
+      "note": "The official resolutions URL returned a Gobierno de Navarra application-maintenance page despite HTTP 200. Requests for the OANA homepage and robots.txt failed with proxy connection resets. Search indexing of the official BON issue 85/2026 names Resolution 20/2026 for temporary service-commission provision of two legal inspector posts, but direct retrieval of that issue timed out after 12 seconds. The resolution, selection bases, application deadline and current status were not verified directly; no call or scraper was added. TLS verification used the configured CA. No vacancy absence or complete employment coverage is inferred."
     }
   },
   {
