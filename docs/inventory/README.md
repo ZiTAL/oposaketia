@@ -2186,6 +2186,26 @@ eta katalogoko fitxa berririk gabe. 2026-11-19ko hasierako orriaren
 prospekzioan estekarik ez aurkitzeak ez du orain identifikatutako iturria
 ezeztatzen.
 
+## Pays Basque eta Seignanxeko SCoT sindikatua: webguneko sarbide-muga (2026-12-03)
+
+[BANATICeko fitxa ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/256404278-sm-du-scot-du-pays-basque-et-du-seignanx)
+SM du SCoT du Pays Basque et du Seignanx erakundea sindikatu misto itxi gisa
+identifikatzen du, 256404278 SIRENarekin (HTTP 200; SHA-256
+`6e380211592ec8442cfbee74bbcb6925a9712b26cc7457247a617c240fb9058d`).
+Fitxak 2026-10-08ko eguneratze-data erakusten du.
+
+Erakundearen [enplegu-orriari](https://www.scot-pbs.fr/offre-demploi/),
+hasierari eta `robots.txt` fitxategiari egindako HTTPS GET kontsultek HTTP 403
+itzuli dute; hiru erantzunak 199 bytekoak ziren eta SHA-256 bera zuten:
+`5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10`.
+2026-11-23ko aurreko berrikuspenean 2019ko maiatzaren 20an amaitutako
+eskaintza historikoa jaso zen, baina oraingo kontsultan ezin izan da orria
+berriro irakurri. Ez da egungo deialdirik eta haren hautaketa-agiri ofizialik
+egiaztatu. Ez da scraper edo fitxarik gehitu; `pending` egoerak zuzeneko
+estalduraren egiaztapena falta dela adierazten du, ez lanposturik eza.
+2026-12-03ko katalogo biziaren auditorian 2.538 fitxetatik ez dago erakundearen
+izenarekin parekatutakorik; horrek ez du deialdirik eza frogatzen.
+
 ## Catedral Santa María: gardentasuneko plantilla, enplegu-deialdirik egiaztatu gabe
 
 2026-11-28an [Euskadiko erakunde-direktorioak](https://www.euskadi.eus/fundacion-catedral-santa-maria/web01-a2plangi/es/)

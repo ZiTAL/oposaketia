@@ -5170,7 +5170,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BANATICen fitxa ofizialak erakundea eta 256404278 SIRENa egiaztatzen ditu. Erakundearen enplegu-orri historikoa 2019ko eskaintzarekin aurrez berrikusita zegoen; 2026-12-03ko zuzeneko kontsultan webguneko enplegu-orria, hasiera eta robots.txt HTTP 403 izan dira. Ezin izan dira egungo deialdiak eta haien hautaketa-agiri ofizialak egiaztatu; zuzeneko enplegu-estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5179,9 +5179,19 @@
     },
     "employmentPageReview": {
       "url": "https://www.scot-pbs.fr/offre-demploi/",
-      "checkedAt": "2026-11-23T08:21:00Z",
-      "status": "historical-only",
-      "note": "Own employment page is reachable, but the published job closes on 20 May 2019. It is not an active call; no recurring current listings were verified."
+      "status": "official-site-access-forbidden",
+      "checkedAt": "2026-12-03",
+      "httpStatus": 403,
+      "responseBytes": 199,
+      "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+      "homepageUrl": "https://www.scot-pbs.fr/",
+      "robotsUrl": "https://www.scot-pbs.fr/robots.txt",
+      "officialIdentityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/256404278-sm-du-scot-du-pays-basque-et-du-seignanx",
+      "officialIdentityHttpStatus": 200,
+      "officialIdentitySha256": "6e380211592ec8442cfbee74bbcb6925a9712b26cc7457247a617c240fb9058d",
+      "siren": "256404278",
+      "previousReview": "2026-11-23 review found a 2019 employment posting with a 20 May 2019 closing date; this historical observation was not reverified from the institution website in the current request.",
+      "note": "BANATIC identifies this body as a syndicat mixte fermé, SIREN 256404278 (page updated 8 October 2026). Direct HTTPS GET requests to the institution employment page, homepage and robots.txt each returned the same 199-byte HTTP 403 Forbidden response. The earlier inventory review identified a historical 2019 posting, but the institution page cannot now be inspected for current calls or their official selection documents. No scraper or call was added. This does not establish vacancy absence or complete coverage."
     }
   },
   {
