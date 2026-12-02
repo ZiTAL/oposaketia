@@ -7496,3 +7496,18 @@ HTTPS eskaerak konexioa berrezarri du. [Udal-egoitzaren](https://sedeelectronica
 hasiera eta `robots.txt` eskuragarri daude, baina iragarki-taularen
 `/tablondeanuncios` bidea robots.txt-ek baztertzen du. Horregatik, udalaren
 beste prozesuak eta gaur egungo eskaintzak egiaztatu gabe daude.
+
+## CADEM: langilerik gabeko gardentasun-adierazpena (2026-12-03)
+
+[Euskadiko erakunde-fitxa ofizialak](https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/)
+CADEM SA eta A01025741 IFZa identifikatzen ditu (HTTP 200; SHA-256
+`74005cda98b1fc77835e4fb3f51ef77895c163020a01c9f23e7fddd8103ae47c`).
+[EEEren CADEM gardentasun-orriak](https://www.eve.eus/portal-de-la-transparencia/cadem/)
+«Personal: Sin plantilla» dio (HTTP 200; SHA-256
+`72ed2573e63d7aa2703444838853b67a277060fdeee9004ffe1bfbbc6981f94a`).
+Aurretik aurkitutako Euskadiko enplegu-atari orokorra ez da CADEMen deialdi
+egiaztatu baten iturria. EEEren kontratazio-prozedurak erosketak dira, ez
+langileen hautaketa. Ez da lanpostu-deialdi eta oinarri ofizialen bikoterik
+egiaztatu; ez da scraper-rik gehitu. Gardentasun-orriaren uneko adierazpenak
+ez du etorkizuneko lanposturik eza edo atari guztien estaldura frogatzen;
+inbentarioko egoera `pending` mantentzen da.

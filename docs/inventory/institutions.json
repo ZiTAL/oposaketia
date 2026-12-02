@@ -1931,7 +1931,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fitxa ofizialak CADEM SA identifikatzen du. EEEren CADEM gardentasun-orriak «Personal: Sin plantilla» dio 2026-12-03ko kontsultan. Ez da CADEMen langile-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu; zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://euskadi.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/",
     "websiteDirectoryName": "Centro para el Ahorro y Desarrollo Energético y Minero, S.A. (CADEM)",
@@ -1958,6 +1958,15 @@
           "url": "https://www.lanbide.euskadi.eus/"
         }
       ]
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-transparency-no-staff-listed",
+      "officialIdentityUrl": "https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/",
+      "officialIdentitySha256": "74005cda98b1fc77835e4fb3f51ef77895c163020a01c9f23e7fddd8103ae47c",
+      "officialTransparencyUrl": "https://www.eve.eus/portal-de-la-transparencia/cadem/",
+      "officialTransparencySha256": "72ed2573e63d7aa2703444838853b67a277060fdeee9004ffe1bfbbc6981f94a",
+      "note": "Bi orri ofizialek HTTP 200 itzuli dute. Euskadiko fitxak CADEM SA eta A01025741 IFZa identifikatzen ditu; EEEren CADEM gardentasun-orriko Personal errenkadak Sin plantilla dio. Lehenagoko prospekzioak aurkitutako Euskadiko enplegu-esteka orokorrek ez dute CADEM deitzaile gisa edo haren hautaketa-agiririk identifikatzen. EEEren kontratazio-ataleko prozedurak erosketak dira, ez langileen hautaketa. Ez da CADEMen lanpostu-deialdi eta oinarri ofizialen bikoterik egiaztatu; ez da scraper edo fitxarik gehitu. Uneko gardentasun-adierazpenak ez du etorkizuneko lanposturik eza edo atari guztien estaldura frogatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
