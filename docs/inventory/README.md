@@ -6357,3 +6357,31 @@ eta ez du BONeko artxibo osoa estaltzen. HTTPS eskaeretan konfiguratutako CA
 ziurtagiria egiaztatu da. Inbentario-auditoriak 2.506 katalogo-fitxa eta
 895 sarrera aztertu ditu; Oroz-Beteluren izenarekin bat datorren fitxarik
 ez du aurkitu. Zero emaitzak ez du deialdirik eza frogatzen.
+
+## Oteiza: udal-enpleguaren zuzeneko sarbide-muga
+
+2026-12-02an [Nafarroako toki-entitateen erregistro ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2000000)
+(HTTP 200; SHA-256 `a036a891a35a8c333db8b8f69096b7d156de52de22d844e2c51c4fa9404bb50d`)
+Oteiza udalerri soila dela eta `www.oteiza.es` webgunea argitaratzen duela
+berretsi du. Udal-webguneko hasieraren eta `robots.txt` fitxategiaren HTTPS
+eskaerek ziurtagiriaren baliozkotze-errorea eman dute, konfiguratutako proxyko
+CA ziurtagiria erabilita ere; ez da egiaztapena saihestu, ezta edukia irakurri ere.
+
+[Udalaren egoitza elektronikoaren hasiera](https://oteiza.sedelectronica.es/info.0)
+(HTTP 200; SHA-256 `2e8e9fb04320c8f1ac46332e469ab0c39d74731684b3addd2af736312be044ce`)
+eskuratu da, eta iragarki-taularen eta Giza Baliabideen estekak ditu. Baina
+[egoitzako `robots.txt`](https://oteiza.sedelectronica.es/robots.txt)
+(HTTP 200; SHA-256 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
+fitxategiak hasierako orriak bakarrik baimentzen ditu; ez dira azpi-orriok
+arakatu.
+
+[Nafarroako 293/2025 Ebazpenak](https://cpi.navarra.es/documents/22723707/49739251/R_293-2025_EXP_030.25.014-%2BDESIGNACION%2BOTEIZA.pdf/7d077936-c981-0212-fa68-39561882c29c?t=1758875590316)
+(PDF, HTTP 200; SHA-256 `a12cf8579939665ed446873dd88249993e1d9935e5225ac5ed78ca5aea6e3951`)
+Oteizako udal-idazkariaren aldi baterako izendapena jasotzen du, lehendik
+onartutako izangaien zerrendatik. Ez da hautaketa-oinarriak dituen deialdi
+publiko berria. Ez da udal-langileen deialdirik eta haren hautaketa-agiri
+ofizialik egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko
+estaldura `pending` da. Berrikuspen honek ez du hutsik dagoen lanposturik ez
+dagoela frogatzen, eta ez du BONeko artxibo osoa estaltzen. Inbentario-auditoriak
+2.506 katalogo-fitxa eta 895 sarrera aztertu ditu; Oteizarekin bat datorren
+fitxarik ez du aurkitu. Zero emaitzak ez du deialdirik eza frogatzen.

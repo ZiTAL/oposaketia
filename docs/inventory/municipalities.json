@@ -9885,6 +9885,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentSourceReview": {
+      "checkedAt": "2026-12-02",
+      "status": "access-limited",
+      "sourceUrl": "https://www.oteiza.es/",
+      "note": "The Navarra local-entity registry identifies Oteiza as municipality 2000000 and lists www.oteiza.es (HTTP 200; SHA-256 a036a891a35a8c333db8b8f69096b7d156de52de22d844e2c51c4fa9404bb50d). The municipal website and robots.txt failed TLS certificate validation, even with the configured proxy CA; their content was not read. The municipal electronic-office home is accessible (HTTP 200; SHA-256 2e8e9fb04320c8f1ac46332e469ab0c39d74731684b3addd2af736312be044ce), but its robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) excludes the notice board and Human Resources subpages, which were not crawled. Navarra Resolution 293/2025 (official PDF, HTTP 200; SHA-256 a12cf8579939665ed446873dd88249993e1d9935e5225ac5ed78ca5aea6e3951) designates a candidate for temporary municipal secretary provision from an existing list; it is an appointment, not new selection bases. No municipal call and its official selection documents were verified. No scraper or catalogue record was added. Direct coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive."
     }
   },
   {
