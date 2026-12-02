@@ -7511,3 +7511,24 @@ langileen hautaketa. Ez da lanpostu-deialdi eta oinarri ofizialen bikoterik
 egiaztatu; ez da scraper-rik gehitu. Gardentasun-orriaren uneko adierazpenak
 ez du etorkizuneko lanposturik eza edo atari guztien estaldura frogatzen;
 inbentarioko egoera `pending` mantentzen da.
+
+## Zumaiako Kirol Portua: 2025eko langilerik gabeko urteko kontuak (2026-12-03)
+
+[Euskadiko erakunde-fitxa ofizialak](https://www.euskadi.eus/entidad/zumaiako-kirol-portua-s-a/web01-a2ogafin/es/)
+Zumaiako Kirol Portua, S.A. eta A20506127 IFZa identifikatzen ditu; webgunea
+«Ez dago eskuragarri» gisa ageri da (HTTP 200; SHA-256
+`fb3333e1ee0f4fed54e9a543a2f0e204cfa4f697a9133755dc9ac83016cd2920`).
+[Ogasun Sailaren urteko kontuen indizeak](https://www.euskadi.eus/web01-a3ogakit/es/contenidos/informacion/cuentas_anuales_ee_sspp/es_spe_cae/index.shtml)
+[2025eko kontuen PDFa](https://www.euskadi.eus/contenidos/informacion/cuentas_anuales_ee_sspp_2025/es_def/adjuntos/2025/3_6_5_ZKP.pdf)
+lotzen du (HTTP 200; SHA-256
+`42cde4e402a6aa1d6e3c376bdb33be8059254612fc78bb83c7465cd53c675cec`).
+Kudeaketa-txostenaren «2.- Personal» atalak dio sozietateak ez zuela
+langilerik 2025-12-31n, ezta 2025eko ekitaldi osoan ere. Kontuek, haiek
+formulatu zirenean, sozietatearen azkentzea eta likidazioa erabaki gabe
+zeudela adierazten dute; Euskadiko Kirol Portuak erakundearekiko integrazioa
+ez da gauzatutzat hartu.
+
+Ez da sozietatearen lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik
+egiaztatu, eta ez da scraper-rik gehitu. 2025eko langilerik ezaren
+adierazpenak ez du 2026ko edo etorkizuneko lanposturik eza frogatzen;
+zuzeneko enplegu-estalduraren egoera `pending` mantentzen da.

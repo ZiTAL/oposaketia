@@ -1586,7 +1586,17 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fitxa ofizialak sozietate publikoa identifikatzen du eta ez du webgunerik argitaratzen. 2025eko urteko kontuek ekitaldi osoan soldatapeko langilerik ez zuela adierazten dute. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu; zuzeneko enplegu-estaldura pending dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-accounts-no-staff-in-2025",
+      "officialIdentityUrl": "https://www.euskadi.eus/entidad/zumaiako-kirol-portua-s-a/web01-a2ogafin/es/",
+      "officialIdentitySha256": "fb3333e1ee0f4fed54e9a543a2f0e204cfa4f697a9133755dc9ac83016cd2920",
+      "officialAccountsIndexUrl": "https://www.euskadi.eus/web01-a3ogakit/es/contenidos/informacion/cuentas_anuales_ee_sspp/es_spe_cae/index.shtml",
+      "officialAccountsUrl": "https://www.euskadi.eus/contenidos/informacion/cuentas_anuales_ee_sspp_2025/es_def/adjuntos/2025/3_6_5_ZKP.pdf",
+      "officialAccountsSha256": "42cde4e402a6aa1d6e3c376bdb33be8059254612fc78bb83c7465cd53c675cec",
+      "note": "Fitxa ofizialak Zumaiako Kirol Portua, S.A., A20506127 IFZa eta sozietate-izaera baieztatzen ditu, baina Sitio Web eremuan Ez dago eskuragarri dio. Ogasun Sailaren urteko kontuen indizeak 2025eko PDFa lotzen du. PDFko kudeaketa-txostenaren 2. Personal atalak dio sozietateak ez zuela langilerik 2025-12-31n, ezta 2025eko ekitaldi osoan ere. Kontuek, gainera, haiek formulatu zirenean sozietatearen azkentzea eta likidazioa ez zirela erabaki adierazten dute; Euskadiko Kirol Portuak erakundearekiko integrazioa etorkizuneko baldintzazko egoera gisa deskribatzen dute. Fitxa eta PDFa HTTP 200 bidez deskargatu eta SHA-256 bidez egiaztatu dira. Ez da enplegu-atari propioa edo lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu; ez da scraper edo fitxarik gehitu. 2025eko langilerik ezaren adierazpenak ez du 2026ko edo etorkizuneko eskaintzarik eza frogatzen."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
