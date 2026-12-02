@@ -7573,3 +7573,30 @@ sous-prefekturaren deialdi bihurtzen. Ez da sous-prefektura horri esleitzeko
 moduko deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu; ez da scraper
 edo fitxarik gehitu. Sarrera `pending` mantentzen da, eta berrikuspenak ez du
 gaur egungo lanposturik eza frogatzen.
+
+## Basque Trade & Investment: IVAPeko eskaintza, oinarriak egiaztatu gabe (2026-12-03)
+
+[Euskadiko erakunde-fitxa ofizialak](https://www.euskadi.eus/entidad/agencia-vasca-de-internacionalizacion-basque-trade-amp-investment-s-a-avi-bti/web01-a2ogafin/es/)
+Agencia Vasca de Internacionalización-Basque Trade & Investment, S.A. eta
+A95903027 IFZa identifikatzen ditu (HTTP 200; SHA-256
+`0b3147a39d2de901a2ca5c474b8299f06bd43edcf590668311e082647281d68e`).
+[IVAPeko fitxa ofizialak](https://www.ivap.euskadi.eus/empleo_publico/gestora-juridico-y-de-programas/webivap00-a3lanesk/es/)
+Bilboko gestor/a jurídico y de programas lanpostu baterako aldi baterako
+eskaintza jasotzen du, 2026-06-16tik 2026-06-26ra (HTTP 200; SHA-256
+`07a7faae05595abc34bbf57476c9b9e9fbb641494a1debbec17f2cbebfc5dde4`).
+Epea historikoa da, ez uneko izen-emate irekia.
+
+IVAPeko «Bases» eremuko «Información de la oferta» estekak
+[Lanbideko eskaintza-orrira](https://www.lanbide.euskadi.eus/weblan01-empleo/es/empleo/162026006459?CTRG=1)
+eramaten du; jasotako HTMLak «Lanbide» izenburua bakarrik erakusten du
+(HTTP 200; SHA-256
+`56a76516a94bc7b6834e9f0904903ea3aba9b6f5db5dba216788add7c06ecb53`).
+Ez da deialdi honen hautaketa-oinarrien agiri bereizirik egiaztatu.
+[Basque Traderen webguneko](https://basquetrade.spri.eus/) hasiera eta
+`robots.txt` fitxategia zuzenean eskatuta, biek «Request Rejected» erantzun
+dute HTTP 200rekin. Beraz, ez da webgune horren enplegu-atari irakurgarria
+egiaztatu. Ez da scraper edo fitxarik gehitu; `pending` egoerak zuzeneko
+estalduraren egiaztapena falta dela adierazten du, ez eskaintzarik eza.
+2026-12-03ko katalogo biziaren auditorian 2.538 fitxetatik ez dago erakundearen
+izenarekin parekatutako fitxarik; horrek ez du IVAPeko eskaintza historikoa
+ezeztatzen.

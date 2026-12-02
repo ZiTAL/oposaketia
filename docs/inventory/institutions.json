@@ -2040,18 +2040,31 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko erregistroak sozietatearen nortasuna berresten du. IVAPen 2026ko benetako eskaintza egiaztatu da, baina haren 'Bases' estekak Lanbideko eskaintza-fitxara eramaten du eta ez da hautaketa-oinarri bereizirik egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-02T23:27:17.654Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The live catalogue audit found no normalized organization-name match for this institution among 2,538 records. This does not negate the verified historical IVAP offer or prove absence of vacancies."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-call-seen-selection-bases-unverified",
+      "identityUrl": "https://www.euskadi.eus/entidad/agencia-vasca-de-internacionalizacion-basque-trade-amp-investment-s-a-avi-bti/web01-a2ogafin/es/",
+      "identitySha256": "0b3147a39d2de901a2ca5c474b8299f06bd43edcf590668311e082647281d68e",
+      "officialSourceUrl": "https://www.ivap.euskadi.eus/empleo_publico/gestora-juridico-y-de-programas/webivap00-a3lanesk/es/",
+      "officialSourceSha256": "07a7faae05595abc34bbf57476c9b9e9fbb641494a1debbec17f2cbebfc5dde4",
+      "linkedOfferUrl": "https://www.lanbide.euskadi.eus/weblan01-empleo/es/empleo/162026006459?CTRG=1",
+      "linkedOfferSha256": "56a76516a94bc7b6834e9f0904903ea3aba9b6f5db5dba216788add7c06ecb53",
+      "ownSiteUrl": "https://basquetrade.spri.eus/",
+      "ownSiteResponseSha256": "c88f587092183d2db1b75df267161ed1642b73a468275059b7058cfec4be1543",
+      "note": "Euskadiko fitxa ofizialak Agencia Vasca de Internacionalización-Basque Trade & Investment, S.A. (AVI-BTI) eta A95903027 IFZa identifikatzen ditu. IVAPen orriak Gestor/a Jurídico y de Programas lanpostu bakarreko aldi baterako lan-eskaintza argitaratzen du Bilbon, 2026-06-16tik 2026-06-26ra. Orri horretako 'Bases' atalak 'Información de la oferta' izeneko Lanbideko esteka du, ez hautaketa-oinarrien agiri bereizi bat; estekaren orriaren erantzunak Lanbide izenburua bakarrik erakusten du HTML ikusgarrian. Basque Traderen webgunearen eta robots.txt fitxategiaren HTTPS erantzunek 'Request Rejected' diote (HTTP 200); ez dira enplegu-iturri irakurgarri gisa hartu. Euskadiko eta IVAPeko robots.txt fitxategiek kontsultatutako bideak baimentzen dituzte. Deialdiaren baldintza zehatzak eta erakundearen gainerako deialdien estaldura egiaztatzeko daude; ez da scraper edo fitxarik gehitu eta ez da gaur egungo eskaintzarik eza ondorioztatzen."
     }
   },
   {
