@@ -6217,7 +6217,16 @@
     "province": null,
     "reportLine": 81,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "CMA Nouvelle-Aquitaine erakundearen Baionako egoitza eta haren webgune ofizialetik estekatutako eskualdeko enplegu-ataria egiaztatu dira. Atariaren xehetasun-fitxak eta hautaketa-agiriak ezin izan dira zuzeneko kontsultan egiaztatu; Iparraldeko deialdien estaldura berrikusteko dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-regional-portal-verified-call-details-unverified",
+      "officialBayonneUrl": "https://cma-nouvelleaquitaine.fr/a-cote-de-chez-vous/nous-trouver/cma-pyrenees-atlantiques-bayonne",
+      "officialJobsUrl": "https://cma-nouvelle-aquitaine.nos-recrutements.fr/jobs",
+      "institutionRobotsUrl": "https://cma-nouvelleaquitaine.fr/robots.txt",
+      "jobsRobotsUrl": "https://cma-nouvelle-aquitaine.nos-recrutements.fr/robots.txt",
+      "note": "CMA Nouvelle-Aquitaine erakundearen Baionako orriak (HTTPS 200) Iparraldeko egoitza identifikatu eta 'Offres d'emplois' esteka ematen du eskualdeko nos-recrutements.fr atarira. Bi domeinuetako robots.txt fitxategiak (HTTPS 200) berrikusitako bideak baimentzen ditu. Enplegu-atariaren /jobs zuzeneko erantzunak HTTPS 200 eta 764 byteko JavaScript shell-a eman ditu, lanpostu-xehetasunik edo hautaketa-agiririk gabe. Web-indizeak 2026ko urriko Baionako lanpostu baten aipamena erakutsi du, baina ez da uneko egoera, xehetasun-fitxa edo dokumentu ofiziala zuzeneko kontsultan egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu. Eskualdeko atariak Nouvelle-Aquitaine osoa hartzen du; ez da 64 departamenduko edo Iparraldeko enplegu-estaldura osotzat hartu, ezta lanposturik eza ondorioztatu."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

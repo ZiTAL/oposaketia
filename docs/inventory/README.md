@@ -8664,3 +8664,20 @@ kontratatzaile, ez GHT bera. Horregatik ez da GHTaren izenean scraper edo
 katalogo-fitxarik gehitu; kide-erakundeen enplegu-estaldura banaka aztertu
 behar da. Berrikuspenak ez du GHTaren edo kideen deialdi guztien estaldura
 frogatzen, eta `pending` egoerak ez du lanposturik eza adierazten.
+
+## CMA Nouvelle-Aquitaine: Baionako egoitza eta eskualdeko enplegu-ataria (2026-12-03)
+
+[CMAren Baionako orri ofizialak](https://cma-nouvelleaquitaine.fr/a-cote-de-chez-vous/nous-trouver/cma-pyrenees-atlantiques-bayonne)
+Pyrénées-Atlantiqueseko Baionako egoitza identifikatzen du, eta «Offres
+d'emplois» esteka [CMA Nouvelle-Aquitaine-ren eskualdeko enplegu-atarira](https://cma-nouvelle-aquitaine.nos-recrutements.fr/jobs)
+eramaten du. Orria eta bi domeinuetako `robots.txt` fitxategiak HTTPS bidez
+zuzenean eskuratu dira (HTTP 200); arauek berrikusitako bideak baimentzen
+dituzte. Horrek erakundearen identitatea eta argitaratze-iturria lotzen ditu.
+
+Enplegu-atariaren `/jobs` erantzun zuzenak HTTP 200 eta 764 byteko JavaScript
+shell-a eman ditu, lanpostu-xehetasunik edo hautaketa-agiririk gabe.
+Web-indizean 2026ko urriko Baionako lanpostu baten aipamena ageri da, baina
+ez dira haren egungo egoera, fitxa osoa edo agiri ofizialak zuzeneko kontsultan
+egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu. Atariak Nouvelle-Aquitaine
+osoa hartzen du; ez da Iparraldeko deialdien estaldura osoa edo lanposturik eza
+ondorioztatu. Xehetasunak erakundearen `employmentReview` eremuan daude.
