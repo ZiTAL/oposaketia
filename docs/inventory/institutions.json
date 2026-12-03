@@ -3208,7 +3208,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Seed Capital Bizkaiaren webguneak Bizkaia Gardenako gardentasun-atal ofiziala lotzen du. Indizatutako 2025eko langile-hautaketaren PDF ofizialak bi prozesu historiko eta administrazio-teknikariaren iragarkia jasotzen ditu, 2025-03-31ko epe amaituarekin. Gardentasun-orriaren eta PDFaren zuzeneko kontsultek giza egiaztapeneko HTMLa itzultzen dute; ez da scraper edo katalogo-fitxarik gehitu. Estaldura pending dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3220,6 +3220,14 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "historical-official-document-indexed-direct-access-challenged",
+      "officialHomepageUrl": "https://www.seedcapitalbizkaia.eus/",
+      "officialTransparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/seed-capital/ambito?urlTitle=giza-baliabideak",
+      "officialHistoricalDocumentUrl": "https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2025.pdf/f8eb3cd2-918c-edf8-bbd9-2ec7d0822299?t=1752576063646",
+      "note": "The Seed Capital Bizkaia homepage identifies the company and links to the Bizkaia transparency portal. The official portal's indexed human-resources page describes recruitment through a selection firm and says no offer was open in the indexed snapshot; that is not a live vacancy check. The indexed official 2025 PDF names Seed Capital Bizkaia SGEIC, S.A., records two completed selection processes, and includes the administration technician notice with required degree, two years' experience, high Euskera and English knowledge, and a 2025-03-31 application deadline. Direct verified-HTTPS requests to the portal page, PDF and robots.txt returned HTTP 200 human-verification HTML, not the published page, PDF bytes or robots rules. The company's own site failed TLS certificate validation in this environment; its content was inspected through the search renderer, without disabling certificate validation. No challenge was bypassed. The historical PDF is not a currently retrievable scraper source; no call or scraper was added. Neither the indexed no-open-offer statement nor this review proves current vacancy absence or complete employment coverage."
     }
   },
   {

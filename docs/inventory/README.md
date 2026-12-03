@@ -7946,3 +7946,26 @@ automatikoarekin jarraitu. Erantzunen hashak eta kanpoko esteka
 `institutions.json` fitxategian daude. Ez da scraper edo katalogo-fitxarik
 gehitu: dokumentu ofizialen egiaztapena eta zuzeneko estaldura falta dira.
 Iragarki zaharrak ez du gaurko deialdirik ez dagoela frogatzen.
+
+## Seed Capital Bizkaia: artxiboko hautaketa eta sarbide-muga (2026-12-03)
+
+[Seed Capital Bizkaiaren webguneak](https://www.seedcapitalbizkaia.eus/)
+Bizkaiko gardentasun-ataria lotzen du. [Bizkaia Gardenako giza baliabideen
+atalaren](https://gardentasuna.bizkaia.eus/es/web/seed-capital/ambito?urlTitle=giza-baliabideak)
+bilaketa-indizeko testuak langileak kanpoko hautaketa-enpresa baten bidez
+aukeratzen direla eta une horretako eskaintza irekirik ez dagoela dio. Azken
+esaldia indizatutako egoera da, ez uneko eskaintzen zuzeneko egiaztapena.
+
+[2025eko hautaketa-prozesuen PDF ofizialaren](https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2025.pdf/f8eb3cd2-918c-edf8-bbd9-2ec7d0822299?t=1752576063646)
+bilaketa-indizean Seed Capital Bizkaia SGEIC, S.A. agertzen da. Bi prozesu
+historiko azaltzen ditu, eta administrazio-teknikariaren iragarkiak 2025-03-31ko
+hautagaitza-epea jasotzen du. Agiria bilaketa-errendatzailean irakurri da;
+ez da uneko deialdi gisa aurkeztu.
+
+Gardentasun-atalaren, PDFaren eta `robots.txt` fitxategiaren zuzeneko HTTPS
+kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute, ez
+argitaratutako edukia edo robots arauak. Sozietatearen webgunearen HTTPS
+ziurtagiriaren balidazioak huts egin du ingurune honetan; ez da balidazioa
+saihestu. Ez da giza egiaztapena gainditu, ezta scraper edo katalogo-fitxarik
+gehitu ere. `pending` egoerak zuzeneko estaldura egiaztatzeko dagoela
+adierazten du; indizatutako orriak ez du gaurko lanposturik eza frogatzen.
