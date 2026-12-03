@@ -7703,3 +7703,30 @@ ez enplegu-edukia edo PDFa. Indizeko emaitza ez da deialdiaren eta agiriaren
 zuzeneko egiaztapena. Ez da scraper edo fitxarik gehitu; `pending` egoerak
 zuzeneko enplegu-estaldura egiaztatzeko dagoela adierazten du, ez lanposturik
 ez dagoela.
+
+## Garbiker: enplegu-atari ofizialaren sarbide-muga (2026-12-03)
+
+[Garbikerren enplegu-orri ofizialak](https://garbiker.bizkaia.eus/es/empleo)
+hautaketa-prozesu [aktiboetara](https://garbiker.bizkaia.eus/es/procesos-activos)
+eta [amaituetara](https://garbiker.bizkaia.eus/es/procesos-finalizados)
+lotzen du bilaketa-indizean; amaitutakoen orri indexatuak hautaketa-irizpideen
+agirien estekak erakusten ditu. Hala ere, orri horien eta `robots.txt`-en
+zuzeneko HTTPS kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute,
+ez argitaratutako edukia. Ez da erronka gainditzen saiatu, eta indizeko
+estekak ez dira deialdi edo agiri zuzenean egiaztatutzat hartu.
+
+[2025eko BOPVko kontu-auditoriaren PDF ofiziala](https://www.euskadi.eus/bopv2/datos/2025/09/2503876a.pdf)
+zuzenean eskuratu da (HTTP 200, SHA-256
+`6b60110bb5dd27b2b9ddc6b7e3d6e5c04774d68e3a8ec45a43551338d3618aea`).
+Garbiker Bizkaiko sozietate publiko gisa identifikatzen du, eta erakundeak
+hautaketa-prozesuen informazioa [bere gardentasun-atariaren giza baliabideen
+atalean](https://gardentasuna.bizkaia.eus/es/web/garbiker/ambito?urlTitle=giza-baliabideak)
+argitaratzen duela adierazitako alegazioa jasotzen du. BOPVko agiri hori
+kontu-auditoria historikoa da, ez langile-deialdi zehatz baten oinarriak.
+[Langileak hautatzeko zerbitzuen kontratu ofiziala](https://www.euskadi.eus/anuncio_contratacion/servicios-profesionales-seleccion-personal-laboral-sociedad-garbiker-m-p-b-s-a/web01-tramite/es/)
+ere zuzenean eskuratu da (HTTP 200); zerbitzuen lizitazioa da, ez lanpostuen
+deialdia. Ez da deialdiaren eta hautaketa-agiriaren pare zuzenean egiaztaturik
+aurkitu; ez da scraper edo fitxarik gehitu. `pending` egoerak zuzeneko
+estalduraren egiaztapena falta dela adierazten du, ez lanposturik eza.
+2026-12-03ko katalogo biziaren auditorian 2.540 fitxetatik ez dago Garbikerren
+izenarekin parekatutako fitxarik; horrek ere ez du deialdirik eza frogatzen.

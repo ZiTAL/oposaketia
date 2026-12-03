@@ -3066,9 +3066,23 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Garbikerren enplegu-atari ofiziala identifikatu da, baina zuzeneko kontsultak giza egiaztapeneko orria itzuli du (HTTP 200). BOPVko kontu-auditoriak erakundea eta hautaketa-prozesuen gardentasun-ataria berresten ditu; ez da deialdi zehatzik bere hautaketa-agiriekin batera zuzenean egiaztatu. Zuzeneko estaldura berrikusteko dago.",
+    "officialWebsiteUrl": "https://garbiker.bizkaia.eus/es/empleo",
+    "employmentPageReview": {
+      "url": "https://garbiker.bizkaia.eus/es/empleo",
+      "activeProcessesUrl": "https://garbiker.bizkaia.eus/es/procesos-activos",
+      "completedProcessesUrl": "https://garbiker.bizkaia.eus/es/procesos-finalizados",
+      "transparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/garbiker/ambito?urlTitle=giza-baliabideak",
+      "officialAuditUrl": "https://www.euskadi.eus/bopv2/datos/2025/09/2503876a.pdf",
+      "officialAuditSha256": "6b60110bb5dd27b2b9ddc6b7e3d6e5c04774d68e3a8ec45a43551338d3618aea",
+      "officialContractUrl": "https://www.euskadi.eus/anuncio_contratacion/servicios-profesionales-seleccion-personal-laboral-sociedad-garbiker-m-p-b-s-a/web01-tramite/es/",
+      "officialContractSha256": "4037ccb2765265c8fc0426da258014db21396bdfaa9bf900b64afe5c13e39387",
+      "checkedAt": "2026-12-03T04:05:29Z",
+      "status": "official-source-identified-direct-access-challenged",
+      "note": "The official Garbiker employment page and completed-process page are indexed with selection-criteria links, but direct HTTPS GETs to the employment, active, completed and robots.txt URLs returned HTTP 200 human-verification HTML instead of the published content. The official 2025 BOPV audit PDF was directly downloaded with verified TLS; it identifies Garbiker as a Bizkaia public company and records Garbiker's statement that selection-process information is published in its transparency portal. The Euskadi public-procurement record for outsourced staff selection was also directly accessible, but is a service contract, not a staff call. Indexed content was not treated as a directly verified call or document. No scraper, call, requirement, deadline or syllabus was added; the access limit does not prove vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T04:06:42.403Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
