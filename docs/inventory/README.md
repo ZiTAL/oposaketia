@@ -8352,3 +8352,24 @@ local issuer certificate`), `robots.txt` barne. Ez da balidazioa saihestu.
 Ez da egungo deialdiaren eta hautaketa-agiri ofizialen parerik egiaztatu;
 ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik
 eza edo enplegu-iturri guztien estaldura frogatzen.
+
+## Kanboko Turismo Bulegoa: elkartearen enplegu-iturriaren berrikuspena (2026-12-03)
+
+[Udalaren turismo-orriak](https://www.cambolesbains.fr/fr/ma-ville/office-de-tourisme/)
+[cambolesbains.com](https://www.cambolesbains.com/) webgunea lotzen du bulegoarekin.
+[Udalaren aldizkariak](https://www.cambolesbains.fr/wp-content/uploads/2019/12/cambo--bulletin-17--decembre-2019.pdf#page=5)
+eta [bulegoaren gune profesionalak](https://www.cambotourisme-pro.fr/l-office-de-tourisme/)
+1901eko legeko elkartea dela diote; udalak diruz laguntzen du eta
+helburu-hitzarmena du harekin. Gune profesionaleko berrikusitako nabigazioan
+ez da enplegu-atalik identifikatu.
+
+[MONA turismo-sareak](https://www.monatourisme.fr/offres-emploi/loffice-de-tourisme-de-cambo-les-bains-recrute-un-e-conseiller-e-en-sejour/)
+2026-01-09an eguneratutako egonaldi-aholkulariaren iragarkia eta
+[bulegoak prestatutako lan-eskaintzaren PDFa](https://www.monatourisme.fr/uploads/offres-emplois/avis-de-recherche-offre-demploi-ot-cambo-les-bains.pdf)
+argitaratzen ditu. Horiek hirugarren baten domeinuan daude. Udalaren,
+bulegoaren eta MONAren orriak web bidez irakurri dira; ingurune honetako
+zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin dute
+(`Basic Constraints of CA cert not marked critical`), `robots.txt` barne.
+Ez da balidazioa saihestu, ezta bulegoaren beraren enplegu-iturria egiaztatu
+ere. Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
+lanposturik eza edo enplegu-estaldura osoa frogatzen.

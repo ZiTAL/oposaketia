@@ -5862,12 +5862,23 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Kanboko Turismo Bulegoa 1901eko legeko elkartea da, udalaren laguntzarekin. MONA turismo-sareak 2026ko urtarrileko lan-iragarkia eta bulegoak prestatutako PDFa argitaratu ditu, baina ez da bulegoaren beraren enplegu-iturri irakurgarririk egiaztatu: zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin du. Enplegu-estaldura berrikusteko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-sites-https-access-blocked",
+      "municipalIdentityUrl": "https://www.cambolesbains.fr/fr/ma-ville/office-de-tourisme/",
+      "municipalLegalStatusUrl": "https://www.cambolesbains.fr/wp-content/uploads/2019/12/cambo--bulletin-17--decembre-2019.pdf",
+      "officialSiteUrl": "https://www.cambolesbains.com/",
+      "officialProfessionalSiteUrl": "https://www.cambotourisme-pro.fr/l-office-de-tourisme/",
+      "thirdPartyJobUrl": "https://www.monatourisme.fr/offres-emploi/loffice-de-tourisme-de-cambo-les-bains-recrute-un-e-conseiller-e-en-sejour/",
+      "thirdPartyHostedDocumentUrl": "https://www.monatourisme.fr/uploads/offres-emplois/avis-de-recherche-offre-demploi-ot-cambo-les-bains.pdf",
+      "note": "Udalaren turismo-orriak cambolesbains.com lotzen du bulegoaren webgune gisa. Udalaren 2019ko aldizkariak bulegoa 1901eko legeko elkartea dela eta udalarekin helburu-hitzarmena duela dio; bulegoaren gune profesionalak izaera hori berresten du. MONAren 2026-01-09an eguneratutako iragarkiak egonaldi-aholkulariaren 9 hilabeteko CDDa eta bulegoak prestatutako lan-eskaintzaren PDFa erakusten ditu; biak hirugarren baten domeinuan daude. Udalaren, bulegoaren eta MONAren orri horiek web bidez irakurri dira. Ingurune honetako zuzeneko HTTPS kontsultek hiru domeinuen ziurtagiriaren balidazioan huts egin dute (Basic Constraints of CA cert not marked critical), robots.txt barne; ez da balidazioa saihestu. Bulegoaren berrikusitako gune profesionalean ez da enplegu-atalik identifikatu. Ez da bulegoaren beraren enplegu-iturria edo han argitaratutako deialdiaren eta agirien parerik egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen."
     }
   },
   {
