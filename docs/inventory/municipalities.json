@@ -12586,7 +12586,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea eta egoitzako iragarki-taularen sarbide-muga berrikusi dira; ez da langileen deialdirik bere hautaketa-agiri ofizialekin egiaztatu. Zuzeneko estaldura pending da.",
     "aliases": [
       "Villamayor de Monjardín"
     ],
@@ -12610,6 +12610,18 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-site-reviewed-notice-board-robots-blocked",
+      "homepageUrl": "https://villamayordemonjardin.es/",
+      "homepageSha256": "a7cce5038f32ad86c7320e397e9f760ba347bce15f47d176e834e238b2f06408",
+      "townHallUrl": "https://villamayordemonjardin.es/ayuntamiento/",
+      "townHallSha256": "846ee0c99e3a224066b2f83c328f5f5185e1a587113d0f4433ed6867c3160c6b",
+      "noticeBoardUrl": "https://villamayordemonjardin.sedelectronica.es/board",
+      "seatRobotsUrl": "https://villamayordemonjardin.sedelectronica.es/robots.txt",
+      "seatRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "note": "The Navarra local-entity directory publishes www.villamayordemonjardin.es; verified HTTPS redirects to villamayordemonjardin.es (HTTP 200). The municipal homepage and town-hall page returned HTTP 200 over certificate-validated HTTPS. Their reviewed public navigation links to the electronic notice board but shows no staff-recruitment section. The municipal-site robots.txt returned HTTP 404. The electronic seat robots.txt returned HTTP 200 and disallows /board and other paths except /, /info and /info.0, so its notice board and documents were not crawled. No Villamayor de Monjardín staff call with official selection documents was verified; no scraper or catalogue record was added. This review and the 90-day BON aggregate window do not prove vacancy absence or complete employment coverage."
     }
   },
   {

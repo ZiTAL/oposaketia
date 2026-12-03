@@ -8946,3 +8946,23 @@ hutsik eza edo BONeko artxibo osoaren estaldura frogatzen.
 2026-12-03ko inbentario-auditoriak 2.568 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Bidaurretaren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Villamayor de Monjardín: udal-webgunea eta iragarki-taularen muga (2026-12-03)
+
+[Nafarroako toki-entitateen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2550000)
+`www.villamayordemonjardin.es` argitaratzen du. HTTPS egiaztatuarekin
+[udal-webguneak](https://villamayordemonjardin.es/) domeinu kanoniko horretara
+birbideratu du eta hasierako orriak zein [udalaren
+orriak](https://villamayordemonjardin.es/ayuntamiento/) HTTP 200 itzuli dute.
+Berrikusitako nabigazioan ez da langileen hautaketa-atalik ageri; webguneak
+[egoitzako iragarki-taula](https://villamayordemonjardin.sedelectronica.es/board)
+lotzen du. Udal-webguneko `robots.txt` eskaerak HTTP 404 itzuli du.
+Egoitzako [`robots.txt`](https://villamayordemonjardin.sedelectronica.es/robots.txt)
+fitxategiak HTTP 200 itzuli du, baina `/board` bidea baztertzen du; ez dira
+taula edo bertako agiriak kontsultatu. Kontsultatutako edukien SHA-256 balioak
+`municipalities.json` fitxako `employmentPageReview` eremuan daude.
+
+Ez da udal-langileen deialdirik bere hautaketa-agiri ofizialekin egiaztatu;
+ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending`
+jarraitzen du. Berrikuspenak eta BONeko 90 eguneko bilketa agregatuak ez dute
+lanposturik eza edo udal-enpleguaren estaldura osoa frogatzen.
