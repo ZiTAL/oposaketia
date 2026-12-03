@@ -6552,12 +6552,27 @@
     "province": "Navarra",
     "reportLine": 85,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Estatuko DIR3 direktorioak Nafarroako Gobernuaren Ordezkaritza administrazio-unitate gisa egiaztatzen du. AGEren enplegu-bilatzaile ofiziala identifikatu da, baina ez da unitateari esleitutako deialdirik hautaketa-agiriekin egiaztatu; zuzeneko estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "central-age-source-verified-no-attributable-call",
+      "officialIdentityUrl": "https://administracion.gob.es/espanaadmon/quienesquien/ficha-unidad-organica?selectorServicio=organigramasEstructurasDirectorios&selectorget=EA0040664",
+      "officialIdentitySha256": "75d30f169f651d77696f3d8829b45f64b7335002a623bd62dd95db42f2d41545",
+      "directoryCode": "EA0040664",
+      "employmentSourceUrl": "https://administracion.gob.es/empleopublico/resultados-empleo",
+      "employmentSourceSha256": "2b0b96e77a22e5e107e756cc2f65c9c1b886c012f2c1752ef10f436df897b49f",
+      "searchGuideUrl": "https://administracion.gob.es/empleopublico/guia-buscador",
+      "searchGuideSha256": "38637693d1e764da408f12d6dc1b260fa139651b620af4b336bd2a7f23f5636a",
+      "robotsUrl": "https://administracion.gob.es/robots.txt",
+      "robotsSha256": "11f0474727ab03f5782e76638d659aebcd1e1d918d32fbe6fa97b3b68429056d",
+      "ministryPageUrl": "https://mpt.gob.es/portal/delegaciones_gobierno/delegaciones/navarra.html",
+      "note": "The official DIR3 page identifies this Navarra delegation as an AGE administrative unit in Pamplona. The official state employment search and its guide were retrieved directly over verified HTTPS (HTTP 200); the guide describes AGE calls and geographic filters, which do not by themselves establish this unit as the hiring body. No call attributable to the delegation with its official selection documents was verified. The ministry's delegation page failed TLS certificate validation in this environment, and administracion.gob.es robots.txt restricts automated access by visit time and rate. No scraper or catalog call was added. This review does not prove vacancy absence or complete employment coverage."
     }
   },
   {

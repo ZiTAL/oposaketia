@@ -8781,3 +8781,22 @@ udal-langileen deialdirik bere agiri ofizialekin egiaztatu, eta ez da scraper
 edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da; berrikuspen
 mugatuak ez du lanpostu hutsik ez dagoela edo BONeko artxiboa osorik aztertu
 dela frogatzen.
+
+## Nafarroako Gobernuaren Ordezkaritza: AGEren enplegu-iturria (2026-12-03)
+
+[Estatuko DIR3 fitxak](https://administracion.gob.es/espanaadmon/quienesquien/ficha-unidad-organica?selectorServicio=organigramasEstructurasDirectorios&selectorget=EA0040664)
+Nafarroako Gobernuaren Ordezkaritza `EA0040664` administrazio-unitate gisa
+identifikatzen du, Iruñean. [AGEren enplegu-bilatzaile ofiziala](https://administracion.gob.es/empleopublico/resultados-empleo)
+eta [haren gida](https://administracion.gob.es/empleopublico/guia-buscador)
+HTTPS egiaztatuarekin HTTP 200 bidez eskuratu dira. Gidak AGEko deialdiak eta
+kokapen-iragazkiak deskribatzen ditu; Nafarroako kokapenak berak ez du
+Ordezkaritza erakunde deitzaile gisa egiaztatzen. Ez da unitateari esleitutako
+deialdirik hautaketa-agiri ofizialekin batera baieztatu.
+
+[Ministerioaren Ordezkaritza-orriak](https://mpt.gob.es/portal/delegaciones_gobierno/delegaciones/navarra.html)
+TLS ziurtagiriaren balidazioan huts egin du ingurune honetan. Gainera,
+[PAGen `robots.txt` fitxategiak](https://administracion.gob.es/robots.txt)
+bisita-ordu eta kontsulta-maiztasun mugak argitaratzen ditu. Horregatik ez da
+scraperrik edo katalogo-fitxarik gehitu. Orrien SHA-256 balioak eta mugak
+`institutions.json` fitxan daude; `pending` egoerak ez du lanposturik eza edo
+enplegu-estaldura osoa frogatzen.
