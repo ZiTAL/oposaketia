@@ -5782,12 +5782,24 @@
     "province": null,
     "reportLine": 79,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "CAFen orri ofizialak erakundea eta La Sécu recrute enplegu-ataria identifikatzen ditu; atari horren HTTPS ziurtagiria ezin izan da egiaztatu. Zuzeneko deialdiak eta agiriak egiaztatzeko daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "officialWebsiteUrl": "https://www.caf.fr/professionnels/nous-connaitre/caf-des-pyrenees-atlantiques/qui-sommes-nous",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-portal-certificate-unverified",
+      "officialIdentityUrl": "https://www.caf.fr/professionnels/nous-connaitre/caf-des-pyrenees-atlantiques/qui-sommes-nous",
+      "officialIdentitySha256": "2a2c0bcb8c8d936d14d5d3d9e512c2c581311c1b2b6c4d78925acf2735d6ffe1",
+      "officialEmploymentUrl": "https://www.caf.fr/professionnels/emplois-et-carrieres/nos-offres-d-emploi",
+      "officialEmploymentSha256": "5895e3197245ed2fce6248ab9c1dec73e75b694c8b314d35452b08e0b8fa8de8",
+      "linkedJobsUrl": "https://www.lasecurecrute.fr/recherche?typesOrganisme=31%2C13%2C5",
+      "indexedOrganizationUrl": "https://www.lasecurecrute.fr/caf-pyrenees-atlantiques",
+      "note": "The Caf's official identity and recruitment pages returned HTTP 200 over verified HTTPS. Its recruitment page explicitly routes job seekers to La Sécu recrute at the linkedJobsUrl; Caf robots.txt permits both Caf pages. The indexed organization page on that portal names Caf des Pyrénées-Atlantiques and shows an offer, but direct HTTPS requests to the portal and its robots.txt failed certificate validation in this environment (Basic Constraints of CA cert not marked critical). Validation was not disabled. The indexed listing is not a directly verified call and no official selection document was retrieved. No scraper or catalogue record was added. Pending does not establish vacancy absence or full employment coverage."
     }
   },
   {

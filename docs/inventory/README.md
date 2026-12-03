@@ -8069,3 +8069,21 @@ kontratua ez dira langileen deialdiak. Ez da lanpostu zehatz baten eta haren
 hautaketa-agiri ofizialen parerik egiaztatu; beraz, ez da scraper edo katalogo-
 fitxarik gehitu. `pending` egoerak ez du lanposturik eza frogatzen. Erantzunen
 SHA-256 balioak eta muga `institutions.json` fitxategian daude.
+
+## CAF des Pyrénées-Atlantiques: enplegu-atariaren ziurtagiriaren muga (2026-12-03)
+
+[CAF64ren erakunde-orriak](https://www.caf.fr/professionnels/nous-connaitre/caf-des-pyrenees-atlantiques/qui-sommes-nous)
+erakundearen nortasuna egiaztatzen du. [CAFen enplegu-orri ofizialak](https://www.caf.fr/professionnels/emplois-et-carrieres/nos-offres-d-emploi)
+lan-eskaintzak [La Sécu recrute atarira](https://www.lasecurecrute.fr/recherche?typesOrganisme=31%2C13%2C5)
+bideratzen ditu. CAFeko bi orriek HTTPS egiaztatuarekin HTTP 200 itzuli dute,
+eta `robots.txt` arauek haien kontsulta baimentzen dute.
+
+[Atariko CAF64ren erakunde-orria](https://www.lasecurecrute.fr/caf-pyrenees-atlantiques)
+bilaketa-indizean agertzen da, eskaintza batekin, baina atarira eta haren
+`robots.txt` fitxategira egindako HTTPS eskaerek ziurtagiriaren balidazioan
+huts egin dute ingurune honetan (`Basic Constraints of CA cert not marked critical`).
+Ez da balidazioa saihestu. Indizeko eskaintza ez da zuzenean egiaztatutako
+deialditzat hartu, eta ez da hautaketa-agiri ofizialik eskuratu. Ez da scraper
+edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
+enplegu-estaldura osoa frogatzen. Orrien SHA-256 balioak eta sarbide-muga
+`institutions.json` fitxategian daude.
