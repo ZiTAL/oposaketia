@@ -3530,7 +3530,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Etorlurren webgune ofizialeko lanpostu-deialdien orrian 2025eko zuzendari nagusiaren iragarkia egiaztatu da. Eskaera-epea amaituta dago, xehetasun-esteka kanpoko Batea atarira doa eta ez da hautaketa-oinarri ofizialik aurkitu orrian. Robots arauek ChatGPT-User erabiltzaile-agentearen sarbidea baztertzen dute; ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldura pending dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3542,6 +3542,18 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "archived-call-no-official-selection-documents-and-robots-restricted",
+      "officialEmploymentUrl": "https://www.etorlur.eus/eu/lanpostu-deialdiak",
+      "employmentPageSha256": "55b32d8f55d8526fd4a5c1fec1cfd4b2ab54539b239271d31ee88f95589179fb",
+      "officialHomepageUrl": "https://www.etorlur.eus/eu/",
+      "homepageSha256": "5e7c39a6b734978e06d566d85500a5d1fe755025663812d6395a5083eed435d3",
+      "robotsUrl": "https://www.etorlur.eus/robots.txt",
+      "robotsSha256": "12e4c2ef586c9c2acdb95a0462851e9d37838a35ae768c519e70fbc4a0e9007c",
+      "externalApplicationUrl": "https://empleo.batea.com/jobs/5550018-zuzendari-nagusia-director-a-general-etorlur",
+      "note": "Verified-HTTPS requests returned HTTP 200 for the official homepage, employment page, and text/plain robots.txt. The homepage links to the employment page. The employment page displays one Director General notice with stated qualifications and a 2025-02-23 application deadline; that deadline has passed. Its More information button leads to an external Batea application page. The reviewed notice has no linked official selection bases or syllabus; the /documents/ URL in the page is an image, not selection rules. The robots.txt explicitly disallows / for ChatGPT-User and several other automated agents. No further automated crawl or scraper was made. This page review does not establish full historical or current vacancy coverage, and no catalog record was added."
     }
   },
   {

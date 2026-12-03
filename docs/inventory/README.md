@@ -7929,3 +7929,20 @@ egoeraren zuzeneko egiaztapena.
 Ez da lanpostu-deialdi zehatz baten eta haren hautaketa-agiri ofizialen pare
 egiaztaturik aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending`
 egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du.
+
+## Etorlur: artxiboko deialdia eta bilketa-muga (2026-12-03)
+
+[Etorlurren webgune ofizialak](https://www.etorlur.eus/eu/)
+[«Lanpostu deialdiak» atala](https://www.etorlur.eus/eu/lanpostu-deialdiak)
+lotzen du. HTTPS egiaztatuarekin bi orriek HTTP 200 itzuli dute. Atalean
+zuzendari nagusiaren iragarki bat ageri da; izena emateko azken eguna
+2025-02-23 izan zen. Xehetasun-esteka kanpoko Batea atarira doa. Berrikusitako
+orrian ez dago hautaketa-oinarri edo gai-zerrenda ofizialetarako estekarik;
+`/documents/` bideko baliabidea irudia da.
+
+[Robots arauek](https://www.etorlur.eus/robots.txt) `ChatGPT-User` agenteari
+`/` bide osoa baztertzen diote. Orria berrikusi ondoren ez da bilketa
+automatikoarekin jarraitu. Erantzunen hashak eta kanpoko esteka
+`institutions.json` fitxategian daude. Ez da scraper edo katalogo-fitxarik
+gehitu: dokumentu ofizialen egiaztapena eta zuzeneko estaldura falta dira.
+Iragarki zaharrak ez du gaurko deialdirik ez dagoela frogatzen.
