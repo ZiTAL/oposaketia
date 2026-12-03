@@ -17,6 +17,7 @@ const aliases: Record<string,string[]> = {
   'Diputación Foral de Álava':['Diputación Foral de Araba'],
   'Diputación Foral de Gipuzkoa':['Gipuzkoako Foru Aldundia'],
   'Diputación Foral de Bizkaia':['Bizkaiko Foru Aldundia'],
+  'DGT':['Dirección General de Tráfico'],
 };
 function words(text:string) { return normalize(text).replace(/[^a-z0-9]+/g,' ').trim(); }
 function matches(entity:z.infer<typeof entitySchema>,call:Call) {

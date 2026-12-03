@@ -8878,3 +8878,28 @@ robots arauek bideak baimentzen dituzte. `sare-pool-2026` konektoreak fitxa
 bakarra itzuli du gorabeherarik gabe. Bi lanpostuak deialdi bakarrekoak dira,
 eta agiriak ez du sasoiaren urtea zehazten. Udaleko gainerako iragarkiak eta
 ondorengo aldaketak estalduratik kanpo geratzen dira.
+
+## DGT: Tráfico 2025eko deialdiko Euskadiko destinoak (2026-12-03)
+
+[DGTko oposizio eta lehiaketen atariak](https://www.dgt.es/menusecundario/seleccion-y-formacion/oposiciones-y-concursos/index.html)
+[2025eko Tráfico prozesuaren fitxa](https://www.dgt.es/menusecundario/seleccion-y-formacion/oposiciones-y-concursos/oposiciones-al-Cuerpo-General-Administrativo-de-la-Administracion-del-Estado-especialidad-de-Trafico-Acceso-libre-y-promocion-interna-OEP-2025/)
+lotzen du. [BOE-A-2025-27061](https://www.boe.es/buscar/doc.php?id=BOE-A-2025-27061)
+argitalpenak sarbide libreko 100 plaza eta barne-sustapeneko 48 plaza,
+Bachiller edo Técnico titulazio-baldintza eta I. eranskineko programa jasotzen
+ditu. Estatu osoko deialdiak ez ditu hasierako destinoak lurraldeka banatzen.
+
+[DGTko 2026-08-20ko destinoen ebazpenaren I. eranskinak](https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-al-Cuerpo-General-Administrativo-de-la-Administracion-del-Estado-Especialidad-de-Trafico-acceso-libre-y-promocion-interna-OEP-2025/report_Resolucion-oferta-de-destinos-y-anexo-I.pdf)
+sarbide libreko aztertzaile-postuak espresuki kokatzen ditu: bat Gasteizen
+(JPT Araba/Álava), bi Bilbon (JPT Bizkaia) eta bost Donostian (JPT Gipuzkoa).
+Destinoen eskaintza dagoeneko hautaketa gainditu zutenentzakoa zen; ez dira
+gaur egun izena emateko zortzi plaza ireki. `dgt-traffic-2025` konektoreak
+hiru fitxa historiko eta itxi itzuli ditu, gorabeherarik gabe. Ez ditu
+barne-sustapeneko destinoak, beste OPEak, lehiaketak edo etorkizuneko
+deialdiak hartzen. Gai-zerrenda BOEko I. eranskinean lotzen da, baina
+gaiak ez dira fitxetan bereizita kopiatu.
+
+Indizea, fitxa, BOEko testua, PDFa eta
+[`robots.txt`](https://www.dgt.es/robots.txt) HTTP 200 bidez eskuratu dira,
+HTTPS egiaztatuarekin; robots arauek bideak baimentzen dituzte. Fitxategien
+SHA-256 balioak `institutions.json` fitxan daude. Kontsulta historiko honek
+ez du egungo lanpostu hutsik edo DGTko enplegu-atari osoaren estaldura frogatzen.

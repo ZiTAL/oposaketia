@@ -6482,19 +6482,39 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "DGTko 2025eko Tráfico sarbide libreko deialdia eta 2026ko abuztuko destinoen ebazpena egiaztatu dira: Araba, Bizkaia eta Gipuzkoako 8 aztertzaile-postu hiru fitxatan. Prozesu historikoa itxita dago; konektoreak ez ditu beste OPE, lehiaketa edo etorkizuneko eskaintzak estaltzen.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-03",
+      "calls": 3,
+      "sourceIds": [
+        "dgt-traffic-2025"
+      ],
+      "matching": "Three targeted scrape records for one historical access-free national call, split by explicitly published Euskadi destinations. Partial presence only; no current vacancy or complete coverage implied."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "dgt-traffic-2025"
+    ],
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-call-and-territorial-destinations-verified",
+      "indexUrl": "https://www.dgt.es/menusecundario/seleccion-y-formacion/oposiciones-y-concursos/index.html",
+      "indexSha256": "af8e90c0b9ea31f002a9f1fd10251f31b058ef9975021e761f439c4b3200c2ae",
+      "detailUrl": "https://www.dgt.es/menusecundario/seleccion-y-formacion/oposiciones-y-concursos/oposiciones-al-Cuerpo-General-Administrativo-de-la-Administracion-del-Estado-especialidad-de-Trafico-Acceso-libre-y-promocion-interna-OEP-2025/",
+      "detailSha256": "6281d55a11047c83932d4075c7ea4cdf4d3bef5221826110ff4f09a5361cba31",
+      "basesUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-27061",
+      "basesSha256": "84cbe794d38b59125813c6505036666c969ec531cce6bcf84957b8eeab0c9e15",
+      "destinationResolutionUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/menu-secundario/Oposiciones/Oposiciones-al-Cuerpo-General-Administrativo-de-la-Administracion-del-Estado-Especialidad-de-Trafico-acceso-libre-y-promocion-interna-OEP-2025/report_Resolucion-oferta-de-destinos-y-anexo-I.pdf",
+      "destinationResolutionSha256": "e5b298a7933011615b26c01fb227f72febb7c221c7a48260afe0116e1453662a",
+      "robotsUrl": "https://www.dgt.es/robots.txt",
+      "robotsSha256": "fde2f6986fe4714697705aa7219a6cef244ad9dc6a2c4d78183706cced0b6210",
+      "note": "The DGT recruitment index links the OEP 2025 detail, which links the verified destination PDF. BOE-A-2025-27061 gives the access-free selection bases, Bachiller/Técnico requirement and annex I program. The DGT resolution of 20 August 2026 identifies examiner destinations at JPT Araba/Álava (Vitoria-Gasteiz, 1), JPT Bizkaia (Bilbao, 2) and JPT Gipuzkoa (Donostia-San Sebastián, 5). These were offered to successful applicants after the application period; they are not currently open vacancies. All four source documents and robots.txt returned HTTP 200 over verified HTTPS, and robots rules permit the requested paths. The targeted scraper returned three closed records without incidents. It does not cover the separate internal-promotion places, other DGT processes or future calls."
     }
   },
   {
