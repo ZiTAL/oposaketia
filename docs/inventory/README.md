@@ -8289,3 +8289,22 @@ estaltzen. Inbentarioa `connected-partial` gisa markatu da. Web-orriaren,
 mapen, oinarrien eta `robots.txt` erantzunen SHA-256 balioak
 `municipalities.json` fitxategian daude; kontsulta bakarreko aztarnak dira,
 eta ez dute etorkizuneko edukia aldatuko ez denik bermatzen.
+
+## Office de Tourisme Pays Basque: sasoiko kontratazioaren berrikuspena (2026-12-03)
+
+[CAPBren orri ofizialak](https://www.communaute-paysbasque.fr/culture-et-loisirs/tourisme-au-pays-basque-qui-fait-quoi)
+Office de Tourisme Pays Basque erakundea eta haren
+[webgunea](https://www.en-pays-basque.fr/) identifikatzen ditu; Bayonneko
+bulegotik eta bost udal-bulegoetatik bereizten du. Webguneko
+[estatutu-orriak](https://www.en-pays-basque.fr/vie-statutaire/) 2024ko
+«Recrutement personnel saisonnier» erabakia eta 2025eko batzorde-agiriak
+argitaratzen ditu. [2025-03-27ko bilera-aktaren 11. orriak](https://static.en-pays-basque.fr/wp-content/uploads/2025/12/del-365-01072025-annexe-cr-codir-27032025.pdf#page=11)
+2025eko sasoirako harrera-bulegoetan berrogei bat sasoiko kontratu
+proposatzea jasotzen du. Batzordearen erabakia ez da hautagaientzako
+deialdia edo hautaketa-oinarrien agiria; ez da eskabide-eperik ondorioztatu.
+
+Orri eta PDF horiek web bidez irakurri dira. Ingurune honetako zuzeneko
+HTTPS kontsultek ziurtagiri-katearen balidazioan huts egin dute, eta
+`robots.txt` ezin izan da egiaztatu. Ez da balidazioa saihestu, scraper edo
+katalogo-fitxarik gehitu. Erakundea `pending` mantendu da: berrikuspenak
+ez du lanposturik eza edo enplegu-iturri osoaren estaldura frogatzen.

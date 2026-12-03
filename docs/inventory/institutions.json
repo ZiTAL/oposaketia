@@ -5742,7 +5742,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "CAPBren orri ofizialak erakundea eta webgunea identifikatzen ditu. Webguneko estatutu-orriak sasoiko langileen kontratazioari buruzko batzorde-erabakia argitaratzen du, baina ez da hautagaientzako deialdia eta hautaketa-agiriak egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5754,6 +5754,15 @@
       "checkedAt": "2026-11-20T13:57:29.147929+00:00",
       "status": "identity-confirmed",
       "note": "Own institutional website checked; no complete employment coverage is implied."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-record-reviewed-no-documented-call",
+      "identityUrl": "https://www.communaute-paysbasque.fr/culture-et-loisirs/tourisme-au-pays-basque-qui-fait-quoi",
+      "officialSiteUrl": "https://www.en-pays-basque.fr/",
+      "statutoryPageUrl": "https://www.en-pays-basque.fr/vie-statutaire/",
+      "committeeMinutesUrl": "https://static.en-pays-basque.fr/wp-content/uploads/2025/12/del-365-01072025-annexe-cr-codir-27032025.pdf",
+      "note": "CAPBren orri ofizialak Office de Tourisme Pays Basque erakundearen identitatea eta en-pays-basque.fr webgunea baieztatzen ditu, Bayonneko turismo-bulegotik eta bost udal-bulegoetatik bereizita. Webguneko Vie statutaire orriak 2024ko Recrutement personnel saisonnier erabakia eta 2025eko batzorde-agiriak lotzen ditu. 2025-03-27ko bilera-aktaren 11. orriak 2025eko sasoirako harrera-bulegoetan berrogei bat sasoiko kontratu proposatzeko erabakia jasotzen du; ez da hautagaientzako lanpostu-deialdia, eskabide-epea edo hautaketa-oinarrien agiria. Orri eta PDF horiek web bidez irakurri dira; ingurune honetako zuzeneko HTTPS kontsultak ziurtagiri-katearen balidazioan huts egin du eta robots.txt ezin izan da egiaztatu. Ez da TLS balidazioa saihestu, scraper edo katalogo-fitxarik gehitu, ezta lanposturik eza edo enplegu-estaldura osoa ondorioztatu."
     }
   },
   {
