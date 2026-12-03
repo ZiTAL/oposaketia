@@ -6379,7 +6379,16 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "AEATen kontratazio-atari ofiziala eta 2026ko I2 taldeko BOE deialdia egiaztatu dira. Deialdi horren lurralde-banaketa orientagarriak ez du Euskadiko plazarik; beste deialdien tokiko estaldura egiaztatzeko dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-national-source-verified-no-euskadi-allocation-in-reviewed-call",
+      "officialSourceUrl": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html",
+      "officialSourceSha256": "6719f52e60690cc43508cefbfa439ee114f0785c4f504a8eb4e4a5d2cd802de4",
+      "sampleCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20167",
+      "sampleCallSha256": "29a830ac874b8869ee3a7d1118c1a5f335a4791e4f473bf15b826db2e799df03",
+      "note": "AEATen enplegu-atari ofizialak OPE deialdiak eta langileentzako hornidura-prozesuak bereizten ditu. BOE-A-2026-20167 ebazpenak I2 taldeko sarbide libreko eta barne-sustapen horizontaleko hautaketa-deialdia eta oinarriak jasotzen ditu. Bere VII. eranskineko sarbide libreko 197 plazen banaketa orientagarrian Nafarroa ageri da (plaza bat), baina ez Araba, Bizkaia edo Gipuzkoa; ezin da deialdi hori Euskadiko AEAT zerbitzu bati esleitu. Bi orriak HTTPS bidez zuzenean eskuratu dira (HTTP 200), ingurunean konfiguratutako CA erabiliz; bi domeinuetako robots.txt arauek kontsultatutako bideak baimentzen dituzte. Ez dira AEATen beste deialdi guztiak edo azken destinoak aztertu. Ez da Euskadiri egotzitako deialdirik hautaketa-agiri ofizialekin batera egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

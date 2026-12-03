@@ -8826,3 +8826,21 @@ agiri ofizialekin egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
 Ministerioaren Ordezkaritza-orriaren HTTPS ziurtagiria ezin izan da baliozkotu
 ingurune honetan. Zuzeneko estaldurak `pending` jarraitzen du, eta berrikuspenak
 ez du lanposturik eza edo deialdi guztien estaldura frogatzen.
+
+## AEAT: estatuko deialdia eta Euskadiko lurralde-muga (2026-12-03)
+
+[AEATen enplegu-atari ofizialak](https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html)
+OPEko hautaketa-prozesuak eta langileentzako hornidura-prozesuak bereizten ditu.
+[BOE-A-2026-20167 deialdiak](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20167)
+I2 taldeko sarbide libreko eta barne-sustapen horizontaleko hautaketa eta
+oinarriak jasotzen ditu. VII. eranskineko sarbide libreko 197 plazen banaketa
+orientagarrian Nafarroako plaza bat dago, baina ez Araba, Bizkaia edo Gipuzkoako
+plazarik. Ez da deialdi hori Euskadiko AEAT zerbitzu bati esleitu.
+
+Bi orriak HTTP 200 bidez eskuratu dira HTTPS egiaztatuarekin, ingurunean
+konfiguratutako CA erabiliz; `robots.txt` arauek kontsultatutako bideak
+baimentzen dituzte. Edukiaren SHA-256 balioak `institutions.json` fitxako
+`employmentReview` eremuan daude. Berrikuspen honek ez ditu AEATen deialdi
+guztiak edo azken destinoak estaltzen. Ez da Euskadiri egotzitako deialdirik
+bere agiri ofizialekin egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
+`pending` egoerak ez du lanposturik eza frogatzen.
