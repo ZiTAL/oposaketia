@@ -3364,7 +3364,19 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fundazioen erregistroak erakundea identifikatzen du. Bizkaia Gardenako langileen atalaren indizeak langilerik ez duela dio, baina zuzeneko orriak giza egiaztapena itzuli du; fundazioaren webguneak HTTPS ziurtagiriaren errorea eman du. Ez da lanpostu-deialdi eta haren agiri ofizialen parerik egiaztatu; zuzeneko estaldura pending dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-page-access-blocked",
+      "officialIdentityUrl": "https://www.euskadi.eus/fundacion/fundacion-bizkaia-bizkaialde/web01-ejeduki/eu/",
+      "officialIdentitySha256": "f43e0cd1d11931d602aab40d894ba99307b7bdf638511c10dc296195a8305c2e",
+      "officialHomepageUrl": "https://www.bizkaialde.eus/es/",
+      "officialEmploymentUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaialde-fundazioa/ambito?urlTitle=giza-baliabideak",
+      "employmentResponseSha256": "f5dc275aff0b843490b4d3e5416b8b51e0d6ebeca44f504e201ace002bfcff82",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsResponseSha256": "367e2aa3ee53671f47700ef7e8dfafefe8e5b815b12f5408d2d3c7404e896cba",
+      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundación Bizkaia Bizkaialde (F-89, G95094637) and its website. Verified-HTTPS requests to the foundation website, with and without www, failed certificate validation; the certificate check was not bypassed. The indexed official Bizkaia Gardena personnel page says the foundation has no employees, but direct HTTPS requests to that page and its robots.txt returned HTTP 200 human-verification HTML instead of the published content or robots rules. The challenge was not bypassed; the indexed statement is not a live vacancy check. The foundation homepage's indexed convocatorias concern payments to sports clubs, not staff selection. No specific staff call and its official selection documents were verified together, so no scraper or catalogue record was added. This review does not prove complete employment coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

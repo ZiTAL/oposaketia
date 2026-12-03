@@ -7906,3 +7906,26 @@ Ez da deialdi zehatz baten eta haren hautaketa-agiri ofizialen pare
 egiaztaturik aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending`
 egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du, ez lanposturik
 eza.
+
+## Bizkaia Bizkaialde: langileen atalaren sarbide-muga (2026-12-03)
+
+[Euskadiko fundazioen erregistroak](https://www.euskadi.eus/fundacion/fundacion-bizkaia-bizkaialde/web01-ejeduki/eu/)
+Fundación Bizkaia Bizkaialde (F-89, G95094637) eta haren webgunea
+identifikatzen ditu; HTTPS egiaztatuarekin HTTP 200 itzuli du. Erantzunaren
+SHA-256 balioa `institutions.json` fitxategian dago. [Fundazioaren
+webgunerako](https://www.bizkaialde.eus/es/) HTTPS kontsultak, `www`rekin
+eta gabe, ziurtagiriaren balidazioan huts egin du; ez da egiaztapena saihestu.
+Bilaketa-indizean agertzen diren webguneko «convocatoria» agiriak kirol-klubei
+dirua emateko deialdiak dira, ez langileak hautatzekoak.
+
+[Bizkaia Gardenako giza baliabideen atalak](https://gardentasuna.bizkaia.eus/es/web/bizkaialde-fundazioa/ambito?urlTitle=giza-baliabideak)
+bilaketa-indizean fundazioak langilerik ez duela dio. Atalaren eta
+[robots.txt fitxategiaren](https://gardentasuna.bizkaia.eus/robots.txt)
+zuzeneko HTTPS kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute,
+ez argitaratutako edukia edo robots arauak. Erantzunen hashak inbentarioan
+gorde dira; ez da erronka gainditu. Indizeko esaldia ez da uneko enplegu
+egoeraren zuzeneko egiaztapena.
+
+Ez da lanpostu-deialdi zehatz baten eta haren hautaketa-agiri ofizialen pare
+egiaztaturik aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending`
+egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du.
