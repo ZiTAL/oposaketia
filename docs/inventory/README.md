@@ -7993,3 +7993,23 @@ Ez da langileen deialdi zehatz baten eta haren hautaketa-agiri ofizialen pare
 egiaztaturik aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending`
 egoerak zuzeneko enplegu-estaldura egiaztatzeko dagoela adierazten du, ez
 lanposturik eza.
+
+## Azkue Fundazioa: langileen atalaren sarbide-muga (2026-12-03)
+
+[Euskadiko fundazioen erregistroak](https://www.euskadi.eus/gobierno-vasco/-/fundacion/azkue-fundazioa/)
+Azkue Fundazioa (F-249, G95546396), Bilbo eta haren webgunea identifikatzen
+ditu. HTTPS egiaztatuarekin HTTP 200 itzuli du. Erregistroko
+[webgunea](https://www.azkuefundazioa.eus/) `www`rekin eta gabe kontsultatzean,
+ziurtagiriaren balidazioak huts egin du ingurune honetan; ez da balidazioa
+saihestu.
+
+[Bizkaia Gardenako langileen atalaren](https://gardentasuna.bizkaia.eus/es/web/azkue-fundazioa/ambito?urlTitle=giza-baliabideak)
+eta [robots.txt fitxategiaren](https://gardentasuna.bizkaia.eus/robots.txt)
+zuzeneko HTTPS kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute,
+ez langileen edukia edo robots arauak. Ez da erronka gainditu. Bilaketan
+aurkitutako [Euskararen Etxeko zerbitzuen lizitazioa](https://www.euskadi.eus/anuncio_contratacion/atencin-al-pblico-dinamizacin-espacios-idea-desarrollo-y-ejecucin-actividades-educativas-y-difusin-euskararen-etxea/web01-tramite/es/)
+kanpoko zerbitzu-kontratua da, ez fundazioko langileen deialdia. Ez da deialdi
+zehatz baten eta hautaketa-agiri ofizialen pare zuzenean egiaztaturik aurkitu;
+ez da scraper edo katalogo-fitxarik gehitu. Erantzunen hashak eta sarbide-mugak
+`institutions.json` fitxategian daude. `pending` egoerak ez du lanposturik eza
+frogatzen.

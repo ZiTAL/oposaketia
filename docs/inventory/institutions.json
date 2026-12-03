@@ -3307,9 +3307,9 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fundazioen erregistroak Azkue Fundazioa identifikatzen du. Webgune ofizialaren HTTPS ziurtagiria ezin izan da egiaztatu, eta Bizkaia Gardenako langileen atalak giza egiaztapena itzuli du. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen pare egiaztaturik aurkitu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T04:47:10.725Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
@@ -3319,6 +3319,19 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "officialWebsiteUrl": "https://www.azkuefundazioa.eus/",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-personnel-page-access-challenged",
+      "officialIdentityUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/azkue-fundazioa/",
+      "officialIdentitySha256": "95fc15d4ad0a2f91552182e42e0b714b2e54b6055b4b12d0ba1a39d2f54670f0",
+      "officialWebsiteUrl": "https://www.azkuefundazioa.eus/",
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/azkue-fundazioa/ambito?urlTitle=giza-baliabideak",
+      "personnelResponseSha256": "7b1af45ce3c19f30fb036cdf77e07f72ef37e715bc2fbf11dd9c2a4bdbc2009f",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsResponseSha256": "0885b2ea253d53b9f308abfb93e12aeb978662fd0ccf984506351e34b11f0906",
+      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Azkue Fundazioa (F-249, G95546396), Bilbao, and azkuefundazioa.eus. Direct HTTPS requests to the foundation website with and without www failed certificate validation in this environment; validation was not disabled. The Bizkaia Gardena Azkue Fundazioa personnel URL and robots.txt returned HTTP 200 human-verification HTML, not the published personnel content or robots rules. The challenge was not bypassed. Search results did not establish a specific staff call together with its official selection documents; a public-procurement record for museum services was excluded as a service tender. No scraper or catalogue call was added. This review does not prove vacancy absence or complete employment coverage."
     }
   },
   {
