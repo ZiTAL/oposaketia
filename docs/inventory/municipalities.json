@@ -10440,7 +10440,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Nafarroako direktorioak Auritz/Burgueterekin partekatutako webgunea adierazten du; webgunearen sarbidea mugatuta dago eta ez da udal-langileen deialdirik egiaztatu. Zuzeneko estaldura egiteke dago.",
     "aliases": [
       "Orreaga / Roncesvalles"
     ],
@@ -10465,6 +10465,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentSourceReview": {
+      "checkedAt": "2026-12-03",
+      "status": "access-limited",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2110000",
+      "officialDirectorySha256": "984d10d7946bc025913952820ce81d126468147d49d1a4157d532c2e5858ea63",
+      "directoryWebsite": "www.burguete.es",
+      "reviewedWebsite": "https://www.burguete.es/",
+      "note": "The Navarra local-entity registry returned HTTP 200 and identifies Orreaga / Roncesvalles as a separate municipality (code 2110000), while listing www.burguete.es and ayuntamiento@burguete.es as shared contact details. HTTPS requests to www.burguete.es and burguete.es both failed with connection resets before any page content was received; no municipal employment page or notice board was read. Official BON searches found a 2024 budget notice for the Auritz/Burguete–Orreaga/Roncesvalles–Erro municipal grouping, not a staff selection call. A shared website or grouping notice does not establish that Burguete's calls belong to Orreaga council. No Orreaga council call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review does not prove that no vacancies exist or exhaust the BON archive."
     }
   },
   {
