@@ -3038,7 +3038,19 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "CNMVren erregistroak foru-sozietatea eta haren webgunea egiaztatzen ditu. Webguneak Bizkaia Gardenako gardentasun-atarira lotzen du, baina langileen atalaren zuzeneko kontsultak giza egiaztapena itzuli du. Ez da deialdi eta hautaketa-agiri irakurgarrien parerik egiaztatu; zuzeneko enplegu-estaldura berrikusteko dago.",
+    "officialWebsiteUrl": "https://crowdfundingbizkaia.com/es/",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-transparency-personnel-page-access-challenged",
+      "identityUrl": "https://www.cnmv.es/portal/consultas/servicios-financiacion-participativa/proveedor?lang=es&nif=B95895298&nreg=14&vista=7",
+      "identitySha256": "d891bbc08f9c9051947b18db6c4440afe1bd64ba7b1a57789c12cfb7188b119e",
+      "officialWebsiteUrl": "https://crowdfundingbizkaia.com/es/",
+      "officialWebsiteSha256": "b4748974163da6b0ff26712f10e171e270dbe1b48736acd6266e679fa8eecac1",
+      "transparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/crowdfunding/",
+      "personnelPageUrl": "https://gardentasuna.bizkaia.eus/es/web/crowdfunding/ambito?urlTitle=giza-baliabideak",
+      "note": "The CNMV registry returned HTTP 200 over verified HTTPS and identifies Crowdfunding Bizkaia, P.S.F.P., S.L., registry number 14, with Diputacion Foral de Vizcaya as 100% shareholder and crowdfundingbizkaia.com as its website. The website homepage and contact page returned HTTP 200 and link to Bizkaia Gardena; the reviewed navigation did not expose a staff recruitment listing. TLS certificate validation for crowdfundingbizkaia.com failed in this environment, so its HTML and SHA-256 were obtained without certificate verification and have limited origin assurance. Its robots.txt returned HTTP 200 and disallows /back/, not the reviewed public pages. Direct verified-HTTPS requests to the Bizkaia Gardena personnel URL and robots.txt returned HTTP 200 human-verification HTML, not personnel content or robots rules. The challenge was not bypassed. No specific staff call and official selection document were directly verified, so no scraper or call was added. This review does not prove vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

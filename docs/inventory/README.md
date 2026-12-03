@@ -7800,3 +7800,24 @@ SHA-256 `2afe9f3da256beb9fa8a9beb7a7ba7232cb233ee33bd0a311e6d9c2eecb7c347`).
 Horregatik ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak
 estalduraren egiaztapena falta dela adierazten du; ez da eperik, gai-zerrendarik
 edo deialdirik ez dagoenik ondorioztatu.
+
+## Crowdfunding Bizkaia: gardentasun-atariaren sarbide-muga (2026-12-03)
+
+[CNMVren erregistro ofizialak](https://www.cnmv.es/portal/consultas/servicios-financiacion-participativa/proveedor?lang=es&nif=B95895298&nreg=14&vista=7)
+Crowdfunding Bizkaia, P.S.F.P., S.L. identifikatzen du, Bizkaiko Foru Aldundia
+% 100eko bazkide duela, eta [sozietatearen webgunea](https://crowdfundingbizkaia.com/es/)
+ematen du. Erregistroa HTTPS egiaztatuarekin eskuratu da (HTTP 200; SHA-256
+`d891bbc08f9c9051947b18db6c4440afe1bd64ba7b1a57789c12cfb7188b119e`).
+Webguneak [Bizkaia Gardenako gardentasun-atarira](https://gardentasuna.bizkaia.eus/es/web/crowdfunding/)
+lotzen du; berrikusitako nabigazioan ez da langile-deialdirik aurkitu.
+Webgunearen TLS ziurtagiria ezin izan da ingurune honetan egiaztatu, eta
+bertako HTMLa ziurtagiriaren egiaztapenik gabe eskuratu da; horrek jatorriaren
+bermea mugatzen du.
+
+[Gardentasun-atariaren langileen orrira](https://gardentasuna.bizkaia.eus/es/web/crowdfunding/ambito?urlTitle=giza-baliabideak)
+eta `robots.txt` fitxategira egindako HTTPS kontsultek HTTP 200rekin giza
+egiaztapeneko HTMLa itzuli dute, ez argitaratutako edukia edo robots arauak.
+Ez da erronka gainditu. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen
+pare zuzenean egiaztaturik aurkitu; ez da scraper edo fitxarik gehitu.
+`pending` egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du,
+ez lanposturik eza.
