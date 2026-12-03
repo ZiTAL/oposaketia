@@ -12470,7 +12470,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren egoitzako iragarki-taula enplegu-iturria izan daiteke, baina robots.txt fitxategiak haren kontsulta automatikoa baztertzen du; zuzeneko estaldura pending da.",
     "aliases": [
       "Bidaurreta"
     ],
@@ -12495,6 +12495,20 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-03",
+      "status": "pending",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2530000",
+      "officialDirectorySha256": "3732634933f0a6931705b005b8aac909b45639f1e8cc72c482294bda81b0e7ce",
+      "officialWebsite": "https://www.bidaurreta.es/",
+      "websiteSha256": "371cf27367b537771575cefdbd73564cbcfb0cda98c3d2d157c44ff7ce2b49ed",
+      "electronicOffice": "https://sedeelectronica.bidaurreta.es/default.aspx",
+      "electronicOfficeSha256": "5bdc9aa940933722db6aaca222a871c4b174c62ee018ac276b95849b8684b56d",
+      "electronicNoticeBoard": "https://sedeelectronica.bidaurreta.es/tablondeanuncios/",
+      "noticeBoardRobotsUrl": "https://sedeelectronica.bidaurreta.es/robots.txt",
+      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "note": "The Navarra local-entity registry identifies Bidaurreta as municipality 2530000 and lists www.bidaurreta.es. The municipal home page links to its electronic office; the office home links to the notice board and currently displays a 2027–2028 jury-candidate list, not a staff selection call. All four cited pages returned HTTP 200 with HTTPS verified using the configured CA. The office robots.txt disallows /tablondeanuncios, so the board and its documents were not crawled. Requests for the municipal robots.txt timed out; no unrestricted crawl is inferred. No municipal staff call with official selection documents was verified. No scraper or catalogue record was added. Direct employment coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive."
     }
   },
   {

@@ -8919,3 +8919,30 @@ Hiru baliabideek HTTP 200 itzuli dute HTTPS egiaztatuarekin. `robots.txt`
 fitxategiak HTTP 404 itzuli du. SHA-256 balioak `municipalities.json` fitxan
 gorde dira. `amurrio-sports-2025` konektoreak fitxa bakarra itzuli du; ez ditu
 OEP bereko beste plazak, ondorengo deialdiak edo udal-atari osoa estaltzen.
+
+## Bidaurreta: udal-egoitzako iragarki-taularen sarbide-muga (2026-12-03)
+
+[Nafarroako toki-entitateen erregistroak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2530000)
+Bidaurreta `2530000` udalerri gisa identifikatzen du eta `www.bidaurreta.es`
+argitaratzen du. [Udalaren hasierako orriak](https://www.bidaurreta.es/)
+[egoitza elektronikoa](https://sedeelectronica.bidaurreta.es/default.aspx)
+lotzen du; egoitzak [iragarki-taulara](https://sedeelectronica.bidaurreta.es/tablondeanuncios/)
+eramaten du. Egoitzako hasierako orrian 2027–2028ko epaimahairako hautagaien
+zerrenda ageri zen kontsultan; ez da udal-langileen hautaketa-deialdia.
+
+Erregistroak (SHA-256 `3732634933f0a6931705b005b8aac909b45639f1e8cc72c482294bda81b0e7ce`),
+udal-orriak (`371cf27367b537771575cefdbd73564cbcfb0cda98c3d2d157c44ff7ce2b49ed`),
+egoitzak (`5bdc9aa940933722db6aaca222a871c4b174c62ee018ac276b95849b8684b56d`)
+eta egoitzako [`robots.txt`](https://sedeelectronica.bidaurreta.es/robots.txt)
+fitxategiak (`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+HTTP 200 itzuli dute, konfiguratutako CA bidez egiaztatutako HTTPSarekin.
+`robots.txt` fitxategiak `/tablondeanuncios` bidea baztertzen du; ez dira
+taula edo haren agiriak kontsultatu. Udal-webguneko `robots.txt` eskaerek
+denbora-muga gainditu dute. Ez da udal-langileen deialdirik bere hautaketa-agiri
+ofizialekin egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu.
+Zuzeneko estaldurak `pending` jarraitzen du; berrikuspenak ez du lanpostu
+hutsik eza edo BONeko artxibo osoaren estaldura frogatzen.
+
+2026-12-03ko inbentario-auditoriak 2.568 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Bidaurretaren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
