@@ -7844,3 +7844,24 @@ helbideak HTTP 200rekin errore-orriaren HTMLa itzultzen du, ez robots arauak.
 Ez da bilketa automatikoa edo katalogo-fitxarik gehitu; TLS konfiantza eta
 robots arauak egiaztatu ondoren berrikusi behar da. `pending` egoerak ez du
 eskaintzarik eza adierazten.
+
+## Zugaztel: langileen atalaren sarbide-muga (2026-12-03)
+
+[Euskadiko kontratazio publikoaren fitxak](https://www.euskadi.eus/anuncio_contratacion/contratacion-servicios-asesoria-juridica-zugaztel-m-p-s-a/web01-tramite/es/)
+Zugaztel M.P., S.A. (A95584835) eta haren webgunea identifikatzen ditu.
+Fitxa HTTPS egiaztatuarekin eskuratu da (HTTP 200; SHA-256
+`9d922df12087228768466c3866bd9382d3bc3169031b04759f98a4497f0a70d9`),
+baina aholkularitza juridikoaren zerbitzuen lizitazioa da, ez langileen deialdia.
+
+[Bizkaia Gardenako langileen atala](https://gardentasuna.bizkaia.eus/es/web/zugaztel/ambito?urlTitle=giza-baliabideak)
+bilaketa-indizean ageri da, kontratazio-jarraibideekin eta hautaketa-prozesuen
+urteko txostenekin. Atari horren, [jarraibideen PDFaren](https://www.bizkaia.eus/home2/Archivos/Transparencia/Pdf/356039676_08112017105951_Ins%20Contratacion%20Personal%20vc0.pdf?idioma=CA),
+[Zugaztelen webgunearen](https://zugaztel.bizkaia.eus/) eta `robots.txt`-en
+zuzeneko HTTPS kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute,
+ez orrien edukia, PDFa edo robots arauak. Ez da erronka gainditu. Indizeko
+pasarteek ez dute deialdi zehatz baten eta hautaketa-agiri irakurgarriaren
+zuzeneko egiaztapena ordezkatzen. Ez da scraper edo katalogo-fitxarik gehitu;
+`pending` egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du, ez
+lanposturik eza. 2026-12-03ko katalogo biziaren auditorian 2.541 fitxetatik
+ez dago Zugaztelen izenarekin parekatutako fitxarik; horrek ere ez du
+deialdirik eza frogatzen.

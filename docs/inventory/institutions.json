@@ -3238,9 +3238,20 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Kontratazio publikoaren fitxa ofizialak Zugaztel M.P., S.A. identifikatzen du. Bizkaia Gardenako langileen atala indexatuta dago, baina zuzeneko kontsultak giza egiaztapena itzuli du; deialdiaren eta hautaketa-agiriaren pare irakurgarririk ez da egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "officialWebsiteUrl": "https://zugaztel.bizkaia.eus/",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-personnel-page-access-challenged",
+      "identityUrl": "https://www.euskadi.eus/anuncio_contratacion/contratacion-servicios-asesoria-juridica-zugaztel-m-p-s-a/web01-tramite/es/",
+      "identitySha256": "9d922df12087228768466c3866bd9382d3bc3169031b04759f98a4497f0a70d9",
+      "officialWebsiteUrl": "https://zugaztel.bizkaia.eus/",
+      "personnelPageUrl": "https://gardentasuna.bizkaia.eus/es/web/zugaztel/ambito?urlTitle=giza-baliabideak",
+      "staffPolicyUrl": "https://www.bizkaia.eus/home2/Archivos/Transparencia/Pdf/356039676_08112017105951_Ins%20Contratacion%20Personal%20vc0.pdf?idioma=CA",
+      "note": "The Euskadi public-procurement record returned HTTP 200 over verified HTTPS and identifies ZUGAZTEL, M. P., S. A. (A95584835) and its official website. It concerns a legal-advice services tender, not a staff call. The Bizkaia Gardena search index identifies a Zugaztel personnel section, internal staff-hiring instructions and annual selection reports, but direct verified-HTTPS requests to the personnel page, an indexed staff-policy PDF, the Zugaztel homepage and robots.txt returned HTTP 200 human-verification HTML instead of the published content, PDF or robots rules. The challenge was not bypassed; search-index excerpts were not treated as direct verification of a specific call or selection document. No scraper or call was added. This review does not establish vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T04:29:12.200Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
