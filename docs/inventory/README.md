@@ -8207,3 +8207,18 @@ da araua saihestu. Ez da deialdi zehatzaren eta haren oinarri ofizialen parerik
 egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
 lanposturik eza edo enplegu-iturri guztien estaldura frogatzen. Eskuratutako
 erantzunen SHA-256 balioak `institutions.json` fitxategian daude.
+
+## BSTK Fundazioa: webgune ofizialaren robots muga (2026-12-03)
+
+[Euskadiko fundazioen erregistro ofizialak](https://www.euskadi.eus/gobierno-vasco/-/fundacion/bstk-fundazioa/)
+BSTK Fundazioa (F-483, G72868631) identifikatzen du eta `www.basotik.eus`
+argitaratzen du haren webgune gisa. Erregistroko orria HTTP 200 bidez
+eskuratu da, HTTPS ziurtagiria egiaztatuta.
+
+[Basotiken robots.txt fitxategiak](https://www.basotik.eus/robots.txt)
+`ChatGPT-User` agentearentzat `Disallow: /` ezartzen du (HTTP 200). Ez da araua
+saihestu; horregatik, webguneko enplegu-atala, langile-hautaketako deialdiak
+eta haien oinarriak ezin izan dira zuzenean egiaztatu. Ez da scraper edo
+katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
+enplegu-iturri guztien estaldura frogatzen. Eskuratutako erantzunen SHA-256
+balioak `institutions.json` fitxategian daude.
