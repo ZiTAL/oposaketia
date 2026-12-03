@@ -7969,3 +7969,27 @@ ziurtagiriaren balidazioak huts egin du ingurune honetan; ez da balidazioa
 saihestu. Ez da giza egiaztapena gainditu, ezta scraper edo katalogo-fitxarik
 gehitu ere. `pending` egoerak zuzeneko estaldura egiaztatzeko dagoela
 adierazten du; indizatutako orriak ez du gaurko lanposturik eza frogatzen.
+
+## Bizkaia Mikro: langileen iturriaren sarbide-muga (2026-12-03)
+
+[Bizkaia Mikroren webgune ofizialak](https://www.bizkaiamikro.eus/bizkaia-mikro/)
+Bizkaiko Foru Aldundiko Enplegu, Gizarte Kohesio eta Berdintasun Sailari
+atxikitako foru-sozietatea dela dio. Hasierako orria, erakundearen orria eta
+[albisteen zerrenda](https://www.bizkaiamikro.eus/noticias/) zuzenean eskuratu
+dira HTTPS egiaztatuarekin (HTTP 200). Berrikusitako nabigazioan ez dago
+langileak hautatzeko atalik; «enplegua» enpresek eta autonomoek sortzen duten
+enpleguari ere badagokio, ez nahitaez sozietateko lanpostuei. Webguneak
+[Bizkaia Gardenako bere ataria](https://gardentasuna.bizkaia.eus/es/web/bizkaia-mikro)
+lotzen du.
+
+[Gardentasun-atariaren giza baliabideen atalaren](https://gardentasuna.bizkaia.eus/es/web/bizkaia-mikro/ambito?urlTitle=giza-baliabideak)
+eta `robots.txt` fitxategiaren zuzeneko HTTPS kontsultek HTTP 200rekin giza
+egiaztapeneko HTMLa itzuli dute, ez argitaratutako edukia edo robots arauak.
+Ez da erronka gainditu. Webgune propioaren robots arauek berrikusitako bideak
+baimentzen dituzte. Erantzunen SHA-256 balioak `institutions.json` fitxategian
+daude.
+
+Ez da langileen deialdi zehatz baten eta haren hautaketa-agiri ofizialen pare
+egiaztaturik aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending`
+egoerak zuzeneko enplegu-estaldura egiaztatzeko dagoela adierazten du, ez
+lanposturik eza.

@@ -3237,7 +3237,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Foru-sozietatearen izaera webgune ofizialean egiaztatu da. Webguneko nabigazioan ez da langileen hautaketa-atalik aurkitu; gardentasun-atariaren giza baliabideen atalak giza egiaztapena itzuli du. Ez da deialdi eta oinarri ofizialen bikoterik egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3249,6 +3249,23 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-site-reviewed-transparency-access-challenged",
+      "homepageUrl": "https://www.bizkaiamikro.eus/",
+      "homepageSha256": "80d9d21d2cc7837512e1403acfd6b99ea05e5ccaf1d232a203e220315b77fa59",
+      "identityUrl": "https://www.bizkaiamikro.eus/bizkaia-mikro/",
+      "identitySha256": "f44227a34c94b5b5f6a3cba05b180999c24843707273acad57814f99400b2527",
+      "newsUrl": "https://www.bizkaiamikro.eus/noticias/",
+      "newsSha256": "652b3a38cdb9ac0230a13c5788e9ab6d4844edf12d5c573e68924d46c7739cee",
+      "robotsUrl": "https://www.bizkaiamikro.eus/robots.txt",
+      "robotsSha256": "a70589ebb873ccc61a86750f56864242e334493a9f9ad0433445eabf25641c0c",
+      "transparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaia-mikro/ambito?urlTitle=giza-baliabideak",
+      "transparencyResponseSha256": "99df7b75a4364962041c437e77946fe6a566bc5e4d889cd7735751a830ac67de",
+      "transparencyRobotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "transparencyRobotsResponseSha256": "694258ee286edbe91d0eeef37b54233a92ea83b932c5f678235a9dd015ed4738",
+      "note": "The official website identifies Bizkaia Mikro as a foral company and links its Bizkaia Gardena transparency portal. The homepage, identity page, news listing, and robots.txt returned HTTP 200 over verified HTTPS; the reviewed site navigation contained no staff selection section. Both the transparency human-resources URL and its robots.txt returned HTTP 200 human-verification HTML, not published content or robot rules; the challenge was not bypassed. No specific staff call paired with official selection documents was verified. No scraper or call was added. This does not establish vacancy absence or complete employment coverage."
     }
   },
   {
