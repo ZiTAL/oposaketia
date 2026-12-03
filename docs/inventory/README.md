@@ -8990,3 +8990,30 @@ hautaketa-oinarri edo gai-zerrenda bereizirik egiaztatu. SHA-256 balioak
 `institutions.json` fitxan daude. Ez da lurralde barruko deialdirik edo
 scraper-rik gehitu; berrikuspenak ez du Iparraldeko lanposturik eza edo
 kontratazio-estaldura osoa frogatzen.
+
+## Villatuerta: zerbitzu anitzetako plaza historikoa (2026-12-03)
+
+[Nafarroako toki-entitateen erregistroak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2570000)
+Villatuerta `2570000` udalerri gisa identifikatzen du eta `www.villatuerta.es`
+argitaratzen du. Udal-webguneko HTTPS eskaerek konexioa berrezarri dute.
+[Egoitza elektronikoaren hasierako orriak](https://sedeelectronica.villatuerta.es/default.aspx)
+langileen hautaketari buruzko iragarkiak erakusten ditu, baina
+[`robots.txt`](https://sedeelectronica.villatuerta.es/robots.txt) fitxategiak
+`/tablondeanuncios` bidea baztertzen du. Ez dira taula eta bertako agiriak
+kontsultatu.
+
+[BON 2026/143/42ko oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2026/143/42)
+zerbitzu anitzetako lanaldi osoko C mailako funtzionario-plaza bat jasotzen
+dute, lehiaketa-oposizio bidez. Bachillerato, bigarren mailako LH edo
+baliokidea eta B gidabaimena eskatzen dituzte; II. eranskinean 14 gai daude.
+Eskaerak aurkezteko hogeita hamar egun naturaleko epe erlatiboa amaituta dago;
+ez da azken egun absoluturik kalkulatu. [BON 2026/221/35eko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/221/35)
+uztaileko deialdia aipatzen du eta onartuen behin betiko zerrenda argitaratzen
+du. `villatuerta-services-2026` konektoreak uztailaren deialdiko fitxa
+historiko bakarra itzuli du. Ez ditu udaleko beste prozesuak, administrariaren
+aldi baterako zerrenda, egoitzako taula edo egungo lanpostu hutsak estaltzen.
+
+Erregistroak, egoitzak, bi BON iragarkiek eta egoitzako `robots.txt` fitxategiak
+HTTP 200 itzuli dute HTTPS egiaztatuarekin. Edukiaren SHA-256 balioak
+`municipalities.json` fitxan daude. BONeko `robots.txt` fitxategiak
+kontsultatutako iragarki-bideak baimentzen ditu.

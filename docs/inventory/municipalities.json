@@ -12670,16 +12670,17 @@
     "name": "VILLATUERTA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31257",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "villatuerta-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "BON 2026/143/42ko zerbitzu anitzetako udal-plaza historikoa, oinarriak eta 14 gaiak egiaztatuta. Egoitzako iragarki-taula robots.txt-ek baztertzen du; beste udal-deialdien zuzeneko estaldura egiteke dago.",
     "aliases": [
       "Villatuerta"
     ],
@@ -12706,6 +12707,26 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "connected-partial",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2570000",
+      "officialDirectorySha256": "d09d1bdcd969cdf9da2e2e101b3b6a3a886ee61a058eec07263654058db9a5d5",
+      "electronicOffice": "https://sedeelectronica.villatuerta.es/default.aspx",
+      "electronicOfficeSha256": "986fdff11756a0852a6b8bc3ade13122a8076eb6ba88a2d0cf6d7b982ec486e3",
+      "noticeBoard": "https://sedeelectronica.villatuerta.es/tablondeanuncios/",
+      "officeRobots": "https://sedeelectronica.villatuerta.es/robots.txt",
+      "officeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "officialBases": "https://bon.navarra.es/es/anuncio/-/texto/2026/143/42",
+      "officialBasesSha256": "29574a1dd2a83721b2fbb5277337ec8d7916f4806f6dceb225cbd6a36627cc89",
+      "admissionsNotice": "https://bon.navarra.es/es/anuncio/-/texto/2026/221/35",
+      "admissionsNoticeSha256": "6c18b8fce10adc6f0e2737ce2cff0907808ca4183e17f88a6be625d17e7c4ecd",
+      "sourceIds": [
+        "villatuerta-services-2026"
+      ],
+      "count": 1,
+      "note": "The Navarra local-entity registry identifies Villatuerta as municipality 2570000 and publishes www.villatuerta.es. Direct HTTPS requests to that municipal host and its robots.txt were reset by the connection, so no municipal-site navigation was inferred. The official electronic-office home page lists staff-selection notices, including a temporary official-administrative list and a services post. Its robots.txt disallows /tablondeanuncios; the board and its documents were not crawled. BON 2026/143/42 directly publishes the July services-multiple call, one full-time level C civil-service post, the Bachillerato/second-degree FP or equivalent requirement, driving permit B, a relative thirty-day application period, and 14 topics. BON 2026/221/35 explicitly links back to that call and publishes the definitive admissions list; the application period is closed. The scraper covers only the July call; it does not cover the office board, the administrative hiring list, other processes, or current vacancy availability. All recorded official pages returned HTTP 200 with certificate-verified HTTPS."
     }
   },
   {
