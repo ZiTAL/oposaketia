@@ -8759,3 +8759,25 @@ auditoriak `araba` iturri agregatuko fitxa bat aurkitu zuen; udalaren zuzeneko
 estaldurak `pending` jarraitzen du. Ez da scraper edo katalogo-fitxa berririk
 gehitu, eta berrikuspenak ez du gainerako deialdien edo egungo eskaintzen egoera
 frogatzen.
+
+## Vidángoz / Bidankoze: udal-webgunea eta 2026ko plantilla (2026-12-03)
+
+[Nafarroako udal-direktorio ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2520000)
+2520000 kodeko udalerria eta `www.vidangoz.com` web-erreferentzia baieztatzen
+ditu. [Udalaren webguneak](https://ayuntamientodevidangoz.es/) bere burua
+udal-webgune ofizial gisa identifikatzen du eta [egoitza
+elektronikoa](https://vidangoz-bidankoze.sedelectronica.es/info.0) lotzen du.
+Webeko *Bandos* eta *Boletines* orriak ikusgai zeuden web-kontsultan, baina
+ingurune honetako proxyak haien zuzeneko HTTPS kontsultak eta `robots.txt`
+eskaerak hutsarazi ditu. Egoitzako [`robots.txt`](https://vidangoz-bidankoze.sedelectronica.es/robots.txt)
+fitxategiak iragarki-taula kanpoan uzten du; ez da kontsultatu.
+
+[BON 2026/28/76ko udal-plantillak](https://bon.navarra.es/es/anuncio/-/texto/2026/28/76)
+Burgui, Vidángoz eta Garderekin partekatutako idazkari-plaza huts bat jasotzen
+du, Burgui buru dela. Plantilla ez da hautaketa-deialdia eta ez du izena emateko
+oinarririk ematen. Direktorioa eta BONeko iragarkia HTTPS egiaztatuarekin
+eskuratu dira; SHA-256 balioak `municipalities.json` fitxan daude. Ez da
+udal-langileen deialdirik bere agiri ofizialekin egiaztatu, eta ez da scraper
+edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da; berrikuspen
+mugatuak ez du lanpostu hutsik ez dagoela edo BONeko artxiboa osorik aztertu
+dela frogatzen.

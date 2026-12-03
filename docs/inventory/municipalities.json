@@ -12428,6 +12428,20 @@
       "checkedAt": "2026-11-18T08:40:08.272Z",
       "candidates": []
     },
+    "employmentSourceReview": {
+      "checkedAt": "2026-12-03",
+      "status": "access-limited",
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2520000",
+      "directorySha256": "fba8aea3f0152693ee44bc8a79d03216db1de6926ed5eb6d4ed988d64ce9e5de",
+      "municipalWebsite": "https://ayuntamientodevidangoz.es/",
+      "municipalSiteNote": "The site identifies itself as the official municipal website and links to the electronic office. Its home, Bandos and Boletines pages were visible through web retrieval, but direct HTTPS requests for those pages and robots.txt failed at the configured proxy, so they could not be collected and hashed in this environment. The directory still lists www.vidangoz.com, a separate site whose home was directly retrieved (HTTP 200).",
+      "electronicOffice": "https://vidangoz-bidankoze.sedelectronica.es/info.0",
+      "electronicOfficeRobotsUrl": "https://vidangoz-bidankoze.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "reviewedNotice": "https://bon.navarra.es/es/anuncio/-/texto/2026/28/76",
+      "reviewedNoticeSha256": "45d7474b18baad4b85f81b0d6d139b747827da20dc37c9fbd7ec0854023ef9cf",
+      "note": "The Navarra local-entity registry verifies municipality 2520000 and lists www.vidangoz.com (HTTP 200, HTTPS validated). The municipal site's visible Bandos and Boletines pages do not show a staff selection call; the latter says it is under construction. The electronic-office robots.txt permits only the home/info pages and disallows the notice board, which was not crawled. BON 2026/28/76 (HTTP 200, HTTPS validated) publishes the 2026 staffing plan and a vacant secretary position shared with Burgui and Garde, with Burgui as head municipality. A staffing-plan vacancy is not a selection call with application bases. No Vidángoz staff call and its official selection documents were verified. No scraper or catalogue record was added; direct coverage remains pending. These limited checks do not prove absence of vacancies or exhaust the BON archive."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
@@ -12436,10 +12450,10 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T14:30:51.139Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live audit of 2559 catalogue calls against all 895 inventory entities found no Vidángoz match. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
     }
   },
   {
