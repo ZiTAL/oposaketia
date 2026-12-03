@@ -8493,3 +8493,25 @@ ezta aparteko hautaketa-oinarririk edo gai-zerrendarik egiaztatu ere. Ez da
 scraper edo katalogo-fitxarik gehitu. Uneko zero emaitzek ez dute beste
 lanposturik eza edo atariaren estaldura osoa frogatzen; `pending` egoera
 mantendu da.
+
+## Commission Syndicale du Pays de Cize: bi eskaintza itxi (2026-12-03)
+
+[Emploi Territorial atariko administrariaren eskaintzak](https://www.emploi-territorial.fr/offre/o064260422001025-adjoint-secretaire-comptable)
+eta [teknikariaren eskaintzak](https://www.emploi-territorial.fr/offre/o064260521001714-agent-technique-polyvalent)
+erakundea enplegatzaile eta Saint-Jean-Pied-de-Port lanleku gisa identifikatzen
+dituzte. Biek 2026-06-14ko hautagaitza-epea eta epea amaituta dagoela
+adierazten dute. Fitxek HTTP 200 itzuli dute TLS egiaztatuta; SHA-256ak,
+hurrenez hurren, `13f2eb6713e6fe2f9d0af5b9d42b8ac24c93435d071d34154860c5b8956263bc`
+eta `0eb8bac747b2d728386dca34c5ce3ee111e7559f2af20692c9e2b47509521c07`
+dira.
+
+[CDG 64ren 2026ko apirileko PDF ofizialak](https://www.cdg-64.fr/index.php?eID=dumpFile&f=14512&t=f&token=f6b899d2bdcdb091eaaa8bcbda6fe82869a9a88b)
+bi lanpostuen hutsen adierazpenak jasotzen ditu (HTTP 200; SHA-256
+`e2a916b96c9821482e9e3529d8a2025a38a704b345b95ec23cf5d2d026356911`).
+Ez da hautaketa-oinarrien edo gai-zerrendaren agiria. [Atariaren `robots.txt`
+fitxategiak](https://www.emploi-territorial.fr/robots.txt) (HTTP 200;
+SHA-256 `1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d`)
+`/exportoffres/` PDF esportazioa baztertzen du; ez da kontsultatu. Aparteko
+hautaketa-agiririk egiaztatu gabe, ez da scraper edo katalogo-fitxarik gehitu.
+Adibide itxi horiek ez dute egungo lanposturik eza edo estaldura osoa frogatzen;
+erakundea `pending` mantendu da.

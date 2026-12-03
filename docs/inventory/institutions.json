@@ -5686,7 +5686,25 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Emploi Territorial atarian 2026ko bi eskaintza itxi eta CDG 64ren lanpostu hutsen adierazpena egiaztatu dira. Aparteko hautaketa-oinarri edo gai-zerrendarik ez da egiaztatu; zuzeneko enplegu-estaldura pending da.",
+    "officialEmploymentUrl": "https://www.emploi-territorial.fr/",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-expired-offers-no-selection-documents",
+      "reviewedOfferUrls": [
+        "https://www.emploi-territorial.fr/offre/o064260422001025-adjoint-secretaire-comptable",
+        "https://www.emploi-territorial.fr/offre/o064260521001714-agent-technique-polyvalent"
+      ],
+      "reviewedOfferSha256": [
+        "13f2eb6713e6fe2f9d0af5b9d42b8ac24c93435d071d34154860c5b8956263bc",
+        "0eb8bac747b2d728386dca34c5ce3ee111e7559f2af20692c9e2b47509521c07"
+      ],
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=14512&t=f&token=f6b899d2bdcdb091eaaa8bcbda6fe82869a9a88b",
+      "vacancyDeclarationSha256": "e2a916b96c9821482e9e3529d8a2025a38a704b345b95ec23cf5d2d026356911",
+      "portalRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "portalRobotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
+      "note": "Both official offer pages and the CDG 64 vacancy-declaration PDF returned HTTP 200 over verified HTTPS using the configured proxy CA. The offers identify the commission as employer and Saint-Jean-Pied-de-Port as workplace, and both display a 2026-06-14 application deadline and an expired status. The CDG 64 PDF records corresponding April 2026 vacancy declarations; it is not a selection-rules document. No separate selection bases or syllabus were verified. The portal's robots.txt excludes /exportoffres/ PDF exports; that route was not fetched. These historical examples do not establish current vacancy absence or complete coverage. No scraper or catalogue record was added."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
