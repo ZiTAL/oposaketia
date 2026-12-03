@@ -6080,12 +6080,20 @@
     "province": null,
     "reportLine": 81,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "CCIaren nortasuna eta enplegu-plataforma egiaztatu dira; artxiboko PDFaren zuzeneko HTTPS kontsulta blokeatuta dago. Ez da egungo CCI deialdiaren eta agiri ofizialen bikoterik egiaztatu; estaldura pending.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "url": "https://www.bayonne.cci.fr/une-plateforme-dediee-lemploi-au-pays-basque",
+      "checkedAt": "2026-12-03",
+      "status": "regional-platform-historical-pdf-live-access-blocked",
+      "refersTo": "https://emploi-paysbasque.fr/fiche-entreprise/60f7df16ef20781712423602",
+      "exampleUrl": "https://www.bayonne.cci.fr/sites/g/files/mwbcuj1516/files/2023-12/CCIT__offre_Charge-relations-entreprise.pdf?tstmp=1702029147",
+      "note": "The Service-Public directory identifies the CCI and its official website. The CCI official page links to Emploi Pays Basque, a multi-employer platform initiated by the CCI; its jobs cannot all be attributed to the CCI. A PDF on the CCI domain describes a Bayonne CDI role with a 10 January 2024 application close, so it is only a historical example. Direct verified-HTTPS requests to the CCI page, PDF, platform employer profile and both robots.txt endpoints failed certificate validation (unable to get local issuer certificate). The PDF bytes and crawl permission could not be verified directly. No current attributable call plus official selection documents was verified; no scraper or vacancy imported. This does not establish vacancy absence or complete employment coverage."
     }
   },
   {

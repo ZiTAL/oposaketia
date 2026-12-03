@@ -8454,3 +8454,23 @@ to get local issuer certificate`). Ez da balidazioa saihestu. Ez da Iparraldean
 kokatutako deialdiaren eta haren hautaketa-agiri ofizialen parerik egiaztatu;
 ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
 lanposturik eza edo enplegu-estaldura osoa frogatzen.
+
+## CCI Bayonne Pays Basque: enplegu-plataformaren eta artxiboko PDFaren muga (2026-12-03)
+
+[Service-Public-en direktorioak](https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/c4d36792-5a87-430d-96f5-f940cd350978)
+Baionako CCIa eta haren webgune ofiziala identifikatzen ditu. [CCIaren
+enplegu-orriak](https://www.bayonne.cci.fr/une-plateforme-dediee-lemploi-au-pays-basque)
+[Emploi Pays Basque](https://emploi-paysbasque.fr/fiche-entreprise/60f7df16ef20781712423602)
+plataformara bideratzen du. Plataforma CCIak sustatzen du, baina bertako
+eskaintzak enpresa askorenak dira; ezin zaizkio denak CCIari esleitu.
+
+CCIaren domeinuko [2023ko lan-eskaintzaren PDFak](https://www.bayonne.cci.fr/sites/g/files/mwbcuj1516/files/2023-12/CCIT__offre_Charge-relations-entreprise.pdf?tstmp=1702029147)
+Baionako lanlekua, CDI kontratua eta 2024-01-10eko hautagaitza-epe amaitua
+adierazten ditu. Artxiboko adibidea da, ez indarreko deialdia. CCIaren eta
+plataformaren orrietarako, PDFerako eta bi domeinuetako `robots.txt`
+fitxategietarako zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts
+egin dute (`unable to get local issuer certificate`). Ez da balidazioa
+saihestu; ezin izan dira PDFaren byteak edo bilketa-baimena zuzenean egiaztatu.
+Ez da egungo CCI deialdiaren eta agiri ofizialen bikoterik egiaztatu, eta ez
+da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik
+eza edo enplegu-iturri osoaren estaldura frogatzen.
