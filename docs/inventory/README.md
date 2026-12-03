@@ -8414,3 +8414,20 @@ CA cert not marked critical`). Ez da balidazioa saihestu. Ez da Iparraldean
 kokatutako deialdiaren eta hautaketa-agiri ofizialen parerik egiaztatu;
 ez da scraper edo katalogo-fitxarik gehitu. Erakundearen `pending` egoera
 mantendu da.
+
+## France Travail: Baionako agentziaren enplegu-iragazkia (2026-12-03)
+
+[France Travailen kontratazio-gidak](https://www.francetravail.org/accueil/rejoignez-nous/processus-de-recrutement-et-conseils-pour-le-reussir.html)
+[bere enplegu-ataria](https://recrute.francetravail.org/accueil.aspx) lotzen du.
+[Baionako agentziaren iragazkiak](https://recrute.francetravail.org/offre-de-emploi/liste-offres.aspx?changefacet=1&facet_JobDepartment=10569&facet_JobRegion=-4142&mode=layer&showSearchUrl=1)
+zero emaitza erakutsi zuen web bidez irakurritako kontsultan; atari nazionalak
+beste leku batzuetako eskaintzak zituen. Iragazkiaren une bateko emaitzak ez du
+Iparraldean lanposturik ez dagoela edo atariak bertako kontratazio guztiak
+estaltzen dituela frogatzen.
+
+Gidaren eta atariaren orrietarako nahiz bi domeinuetako `robots.txt`
+fitxategietarako zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts
+egin dute (`unable to get local issuer certificate`). Ez da balidazioa
+saihestu. Ezin izan dira zuzenean egiaztatu robots arauak, Iparraldeko
+deialdi zehatzik edo haren hautaketa-agiri ofizialik. Ez da scraper edo
+katalogo-fitxarik gehitu; erakundea `pending` mantendu da.
