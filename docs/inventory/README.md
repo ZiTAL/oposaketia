@@ -8723,3 +8723,21 @@ esleitzen. Workdayko eskaintzen atariak TLS balidazioan huts egin du eta ez da
 ziurtagiriaren egiaztapena saihestu. Ez da Iparraldeko lanpostu zehatzik bere
 agiri ofizialekin batera egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
 `pending` egoerak ez du eskaintzarik eza edo estaldura osoa adierazten.
+
+## Bera: 2026ko garbitzaileen lehiaketa-oposizioa (2026-12-03)
+
+[Udalaren enplegu-orriak](https://bera.eus/es/empleo-publico/) 2026ko bi
+garbitzaile-prozesu bereizten ditu. [BON 2026/236/16ko deialdiak eta
+oinarriek](https://bon.navarra.es/es/anuncio/-/texto/2026/236/16) bi lanpostu
+laboral finko, E maila, Eskola Ziurtagiria edo baliokidea, ahozko euskararen B2
+eta idatzizko B1 (proba bidez ere egiaztagarriak) eta II. eranskineko bederatzi
+gaiak jasotzen dituzte. Udal-orriak 2026-12-16ko eskaera-epe amaiera ematen du.
+Bi orriak HTTPS egiaztatuarekin HTTP 200 bidez eskuratu dira; robots arauek
+kontsultatutako bideak baimentzen dituzte. SHA-256 balioak udalerriaren
+`employmentPageReview` eremuan daude.
+
+`bera-cleaning-2026` konektoreak deialdi bakarra eta BONeko oinarriak
+egiaztatzen ditu fitxa itzuli aurretik. [BON 2026/236/15eko
+lekualdatze-lehiaketa](https://bon.navarra.es/es/anuncio/-/texto/2026/236/15)
+eta udal-artxiboko beste deialdiak ez ditu estaltzen. Estaldura partzialak ez
+du beste hutsunerik ez dagoela frogatzen.
