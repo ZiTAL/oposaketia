@@ -8709,3 +8709,17 @@ itxita dago, baina ez da azken egun absoluturik edo azterketako gairik asmatu.
 `luzaide-cleaner-2022` konektoreak orriko oinarrien esteka eta PDFko datu horiek
 egiaztatzen ditu. Gainerako udal-prozesuak eta egungo lanpostuak ez daude
 egiaztatuta; estaldura partziala da.
+
+## Banque de France: Baionako antena eta eskualdeko lehiaketa (2026-12-03)
+
+[Erakundearen fitxa ofizialak](https://www.banque-france.fr/fr/nous-trouver/bayonne)
+Baionako antena identifikatzen du. [Kontratazio-atariak](https://www.recrutement.banque-france.fr/fr/rejoignez-la-banque-de-france)
+lehiaketak eta Workdayko eskaintzak bereizten ditu. [2027ko laguntzaileen
+lehiaketaren Nouvelle-Aquitaine/Occitanie iragarki ofiziala](https://www.recrutement.banque-france.fr/system/files/2026-10/Avis_JO_NA_Occitanie.pdf)
+zuzenean deskargatu da: 11 plaza bi eskualdeetarako, 2026-11-13an amaitutako
+izen-ematea. PDFaren SHA-256a eta kontsultaren xehetasunak erakundearen
+`employmentReview` eremuan daude. Iragarkiak ez du Baionako lanposturik
+esleitzen. Workdayko eskaintzen atariak TLS balidazioan huts egin du eta ez da
+ziurtagiriaren egiaztapena saihestu. Ez da Iparraldeko lanpostu zehatzik bere
+agiri ofizialekin batera egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
+`pending` egoerak ez du eskaintzarik eza edo estaldura osoa adierazten.
