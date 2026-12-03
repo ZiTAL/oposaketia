@@ -2845,7 +2845,22 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BizkaiKOAren webgune eta mapa publikoetan ez da langileen hautaketa-atalik aurkitu; kontratatzailearen profila zerbitzuen lizitazioei buruzkoa da. Gardentasun-atariaren enplegu-orria eta bilaketa-indizeko hautaketa-PDF historikoa giza egiaztapenak blokeatu ditu. Deialdi eta hautaketa-agiri egiaztaturik gabe, zuzeneko enplegu-estaldura berrikusteko dago.",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-site-reviewed-selection-documents-inaccessible",
+      "homepageUrl": "https://bizkaikoa.bizkaia.eus/",
+      "homepageSha256": "7db52df2bf7fc3f8d08804c8213a493e79fb156f9f5ea6e5b8f61f999e47f91f",
+      "siteMapUrl": "https://bizkaikoa.bizkaia.eus/mapa.asp",
+      "siteMapSha256": "2c45f65dd64b3b65eabeac9906948681c18b23c14105b80893b6e300e448ed16",
+      "identityUrl": "https://bizkaikoa.bizkaia.eus/BizkaiKOA.asp?pest=str",
+      "identitySha256": "a12928db2a48b065b4d0bab982a720477d34275f9da41a0e48719d67b58535ae",
+      "procurementUrl": "https://bizkaikoa.bizkaia.eus/contratacion.asp",
+      "procurementSha256": "714e879427d6f5fb19af9f8aeb0ef55b46da3d7cc3ef9094da857883907700ea",
+      "transparencyEmploymentUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaikoa/ambito?urlTitle=giza-baliabideak",
+      "indexedSelectionDocumentUrl": "https://gardentasuna.bizkaia.eus/documents/5632213/0/mfp.bizkaikoa.epef%40bizkaia.eus_20220505_123110.pdf/cd76f8f7-862c-726d-7e8f-c2bdc1a861a4?t=1734507738043",
+      "note": "The first-party BizkaiKOA site identifies it as a provincial public business entity. Its homepage and site map expose cultural activities and procurement, with no staff-recruitment section in the reviewed navigation. The procurement page lists tenders and awards, not staff selection. These four pages returned HTTP 200, but bizkaikoa.bizkaia.eus failed TLS certificate validation in this environment; their responses and hashes were obtained with certificate checking disabled, limiting origin assurance. Its robots.txt returned HTTP 404. Direct requests to the provincial transparency employment page and an older selection PDF surfaced by search returned HTTP 200 human-verification HTML, not readable employment content or a PDF. The indexed PDF is only a lead and no call details or documents were verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

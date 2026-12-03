@@ -7683,3 +7683,23 @@ arauek kontsultatutako bideak baimentzen dituzte. Domeinu ofizialetako bilaketa
 zehatzean ez da Enargiri egotz dakiokeen langile-deialdiaren eta hautaketa-agiri
 ofizialen pare egiaztaturik aurkitu. Ez da scraper edo fitxarik gehitu; sarrera
 `pending` mantentzen da, zuzeneko enplegu-iturriaren estaldura baieztatu gabe.
+
+## BizkaiKOA: hautaketa-iturriaren sarbide-muga (2026-12-03)
+
+[BizkaiKOAren webguneak](https://bizkaikoa.bizkaia.eus/) foru enpresa-erakunde
+publiko gisa identifikatzen du bere burua. [Web-mapak](https://bizkaikoa.bizkaia.eus/mapa.asp)
+ez du langileen hautaketa-atalik erakusten; [kontratatzailearen profila](https://bizkaikoa.bizkaia.eus/contratacion.asp)
+zerbitzuen lizitazio eta adjudikazioei buruzkoa da. Hasierako, erakundearen,
+web-mapako eta kontratazioko orriek HTTP 200 itzuli dute. Edukien SHA-256
+balioak `institutions.json` fitxategian daude, baina domeinu horren TLS
+ziurtagiriak egiaztapenean huts egin du eta erantzunak ziurtagiria egiaztatu
+gabe eskuratu dira; horrek jatorriaren bermea mugatzen du. `robots.txt`-ek
+HTTP 404 itzuli du.
+
+[Gardentasun-atariaren giza baliabideen orriak](https://gardentasuna.bizkaia.eus/es/web/bizkaikoa/ambito?urlTitle=giza-baliabideak)
+eta bilaketa-indizean agertutako [hautaketa-PDF historikoaren URLak](https://gardentasuna.bizkaia.eus/documents/5632213/0/mfp.bizkaikoa.epef%40bizkaia.eus_20220505_123110.pdf/cd76f8f7-862c-726d-7e8f-c2bdc1a861a4?t=1734507738043)
+HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute zuzeneko kontsultan,
+ez enplegu-edukia edo PDFa. Indizeko emaitza ez da deialdiaren eta agiriaren
+zuzeneko egiaztapena. Ez da scraper edo fitxarik gehitu; `pending` egoerak
+zuzeneko enplegu-estaldura egiaztatzeko dagoela adierazten du, ez lanposturik
+ez dagoela.
