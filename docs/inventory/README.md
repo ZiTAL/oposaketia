@@ -8149,3 +8149,21 @@ balioak `institutions.json` fitxategian daude.
 Ez da uneko deialdiaren eta haren hautaketa-agiri ofizialen parerik egiaztatu;
 ez da scraper edo katalogo-fitxarik gehitu. Berrikuspen mugatu honek ez du
 lanposturik eza edo erakundearen enplegu-iturri guztien estaldura frogatzen.
+
+## ZIUR Fundazioa: enplegu-iturriaren berrikuspena (2026-12-03)
+
+[ZIURen webgune ofizialak](https://www.ziur.eus/es/sobre-ziur/que-es-ziur)
+Gipuzkoako Zibersegurtasun Industrialeko Zentroa identifikatzen du.
+[Gardentasun-atalean](https://www.ziur.eus/es/sobre-ziur/catalogo-transparencia)
+fundazio publikoa dela azaltzen da, eta Gipuzkoa Irekia katalogora lotzen du.
+Hasierako orria, gardentasun-atala, [webgunearen mapa](https://www.ziur.eus/es/sitemap)
+eta `robots.txt` zuzenean eskuratu dira HTTPS egiaztatuarekin (HTTP 200).
+Berrikusitako nabigazioan eta mapan ez da langileak hautatzeko atalik aurkitu.
+
+[Kontratatzailearen profilak](https://www.ziur.eus/es/sobre-ziur/perfil-contratante)
+obren, horniduren eta zerbitzuen kontratu-deialdiak argitaratzen ditu;
+horiek ez dira langileen hautaketa-deialdiak. Ez da ZIURi egotz dakiokeen
+langile-deialdirik eta haren hautaketa-agiri ofizialik egiaztatu. URLak eta
+erantzunen SHA-256 balioak `institutions.json` fitxategian daude. Ez da scraper
+edo katalogo-fitxarik gehitu; `pending` egoerak ez du lanposturik eza edo
+enplegu-iturri guztien estaldura frogatzen.
