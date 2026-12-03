@@ -7759,3 +7759,26 @@ jasotzen da, lan guztia Iparralden izango dela ondorioztatu gabe.
 zero emaitza eman ditu kontsulta zuzen honetan; horrek ez du deialdirik eza
 frogatzen. Konektoreak iragarki historiko bakar hau estaltzen du,
 ez etorkizuneko kontratazioak edo sindikatuaren enplegu-iturri osoa.
+
+## Gaikuntza: hautaketa-orrien sarbide-muga (2026-12-03)
+
+[Euskadiko kontratazio-atari ofizialeko fitxak](https://www.contratacion.euskadi.eus/ac70cPublicidadWar/trazabilidad/765235?R01HNoPortal=true&idioma=es)
+Instituto para la provisión de medidas de apoyo, Gaikuntza erakundea eta
+Q4800628B identifikatzailea egiaztatzen ditu (HTTP 200, HTTPS egiaztatua;
+SHA-256 `3d43748a6d82b07bd53540586747e93b749a8005dc4d5e14851687284596a9aa`).
+Fitxa hori aholkularitza juridikoaren zerbitzuen lizitazioa da, ez langileen
+hautaketa-deialdia.
+
+[Bizkaiko gardentasun-atariaren indizeak](https://gardentasuna.bizkaia.eus/eu/web/gaikuntza/eremua?urlTitle=giza-baliabideak)
+kanpoko hautaketa-enpresak erabiltzeko ohitura eta administrazio/idazkaritzako
+hautaketa-agiri historiko baterako esteka erakusten ditu.
+[Bizkaia Gazteaken indizeak](https://gazteak.bizkaia.eus/es/-/gaikuntza-gizarte-langile)
+2025-11-03an amaitutako bi gizarte-langileren deialdia eta
+«Bases e inscripción» izeneko kanpoko esteka erakusten ditu. Orri horien,
+hautaketa-PDFaren eta `robots.txt`-en zuzeneko HTTPS kontsultek HTTP 200rekin
+giza egiaztapeneko HTMLa itzuli dute; ez dute indexatutako edukia edo PDFa
+itzuli. Kanpoko orriak JavaScript eskatzen du. Hortaz, ez da deialdiaren eta
+hautaketa-agiri irakurgarriaren pare zuzenik egiaztatu, eta ez da scraper edo
+fitxarik gehitu. `pending` egoerak zuzeneko estaldura egiaztatzeko dagoela
+adierazten du, ez gaur egungo deialdirik eza. URL zehatzak eta mugak
+`institutions.json` fitxategian daude.

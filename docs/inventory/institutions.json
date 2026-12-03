@@ -2881,12 +2881,23 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Kontratazio-atari ofizialak Gaikuntza erakunde publiko gisa identifikatzen du. Bizkaiko gardentasun-atariaren eta Gazteak gunearen bilaketa-indizeek hautaketa historikoak erakusten dituzte, baina zuzeneko orriek eta hautaketa-PDFak giza egiaztapena itzuli dute. Ez da hautaketa-agiri irakurgarririk egiaztatu; zuzeneko enplegu-estaldura berrikusteko dago.",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-pages-human-verification",
+      "identityUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/trazabilidad/765235?R01HNoPortal=true&idioma=es",
+      "identitySha256": "3d43748a6d82b07bd53540586747e93b749a8005dc4d5e14851687284596a9aa",
+      "transparencyEmploymentUrl": "https://gardentasuna.bizkaia.eus/eu/web/gaikuntza/eremua?urlTitle=giza-baliabideak",
+      "indexedSelectionDocumentUrl": "https://gardentasuna.bizkaia.eus/documents/5634417/5639031/222418308_2801201682326_Administrazio%2Beta%2Bidazkaritzako%2Barduradunaren%2Bpostua%2Bhautatzeko%2Bprozesua.pdf/59b997de-7dc1-8fd4-86a0-4cbae442f8e2?t=1733900590083",
+      "indexedCallUrl": "https://gazteak.bizkaia.eus/es/-/gaikuntza-gizarte-langile",
+      "externalBasesUrl": "https://www.campo-ochandiano.com/ofertas/detail/135255",
+      "note": "The Euskadi public procurement record returned HTTP 200 with verified TLS and identifies Instituto para la provisión de medidas de apoyo, Gaikuntza (Q4800628B). It concerns a legal-services tender, not staff recruitment. The indexed Bizkaia transparency page describes external selection firms, says no selection was open in its indexed content, and links an older administrative-secretarial selection PDF. The indexed Bizkaia Gazteak page describes a closed two-social-worker call with a 2025-11-03 deadline, linking a Campo & Ochandiano page labelled 'Bases e inscripción'. Direct HTTPS requests to the transparency page, the PDF, the Gazteak page, and robots.txt returned HTTP 200 human-verification HTML, not the indexed content or a PDF. The Campo & Ochandiano page requires JavaScript and no selection bases were independently verified. These indexed leads cannot justify a scraper or imported call; the review does not establish current vacancy absence or full employment coverage."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T04:16:00Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live catalogue audit of 2,541 calls found no normalized Gaikuntza organization match. This does not establish vacancy absence or complete coverage."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
