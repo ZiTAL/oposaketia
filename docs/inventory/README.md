@@ -8474,3 +8474,22 @@ saihestu; ezin izan dira PDFaren byteak edo bilketa-baimena zuzenean egiaztatu.
 Ez da egungo CCI deialdiaren eta agiri ofizialen bikoterik egiaztatu, eta ez
 da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik
 eza edo enplegu-iturri osoaren estaldura frogatzen.
+
+## Baigorriko haraneko batzorde sindikala: itxitako eskaintza (2026-12-03)
+
+[Emploi Territorial atariko enplegatzailearen bilaketak](https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39632)
+zero eskaintza aktibo erakutsi ditu zuzeneko kontsultan (HTTP 200; SHA-256
+`e083f615e4a2d4e9deaa6e20c0ac6a80860237db5c64f4eb6d5c50f1f7e918a5`).
+Atari bereko [O064260114001234 eskaintza historikoak](https://www.emploi-territorial.fr/offre/o064260114001234-responsable-administratif-polyvalent)
+(HTTP 200; SHA-256 `e554b3f2de32586c5d64424bef178e4f6514181c87d406fffff3d39709cad323`)
+batzordea enplegatzaile eta Urepel lanleku gisa identifikatzen ditu. Aldi
+baterako administrazio-lanpostua 2026-02-06an argitaratu zen; fitxak
+2026-02-20ko epea erakusten du eta hautagaitza itxita dagoela adierazten du.
+
+[Atariaren `robots.txt` fitxategiak](https://www.emploi-territorial.fr/robots.txt)
+(HTTP 200; SHA-256 `1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d`)
+`/exportoffres/` PDF esportazioa baztertzen du. Ez da esportazioa kontsultatu,
+ezta aparteko hautaketa-oinarririk edo gai-zerrendarik egiaztatu ere. Ez da
+scraper edo katalogo-fitxarik gehitu. Uneko zero emaitzek ez dute beste
+lanposturik eza edo atariaren estaldura osoa frogatzen; `pending` egoera
+mantendu da.

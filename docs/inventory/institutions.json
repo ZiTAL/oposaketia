@@ -5660,7 +5660,18 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Emploi Territorial atari ofizialean Urepeleko 2026ko aldi baterako eskaintza itxia egiaztatu da. Enplegatzailearen egungo bilaketak zero emaitza ditu; aparteko hautaketa-oinarririk ez da egiaztatu eta PDF esportazioa robots.txt bidez baztertuta dago. Zuzeneko estaldura pending da.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-expired-offer-no-selection-documents",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39632",
+      "employerSearchSha256": "e083f615e4a2d4e9deaa6e20c0ac6a80860237db5c64f4eb6d5c50f1f7e918a5",
+      "reviewedOfferUrl": "https://www.emploi-territorial.fr/offre/o064260114001234-responsable-administratif-polyvalent",
+      "reviewedOfferSha256": "e554b3f2de32586c5d64424bef178e4f6514181c87d406fffff3d39709cad323",
+      "robotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "robotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
+      "note": "The public employer-filtered search returned zero current offers. The official portal's archived offer O064260114001234 identifies the commission as employer and Urepel as workplace, and marks the temporary administrative post expired (published 2026-02-06; displayed deadline 2026-02-20). Its PDF export is under /exportoffres/, excluded by the portal's robots.txt, and no separate selection bases or syllabus were verified. The search snapshot does not prove no other vacancies or complete coverage. No scraper or catalogue record was added."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
