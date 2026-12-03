@@ -9017,3 +9017,18 @@ Erregistroak, egoitzak, bi BON iragarkiek eta egoitzako `robots.txt` fitxategiak
 HTTP 200 itzuli dute HTTPS egiaztatuarekin. Edukiaren SHA-256 balioak
 `municipalities.json` fitxan daude. BONeko `robots.txt` fitxategiak
 kontsultatutako iragarki-bideak baimentzen ditu.
+
+## SEPE: iturri ofizialaren sarbide-muga (2026-12-03)
+
+[SEPEren hautaketa-prozesuen orria](https://www.sepe.es/HomeSepe/que-es-el-sepe/convocatorias/procesos-selectivos.html)
+eta [lanpostuen hornidura-lehiaketen orria](https://www.sepe.es/HomeSepe/que-es-el-sepe/convocatorias/concursos.html)
+iturri ofizial gisa identifikatu dira. Bigarren orriko lehiaketak ez dira
+automatikoki sarbide libreko hautaketa-deialdiak. [SEPEren
+`robots.txt`](https://www.sepe.es/robots.txt) fitxategiak HTTP 200 itzuli du
+HTTPS egiaztatuarekin, baina `ChatGPT-User` agenteari `/` osorako sarbidea
+ukatzen dio. Fitxategiaren SHA-256 balioa `institutions.json` fitxan dago.
+
+Ez da deialdi zehatz baten agiri ofizialik edo EAEko destinoa egiaztatu, eta
+ez da scraper edo katalogo-fitxarik gehitu. SEPE estatuko erakundea izateak
+ez du bere eskaintza bakoitza txostenaren lurraldean kokatzen; zuzeneko
+estaldurak blokeatuta jarraitzen du.

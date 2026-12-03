@@ -6469,8 +6469,17 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "access-blocked",
+    "note": "SEPEren hautaketa-prozesuen eta lanpostuen hornidura-lehiaketen orri ofizialak identifikatu dira, baina robots.txt fitxategiak ChatGPT-User agentea erabat baztertzen du. Ez da SEPEren lanpostu zehatzik, hautaketa-oinarririk edo EAEko destinoaren estaldurarik egiaztatu; ez da scraper-rik gehitu.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-source-robots-disallowed",
+      "officialSourceUrl": "https://www.sepe.es/HomeSepe/que-es-el-sepe/convocatorias/procesos-selectivos.html",
+      "otherOfficialSourceUrl": "https://www.sepe.es/HomeSepe/que-es-el-sepe/convocatorias/concursos.html",
+      "robotsUrl": "https://www.sepe.es/robots.txt",
+      "robotsSha256": "fd3b62314c1e1d59a141bc8b47f7b38278c397b2330d9f1db0ecb668a15ca8a9",
+      "note": "robots.txt HTTP 200 bidez eskuratu da HTTPS egiaztatuarekin: ChatGPT-User agentea / bide osoan baztertzen du. Bilaketa-indizean SEPEren hautaketa-prozesuen orria eta barneko lanpostu-hornidurako lehiaketen orria ageri dira; azken hauek ez dira sarbide libreko hautaketa gisa hartzen. Debekuaren ondoren ez dira deialdien agiriak kontsultatu edo katalogora fitxarik gehitu. SEPE estatuko erakundea da: bere orri orokorrak ez du EAEko destino zehatzik edo estaldura osoa frogatzen."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
