@@ -3755,7 +3755,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Adinberri Fundazioaren nortasuna eta gardentasun-atariko enplegu-atala egiaztatu dira. 2024ko langile-hautaketa historikoaren aipamen ofizialak badaude, baina hautaketa-iragarkia eta oinarriak ezin izan dira zuzenean egiaztatu HTTPS ziurtagiriaren erroreagatik. Zuzeneko enplegu-estaldura berrikusteko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3767,6 +3767,20 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-links-found-https-access-blocked",
+      "identityUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/fundacion-adinberri-fundazioa/",
+      "identitySha256": "8e84b8a42ef386d0fd6e8146ed95765b4f8dba60def5892663fb47a19fd1bb93",
+      "officialHomepageUrl": "https://adinberri.eus/",
+      "transparencyUrl": "https://www.gipuzkoairekia.eus/es/gardentasuneko-katalogoa/-/asset_publisher/hpiCEmNLTTXc/content/erakundearen-antolaketa-plangintza-eta-ondarea/1628078",
+      "transparencyEmploymentDocumentUrl": "https://www.gipuzkoairekia.eus/documents/1628078/2480862/lan-eskaintza-publikoa_2024.xlsx/eab88ffe-c5db-4544-5416-c2abb6b9bf81?t=1739469932679",
+      "officialAuditUrl": "https://www.euskadi.eus/bopv2/datos/2026/06/2602815a.shtml",
+      "officialAuditSha256": "0b41334490ddbbe521cac6b720ba154bc539280ae65bc82d9413beba8784accb",
+      "publicationContractUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/trazabilidad/578614?R01HNoPortal=true&idioma=es",
+      "publicationContractSha256": "0e2660df1c7387e447408bc8eebf37174adb2a9c187c925348cb6374d4473582",
+      "note": "Euskadiko fundazioen erregistroak Adinberri Fundazioa (F-435, G75204867) eta adinberri.eus webgunea identifikatzen ditu (HTTP 200). Gipuzkoa Irekia atari ofizialaren bilaketa-indizeak «Oferta pública de empleo» atala eta 2024ko XLSX dokumentua erakusten ditu, baina atariaren eta fundazioaren webgunearen HTTPS kontsultak, robots.txt barne, ziurtagiriaren balidazioan huts egin dute ingurune honetan; ez da balidazioa saihestu. BOPVko 2026/2815 auditoria ofizialak Adinberrik 2024an zazpi hilabeteko langile bat kanpoko enpresa baten bidez hautatu zuela dio. Kontratazio-atari ofizialeko MER/09/2024 espedienteak administrazio-kudeaketako teknikariaren lan-eskaintzaren argitalpen-zerbitzua jasotzen du; zerbitzu-kontratua ez da lanpostuaren deialdia. Ez da hautaketa-iragarki zehatzaren eta haren oinarri ofizialen pare zuzenean egiaztaturik lortu. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza edo atariaren estaldura osoa frogatzen."
     }
   },
   {

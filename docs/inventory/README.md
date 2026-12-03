@@ -8167,3 +8167,25 @@ langile-deialdirik eta haren hautaketa-agiri ofizialik egiaztatu. URLak eta
 erantzunen SHA-256 balioak `institutions.json` fitxategian daude. Ez da scraper
 edo katalogo-fitxarik gehitu; `pending` egoerak ez du lanposturik eza edo
 enplegu-iturri guztien estaldura frogatzen.
+
+## Adinberri Fundazioa: enplegu-iturriaren HTTPS muga (2026-12-03)
+
+[Euskadiko fundazioen erregistro ofizialak](https://www.euskadi.eus/gobierno-vasco/-/fundacion/fundacion-adinberri-fundazioa/)
+Adinberri Fundazioa (F-435, G75204867) eta `adinberri.eus` webgunea
+identifikatzen ditu; HTTPS egiaztatuarekin HTTP 200 itzuli du.
+[Gipuzkoa Irekia atariaren indizatutako orriak](https://www.gipuzkoairekia.eus/es/gardentasuneko-katalogoa/-/asset_publisher/hpiCEmNLTTXc/content/erakundearen-antolaketa-plangintza-eta-ondarea/1628078)
+«Oferta pública de empleo» atala eta [2024ko XLSX agiria](https://www.gipuzkoairekia.eus/documents/1628078/2480862/lan-eskaintza-publikoa_2024.xlsx/eab88ffe-c5db-4544-5416-c2abb6b9bf81?t=1739469932679)
+lotzen ditu. Fundazioaren webgunera, gardentasun-atarira eta agirira egindako
+HTTPS kontsultek ziurtagiriaren balidazioan huts egin dute ingurune honetan;
+bi domeinuetako `robots.txt` ere ezin izan da egiaztatu. Ez da balidazioa
+saihestu eta ez da indizatutako XLSXaren edukia egiaztatutzat hartu.
+
+[BOPVko 2026/2815 auditoria ofizialak](https://www.euskadi.eus/bopv2/datos/2026/06/2602815a.shtml)
+2024an Adinberrik zazpi hilabeteko langile bat kanpoko enpresa baten bidez
+hautatu zuela dio. [Kontratazio-atari ofizialeko MER/09/2024 espedienteak](https://www.contratacion.euskadi.eus/ac70cPublicidadWar/trazabilidad/578614?R01HNoPortal=true&idioma=es)
+administrazio-kudeaketako teknikariaren lan-eskaintza zabaltzeko zerbitzua
+jasotzen du; ez da lanpostuaren hautaketa-deialdia. Ez da deialdi zehatzaren
+eta haren hautaketa-oinarri ofizialen parerik zuzenean egiaztatu. Ez da
+scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du gaurko
+lanposturik eza edo enplegu-iturri guztien estaldura frogatzen. Eskuratutako
+orrien SHA-256 balioak eta sarbide-muga `institutions.json` fitxategian daude.
