@@ -2992,7 +2992,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Basalanen albiste-orriak 7442 erreferentziako benetako lan-deialdia eta haren oinarriak lotzen ditu. HTTPS ziurtagiriaren katea ezin da ingurune honetan egiaztatu, eta robots.txt helbideak errore-HTMLa itzultzen du; bilketa automatikoa eta jatorriaren egiaztapen osoa pending daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3004,6 +3004,20 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-call-and-documents-observed-transport-unverified",
+      "officialHomepageUrl": "https://basalan.bizkaia.eus/",
+      "officialNewsUrl": "https://basalan.bizkaia.eus/noticias.asp",
+      "officialNewsSha256": "acfacd0976876f418683c9f121a6c47c2dd56ad2fe51ef2db9e48874806f53c5",
+      "callReference": "7442",
+      "officialBasesUrl": "https://basalan.bizkaia.eus/dokumentuak/7442%20-%20PROCEDIMIENTO%20-%20Operarios%20de%201%C2%AA%20Conductores-as%20CAS.pdf",
+      "officialBasesSha256": "f1dceac0fc4324b343e6e2285e259e9355c9fe70e4bfc5cd99bb80b4d5384ed4",
+      "officialAnnouncementUrl": "https://basalan.bizkaia.eus/dokumentuak/7442%20-%20ANUNCIO%20-%20Operarios%20de%201%C2%AA%20Conductores-as%20CAS.pdf",
+      "officialAnnouncementSha256": "383c1398952b87f4392b659a83ba7d5a04bdf553b076614f4ef1d797e79995f9",
+      "robotsUrl": "https://basalan.bizkaia.eus/robots.txt",
+      "note": "Albisteen orriak 2026-11-30eko 7442 eskaintza eta haren bi PDF ofizialak lotzen ditu. Oinarriek 25 langile gidariren plaza finko, gutxieneko ikasketak, C gidabaimena, baso-suteak itzaltzeko prestakuntza eta 2027-01-11ko epea zehazten dituzte. Orriak eta PDFek HTTP 200 eman dute, baina tokiko TLS egiaztapenak unable to get local issuer certificate errorea eman du; edukiaren kontsulta egiaztapena desgaituta egin da eta jatorriaren autentifikazioa mugatua da. robots.txt helbideak HTTP 200rekin errore-HTMLa eman du, ez robots arauak. Ez da scraper edo katalogo-fitxarik gehitu. TLS katea eta bilketa-arauak egiaztatzeko geratzen dira; pending egoerak ez du eskaintzarik eza adierazten."
     }
   },
   {

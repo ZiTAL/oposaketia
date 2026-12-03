@@ -7821,3 +7821,26 @@ Ez da erronka gainditu. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen
 pare zuzenean egiaztaturik aurkitu; ez da scraper edo fitxarik gehitu.
 `pending` egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du,
 ez lanposturik eza.
+
+## Basalan: deialdia eta sarbide-muga (2026-12-03)
+
+[Basalanen albisteen orriak](https://basalan.bizkaia.eus/noticias.asp)
+2026-11-30eko 7442 erreferentziako 25 langile gidariren eskaintza
+argitaratzen du. Orriak [hautaketa-oinarriak](https://basalan.bizkaia.eus/dokumentuak/7442%20-%20PROCEDIMIENTO%20-%20Operarios%20de%201%C2%AA%20Conductores-as%20CAS.pdf)
+eta [iragarkia](https://basalan.bizkaia.eus/dokumentuak/7442%20-%20ANUNCIO%20-%20Operarios%20de%201%C2%AA%20Conductores-as%20CAS.pdf)
+lotzen ditu. Bi PDFek Basalan identifikatzen dute eta 2027-01-11ko
+izen-emate epea ematen dute; oinarriek gutxieneko ikasketak, C gidabaimena eta
+baso-suteak itzaltzeko prestakuntza zehazten dituzte. 2026-12-03ko kontsultan
+orria eta bi PDFak HTTP 200 bidez eskuratu dira; PDFen SHA-256 balioak
+`f1dceac0fc4324b343e6e2285e259e9355c9fe70e4bfc5cd99bb80b4d5384ed4`
+eta `383c1398952b87f4392b659a83ba7d5a04bdf553b076614f4ef1d797e79995f9`
+dira, hurrenez hurren.
+
+Ingurune honetako HTTPS ziurtagiriaren egiaztapenak huts egiten du: aurkeztutako
+ziurtagiriaren Izenpe igorlearen kateak ez du tokiko konfiantza osatzen.
+Edukiaren kontsulta ziurtagiriaren egiaztapenik gabe egin da; beraz,
+jatorriaren autentifikazioa mugatua da. Gainera, [robots.txt](https://basalan.bizkaia.eus/robots.txt)
+helbideak HTTP 200rekin errore-orriaren HTMLa itzultzen du, ez robots arauak.
+Ez da bilketa automatikoa edo katalogo-fitxarik gehitu; TLS konfiantza eta
+robots arauak egiaztatu ondoren berrikusi behar da. `pending` egoerak ez du
+eskaintzarik eza adierazten.
