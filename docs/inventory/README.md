@@ -9052,3 +9052,25 @@ zuzenean deskargatu. Horregatik, ez da Euskadiri egotzitako deialdirik bere
 hautaketa-agiriekin zuzenean egiaztatu, eta ez da scraper edo katalogo-fitxarik
 gehitu. `pending` egoerak ez du Euskadiko lanposturik eza edo ADIFen
 kontratazio osoaren estaldura frogatzen.
+
+## Zubieta: udal-egoitzako iragarki-taula eta 2026ko plantilla (2026-12-03)
+
+[Zubietako egoitza elektronikoak](https://sedeelectronica.zubieta.eus/default.aspx)
+[iragarki-taula](https://sedeelectronica.zubieta.eus/tablondeanuncios/) lotzen du.
+Egoitzako [`robots.txt`](https://sedeelectronica.zubieta.eus/robots.txt)
+fitxategiak `/tablondeanuncios` bidea baztertzen du; ez dira taula eta haren
+agiriak kontsultatu. Direktorioan argitaratutako `www.zubieta.eus` webguneak
+konexioa berrezarri edo denbora-muga gainditu du kontsultan.
+
+[BON 2026/54/67ko behin betiko plantilla](https://bon.navarra.es/es/anuncio/-/texto/2026/54/67)
+2026ko idazkari eta kontu-hartzaile plaza hutsak jasotzen ditu, beste udal
+batzuekin partekatuak. Plantilla ez da eskabideak aurkezteko hautaketa-deialdia,
+eta ez du hautaketaren oinarririk ematen. Egoitzak, BONeko iragarkiak eta bi
+`robots.txt` fitxategiek HTTP 200 itzuli dute, konfiguratutako CA bidez
+egiaztatutako HTTPSarekin. BONeko arauek kontsultatutako `/es/anuncio` bidea
+baimentzen dute. Edukien SHA-256 balioak `municipalities.json` fitxan daude.
+
+Ez da Zubietako udal-langileen deialdirik hautaketa-agiri ofizialekin
+egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
+`pending` jarraitzen du; berrikuspen honek ez du lanpostu hutsik eza edo
+BONeko artxibo osoaren estaldura frogatzen.
