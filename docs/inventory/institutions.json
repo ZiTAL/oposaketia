@@ -5490,12 +5490,29 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BANATICek sindikatu mistoaren nortasuna egiaztatzen du. Webgune ofizialean ez da enplegu-atalik aurkitu; 2026ko hiru akta berrikusiek ez dute langile-deialdi egiaztaturik eman. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-site-and-recent-acts-reviewed-no-call-verified",
+      "identityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque",
+      "identitySha256": "84781a906e2477eaaa9e6da215cb806689ce14e8a1a25233fdd16be9538c3530",
+      "siren": "200103570",
+      "officialSiteUrl": "https://pnr-montagnebasque.com/",
+      "officialSiteSha256": "97088b61476cabd0c2ce93975265652acb39feac8b1c7c13260d7da947a96f6b",
+      "robotsUrl": "https://pnr-montagnebasque.com/robots.txt",
+      "robotsSha256": "2f8d3ea93e1cbe49ce03411a72960306eff1baed4092dada7c6ba29e93d59ddc",
+      "reviewedActs": [
+        {"url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/03/10_Deliberation-CS-du-13.02.2026.pdf", "sha256": "b8219cf5512607cae8d304d8a48b55026b5f0dac9abcbfe93c74aaf1c1dbf2d4"},
+        {"url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/07/11_Deliberation-CS-du-07.07.2026.pdf", "sha256": "d89c7a0e8a70a267e4db104ebe44c08f6e643d2486d19a1f0335b41eb0eb6a48"},
+        {"url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/11/12_Deliberation-CS-du-16.10.2026.pdf", "sha256": "d4c34f61d4ef7ece9446bf0faa92596a9d9a706131a161c0b64793883531a142"}
+      ],
+      "note": "BANATIC identifies a syndicat mixte ouvert created on 14 March 2024 in the Bayonne arrondissement. Its official homepage lists the technical team, administrative acts, and seconded staff, but has no employment or recruitment link in the reviewed navigation. The three linked 2026 deliberation PDFs returned HTTP 200 over verified HTTPS. The February act records staff made available by member organizations; this is not a public recruitment call. Text searches of the three PDFs found no recruitment notice. The site robots.txt permits the reviewed paths. No specific call and official selection document pair was verified, so no scraper or catalogue record was added. This limited review does not establish that the syndicate has no vacancies or that all employment channels were covered."
     }
   },
   {

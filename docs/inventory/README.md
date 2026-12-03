@@ -8106,3 +8106,24 @@ argitalpen publikoak dira, baina kontsulta honek ez du Iparraldeko lanpostuaren
 eta haren agiri ofizialen pare egiaztaturik eman. Ez da scraper edo katalogo-
 fitxarik gehitu; `pending` egoerak ez du eskaintzarik eza edo atariaren
 estaldura osoa frogatzen.
+
+## PNR Montagne Basque aurrefigurazio-sindikatua: enplegu-iturriaren berrikuspena (2026-12-03)
+
+[BANATICeko fitxa ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque)
+erakundea sindikatu misto ireki gisa identifikatzen du (SIREN 200103570;
+2024-03-14an sortua). [Erakundearen webguneak](https://pnr-montagnebasque.com/)
+lan-talde teknikoa eta [administrazio-aktak](https://pnr-montagnebasque.com/#actes)
+argitaratzen ditu. Webguneko nabigazioan ez da enplegu edo kontratazio atalik
+aurkitu. Webgunea, BANATICeko fitxa eta webguneko `robots.txt` HTTPS egiaztatuarekin
+eskuratu dira (HTTP 200); robots arauek berrikusitako bideak baimentzen dituzte.
+
+Webguneak lotutako 2026ko [otsaileko](https://pnr-montagnebasque.com/wp-content/uploads/2026/03/10_Deliberation-CS-du-13.02.2026.pdf),
+[uztaileko](https://pnr-montagnebasque.com/wp-content/uploads/2026/07/11_Deliberation-CS-du-07.07.2026.pdf)
+eta [urriko](https://pnr-montagnebasque.com/wp-content/uploads/2026/11/12_Deliberation-CS-du-16.10.2026.pdf)
+hiru akta ofizialak eskuratu eta testuan kontratazio-deialdiak bilatu dira.
+Otsailekoak kide diren erakundeek sindikatuaren esku jarritako langileak
+aipatzen ditu; hori ez da hautagaitza publikorako deialdia. Hiru akta horietan
+ez da lanpostu-deialdi zehatzik aurkitu, ezta haren hautaketa-agiri ofizialik
+ere. URLak eta erantzunen SHA-256 balioak `institutions.json` fitxategian daude.
+Ez da scraper edo katalogo-fitxarik gehitu. Berrikuspen mugatu honek ez du
+lanposturik eza edo sindikatuaren enplegu-iturri guztien estaldura frogatzen.
