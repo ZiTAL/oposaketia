@@ -8600,3 +8600,26 @@ balioak `institutions.json` fitxategian daude. Berrikuspen honetan ez da
 bere hautaketa-agiri ofizialekin batera, ezta enplegu-atari propio egiaztaturik
 ere. Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
 lanposturik eza edo enplegu-iturrien estaldura osoa frogatzen.
+
+## Berriozar: piano-irakasleen deialdia eta egoitzako robots muga (2026-12-03)
+
+[Berriozarko Udalaren 2026ko piano-irakasleen iragarkiak](https://www.berriozar.es/noticias/convocatoria-para-la-constitucion-de-una-relacion-de-aspirantes-a-la-contratacion-temporal-del-puesto-de-trabajo-de-profesor-a-de-la-escuela-de-musica-francisco-casanova-especialidad-piano-con-c/)
+behin betiko emaitzak argitaratu direla dio, eta [BON 2026/123/17ko
+iragarkira](https://bon.navarra.es/es/anuncio/-/texto/2026/123/17) eta
+[udal-egoitzako fitxara](https://sedeelectronica.berriozar.es/tablondeanuncios/anuncio.aspx?id=26612)
+eramaten du. BONek Berriozarko piano-irakasleen aldi baterako zerrenda baieztatzen
+du, baina oinarriak egoitzan daudela adierazten du. Egoitzako hamar orrialdeko
+[oinarri PDFa](https://sedeelectronica.berriozar.es/tablondeanuncios/documento.aspx?id=63541&modo=guardar)
+zuzeneko berrikuspenean HTTP 200 bidez eskuratu da (SHA-256:
+`bcb816f7d6d81d736d8d6c95716e4189986797db14e4374bdc05be3f1425aa6e`).
+Pianoko titulazio-alternatibak, euskara C1 edo ezagutza-proba eta BONen
+argitalpenaren biharamunetik hamar egun naturaleko eskaera-epea jasotzen ditu;
+ez da azken egun absoluturik edo gai-zerrenda zenbakiturik ondorioztatu.
+
+Udalaren webgunea eta BON eskuragarri egon arren, [egoitzako robots.txt-ak](https://sedeelectronica.berriozar.es/robots.txt)
+`/tablondeanuncios` bidea baztertzen du. Konektorearen benetako probak bide
+hori ukatu zuen; beraz, ez da scraper edo katalogo-fitxa berririk gehitu.
+`pending` egoerak eta aurretik iturri agregatuetan aurkitutako fitxak ez dute
+udaleko deialdi guztien estaldura edo gaur egun izen-emate irekirik dagoen
+frogatzen. Xehetasunak `municipalities.json` fitxako `employmentPageReview`
+eremuan daude.
