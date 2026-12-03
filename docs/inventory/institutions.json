@@ -5862,12 +5862,22 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "CAPBren arabera Baionako esparru komunala duen turismo-bulego komunitarioa da; visitbayonne.com ataria 1901eko elkarteak argitaratzen du. Hautaketa-agiriak eta enplegu-iturriaren estaldura egiaztatzeko daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-identity-reviewed-documents-unverified",
+      "identityUrl": "https://www.communaute-paysbasque.fr/culture-et-loisirs/tourisme-au-pays-basque-qui-fait-quoi",
+      "officialSiteUrl": "https://www.visitbayonne.com/",
+      "legalNoticeUrl": "https://www.visitbayonne.com/mentions-legales/",
+      "institutionalReportUrl": "https://www.bayonne.fr/fileadmin/medias/Publications/Deliberations/20220721/N__117_-_FINANCES_-_Rapport_observations_d%C3%A9finitives_de_la_Chambre_r%C3%A9gionale_des_comptes_-_Contr%C3%B4le_comptes_et_gestion_de_la_commune_-_Exercices_2016_et_suivants.pdf#page=20",
+      "recruitmentLeadUrl": "https://fr.linkedin.com/posts/visitbayonne-tourisme-s%C3%A9minaire_recrutement-tourisme-bayonne-activity-7440420545030062081-Mb2K",
+      "note": "CAPBren orriak Baionako esparru komunala duen bulego komunitarioa Office de Tourisme Pays Basque erakundetik bereizten du. Visitbayonne.com webguneko lege-oharrak Office de Tourisme de Bayonne 1901eko elkartea (SIRET 78225183900034) dela dio; udalaren webgunean argitaratutako kontu-ikuskaritzaren txostenak elkarte-izaera mantendu zela azaltzen du. Bulegoaren izenean argitaratutako LinkedIn mezuak 2026ko apiriletik irailera Baionan aritzeko sasoiko aholkulari-lanpostua aipatzen du, baina ez du hautaketa-oinarrien edo gai-zerrendaren agiri irisgarririk ematen; argitalpenaren kontratazio-aldia amaituta dago. Orriak web-indizean irakurri dira. Lan-inguruneko zuzeneko HTTPS kontsultek hiru domeinu ofizialen ziurtagiri-katearen balidazioan huts egin dute, eta visitbayonne.com domeinuko robots.txt ezin izan da egiaztatu. Ez da TLS balidazioa saihestu, ez scraper edo katalogo-fitxarik gehitu, ezta gaur egungo deialdirik edo iturriaren estaldura osorik ondorioztatu."
     }
   },
   {

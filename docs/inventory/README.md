@@ -8623,3 +8623,23 @@ hori ukatu zuen; beraz, ez da scraper edo katalogo-fitxa berririk gehitu.
 udaleko deialdi guztien estaldura edo gaur egun izen-emate irekirik dagoen
 frogatzen. Xehetasunak `municipalities.json` fitxako `employmentPageReview`
 eremuan daude.
+
+## Baionako turismo-bulego komunitarioa: elkartearen nortasuna eta agiri-muga (2026-12-03)
+
+[CAPBren turismo-bulegoen orriak](https://www.communaute-paysbasque.fr/culture-et-loisirs/tourisme-au-pays-basque-qui-fait-quoi)
+Baionako esparru komunala duen bulego komunitarioa Office de Tourisme Pays
+Basque erakundetik bereizten du. [Visit Bayonneko lege-oharrek](https://www.visitbayonne.com/mentions-legales/)
+Office de Tourisme de Bayonne 1901eko elkartea eta haren SIRET 78225183900034
+identifikatzen dituzte. [Udalaren webgunean dagoen kontu-ikuskaritzaren
+txostenak](https://www.bayonne.fr/fileadmin/medias/Publications/Deliberations/20220721/N__117_-_FINANCES_-_Rapport_observations_d%C3%A9finitives_de_la_Chambre_r%C3%A9gionale_des_comptes_-_Contr%C3%B4le_comptes_et_gestion_de_la_commune_-_Exercices_2016_et_suivants.pdf#page=20)
+erakundeak elkarte-izaera mantendu zuela azaltzen du.
+
+[Bulegoaren izenean argitaratutako LinkedIn mezuak](https://fr.linkedin.com/posts/visitbayonne-tourisme-s%C3%A9minaire_recrutement-tourisme-bayonne-activity-7440420545030062081-Mb2K)
+2026ko apiriletik irailera Baionan aritzeko sasoiko aholkularia aipatzen du.
+Kontratazio-aldia amaituta dago, eta mezuan ez dago hautaketa-oinarrien edo
+gai-zerrendaren agiri irisgarririk. Iturriak web-indizean irakurri dira; hiru
+domeinu ofizialetarako HTTPS kontsulta zuzenek ziurtagiriaren balidazioan huts
+egin dute. `visitbayonne.com` domeinuko `robots.txt` ere ezin izan da egiaztatu.
+Ez da balidazioa saihestu, scraper edo katalogo-fitxarik gehitu, ezta egungo
+lanposturik eza edo enplegu-iturriaren estaldura osoa ondorioztatu. Erakundea
+`pending` mantendu da.
