@@ -9074,3 +9074,26 @@ Ez da Zubietako udal-langileen deialdirik hautaketa-agiri ofizialekin
 egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
 `pending` jarraitzen du; berrikuspen honek ez du lanpostu hutsik eza edo
 BONeko artxibo osoaren estaldura frogatzen.
+
+## Hiriberri / Villanueva de Aezkoa: udal-webgunearen sarbide-muga (2026-12-03)
+
+[Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2560000)
+zuzenean kontsultatu da (HTTP 200; SHA-256:
+`10fd3c25485581ba47c564eb36b6a2ea1a84c367539d8050f3031a292855fe36`).
+Hiriberri / Villanueva de Aezkoa `2560000` kodeko udalerri soil gisa
+identifikatzen du, eta `www.hiriberri-villanuevadeaezkoa.es` argitaratzen du.
+[Udal-webguneko](https://www.hiriberri-villanuevadeaezkoa.es/es/)
+`/es/` eta `/robots.txt` HTTPS eskaerek, baita `www` gabeko domeinuaren `/`
+eta `/robots.txt` eskaerek ere, konexioaren berrezarpena eragin dute (curl 35).
+Ezin izan dira udalaren enplegu-orriak edo hautaketa-agiriak zuzenean
+kontsultatu.
+
+Ez da udal-langileen deialdirik agiri ofizialekin egiaztatu; ez da scraper edo
+katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending` jarraitzen du.
+BONeko 2.1 atalaren azken 90 eguneko bilketa agregatuak ez du udal-webgunearen
+estaldura osoa frogatzen, eta berrikuspen honek ez du lanpostu hutsik eza
+frogatzen. Kontsultatutako HTTPS konexioetan ziurtagiriaren egiaztapena
+aktibo egon da.
+2026-12-03ko inbentario-auditoriak 2.569 katalogo-fitxa eta 895 sarrera
+aztertu ditu; Hiriberriren izenarekin bat datorren fitxarik ez du aurkitu.
+Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.

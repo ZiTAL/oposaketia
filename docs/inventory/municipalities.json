@@ -12638,7 +12638,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-03an udal-webgune ofizialaren HTTPS sarbidea huts egin du; ez da langileen deialdirik agiri ofizialekin egiaztatu. BONeko jarraipen agregatuak ez du zuzeneko estaldura ordezkatzen.",
     "aliases": [
       "Hiriberri / Villanueva de Aezkoa"
     ],
@@ -12650,6 +12650,14 @@
       "checkedAt": "2026-11-18T15:00:27.108Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "directReview": {
+      "checkedAt": "2026-12-03",
+      "status": "pending",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2560000",
+      "officialDirectorySha256": "10fd3c25485581ba47c564eb36b6a2ea1a84c367539d8050f3031a292855fe36",
+      "officialWebsite": "https://www.hiriberri-villanuevadeaezkoa.es/es/",
+      "note": "The Navarra local-entity registry returned HTTP 200 and identifies municipality 2560000 as Hiriberri / Villanueva de Aezkoa, with www.hiriberri-villanuevadeaezkoa.es as its website. Direct HTTPS requests to the published host's /es/ and /robots.txt and the apex host's / and /robots.txt reset the connection (curl 35), so municipal employment pages and their documents could not be reviewed. No municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this does not establish an absence of vacancies. The existing BON local-section monitoring covers only a recent aggregate window."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
