@@ -7782,3 +7782,21 @@ hautaketa-agiri irakurgarriaren pare zuzenik egiaztatu, eta ez da scraper edo
 fitxarik gehitu. `pending` egoerak zuzeneko estaldura egiaztatzeko dagoela
 adierazten du, ez gaur egungo deialdirik eza. URL zehatzak eta mugak
 `institutions.json` fitxategian daude.
+
+## Azpiegiturak: enplegu-atala eta dokumentu-loturaren muga (2026-12-03)
+
+[Azpiegiturak S.A.M.P.ren webgune ofizialak](https://www.azpiegiturak.bizkaia.eus/)
+«Empleo» atalean arkitektoaren «proceso de selección en curso» aipatzen du,
+baina bertan lotutako agiriak hautagaien azken puntuazioa eta onartu/baztertuen
+zerrenda dira. Hasierako orria HTTPS bidez kontsultatu da (HTTP 200;
+SHA-256 `4df264e66d53540a50f1904c0d53b854235ec7e7da92c879ac6ca020e99e99d4`).
+
+Domeinu bereko [arkitektoaren hautaketa-prozeduraren PDFak](https://www.azpiegiturak.bizkaia.eus/images/stories/lanekintzak/7185%20-%20PROCEDIMIENTO%20ARQUITECTA-O.pdf)
+lanpostu bat eta baldintzak argitaratzen ditu. Hala ere, hasierako orriak ez du
+PDF hori lotzen, eta ezin izan da egungo zerrendako prozesu berari dagokiola
+egiaztatu. [Robots.txt fitxategiak](https://www.azpiegiturak.bizkaia.eus/robots.txt)
+`/images/` bideko PDFen bilketa automatikoa baztertzen du (HTTP 200;
+SHA-256 `2afe9f3da256beb9fa8a9beb7a7ba7232cb233ee33bd0a311e6d9c2eecb7c347`).
+Horregatik ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak
+estalduraren egiaztapena falta dela adierazten du; ez da eperik, gai-zerrendarik
+edo deialdirik ez dagoenik ondorioztatu.

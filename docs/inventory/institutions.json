@@ -2961,7 +2961,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Bizkaiko foru-sozietatearen webgune ofizialean enplegu-atala eta arkitektoaren hautaketa aipamena egiaztatu dira. Oinarri-PDF ofiziala aurkitu da, baina ez da egungo zerrendako prozesuarekin duen lotura egiaztatu; robots.txt fitxategiak PDFen /images/ bidea baztertzen du. Zuzeneko estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -2973,6 +2973,16 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-page-reviewed-document-link-unverified",
+      "officialSourceUrl": "https://www.azpiegiturak.bizkaia.eus/",
+      "officialSourceSha256": "4df264e66d53540a50f1904c0d53b854235ec7e7da92c879ac6ca020e99e99d4",
+      "robotsUrl": "https://www.azpiegiturak.bizkaia.eus/robots.txt",
+      "robotsSha256": "2afe9f3da256beb9fa8a9beb7a7ba7232cb233ee33bd0a311e6d9c2eecb7c347",
+      "officialArchitectProcedureUrl": "https://www.azpiegiturak.bizkaia.eus/images/stories/lanekintzak/7185%20-%20PROCEDIMIENTO%20ARQUITECTA-O.pdf",
+      "note": "The official homepage returned HTTP 200 over verified HTTPS with a browser user agent and identifies AZPIEGITURAK S.A.M.P. Its Empleo block says 'PROCESO DE SELECCIÓN EN CURSO- Arquitecto/a', but links only to an anonymized final score and an admitted/excluded applicants list. An official-domain architect selection-procedure PDF was independently retrieved and states one post and selection criteria; the homepage does not link that PDF or establish that it belongs to its current architect listing. The same domain also has a financial-technician procedure PDF, likewise without a verified current listing. robots.txt returned HTTP 200 and disallows /images/, including these PDFs, for automated crawling. Direct requests without a browser user agent returned HTTP 403. No scraper or call was added because the live page/document relationship and current status cannot be established within the site's automated-access rules. No deadline, syllabus, vacancy absence or complete employment coverage is inferred."
     }
   },
   {
