@@ -5495,6 +5495,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "url": "https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours",
+      "status": "official-referral-pau-example-direct-https-unverified",
+      "checkedAt": "2026-12-03",
+      "refersTo": "https://choisirleservicepublic.gouv.fr/",
+      "exampleUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-au-directeur-de-cabinet-directeur-des-securites-reference-MINT_064ATK0002-129141/",
+      "note": "The prefecture's official recruitment page refers prefecture and sous-prefecture job seekers to Choisir le service public. Its department-64 search displayed an offer explicitly naming Préfecture des Pyrénées Atlantiques as employer; the detail gives the administrative work address as 2 rue Maréchal Joffre, Pau, so department-wide metadata and a mention of Bayonne in the duties do not establish an Iparralde workplace. The detail also displays a 31 December 2027 application deadline while its prose says one month after publication; neither is imported. A Ministry of the Interior regional recruitment page names a 2026 driver post at the prefecture, but gives only department 64 and a past 30 September 2026 application close. Direct verified-HTTPS requests to the prefecture page, the public jobs portal and both robots.txt endpoints failed certificate validation (unable to get local issuer certificate). No Iparralde call with matching official selection documents or crawl permission was verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
     }
   },
   {

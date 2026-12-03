@@ -8431,3 +8431,26 @@ egin dute (`unable to get local issuer certificate`). Ez da balidazioa
 saihestu. Ezin izan dira zuzenean egiaztatu robots arauak, Iparraldeko
 deialdi zehatzik edo haren hautaketa-agiri ofizialik. Ez da scraper edo
 katalogo-fitxarik gehitu; erakundea `pending` mantendu da.
+
+## Préfecture des Pyrénées-Atlantiques: Paueko fitxa eta eskualdeko muga (2026-12-03)
+
+[Prefekturaren kontratazio-orriak](https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours)
+prefekturako eta azpiprefekturetako eskaintzak
+[Choisir le service public](https://choisirleservicepublic.gouv.fr/) atarira
+bideratzen ditu. [64 departamenduko bilaketan](https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/)
+prefektura enplegatzaile gisa duen fitxa bat ageri zen:
+[kabineteko zuzendariaren albokoa](https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-au-directeur-de-cabinet-directeur-des-securites-reference-MINT_064ATK0002-129141/).
+Xehetasunak lanpostuaren helbidea Paun kokatzen du (2 rue Maréchal Joffre).
+Eginkizunetan Baionako azpiprefektura aipatzeak ez du Iparraldeko lanlekua
+frogatzen. Fitxaren goiko epea 2027-12-31 da; testuan, aldiz, argitalpenetik
+hilabete bateko epea dio. Ez da kontraesan horretatik eperik inportatu.
+
+[Barne Ministerioaren hego-mendebaldeko kontratazio-orriak](https://www.interieur.gouv.fr/ministere/metiers-du-ministere/je-veux-devenir-agent-public/recrutements-ouverts-de-zone-de-defense-et-de-securite-sud-ouest)
+2026ko prefekturako gidari-lanpostu bat aipatzen du, baina 64 departamendua
+bakarrik zehazten du, eta 2026-09-30eko izen-emate epea amaitua dago.
+Prefekturako orrirako, atarirako eta bien `robots.txt` fitxategietarako
+zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts egin dute (`unable
+to get local issuer certificate`). Ez da balidazioa saihestu. Ez da Iparraldean
+kokatutako deialdiaren eta haren hautaketa-agiri ofizialen parerik egiaztatu;
+ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
+lanposturik eza edo enplegu-estaldura osoa frogatzen.
