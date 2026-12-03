@@ -5152,7 +5152,21 @@ Oinarriek BONen argitalpenaren ondoko 15 egun naturaleko eskaera-epea ematen dut
 
 2026-12-01ean [Euskadiko erakunde-fitxa ofizialak](https://www.euskadi.eus/web01-sedeopec/es/contenidos/entidad/entity25ec1ee8/es_def/index.shtml) Basque Team Fundazioaren webgunea baieztatu du. [Webgune nagusiak](https://basqueteam.eus/), [fundazioaren orriak](https://basqueteam.eus/fundacion-basqueteam/), [kontratatzailearen profilak](https://basqueteam.eus/perfil-de-contratante/), [beken atariak](https://becas.basqueteam.eus/) eta [`robots.txt` fitxategiak](https://basqueteam.eus/robots.txt) HTTP 200 itzuli dute. Edukien SHA-256 balioak `institutions.json` fitxategiko `latestReview` eremuan daude. Berrikusitako nabigazio publikoak ez du langileak hautatzeko iturri zuzenik erakutsi; kontratazio-profila zerbitzu erosiei dagokie, eta beken ataria kirolariei.
 
-[Hirugarrenen lan-iragarki batean](https://buscaycurra.es/empleo/oferta/4735b2f6109ceb7da12868fe) koordinatzaile-postu bat ageri da, baina ez da haren deialdi ofiziala eta hautaketa-agirien bikoterik egiaztatu. Ez da fitxarik edo scraperrik gehitu; egoera `pending` da eta berrikuspen honek ez du lanpostu hutsik eza frogatzen. Inbentario-auditoriak 2.476 katalogo-fitxa eta 895 erakunde/udalerri aztertu ditu; ez du Basque Teamekin bat datorren fitxarik aurkitu, eta horrek ere ez du deialdirik eza frogatzen. Ingurune honetan `basqueteam.eus` domeinuaren HTTPS ziurtagiriaren egiaztapenak huts egin du; HTTP edukia ziurtagiria egiaztatu gabe lortu da, eta jatorriaren egiaztapen independentea mugatuta dago.
+[Hirugarrenen lan-iragarki batean](https://buscaycurra.es/empleo/oferta/4735b2f6109ceb7da12868fe) koordinatzaile-postu bat ageri da, baina ez da haren deialdi ofiziala eta hautaketa-agirien bikoterik egiaztatu. Ez da fitxarik edo scraperrik gehitu; egoera `pending` da eta berrikuspen honek ez du lanpostu hutsik eza frogatzen. Inbentario-auditoriak 2.476 katalogo-fitxa eta 895 erakunde/udalerri aztertu ditu; ez du Basque Teamekin bat datorren fitxarik aurkitu, eta horrek ere ez du deialdirik eza frogatzen. 2026-12-01eko kontsultan `basqueteam.eus` domeinuaren HTTPS ziurtagiriaren egiaztapenak huts egin zuen; HTTP edukia ziurtagiria egiaztatu gabe lortu zen, eta jatorriaren egiaztapen independentea mugatuta zegoen.
+
+2026-12-03ko jarraipenean, ingurunean konfiguratutako CA fidagarriaren bidez
+`basqueteam.eus` domeinuko hasiera, fundazioaren gardentasun-orria,
+kontratatzailearen profila eta `robots.txt` berriro eskuratu dira HTTPS
+ziurtagiria egiaztatuta (guztiak HTTP 200). Beken azpidomeinua ere HTTP 200
+izan da egiaztapen berarekin. Euskadiko erakunde-fitxa ofiziala HTTP 200 izan da
+sistemaren konfiantza-biltegia erabiliz. Sei edukien SHA-256 balioak
+`institutions.json` fitxako `verifiedTlsFollowup` eremuan daude. Aurreko
+ziurtagiri-muga kontsultatutako URL hauetarako argitu da. Berrikusitako
+gardentasun-, kontratazio- eta beka-orrietan ez da langileak hautatzeko
+deialdirik bere agiri ofizialekin batera egiaztatu; ez da scraperrik gehitu eta
+zuzeneko enplegu-estaldurak `pending` jarraitzen du. Egun bereko auditoriak
+2.563 katalogo-fitxa eta 895 inbentario-erregistro aztertu ditu; Basque Teamek
+zero izen-parekaketa izan du, eta horrek ez du deialdirik eza frogatzen.
 
 ## Valle de Elorz / Elortzibar: 2026ko udaltzain laguntzaileen zerrenda
 

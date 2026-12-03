@@ -1229,7 +1229,18 @@
         "robotsUrl": "https://basqueteam.eus/robots.txt",
         "robotsSha256": "fd3af3b21fc475c4d367e19198e06cff0b7f5990a727083d99ef79a1e6075c1c",
         "unverifiedThirdPartyListingUrl": "https://buscaycurra.es/empleo/oferta/4735b2f6109ceb7da12868fe",
-        "note": "The official identity page links to basqueteam.eus. The homepage, foundation page, procurement page, grants portal and robots.txt returned HTTP 200. The reviewed public navigation did not expose a staff-recruitment source. A recent coordinator listing exists on a third-party board, but no matching official call with selection documents was verified; it is excluded. The foundation page and procurement page concern institutional information and purchased services, while the grants portal concerns athletes. TLS certificate verification failed in this environment for basqueteam.eus, so the HTTP responses and hashes were obtained with certificate checking disabled; this limits independent origin assurance. No vacancy absence or full coverage is inferred."
+        "note": "The official identity page links to basqueteam.eus. The homepage, foundation page, procurement page, grants portal and robots.txt returned HTTP 200. The reviewed public navigation did not expose a staff-recruitment source. A recent coordinator listing exists on a third-party board, but no matching official call with selection documents was verified; it is excluded. The foundation page and procurement page concern institutional information and purchased services, while the grants portal concerns athletes. TLS certificate verification failed in this environment for basqueteam.eus, so the HTTP responses and hashes were obtained with certificate checking disabled; this limits independent origin assurance. No vacancy absence or full coverage is inferred.",
+        "verifiedTlsFollowup": {
+          "checkedAt": "2026-12-03",
+          "method": "Direct HTTPS GET with certificate validation using the environment's configured CA bundle for Basque Team domains and the default trust store for euskadi.eus; no TLS bypass",
+          "officialIdentitySha256": "b8b4763a0b384ce9c55d442c3f000080350df550e45ad559b331489a75e52f8e",
+          "homepageSha256": "3d417b854b57753c08ec3031a41105b7db30e2624fe98a5d662fde62dc029639",
+          "foundationPageSha256": "b648fe6f42b0a699d85d7b55f9867265fc9f5ee05cd7bad86ff7911f3c3c37b8",
+          "procurementPageSha256": "f2621b7520b3a29a6999cf9c8c658d46d8652c6e43ddeaa1919e96f3f7e7d5a2",
+          "grantsPortalSha256": "e205314d01ff7dfb47ad1006efc6b47ba2acf1f276fbef7f2dadff1bfc2a8ddf",
+          "robotsSha256": "fd3af3b21fc475c4d367e19198e06cff0b7f5990a727083d99ef79a1e6075c1c",
+          "note": "All six official pages returned HTTP 200 with certificate validation. The foundation's public transparency and procurement material concerns institutional information and purchased services; the grants portal concerns athletes. No staff-selection call with official selection documents was verified on the reviewed pages. The previous TLS limitation is resolved for these URLs only; staff recruitment coverage remains pending."
+        }
       }
     }
   },
