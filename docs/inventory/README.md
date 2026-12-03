@@ -8558,3 +8558,26 @@ izenaren eta SIRENaren araberako bilaketek ez dute deialdi publiko esleigarririk
 edo enplegu-atari propio irisgarririk egiaztatu. Ez da epe, betekizun edo
 gai-zerrendarik ondorioztatu, eta ez da scraper edo katalogo-fitxarik gehitu.
 `pending` egoerak ez du lanposturik eza edo iturrien estaldura osoa frogatzen.
+
+## Commission Syndicale du Bois de Mixe: eskaintza historikoa (2026-12-03)
+
+[BANATICeko fitxa ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque)
+256400938 SIRENeko erakunde publiko gisa identifikatzen du. [Emploi-Territorialeko
+lege-oharrak](https://emploi-territorial.fr/mentions-legales/) ataria CDG eta
+CNFPTren GIP Informatique des Centres de Gestion erakundeak argitaratzen duela
+azaltzen du. [Erakundearen bilaketak](https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39321)
+0 egungo emaitza erakutsi du web-indizean; hori ez da lanposturik ez dagoelako
+froga. [O064260415000359 eskaintza](https://www.emploi-territorial.fr/offre/o064260415000359-responsable-administratif-polyvalent)
+2026-04-15ean argitaratu zen Orègueko asteko sei orduko administrazio-lanpostu
+baterako, eta gaur egun epea amaituta dagoela dio.
+
+Eskaintza-orriak ez du hautaketa-oinarri, programa edo beste agiri bereizirik
+lotzen. PDF esportazioak saio-hasierara birbideratu du web-indizean, eta
+[/exportoffres/ bidea robots.txt fitxategiak](https://www.emploi-territorial.fr/robots.txt)
+baztertzen du (HTTP 200; 138 byte; SHA-256
+`1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d`).
+Tokiko HTTPS ziurtagiriaren balidazioak huts egin du; robots erantzuna TLS
+egiaztapena desgaituta jaso da, beraz hashak ez du jatorria autentifikatzen.
+Gainerako orri ofizialak web-indizean irakurri dira. Egungo deialdiaren eta
+hautaketa-agirien parerik egiaztatu gabe, ez da scraper edo katalogo-fitxarik
+gehitu. Erakundearen enplegu-iturri guztien estaldura egiaztatzeko dago.

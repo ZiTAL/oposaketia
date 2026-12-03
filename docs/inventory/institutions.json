@@ -5778,12 +5778,23 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BANATICek 256400938 SIRENeko erakunde publiko gisa identifikatzen du. Emploi-Territorial atari ofizialean 2026ko eskaintza historiko bat egiaztatu da, baina ez da hautaketa-agiri bereizirik egiaztatu; egungo eskaintzen bilaketak 0 emaitza erakutsi du. Zuzeneko estaldura pending dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "historical-offer-no-selection-documents",
+      "identityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque",
+      "officialPortalPublisherUrl": "https://emploi-territorial.fr/mentions-legales/",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39321",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260415000359-responsable-administratif-polyvalent",
+      "portalRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "portalRobotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
+      "note": "BANATIC lists the commission as public-law member SIREN 256400938. The territorial employment portal is published by the GIP Informatique des Centres de Gestion with the CDG and CNFPT. Its employer page returned zero current results in the web index. A directly attributable offer, O064260415000359, published 15 April 2026 for a six-hour-per-week administrative post in Orègue, is marked expired. The offer page has no separate linked selection rules, syllabus or other recruitment document; its PDF export redirects to login and is under /exportoffres/, which robots.txt disallows. The robots response was HTTP 200 (138 bytes) but retrieved with TLS verification disabled after the local certificate chain failed validation, so its hash is an integrity trace, not proof of origin. The official identity, employer search and offer pages were read via the web index; direct verified HTTPS from this worktree failed certificate validation. No current call with official selection documents was verified, so no scraper or catalogue record was added. Zero search results do not prove vacancy absence or complete employment-source coverage."
     }
   },
   {
