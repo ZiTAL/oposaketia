@@ -5380,7 +5380,7 @@
     "province": null,
     "reportLine": 55,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Eskualdearen orri ofizialak bere enplegu-atarira lotzen du, baina atariaren robots.txt fitxategiak bide guztiak baztertzen ditu. Baionako 2023ko ikaskuntza-lanpostuaren profil ofiziala historikoa da; ez da egungo deialdiaren eta hautaketa-agirien parerik egiaztatu. Zuzeneko estaldura pending dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5399,6 +5399,16 @@
       "checkedAt": "2026-11-20T14:01:50.463935+00:00",
       "status": "robots-denied",
       "note": "Direct job portal not collected. Other official public-job aggregators remain separately scoped."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-job-portal-robots-disallowed",
+      "officialEmploymentPageUrl": "https://www.nouvelle-aquitaine.fr/aides-et-ressources/les-offres-demploi",
+      "officialPortalUrl": "https://offresdemploi.nouvelle-aquitaine.fr/",
+      "portalRobotsUrl": "https://offresdemploi.nouvelle-aquitaine.fr/robots.txt",
+      "portalRobotsSha256": "32403248dc764535c87140955fc9451f9ebc9702f3e298d1c24fe84e558a53a9",
+      "historicalProfileUrl": "https://www.nouvelle-aquitaine.fr/sites/default/files/2023-04/64_CAP_Cuisine_B0002_LP_PAUL%20BERT_BAYONNE.pdf",
+      "note": "Eskualdearen enplegu-orri ofiziala kontsultatu da eta 'Consulter les offres' estekak bere offresdemploi.nouvelle-aquitaine.fr atarira eramaten du. Atariaren robots.txt fitxategiak HTTP 200 eman du eta User-agent: * / Disallow: / araua du; eskaintzen orriak eta agiriak ez dira arakatu. Tokiko HTTPS ziurtagiriaren balidazioak huts egin du, eta robots fitxategiaren erantzuna ziurtagiriaren egiaztapena desgaituta lortu da; hashak erantzunaren aztarna ematen du, ez jatorriaren autentifikazio osoa. Eskualdearen domeinu ofizialeko 2023ko Baionako Paul Bert lizeoko CAP Cuisine ikaskuntza-lanpostuaren PDFa irakurri da: B0002 profilak 2023-05-03ko eskaera-epea du, beraz historikoa da. Ez da atariko egungo deialdirik haren hautaketa-agiriekin batera egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Eskualde osoaren atariak Iparraldetik kanpoko lanpostuak ere izan ditzake; probintzia ezin da eskualdearen izenetik ondorioztatu. Pending egoerak ez du lanposturik eza adierazten."
     }
   },
   {
