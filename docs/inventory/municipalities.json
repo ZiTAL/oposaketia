@@ -26724,12 +26724,14 @@
     "name": "Sare",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "64504",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "sare-pool-2026"
+    ],
+    "note": "Sareko udal-enplegu orriko 2026-12-20 baino lehenagoko igerilekuko bi sasoiko kontratuen PDF ofiziala egiaztatu da. Konektoreak iragarki hori bakarrik hartzen du; gainerako deialdien eta artxiboaren estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.224Z",
@@ -26760,10 +26762,15 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:42.181Z",
+      "checkedAt": "2026-12-03",
+      "status": "official-call-and-pdf-verified",
       "url": "https://www.sare.fr/la-mairie-recrute",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "pageSha256": "7ea864a4a6203ed68be3f4f98c24e015bc697dd513d8bb526dec6b9d1ca8a119",
+      "offerUrl": "https://www.sare.fr/media/sare/actualites/offre-emploi-saisonnier-mns.pdf",
+      "offerSha256": "d2f6d7d9056a257f0dd8e9eaa7d1a72ab63d57597b84574f5ab9448b1cf9af2f",
+      "robotsUrl": "https://www.sare.fr/robots.txt",
+      "robotsSha256": "44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a",
+      "note": "The municipal employment page links one verified official PDF for two seasonal pool surveillance posts. The PDF requires a current BNSSA, current PSE1 or PSE2 and a medical fitness certificate, with applications before 20 December 2026; Basque and similar experience are appreciated rather than mandatory. The page, PDF and robots.txt returned HTTP 200 over certificate-verified HTTPS using the configured CA; robots.txt allows the reviewed paths. The source returned one validated call without warnings on 3 December 2026. This is one advertised seasonal recruitment, not two separate calls or permanent posts. No exam syllabus is published. The connector covers only this PDF, not all municipal announcements or subsequent changes."
     }
   },
   {

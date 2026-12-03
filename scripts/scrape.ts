@@ -59,6 +59,7 @@ import {scrapeMairaga} from './scrapers/mairaga';
 import {scrapeDefensorNavarra} from './scrapers/defensor-navarra';
 import {scrapeHazi} from './scrapers/hazi';
 import {scrapeAngletTourisme} from './scrapers/anglet-tourisme';
+import {scrapeSarePool2026} from './scrapers/sare-pool-2026';
 import {scrapeBonLocal} from './scrapers/bon-local';
 import {scrapeValdizarbe} from './scrapers/valdizarbe';
 import {scrapeComptos} from './scrapers/comptos';
@@ -229,6 +230,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'defensor-navarra':()=>scrapeDefensorNavarra(client,now,warn),
           hazi:()=>scrapeHazi(client,now,warn),
           'anglet-tourisme':()=>scrapeAngletTourisme(client,now,warn),
+          'sare-pool-2026':()=>scrapeSarePool2026(client,now),
           'bon-local':()=>scrapeBonLocal(client,now,warn),
           valdizarbe:()=>scrapeValdizarbe(client,now,warn),
           comptos:()=>scrapeComptos(client,now,warn),

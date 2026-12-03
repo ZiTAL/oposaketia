@@ -8858,3 +8858,23 @@ baimentzen dituzte. Edukiaren SHA-256 balioak `institutions.json` fitxako
 guztiak edo azken destinoak estaltzen. Ez da Euskadiri egotzitako deialdirik
 bere agiri ofizialekin egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
 `pending` egoerak ez du lanposturik eza frogatzen.
+
+## Sare: udal-igerilekuko sasoiko kontratazioa (2026-12-03)
+
+[Sareko udal-enplegu orriak](https://www.sare.fr/la-mairie-recrute) [udalaren
+eskaintza PDFa](https://www.sare.fr/media/sare/actualites/offre-emploi-saisonnier-mns.pdf)
+lotzen du. Agiriak igerilekuko bi bainu-zaintzaile kontratu sasoiko iragartzen
+ditu, ekainetik irailera. Indarrean dagoen BNSSA, eguneratutako PSE1 edo PSE2
+eta bainua zaintzeko gaitasunaren mediku-ziurtagiria eskatzen ditu. Euskara eta
+antzeko esperientzia baloratzekoak dira. Hautagaitzak 2026-12-20a baino lehen
+bidali behar dira; ez da azterketako gai-zerrendarik argitaratu.
+
+Orriak (SHA-256 `7ea864a4a6203ed68be3f4f98c24e015bc697dd513d8bb526dec6b9d1ca8a119`),
+PDFak (`d2f6d7d9056a257f0dd8e9eaa7d1a72ab63d57597b84574f5ab9448b1cf9af2f`)
+eta [`robots.txt`](https://www.sare.fr/robots.txt)
+fitxategiak (`44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a`)
+HTTP 200 itzuli dute, konfiguratutako CA bidez egiaztatutako HTTPSarekin;
+robots arauek bideak baimentzen dituzte. `sare-pool-2026` konektoreak fitxa
+bakarra itzuli du gorabeherarik gabe. Bi lanpostuak deialdi bakarrekoak dira,
+eta agiriak ez du sasoiaren urtea zehazten. Udaleko gainerako iragarkiak eta
+ondorengo aldaketak estalduratik kanpo geratzen dira.
