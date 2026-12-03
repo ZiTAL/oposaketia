@@ -9032,3 +9032,23 @@ Ez da deialdi zehatz baten agiri ofizialik edo EAEko destinoa egiaztatu, eta
 ez da scraper edo katalogo-fitxarik gehitu. SEPE estatuko erakundea izateak
 ez du bere eskaintza bakoitza txostenaren lurraldean kokatzen; zuzeneko
 estaldurak blokeatuta jarraitzen du.
+
+## ADIF: 2026ko deialdia eta destinoen lurralde-muga (2026-12-03)
+
+[ADIFen enplegu-atari ofizialak](https://www.adif.es/empleo/oferta-empleo-publico)
+ADIFen eta ADIF Alta Velocidad-en 2026ko eskaintza bereizten du.
+[Ebazpen-prozesuen zerrendak](https://www.adif.es/empleo/oferta-empleo-publico/proceso-resolucion)
+[PNI26/01 prozesua](https://www.adif.es/w/pni26-01-personal-operativo)
+jasotzen du: ADIFeko langile operatiboen 1.079 plaza, 2026-07-14an deituak
+eta oraindik ebazpen-bidean. Prozesuaren orriak gai-zerrenda komuneko eta
+profil bakoitzeko PDF ofizialetarako estekak argitaratzen ditu. Berrikusitako
+orrietan ez da Euskadiko lan-destino zehatzik baieztatu. Azterketa-egoitza
+edo hautagaien bizilekua ez dira lanpostuaren destinoa.
+
+Orriak 2026-12-03an web-indizearen bidez irakurri dira. Lan-ingurunetik
+`https://www.adif.es/robots.txt` helbidera egindako HTTPS eskaerak HTTP 403
+itzuli du, TLS egiaztapena gaindituta. Ez dira deialdiko orriak edo PDFak
+zuzenean deskargatu. Horregatik, ez da Euskadiri egotzitako deialdirik bere
+hautaketa-agiriekin zuzenean egiaztatu, eta ez da scraper edo katalogo-fitxarik
+gehitu. `pending` egoerak ez du Euskadiko lanposturik eza edo ADIFen
+kontratazio osoaren estaldura frogatzen.

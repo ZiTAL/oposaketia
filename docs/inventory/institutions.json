@@ -6794,7 +6794,16 @@
     "province": null,
     "reportLine": 89,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "ADIFen enplegu-atari ofiziala eta 2026ko PNI26/01 prozesua berrikusi dira. Ez da Euskadiko destino zehatzik egiaztatu; zuzeneko estaldurak pending jarraitzen du.",
+    "employmentReview": {
+      "reviewedAt": "2026-12-03",
+      "status": "pending",
+      "officialPortal": "https://www.adif.es/empleo/oferta-empleo-publico",
+      "resolutionList": "https://www.adif.es/empleo/oferta-empleo-publico/proceso-resolucion",
+      "reviewedCall": "https://www.adif.es/w/pni26-01-personal-operativo",
+      "access": "Official pages were readable through the web index on 2026-12-03. Direct HTTPS requests from this worktree to www.adif.es/robots.txt returned HTTP 403 with TLS verification successful; the call pages and linked PDFs were not downloaded directly.",
+      "note": "The official portal reports 2026 public employment for Adif and Adif AV separately. Its resolution list identifies PNI26/01 as 1,079 Adif operational posts called on 2026-07-14 and still in resolution. The call page links common and profile-specific syllabus PDFs. It does not identify a confirmed Euskadi work destination in the reviewed material. Examination venues and candidates' residences must not be treated as job destinations. No territorial call with directly verified selection documents was established; no scraper or catalogue record was added. This review does not establish an absence of Euskadi vacancies or complete coverage of Adif hiring."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
