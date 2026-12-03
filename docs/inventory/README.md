@@ -8050,3 +8050,22 @@ dute ingurune honetan. Ez da balidazioa saihestu. Ez da uneko deialdiaren eta
 haren agiri ofizial egiaztatuen parerik lortu; beraz, ez da scraper edo katalogo-
 fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estaldura egiaztatzeko
 dagoela adierazten du, ez lanposturik eza.
+
+## Kirolgi: enplegu-iturriaren robots muga (2026-12-03)
+
+[Euskadiko fundazioen erregistro ofiziala](https://www.euskadi.eus/gobierno-vasco/-/fundacion/kirolgi-fundazioa/)
+HTTPS egiaztatuarekin eskuratu da (HTTP 200): Kirolgi Fundazioa (F-61,
+G20633897) Donostian dagoela eta `http://www.gipuzkoa.eus` web-erreferentzia
+argitaratzen duela baieztatzen du. Erreferentzia hori aldundiaren atari
+orokorra da; ez da fundazioaren langileen hautaketa-atari zehatz gisa
+egiaztatu.
+
+[Gipuzkoako atariaren robots.txt](https://www.gipuzkoa.eus/robots.txt)
+HTTPS egiaztatuarekin eskuratu da (HTTP 200), eta `ChatGPT-User` agenteari
+bide guztiak baztertzen dizkio. Muga hori errespetatu da; ez da atariko
+orririk edo hautaketa-agiririk deskargatu. Bilaketan agertutako Kirolgiren
+kirolarientzako dirulaguntzen deialdiak eta fundazioaren kudeaketa-zerbitzuaren
+kontratua ez dira langileen deialdiak. Ez da lanpostu zehatz baten eta haren
+hautaketa-agiri ofizialen parerik egiaztatu; beraz, ez da scraper edo katalogo-
+fitxarik gehitu. `pending` egoerak ez du lanposturik eza frogatzen. Erantzunen
+SHA-256 balioak eta muga `institutions.json` fitxategian daude.

@@ -3632,7 +3632,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fundazioen erregistroak Kirolgi Fundazioa egiaztatzen du, baina argitaratutako web-erreferentzia Gipuzkoako atari orokorra da. Atariaren robots arauek kontsulta automatikoa baztertzen dute; langileen deialdi zehatza eta haren agiri ofizialak egiaztatzeko daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3644,6 +3644,16 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "officialWebsiteUrl": "https://www.gipuzkoa.eus/",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-general-site-robots-blocked",
+      "officialIdentityUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/kirolgi-fundazioa/",
+      "officialIdentitySha256": "ecc886c59605c7c2aeb77d947fee27ca2aca9b580b1262ff2f665776ea7eb46f",
+      "officialSiteRobotsUrl": "https://www.gipuzkoa.eus/robots.txt",
+      "officialSiteRobotsSha256": "0b39b8239e726b05e472bd87d6e265d4d48416b9175f5574a6dc871443abe169",
+      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies KIROLGI FUNDAZIOA (F-61, G20633897) in Donostia. Its published website is the generic http://www.gipuzkoa.eus, not a dedicated staff recruitment page; officialWebsiteUrl records the HTTPS form of that host, not verified employment coverage. The Gipuzkoa robots.txt returned HTTP 200 over verified HTTPS and disallows all paths for ChatGPT-User and other listed agents. Those rules were respected; no Gipuzkoa employment page or selection document was fetched. Indexed Kirolgi grant calls concern athletes, and the indexed foundation-management contract concerns an external service, not a verified staff vacancy. No specific staff call paired with directly verified official selection documents was established; no scraper or catalogue record was added. Pending does not establish vacancy absence."
     }
   },
   {
