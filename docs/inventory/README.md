@@ -8087,3 +8087,22 @@ deialditzat hartu, eta ez da hautaketa-agiri ofizialik eskuratu. Ez da scraper
 edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
 enplegu-estaldura osoa frogatzen. Orrien SHA-256 balioak eta sarbide-muga
 `institutions.json` fitxategian daude.
+
+## MSA Sud Aquitaine: eskaintzen lurralde-muga (2026-12-03)
+
+[MSA Sud Aquitaineren enplegu-orri ofizialak](https://sudaquitaine.msa.fr/lfp/nos-offres-d-emploi)
+[MSAren kontratazio-atariaren erakunde-iragazkia](https://recrutement.msa.fr/nos-offres-demploi/?q=&checkOrgas%5B%5D=MSA+Sud+Aquitaine#offres)
+lotzen du. Bi orriak, sei eskaintzen xehetasunak eta bi domeinuetako
+`robots.txt` fitxategiak HTTPS egiaztatuarekin eskuratu dira (HTTP 200);
+robots arauek berrikusitako bideak baimentzen dituzte. URLak, sei eskaintzen
+IDak eta orrien hashak `institutions.json` fitxategian daude.
+
+Sei eskaintzetatik bostek Iparraldetik kanpoko lantoki esplizitua dute:
+Saint-Pierre-du-Mont, Oloron-Sainte-Marie, Pau, Pau edo Mont-de-Marsan, eta
+Saint-Pierre-du-Mont edo Parentis-en-Born. Beste eskaintzak ez du lantoki
+zehatzik argitaratzen. Xehetasun-orrietan ez da hautaketa-oinarri edo
+gai-zerrenda bereizirako estekarik aurkitu. MSAren eskaintzak benetako
+argitalpen publikoak dira, baina kontsulta honek ez du Iparraldeko lanpostuaren
+eta haren agiri ofizialen pare egiaztaturik eman. Ez da scraper edo katalogo-
+fitxarik gehitu; `pending` egoerak ez du eskaintzarik eza edo atariaren
+estaldura osoa frogatzen.

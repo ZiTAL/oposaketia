@@ -5809,12 +5809,23 @@
     "province": null,
     "reportLine": 79,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "MSAren webgune ofizialak bere kontratazio-ataria lotzen du. Berrikusitako sei eskaintzetatik bostek Iparraldetik kanpoko lantokia adierazten dute eta batek ez du lantoki zehatzik; ez da hautaketa-agiri bereizirik aurkitu. Iparraldeko zuzeneko estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "officialWebsiteUrl": "https://sudaquitaine.msa.fr/lfp/nos-offres-d-emploi",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-offers-outside-or-unlocated-for-iparralde",
+      "officialEmploymentUrl": "https://sudaquitaine.msa.fr/lfp/nos-offres-d-emploi",
+      "officialEmploymentSha256": "850a8cebe4316d874805835445af5cd79bb284fb2eb407788f63dbd1e7f41b3d",
+      "linkedJobsUrl": "https://recrutement.msa.fr/nos-offres-demploi/?q=&checkOrgas%5B%5D=MSA+Sud+Aquitaine#offres",
+      "jobsListingSha256": "568a1e1d86eb8ac7e5d799d78debb8c0ad402d256ef71305fdede73e11d7c414",
+      "offerIdsReviewed": ["1130147", "1126508", "1110227", "1123649", "1081848", "1057402"],
+      "note": "The MSA Sud Aquitaine official employment page links directly to the filtered MSA recruitment portal. Both pages, both robots.txt files, and all six listed offer details returned HTTP 200 over verified HTTPS using the configured proxy CA; robots rules permit these paths. Five details locate work outside the French Basque Country: Saint-Pierre-du-Mont, Oloron-Sainte-Marie, Pau, Pau or Mont-de-Marsan, and Saint-Pierre-du-Mont or Parentis-en-Born. Offer 1110227 does not state a precise workplace. None of the six detail pages linked a separate selection document or syllabus. The offers are real public employment listings, but none has a verified Iparralde workplace and selection document pair for this inventory. No scraper or catalogue record was added. Pending does not establish vacancy absence or complete employment coverage."
     }
   },
   {
