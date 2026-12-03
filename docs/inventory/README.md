@@ -8373,3 +8373,22 @@ zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin dute
 Ez da balidazioa saihestu, ezta bulegoaren beraren enplegu-iturria egiaztatu
 ere. Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
 lanposturik eza edo enplegu-estaldura osoa frogatzen.
+
+## Hendaye Tourisme et Commerce: EPICaren enplegu-iturriaren berrikuspena (2026-12-03)
+
+[Hendaiako udalaren turismo-orriak](https://www.hendaye.fr/fr/hendaye-decouverte/tourisme/)
+[hendaye-tourisme.fr](https://www.hendaye-tourisme.fr/) bulegoaren webgune
+ofizial gisa lotzen du. Bulegoaren [2025-04-15eko batzorde-aktak](https://www.hendaye-tourisme.fr/wp-content/uploads/2025/04/proces-verbal-du-comite-directeur-du-15-avril-2025-hendaye-tourisme.pdf)
+Hendaye Tourisme & Commerce EPIC gisa identifikatzen du. Aktan beste saltoki
+baten balizko langile-kontratazioa aipatzea ez da bulegoaren lan-deialdia.
+
+[Enplegatzailearen LinkedIn kontuko iragarkiak](https://fr.linkedin.com/posts/hendaye-tourisme-%26-commerce_offre-demploi-agent-accueil-et-game-master-activity-7179514409235484673-hTyQ)
+2024ko harrera eta game master lanpostuaren 2024-04-13ko epe amaitua erakusten
+du; ez da hautaketa-agiri ofizialen parerik egiaztatu. [Udalaren enplegu-orrian](https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/)
+ageri diren eskaintzak CCASekoak dira, ez EPIC honetakoak.
+
+Udalaren eta bulegoaren webguneetarako zuzeneko HTTPS kontsultek
+ziurtagiri-katearen balidazioan huts egin dute (`unable to get local issuer
+certificate`), `robots.txt` barne. Ez da balidazioa saihestu, scraper edo
+katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
+enplegu-estaldura osoa frogatzen.

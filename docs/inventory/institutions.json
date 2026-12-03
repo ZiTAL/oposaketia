@@ -5888,12 +5888,22 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Hendaiako udalaren turismo-orriak bulegoaren webgunea lotzen du, eta bulegoaren batzorde-aktak EPIC izaera baieztatzen du. 2024ko enplegu-iragarki zaharra aurkitu da, baina ez da hautaketa-agiri ofizialen parerik egiaztatu. Zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin du; enplegu-estaldura berrikusteko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-sites-https-access-blocked",
+      "municipalIdentityUrl": "https://www.hendaye.fr/fr/hendaye-decouverte/tourisme/",
+      "officialSiteUrl": "https://www.hendaye-tourisme.fr/",
+      "committeeMinutesUrl": "https://www.hendaye-tourisme.fr/wp-content/uploads/2025/04/proces-verbal-du-comite-directeur-du-15-avril-2025-hendaye-tourisme.pdf",
+      "municipalEmploymentUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/",
+      "historicalEmployerPostUrl": "https://fr.linkedin.com/posts/hendaye-tourisme-%26-commerce_offre-demploi-agent-accueil-et-game-master-activity-7179514409235484673-hTyQ",
+      "note": "Hendaiako udalaren turismo-orriak hendaye-tourisme.fr bulegoaren webgune ofizial gisa lotzen du. Bulegoaren 2025-04-15eko batzorde-aktak Hendaye Tourisme & Commerce EPIC gisa aipatzen du; bertako beste saltoki baten balizko langile-kontratazioari buruzko eztabaida ez da bulegoaren deialdia. Enplegatzailearen LinkedIn kontuko 2024ko harrera eta game master lanpostuaren iragarkiak 2024-04-13ko epe amaitua dauka, baina ez da haren hautaketa-agiri ofizialik egiaztatu. Udalaren Hendaye recrute orrian agertzen diren eskaintzak CCASekoak dira, ez EPIC honetakoak. Udalaren eta bulegoaren webguneetarako zuzeneko HTTPS kontsultek ziurtagiri-katearen balidazioan huts egin dute (unable to get local issuer certificate), robots.txt barne. Ez da balidazioa saihestu, scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen."
     }
   },
   {
