@@ -13051,16 +13051,17 @@
     "name": "ZUGARRAMURDI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31264",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "zugarramurdi-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Udal-webguneko 2026ko zerbitzu anitzetako aldi baterako kontratazio historiko bakarra konektatuta, protokolo eta Alkatetzaren ebazpen ofizialekin. Udal-iragarkiaren eta protokoloaren epeak kontraesanean daude; azken eguna zehaztu gabe. Gainerako udal-deialdiak berrikusteko daude.",
     "aliases": [
       "Zugarramurdi"
     ],
@@ -13081,10 +13082,27 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-03T20:40:00Z",
+      "calls": 1,
+      "sourceIds": [
+        "zugarramurdi-services-2026"
+      ],
+      "matching": "Isolated inventory audit of this one verified scraper call against 895 entities matched only Zugarramurdi. This is not a full live-catalogue audit and does not prove complete municipal coverage."
+    },
+    "officialEmploymentUrl": "https://www.zugarramurdi.es/2026/04/23/convocatoria-para-contratacion-temporal-de-una-persona-desempleada-para-puesto-de-peon-de-servicios-multiples/",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-03T20:40:00Z",
+      "url": "https://www.zugarramurdi.es/2026/04/23/convocatoria-para-contratacion-temporal-de-una-persona-desempleada-para-puesto-de-peon-de-servicios-multiples/",
+      "outcome": "verified-historical-municipal-call-connected-partial",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2640000",
+      "officialRegistrySha256": "7cc4bcd0388ec4d4a9ad43d10f4a13e475fb2e31c932800ecddf86c681b49b1d",
+      "municipalHomeSha256": "89b7c180fe8557ed93e02eb53f9f96e8ce644186db30412c60a8a659d3b2b4d4",
+      "noticeSha256": "b6bd360210ac6463101c725f28c8d59980d6e77360dbd4f3ed6eb3e044d9fd7d",
+      "basesUrl": "https://www.zugarramurdi.es/wp-content/uploads/sites/36/2026/04/ProtocoloZugarramurdi2026-def.pdf",
+      "basesSha256": "a5c8064b4497a7e28c7964eca3485f562f3242d3adb150c8d8e474ec5715932b",
+      "resolutionUrl": "https://www.zugarramurdi.es/wp-content/uploads/sites/36/2026/04/Resolucion-No-10-de-22_04_2026-_Resolucion-alcaldia-Alkatearen-ebazpena_-SEGRA-122475.pdf",
+      "resolutionSha256": "12f885a9672a9d8b227699b3e66585f709e7d98520e31a624995100726ad4f3e",
+      "note": "Registry, municipal home, notice, protocol PDF and mayoral resolution returned HTTP 200 over verified HTTPS. robots.txt permits the consulted pages and documents. The notice advertises one six-month temporary services worker, level D, with a 23 June 2026 deadline; its linked protocol PDF says 5 May 2026. Both dates are historical, but their conflict prevents a single verified deadline. The protocol states Graduado Escolar/FP1, spoken Basque, category B licence and SNE registration/selection. It describes tests but has no numbered syllabus. Only this process is connected; the rest of the municipal archive and current vacancies are not covered."
     }
   },
   {

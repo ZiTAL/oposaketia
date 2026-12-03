@@ -180,6 +180,7 @@ import {scrapeUjueServices2024} from './scrapers/ujue-services-2024';
 import {scrapeUztarrozServices2026} from './scrapers/uztarroz-services-2026';
 import {scrapeYerriAnimador2026} from './scrapers/yerri-animador-2026';
 import {scrapeYesaServices2026} from './scrapers/yesa-services-2026';
+import {scrapeZugarramurdiServices2026} from './scrapers/zugarramurdi-services-2026';
 import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
 import {scrapePamplonaEmad2026} from './scrapers/pamplona-emad-2026';
 import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
@@ -222,6 +223,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'uztarroz-services-2026':()=>scrapeUztarrozServices2026(client,now),
           'yerri-animador-2026':()=>scrapeYerriAnimador2026(client,now),
           'yesa-services-2026':()=>scrapeYesaServices2026(client,now),
+          'zugarramurdi-services-2026':()=>scrapeZugarramurdiServices2026(client,now),
           'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
           'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
           'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),

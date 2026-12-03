@@ -9097,3 +9097,37 @@ aktibo egon da.
 2026-12-03ko inbentario-auditoriak 2.569 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Hiriberriren izenarekin bat datorren fitxarik ez du aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
+
+## Zugarramurdi: 2026ko zerbitzu anitzetako kontratazio historikoa (2026-12-03)
+
+[Nafarroako toki-entitateen erregistroak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2640000)
+Zugarramurdi udalerri soila, `P3126400E` IFZa eta `www.zugarramurdi.es`
+webgunea baieztatzen ditu (HTTP 200; SHA-256:
+`7cc4bcd0388ec4d4a9ad43d10f4a13e475fb2e31c932800ecddf86c681b49b1d`).
+[Udal-webguneak](https://www.zugarramurdi.es/) (HTTP 200; SHA-256:
+`89b7c180fe8557ed93e02eb53f9f96e8ce644186db30412c60a8a659d3b2b4d4`)
+[2026ko iragarkia](https://www.zugarramurdi.es/2026/04/23/convocatoria-para-contratacion-temporal-de-una-persona-desempleada-para-puesto-de-peon-de-servicios-multiples/)
+lotzen du (HTTP 200; SHA-256:
+`b6bd360210ac6463101c725f28c8d59980d6e77360dbd4f3ed6eb3e044d9fd7d`).
+Udalaren [`robots.txt`](https://www.zugarramurdi.es/robots.txt) fitxategiak
+kontsultatutako bideak baimentzen ditu. HTTPS ziurtagiriaren egiaztapena aktibo
+izan da.
+
+Iragarkiak zerbitzu anitzetako peoi baten sei hilabeteko aldi baterako
+kontratazioa eta D maila argitaratzen ditu. Bertatik lotutako
+[udal-protokoloak](https://www.zugarramurdi.es/wp-content/uploads/sites/36/2026/04/ProtocoloZugarramurdi2026-def.pdf)
+(HTTP 200; SHA-256: `a5c8064b4497a7e28c7964eca3485f562f3242d3adb150c8d8e474ec5715932b`)
+Eskola Graduatua edo FPI, ahozko euskara, B gidabaimena eta Nafar Lansaren
+enplegu-eskatzaile gisa izena emanda egotea eskatzen ditu. Hautaketa-probak
+deskribatzen ditu, baina ez
+du zenbakidun gai-zerrendarik. [Alkatetzaren 10/2026 ebazpena](https://www.zugarramurdi.es/wp-content/uploads/sites/36/2026/04/Resolucion-No-10-de-22_04_2026-_Resolucion-alcaldia-Alkatearen-ebazpena_-SEGRA-122475.pdf)
+(HTTP 200; SHA-256: `12f885a9672a9d8b227699b3e66585f709e7d98520e31a624995100726ad4f3e`)
+proiektua baieztatzen du.
+
+Iragarki eguneratuak 2026-06-23ko eskabide-epea ematen du; lotutako protokoloak
+2026-05-05ekoa. Bi datak igarota daude, baina kontraesana dela eta
+`zugarramurdi-services-2026` konektoreak azken egun absolutua hutsik uzten du.
+Konektoreak deialdi historiko hori bakarrik egiaztatzen du, ez udalaren beste
+prozesuak edo gaurko lanpostu hutsak. Iturri isolatuaren auditorian 895
+inbentario-sarreretatik Zugarramurdi bakarrik parekatu da; horrek ez du
+katalogo osoaren edo udal-enpleguaren estaldura osoa frogatzen.
