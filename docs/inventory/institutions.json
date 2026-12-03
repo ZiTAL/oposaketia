@@ -5836,12 +5836,23 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Bidarteko udalaren direktorioak Turismo Bulegoa eta haren webgunea identifikatzen ditu; udalaren lan-eskaintzen orriak kontsultan 0 emaitza erakutsi ditu. Artxiboko lanpostu-fitxak eta plantillaren erabakiak ez dute gaurko hautagaitza-deialdirik frogatzen. Zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin du; enplegu-estaldura berrikusteko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-sites-https-access-blocked",
+      "identityUrl": "https://www.bidart.fr/annuaires/annuaire-des-services-municipaux/service/office-de-tourisme-de-bidart",
+      "officialSiteUrl": "https://www.bidarttourisme.com/",
+      "municipalEmploymentUrl": "https://www.bidart.fr/travailler-pour-bidart",
+      "municipalOffersUrl": "https://www.bidart.fr/annuaires/offres-demploi",
+      "archivedJobDescriptionUrl": "https://www.bidart.fr/fileadmin/user_upload/OK_NV_Fiche_de_poste_Direction_OT.pdf",
+      "staffingDecisionUrl": "https://www.bidart.fr/fileadmin/user_upload/251020-01-Modif_tableau_effectifs.pdf",
+      "note": "Udalaren zerbitzu-direktorioa web bidez irakurri da: Bidarteko Turismo Bulegoa udal-zerbitzuen artean ageri da eta bidarttourisme.com webgunea lotzen du. Udalaren Travailler pour Bidart orriak lan-eskaintzetara lotzen du; lotutako zerrendaren web bidezko kontsultak 0 emaitza erakutsi ditu. Artxiboko zuzendariaren lanpostu-fitxak eginkizunak eta profila azaltzen ditu, baina ez du gaurko deialdia edo eskabide-epea frogatzen. Udalbatzaren 2025-10-20ko erabakiak turismo-bulegoko administrari-postu iraunkorra sortzen du; plantillaren erabakia ez da hautagaientzako deialdia. Ingurune honetako zuzeneko HTTPS kontsultek bi webguneetako ziurtagiriaren balidazioan huts egin dute (unable to get local issuer certificate), robots.txt barne. Ez da balidazioa saihestu, ezta egungo deialdiaren eta hautaketa-agiri ofizialen parerik egiaztatu ere. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen."
     }
   },
   {

@@ -8330,3 +8330,25 @@ ofizialen parerik egiaztatu.
 
 Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
 lanposturik eza edo enplegu-iturri guztien estaldura frogatzen.
+
+## Bidarteko Turismo Bulegoa: udal-enplegu iturria eta HTTPS muga (2026-12-03)
+
+[Bidarteko udalaren zerbitzu-direktorioak](https://www.bidart.fr/annuaires/annuaire-des-services-municipaux/service/office-de-tourisme-de-bidart)
+Turismo Bulegoa udal-zerbitzu gisa identifikatzen du eta
+[bidarttourisme.com](https://www.bidarttourisme.com/) webgunera lotzen du.
+[Udalaren lan-atariak](https://www.bidart.fr/travailler-pour-bidart)
+[eskaintzen zerrendara](https://www.bidart.fr/annuaires/offres-demploi)
+lotzen du; web bidez irakurritako zerrendak 0 emaitza erakutsi ditu.
+
+[Zuzendariaren artxiboko lanpostu-fitxak](https://www.bidart.fr/fileadmin/user_upload/OK_NV_Fiche_de_poste_Direction_OT.pdf)
+eginkizunak eta profila azaltzen ditu, baina ez du gaurko hautagaitza-eperik
+adierazten. [2025-10-20ko udal-erabakiak](https://www.bidart.fr/fileadmin/user_upload/251020-01-Modif_tableau_effectifs.pdf)
+turismo-bulegoko administrari-postu iraunkorra sortzen du; plantillaren
+erabakia ez da langileak hautatzeko deialdia.
+
+Udalaren eta turismo-bulegoaren webguneetarako zuzeneko HTTPS kontsultek
+ziurtagiriaren balidazioan huts egin dute ingurune honetan (`unable to get
+local issuer certificate`), `robots.txt` barne. Ez da balidazioa saihestu.
+Ez da egungo deialdiaren eta hautaketa-agiri ofizialen parerik egiaztatu;
+ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik
+eza edo enplegu-iturri guztien estaldura frogatzen.
