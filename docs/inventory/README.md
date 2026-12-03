@@ -8695,3 +8695,17 @@ Ez du plaza finko kopururik, azken egun absoluturik edo gai-zerrendarik asmatzen
 Taulak berak dio 2026ko urtarriletik aurrerako iragarkiak egoitza
 elektronikoan daudela; konektore honek ez ditu haiek edo gainerako udal-prozesuak
 estaltzen.
+
+## Luzaide / Valcarlos: 2022ko garbitzaile-plaza (2026-12-03)
+
+[Udalaren egonkortze-orriak](https://luzaide-valcarlos.net/es/actualidad-noticias/proceso-estabilizacion/)
+2022ko [deialdia eta oinarriak PDFan](https://luzaide-valcarlos.net/valcarlos/wp-content/uploads/2022/11/CONVOCATORIA-Y-BASES-CONCURSO-DE-MERITOS.pdf)
+lotzen ditu. Biak HTTPS egiaztatuarekin HTTP 200 bidez eskuratu dira; SHA-256
+balioak `municipalities.json` fitxan daude. PDFak udal-eraikinen garbitzailearen
+plaza bat berresten du: E maila, lan-kontratu finkoa eta lanaldiaren % 50,
+egonkortzeko merezimendu-lehiaketa bidez. Eskola-ziurtagiria edo baliokidea
+eskatzen du; euskara merezimendua da. 15 egun naturaleko eskaera-epe historikoa
+itxita dago, baina ez da azken egun absoluturik edo azterketako gairik asmatu.
+`luzaide-cleaner-2022` konektoreak orriko oinarrien esteka eta PDFko datu horiek
+egiaztatzen ditu. Gainerako udal-prozesuak eta egungo lanpostuak ez daude
+egiaztatuta; estaldura partziala da.

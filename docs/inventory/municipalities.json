@@ -12182,16 +12182,17 @@
     "name": "LUZAIDE / VALCARLOS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31248",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "luzaide-cleaner-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren 2022ko garbitzaile-plaza bakarra oinarri ofizialen PDFarekin konektatuta; eskaera-epea itxita dago. Gainerako prozesuen eta gaurko lanpostuen estaldura egiaztatzeko dago.",
     "aliases": [
       "Luzaide / Valcarlos"
     ],
@@ -12216,6 +12217,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-03",
+      "status": "connected-partial",
+      "sourceUrl": "https://luzaide-valcarlos.net/es/actualidad-noticias/proceso-estabilizacion/",
+      "sourceSha256": "511d27d2d8c21485ccb827dbfb36813984c1f58105e6316628b538fb13abf5f7",
+      "basesUrl": "https://luzaide-valcarlos.net/valcarlos/wp-content/uploads/2022/11/CONVOCATORIA-Y-BASES-CONCURSO-DE-MERITOS.pdf",
+      "basesSha256": "c98411b5cadb3731bd9677357406b620a9558924fd0349c22e754f0091c36932",
+      "robotsUrl": "https://luzaide-valcarlos.net/robots.txt",
+      "robotsSha256": "93a4124e31a7ddc54ac8cbfeb30206ce31d4c257c62942da5ffe9c028d6012e9",
+      "note": "The municipal process page and linked official bases PDF returned HTTP 200 with HTTPS validated by the configured CA. The PDF identifies one cleaner of municipal buildings, E level, permanent employment at 50% hours, through a stabilization merit competition. It requires a school-attendance certificate or equivalent; Euskera is only a merit. The fifteen-calendar-day application period after BON publication is historical and closed, with no absolute end date or exam syllabus inferred. Only this call is connected; the page also has other documents and does not establish full municipal coverage or a current vacancy. The earlier zero-call audit predates this connector."
     }
   },
   {
