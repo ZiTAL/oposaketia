@@ -8800,3 +8800,29 @@ bisita-ordu eta kontsulta-maiztasun mugak argitaratzen ditu. Horregatik ez da
 scraperrik edo katalogo-fitxarik gehitu. Orrien SHA-256 balioak eta mugak
 `institutions.json` fitxan daude; `pending` egoerak ez du lanposturik eza edo
 enplegu-estaldura osoa frogatzen.
+
+## Euskadiko Gobernuaren Ordezkaritza: DIR3 eta funtzionarioen hornidura (2026-12-03)
+
+[Estatuko DIR3 fitxak](https://administracion.gob.es/espanaadmon/quienesquien/ficha-unidad-organica?selectorServicio=organigramasEstructurasDirectorios&selectorget=EA0040512)
+Euskadiko Gobernuaren Ordezkaritza `EA0040512` administrazio-unitate gisa
+identifikatzen du, Gasteizen; Arabako, Bizkaiko eta Gipuzkoako
+ordezkariordetzak haren egituran ageri dira. [AGEren enplegu-bilatzailearen
+gidak](https://administracion.gob.es/empleopublico/guia-buscador) estatuko
+deialdiak eta lanpostuen kokapen-iragazkiak deskribatzen ditu. Bi orri horiek
+web-indizean irakurri dira; `administracion.gob.es` domeinuko
+[`robots.txt`](https://administracion.gob.es/robots.txt) zuzenean eskuratu da,
+baina 01:00–06:45 GMT bisita-ordua eta minutuko eskaera bakarra ezartzen ditu.
+Berrikuspen honen orduan ez dira gainerako PAG orriak zuzenean kontsultatu.
+
+[BOE-A-2026-11732](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11732)
+iragarki ofizialak Donostiako Gipuzkoako ordezkariordetzako idazkari nagusiaren
+lanpostu bat jasotzen du, baina ministerioaren Idazkariordetzak deitutako
+funtzionario publikoentzako izendapen askeko hornidura da. Gainera,
+[BOE-A-2026-16101](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16101)
+ebazpenak lanpostu hori esleitu du. BOEko bi orriak HTTPS egiaztatuarekin
+zuzenean eskuratu dira; SHA-256 balioak `institutions.json` fitxan daude.
+Ez da Ordezkaritzak deitutako sarbide libreko hautaketa-prozesurik bere
+agiri ofizialekin egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
+Ministerioaren Ordezkaritza-orriaren HTTPS ziurtagiria ezin izan da baliozkotu
+ingurune honetan. Zuzeneko estaldurak `pending` jarraitzen du, eta berrikuspenak
+ez du lanposturik eza edo deialdi guztien estaldura frogatzen.

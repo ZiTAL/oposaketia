@@ -6342,7 +6342,7 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Estatuko DIR3 direktorioak administrazio-unitate gisa egiaztatzen du. AGEren enplegu-iturri orokorra eta BOEko funtzionarioen hornidura-prozesu historiko bat identifikatu dira; ez da Ordezkaritzak deitutako sarbide libreko hautaketa-deialdirik egiaztatu. Zuzeneko estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -6354,6 +6354,22 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "central-age-source-verified-no-attributable-open-call",
+      "officialIdentityUrl": "https://administracion.gob.es/espanaadmon/quienesquien/ficha-unidad-organica?selectorServicio=organigramasEstructurasDirectorios&selectorget=EA0040512",
+      "directoryCode": "EA0040512",
+      "employmentSourceUrl": "https://administracion.gob.es/empleopublico/resultados-empleo",
+      "searchGuideUrl": "https://administracion.gob.es/empleopublico/guia-buscador",
+      "robotsUrl": "https://administracion.gob.es/robots.txt",
+      "robotsSha256": "11f0474727ab03f5782e76638d659aebcd1e1d918d32fbe6fa97b3b68429056d",
+      "reviewedCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11732",
+      "reviewedCallSha256": "2e227d6c21f03847ff3960d94a7cdbce4ba9deaf424b419a6fd9dcfe8b1db70a",
+      "resolutionUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16101",
+      "resolutionSha256": "d300bed8209a0c70eb22bdda0c650d58f9848908e9fa402657dc83ac7541f5d2",
+      "ministryPageUrl": "https://mpt.gob.es/portal/delegaciones_gobierno/delegaciones/paisvasco.html",
+      "note": "The official DIR3 page, read via the web index, identifies this delegation as AGE unit EA0040512 in Vitoria-Gasteiz with the three Basque subdelegations beneath it. The PAG employment search and guide were read via the web index; the guide covers AGE calls and location filters, which do not identify the delegation as calling body. PAG robots.txt was fetched directly over verified HTTPS (HTTP 200) and limits visits to 01:00–06:45 GMT and one request per minute, so no direct PAG content fetch was attempted at the review time. BOE-A-2026-11732 and its resolution BOE-A-2026-16101 were fetched directly over verified HTTPS (HTTP 200). The former includes a Gipuzkoa subdelegation post but is a ministry subsecretariat free-appointment provision restricted to public officials; the latter records its award. The ministry delegation page failed TLS certificate validation. No open-access selection call attributable to the delegation with its official selection documents was verified; no scraper or catalogue record was added. This does not establish vacancy absence or complete employment coverage."
     }
   },
   {
