@@ -8127,3 +8127,25 @@ ez da lanpostu-deialdi zehatzik aurkitu, ezta haren hautaketa-agiri ofizialik
 ere. URLak eta erantzunen SHA-256 balioak `institutions.json` fitxategian daude.
 Ez da scraper edo katalogo-fitxarik gehitu. Berrikuspen mugatu honek ez du
 lanposturik eza edo sindikatuaren enplegu-iturri guztien estaldura frogatzen.
+
+## EPFL Pays Basque: artxiboko lan-eskaintza (2026-12-03)
+
+[EPFL Pays Basqueren webgunea](https://www.epfl-pb.fr/) eta
+[albisteen atala](https://www.epfl-pb.fr/categorie/actu-fonciere/) zuzenean
+eskuratu dira HTTPS egiaztatuarekin (HTTP 200). Uneko albiste-zerrendan ez da
+langileak hautatzeko iragarkirik ageri. Bilaketa-indizeak 2025eko bi lanpostu-
+albiste zahar erakusten ditu, baina ez dira uneko zerrendan ageri; aurreko
+berrikuspenean xehetasun-orri horiek HTTP 404 itzuli zuten. Webguneko
+`robots.txt` arauek berrikusitako bideak baimentzen dituzte.
+
+[2025eko administrazio- eta komunikazio-laguntzailearen PDF ofiziala](https://www.epfl-pb.fr/wp-content/uploads/2025/04/annonce-poste-assistante-administratifve-et-communication-2025.pdf)
+zuzenean eskuratu da (HTTP 200). Bayonneko lanpostua eta 2025-05-02ko
+hautagaitza-epea jasotzen ditu; epea amaituta dago. [2026ko urtarrilaren 29ko
+administrazio-kontseiluaren aktak](https://www.epfl-pb.fr/wp-content/uploads/2026/03/pv-ca-29.01.2026-biffe.pdf)
+zuzendariaren izendapena egiaztatzen du, 2026-02-01etik aurrera. Akta hori ez
+da hautagaitza irekiko deialdia edo gai-zerrenda. URLak eta erantzunen SHA-256
+balioak `institutions.json` fitxategian daude.
+
+Ez da uneko deialdiaren eta haren hautaketa-agiri ofizialen parerik egiaztatu;
+ez da scraper edo katalogo-fitxarik gehitu. Berrikuspen mugatu honek ez du
+lanposturik eza edo erakundearen enplegu-iturri guztien estaldura frogatzen.

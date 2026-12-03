@@ -5522,7 +5522,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Webgune ofizialeko 2025eko lanpostu-iragarkiaren PDFa egiaztatu da, baina epea amaituta dago eta uneko albiste-zerrendan ez da langile-deialdirik ageri. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5540,6 +5540,28 @@
       "checkedAt": "2026-11-23T08:16:12Z",
       "status": "historical-links-unavailable",
       "note": "Search results referenced two 2025 job posts, but their official detail pages returned HTTP 404 at review time. No current call was imported; absence of current jobs is not established."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "archived-official-vacancy-no-current-call-verified",
+      "officialSiteUrl": "https://www.epfl-pb.fr/",
+      "officialSiteSha256": "2d6b7c011c3bf464d795e220235aa00eb1ca3a775f07233fb5caae09e75ebdae",
+      "newsUrl": "https://www.epfl-pb.fr/categorie/actu-fonciere/",
+      "newsSha256": "4c29192011a14aaaf9848c09b89c14150e3bd5b311cb1347ce6cf943dcdb8c34",
+      "robotsUrl": "https://www.epfl-pb.fr/robots.txt",
+      "robotsSha256": "4a06bf095aabe25c663e5aaf90ab91da66232cc34b25e2b44649fcce77609a34",
+      "archivedVacancy": {
+        "url": "https://www.epfl-pb.fr/wp-content/uploads/2025/04/annonce-poste-assistante-administratifve-et-communication-2025.pdf",
+        "sha256": "235cd2e74c292080bfda34b92485768576de47014f0c5c4c7e1d11a48273cc74",
+        "title": "Assistant(e) Administratif(ve) et Communication",
+        "applicationDeadline": "2025-05-02",
+        "location": "Bayonne"
+      },
+      "directorAppointment": {
+        "url": "https://www.epfl-pb.fr/wp-content/uploads/2026/03/pv-ca-29.01.2026-biffe.pdf",
+        "sha256": "cf9f1a2f62e6f3616ac08a4bd97b8b59e95fb2f14373c3b9ba4b523a09fc8725"
+      },
+      "note": "The official homepage, news category, archived vacancy PDF and 29 January 2026 board minutes returned HTTP 200 over verified HTTPS. The robots.txt file permits the reviewed paths. The 2025 PDF is an actual staff vacancy and official job description, with an explicit 2 May 2025 application deadline; it must not be presented as open. The live news category does not list a staff vacancy, although search indexes retain removed 2025 posts. The board minutes document the director's appointment effective 1 February 2026, not an open call or selection syllabus. No current call with its official selection documents was verified, so no scraper or catalogue record was added. This review of the site and two documents does not prove that there are no other vacancies or that all recruitment channels are covered."
     }
   },
   {
