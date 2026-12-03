@@ -8222,3 +8222,25 @@ eta haien oinarriak ezin izan dira zuzenean egiaztatu. Ez da scraper edo
 katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
 enplegu-iturri guztien estaldura frogatzen. Eskuratutako erantzunen SHA-256
 balioak `institutions.json` fitxategian daude.
+
+## GOFE / IFBS: laneko arriskuen prebentzioko lan-poltsa (2026-12-03)
+
+[IFBSren enplegu-atari ofiziala](https://www.araba.eus/ifbs/portalempleo/)
+HTTPS egiaztatuarekin eskuratu da (HTTP 200). Aldi baterako lan-poltsen
+«egiten ari diren prozedurak» zerrenda publikoan 2026ko «Técnico/a Medio/a
+Prevención Riesgos Laborales (22129)» ageri da. [ALHAOko 2026/46/1095
+agiriak](https://www.araba.eus/botha/Boletines/2026/046/2026_046_01095_C.pdf)
+deialdia eta hautaketa-oinarri osoak jasotzen ditu (PDF, HTTP 200). Atariaren
+hasierako orria, zerrenda eta PDFa 2026-12-03an kontsultatu dira; SHA-256
+balioak `institutions.json` fitxategian daude. Bide horiek `robots.txt`
+arauetan baimenduta daude.
+
+`ifbs-risk-prevention-2026` konektoreak lan-poltsa historiko hori bakarrik
+jasotzen du. Oinarrietan merezimendu-lehiaketa, aldi baterako funtzionarioen
+izendapenak eta arriskuen prebentziorako gaitzen duen titulua edo unibertsitateko
+masterra eskatzen dira. Eskaerak ALHAOn argitaratu eta hurrengo egunetik hamar
+laneguneko epean egin behar ziren; ez da egutegiko azken eguna ondorioztatu.
+Atariak prozedura «egiten ari» dela dio, baina horrek ez du izen-ematea irekita
+dagoenik esan nahi. Ez da lanpostuen kopururik, lan-leku zehatzik, azterketarik
+edo gai-zerrendarik asmatu. Beste poltsak eta OPEak konektore honen estalduratik
+kanpo daude; erakundea `connected-partial` gisa dago.

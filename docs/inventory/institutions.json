@@ -2375,19 +2375,35 @@
     "territory": "Euskadi",
     "province": "Araba / Álava",
     "reportLine": 31,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "GOFE/IFBSren 2026ko laneko arriskuen prebentzioko teknikari ertainaren aldi baterako lan-poltsa eta haren ALHAOko oinarriak egiaztatu dira. Konektoreak deialdi historiko hori bakarrik jasotzen du; ez du gainerako OPE edo poltsen estaldura frogatzen.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-03",
+      "calls": 1,
+      "sourceIds": ["ifbs-risk-prevention-2026"],
+      "matching": "Local audit of the single freshly scraped IFBS record. Partial presence only, not complete live-catalogue or employment-source coverage."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "ifbs-risk-prevention-2026"
+    ],
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "one-temporary-pool-and-official-bases-verified",
+      "portalUrl": "https://www.araba.eus/ifbs/portalempleo/",
+      "portalLandingSha256": "d35652b1d1879309f8ff3e227c7042cff02b9017e1d40e91624dac147e45e42f",
+      "portalProcessUrl": "https://www.araba.eus/IFBS/PORTALEMPLEO/BT_Convocatoria/IFEP5201convocatoriasBTT.asp",
+      "portalProcessSha256": "9ccf4fd7341e1cd1f12e0cc62643c639677aa96b3126a614bfd19998bff2b542",
+      "officialBasesUrl": "https://www.araba.eus/botha/Boletines/2026/046/2026_046_01095_C.pdf",
+      "officialBasesSha256": "54dcf4380ebc92283bfd75d2a8e041c9b449cd47eb60e0e2197a25b5fcb68947",
+      "robotsUrl": "https://www.araba.eus/robots.txt",
+      "robotsSha256": "5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc",
+      "note": "The IFBS public portal returned HTTP 200 over verified HTTPS. Its anonymous temporary-pool list, reached by posting TipoOferta=BTT and EstProced=C from the public landing page, includes 2026 Técnico/a Medio/a Prevención Riesgos Laborales (22129). BOTHA 2026/46/1095 returned a readable PDF with the corresponding call and selection bases. The bulletin specifies a merit contest for a temporary staff pool, a qualifying occupational-risk-prevention title or university master, and 10 working days from the day after 22 April 2026 publication. The scraper does not calculate an absolute deadline, infer a specific work location, count pool vacancies, or invent an exam syllabus. The portal labels the process in progress, which does not establish an open application period. The single-call connector does not cover other IFBS pools or OPEs. The recorded paths are allowed by the checked robots rules."
     }
   },
   {
