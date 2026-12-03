@@ -13545,12 +13545,12 @@
     "name": "Amurrio",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01002",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["amurrio-sports-2025", "euskadi"],
+    "note": "2025eko kirol-teknikariaren deialdi historikoa udalaren enplegu-orrian eta BOTHAko oinarrietan egiaztatuta; konektorearen estaldura partziala da. Euskadi iturri agregatuko fitxa bat aurreko auditorian aurkitu zen, baina ez du udal-deialdi guztien estaldura frogatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.811Z",
@@ -13559,6 +13559,12 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T15:00:35.445Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-03T19:39:44Z",
+      "url": "https://udala.amurrio.eus/cas/servicios/empleo/ofertas-publicas-de-empleo/1835-convocatoria-2024-2025",
+      "outcome": "connected-partial",
+      "note": "The municipal 2024/2025 OEP page, the sports technician detail page, and the linked BOTHA 2025-02623 bases PDF returned HTTP 200 over verified HTTPS. Their SHA-256 hashes were ff550cbea75287ff480350f0d9b22280e254f2b3b823589d5f24b82637fd9f9c, cbc354ea7f3594742fbff60ba1312ee9c085ccc9ed6c0d72eab73e855880bae1, and f9abff9342f0411f51be76ef02100ccebbfea2cd0ecc333a30fe0bb4247ea225, respectively. robots.txt returned HTTP 404, so it supplied no crawl restrictions. The PDF explicitly calls one A2 sports technician in the free turn and requires a university degree or equivalent, driving permit B, and mandatory Basque profile 3; it includes the syllabus. The municipal detail page publishes definitive second-exam results, so registration is closed. No absolute application deadline or MCER equivalence is inferred. The connector covers only this historical vacancy, not the other 2024/2025 OEP places or later calls. The earlier discovery missed the municipal employment link; the original discovery result is retained as historical evidence."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

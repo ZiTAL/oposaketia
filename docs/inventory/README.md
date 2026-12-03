@@ -8903,3 +8903,19 @@ Indizea, fitxa, BOEko testua, PDFa eta
 HTTPS egiaztatuarekin; robots arauek bideak baimentzen dituzte. Fitxategien
 SHA-256 balioak `institutions.json` fitxan daude. Kontsulta historiko honek
 ez du egungo lanpostu hutsik edo DGTko enplegu-atari osoaren estaldura frogatzen.
+
+## Amurrio: 2025eko kirol-teknikariaren deialdi historikoa (2026-12-03)
+
+[Udalaren 2024/2025 OEP orriak](https://udala.amurrio.eus/cas/servicios/empleo/ofertas-publicas-de-empleo/1835-convocatoria-2024-2025)
+[kirol-teknikariaren prozesuaren fitxa](https://udala.amurrio.eus/cas/servicios/empleo/ofertas-publicas-de-empleo/105-convocatorias-de-ofertas-publicas-de-empleo/1835-convocatoria-2024-2025/1830-una-tecnico-o-tecnica-de-deportes-de-escala-de-administracion-especial-subescala-tecnica-grupo-a2-a-turno-libre)
+eta [BOTHA 2025-02623ko oinarriak](https://udala.amurrio.eus/images/docs/pdf/Empleo20242025/BOTHA_22_09_2025.pdf)
+lotzen ditu. Oinarriek txanda libreko A2ko plaza bat, unibertsitateko gradua
+edo baliokidea, B gidabaimena, nahitaezko 3. hizkuntza-eskakizuna eta gaitegia
+zehazten dituzte. Fitxan bigarren ariketako behin betiko emaitzak daude; ez da
+gaur egun izena emateko deialdi irekia. Ez da epe absoluturik edo 3.
+hizkuntza-eskakizunaren MCER parekotasunik ondorioztatu.
+
+Hiru baliabideek HTTP 200 itzuli dute HTTPS egiaztatuarekin. `robots.txt`
+fitxategiak HTTP 404 itzuli du. SHA-256 balioak `municipalities.json` fitxan
+gorde dira. `amurrio-sports-2025` konektoreak fitxa bakarra itzuli du; ez ditu
+OEP bereko beste plazak, ondorengo deialdiak edo udal-atari osoa estaltzen.
