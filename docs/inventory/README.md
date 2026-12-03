@@ -8581,3 +8581,22 @@ egiaztapena desgaituta jaso da, beraz hashak ez du jatorria autentifikatzen.
 Gainerako orri ofizialak web-indizean irakurri dira. Egungo deialdiaren eta
 hautaketa-agirien parerik egiaztatu gabe, ez da scraper edo katalogo-fitxarik
 gehitu. Erakundearen enplegu-iturri guztien estaldura egiaztatzeko dago.
+
+## SIVU Mondarrain Artzamendi: izen berdintsuko beste sindikatu bat (2026-12-03)
+
+[BANATICeko fitxa ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200025328-sivu-pour-la-mise-en-oeuvre-du-programme-natura-2000-sur-le-site-du-massif-du-mondarrain-et-de-l-artzamendi)
+txosteneko Natura 2000 sindikatua 200025328 SIRENarekin, Itxassouko egoitzarekin
+eta sei udalerrirekin identifikatzen du. [CAPBren erakunde-orriak](https://patrimoinenaturel.communaute-paysbasque.fr/fr/node/74)
+zeregin hori berresten du. Banaticen beste [fitxa ofizial batek](https://www.banatic.interieur.gouv.fr/intercommunalite/200002467-sivu-artzamendi)
+`SIVU ARTZAMENDI` izeneko 200002467 SIRENeko erakunde bereizia erakusten du:
+Cambo-les-Bainsen du egoitza, eta lau udalerri eta eskola-orduz kanpoko jarduerak
+ditu. [Emploi-Territorialeko O064261127000192 eskaintzak](https://www.emploi-territorial.fr/offre/o064261127000192-agent-restauration-livraison)
+bigarren erakundearen izena eta Cambo-les-Bainseko lanlekua adierazten ditu.
+Eskaintza ez zaio txosteneko sindikatuari esleitu.
+
+Lau orri horiek HTTPS egiaztatuarekin HTTP 200 itzuli dute; edukien SHA-256
+balioak `institutions.json` fitxategian daude. Berrikuspen honetan ez da
+200025328 SIRENeko erakundeari esleitu ahal zaion langile-deialdirik egiaztatu
+bere hautaketa-agiri ofizialekin batera, ezta enplegu-atari propio egiaztaturik
+ere. Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
+lanposturik eza edo enplegu-iturrien estaldura osoa frogatzen.

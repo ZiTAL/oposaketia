@@ -5804,7 +5804,20 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BANATICen 200025328 SIRENeko Natura 2000 sindikatu gisa egiaztatua. Emploi-Territorialeko 'SIVU ARTZAMENDI' eskaintza 200002467 SIRENeko beste sindikatu bati dagokio; ez zaio erakunde honi esleitu. Berezko enplegu-deialdi eta hautaketa-agiri egiaztaturik gabe, estaldura pending dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-identity-verified-name-collision-no-attributable-call",
+      "identityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200025328-sivu-pour-la-mise-en-oeuvre-du-programme-natura-2000-sur-le-site-du-massif-du-mondarrain-et-de-l-artzamendi",
+      "identitySha256": "f85fcb17a7de4259454120c387cbe092b5ff3176cd1d2aaca7b594d2e06abf35",
+      "institutionPageUrl": "https://patrimoinenaturel.communaute-paysbasque.fr/fr/node/74",
+      "institutionPageSha256": "428b569b8fbbc1c6ab057885fed5319fd25006bf93250cdcfd2acc2cb3401f79",
+      "distinctEmployerIdentityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200002467-sivu-artzamendi",
+      "distinctEmployerIdentitySha256": "c5cdec1acfb25193c2afd4ed211358d950e484a5cec3a0c1911fd9899bc60e5d",
+      "excludedOfferUrl": "https://www.emploi-territorial.fr/offre/o064261127000192-agent-restauration-livraison",
+      "excludedOfferSha256": "edc0db2f3e4aa006163310298b61d25fcbf6b2502ce44116bf1ad10e30c10c6e",
+      "note": "The BANATIC register identifies this Natura 2000 SIVU as SIREN 200025328, based in Itxassou with six member communes; the CAPB heritage page confirms its mission. The current Emploi-Territorial offer O064261127000192 names SIVU ARTZAMENDI and gives a Cambo-les-Bains workplace. BANATIC separately identifies SIVU ARTZAMENDI as SIREN 200002467, based in Cambo-les-Bains with four member communes and a different mission. The offer cannot be attributed to this inventory institution. All four cited pages returned HTTP 200 over verified HTTPS; hashes are of the raw response bodies. No attributable staff call with official selection documents or dedicated employment source was verified for SIREN 200025328 in this review. No scraper or catalogue record was added. This does not prove vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
