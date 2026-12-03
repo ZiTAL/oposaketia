@@ -26798,6 +26798,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-municipal-recruitment-page-unavailable",
+      "municipalPageUrl": "https://www.ustaritz.fr/fr/actualite/la-mairie-duztaritze-recrute.html",
+      "municipalPageSha256": "66488020c58d42d4d3c3d75dc2cffec0adef7209f0c900c98a126c728e8b8b61",
+      "robotsUrl": "https://www.ustaritz.fr/robots.txt",
+      "robotsSha256": "e4d976d1abd772896ebd6f22fa40cf83ee4376fb32490a4299ffc3cb42f8a826",
+      "publicPortalExamples": [
+        "https://www.emploi-territorial.fr/offre/o064260911000105-agent-entretien-batiments",
+        "https://www.emploi-territorial.fr/offre/o064261007001079-ludothecaire-mediateur-rice-numerique"
+      ],
+      "note": "The municipality directory points to ustaritz.fr. A search index retains a 19 August 2026 municipal green-spaces recruitment announcement, but a direct request to that URL now returns HTTP 200 with “Erreur : Les paramètres pour afficher la nouvelle sont incorrects ou absents” instead of the announcement; no document links are present in the returned page. The site robots.txt returned HTTP 200 and permits the reviewed path. HTTPS certificate verification failed in this environment; the municipal responses and hashes were obtained with certificate checking disabled, limiting independent origin assurance. The public Emploi Territorial portal displays two identified Commune d’Ustaritz offers, for building cleaning and a ludothécaire/digital mediator, both with expired application periods. These are leads for partial aggregate coverage, not proof of a functioning municipal recruitment feed or complete coverage. No live municipal call paired with selection documents was verified, so no scraper or catalogue record was added. No current vacancy absence, deadline, requirement or syllabus is inferred from the inaccessible municipal announcement."
     }
   },
   {
