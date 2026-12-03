@@ -8681,3 +8681,17 @@ ez dira haren egungo egoera, fitxa osoa edo agiri ofizialak zuzeneko kontsultan
 egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu. Atariak Nouvelle-Aquitaine
 osoa hartzen du; ez da Iparraldeko deialdien estaldura osoa edo lanposturik eza
 ondorioztatu. Xehetasunak erakundearen `employmentReview` eremuan daude.
+
+## Valtierra: 2025eko gaita eta danborreko irakasleen zerrenda
+
+[Udalaren iragarki-taulak](https://www.valtierra.es/actualidad/tablon/)
+2025eko gaita eta danborreko irakasleen aldi baterako kontratazio-zerrendaren
+[oinarriak](https://www.valtierra.es/wp-content/uploads/2025/09/ANEXO-I-Bases-Relacion-aspirantes-a-Profesor-de-Gaita-y-Tambor.pdf)
+eta [2025-09-29ko eratze-ebazpena](https://www.valtierra.es/wp-content/uploads/2025/09/Resolucion_N_381_de_29092025_Constitucion_relacion_aspirantes_profesor_gaita_y_tambor_-_SEGRA_94002.pdf)
+lotzen ditu. 2026-12-03an hiru orriak HTTPS bidez kontsultatu dira eta bi PDFen
+SHA-256 balioak `municipalities.json` fitxategian jaso dira. `valtierra-gaita-2025`
+konektoreak fitxa historiko itxi bakarra itzuli du, intzidentziarik gabe.
+Ez du plaza finko kopururik, azken egun absoluturik edo gai-zerrendarik asmatzen.
+Taulak berak dio 2026ko urtarriletik aurrerako iragarkiak egoitza
+elektronikoan daudela; konektore honek ez ditu haiek edo gainerako udal-prozesuak
+estaltzen.

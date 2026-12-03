@@ -12223,16 +12223,17 @@
     "name": "VALTIERRA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31249",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "valtierra-gaita-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2025eko gaita eta danborreko irakasleen aldi baterako kontratazio-zerrenda egiaztatu da udalaren oinarri eta ebazpen ofizialekin. Zerrenda historikoa itxita dago; 2026tik aurrerako iragarkiak egoitza elektronikoan daude eta ez dira iturri honekin estaltzen.",
     "aliases": [
       "Valtierra"
     ],
@@ -12256,6 +12257,20 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-03",
+      "status": "one-historical-call-verified",
+      "officialWebsite": "https://www.valtierra.es/",
+      "employmentPage": "https://www.valtierra.es/actualidad/tablon/",
+      "employmentPageSha256": "7522487bbe2d83897205a691ca964c36975536b357d22417c0d90417cc70cb41",
+      "robotsUrl": "https://www.valtierra.es/robots.txt",
+      "robotsSha256": "8837b4e5c2a0f43d4c4644dbdbc03baa193e5643ae367cdf5a0283bed009ba99",
+      "officialBasesUrl": "https://www.valtierra.es/wp-content/uploads/2025/09/ANEXO-I-Bases-Relacion-aspirantes-a-Profesor-de-Gaita-y-Tambor.pdf",
+      "officialBasesSha256": "3ede56fe9332aa37ce9e779e94d391ee38665c3a0685c8a7097b129ba9184867",
+      "officialResolutionUrl": "https://www.valtierra.es/wp-content/uploads/2025/09/Resolucion_N_381_de_29092025_Constitucion_relacion_aspirantes_profesor_gaita_y_tambor_-_SEGRA_94002.pdf",
+      "officialResolutionSha256": "2a6e4e49739b2330e2ed3ceb3f39172e9f51bfb5531dd3336c5182c48db342a2",
+      "note": "The municipal notice board and robots.txt returned HTTP 200 over verified HTTPS. The board links the 2025 gaita-and-tambor teacher selection bases and the 29 September 2025 resolution constituting the temporary candidate list; both PDFs returned HTTP 200 and their hashes are pinned in the scraper. The bases specify an opposition and alternative music qualifications but no fixed number of vacancies. The constituted list establishes that this historical application period is closed. The board says announcements from January 2026 onward are on the electronic office; that source and the other board rows are outside this connector. No current opening or complete municipal coverage is inferred."
     }
   },
   {
