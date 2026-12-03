@@ -175,6 +175,7 @@ import {scrapeYerriAnimador2026} from './scrapers/yerri-animador-2026';
 import {scrapeYesaServices2026} from './scrapers/yesa-services-2026';
 import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
 import {scrapePamplonaEmad2026} from './scrapers/pamplona-emad-2026';
+import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
 import {scrapePetillaStabilization2022} from './scrapers/petilla-stabilization-2022';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
 export async function recordReport(report:SourceReport) {
@@ -214,6 +215,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'yesa-services-2026':()=>scrapeYesaServices2026(client,now),
           'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
           'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
+          'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),
           'petilla-stabilization-2022':()=>scrapePetillaStabilization2022(client,now),
           ...Object.fromEntries(Object.keys(accordionMunicipalities).map(id=>[id,()=>scrapeMunicipalAccordions(client,id as AccordionMunicipality,now,warn)])),
           ribera:()=>scrapeRibera(client,now,warn),
