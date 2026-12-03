@@ -8263,3 +8263,29 @@ deialdirik behin betiko oinarriekin batera egiaztatu; ez da scraper edo
 katalogo-fitxarik gehitu. Horrek ez du lanposturik eza edo atariaren estaldura
 osoa frogatzen. Kontsultatutako orriaren eta 2026ko bi PDFen SHA-256 balioak
 `institutions.json` fitxategian daude.
+
+## Roncal / Erronkari: zerbitzu anitzetako 2025eko bi plaza (2026-12-03)
+
+[Udalaren webgunea](https://roncal-erronkari.es/) eta argitaratutako
+[albisteen](https://roncal-erronkari.es/wp-sitemap-posts-post-1.xml) eta
+[orrien](https://roncal-erronkari.es/wp-sitemap-posts-page-1.xml) mapak zuzenean
+eskuratu dira HTTPS egiaztatuarekin (HTTP 200). Berrikusitako nabigazioan ez
+da udal-enpleguko orririk aurkitu. Webguneko `robots.txt` arauek bide horiek
+baimentzen dituzte. [Egoitza elektronikoaren `robots.txt`
+fitxategiak](https://roncal-erronkari.sedelectronica.es/robots.txt) iragarki-
+taularako sarbidea baztertzen du; ez da taula arakatu.
+
+[BON 2025/95/29ko deialdi eta oinarri ofizialek](https://bon.navarra.es/es/anuncio/-/texto/2025/95/29)
+(HTTP 200) Roncal / Erronkariko Udalaren zerbitzu anitzetako bi langile-plaza
+finko jasotzen dituzte: bata % 50eko lanaldian, bestea % 100ean. D maila,
+Eskola Graduatua/DBH/lehen mailako LH edo baliokidea, B1 gidabaimena
+oinarrietan idatzita dagoen bezala, eta II. eranskineko 12 gaiak egiaztatu
+dira. 2025eko maiatzaren 15eko argitalpenaren ondoko 15 egun naturaleko epea
+amaituta dago; ez da azken egun absoluturik ondorioztatu.
+
+`roncal-services-2025` konektoreak deialdi historiko hori soilik jasotzen du.
+Ez du udalaren beste prozesurik, emaitzarik edo egoitzako iragarki-taula
+estaltzen. Inbentarioa `connected-partial` gisa markatu da. Web-orriaren,
+mapen, oinarrien eta `robots.txt` erantzunen SHA-256 balioak
+`municipalities.json` fitxategian daude; kontsulta bakarreko aztarnak dira,
+eta ez dute etorkizuneko edukia aldatuko ez denik bermatzen.

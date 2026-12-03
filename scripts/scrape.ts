@@ -177,6 +177,7 @@ import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
 import {scrapePamplonaEmad2026} from './scrapers/pamplona-emad-2026';
 import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
 import {scrapePetillaStabilization2022} from './scrapers/petilla-stabilization-2022';
+import {scrapeRoncalServices2025} from './scrapers/roncal-services-2025';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
 export async function recordReport(report:SourceReport) {
   if(!process.env.DATABASE_URL)return;
@@ -217,6 +218,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
           'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),
           'petilla-stabilization-2022':()=>scrapePetillaStabilization2022(client,now),
+          'roncal-services-2025':()=>scrapeRoncalServices2025(client,now),
           ...Object.fromEntries(Object.keys(accordionMunicipalities).map(id=>[id,()=>scrapeMunicipalAccordions(client,id as AccordionMunicipality,now,warn)])),
           ribera:()=>scrapeRibera(client,now,warn),
           mairaga:()=>scrapeMairaga(client,now,warn),
