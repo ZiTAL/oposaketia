@@ -7730,3 +7730,32 @@ aurkitu; ez da scraper edo fitxarik gehitu. `pending` egoerak zuzeneko
 estalduraren egiaztapena falta dela adierazten du, ez lanposturik eza.
 2026-12-03ko katalogo biziaren auditorian 2.540 fitxetatik ez dago Garbikerren
 izenarekin parekatutako fitxarik; horrek ere ez du deialdirik eza frogatzen.
+
+## SM du Bas Adour Maritime: 2025eko deialdi historikoa (2026-12-03)
+
+[BANATICeko fitxa ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200086056-sm-du-bas-adour-maritime)
+Syndicat Mixte du Bas Adour Maritime erakundea eta 200086056 SIRENa
+egiaztatzen ditu. [Erakundearen webguneak](https://smbam.fr/)
+[«LE SMBAM RECRUTE» iragarkia](https://smbam.fr/le-smbam-recrute/)
+argitaratu zuen 2025eko urrian, eta iragarkiak
+[bi orriko PDF ofiziala](https://smbam.fr/wp-content/uploads/2025/10/PUBLICITE-RECRUTEMENT.pdf)
+lotzen du. Lau baliabideak eta `robots.txt` HTTP 200 bidez eskuratu dira,
+inguruneko CA konfiguratua erabiliz; SHA-256 balioak
+`institutions.json` fitxategian daude.
+
+PDFak ibaiertzeko eta obra hidraulikoetako mantentze-lanetarako agente
+tekniko bakarra iragartzen du: Guichen hasita, sindikatuaren lurralde osoan
+lan egiteko, Daxetik Baionara. Sei hilabeteko kontratua da, 2026ko
+urtarrilaren 1etik ekainaren 30era, eta eskabideak aurkezteko epea
+2025eko azaroaren 20an amaitu zen. B gidabaimena ezinbestekoa da;
+PL, BE, CACES R482 E kategoria eta itsasontziko baimena baloratzekoak dira.
+Ez da gutxieneko titulaziorik edo azterketako gai-zerrendarik argitaratu.
+
+`smbam` scraper-ak iragarki eta PDF horren nortasuna eta datu nagusiak
+egiaztatzen ditu, eta fitxa `Cerrada` egoeran gordetzen du. Sindikatuak
+64 eta 40 departamenduetan jarduten du; Guicheko kontratazio-tokia
+jasotzen da, lan guztia Iparralden izango dela ondorioztatu gabe.
+[Emploi Territorialeko erakunde-bilaketak](https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39372)
+zero emaitza eman ditu kontsulta zuzen honetan; horrek ez du deialdirik eza
+frogatzen. Konektoreak iragarki historiko bakar hau estaltzen du,
+ez etorkizuneko kontratazioak edo sindikatuaren enplegu-iturri osoa.

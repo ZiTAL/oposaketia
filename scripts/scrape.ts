@@ -93,6 +93,7 @@ import {scrapeAduna} from './scrapers/aduna';
 import {scrapeBarasoain} from './scrapers/barasoain';
 import {scrapeBasaburuaEducators2026} from './scrapers/basaburua-educators-2026';
 import {scrapeAgurain} from './scrapers/agurain';
+import {scrapeSmbam} from './scrapers/smbam';
 import {scrapeArbizu} from './scrapers/arbizu';
 import {scrapeAreso} from './scrapers/areso';
 import {scrapeGoizuetaAux2026} from './scrapers/goizueta-aux-2026';
@@ -253,6 +254,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           barasoain:()=>scrapeBarasoain(client,now),
           'basaburua-educators-2026':()=>scrapeBasaburuaEducators2026(client,now),
           agurain:()=>scrapeAgurain(client,now),
+          smbam:()=>scrapeSmbam(client,now),
           arbizu:()=>scrapeArbizu(client,now),
           areso:()=>scrapeAreso(client,now),
           'goizueta-aux-2026':()=>scrapeGoizuetaAux2026(client,now),

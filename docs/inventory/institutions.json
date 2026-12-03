@@ -5275,16 +5275,37 @@
   {
     "id": "institution-sm-du-bas-adour-maritime",
     "name": "SM du Bas Adour Maritime",
+    "aliases": ["Syndicat Mixte du Bas Adour Maritime"],
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 59,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "BANATICek erakundearen SIRENa eta izaera egiaztatzen ditu. SMBAMen webguneak 2025eko langile-deialdi historiko bat argitaratu du bere PDF ofizialarekin; haren scraperrak fitxa itxia jasotzen du. Ez ditu sindikatuaren beste deialdiak edo gaur egungo eskaintzak estaltzen.",
+    "sourceId": "smbam",
+    "sourceUrl": "https://smbam.fr/le-smbam-recrute/",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "historical-official-call-and-document-verified",
+      "identityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200086056-sm-du-bas-adour-maritime",
+      "identitySha256": "82c4e9195e18b580159d83b1ca7b4df1ae04cd63b35dc427563d9610cb49fe56",
+      "siren": "200086056",
+      "homepageUrl": "https://smbam.fr/",
+      "homepageSha256": "de326fd34ab6d51d7f12f0492e4783bf661275a6311bf4eaaf9266fb05ce8893",
+      "postUrl": "https://smbam.fr/le-smbam-recrute/",
+      "postSha256": "f2d6c71689cddfc7be1e1792c14d2d7bea4c45e01abd59aa1e57584e3a02118b",
+      "noticeUrl": "https://smbam.fr/wp-content/uploads/2025/10/PUBLICITE-RECRUTEMENT.pdf",
+      "noticeSha256": "7337740ac6a88647a0f7aa5101a0638875221eceb43a5d3ce26835dbdf9fb77f",
+      "robotsUrl": "https://smbam.fr/robots.txt",
+      "robotsSha256": "ca46d4993010804871eac7b51665bc58f1c3ac33383141dc9823bb242605030f",
+      "employmentIndexUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39372",
+      "employmentIndexResult": "0 results in the live query on 2026-12-03; this does not establish vacancy absence",
+      "note": "The syndicate's October 2025 post links its own two-page recruitment PDF for a six-month technical contract starting January 2026. The PDF explicitly requires a B driving licence and closes applications on 20 November 2025; other licences and CACES are only appreciated. No diploma or examination syllabus is specified. The official page and PDF returned HTTP 200 with certificate verification using the configured CA. The syndicate operates across departments 64 and 40, so the call records Guiche as the hiring location without claiming all work is in Iparralde. The scraper covers only this identified historical notice, not future hiring."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-03T04:11:15.891Z",
+      "calls": 1,
+      "sourceIds": ["smbam"],
+      "matching": "Local audit of the single freshly scraped historical record, using the official expanded organization name as an alias. This is not a full live-catalogue audit or complete employment coverage."
     }
   },
   {
