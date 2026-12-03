@@ -5806,16 +5806,27 @@
   {
     "id": "institution-biarritz-tourisme",
     "name": "Biarritz Tourisme",
+    "aliases": ["Destination Biarritz"],
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Biarritzeko udalaren iturriek Biarritz Tourisme EPICa gaurko Destination Biarritz izenarekin lotzen dute. Turismo-sare batek 2026ko lan-eskaintza argitaratu du, baina ez da enplegatzailearen deialdiaren eta hautaketa-agiri ofizialen parerik egiaztatu. Webgune ofizialaren HTTPS sarbideak ziurtagiriaren balidazioan huts egin du; enplegu-estaldura berrikusteko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-site-https-access-blocked",
+      "identityUrl": "https://www.biarritz.fr/annuaires/annuaire-des-services-publics/service-public/biarritz-tourisme-1398",
+      "renameEvidenceUrl": "https://www.biarritz.fr/fileadmin/user_upload/biarritz/Ville/kiosque/02-23-BIARRITZ-MAG-329-MARS-AVRIL-EXE-WEB.pdf",
+      "officialSiteUrl": "https://www.destination-biarritz.fr/",
+      "robotsUrl": "https://www.destination-biarritz.fr/robots.txt",
+      "thirdPartyJobUrl": "https://www.monatourisme.fr/offres-emploi/destination-biarritz-recrute-une-chargee-de-promotion-developpement-btob/",
+      "note": "Biarritzeko udalaren zerbitzu-direktorioak Destination Biarritz izena eta destination-biarritz.fr webgunea lotzen ditu. Udalaren 2023ko aldizkariak 1996an sortutako Biarritz Tourisme EPICak Destination Biarritz izena hartu zuela azaltzen du. Bi udal-iturri horiek web bidez irakurri dira; ingurune honetako zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts egin dute. Turismo Bulegoen Nouvelle-Aquitaine sareko MONAren 2026-09-18an eguneratutako iragarkiak Destination Biarritzen sustapen eta BtoB garapeneko lanpostua argitaratzen du. Iragarkia hirugarren baten gunean dago; enplegatzailearen webgunera eta robots.txt fitxategira egindako HTTPS kontsultek ere ziurtagiriaren balidazioan huts egin dute (unable to get local issuer certificate). Ez da balidazioa saihestu, ezta enplegatzailearen deialdi ofiziala eta haren hautaketa-agiriak egiaztatu ere. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen."
     }
   },
   {

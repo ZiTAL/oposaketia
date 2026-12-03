@@ -8308,3 +8308,25 @@ HTTPS kontsultek ziurtagiri-katearen balidazioan huts egin dute, eta
 `robots.txt` ezin izan da egiaztatu. Ez da balidazioa saihestu, scraper edo
 katalogo-fitxarik gehitu. Erakundea `pending` mantendu da: berrikuspenak
 ez du lanposturik eza edo enplegu-iturri osoaren estaldura frogatzen.
+
+## Biarritz Tourisme / Destination Biarritz: enplegu-iturriaren HTTPS muga (2026-12-03)
+
+[Biarritzeko udalaren zerbitzu-direktorioak](https://www.biarritz.fr/annuaires/annuaire-des-services-publics/service-public/biarritz-tourisme-1398)
+Destination Biarritz eta [haren webgunea](https://www.destination-biarritz.fr/)
+lotzen ditu. [Udalaren 2023ko aldizkariak](https://www.biarritz.fr/fileadmin/user_upload/biarritz/Ville/kiosque/02-23-BIARRITZ-MAG-329-MARS-AVRIL-EXE-WEB.pdf#page=16)
+1996an sortutako Biarritz Tourisme EPICak Destination Biarritz izena hartu
+zuela azaltzen du. Horrenbestez, gaurko izena alias gisa gehitu da
+inbentarioan.
+
+[Nouvelle-Aquitaineko turismo-bulegoen sareko iragarkiak](https://www.monatourisme.fr/offres-emploi/destination-biarritz-recrute-une-chargee-de-promotion-developpement-btob/)
+2026-09-18an eguneratutako Destination Biarritzen sustapen eta BtoB
+garapeneko lanpostua erakusten du. Iragarkia hirugarren baten gunean dago.
+Udalaren bi iturriak web bidez irakurri dira; haien eta enplegatzailearen
+webgunearen zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts egin
+dute ingurune honetan (`unable to get local issuer certificate`).
+Enplegatzailearen `robots.txt` ere ezin izan da egiaztatu. Ez da balidazioa
+saihestu, eta ez da enplegatzailearen deialdiaren eta hautaketa-agiri
+ofizialen parerik egiaztatu.
+
+Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
+lanposturik eza edo enplegu-iturri guztien estaldura frogatzen.
