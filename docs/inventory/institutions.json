@@ -3653,7 +3653,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fundazioen erregistroak Sueskola eta haren webgunea egiaztatzen ditu. Hautaketa-oinarrien bilaketa-indizeak lan-eskaintzen atala aipatzen du, baina webgunearen eta agiriaren HTTPS ziurtagiriak ezin izan dira egiaztatu. Zuzeneko deialdiak eta enplegu-estaldura egiaztatzeko daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3665,6 +3665,16 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "officialWebsiteUrl": "https://www.sueskola.eus/",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-page-certificate-unverified",
+      "officialIdentityUrl": "https://www.euskadi.eus/eusko-jaurlaritza/-/fundazioa/fundacion-sueskola-gipuzkoa-fundazioa/",
+      "officialIdentitySha256": "8a668e72026ff7eaa1f4eeb0ac0b9ed099e6aa4d1a752fd11957818674e722ef",
+      "officialEmploymentUrl": "https://www.sueskola.eus/eu/lan-eskaintzak",
+      "indexedSelectionDocumentUrl": "https://lksnextselection.com/wp-content/uploads/2024/10/SUESKOLA-Oinarri-arautzaileak.-Mantentze-lanen-laguntzailea-1.pdf",
+      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundacion Sueskola Gipuzkoa Fundazioa (F-254, G75005306), Ordizia, and sueskola.eus. The search index of a Sueskola selection-rules PDF hosted by LKS Next Selection names a maintenance assistant call and explicitly points to Sueskola's /eu/lan-eskaintzak page for selection notices. This indexed historical PDF was not downloaded or independently verified as a current call. Direct requests to the official employment page with and without www, to the site's robots.txt, and to the selection PDF and its robots.txt failed HTTPS certificate validation in this environment. Validation was not disabled. No live call paired with directly verified official selection documents was established; no scraper or catalogue record was added. This does not establish vacancy absence or complete employment coverage."
     }
   },
   {

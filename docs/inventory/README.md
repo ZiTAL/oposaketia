@@ -8032,3 +8032,21 @@ bazkide-deialdiak ez dira langileen hautaketa. Ez da lanpostu zehatz baten eta
 haren hautaketa-agiri ofizialen parerik egiaztatu; ez da scraper edo katalogo-
 fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estaldura egiaztatzeko
 dagoela adierazten du, ez lanposturik eza.
+
+## Sueskola Gipuzkoa: enplegu-atariko ziurtagiriaren muga (2026-12-03)
+
+[Euskadiko fundazioen erregistro ofizialak](https://www.euskadi.eus/eusko-jaurlaritza/-/fundazioa/fundacion-sueskola-gipuzkoa-fundazioa/)
+Sueskola Gipuzkoa Fundazioa (F-254, G75005306), Ordizia eta
+`sueskola.eus` webgunea identifikatzen ditu; HTTPS egiaztatuarekin HTTP 200
+itzuli du. [LKS Next Selectionen argitaratutako oinarrien PDFaren](https://lksnextselection.com/wp-content/uploads/2024/10/SUESKOLA-Oinarri-arautzaileak.-Mantentze-lanen-laguntzailea-1.pdf)
+bilaketa-indizeak mantentze-lanetako laguntzailearen hautaketa aipatzen du, eta
+oharrak [Sueskolaren lan-eskaintzen atala](https://www.sueskola.eus/eu/lan-eskaintzak)
+adierazten du. PDF historiko hori ezin izan da zuzenean deskargatu edo uneko
+deialditzat egiaztatu.
+
+Enplegu-atalaren, `robots.txt` fitxategiaren eta LKSren PDFaren zein robots
+fitxategiaren zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts egin
+dute ingurune honetan. Ez da balidazioa saihestu. Ez da uneko deialdiaren eta
+haren agiri ofizial egiaztatuen parerik lortu; beraz, ez da scraper edo katalogo-
+fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estaldura egiaztatzeko
+dagoela adierazten du, ez lanposturik eza.
