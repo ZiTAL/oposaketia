@@ -13496,7 +13496,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Arabako enplegu-atariak 2026ko udal-lanpoltsa baten iragarkia eta BOTHAko oinarriak lotzen ditu; udal-webgunearen HTTPS ziurtagiria ezin izan da baliozkotu, eta zuzeneko estaldura pending dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.811Z",
@@ -13507,12 +13507,23 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T14:21:23.314Z",
       "calls": 1,
       "sourceIds": [
         "araba"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live audit of 2559 catalogue calls found one matching araba record (araba-b2689fd11e0d9cc0dd67). Normalized organization matching identifies partial presence only, not complete municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-03",
+      "outcome": "municipal-site-tls-blocked-aggregate-call-verified",
+      "municipalUrl": "https://alegria-dulantzi.eus/",
+      "municipalRobotsUrl": "https://alegria-dulantzi.eus/robots.txt",
+      "officialEmploymentPage": "https://enplegupublikoa.araba.eus/es/-/ayuntamiento-de-alegria-dulantzi-creacion-de-una-bolsa-de-trabajo-de-peones-de-limpieza-y-mantenimiento",
+      "officialEmploymentPageSha256": "bbd51eccd47e3c66ace7dc74badf4be5537a62223ca4877e49f3c1cee747410a",
+      "officialBasesUrl": "https://www.araba.eus/botha/Boletines/2026/075/2026_075_01918_C.pdf",
+      "officialBasesSha256": "63ebff7b8996345942e3586fa9f2d76f12c3fc300df6d19656c917862a604a63",
+      "note": "The municipal homepage and robots.txt both failed HTTPS certificate validation in this environment; verification was not bypassed. The Álava public employment portal and its robots.txt returned HTTP 200 over verified HTTPS, and the reviewed article links to BOTHA 75/2026. The linked nine-page BOTHA PDF also returned HTTP 200 over verified HTTPS; it identifies the Ayuntamiento de Alegría-Dulantzi and the 19 June 2026 approval of a temporary cleaning and maintenance worker selection process creating two employment pools by concurso-oposición. It specifies 20 working days after BOTHA publication for applications. Two pools are not two permanent vacancies, and no absolute closing date is inferred. The existing araba aggregate source has one matching catalogue record in the 3 December audit; this does not establish direct municipal coverage. No municipal-site scraper or additional catalogue call was added. Other calls and current availability remain unverified."
     }
   },
   {

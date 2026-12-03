@@ -8741,3 +8741,21 @@ egiaztatzen ditu fitxa itzuli aurretik. [BON 2026/236/15eko
 lekualdatze-lehiaketa](https://bon.navarra.es/es/anuncio/-/texto/2026/236/15)
 eta udal-artxiboko beste deialdiak ez ditu estaltzen. Estaldura partzialak ez
 du beste hutsunerik ez dagoela frogatzen.
+
+## Alegría-Dulantzi: udal-webgunearen TLS muga eta Arabako iragarkia (2026-12-03)
+
+Udal-direktorio ofizialak `alegria-dulantzi.eus` webgunea ematen du, baina
+hasierako orriaren eta `robots.txt` fitxategiaren HTTPS ziurtagiria ezin izan da
+baliozkotu kontsulta-ingurune honetan. Ez da balidazioa saihestu. [Arabako
+enplegu-atari ofizialak](https://enplegupublikoa.araba.eus/es/-/ayuntamiento-de-alegria-dulantzi-creacion-de-una-bolsa-de-trabajo-de-peones-de-limpieza-y-mantenimiento)
+udalaren 2026ko garbiketa eta mantentze-lanetako peoien iragarkia eta
+[BOTHA 75/2026ko oinarriak](https://www.araba.eus/botha/Boletines/2026/075/2026_075_01918_C.pdf)
+lotzen ditu. Bi iturriak HTTPS egiaztatuarekin HTTP 200 bidez eskuratu dira;
+PDFak aldi baterako kontrataziorako bi lan-poltsa eta argitalpenaren biharamunetik
+20 egun balioduneko eskaera-epea jasotzen ditu. Bi poltsa ez dira bi plaza finko,
+eta ez da azken egun absoluturik ondorioztatu. Hashak eta sarbide-muga
+`municipalities.json` fitxako `employmentPageReview` eremuan daude. 2026-12-03ko
+auditoriak `araba` iturri agregatuko fitxa bat aurkitu zuen; udalaren zuzeneko
+estaldurak `pending` jarraitzen du. Ez da scraper edo katalogo-fitxa berririk
+gehitu, eta berrikuspenak ez du gainerako deialdien edo egungo eskaintzen egoera
+frogatzen.
