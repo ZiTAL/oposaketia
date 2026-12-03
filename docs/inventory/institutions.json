@@ -3148,7 +3148,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Bizkaia Gardenako Interbiak-en giza baliabideen atala iturri ofizial gisa identifikatuta dago, baina zuzeneko kontsultak giza egiaztapeneko HTMLa itzuli du. Ez da lanpostu-deialdi eta hautaketa-agiri irakurgarrien parerik egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3160,6 +3160,18 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "officialWebsiteUrl": "https://interbiak.bizkaia.eus/",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-personnel-page-access-challenged",
+      "identityUrl": "https://www.euskadi.eus/anuncio_contratacion/servicios-limpieza-locales-oficinas-interbiak-bizkaia-s-m-p/web01-tramite/es/",
+      "identitySha256": "67304312787a82dceb39f8ee671be81b01f160263a7979537438b7fbbd59df73",
+      "officialWebsiteUrl": "https://interbiak.bizkaia.eus/",
+      "personnelPageUrl": "https://gardentasuna.bizkaia.eus/es/web/interbiak/ambito?urlTitle=giza-baliabideak",
+      "officialWebsiteResponseSha256": "d2b65b9f3159a29c4f1bf25d820f1359d9d1283d4a160cc8038deaa24e73d5fa",
+      "personnelPageResponseSha256": "a4aa8ac6694dc45dea13550c482f2517f5f289e3d427b677f255ccb17cfe6764",
+      "note": "The official Euskadi procurement record identifies Interbiak Bizkaia, S.A.M.P. (A95212510) and interbiak.bizkaia.eus; it is a services tender, not a staff call. The indexed official Bizkaia Gardena personnel page describes recruitment and says no selection process is currently running, but its direct verified-HTTPS response was HTTP 200 human-verification HTML, not the personnel content. The Interbiak homepage likewise returned HTTP 200 human-verification HTML. Both robots.txt files returned HTTP 200 plain text; the published rules do not block these public pages, but the human-verification challenge was not bypassed. Response hashes above identify the challenge pages, not verified employment content. No specific call and official selection document were directly verified, so no scraper or catalogue record was added. The index statement does not prove vacancy absence or complete employment coverage."
     }
   },
   {

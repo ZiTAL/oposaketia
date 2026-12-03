@@ -7865,3 +7865,22 @@ zuzeneko egiaztapena ordezkatzen. Ez da scraper edo katalogo-fitxarik gehitu;
 lanposturik eza. 2026-12-03ko katalogo biziaren auditorian 2.541 fitxetatik
 ez dago Zugaztelen izenarekin parekatutako fitxarik; horrek ere ez du
 deialdirik eza frogatzen.
+
+## Interbiak: langileen atalaren sarbide-muga (2026-12-03)
+
+[Euskadiko kontratazio-fitxa ofizialak](https://www.euskadi.eus/anuncio_contratacion/servicios-limpieza-locales-oficinas-interbiak-bizkaia-s-m-p/web01-tramite/es/)
+Interbiak Bizkaia, S.A.M.P. (A95212510) eta haren
+[webgunea](https://interbiak.bizkaia.eus/) identifikatzen ditu. Fitxa
+garbiketa-zerbitzuen lizitazioa da, ez langileen deialdia.
+
+[Bizkaia Gardenako giza baliabideen atala](https://gardentasuna.bizkaia.eus/es/web/interbiak/ambito?urlTitle=giza-baliabideak)
+bilaketa-indizean ageri da; indexatutako testuak ez du une honetan hautaketa
+prozesurik martxan adierazten. Hala ere, atalaren eta Interbiaken hasierako
+orriaren zuzeneko HTTPS kontsultek HTTP 200rekin giza egiaztapeneko HTMLa
+itzuli dute, ez argitaratutako edukia. Erantzunen SHA-256 balioak
+`institutions.json` fitxategian daude, erronka-orriak identifikatzeko.
+Bi domeinuetako `robots.txt` fitxategiek HTTP 200 bidez testu arrunta itzuli
+dute, baina ez da giza egiaztapena gainditu. Ez da lanpostu-deialdi eta
+hautaketa-agiri ofizialen pare zuzenean egiaztaturik aurkitu; ez da scraper
+edo katalogo-fitxarik gehitu. `pending` egoerak zuzeneko estaldura egiaztatzeko
+dagoela adierazten du, ez lanposturik eza.
