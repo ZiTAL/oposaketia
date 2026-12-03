@@ -2443,7 +2443,7 @@
     "province": "Araba / Álava",
     "reportLine": 31,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Arabako Foru Suhiltzaileak erakunde autonomoaren enplegu-atari ofiziala egiaztatu da. 2026ko sarjentu-prozesuaren oinarriak zirriborro hutsak dira; 2026ko hiru buru gainbegiraleen deialdia karrerako funtzionarioentzako zerbitzu-eginkizuna da. 2022ko suhiltzaile-deialdi bateratu historikoak ez du gaurko izen-emate irekirik frogatzen. Zuzeneko estaldura partzialki berrikusita dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -2455,6 +2455,18 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-portal-verified-no-current-external-call-with-final-bases",
+      "officialSourceUrl": "https://suhiltzaileak.araba.eus/es/portal-de-empleo",
+      "officialSourceSha256": "07ba50d29c1410c34a969278d9dcef66e8fbadf8ecd713a87848dd9ece066813",
+      "draftBasesUrl": "https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/borrador_bases_sargentos_v7_para-publicar-pdf",
+      "draftBasesSha256": "1b0a3b0cd9033661f900a0c2efa807332dca3527856bf40e1a26d327d1e5bfed",
+      "internalCallUrl": "https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/rg-convocatoria-puestos-suboficial-2026-evofin_v5",
+      "internalCallSha256": "b385213828b93c9135ff1b76c20550d3e10d65d07fceaf47cfe5331a7f9cb0eb",
+      "historicalJointCallUrl": "https://suhiltzaileak.araba.eus/documents/2160217/2160426/BOPV%2B%2B143%2B%2Bde%2Bmartes%2B26%2Bde%2Bjulio%2Bde%2B2022.pdf/7962b02b-fa58-ef83-2be2-4da6f25202af?t=1664889282956",
+      "note": "Atari ofiziala eta bi PDFak HTTP 200 bidez kontsultatu dira; robots.txt arauek bideak baimentzen dituzte. Atariak 2026ko sarjentu-prozesurako oinarrien zirriborroak balio juridikorik ez duela espresuki dio; ez da behin betiko deialdi gisa hartu. 2026ko ekainaren 1eko hiru buru gainbegiraleen deialdiko oinarriak zerbitzu-eginkizunetarako dira eta erakundeko karrerako funtzionario aktiboak bakarrik onartzen dituzte. Atariak 2022ko EAEko suhiltzaile-deialdi bateratuaren PDF ofiziala ere lotzen du, baina prozesu historikoa da eta ez du erakunde honen gaurko izen-emate irekia frogatzen. Ez da scraper-rik edo katalogo-fitxarik gehitu; horrek ez du deialdirik eza edo atariaren estaldura osoa frogatzen."
     }
   },
   {

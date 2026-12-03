@@ -8244,3 +8244,22 @@ Atariak prozedura «egiten ari» dela dio, baina horrek ez du izen-ematea irekit
 dagoenik esan nahi. Ez da lanpostuen kopururik, lan-leku zehatzik, azterketarik
 edo gai-zerrendarik asmatu. Beste poltsak eta OPEak konektore honen estalduratik
 kanpo daude; erakundea `connected-partial` gisa dago.
+
+## Arabako Foru Suhiltzaileak: enplegu-atariaren berrikuspena (2026-12-03)
+
+[Erakunde autonomoaren enplegu-atari ofiziala](https://suhiltzaileak.araba.eus/es/portal-de-empleo)
+HTTP 200 bidez kontsultatu da. Atariaren `robots.txt` arauek orri hori eta
+lotutako agiri publikoak baimentzen dituzte. Atariak 2026ko sarjentu-prozesurako
+[oinarrien zirriborroa](https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/borrador_bases_sargentos_v7_para-publicar-pdf)
+argitaratzen du, baina espresuki dio ez duela balio juridikorik; ez da behin
+betiko deialdi gisa inportatu.
+
+2026ko ekainaren 1eko [hiru buru gainbegiraleen oinarriak](https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/rg-convocatoria-puestos-suboficial-2026-evofin_v5)
+zerbitzu-eginkizunetarako dira: erakundeko karrerako funtzionario aktiboak
+bakarrik onartzen dituzte. Atariak [2022ko EAEko suhiltzaile-deialdi bateratuaren
+agiri ofiziala](https://suhiltzaileak.araba.eus/documents/2160217/2160426/BOPV%2B%2B143%2B%2Bde%2Bmartes%2B26%2Bde%2Bjulio%2Bde%2B2022.pdf/7962b02b-fa58-ef83-2be2-4da6f25202af?t=1664889282956)
+ere lotzen du, baina prozesu historikoa da. Ez da gaurko sarbide irekiko
+deialdirik behin betiko oinarriekin batera egiaztatu; ez da scraper edo
+katalogo-fitxarik gehitu. Horrek ez du lanposturik eza edo atariaren estaldura
+osoa frogatzen. Kontsultatutako orriaren eta 2026ko bi PDFen SHA-256 balioak
+`institutions.json` fitxategian daude.
