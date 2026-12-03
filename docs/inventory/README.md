@@ -8643,3 +8643,24 @@ egin dute. `visitbayonne.com` domeinuko `robots.txt` ere ezin izan da egiaztatu.
 Ez da balidazioa saihestu, scraper edo katalogo-fitxarik gehitu, ezta egungo
 lanposturik eza edo enplegu-iturriaren estaldura osoa ondorioztatu. Erakundea
 `pending` mantendu da.
+
+## GHT Navarre Côte Basque: kide-erakundeen enplegu-ataria (2026-12-03)
+
+[GHTaren webgune ofizialak](https://www.ght-navarrecotebasque.fr/) hiru osasun-
+erakunde publiko eta bi EHPAD autonomo bereizten ditu; Centre Hospitalier de
+la Côte Basque da erakunde euskarri. [«Nous rejoindre» orriak](https://www.ght-navarrecotebasque.fr/nous-rejoindre/)
+lanpostuak kide-erakundeka sailkatzen ditu. Orria eta [robots.txt](https://www.ght-navarrecotebasque.fr/robots.txt)
+HTTPS bidez zuzenean eskuratu dira (HTTP 200); robots arauek berrikusitako
+bideak baimentzen dituzte.
+
+Bi lanpostu-agiri ofizial ere zuzenean eskuratu dira (HTTP 200): [Baionako
+ospitaleko giza baliabideen kudeatzailea](https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux-2.pdf)
+(SHA-256 `90ff1ffceb81cd96337f79af68c4e4819f3d87078ced5a50670be6ceb1e8c6e3`)
+eta [Saint-Palaiseko ospitaleko sei hilabeteko RH laguntzailea](https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/04/Avis-N%C2%B01-Assistant-RH-en-CDD.pdf)
+(SHA-256 `ea4c46e804addbd316e86d1e0bb92dd8832d27a78399af059331da9e43d1eef4`).
+Lehen agiriak 2026-11-24ko hautagaitza-epe amaitua ematen du; bigarrenak ez
+du azken egun absoluturik argitaratzen. Agiriok ospitaleak izendatzen dituzte
+kontratatzaile, ez GHT bera. Horregatik ez da GHTaren izenean scraper edo
+katalogo-fitxarik gehitu; kide-erakundeen enplegu-estaldura banaka aztertu
+behar da. Berrikuspenak ez du GHTaren edo kideen deialdi guztien estaldura
+frogatzen, eta `pending` egoerak ez du lanposturik eza adierazten.
