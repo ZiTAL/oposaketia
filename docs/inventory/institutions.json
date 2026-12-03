@@ -5719,12 +5719,23 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BANATICen eta prefekturaren agirian erakunde publikoa egiaztatuta. PNR Montagne Basqueren 2025eko langile-lagapeneko akta ez da deialdi publikoa; ez da erakundearen enplegu-atari edo hautaketa-agiri egiaztaturik aurkitu. Zuzeneko estaldura pending da.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "identity-and-staff-assignment-verified-no-public-call",
+      "banaticUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque",
+      "banaticSha256": "84781a906e2477eaaa9e6da215cb806689ce14e8a1a25233fdd16be9538c3530",
+      "prefectureOrderUrl": "https://www.pyrenees-atlantiques.gouv.fr/contenu/telechargement/31606/203909/file/recueil-64-2019-094-recueil-des-actes-administratifs.pdf",
+      "prefectureOrderSha256": "9175b609be6c7d9e818cf78401f9c6b6daadee469dc0208503433519cec3598d",
+      "staffAssignmentUrl": "https://pnr-montagnebasque.com/wp-content/uploads/2025/09/5_Deliberations-CS-du-28.02.2025.pdf",
+      "staffAssignmentSha256": "058ca4f1ab6d12f111bda506a26a9ead3719915b4bcf386ef37a937ec0aaef88",
+      "note": "All three official pages or PDFs returned HTTP 200 over verified HTTPS and were read directly. BANATIC identifies the commission as public-law member SIREN 256400987 of the park syndicate. The prefecture's 2019 order gives its seat in Larceveau-Arros-Cibits. The park syndicate's 2025_05 deliberation and annex concern an existing territorial agent assigned to the park project; they are not a recruitment notice or selection bases. Searches for the commission's name and SIREN on public employment sources did not identify an attributable public call or a dedicated official employment page. No selection rules, deadline, requirements or syllabus can be inferred from these records. The review does not establish an absence of vacancies or full employment-source coverage; no scraper or catalogue record was added."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T13:05:08.042Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live catalogue audit of 2,555 calls found no organization-name match for this institution. Name matching may miss calls published under another body; zero records do not establish absence of vacancies or full source coverage."
     }
   },
   {

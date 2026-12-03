@@ -8515,3 +8515,26 @@ SHA-256 `1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d`)
 hautaketa-agiririk egiaztatu gabe, ez da scraper edo katalogo-fitxarik gehitu.
 Adibide itxi horiek ez dute egungo lanposturik eza edo estaldura osoa frogatzen;
 erakundea `pending` mantendu da.
+
+## Commission Syndicale de l’Ostabaret: nortasuna eta langile-lagapena (2026-12-03)
+
+[BANATICen erregistro ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque)
+Ostabareteko batzordea SIREN 256400987 duen erakunde publiko gisa eta PNR
+Montagne Basqueko kide gisa identifikatzen du (HTTP 200; SHA-256
+`84781a906e2477eaaa9e6da215cb806689ce14e8a1a25233fdd16be9538c3530`).
+[Prefekturaren 2019ko aginduak](https://www.pyrenees-atlantiques.gouv.fr/contenu/telechargement/31606/203909/file/recueil-64-2019-094-recueil-des-actes-administratifs.pdf#page=161)
+Larceveau-Arros-Cibitseko egoitza berresten du (HTTP 200; SHA-256
+`9175b609be6c7d9e818cf78401f9c6b6daadee469dc0208503433519cec3598d`).
+
+[PNRaren 2025_05 deliberazioak eta eranskinak](https://pnr-montagnebasque.com/wp-content/uploads/2025/09/5_Deliberations-CS-du-28.02.2025.pdf#page=25)
+(HTTP 200; SHA-256 `058ca4f1ab6d12f111bda506a26a9ead3719915b4bcf386ef37a937ec0aaef88`)
+batzordeko lehendik zegoen funtzionario baten langile-lagapena azaltzen dute.
+Ez da hautagai berriak aukeratzeko deialdia. Hiru agiriak TLS egiaztatuta
+zuzenean irakurri dira.
+
+Erakundearen izenaren eta SIRENaren araberako enplegu-bilaketetan ez da
+erakundeari esleitu ahal zaion deialdi publikorik edo bere enplegu-orri
+ofizialik egiaztatu. Ez dago egiaztatutako hautaketa-oinarri, epe, baldintza
+edo gai-zerrendarik; ez da scraper edo katalogo-fitxarik gehitu. Berrikuspenak
+ez du lanposturik eza edo enplegu-iturri guztien estaldura frogatzen, eta
+erakundea `pending` mantendu da.
