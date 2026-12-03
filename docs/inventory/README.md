@@ -8189,3 +8189,21 @@ eta haren hautaketa-oinarri ofizialen parerik zuzenean egiaztatu. Ez da
 scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du gaurko
 lanposturik eza edo enplegu-iturri guztien estaldura frogatzen. Eskuratutako
 orrien SHA-256 balioak eta sarbide-muga `institutions.json` fitxategian daude.
+
+## MUBIL Fundazioa: enplegu-iturriaren robots muga (2026-12-03)
+
+[Euskadiko fundazioen erregistro ofizialak](https://www.euskadi.eus/gobierno-vasco/-/fundacion/mubil-fundazioa/)
+MUBIL Fundazioa (F-449, G75223388) identifikatzen du. [MUBIL2026_16
+espediente ofizialak](https://www.euskadi.eus/anuncio_contratacion/mubil-fundazioa-requiere-servicio-proceso-seleccion-su-nuevo-director-tecnico-y-sus-correspondientes-anuncios-medios-principales-del-territorio/web01-tramite/es/)
+zuzendari teknikoaren hautaketa eta iragarkien zerbitzu-kontratua jasotzen du,
+eta `www.mubil.eus/es/` webgune ofiziala adierazten du. Bi orriak HTTPS
+egiaztatuarekin eskuratu dira (HTTP 200). Zerbitzu-kontratua ez da lanpostuaren
+hautaketa-deialdia.
+
+[MUBILen robots.txt fitxategiak](https://www.mubil.eus/robots.txt) `ChatGPT-User`
+agentearentzat `Disallow: /` ezartzen du (HTTP 200). Horregatik, webguneko
+enplegu-orriak eta hautaketa-agiriak ezin izan dira zuzenean irakurri, eta ez
+da araua saihestu. Ez da deialdi zehatzaren eta haren oinarri ofizialen parerik
+egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
+lanposturik eza edo enplegu-iturri guztien estaldura frogatzen. Eskuratutako
+erantzunen SHA-256 balioak `institutions.json` fitxategian daude.

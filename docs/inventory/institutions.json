@@ -3790,7 +3790,19 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "MUBIL Fundazioaren nortasuna eta 2026ko zuzendari teknikoa hautatzeko zerbitzu-kontratua egiaztatu dira. Webgune ofizialeko robots.txt fitxategiak ChatGPT-User erabiltzaile-agenteari sarbidea debekatzen dio; enplegu-ataria eta hautaketa-agiriak ezin izan dira zuzenean egiaztatu.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-site-robots-disallowed",
+      "identityUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/mubil-fundazioa/",
+      "identitySha256": "b73564e2b340e34f35a3ee0924a509c4987eb680ec0bea672232065f4b81740a",
+      "selectionServiceContractUrl": "https://www.euskadi.eus/anuncio_contratacion/mubil-fundazioa-requiere-servicio-proceso-seleccion-su-nuevo-director-tecnico-y-sus-correspondientes-anuncios-medios-principales-del-territorio/web01-tramite/es/",
+      "selectionServiceContractSha256": "e5e9986bef8cbf1a8c1ffdee4b51f4412c16839e0f821b9fb828ef1433ab33d1",
+      "officialSiteUrl": "https://www.mubil.eus/es/",
+      "robotsUrl": "https://www.mubil.eus/robots.txt",
+      "robotsSha256": "3fe6d843d172c067c971f1e0562291bcc54e5d8dec2bb7d07585b19bd1805d59",
+      "note": "Euskadiko fundazioen erregistro ofizialak MUBIL Fundazioa (F-449, G75223388) identifikatzen du. Kontratazio-atari ofizialeko MUBIL2026_16 espedienteak zuzendari teknikoa hautatzeko eta iragarkiak argitaratzeko zerbitzu-kontratua jasotzen du, eta www.mubil.eus/es/ webgune ofizial gisa adierazten du. Bi orriak HTTP 200 bidez eskuratu dira HTTPS ziurtagiria egiaztatuta. MUBILen robots.txt fitxategia ere HTTP 200 bidez eskuratu da, baina ChatGPT-User agentearentzako Disallow: / arauak webguneko enplegu-orriak eta hautaketa-agiriak irakurtzea eragozten du; ez da araua saihestu. Zerbitzu-kontratua ez da lanpostuaren hautaketa-deialdia. Ez da deialdi zehatzaren eta haren oinarri ofizialen parerik egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-iturri guztien estaldura frogatzen."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
