@@ -8966,3 +8966,27 @@ Ez da udal-langileen deialdirik bere hautaketa-agiri ofizialekin egiaztatu;
 ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending`
 jarraitzen du. Berrikuspenak eta BONeko 90 eguneko bilketa agregatuak ez dute
 lanposturik eza edo udal-enpleguaren estaldura osoa frogatzen.
+
+## Oloron-Sainte-Marieko sous-prefektura: lanlekuaren lurralde-muga (2026-12-03)
+
+[Departamenduko sous-prefekturaren orriak](https://www.pyrenees-atlantiques.gouv.fr/Services-de-l-Etat/Prefecture-et-sous-prefectures/Sous-prefectures-de-Bayonne-et-d-Oloron-Sainte-Marie/Sous-prefecture-d-Oloron-Sainte-Marie2)
+Olorongo bulegoa identifikatzen du. [Prefekturaren kontratazio-orriak](https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours)
+prefektura eta sous-prefekturetako eskaintzak
+[Choisir le service public](https://choisirleservicepublic.gouv.fr/)
+atarira bideratzen ditu. Atari ofizialeko
+[MINT_BA064ATA-127934 fitxak](https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BA064ATA-127934/)
+Olorongo sous-prefektura adierazten du lanleku gisa, eta 2026-11-30eko
+hautagaitza-epea argitaratzen du; berrikuspen-egunean epea amaituta zegoen.
+Oloron-Sainte-Marie ez dago inbentarioko Iparraldeko 158 communeen artean.
+Txostenean erakundea Iparraldeko multzoan agertzeak ez du lanpostu hori
+Iparraldekoa bihurtzen.
+
+Nortasun-orria, kontratazio-orria, fitxa eta atariko `robots.txt` HTTP 200
+bidez eskuratu dira HTTPS ziurtagiria egiaztatuta. Prefekturako `robots.txt`
+eskaerak HTTP 404 itzuli du. Atariko arauek fitxaren PDF deskargaren bidea
+(`/wp-content/uploads/pdf-offers/`) baztertzen dute; ez da PDFa kontsultatu.
+Fitxak ministerioaren mugikortasun-formulario orokorra lotzen du, baina ez da
+hautaketa-oinarri edo gai-zerrenda bereizirik egiaztatu. SHA-256 balioak
+`institutions.json` fitxan daude. Ez da lurralde barruko deialdirik edo
+scraper-rik gehitu; berrikuspenak ez du Iparraldeko lanposturik eza edo
+kontratazio-estaldura osoa frogatzen.

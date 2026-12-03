@@ -6646,12 +6646,25 @@
     "province": null,
     "reportLine": 87,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Sous-prefekturaren nortasuna eta departamenduko enplegu-iturria egiaztatu dira. Egiaztatutako Olorongo eskaintza Iparraldetik kanpo dago; ez da inbentarioko lurraldeko deialdirik hautaketa-agiri ofizialekin egiaztatu. Estaldura pending.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-referral-out-of-scope-workplace",
+      "identityUrl": "https://www.pyrenees-atlantiques.gouv.fr/Services-de-l-Etat/Prefecture-et-sous-prefectures/Sous-prefectures-de-Bayonne-et-d-Oloron-Sainte-Marie/Sous-prefecture-d-Oloron-Sainte-Marie2",
+      "identitySha256": "2ad70b8f924f649e3c2dff0fce3bb3a8791c0a846b9b768a08cbf39ee244bed5",
+      "officialSourceUrl": "https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours",
+      "officialSourceSha256": "2e9035fd338766e46738d1505694a6d558d953f90af4a9c42378625de63fc09c",
+      "listingUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BA064ATA-127934/",
+      "listingSha256": "19bcf9894bb167a9fcb2ae1a4c2fbb100ed50d105c6029aa38a44d705d2e523e",
+      "listingRobotsUrl": "https://choisirleservicepublic.gouv.fr/robots.txt",
+      "listingRobotsSha256": "fd4c42cdd211b78a0066bd37c9c3fb4853fc4d8919072f713d7b7a9769f16174",
+      "note": "The prefecture's official recruitment page directs applicants for prefecture and sous-prefecture jobs to Choisir le service public. The official listing MINT_BA064ATA-127934 names the Préfecture des Pyrénées Atlantiques as employer and the Sous-préfecture d'Oloron Sainte-Marie as workplace; its application deadline was 30 November 2026, already past at review. Oloron-Sainte-Marie is outside the inventory's 158 Iparralde communes, despite this institution's grouping in the original report. The listing's downloadable PDF is under /wp-content/uploads/pdf-offers/, which the portal's robots.txt disallows, so it was not retrieved. The listing links a generic Interior Ministry mobility form, but no separate selection rules or syllabus were verified. The identity page, recruitment page, listing and listing robots.txt returned HTTP 200 over certificate-verified HTTPS; the prefecture robots.txt returned HTTP 404. No in-scope call or scraper was added. This review does not prove absence of Iparralde jobs or complete recruitment coverage."
     }
   },
   {
