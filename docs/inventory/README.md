@@ -8013,3 +8013,22 @@ zehatz baten eta hautaketa-agiri ofizialen pare zuzenean egiaztaturik aurkitu;
 ez da scraper edo katalogo-fitxarik gehitu. Erantzunen hashak eta sarbide-mugak
 `institutions.json` fitxategian daude. `pending` egoerak ez du lanposturik eza
 frogatzen.
+
+## Gipuzkoa Zainduz: gerentearen hautaketaren iturri-muga (2026-12-03)
+
+[BORMEren erregistro ofizialak](https://www.boe.es/borme/dias/2026/02/19/pdfs/BORME-A-2026-34-20.pdf)
+Gipuzkoa Zainduz SA eta Gipuzkoako Foru Aldundia bazkide bakar gisa
+identifikatzen ditu. [Euskadiko kontratazio-atari ofizialak](https://www.euskadi.eus/anuncio_contratacion/proceso-selectivo-gerente-gipuzkoa-zainduz/expcm506519/web01-tramite/es/)
+gerentearen hautaketa egiteko kanpoko zerbitzu-kontratua erakusten du
+(2026203-SA, Batea), baina espedientean ez dago fitxategirik. Zerbitzu-kontratua
+ez da lanpostuaren deialdia edo hautaketa-oinarria. Gerentearen iragarkiaren
+hirugarrenen kopiak aurkitu dira; ez dira agiri ofizialen ordezkotzat hartu.
+
+Sozietatearen bazkideak aukeratzeko albisteetan aipatutako
+`www.gipuzkoazainduz.eus` webgune hautagaiaren HTTPS ziurtagiria ezin izan da
+egiaztatu, `www`rekin eta gabe; `robots.txt` ere ezin izan da kontsultatu.
+Ziurtagiriaren egiaztapena ez da saihestu. Egoitza berriak eraiki eta kudeatzeko
+bazkide-deialdiak ez dira langileen hautaketa. Ez da lanpostu zehatz baten eta
+haren hautaketa-agiri ofizialen parerik egiaztatu; ez da scraper edo katalogo-
+fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estaldura egiaztatzeko
+dagoela adierazten du, ez lanposturik eza.

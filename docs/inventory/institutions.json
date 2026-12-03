@@ -3601,7 +3601,17 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BORMEk Gipuzkoa Zainduz SA eta foru-aldundiaren jabetza bakarra egiaztatzen ditu. Gerentearen hautaketarako zerbitzu-kontratu ofiziala aurkitu da, baina ez deialdiaren hautaketa-agiri ofizialik. Hautagai den webgunearen HTTPS ziurtagiria ezin izan da egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-source-unverified",
+      "officialIdentityUrl": "https://www.boe.es/borme/dias/2026/02/19/pdfs/BORME-A-2026-34-20.pdf",
+      "officialProcurementUrl": "https://www.euskadi.eus/anuncio_contratacion/proceso-selectivo-gerente-gipuzkoa-zainduz/expcm506519/web01-tramite/es/",
+      "officialProcurementSha256": "7f03523e0225ac5c61bd4730fefb099ba2277e0f8028371a2ae911d9859b09bd",
+      "candidateWebsiteUrl": "https://www.gipuzkoazainduz.eus/",
+      "candidateWebsiteMentionUrl": "https://3seuskadi.eus/noticia/gipuzkoa-zainduz-inicia-su-despliegue-con-las-dos-primeras-convocatorias-para-impulsar-nuevas-infraestructuras-de-cuidados-en-iraurgi-y-deba-kosta/",
+      "note": "The 2026-02-19 BORME registration identifies Gipuzkoa Zainduz SA, its 2026-01-19 start, and Diputación Foral de Gipuzkoa as sole shareholder. The official Euskadi procurement page returned HTTP 200 over verified HTTPS and records contract 2026203-SA for an external manager selection service awarded to Batea; it says there are no files. This is a service contract, not the staff call or its selection rules. Third-party copies of a manager advertisement were found, but no matching official selection documents were verified. A candidate Gipuzkoa Zainduz website mentioned in coverage of the company's partner-selection notices failed HTTPS certificate validation with and without www, including robots.txt; validation was not disabled. Those partner notices concern construction and operation of care facilities, not staff recruitment. No employment portal, specific staff call, or official selection document pair was verified, so no scraper or catalogue record was added. This review does not prove vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
