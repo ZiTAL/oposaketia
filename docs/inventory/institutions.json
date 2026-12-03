@@ -5913,7 +5913,16 @@
     "province": null,
     "reportLine": 79,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Erakundearen nortasuna, Baionako egoitza eta enplegu-ataria egiaztatu dira. Ikusitako eskaintzak Iparraldetik kanpo daude; zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin du. Iparraldeko deialdi eta hautaketa-agiri ofizialen bikotea egiaztatu gabe dago; estaldura pending.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-portal-tls-inaccessible-no-local-call",
+      "identityUrl": "https://lannuaire.service-public.gouv.fr/gouvernement/00404640-c3f6-4e68-ba40-6cc88f865eff",
+      "localOfficeUrl": "https://www.nouvelle-aquitaine.ars.sante.fr/system/files/2020-01/ARS_Carte_ARS_NA_DD_adresses_09_01_2019.pdf",
+      "officialSourceUrl": "https://ars-nouvelle-aquitaine-recrute.talent-soft.com/offre-de-emploi/liste-offres.aspx",
+      "departmentFilterUrl": "https://ars-nouvelle-aquitaine-recrute.talent-soft.com/offre-de-emploi/liste-offres.aspx?changefacet=1&facet_JobDepartment=242&facet_JobRegion=-2391",
+      "note": "Service-Public-en direktorioak ARS Nouvelle-Aquitaine erakunde publikoa eta haren webgunea identifikatzen ditu; ARSren mapa ofizialak Baionako egoitza ere jasotzen du. Enplegatzailearen marka daraman Talentsoft atariko web bidezko kontsultan bost eskaintza ageri ziren, Tulle, Bordeaux, Limoges eta Poitiers kokapenekin; ez da Iparraldeko lanposturik egiaztatu. Pyrénées-Atlantiques (64) iragazkiaren web bidezko orriak zero emaitza erakutsi zuen, baina kontsulta hori ez da estaldura osoaren froga. 2026-6503 DD64 artxiboko eskaintza Paun zegoen: departamendu-izena ez da nahikoa Iparraldeko kokapena ondorioztatzeko. Talentsoft atariko orrira eta robots.txt fitxategira egindako zuzeneko HTTPS kontsultek ziurtagiriaren balidazioan huts egin dute (Basic Constraints of CA cert not marked critical). Ez da TLS balidazioa saihestu, ezta Iparraldeko deialdi eta hautaketa-agiri ofizialen parerik egiaztatu ere. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza frogatzen."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

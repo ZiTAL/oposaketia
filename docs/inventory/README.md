@@ -8392,3 +8392,25 @@ ziurtagiri-katearen balidazioan huts egin dute (`unable to get local issuer
 certificate`), `robots.txt` barne. Ez da balidazioa saihestu, scraper edo
 katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
 enplegu-estaldura osoa frogatzen.
+
+## ARS Nouvelle-Aquitaine: Baionako egoitza eta enplegu-atariaren muga (2026-12-03)
+
+[Service-Public-en direktorioak](https://lannuaire.service-public.gouv.fr/gouvernement/00404640-c3f6-4e68-ba40-6cc88f865eff)
+ARS Nouvelle-Aquitaine erakunde publikoa eta haren webgunea identifikatzen ditu.
+[ARSren mapa ofizialak](https://www.nouvelle-aquitaine.ars.sante.fr/system/files/2020-01/ARS_Carte_ARS_NA_DD_adresses_09_01_2019.pdf)
+Pyrénées-Atlantiques-eko delegazioaren Baionako eta Paueko egoitzak bereizten ditu.
+
+[Enplegatzailearen marka daraman atariaren zerrendan](https://ars-nouvelle-aquitaine-recrute.talent-soft.com/offre-de-emploi/liste-offres.aspx)
+web bidez ikusitako bost eskaintzak Tulle, Bordeaux, Limoges eta Poitiersen
+kokatuta zeuden. [64 departamenduko iragazkiak](https://ars-nouvelle-aquitaine-recrute.talent-soft.com/offre-de-emploi/liste-offres.aspx?changefacet=1&facet_JobDepartment=242&facet_JobRegion=-2391)
+zero emaitza erakutsi zuen kontsultan. Atariaren artxiboko DD64 eskaintza
+2026-6503 Paun zegoen; departamenduko izena ez da Iparraldeko lanpostuaren
+froga. Zerrendak aldakorrak dira, eta emaitza horiek ez dute hutsik dauden
+lanpostuen eza edo atariaren estaldura osoa frogatzen.
+
+Enplegu-atarirako eta haren `robots.txt` fitxategirako zuzeneko HTTPS
+kontsultek ziurtagiriaren balidazioan huts egin dute (`Basic Constraints of
+CA cert not marked critical`). Ez da balidazioa saihestu. Ez da Iparraldean
+kokatutako deialdiaren eta hautaketa-agiri ofizialen parerik egiaztatu;
+ez da scraper edo katalogo-fitxarik gehitu. Erakundearen `pending` egoera
+mantendu da.
