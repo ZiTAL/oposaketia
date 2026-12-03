@@ -8538,3 +8538,23 @@ ofizialik egiaztatu. Ez dago egiaztatutako hautaketa-oinarri, epe, baldintza
 edo gai-zerrendarik; ez da scraper edo katalogo-fitxarik gehitu. Berrikuspenak
 ez du lanposturik eza edo enplegu-iturri guztien estaldura frogatzen, eta
 erakundea `pending` mantendu da.
+
+## Commission Syndicale du Pays de Soule: langile-lagapenaren agiriak (2026-12-03)
+
+[BANATICen erregistro ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque)
+Pays de Souleko batzordea 256401068 SIRENeko erakunde publiko gisa identifikatzen
+du, PNR Montagne Basqueko kideen artean. [PNRaren 2024_14 ebazpenak eta
+eranskinek](https://pnr-montagnebasque.com/wp-content/uploads/2025/09/2_Deliberations-CS-du-12.06.2024.pdf#page=50)
+batzordeko bi langile lehendik kontratatuak parkearen proiektura lagatzea
+jasotzen dute. [2025_11 ebazpenak](https://pnr-montagnebasque.com/wp-content/uploads/2025/11/8_Deliberations-CS-du-10.10.2025.pdf#page=5)
+lagapen horietako bat aldatzen du. Agiriok ez dira hautagai berriak aukeratzeko
+deialdiak, ezta hautaketa-oinarri edo gai-zerrendak ere.
+
+Hiru iturri ofizialen edukia web-indizean irakurri da. Worktree honetatik
+egindako HTTPS kontsulta zuzenek ziurtagiriaren balidazioan huts egin dute
+(`Basic Constraints of CA cert not marked critical`); `cspsoule.fr` host
+hautagaiak TLS konexioa itxi du. Ez da TLS balidazioa saihestu. Batzordearen
+izenaren eta SIRENaren araberako bilaketek ez dute deialdi publiko esleigarririk
+edo enplegu-atari propio irisgarririk egiaztatu. Ez da epe, betekizun edo
+gai-zerrendarik ondorioztatu, eta ez da scraper edo katalogo-fitxarik gehitu.
+`pending` egoerak ez du lanposturik eza edo iturrien estaldura osoa frogatzen.

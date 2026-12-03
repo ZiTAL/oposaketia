@@ -5745,12 +5745,20 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "BANATICek 256401068 SIRENeko erakunde publiko gisa identifikatzen du. PNR Montagne Basqueko 2024ko eta 2025eko agiri ofizialek lehendik dauden langileen lagapena jasotzen dute, ez hautaketa-deialdia. Ez da egiaztatu deialdi publiko esleigarririk edo enplegu-atari propio irisgarririk; zuzeneko HTTPS kontsultak TLS ziurtagiriaren balidazioan huts egin du. Ez da scraper edo katalogo-fitxarik gehitu; hutsuneak ez du lanposturik eza frogatzen.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "identity-and-staff-assignment-verified-employment-source-unverified",
+      "banaticUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque",
+      "staffAssignment2024Url": "https://pnr-montagnebasque.com/wp-content/uploads/2025/09/2_Deliberations-CS-du-12.06.2024.pdf",
+      "staffAssignment2025Url": "https://pnr-montagnebasque.com/wp-content/uploads/2025/11/8_Deliberations-CS-du-10.10.2025.pdf",
+      "note": "BANATIC's public-law member table identifies the commission as SIREN 256401068. The park syndicate's 2024_14 resolution assigns two existing commission employees to the park project; the 2025_11 resolution amends one assignment. These are not recruitment notices, selection bases or syllabi. The official BANATIC page and both official PDFs were readable through the web index, but direct HTTPS fetches from this worktree failed certificate verification (Basic Constraints of CA cert not marked critical); the candidate cspsoule.fr host also ended its TLS handshake. Searches by institution name and SIREN did not establish an attributable public call or a usable dedicated employment page. No deadline, requirements or vacancy absence can be inferred, and this review does not establish full employment-source coverage."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-03T13:08:38.469Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live catalogue audit of 2,555 calls found no organization-name match for this institution. Name matching may miss calls published under another body; zero records do not establish absence of vacancies or full source coverage."
     }
   },
   {
