@@ -7884,3 +7884,25 @@ dute, baina ez da giza egiaztapena gainditu. Ez da lanpostu-deialdi eta
 hautaketa-agiri ofizialen pare zuzenean egiaztaturik aurkitu; ez da scraper
 edo katalogo-fitxarik gehitu. `pending` egoerak zuzeneko estaldura egiaztatzeko
 dagoela adierazten du, ez lanposturik eza.
+
+## BiscayTIK: langileen atalaren sarbide-muga (2026-12-03)
+
+[Euskadiko fundazioen erregistroak](https://www.euskadi.eus/fundacion/fundacion-biscaytik-biscaytik-fundazioa/web01-ejeduki/es/)
+Fundación BiscayTIK (F-236, G95555850) eta
+[haren webgunea](https://www.biscaytik.eus/) identifikatzen ditu. Bi orriak
+HTTPS egiaztatuarekin eskuratu dira (HTTP 200); SHA-256 balioak
+`institutions.json` fitxategian daude. Hasierako orriko berrikusitako
+nabigazioak ez du enplegu-atalik erakutsi.
+
+[Bizkaia Gardenako giza baliabideen atalak](https://gardentasuna.bizkaia.eus/es/web/biscaytik/ambito?urlTitle=giza-baliabideak)
+bilaketa-indizean azaltzen du fundazioaren lanpostuak prentsan eta kanpoko
+hautaketa-enpresaren webgunean argitaratzen direla. Indizeak eskaintza irekirik
+ez dagoela ere dio, baina ez da egungo egoeraren zuzeneko egiaztapena. Atalaren
+eta [robots.txt fitxategiaren](https://gardentasuna.bizkaia.eus/robots.txt)
+zuzeneko HTTPS kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute,
+ez argitaratutako edukia edo robots arauak. Ez da erronka gainditu.
+
+Ez da deialdi zehatz baten eta haren hautaketa-agiri ofizialen pare
+egiaztaturik aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending`
+egoerak zuzeneko estaldura egiaztatzeko dagoela adierazten du, ez lanposturik
+eza.

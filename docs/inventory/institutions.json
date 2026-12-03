@@ -3303,7 +3303,20 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Euskadiko fundazioen erregistroak BiscayTIK eta haren webgunea identifikatzen ditu. Bizkaia Gardenako langileen atala bilaketa-indizean ageri da, baina zuzeneko kontsultak giza egiaztapeneko orria itzuli du. Ez da hautaketa-deialdi zehatzik eta haren agiri ofizialik egiaztatu; zuzeneko estaldura pending dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-03",
+      "status": "official-employment-page-access-blocked",
+      "officialIdentityUrl": "https://www.euskadi.eus/fundacion/fundacion-biscaytik-biscaytik-fundazioa/web01-ejeduki/es/",
+      "officialIdentitySha256": "8e5c82f1220ea431be0132265b6c044c7a241a37f7ef044ce188ac9b2cf01e3e",
+      "officialHomepageUrl": "https://www.biscaytik.eus/",
+      "officialHomepageSha256": "443e7c74c00ad1acd5cdd123c7931e63f1f6db6ce6fbcee3c003efaf16bf680b",
+      "officialEmploymentUrl": "https://gardentasuna.bizkaia.eus/es/web/biscaytik/ambito?urlTitle=giza-baliabideak",
+      "employmentResponseSha256": "b5d14288b509954b5dfcbed31b0518b0d971daa813442ef97fe1d4a31bd6cc08",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsResponseSha256": "b5743de8e4ad2835165846ec549910d5c083c14e3e0037f265c0409662e998b1",
+      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundación BiscayTIK (F-236, G95555850) and biscaytik.eus. The official homepage also returned HTTP 200; its reviewed navigation did not expose a recruitment link. Bizkaia Gardena's indexed human-resources page describes recruitment through newspaper notices and an external selection firm, and displays a no-open-offers statement, but that indexed snapshot is not a current vacancy check. Direct HTTPS requests to the employment page and its robots.txt returned HTTP 200 human-verification HTML instead of the published content or robots rules. The challenge was not bypassed. No specific staff call and its official selection documents were verified together, so no scraper or catalogue record was added. This review does not prove vacancy absence or complete employment coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
