@@ -8712,6 +8712,15 @@
       "reviewedNotice": "https://bon.navarra.es/es/anuncio/-/texto/2026/164/38",
       "reviewedNoticeSha256": "976d52b842ab718c8f5eef2806f3b9f07f76a65bfc8998e676136a4847d6da5b",
       "note": "The municipal site links to an electronic notice board, but its robots.txt disallows automated access. The reviewed BON notice awards a taxi service licence, not a municipal staff post. No municipal employment call with official selection documents was verified; this does not establish that no vacancies exist."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.murieta.org/",
+      "outcome": "official-notice-board-not-crawlable-no-call-verified",
+      "officialNoticeBoard": "https://murieta.sedelectronica.es/board/",
+      "noticeBoardRobotsUrl": "https://murieta.sedelectronica.es/robots.txt",
+      "reviewedBonNotice": "https://bon.navarra.es/es/anuncio/-/texto/2026/164/38",
+      "note": "The municipal home page links directly to the electronic notice board, but the board's robots.txt disallows /* (apart from /, /info and /info.0), preventing automated review of its notices. The reviewed BON notice is a taxi licence competition, not a public staff selection call. No official Murieta employment call with selection documents was verified, so direct employment coverage remains pending; this does not establish that no vacancies exist."
     }
   },
   {
