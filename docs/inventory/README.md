@@ -1,5 +1,30 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Iruraiz-Gauna: 2025eko zerbitzu anitzeko operarioa (2026-12-04)
+
+[BOTHA 77/2025eko 2025-02040 iragarkiak](https://www.araba.eus/BOTHA/Boletines/2025/077/2025_077_02040_C.pdf)
+(HTTP 200, 5 orrialde; SHA-256 `d1dcfb09434edd0588a50e7f3f0da153eab34688d3891f412f0d5ab9bb21ee98`)
+pertsona bat aldi baterako kontratatzeko deialdia eta hautaketa-oinarriak jasotzen
+ditu. [BOTHA 22/2026ko 2026-00450 zuzenketak](https://www.araba.eus/botha/Boletines/2026/022/2026_022_00450_C.pdf)
+(HTTP 200, orrialde bat; SHA-256 `026382b0a12861acdaadbdd91bafbee9955d3e59747c7ff7a6a1a2e6cbc9012a`)
+«alguacil/a» izena «operario/a de servicios múltiples» izenera aldatzen du.
+Oinarriek eskolatze-ziurtagiria edo baliokidea, B gidabaimena eta PL2 eskatzen
+dituzte. Lehiaketa-oposizioak bi ariketa baztertzaile ditu eta esperientzia
+baloratzen du; ez du gai-zerrenda zenbakiturik argitaratzen. Lan-poltsa ere
+eratuko da aldi baterako beharretarako.
+
+2025-07-09an argitaratutako oinarriek eskabideak ekainaren 30eko 14:00ak arte
+aurkezteko diote, urterik zehaztu gabe. Epea argitalpena baino lehen agertzen
+denez, `iruraiz-gauna-services-2025` konektoreak itxita markatzen du baina ez
+du azken egun absoluturik finkatzen. Bi PDFak HTTPS ziurtagiria egiaztatuta
+irakurri dira; [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt)
+(HTTP 200; SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+fitxategiak haien bideak baimentzen ditu. Konektoreak deialdi historiko hori
+bakarrik estaltzen du. Udal-webgunea, beste prozesuak eta gaurko lanpostu
+hutsak ez dira egiaztatu; zuzeneko udal-estaldura `pending` da.
+Iturri isolatuaren benetako exekuzioak fitxa bat eta zero gorabehera eman ditu;
+inbentario-auditoriak 895 sarrera mantendu ditu, katalogo osoa hedatu gabe.
+
 ## Kuartango: 2024ko bitarteko idazkaritza-kontu-hartzailetzako lan-poltsa (2026-12-04)
 
 [BOTHA 64/2024ko 2024-01733 PDF ofizialak](https://www.araba.eus/botha/Boletines/2024/064/2024_064_01733_C.pdf)
