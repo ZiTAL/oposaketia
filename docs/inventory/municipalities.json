@@ -14639,12 +14639,14 @@
     "name": "Laguardia",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01031",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "laguardia-operarios-2026"
+    ],
+    "note": "BOTHA 21/2026ko eta BOE-A-2026-5258ko bi operarioen deialdia eta oinarriak egiaztatu dira. Konektoreak deialdi historiko hori bakarrik estaltzen du; udalaren beste prozesuak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14655,12 +14657,25 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 5,
+      "auditedAt": "2026-12-04",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "laguardia-operarios-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source inventory audit of the verified BOTHA 2026-00398 call. The earlier five aggregate Euskadi matches remain a partial historical observation, not five verified direct municipal calls or full employment coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://enplegupublikoa.araba.eus/es/-/convocatoria-y-bases-para-cubrir-dos-plazas-de-operario-ayuntamiento-laguardia",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "5c0a310f2efc513af67176f17fbd570a1ec107a028557846927c6b5b8fae3b8e",
+      "officialSourceUrl": "https://www.araba.eus/botha/Boletines/2026/021/2026_021_00398_C.pdf",
+      "officialSourceSha256": "e8224513835a6cd84d2173765ab258ea3e08392cc5cc3a583793e86978900b71",
+      "officialSourcePages": 14,
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5258",
+      "boePageSha256": "adbbbe5f2c01625558b977542132e3388fecdb92a71d5400942a56f3817f03e8",
+      "municipalWebsiteUrl": "https://www.laguardia.eus/",
+      "note": "The Álava public-employment portal links directly to the official 14-page BOTHA 21/2026 PDF, announcement 2026-00398; the BOE resolution BOE-A-2026-5258 confirms two permanent labour operario/a posts by open concurso-oposición and publication on 6 March 2026. The bases require a school-attendance certificate or equivalent and enumerate 12 exam topics. The B driving licence and Basque are scored merits; PL1 has no elapsed mandatory date. The 20-working-day application period after BOE publication is closed, with no absolute deadline inferred. A September 2026 BOTHA notice published a provisional admissions list. BOTHA robots.txt permits the bases path. This review covers only the 2026-00398 call, not the 2025 operario or auxiliary-administrative notices, the full municipal website or notice board, subsequent results, or current vacancies. Whether the 2025 operario notices concern the same posts was not established. The earlier five aggregate Euskadi matches are retained as a partial observation, not five verified direct calls."
     }
   },
   {
