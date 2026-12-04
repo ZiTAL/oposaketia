@@ -6508,7 +6508,16 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Gizarte Segurantzaren enplegu-atari ofiziala eta EAEko TGSSko lanpostuak jasotzen dituen BOEko lehiaketa egiaztatu dira. Lehiaketa funtzionarioen lanpostu-hornidurarako da, ez sarbide libreko hautaketa. Ez da EAEko TGSSko destino zehatza eta sarbide libreko hautaketa-agiriak dituen deialdirik egiaztatu; lurralde-estaldura egiaztatzeko dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-general-source-verified-no-territorial-public-entry-call",
+      "officialSourceUrl": "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/9950",
+      "ministrySourceUrl": "https://www.inclusion.gob.es/web/oposicionesseguridadsocial",
+      "mobilitySourceUrl": "https://inclusion.gob.es/movilidad-funcionarios",
+      "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3113",
+      "note": "The Social Security public-employment portal lists national corps and process pages, not a TGSS/Euskadi-specific public-entry vacancy list. The ministry's recruitment page likewise describes national corps and its 2026 public-employment offer as upcoming calls. BOE-A-2026-3113 (published 2026-02-11) is an official general competition for provision of Social Security Administration posts; its annex lists TGSS destinations in Araba/Álava, Bizkaia and Gipuzkoa, and its participation bases address existing civil servants. The ministry lists this proceeding under civil-servant mobility. Those posts therefore do not establish an open-entry TGSS call. No public-entry call with official selection documents and an explicit TGSS destination in Euskadi was verified in this bounded review. No call, deadline, qualification or syllabus was imported; absence of vacancies and full coverage are not inferred."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
