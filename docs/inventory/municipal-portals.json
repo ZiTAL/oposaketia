@@ -485,11 +485,15 @@
     {
       "id": "municipality-arraia-maeztu",
       "name": "Arraia-Maeztu",
-      "homepage": "https://www.arraia-maeztu.org/",
-      "status": "unavailable",
-      "candidates": [],
-      "checkedAt": "2026-11-18T15:00:42.195Z",
-      "error": "The operation was aborted due to timeout"
+      "homepage": "https://www.arraia-maeztu.eus/",
+      "status": "candidates-found",
+      "candidates": [
+        {
+          "title": "Bolsa de socorristas/taquilleros 2026",
+          "url": "https://www.arraia-maeztu.eus/convocatoria-bolsa-de-trabajo-de-socorristas-y-taquilleros-verano-2026/"
+        }
+      ],
+      "checkedAt": "2026-12-04T00:00:00.000Z"
     },
     {
       "id": "municipality-arrankudiaga",

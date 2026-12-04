@@ -14846,12 +14846,12 @@
     "name": "Arraia-Maeztu",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01037",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["arraia-maeztu-pools-2026"],
+    "note": "2026ko Zumaldeko igerilekuetako sorosle/txarteldegiko langileen lan-poltsaren udal-orri eta oinarri ofizialak egiaztatu dira. Eskabide-datak kontraesanean daude; konektoreak deialdi historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.815Z",
@@ -14863,10 +14863,22 @@
       "error": "The operation was aborted due to timeout"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": ["arraia-maeztu-pools-2026"],
+      "matching": "Single-source audit of the verified historical pool; no complete municipal coverage is implied."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.arraia-maeztu.eus/convocatoria-bolsa-de-trabajo-de-socorristas-y-taquilleros-verano-2026/",
+      "outcome": "single-historical-pool-verified",
+      "pageSha256": "67c4883f7fad2997c386d9b287a37d7ef3a8db48314515b5055f0b074297b8f0",
+      "officialSourceUrl": "https://www.arraia-maeztu.eus/wp-content/uploads/2026/04/Bases-socorristas-y-taquilleros-Parque-Zumalde_.pdf",
+      "officialSourceSha256": "c1d317e7811ef0474098a534bbe7961521d44a2ebcde5250641a5e2dacf963a8",
+      "bandoUrl": "https://www.arraia-maeztu.eus/wp-content/uploads/2026/04/bando-bolsa-socorristas-y-taquilleros.pdf",
+      "bandoSha256": "473d0c4519d53b57ebe6a040796abf61fde918bf999c9fd503a0c7565d13572e",
+      "robotsSha256": "bcfdbdee552de9b32ec7b076868d99388d2ea5f2807a6fc4ef228e78b2b1be9b",
+      "note": "The Euskadi official municipality directory currently identifies www.arraia-maeztu.eus, superseding its earlier .org web reference. The municipal article returned HTTP 200 over certificate-validated HTTPS and links an official selection-bases PDF (HTTP 200, SHA-256 above) and a scanned notice PDF (HTTP 200, SHA-256 above). The bases establish a 2026 temporary lifeguard/ticket-office pool for Zumalde, require an official lifeguard qualification and IVAP PL1, PL2 or PL3 or equivalent, and specify selection solely by merits with no exam syllabus. The municipal article and the signed, visually inspected notice say applications run 13–24 May; the bases say 13–24 April. No definitive application deadline is inferred from these conflicting official documents; the historical 2026 season is closed. The bases mention two selected people but the pool does not guarantee two contracts, so the record does not count fixed positions. The image-only notice was visually inspected; page 2 states the May dates and is signed on 8 April 2026. Municipal robots.txt returned HTTP 200 and permits the article and upload paths. This scraper covers only this historical pool, not all municipal calls or current vacancies. The prior zero aggregate matches were only a partial observation."
     }
   },
   {

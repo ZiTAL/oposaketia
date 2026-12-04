@@ -1,5 +1,29 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Arraia-Maeztu: Zumaldeko 2026ko igerilekuetako lan-poltsa (2026-12-04)
+
+[Udalaren deialdi-orriak](https://www.arraia-maeztu.eus/convocatoria-bolsa-de-trabajo-de-socorristas-y-taquilleros-verano-2026/)
+(HTTP 200; SHA-256 `67c4883f7fad2997c386d9b287a37d7ef3a8db48314515b5055f0b074297b8f0`)
+[oinarriak](https://www.arraia-maeztu.eus/wp-content/uploads/2026/04/Bases-socorristas-y-taquilleros-Parque-Zumalde_.pdf)
+(HTTP 200; SHA-256 `c1d317e7811ef0474098a534bbe7961521d44a2ebcde5250641a5e2dacf963a8`)
+eta [eskaneatutako bandoa](https://www.arraia-maeztu.eus/wp-content/uploads/2026/04/bando-bolsa-socorristas-y-taquilleros.pdf)
+(HTTP 200; SHA-256 `473d0c4519d53b57ebe6a040796abf61fde918bf999c9fd503a0c7565d13572e`)
+lotzen ditu. Oinarriek 2026ko ekainaren 12tik irailaren 6ra Zumaldeko
+igerilekuetan aritzeko aldi baterako sorosle/txarteldegiko langileen lan-poltsa
+ezartzen dute. Sorosle-titulu ofiziala eta IVAPeko PL1, PL2 edo PL3 (edo
+baliokidea) eskatzen dituzte. Hautaketa merezimendu-lehiaketa da, azterketako
+gai-zerrendarik gabe; poltsak ez ditu bi kontratu bermatzen.
+
+Udal-orriak eta ikusiz irakurritako bando sinatuak maiatzaren 13tik 24ra
+arteko eskabide-epea diote; oinarriek, berriz, apirilaren 13tik 24ra artekoa.
+`arraia-maeztu-pools-2026` konektoreak ez du azken egun bakarra finkatzen,
+eta amaitutako deialdi historiko hori bakarrik estaltzen du. Bandoa irudi
+bidezko PDFa da; bigarren orrian maiatzeko datak eta 2026-04-08ko sinadura daude.
+[Udaleko `robots.txt`](https://www.arraia-maeztu.eus/robots.txt) (HTTP 200;
+SHA-256 `bcfdbdee552de9b32ec7b076868d99388d2ea5f2807a6fc4ef228e78b2b1be9b`)
+fitxategiak kontsultatutako orria eta PDF-bideak baimentzen ditu. Beste
+udal-prozesuak eta gaurko lanpostu hutsak ez dira estaltzen.
+
 ## Lapuebla de Labarca: 2021eko zerbitzu anitzetako operarioa (2026-12-04)
 
 [BOTHA 20/2021eko 2021-00483 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2021/020/2021_020_00483_C.pdf)
