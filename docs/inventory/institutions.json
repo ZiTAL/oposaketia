@@ -7119,7 +7119,17 @@
     "province": null,
     "reportLine": 89,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Correosen enplegu-atari ofiziala eta deialdi publikoen/lekualdatzeen ataria egiaztatu dira. Ez da Euskadi edo Nafarroako lanpostu zehatzik bere hautaketa-agiri ofizialekin batera egiaztatu; zuzeneko estaldura pending da.",
+    "employmentReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-portals-verified-no-scoped-call-documents",
+      "corporateEmploymentUrl": "https://www.correos.com/personas-y-talento/",
+      "jobsUrl": "https://empleo.correos.com/viewalljobs/",
+      "generalBasesUrl": "https://empleo.correos.com/content/Bases-y-Condiciones-Procesos-Externos/",
+      "publicCallsUrl": "https://procesosmasivos.correos.es/",
+      "publicCallsResolvedUrl": "https://procesosmasivos.correos.es/es/es/home/detalle",
+      "note": "Correosen orri korporatiboak enplegu-ataria eta deialdi publikoen/lekualdatzeen ataria bereizten ditu. Enplegu-atariaren HTML irakurgarriak kategoriak eta zortzi emaitzako kontagailua erakusten ditu, baina ez Euskadi edo Nafarroako lanpostu jakin baten iragarkirik; kanpoko prozesuen oinarri orokorrek diote lanpostu bakoitzaren betekizunak dagokion eskaintzan zehazten direla. Deialdi publikoen ataria /es/es/home/detalle helbidera birbideratzen da, eta eskuratutako orriak JavaScript aktibatzea eskatzen duen mezua baino ez du. Ez da tokiko lanpostu jakin baten deialdia eta hautaketa-agiri ofizialak batera egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Berrikuspen honek ez du lanpostu hutsik eza edo atarien estaldura osoa frogatzen."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
