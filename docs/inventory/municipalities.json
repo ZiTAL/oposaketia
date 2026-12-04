@@ -13994,12 +13994,12 @@
     "name": "Barrundia",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01013",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["barrundia-maintenance-2022"],
+    "note": "2022ko mantentze-lanetako peoiaren plaza finkoaren deialdia, BOTHAko oinarriak, udalaren zuzenketa eta BOEko argitalpena egiaztatuta; estaldura partziala. Beste udal-deialdiak eta gaurko lanpostu hutsak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14014,6 +14014,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.barrundia.eus/es/oferta-publica-3/",
+      "outcome": "historical-municipal-call-and-bases-verified",
+      "note": "Udalaren enplegu-orria zuzenean kontsultatu da (HTTP 200; SHA-256 ad329d712b4ef099bc36c92bd642765b24eef439e563d28c992a657a61fb2f14); oinarriak, zuzenketa, BOEren kopia eta ondorengo epaimahai-aktak lotzen ditu. BOTHA 62/2021eko 2021-01997 agiriak (HTTP 200; 12 orrialde; SHA-256 cfc27feba782301c08c82f34fc375488ea7834e2cd4571c5877b5ff1c3aaf837) deialdia, oinarriak eta 22 gaiko programa jasotzen ditu: mantentze-lanetako peoiaren plaza finko bat, C2, oposizio librean; DBH edo baliokidea eta PL2 prezeptiboa. Udalaren 678/2021 Dekretuak (HTTP 200; 3 orrialde; SHA-256 188cb25cdb599170c40bd91c4b187b90e53b40a738f27ecc6265efc98ec575ce) gidabaimeneko B2 akatsa B letraz zuzentzen du. BOE-A-2022-5622 iragarkiak plaza bat eta hogei egun balioduneko epe erlatiboa egiaztatzen ditu. Udal-orriak maiatzaren 11 ematen du; Euskadiko fitxa agregatuak maiatzaren 10. Ez da amaiera-data absoluturik finkatzen. Udal-orriko ondorengo aktak direla eta, prozesu historikoa itxita dago. Udaleko robots.txt HTTP 404 da; BOTHAko robots.txt-ek PDFaren bidea baimentzen du. HTTPS ziurtagiria egiaztatuta kontsultatu da. Konektoreak deialdi hau bakarrik estaltzen du, ez udalaren beste prozesuak edo gaurko hutsuneak.",
+      "indexSha256": "ad329d712b4ef099bc36c92bd642765b24eef439e563d28c992a657a61fb2f14",
+      "basesSha256": "cfc27feba782301c08c82f34fc375488ea7834e2cd4571c5877b5ff1c3aaf837",
+      "correctionUrl": "https://www.barrundia.eus/eu/wp-content/uploads/2015/09/DTO-678.-CORRECCION-BASES.pdf",
+      "correctionSha256": "188cb25cdb599170c40bd91c4b187b90e53b40a738f27ecc6265efc98ec575ce",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-5622"
     }
   },
   {

@@ -175,6 +175,7 @@ import {scrapeTorralbaSecretary2024} from './scrapers/torralba-secretary-2024';
 import {scrapeAsparrenaSecretary2024} from './scrapers/asparrena-secretary-2024';
 import {scrapeArtziniegaSecretary2024} from './scrapers/artziniega-secretary-2024';
 import {scrapeAyalaSecretary2024} from './scrapers/ayala-secretary-2024';
+import {scrapeBarrundiaMaintenance2022} from './scrapers/barrundia-maintenance-2022';
 import {scrapeBanosDeEbroLifeguards2026} from './scrapers/banos-de-ebro-lifeguards-2026';
 import {scrapeIfbsRiskPrevention2026} from './scrapers/ifbs-risk-prevention-2026';
 import {scrapeTorresDelRioAdmin2022} from './scrapers/torres-del-rio-admin-2022';
@@ -222,6 +223,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'asparrena-secretary-2024':()=>scrapeAsparrenaSecretary2024(client,now),
           'artziniega-secretary-2024':()=>scrapeArtziniegaSecretary2024(client,now),
           'ayala-secretary-2024':()=>scrapeAyalaSecretary2024(client,now),
+          'barrundia-maintenance-2022':()=>scrapeBarrundiaMaintenance2022(client,now),
           'banos-de-ebro-lifeguards-2026':()=>scrapeBanosDeEbroLifeguards2026(client,now),
           'ifbs-risk-prevention-2026':()=>scrapeIfbsRiskPrevention2026(client,now),
           'torres-del-rio-admin-2022':()=>scrapeTorresDelRioAdmin2022(client,now),

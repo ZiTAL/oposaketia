@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Barrundia: mantentze-lanetako peoiaren 2022ko oposizioa (2026-12-04)
+
+[Udalaren enplegu-orriak](https://www.barrundia.eus/es/oferta-publica-3/)
+(HTTP 200; SHA-256 `ad329d712b4ef099bc36c92bd642765b24eef439e563d28c992a657a61fb2f14`)
+deialdi historikoaren oinarriak, zuzenketa eta epaimahai-aktak lotzen ditu.
+[BOTHA 62/2021eko 2021-01997 agiriak](https://www.araba.eus/botha/Boletines/2021/062/2021_062_01997_C.pdf)
+(HTTP 200, 12 orrialde; SHA-256 `cfc27feba782301c08c82f34fc375488ea7834e2cd4571c5877b5ff1c3aaf837`)
+plaza finko baten deialdia, oinarriak eta 22 gaiko programa argitaratzen ditu:
+mantentze-lanetako peoia, C2, oposizio librean. DBH edo baliokidea eta 2.
+hizkuntza-eskakizun prezeptiboa jasotzen ditu. [Udalaren 678/2021
+Dekretuak](https://www.barrundia.eus/eu/wp-content/uploads/2015/09/DTO-678.-CORRECCION-BASES.pdf)
+(HTTP 200, 3 orrialde; SHA-256 `188cb25cdb599170c40bd91c4b187b90e53b40a738f27ecc6265efc98ec575ce`)
+gidabaimena **B** dela zuzentzen du, jatorrizko B2 akatsa ordezkatuz.
+[BOE-A-2022-5622](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-5622)
+iragarkiak plaza eta hogei egun balioduneko epe erlatiboa egiaztatzen ditu.
+
+Udal-orriak maiatzaren 11 ematen du azken egun gisa; [Euskadiko fitxa
+agregatuak](https://www.euskadi.eus/gobierno-vasco/-/empleo_publico/peona/)
+maiatzaren 10. `barrundia-maintenance-2022` konektoreak ez du amaiera-data
+absoluturik ezartzen. Udal-orrian ondorengo epaimahai-aktak daude; prozesua
+historikoa eta itxia da. Konektoreak deialdi hau bakarrik estaltzen du, ez
+udalaren gainerako prozesuak edo gaurko lanpostu hutsak. Udalaren `robots.txt`
+HTTP 404 da; [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt)
+fitxategiak PDFa baimentzen du. Agiriak HTTPS ziurtagiria egiaztatuta
+kontsultatu dira.
+
 ## Baños de Ebro / Mañueta: 2026ko sorosleen lan-poltsa (2026-12-04)
 
 [BOTHA 51/2026ko lehen iragarkiak](https://www.araba.eus/BOTHA/Boletines/pdfni/2026/051/2026_051_01218_C.pdf)
