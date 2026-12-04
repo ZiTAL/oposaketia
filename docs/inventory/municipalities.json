@@ -13799,6 +13799,15 @@
       "checkedAt": "2026-11-18T08:33:58.328Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://arminon.eus/es/ayuntamiento/tablon-anuncios",
+      "outcome": "municipal-notice-board-access-blocked",
+      "note": "Udalaren arminon.eus hasierako orria (HTTP 200; SHA-256 1ae5106985c32cded00d33099d54983fec490a924480db59d8aaa85d2e6b2623) eta iragarki-taularen orria (HTTP 200; SHA-256 e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e) zuzenean irakurri dira HTTPS ziurtagiria egiaztatuta. Orriko 'Tablón de edictos en Sede Electrónica' estekak https://udalenegoitza.araba.eus/experta/web/tablon/ARMINON/es helbidera darama. Egoitzako robots.txt kontsultak ziurtagiriaren egiaztapenean huts egin du (self-signed certificate in certificate chain); ez dira egoitzako taula edo dokumentuak irakurri. Erregistro ofizialeko www.cuadrilladeanana.es/arminon erreferentzia Cuadrilla de Añanaren hasierara birbideratzen da (HTTP 200 azken orrian), ez udaleko hautaketa-agiri batera. Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin egiaztatu. Zuzeneko estaldurak pending jarraitzen du; berrikuspenak ez du lanpostu hutsik eza frogatzen.",
+      "municipalRobotsUrl": "https://arminon.eus/robots.txt",
+      "municipalRobotsSha256": "1ba9bf71d54e520572aec939a7700052f6ce19769ba5353e1bf880c3bd0801dc",
+      "noticePageSha256": "e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,

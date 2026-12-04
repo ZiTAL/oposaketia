@@ -9278,3 +9278,24 @@ epe erlatibotik ez da amaiera-data absoluturik kalkulatzen. Lan-poltsak ez dakar
 nahitaez izendapenik. `ayala-secretary-2024` konektoreak prozesu historiko hori
 bakarrik estaltzen du, ez udalaren gainerako hautaketak edo gaurko hutsuneak.
 Zuzeneko udal-enplegu atari osoaren estaldura ez dago egiaztatuta.
+
+## Armiñón: udal-iragarki taularen sarbide-muga (2026-12-04)
+
+[Udalaren hasierako orria](https://arminon.eus/es/) (HTTP 200; SHA-256:
+`1ae5106985c32cded00d33099d54983fec490a924480db59d8aaa85d2e6b2623`)
+eta [iragarki-taularen orria](https://arminon.eus/es/ayuntamiento/tablon-anuncios)
+(HTTP 200; SHA-256: `e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e`)
+zuzenean irakurri dira, HTTPS ziurtagiria egiaztatuta. Udalaren
+[`robots.txt`](https://arminon.eus/robots.txt) fitxategiak (HTTP 200;
+SHA-256: `1ba9bf71d54e520572aec939a7700052f6ce19769ba5353e1bf880c3bd0801dc`)
+bi bide horiek baimentzen ditu. Iragarki-orriak
+[egoitza elektronikoko taula](https://udalenegoitza.araba.eus/experta/web/tablon/ARMINON/es)
+lotzen du. Egoitzako `robots.txt` kontsultak ziurtagiriaren egiaztapenean
+huts egin du (`self-signed certificate in certificate chain`); taula eta haren
+agiriak ez dira irakurri. Erregistro ofizialean agertzen den
+`www.cuadrilladeanana.es/arminon` erreferentzia Cuadrilla de Añanaren hasierara
+birbideratzen da, ez udaleko hautaketa-agiri batera.
+
+Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin egiaztatu, eta ez
+da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending` jarraitzen
+du; berrikuspenak ez du lanpostu hutsik eza frogatzen.
