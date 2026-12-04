@@ -6875,6 +6875,21 @@
     "reportLine": 87,
     "status": "pending",
     "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-source-verified-no-scoped-call-documents",
+      "identityUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/e746c012-8165-4756-a93f-293b03f4a20e",
+      "identitySha256": "500d42c81fcb433f19a8d253bcb373555ad0f31242f14e5746c97a715d92ef92",
+      "officialSourceUrl": "https://www.police-nationale.interieur.gouv.fr/nous-rejoindre/inscriptions-aux-concours-et-selections",
+      "officialSourceSha256": "fb4bf9f385c4bd1a84db7b9613520694c35438d5a2de13ed49929b7fe11765d1",
+      "calendarUrl": "https://www.police-nationale.interieur.gouv.fr/nous-rejoindre/dates-a-retenir-selections-policier-adjoint",
+      "calendarSha256": "f51e601581540e20bcf52cbd903b3aebcf52a00ac3a36b25ebe6daf85de86d9e",
+      "regionalContactUrl": "https://www.police-nationale.interieur.gouv.fr/nous-rejoindre/echanger-avec-nous/contacts-locaux/contacts-locaux/pole-recrutement-de-zone-sud-ouest-bordeaux",
+      "regionalContactSha256": "c36c68e9ace31c29ced592aab05eb10d46891837355c1cb3d9378a321dfe29b6",
+      "robotsUrl": "https://www.police-nationale.interieur.gouv.fr/robots.txt",
+      "robotsSha256": "00d5f183aef9009c2c0bae7e56ab5abca011fcb4293d877e540ca764bb09b2d5",
+      "note": "The Service Public directory identifies the Bayonne police station. The Police nationale registration portal, selection calendar and South-West recruitment contact page returned HTTP 200 over certificate-verified HTTPS; the contact page includes department 64 in its zone. The calendar lists a 2027 policier adjoint selection for Pyrénées-Atlantiques, with registration scheduled from 8 January to 1 March 2027, written and sports tests in Pau and oral tests in Bayonne. An exam location does not establish a job assignment in Bayonne or elsewhere in Iparralde, and no corresponding locally scoped call with its official selection documents was verified. The official robots.txt returned HTTP 200 and disallows PDF paths, so PDF notices were not crawled. No scraper or catalogue record was added. This review does not establish that there are no local vacancies or that the checked portal covers every recruitment route."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
