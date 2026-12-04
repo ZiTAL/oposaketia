@@ -9516,6 +9516,16 @@
       "auditCalls": 0,
       "auditCatalogueCalls": 2504,
       "note": "The official Navarra local-entity directory returned HTTP 200 and publishes www.oloriz.es for Olóriz / Oloritz. The HTTPS connection to www.oloriz.es reset; the bare host returned proxy HTTP 502. The electronic office root redirects to /info, /info redirects to /info.0, and /info.0 redirects to itself (HTTP 302); its robots.txt allows only these landing paths, so the notice board was not accessed. BON issue 126/2026 contains an Olóriz tax-ordinance notice, not a municipal staff selection call. No municipal staff call with official selection documents was verified. No scraper or catalogue record was added; this review and the zero matching catalogue records do not establish absence of vacancies. TLS was verified for the accessible official sources."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.oloriz.es/",
+      "outcome": "official-site-inaccessible-no-verified-call",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2567",
+      "electronicOfficeUrl": "https://oloriz.sedelectronica.es/info.0",
+      "robotsUrl": "https://oloriz.sedelectronica.es/robots.txt",
+      "bulletinUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/126",
+      "note": "Navarra's official local-entity register identifies Olóriz / Oloritz and lists www.oloriz.es. On this review, HTTPS to that municipal site reset the connection and HTTP returned an empty reply. The municipal electronic-office landing page redirected /info.0 to itself (HTTP 302); its robots.txt disallows deeper paths, so the notice board and any selection documents there were not accessed. The cited BON issue contains an Olóriz tax-ordinance notice, not a staff-selection call. No municipal employment call and its official selection documents were verified; no scraper or call was added. This limited review does not establish that the municipality has no vacancies."
     }
   },
   {
