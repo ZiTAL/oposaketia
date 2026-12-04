@@ -13153,10 +13153,24 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-04T01:06:29.125Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04T01:04:58Z",
+      "url": "https://www.zuniga.es/",
+      "outcome": "official-site-inaccessible-and-notice-board-robots-disallowed",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2650000",
+      "officialRegistrySha256": "86f7006f099285218edd879882699df88752fd4e9522bc4d7bce43fde5731c71",
+      "electronicOfficeUrl": "https://sedeelectronica.zuniga.es/default.aspx",
+      "electronicOfficeSha256": "ebf1f728451538a0e6d74f22488cbb39fe1eba26b73d5c5268072031d634d1c9",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.zuniga.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "bulletinNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/54/70",
+      "bulletinNoticeSha256": "55746eced69185c96bda1a82e2d9707d28149cc85d87bb8e3de90f450809be20",
+      "note": "The Navarra Local Entities Register directly identifies Zúñiga as a municipality and lists www.zuniga.es (HTTP 200). Direct HTTPS requests to the listed municipal site's home page and robots.txt failed with connection resets; requests to the non-www host failed at the proxy CONNECT stage (502). The official electronic office home page and robots.txt returned HTTP 200. Its home page links a notice board, but robots.txt disallows /tablondeanuncios, so the board and its documents were not requested. BON 2026/54/70 was retrieved directly (HTTP 200) and announces initial approval of the 2026 staffing establishment; it is not a staff selection call or selection bases. No Zúñiga municipal call with official selection documents was verified. Keep direct employment coverage pending; this access-limited review does not prove that no vacancies exist or cover the full bulletin archive. HTTPS certificate verification remained enabled."
     }
   },
   {

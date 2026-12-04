@@ -9154,3 +9154,33 @@ kontsultatu. Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin
 egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
 `pending` jarraitzen du. Berrikuspen honek ez du lanpostu hutsik eza edo
 BONeko artxibo osoaren estaldura frogatzen.
+
+## Zúñiga: udal-webgunearen eta iragarki-taularen sarbide-muga (2026-12-04)
+
+[Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2650000)
+Zúñiga udalerri soil gisa identifikatzen du eta `www.zuniga.es` argitaratzen du
+(HTTP 200; SHA-256: `86f7006f099285218edd879882699df88752fd4e9522bc4d7bce43fde5731c71`).
+Udal-webguneko hasierako orriaren eta `robots.txt` fitxategiaren HTTPS
+eskaerek konexioa berrezarri dute; `www` gabeko domeinuaren eskaerek proxyaren
+CONNECT 502 erantzuna jaso dute. Ezin izan da bertako enplegu-atala irakurri.
+
+[Egoitza elektronikoaren hasierako orriak](https://sedeelectronica.zuniga.es/default.aspx)
+udalerria identifikatzen du eta iragarki-taula lotzen du (HTTP 200; SHA-256:
+`ebf1f728451538a0e6d74f22488cbb39fe1eba26b73d5c5268072031d634d1c9`).
+[Egoitzako `robots.txt` fitxategiak](https://sedeelectronica.zuniga.es/robots.txt)
+(HTTP 200; SHA-256: `d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea baztertzen du; ez dira taula eta haren agiriak
+kontsultatu. [BON 2026/54/70ko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/54/70)
+(HTTP 200; SHA-256: `55746eced69185c96bda1a82e2d9707d28149cc85d87bb8e3de90f450809be20`)
+2026ko plantilla organikoaren hasierako onarpena argitaratzen du; ez da
+langileak hautatzeko deialdia edo hautaketa-oinarria. BONeko `robots.txt`
+fitxategiak kontsultatutako `/es/anuncio` bidea baimentzen du, eta HTTPS
+ziurtagiriaren egiaztapena aktibo egon da.
+
+Ez da Zúñigako udal-langileen deialdirik hautaketa-agiri ofizialekin
+egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
+`pending` jarraitzen du. Berrikuspen honek ez du lanpostu hutsik eza edo
+BONeko artxibo osoaren estaldura frogatzen. 2026-12-04ko inbentario-auditoriak
+2.570 katalogo-fitxa eta 895 sarrera aztertu ditu; Zúñigaren izenarekin bat
+datorren fitxarik ez du aurkitu. Izen-parekatzearen zero emaitzak ez du
+deialdirik eza frogatzen.
