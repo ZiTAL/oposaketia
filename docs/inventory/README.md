@@ -9218,3 +9218,25 @@ estaldura agregatu partziala bakarrik erakusten dute. Zuzeneko estaldurak
 `pending` jarraitzen du; berrikuspen honek ez du lanpostu hutsik eza edo BONeko
 artxibo osoaren estaldura frogatzen. HTTPS ziurtagiriaren egiaztapena aktibo
 egon da.
+
+## Artziniega: 2024ko bitarteko idazkaritza-kontu-hartzailetzako lan-poltsa (2026-12-04)
+
+[BOTHA 80/2024ko 2024-02307 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2024/080/2024_080_02307_C.pdf)
+(HTTP 200, 8 orrialde; SHA-256: `ab9658cfb82cc6b64fa19885a3ccf2231b3106a90a77933dbc85435a89b204ee`)
+Artziniegako Udalaren bitarteko idazkaritza-kontu-hartzailetzako lan-poltsaren
+deialdia eta hautaketa-oinarriak jasotzen ditu. [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt)
+(HTTP 200; SHA-256: `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+fitxategiak PDFaren bidea baimentzen du. PDFa HTTPS ziurtagiria egiaztatuta
+kontsultatu da.
+
+Oinarrien hirugarren klausulak unibertsitate-gradua edo baliokidea eta B
+gidabaimena eskatzen ditu. Bigarren klausulak lanpostuari 4. hizkuntza-eskakizuna
+(C2), prezeptibitate-data igarota, esleitzen dio; hirugarrenak ez du
+hautagaien sarbide-baldintzen artean espresuki zerrendatzen. Merezimendu-lehiaketa da;
+ez dago azterketako gai-zerrendarik. Hamar egun balioduneko epe erlatibotik ez
+da amaiera-data absoluturik kalkulatzen. Lan-poltsak ez dakar nahitaez
+izendapenik. `artziniega-secretary-2024` konektoreak prozesu historiko hori
+bakarrik estaltzen du, ez udalaren gainerako hautaketak edo gaurko hutsuneak.
+Udalaren `.eus` hasierako orriak HTTP 403 eman du; direktorioan agertzen den
+`.com` domeinuak proxyaren CONNECT 502 erantzuna eman du. Horregatik, zuzeneko
+udal-atari osoaren estaldura ez dago egiaztatuta.
