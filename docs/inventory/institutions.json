@@ -6810,12 +6810,27 @@
     "province": null,
     "reportLine": 87,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Pirinio Atlantikoetako DDFIPen nortasuna eta Bayonneko lan-eskaintza ofiziala egiaztatu dira. PACTE 2026ko agiriak kontsulta automatiko zuzenean 403 ematen du, eta ezin da scraper fidagarririk gehitu; estaldura pending.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-sources-verified-pacte-documents-direct-access-blocked",
+      "identityUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/ffea1379-4309-4529-bca7-89b4c20f9b88",
+      "identitySha256": "a9364eaa992fbf98e7b78c6d5b7eec331d4f0acfe3fc68c422646ae5b23e8651",
+      "officialSourceUrl": "https://passerelles.economie.gouv.fr/offre-de-emploi/liste-offres.aspx?facet_Region=197&lcid=1036&mode=layer",
+      "officialSourceSha256": "962e5b8d9ccf1ff4d0f4809c0a7a4fd8907c769ed457b1bd82c3fd901a4103a3",
+      "listingUrl": "https://passerelles.economie.gouv.fr/offre-de-emploi/imprimer-fiche-emploi-comptable-public-responsable-de-la-tresorerie-de-bayonne-hopitaux-h-f_33709.aspx",
+      "listingSha256": "bd632399a2ca34b438d20f0854f684b4f9a1f8cc8f35ac27b2d9e5c345a72e59",
+      "listingRobotsUrl": "https://passerelles.economie.gouv.fr/robots.txt",
+      "listingRobotsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pacteSourceUrl": "https://www.economie.gouv.fr/rejoignez-nous/dgfip-avis-de-recrutement-par-voie-de-pacte-au-titre-de-lannee-2026",
+      "pacteDocumentUrl": "https://www.economie.gouv.fr/files/files/directions_services/rejoignez-nous/DGFiP/recrutement-sans-concours/PACTE/640_AAFP_2026.pdf",
+      "note": "The Service Public directory identifies the DDFIP des Pyrénées-Atlantiques. The ministry's Passerelles recruitment list and official printable fiche 2026-33709 returned HTTP 200 over certificate-verified HTTPS; the fiche identifies a Bayonne Hôpitaux accountant post with an 11 December 2026 application deadline. Passerelles robots.txt returned HTTP 200 with an empty body. The ministry's 2026 PACTE page and its linked DDFIP offer PDF are indexed by the official site: the PDF states three posts across Pau and Bayonne, without a per-city allocation, and a 7 September 2026 deadline. Direct certificate-verified HTTPS requests for that page, PDF and the ministry robots.txt all returned HTTP 403 Cloudflare challenges, so their contents and crawl permissions could not be independently retrieved for a scraper. The Passerelles job fiche is an official offer, but separate selection rules or syllabus were not verified. No scraper or catalogue record was added. This review does not prove complete coverage or absence of other Iparralde jobs."
     }
   },
   {
