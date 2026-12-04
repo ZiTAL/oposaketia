@@ -1,5 +1,36 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Kripan: 2022ko zerbitzu anitzetako langilearen egonkortzea (2026-12-04)
+
+[Udalaren informazio-orriak](https://www.kripan.org/ayuntamiento-de-kripan/)
+(HTTP 200; SHA-256 `3003ed7e4e95b56e86efd5cfcba889024aa65276b9831efe46ad3bfc52369034`)
+2023ko operarioaren oinarriak lotzen ditu. [BOTHA 142/2022ko 2022-03342
+iragarki ofizialak](https://www.araba.eus/botha/Boletines/2022/142/2022_142_03342_C.pdf)
+(HTTP 200, 12 orrialde; SHA-256 `d6df1aac60dcfd1f5be2cbb7a804c07e40b0e43648be5e18cbc98af34c8f3dd1`)
+deialdia eta oinarriak jasotzen ditu. Zerbitzu anitzetako langilearen plaza
+bakarra, % 85,71ko lanaldia, DBHko graduatu-titulua eta derrigortasun-datarik
+gabeko PL1 argitaratzen ditu. Meritu-lehiaketa da; euskara meritua da eta ez
+dago azterketako gai-zerrendarik. [IVAPeko fitxak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/kripan_ope_mul/es_def/index.shtml)
+(HTTP 200; SHA-256 `d83a16e267b3b579441dfd3b84d1b2a33501d7ca7d63d76d46fcaf9904723ae7`)
+2023-06-13tik 2023-07-10era arteko eskabide-aldia erakusten du; epea itxita
+dago. Konektoreak ez du azken egun absolutua kalkulatzen BOTHAko oinarrien
+epe erlatibotik.
+
+`kripan-operario-2022` konektoreak BOTHAko PDFaren SHA-256 eta edukia
+egiaztatzen ditu, eta plaza historiko hori bakarrik inportatzen du. Udalaren
+[`robots.txt`](https://www.kripan.org/robots.txt) (HTTP 200; SHA-256
+`3d3a5e5fb0f22022064b93862f561206ff56452a17cdbe1aef35c78ae4176885`)
+eta [BOTHAkoa](https://www.araba.eus/robots.txt) (HTTP 200; SHA-256
+`5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+kontsultatutako bideak baimentzen dituzte. HTTPS ziurtagiriak egiaztatuta
+irakurri dira. Direktorio zaharreko `www.kripan.net` domeinuak proxyaren
+CONNECT 502 eman du; uneko `www.kripan.org` orria erabilgarri dago. 2026ko
+sorosleen iragarkiak oinarriak egoitzako taulara bidaltzen ditu, baina ez dira
+hemen egiaztatu. BOTHAko iragarki bereko beste bi plazak, udalaren gainerako
+prozesuak eta gaurko lanpostu hutsak estalduratik kanpo daude. Iturri
+isolatuaren auditorian 895 inbentario-sarreretatik Kripan bakarrik parekatu da;
+horrek ez du udal-enpleguaren estaldura osoa frogatzen.
+
 ## Zigoitia: 2026ko bi peoien aldi baterako kontratazioa (2026-12-04)
 
 [Udalaren enplegu-atariak](https://www.zigoitia.eus/es/ayuntamiento/empleo-publico)

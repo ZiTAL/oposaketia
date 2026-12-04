@@ -180,6 +180,7 @@ import {scrapeBarrundiaMaintenance2022} from './scrapers/barrundia-maintenance-2
 import {scrapeCampezoOperario2026} from './scrapers/campezo-operario-2026';
 import {scrapeElburgoCompostador2025} from './scrapers/elburgo-compostador-2025';
 import {scrapeRiberaAltaPeon2025} from './scrapers/ribera-alta-peon-2025';
+import {scrapeKripanOperario2022} from './scrapers/kripan-operario-2022';
 import {scrapeElciegoMonitors2025} from './scrapers/elciego-monitors-2025';
 import {scrapeZigoitiaPeons2026} from './scrapers/zigoitia-peons-2026';
 import {scrapeBanosDeEbroLifeguards2026} from './scrapers/banos-de-ebro-lifeguards-2026';
@@ -235,6 +236,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'campezo-operario-2026':()=>scrapeCampezoOperario2026(client,now),
           'elburgo-compostador-2025':()=>scrapeElburgoCompostador2025(client,now),
           'ribera-alta-peon-2025':()=>scrapeRiberaAltaPeon2025(client,now),
+          'kripan-operario-2022':()=>scrapeKripanOperario2022(client,now),
           'elciego-monitors-2025':()=>scrapeElciegoMonitors2025(client,now),
           'zigoitia-peons-2026':()=>scrapeZigoitiaPeons2026(client,now),
           'banos-de-ebro-lifeguards-2026':()=>scrapeBanosDeEbroLifeguards2026(client,now),

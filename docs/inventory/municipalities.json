@@ -14194,12 +14194,14 @@
     "name": "Kripan",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01019",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "kripan-operario-2022"
+    ],
+    "note": "BOTHA 142/2022ko 2022-03342 iragarkiko zerbitzu anitzetako langilearen plaza eta oinarriak egiaztatu dira. Konektoreak plaza historiko hori bakarrik estaltzen du; udalaren beste prozesuak eta gaurko lanpostu hutsak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14211,12 +14213,21 @@
       "error": "fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-04",
       "calls": 1,
-      "sourceIds": [
-        "araba"
-      ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "sourceIds": ["kripan-operario-2022"],
+      "matching": "Single-source inventory audit of the verified historical operario call; it does not establish full Kripan employment coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.kripan.org/ayuntamiento-de-kripan/",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "3003ed7e4e95b56e86efd5cfcba889024aa65276b9831efe46ad3bfc52369034",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2022/142/2022_142_03342_C.pdf",
+      "basesSha256": "d6df1aac60dcfd1f5be2cbb7a804c07e40b0e43648be5e18cbc98af34c8f3dd1",
+      "municipalRobotsSha256": "3d3a5e5fb0f22022064b93862f561206ff56452a17cdbe1aef35c78ae4176885",
+      "bothaRobotsSha256": "5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc",
+      "note": "The municipal Ayuntamiento page directly links its 2023 operario bases. The full official BOTHA 142/2022 announcement and bases were retrieved over certificate-validated HTTPS (HTTP 200, 12 pages). They publish one operario/a de servicios múltiples post, ESO qualification, 85.71% dedication and PL1 without a compulsory date, selected by merits competition. No exam syllabus is published. The 2023 IVAP listing identifies this as one historical call and gives a 13 June to 10 July 2023 application window. The directory-listed kripan.net domain returned proxy CONNECT 502; the current kripan.org site was reachable. Its 2026 lifeguard notice links bases only on the electronic notice board, which were not verified in this review. Neither robots.txt disallows the consulted pages or BOTHA PDF. This connector does not cover the other two posts in the same BOTHA announcement, newer municipal processes or current vacancies."
     }
   },
   {
