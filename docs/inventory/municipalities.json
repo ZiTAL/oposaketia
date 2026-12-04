@@ -14151,12 +14151,14 @@
     "name": "Zigoitia",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01018",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zigoitia-peons-2026"
+    ],
+    "note": "2026ko 681/2026 espedienteko bi peoien aldi baterako kontratazioaren udal-bando sinatua egiaztatu da. Konektoreak deialdi bakarra estaltzen du; udalaren beste prozesuak eta Lanbideko eskaintzaren uneko egoera berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14167,10 +14169,24 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": [
+        "zigoitia-peons-2026"
+      ],
+      "matching": "Single-source inventory audit of the verified municipal notice; it does not establish full Zigoitia employment coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.zigoitia.eus/es/ayuntamiento/empleo-publico",
+      "outcome": "single-call-verified",
+      "pageSha256": "ae6375c40386cba4a3aac38b72a20e0a9100de9aee3fb98004936c50de1c99e4",
+      "newsUrl": "https://www.zigoitia.eus/es/ayuntamiento/noticias/noticia/contratacion-de-2-peones-durante-3-meses-1",
+      "newsSha256": "72b4ca99250e2a7b505d3332ab9c01b51ccf4e7bc2ddbf5d11bbdf821c0ccae2",
+      "noticeUrl": "https://www.zigoitia.eus/datos/noticia/documents/638/Bando%20para%20contrataci%C3%B3n%20de%20peones.pdf",
+      "noticeSha256": "fb100122b145a2810e6bd6a7ac61deb823b7d7b6290b9c764507e071213b7f56",
+      "robotsSha256": "cae9a2138ce9dc458e368cf779cd7849822074f1157f63b07ff0b1b21f14d18b",
+      "note": "The official municipal public-employment page, linked news item, and signed two-page notice returned HTTP 200 over certificate-validated HTTPS. The notice identifies case 681/2026: two unemployed maintenance workers for three months, selected through a Lanbide-managed offer from 2026-12-03. It specifies Lanbide registration, Zigoitia residency and no 2025 employment-program hire as conditions; B1 Basque is a scoring merit. It publishes no application deadline, education requirement or examination syllabus. The municipal robots.txt permits the consulted pages and PDF. This connector covers only that call, not the other public-employment sections or the current Lanbide offer state."
     }
   },
   {

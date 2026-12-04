@@ -1,5 +1,28 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Zigoitia: 2026ko bi peoien aldi baterako kontratazioa (2026-12-04)
+
+[Udalaren enplegu-atariak](https://www.zigoitia.eus/es/ayuntamiento/empleo-publico)
+(HTTP 200; SHA-256 `ae6375c40386cba4a3aac38b72a20e0a9100de9aee3fb98004936c50de1c99e4`)
+udalaren eskaintzen atalak erakusten ditu. [2026-11-25eko albisteak](https://www.zigoitia.eus/es/ayuntamiento/noticias/noticia/contratacion-de-2-peones-durante-3-meses-1)
+(HTTP 200; SHA-256 `72b4ca99250e2a7b505d3332ab9c01b51ccf4e7bc2ddbf5d11bbdf821c0ccae2`)
+[681/2026 espedienteko bando sinatua](https://www.zigoitia.eus/datos/noticia/documents/638/Bando%20para%20contrataci%C3%B3n%20de%20peones.pdf)
+lotzen du (HTTP 200, bi orrialde; SHA-256 `fb100122b145a2810e6bd6a7ac61deb823b7d7b6290b9c764507e071213b7f56`).
+Bandoak hiru hilabeterako bi peoi, lanaldi osoan, eta Lanbidek 2026-12-03tik
+aurrera kudeatutako eskaintza jasotzen ditu. Langabezian egotea eta Lanbiden
+izen emanda egotea, Zigoitiko erroldan agertzea eta 2025eko enplegu-programetan
+kontratatua ez izatea eskatzen ditu. Euskara B1 merezimendua da; ez da
+hautagaiaren titulaziorik, eskabide-eperik edo azterketako gai-zerrendarik
+argitaratzen.
+
+`zigoitia-peons-2026` konektoreak bandoaren SHA-256 eta edukia egiaztatzen
+ditu. [Udalaren `robots.txt`](https://www.zigoitia.eus/robots.txt)
+(HTTP 200; SHA-256 `cae9a2138ce9dc458e368cf779cd7849822074f1157f63b07ff0b1b21f14d18b`)
+kontsultatutako orriak eta PDFa baimentzen ditu; HTTPS ziurtagiria egiaztatuta
+irakurri dira. Konektoreak deialdi hau bakarrik estaltzen du. Udaleko beste
+enplegu-atalak eta Lanbideko eskaintzaren uneko izen-emate egoera ez dira
+egiaztatu; `En curso` egoerak ez du eskabideak oraindik onartzen direla esan nahi.
+
 ## Ribera Alta / Erriberagoitia: 2025eko peoiaren lan-poltsa (2026-12-04)
 
 [BOTHA 63/2025eko 2025-01538 PDF ofizialak](https://www.araba.eus/botha/Boletines/2025/063/2025_063_01538_C.pdf)
