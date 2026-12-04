@@ -1,5 +1,29 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Lapuebla de Labarca: 2021eko zerbitzu anitzetako operarioa (2026-12-04)
+
+[BOTHA 20/2021eko 2021-00483 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2021/020/2021_020_00483_C.pdf)
+(HTTP 200, 14 orrialde; SHA-256 `6a1aa17c6fcf35b891df4f60b96a9ab2e4b8d3f8677d49e7a769385122db62cb`)
+lanaldi osoko zerbitzu anitzetako operarioaren plaza finko bakarraren deialdia,
+oinarriak eta hamar gaiak jasotzen ditu. [BOE-A-2021-3663 ebazpenak](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-3663)
+(HTTP 200; SHA-256 `13f13fb6e3d9ce8a59fb8da825622a24e58b69b8926c0ea4a4a610fb79262b7a`)
+2021-03-09ko argitalpena eta txanda libreko lehiaketa-oposizioa berresten ditu.
+Eskolatze-ziurtagiria edo baliokidea eskatzen da; PL2k ez du derrigortasun-datarik,
+eta euskara nahiz B gidabaimena merezimenduak dira. Hogei egun balioduneko
+eskabide-epea itxita dago, azken egun absoluturik kalkulatu gabe.
+
+`lapuebla-operario-2021` konektoreak BOTHAko PDFaren SHA-256 eta BOEko
+deialdiaren edukia egiaztatzen ditu. [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt)
+(HTTP 200; SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+fitxategiak PDFaren bidea baimentzen du. [Udalaren hasierako orria](https://www.lapuebladelabarca.eus/)
+(HTTP 200; SHA-256 `7ae4671ef0aecb063bc377ee33862c1efec3b2dd0733a73c115ea7c276963dad`)
+eskuragarri dago, baina ez da enplegu-atari bereizirako estekarik egiaztatu;
+udaleko `robots.txt`-k HTTP 404 eman du. Konektoreak amaitutako deialdi
+historiko hori bakarrik estaltzen du. Beste udal-prozesuak, ondorengo emaitzak
+eta gaurko lanpostu hutsak ez dira egiaztatu. Iturri isolatuaren exekuzioak
+fitxa bat eta zero gorabehera eman ditu; inbentario-auditoriak 895 sarreratik
+Lapuebla de Labarca bakarrik parekatu du.
+
 ## Asparrena: 2026ko habilitazio nazionaleko lanpostu-hornidura (2026-12-04)
 
 [BOTHA 82/2026ko 2026-02117 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2026/082/2026_082_02117_C.pdf)

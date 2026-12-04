@@ -14725,12 +14725,14 @@
     "name": "Lapuebla de Labarca",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01033",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lapuebla-operario-2021"
+    ],
+    "note": "BOTHA 20/2021eko 2021-00483 iragarkiko operarioaren plaza eta hamar gaiko oinarriak egiaztatu dira. Konektoreak amaitutako deialdi historiko hori bakarrik estaltzen du; udalaren beste prozesuak eta gaurko lanpostu hutsak ez dira egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14741,10 +14743,23 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": ["lapuebla-operario-2021"],
+      "matching": "Single-source inventory audit of the verified historical operario call; it does not establish full municipal employment coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.lapuebladelabarca.eus/",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "7ae4671ef0aecb063bc377ee33862c1efec3b2dd0733a73c115ea7c276963dad",
+      "officialSourceUrl": "https://www.araba.eus/botha/Boletines/2021/020/2021_020_00483_C.pdf",
+      "officialSourceSha256": "6a1aa17c6fcf35b891df4f60b96a9ab2e4b8d3f8677d49e7a769385122db62cb",
+      "officialSourcePages": 14,
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-3663",
+      "boePageSha256": "13f13fb6e3d9ce8a59fb8da825622a24e58b69b8926c0ea4a4a610fb79262b7a",
+      "bothaRobotsSha256": "5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc",
+      "note": "The municipal homepage returned HTTP 200 over certificate-validated HTTPS but its navigation did not expose a distinct employment page; municipal robots.txt returned HTTP 404. BOTHA 20/2021 announcement 2021-00483 returned HTTP 200 as a 14-page PDF and contains the full bases and ten exam topics. BOE-A-2021-3663 confirms one permanent labour operario/a de servicios múltiples post by open concurso-oposición and publication on 9 March 2021. The bases require a school-attendance certificate or equivalent; PL2 has no mandatory date, and Basque and the B driving licence are scored merits. The 20-working-day application period is closed, with no absolute deadline inferred. BOTHA robots.txt permits the PDF path. This connector covers only that historical call, not the temporary list derived from it, later results, other municipal processes, or current vacancies. The earlier zero aggregate Euskadi matches was only a partial observation."
     }
   },
   {
