@@ -1,5 +1,27 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Campezo / Kanpezu: 2026ko operario/a deialdia (2026-12-04)
+
+[BOTHA 46/2026ko 2026-01079 PDF ofizialak](https://www.araba.eus/botha/Boletines/2026/046/2026_046_01079_C.pdf)
+(HTTP 200, 16 orrialde, SHA-256 `3c117dfa9a008524d13b200a66e9f41436033e77491ceda592c161de71e8f6ec`)
+plaza finko baten txanda libreko lehiaketa-oposizioaren oinarriak eta hamar gaiko
+programa argitaratzen ditu. E taldeko operario/a plazarako Eskola Ziurtagiria edo
+baliokidea eta B gidabaimena eskatzen ditu. PL1ak 2027-12-31ko derrigortasun-data
+du; ez da gaurko sarbide-baldintza gisa adierazten. [BOE-A-2026-9479k](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9479)
+(HTTP 200, SHA-256 `51f20e6dab16713783e7f0c96e0cb6c5f6047ea81587a7e062e36527a98dc491`)
+maiatzaren 1eko argitalpenaren biharamunetik hogei egun naturaleko epea ematen du;
+epea itxita dago, baina ez da azken egun absoluturik kalkulatzen. BOEk
+Administrazio Orokorra dio eta BOTHAko oinarriek Administrazio Berezia;
+desadostasuna dokumentatuta uzten da.
+
+`campezo-operario-2026` konektoreak deialdi historiko hori bakarrik irakurtzen du,
+PDFaren SHA-256 eta BOEko edukia egiaztatuz. [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt)
+(HTTP 200; SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+fitxategiak PDFaren bidea baimentzen du. Udal-webguneko `www.campezo.eus` eta
+`campezo.eus` hasierako orriek HTTP 520 eman dute; zuzeneko enplegu-ataria,
+gainerako deialdiak eta gaurko hutsuneak ez daude egiaztatuta. Kontsultetan HTTPS
+ziurtagiriaren egiaztapena aktibo egon da.
+
 ## Pyrénées-Atlantiques-eko Chambre d’agriculture: ardi-hazkuntzako aholkularia (2026-12-04)
 
 [Frantziako administrazio-direktorioak](https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/7d18fdae-8fe6-4bae-8375-02f5959d75a6)

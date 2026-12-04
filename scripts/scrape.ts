@@ -177,6 +177,7 @@ import {scrapeBerantevillaStabilization2022} from './scrapers/berantevilla-stabi
 import {scrapeArtziniegaSecretary2024} from './scrapers/artziniega-secretary-2024';
 import {scrapeAyalaSecretary2024} from './scrapers/ayala-secretary-2024';
 import {scrapeBarrundiaMaintenance2022} from './scrapers/barrundia-maintenance-2022';
+import {scrapeCampezoOperario2026} from './scrapers/campezo-operario-2026';
 import {scrapeBanosDeEbroLifeguards2026} from './scrapers/banos-de-ebro-lifeguards-2026';
 import {scrapeChambreAgriculturePaOvins2026} from './scrapers/chambre-agriculture-pa-ovins-2026';
 import {scrapeIfbsRiskPrevention2026} from './scrapers/ifbs-risk-prevention-2026';
@@ -227,6 +228,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'artziniega-secretary-2024':()=>scrapeArtziniegaSecretary2024(client,now),
           'ayala-secretary-2024':()=>scrapeAyalaSecretary2024(client,now),
           'barrundia-maintenance-2022':()=>scrapeBarrundiaMaintenance2022(client,now),
+          'campezo-operario-2026':()=>scrapeCampezoOperario2026(client,now),
           'banos-de-ebro-lifeguards-2026':()=>scrapeBanosDeEbroLifeguards2026(client,now),
           'chambre-agriculture-pa-ovins-2026':()=>scrapeChambreAgriculturePaOvins2026(client,now),
           'ifbs-risk-prevention-2026':()=>scrapeIfbsRiskPrevention2026(client,now),

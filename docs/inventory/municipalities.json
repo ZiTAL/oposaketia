@@ -14109,14 +14109,16 @@
     "name": "Campezo",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01017",
     "aliases": [
       "Campezo/Kanpezu"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "campezo-operario-2026"
+    ],
+    "note": "BOTHA 46/2026ko operario/a deialdi historikoa eta BOEko laburpena egiaztatu dira. Konektoreak deialdi bakarra estaltzen du; udal-webgunea HTTP 520 da eta enplegu-atari osoaren estaldura berrikusteko dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14127,13 +14129,21 @@
       "candidates": [],
       "error": "HTTP 520 en www.campezo.eus/"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.araba.eus/botha/Boletines/2026/046/2026_046_01079_C.pdf",
+      "outcome": "single-historical-call-verified",
+      "note": "BOTHA 46/2026ko 2026-01079 PDF ofizialak deialdia, oinarriak eta 10 gaiko programa ditu (HTTP 200, 16 orrialde, SHA-256 3c117dfa9a008524d13b200a66e9f41436033e77491ceda592c161de71e8f6ec). BOE-A-2026-9479k (HTTP 200, SHA-256 51f20e6dab16713783e7f0c96e0cb6c5f6047ea81587a7e062e36527a98dc491) plaza eta maiatzaren 1eko argitalpenaren biharamunetik 20 egun naturaleko epea baieztatzen ditu. Oinarriek Eskola Ziurtagiria edo baliokidea, B gidabaimena eta PL1aren 2027-12-31ko derrigortasun-data ematen dituzte. BOEk Administrazio Orokorra dio, BOTHAko oinarriek Administrazio Berezia; ez da kontraesana konpondu. Udal-webguneko www eta www gabeko hasierako orriek HTTP 520 eman dute; zuzeneko atari osoa ez da irakurri. BOTHAko robots.txt (HTTP 200, SHA-256 5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc) fitxategiak PDFaren bidea baimentzen du. HTTPS ziurtagiriaren egiaztapena aktibo egon da. Ez da udalaren beste deialdien edo gaurko hutsuneen estaldura frogatzen.",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9479",
+      "basesSha256": "3c117dfa9a008524d13b200a66e9f41436033e77491ceda592c161de71e8f6ec"
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-04T02:58:28.416Z",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "campezo-operario-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source inventory audit of the verified historical Campezo call; it does not establish full municipal employment coverage."
     }
   },
   {
