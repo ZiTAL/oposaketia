@@ -9929,11 +9929,11 @@
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
-    "employmentSourceReview": {
-      "checkedAt": "2026-12-02",
-      "status": "access-limited",
-      "sourceUrl": "https://www.oteiza.es/",
-      "note": "The Navarra local-entity registry identifies Oteiza as municipality 2000000 and lists www.oteiza.es (HTTP 200; SHA-256 a036a891a35a8c333db8b8f69096b7d156de52de22d844e2c51c4fa9404bb50d). The municipal website and robots.txt failed TLS certificate validation, even with the configured proxy CA; their content was not read. The municipal electronic-office home is accessible (HTTP 200; SHA-256 2e8e9fb04320c8f1ac46332e469ab0c39d74731684b3addd2af736312be044ce), but its robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) excludes the notice board and Human Resources subpages, which were not crawled. Navarra Resolution 293/2025 (official PDF, HTTP 200; SHA-256 a12cf8579939665ed446873dd88249993e1d9935e5225ac5ed78ca5aea6e3951) designates a candidate for temporary municipal secretary provision from an existing list; it is an appointment, not new selection bases. No municipal call and its official selection documents were verified. No scraper or catalogue record was added. Direct coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive."
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04T12:20:00Z",
+      "url": "http://www.oteiza.es/wp-json/wp/v2/posts/1421",
+      "outcome": "historical-calls-verified-access-limited",
+      "note": "The official Navarra local-entity registry lists www.oteiza.es for municipality 2000000. Its public WordPress post 1421 (21 May 2025; HTTP 200; SHA-256 ea8c11d0ce0ae26f09eb21a9208769ea7ef93cea916e5af1a1d1f17712fcd11e) links two municipal 2025 calls: three temporary pool ticket/service posts and two temporary ludoteca monitor posts. The signed official selection bases downloaded as PDFs over HTTP 200: http://www.oteiza.es/wp-content/uploads/2025/05/20250508_Publicacion_1.-BASES-TAQUILLEROS-2025-5.pdf (SHA-256 6037f0034d7f15c7bd11fc3ee63ade85b648ee020d63960a6b1a67a636327027) and http://www.oteiza.es/wp-content/uploads/2025/05/20250509_Publicacion_1.-BASES-SELECCI%C3%93N-MONITOR-2025.pdf (SHA-256 6e388e7a4c579a4eee7ddc5112880d46932d4998dcffd45713870a609f061268). Both processes are historical and closed. The HTTP robots.txt (HTTP 200) permits these public paths; the homepage itself returns HTTP 200 with an empty body. HTTPS for both the site and PDFs still fails certificate validation with the configured proxy CA, so the repository's HTTPS-only call/document schema and verified scraper client cannot safely ingest them. The electronic-office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows its notice board and Human Resources pages, which were not crawled. No scraper or catalogue record was added. Direct coverage remains pending; the municipal WordPress feed does not establish full coverage or current vacancies."
     }
   },
   {
