@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Basque Team: enplegu-iturriaren 2026-12-04ko egiaztapena
+
+[Fundazioaren hasierako orria](https://basqueteam.eus/) (HTTP 200; SHA-256
+`0b13da8b22d1f6edadd81da2fec73a0258d275cb0c57b863c8adc62efe2ca63b`)
+eta [fundazioaren orria](https://basqueteam.eus/fundacion-basqueteam/) (HTTP
+200; SHA-256 `423f02fd20257d47873a2543aa4891ea27e0c367be4283bfeac51b0f713d6673`)
+zuzenean irakurri dira. [Orri-sitemapak](https://basqueteam.eus/page-sitemap.xml)
+(HTTP 200; SHA-256 `66ccf0f96b9f40a182dd6f256d7b751fcb8541163321d298e52325f2145f9c0e`)
+20 URL jasotzen ditu; ez du langileak hautatzeko atal bereizirik erakusten.
+[Kontratatzailearen profila](https://basqueteam.eus/perfil-de-contratante/)
+(HTTP 200; SHA-256 `6fda05b55dae0b7be658506e74284d6c01d13089474d4f5dfdc0188d8d0b7c4e`)
+zerbitzuen kontratazioari dagokio, eta [beken ataria](https://becas.basqueteam.eus/)
+(HTTP 200; SHA-256 `945993905aad07dc8d6a1fd74469b394aa01320e9b5d6f4bbb28bdbbb9abacb1`)
+kirolarientzako laguntzei. [`robots.txt`](https://basqueteam.eus/robots.txt)
+(HTTP 200; SHA-256 `fd3af3b21fc475c4d367e19198e06cff0b7f5990a727083d99ef79a1e6075c1c`)
+eta [beken azpidomeinuko `robots.txt`](https://becas.basqueteam.eus/robots.txt)
+(HTTP 200; SHA-256 `a8d1e9c8ec54e80c841564ce76f4c6118c4c98da8b60bf188fe3c646d945182d`)
+fitxategiek kontsultatutako bideak baimentzen dituzte. `curl`-en HTTPS
+ziurtagiriaren egiaztapena aktibo egon da.
+
+Hirugarrenen lan-atarietan koordinatzaile nagusiaren iragarkia ageri da,
+baina ez da dagokion deialdi ofiziala eta hautaketa-agiriak batera egiaztatu.
+Ez da scraper edo katalogo-fitxarik gehitu; estaldura `pending` da. Berrikuspen
+honek ez du lanpostu hutsik eza edo fundazioaren deialdi guztien estaldura
+frogatzen. Aurreko berrikuspenak inbentarioko Basque Team sarreran daude.
+
 ## Kripan: 2022ko zerbitzu anitzetako langilearen egonkortzea (2026-12-04)
 
 [Udalaren informazio-orriak](https://www.kripan.org/ayuntamiento-de-kripan/)

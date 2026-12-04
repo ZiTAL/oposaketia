@@ -1241,6 +1241,25 @@
           "robotsSha256": "fd3af3b21fc475c4d367e19198e06cff0b7f5990a727083d99ef79a1e6075c1c",
           "note": "All six official pages returned HTTP 200 with certificate validation. The foundation's public transparency and procurement material concerns institutional information and purchased services; the grants portal concerns athletes. No staff-selection call with official selection documents was verified on the reviewed pages. The previous TLS limitation is resolved for these URLs only; staff recruitment coverage remains pending."
         }
+      },
+      "review20261204": {
+        "checkedAt": "2026-12-04",
+        "status": "official-pages-verified-no-selection-documents",
+        "homepageUrl": "https://basqueteam.eus/",
+        "homepageSha256": "0b13da8b22d1f6edadd81da2fec73a0258d275cb0c57b863c8adc62efe2ca63b",
+        "foundationPageUrl": "https://basqueteam.eus/fundacion-basqueteam/",
+        "foundationPageSha256": "423f02fd20257d47873a2543aa4891ea27e0c367be4283bfeac51b0f713d6673",
+        "pageSitemapUrl": "https://basqueteam.eus/page-sitemap.xml",
+        "pageSitemapSha256": "66ccf0f96b9f40a182dd6f256d7b751fcb8541163321d298e52325f2145f9c0e",
+        "procurementPageUrl": "https://basqueteam.eus/perfil-de-contratante/",
+        "procurementPageSha256": "6fda05b55dae0b7be658506e74284d6c01d13089474d4f5dfdc0188d8d0b7c4e",
+        "grantsPortalUrl": "https://becas.basqueteam.eus/",
+        "grantsPortalSha256": "945993905aad07dc8d6a1fd74469b394aa01320e9b5d6f4bbb28bdbbb9abacb1",
+        "robotsUrl": "https://basqueteam.eus/robots.txt",
+        "robotsSha256": "fd3af3b21fc475c4d367e19198e06cff0b7f5990a727083d99ef79a1e6075c1c",
+        "grantsRobotsUrl": "https://becas.basqueteam.eus/robots.txt",
+        "grantsRobotsSha256": "a8d1e9c8ec54e80c841564ce76f4c6118c4c98da8b60bf188fe3c646d945182d",
+        "note": "Direct curl HTTPS GETs with certificate verification returned HTTP 200 for the reviewed pages. The 20 URLs in the official page sitemap and the public navigation identify foundation information, procurement and grants, but no staff recruitment page. Search results show a coordinator listing on third-party boards; no matching official call or selection documents were verified. Procurement is for purchased services and the grants portal serves athletes, not staff applicants. No call was imported. This page review does not prove vacancy absence or complete recruitment coverage."
       }
     }
   },
