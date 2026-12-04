@@ -14574,6 +14574,12 @@
       "candidates": [],
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04T13:15:00Z",
+      "url": "https://labastida.eus/index.php/es/",
+      "outcome": "source-access-limited",
+      "note": "The municipal site identifies its electronic notice board at https://labastida.egoitzaelektronikoa.eus/board. The current site navigation has no dedicated employment section; its Impresos page lists forms but no selection bases. BOTHA 130/2025, notice 2025-03302 (https://www.araba.eus/BOTHA/Boletines/2025/130/2025_130_03302_C.pdf), verifies a historical auxiliary-administrative temporary employment pool and directs readers to the municipal website for the full bases. A search-indexed copy of those signed bases exists at https://www.labastida.eus/index.php/es/tramites/impresos?download=65%3Abases-bolsa-de-trabajo-auxiliar-administrativo, but a direct request now returns an Acceso Usuarios HTML page instead of the PDF; the current Impresos listing does not link it. The notice board showed only an irrigation-community meeting announcement on 2026-12-04, and its robots.txt disallows /board. No live public call with accessible municipal selection documents or crawlable municipal listing was verified, so no direct scraper was added. This snapshot does not establish an absence of vacancies or full archive coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
