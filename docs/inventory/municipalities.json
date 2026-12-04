@@ -13967,14 +13967,15 @@
     "name": "Asparrena",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01009",
     "aliases": [],
     "type": "municipality",
     "sourceIds": [
-      "asparrena-secretary-2024"
+      "asparrena-secretary-2024",
+      "asparrena-secretary-2026"
     ],
-    "note": "BOTHAko 2024ko idazkaritza-kontu-hartzailetzako bitarteko lan-poltsaren deialdi eta oinarri ofizialak egiaztatu dira. Konektoreak prozesu historiko hori soilik hartzen du; udalaren enplegu-atariaren estaldura orokorra pending dago.",
+    "note": "BOTHAko 2024ko bitarteko lan-poltsaren deialdia eta 2026ko habilitazio nazionaleko funtzionarioentzako lanpostu-hornidura egiaztatuta; estaldura partziala. Udalaren enplegu-atariaren estaldura orokorra eta beste prozesuak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.812Z",
@@ -13992,6 +13993,12 @@
       "officialCallAndBasesUrl": "https://www.araba.eus/botha/Boletines/2024/074/2024_074_02104_C.pdf",
       "officialCallAndBasesSha256": "e702d4c591efd92610f096f36380113bbc921facf4234be546d093ed3d0cb01a",
       "note": "BOTHA 74/2024ko 2024-02104 iragarkiaren PDF ofiziala zuzenean deskargatu da (8 orrialde, HTTP 200). Deialdiak Asparrenako idazkaritza-kontu-hartzailetzako bitarteko lan-poltsa eratzea eta merezimendu-lehiaketaren oinarriak jasotzen ditu. 3. oinarriak graduko titulazioa edo baliokidea, 3. hizkuntza-eskakizuna eta B gidabaimena eskatzen ditu. 4. oinarriak 2024-07-03ko argitalpenaren biharamunetik hamar egun baliodun ematen ditu; ez da azken egun absoluturik ondorioztatu. Lan-poltsa eratzeak ez du nahitaez izendapenik ekartzen. Udal-webguneko hasierako prospekzioak ez zuen enplegu-estekarik aurkitu; BOTHAko prozesu historiko bakarraren scraper-ak ez du zuzeneko udal-atariaren edo beste deialdien estaldura frogatzen. Ez da gai-zerrendarik edo gaur egungo eskaintzarik asmatu."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.asparrena.eus/",
+      "outcome": "official-botha-calls-verified-partial",
+      "note": "Udalaren hasierako orria HTTP 200 eta SHA-256 5a42aa946fafc788b5fe47fdb21346748d309ce4286d64abf0ff6c0ac9a325c4; ez da enplegu-atari bereizirako estekarik egiaztatu. BOTHA 82/2026ko 2026-02117 iragarki ofiziala (2 orrialde, SHA-256 a01ed8d26f21fb197ce8dca8f128d468b3401cc736ff970133c7c139434aeea7) habilitazio nazionaleko funtzionarioentzat soilik zen; bost egun balioduneko epe erlatiboa itxita dago. BOTHA 91/2026ko 2026-02371 izendapenak (2 orrialde, SHA-256 968c49f746c4d9f7cc27ae05f84eba71db5c6fce96ae6c4ce0976937e90d9713) ez zela karrerako funtzionarioen eskabiderik jaso eta lehendik zegoen udal-poltsa erabili zela egiaztatzen du. PDF ofizialak: https://www.araba.eus/botha/Boletines/2026/082/2026_082_02117_C.pdf eta https://www.araba.eus/botha/Boletines/2026/091/2026_091_02371_C.pdf. Ez da titulazio akademiko zehatzik, azken egun absoluturik edo gai-zerrendarik ondorioztatu. Bi deialdi historikoetako konektoreek ez dute beste udal-deialdien edo gaurko lanpostu hutsen estaldura frogatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

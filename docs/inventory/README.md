@@ -1,5 +1,27 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Asparrena: 2026ko habilitazio nazionaleko lanpostu-hornidura (2026-12-04)
+
+[BOTHA 82/2026ko 2026-02117 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2026/082/2026_082_02117_C.pdf)
+(HTTP 200, 2 orrialde; SHA-256 `a01ed8d26f21fb197ce8dca8f128d468b3401cc736ff970133c7c139434aeea7`)
+Asparrenako idazkaritza-kontu-hartzailetzako lanpostua hornitzeko deialdia jasotzen du.
+Habilitazio nazionaleko toki-administrazioko funtzionarioentzat soilik da;
+lanpostua A1 taldekoa da, eta 3. hizkuntza-eskakizunaren derrigortasun-data
+igarota dago. Bost egun balioduneko epe erlatiboa amaituta dago; ez da azken
+egun absoluturik kalkulatzen. Iragarkiak ez du titulazio akademiko zehatzik
+edo azterketako gai-zerrendarik ematen.
+
+[BOTHA 91/2026ko 2026-02371 foru-aginduak](https://www.araba.eus/botha/Boletines/2026/091/2026_091_02371_C.pdf)
+(HTTP 200, 2 orrialde; SHA-256 `968c49f746c4d9f7cc27ae05f84eba71db5c6fce96ae6c4ce0976937e90d9713`)
+ez zela karrerako funtzionarioen eskabiderik jaso eta udalak lehendik zuen
+bitarteko poltsa erabili zuela berresten du. `asparrena-secretary-2026`
+konektoreak bi PDFen hashak egiaztatzen ditu eta deialdi historiko hori bakarrik
+jasotzen du. [Udalaren hasierako orria](https://www.asparrena.eus/) eskuragarri
+dago (HTTP 200; SHA-256 `5a42aa946fafc788b5fe47fdb21346748d309ce4286d64abf0ff6c0ac9a325c4`),
+baina ez da enplegu-atari bereizirako estekarik egiaztatu. BOTHAko eta udaleko
+`robots.txt` fitxategiek kontsultatutako bideak baimentzen dituzte. Beste
+udal-prozesuak eta gaurko lanpostu hutsak ez dira estaltzen.
+
 ## Aena: Gasteizko aireportuko IE01-A-P08 plaza (2026-12-04)
 
 [Aenaren enplegu-atari ofizialak](https://empleo.aena.es/empleo/PFSrv?SEDE=0&accion=inicio)
