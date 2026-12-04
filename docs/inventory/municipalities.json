@@ -14032,12 +14032,14 @@
     "name": "Berantevilla",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01014",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "berantevilla-stabilization-2022"
+    ],
+    "note": "BOTHA 145/2022ko aparteko egonkortzeko bi administrari laguntzaileen deialdia eta oinarri ofizialak egiaztatuta; estaldura partziala. Udalaren beste deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14052,6 +14054,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-04",
+      "status": "two-historical-calls-verified",
+      "officialCallAndBasesUrl": "https://www.araba.eus/botha/Boletines/2022/145/2022_145_03426_C.pdf",
+      "officialCallAndBasesSha256": "a54347b5e9d0e66a0fafe501f260493488469e49c7ed9b2dc9f399631297172a",
+      "officialMunicipalWebsite": "https://berantevilla.es/ayuntamiento/",
+      "note": "BOTHA 145/2022ko 2022-03426 PDF ofiziala zuzenean deskargatu da HTTPS ziurtagiria egiaztatuta (HTTP 200, 29 orrialde). 2022-12-09ko 219/2022 Alkatetza Dekretuak deialdia eta oinarri orokor eta espezifikoak onartzen ditu. II. eta III. eranskinetan C2ko administrari laguntzaile plaza bana argitaratzen da: kontabilitate publikoa eta liburutegia, txanda libreko meritu-lehiaketaz. Bietan DBH, oinarrizko LH edo baliokidea eskatzen da. Kontabilitateko lanpostuak PL2 2024-12-31ko derrigortasun-datarekin du; liburutegikoak PL2 derrigortasun-datarik gabe. Oinarri orokorrek BOEko laburpenaren biharamunetik hogei egun balioduneko epea ematen dute; ez da amaiera-data absoluturik kalkulatu. Ez dago azterketako gai-zerrendarik edo sortuko den lan-poltsarik. BOTHAko robots.txt-ek PDFaren bidea baimentzen du. Konektoreak bi deialdi historikoak bakarrik estaltzen ditu, ez udal-atari osoa edo gaurko hutsuneak. 2026-11-23ko katalogo-auditoriako zero fitxak aurreko egoera dira."
     }
   },
   {

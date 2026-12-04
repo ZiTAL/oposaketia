@@ -1,5 +1,23 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Berantevilla: 2022ko egonkortzeko administrari laguntzaileak (2026-12-04)
+
+[BOTHA 145/2022ko 2022-03426 PDF ofizialak](https://www.araba.eus/botha/Boletines/2022/145/2022_145_03426_C.pdf)
+(HTTP 200, 29 orrialde, SHA-256 `a54347b5e9d0e66a0fafe501f260493488469e49c7ed9b2dc9f399631297172a`)
+Berantevillako Udalaren 219/2022 Dekretua, deialdia eta oinarri orokor eta espezifikoak
+jasotzen ditu. II. eta III. eranskinetan C2ko administrari laguntzaile plaza bana
+daude, kontabilitate publikoa eta liburutegia, txanda libreko meritu-lehiaketaz.
+Biek DBH, oinarrizko LH edo baliokidea eskatzen dute. Kontabilitateko lanpostuaren
+PL2ak 2024-12-31ko derrigortasun-data du; liburutegikoaren PL2ak ez du.
+
+`berantevilla-stabilization-2022` konektoreak bi plaza historikoak bereizita
+jasotzen ditu. Oinarriek BOEko laburpenaren biharamunetik hogei egun balioduneko
+epea ematen dute; ez da amaiera-data absoluturik kalkulatzen. Ez dago
+azterketako gai-zerrendarik edo sortuko den lan-poltsarik. [BOTHAko
+`robots.txt`](https://www.araba.eus/robots.txt) fitxategiak PDFaren bidea
+baimentzen du. Kontsulta HTTPS ziurtagiria egiaztatuta egin da. Udalaren beste
+deialdiak, zuzeneko enplegu-ataria eta gaurko hutsuneak estalduratik kanpo daude.
+
 ## Barrundia: mantentze-lanetako peoiaren 2022ko oposizioa (2026-12-04)
 
 [Udalaren enplegu-orriak](https://www.barrundia.eus/es/oferta-publica-3/)
