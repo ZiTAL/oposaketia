@@ -12492,6 +12492,12 @@
       "checkedAt": "2026-11-18T08:40:08.272Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04T12:45:58Z",
+      "url": "https://ayuntamientodevidangoz.es/",
+      "outcome": "official-site-reviewed-no-municipal-call-verified",
+      "note": "The site identifies itself as the official Vidángoz/Bidankoze municipal website and links its electronic office. Its homepage (HTTP 200; SHA-256 a1013b32405f00c726e08eb1a8d9b8bf92ef8b5b777dcfa207e533f75987eecd), Bandos page (HTTP 200; SHA-256 b8500418563204c0a3d63ae017f0ac9ddf85330899add128976e89006307d356), Boletines page (HTTP 200; SHA-256 7dc3fd4871c56cdff960a7c78f4ea9e12c2b01d03c2a843df68ef77436550136) and public page sitemap (HTTP 200; SHA-256 524abb09675569c688455268a40dcf053a0f2158089426049c4c61eea3e5b1f0) were retrieved directly with HTTPS certificate validation. The visible Bandos page has no staff-selection call, Boletines says it is under construction, and the sitemap lists 26 static pages without an employment section. The municipal robots.txt (HTTP 200; SHA-256 cbbd70e80c866d15e8f3d7c30bb3dfe75ddb95a0f2960b204dc1401c88f83dc8) permits these public paths. The linked electronic office at https://vidangoz-bidankoze.sedelectronica.es/info.0 has robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) that disallows the notice board, which was not crawled. The official BON staffing-plan notice https://bon.navarra.es/es/anuncio/-/texto/2026/28/76 documents a vacancy, not a selection call with application bases. No municipal staff call paired with its official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this bounded review does not establish absence of vacancies or complete coverage."
+    },
     "employmentSourceReview": {
       "checkedAt": "2026-12-03",
       "status": "access-limited",
