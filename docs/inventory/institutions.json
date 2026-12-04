@@ -6656,6 +6656,17 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-national-call-no-euskadi-destination-verified",
+      "officialSourceUrl": "https://www.policia.es/portalaspirantes/",
+      "officialSourceSha256": "4a9de927c9579830f6a8343e704e066128be0669f1c508222b8a92d20d3d473c",
+      "basesUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-15055",
+      "basesSha256": "40ac616ba29de5e1efa17d182d4ad6990184e2b6ad1477f42fcfaee9243e285f",
+      "robotsUrl": "https://www.policia.es/robots.txt",
+      "robotsSha256": "0221ca33afda3959e81ac377e5aa591667a78ef3c314e1f29fbe53948c12e98a",
+      "note": "The official Portal del Aspirante publishes Policía Nacional selection updates. BOE-A-2026-15055 verifies a 2026 national Escala Básica intake of 2,704 trainee places (2,163 open and 541 reserved for qualifying military personnel), followed by training and practical placement; its bases assign no post to Araba, Bizkaia or Gipuzkoa. The portal and BOE bases returned HTTP 200 over certificate-validated HTTPS. The portal's robots.txt returned HTTP 200 and permits crawling. No Euskadi-attributable Policía Nacional public entry call with official selection documents was verified, so no scraper or catalogue record was added. This targeted review does not establish vacancy absence, coverage of other calls or eventual postings."
     }
   },
   {
