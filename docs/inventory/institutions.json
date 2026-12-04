@@ -5395,12 +5395,22 @@
     "province": null,
     "reportLine": 55,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Estatuko oposizioen egutegi ofiziala eta enplegu-atari publikoa egiaztatu dira. Egutegiko adibideak deialdiaren agiri ofiziala dauka, baina ez du Iparraldeko lanposturik identifikatzen; atariak hiru funtzio publikoetako eskaintzak biltzen ditu. Ez da lurralde honi esleitzeko moduko deialdi eta hautaketa-agiri bikoterik egiaztatu; zuzeneko estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "url": "https://www.fonction-publique.gouv.fr/devenir-agent-public/calendrier-general-concours",
+      "checkedAt": "2026-12-04",
+      "status": "official-national-sources-reviewed-no-local-call",
+      "publicJobsReferralUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/R51187",
+      "publicJobsPortalUrl": "https://choisirleservicepublic.gouv.fr/",
+      "exampleCalendarUrl": "https://www.fonction-publique.gouv.fr/devenir-agent-public/calendrier-general-concours/ingenieurs-de-la-statistique-de-leconomie-et-de-la-donnee-stagiaires-1",
+      "exampleOpeningOrderUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160128",
+      "note": "The official civil-service calendar says it gathers state-service concours notices and opening orders published in the Journal officiel; ministry-specific forecasts are separate and indicative. The reviewed 2027 INSEE engineering concours page links to its Légifrance opening order, but neither establishes an Iparralde post or workplace. The calendar page states an 11 January 2027 23:59 closing time while its registration text and the opening order state 17:00; no deadline is imported from this example. Service-Public points to Choisir le service public for job offers; that portal covers all three branches of the French public service and its Pyrénées-Atlantiques department filter also includes places outside Iparralde. No locally attributable call with its official selection documents was verified for this umbrella institution, so no scraper or catalogue record was added. Pending does not imply absence of vacancies or full coverage."
     }
   },
   {
