@@ -6609,7 +6609,7 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Guardia Civilaren 2026ko sarbide-deialdi ofiziala eta BOEko oinarriak egiaztatu dira, baina ez dute EAEko destino zehatzik esleitzen. Ez da EAEri egotz dakiokeen deialdirik edo scraperrik gehitu; pending egoerak ez du lanposturik eza frogatzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -6621,6 +6621,20 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-national-call-no-euskadi-destination-verified",
+      "officialSourceUrl": "https://web.guardiacivil.es/es/tramites/ingresos/ingresocuerpo/index.html",
+      "officialSourceSha256": "792213b1580bf009d747937ada483abc011bac5d948f90ca18c3ec53ed1c3c4a",
+      "procedureUrl": "https://web.guardiacivil.es/es/tramites/ingresos/Procedimiento-de-ingreso-directo-en-la-Escala-de-Cabos-y-Guardias-de-la-Guardia-Civil/",
+      "procedureSha256": "28aef0979a0470f2ad96716fac2eebe1b46ac1c04ba850c974f98b9fc546a05a",
+      "basesUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9982",
+      "basesSha256": "52a1bbcc54f09fd1a74b185722fd393d9d95852c6fe34a5ee127beaa53649158",
+      "otherCallUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14796",
+      "otherCallSha256": "7eb0820d57c45e6afb7cc98bd52f9d0250a3284bec6a338137fd5fa16487fd40",
+      "robotsUrl": "https://web.guardiacivil.es/robots.txt",
+      "note": "The Guardia Civil recruitment page identifies Resolution 160/38243/2026 and publishes later selection results. BOE-A-2026-9982 verifies 3,240 national entry places (1,704 open), with training at Baeza or Valdemoro; it assigns no Araba, Bizkaia or Gipuzkoa destination. The procedure page says registration closed on 1 June 2026. A separate state labor call, BOE-A-2026-14796, lists two Guardia Civil posts at Aranjuez (Madrid); its Euskadi destinations belong to other units. The three recruitment documents and labor call returned HTTP 200 over HTTPS with the configured CA. The Guardia Civil robots.txt URL returned HTTP 404, so no robots rules were obtained. No Euskadi-attributable Guardia Civil call with official documents was verified; no scraper or catalogue record was added. This targeted review does not establish vacancy absence or complete coverage of other calls or eventual postings."
     }
   },
   {
