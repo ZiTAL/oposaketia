@@ -6675,19 +6675,39 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "JustiziaEus enplegu-ataria eta BOEko 2025eko txanda libreko hiru deialdi egiaztatu dira: EAEko lurralde-eremuan 22, 47 eta 14 plaza. Izena emateko epea itxita dago; ez dago probintziako banaketarik eta konektoreak ez ditu beste prozesuak estaltzen.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 3,
+      "sourceIds": [
+        "justice-euskadi-2025"
+      ],
+      "matching": "Three targeted records for BOE-A-2025-27053 annex II's País Vasco territorial places, one per access-free corps. Partial historical presence only; no province allocation or current vacancy implied."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "justice-euskadi-2025"
+    ],
+    "employmentReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-euskadi-territorial-access-free-calls-verified",
+      "officialSourceUrl": "https://www.justizia.eus/webjus00-shempleopublico/es/",
+      "officialSourceSha256": "245d9fd074cd12022f334851754fd50bac0173b508cdafefe57bee559a0920a5",
+      "basesUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-27053",
+      "basesSha256": "6a95031121bfc2e4d1e2588a809f6b783c431eadc65e1e06c8ff124e1ed3e65e",
+      "admittedUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18721",
+      "admittedSha256": "7896f644f9b8f0324456125e709e665f00fc454bd69c9258d92f1e7ed73cc9a0",
+      "portalRobotsUrl": "https://www.justizia.eus/robots.txt",
+      "portalRobotsSha256": "3a195fb68eff9040710376ea13d4e5068eb75568e5ee165aef3002132064e496",
+      "boeRobotsUrl": "https://www.boe.es/robots.txt",
+      "boeRobotsSha256": "ce07b47a1b638dff9f813e3e437a138f3079332f2209ab2eff1ababbec57c1ce",
+      "note": "JustiziaEus identifies the Euskadi Justice employment portal and links opposition processes to the Ministry of Justice. BOE-A-2025-27053, Orden PJC/1549/2025, annex II assigns to the País Vasco territorial scope 22 Gestión Procesal y Administrativa places (20 general, 2 disability reserve), 47 Tramitación places (42, 5), and 14 Auxilio Judicial places (13, 1). The BOE order contains entry requirements and annex VI programs, and gives a relative 20-working-day application window after its 30 December 2025 publication. BOE-A-2026-18721 publishes definitive admitted/excluded lists for the same selection processes, confirming that application is closed; no absolute deadline is inferred. The three documents and both robots.txt files returned HTTP 200 over certificate-validated HTTPS. The requested BOE document paths are permitted by robots rules. The targeted scraper emits three closed historical records. The order assigns places to the País Vasco territorial scope, not Araba, Bizkaia or Gipuzkoa individually. The 2 December 2026 JustiziaEus temporary commission call is restricted to serving career staff and excluded. This review does not cover other Justice processes, vacancies, or future calls."
     }
   },
   {

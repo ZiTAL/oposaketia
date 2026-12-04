@@ -61,6 +61,7 @@ import {scrapeHazi} from './scrapers/hazi';
 import {scrapeAngletTourisme} from './scrapers/anglet-tourisme';
 import {scrapeSarePool2026} from './scrapers/sare-pool-2026';
 import {scrapeDgtTraffic2025} from './scrapers/dgt-traffic-2025';
+import {scrapeJusticeEuskadi2025} from './scrapers/justice-euskadi-2025';
 import {scrapeAmurrioSports2025} from './scrapers/amurrio-sports-2025';
 import {scrapeVillatuertaServices2026} from './scrapers/villatuerta-services-2026';
 import {scrapeBonLocal} from './scrapers/bon-local';
@@ -267,6 +268,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'anglet-tourisme':()=>scrapeAngletTourisme(client,now,warn),
           'sare-pool-2026':()=>scrapeSarePool2026(client,now),
           'dgt-traffic-2025':()=>scrapeDgtTraffic2025(client,now),
+          'justice-euskadi-2025':()=>scrapeJusticeEuskadi2025(client,now),
           'amurrio-sports-2025':()=>scrapeAmurrioSports2025(client,now),
           'villatuerta-services-2026':()=>scrapeVillatuertaServices2026(client,now),
           'bon-local':()=>scrapeBonLocal(client,now,warn),
