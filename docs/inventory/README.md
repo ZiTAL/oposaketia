@@ -1,5 +1,29 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Aena: Gasteizko aireportuko IE01-A-P08 plaza (2026-12-04)
+
+[Aenaren enplegu-atari ofizialak](https://empleo.aena.es/empleo/PFSrv?SEDE=0&accion=inicio)
+2026-07-01eko 24 tituludunen hautaketa-deialdia jasotzen du.
+[Deialdiaren agirietan](https://empleo.aena.es/empleo/PFSrv?accion=avisos&codigo=20260630&titulo=24+PLAZAS+TITULADOS%2FAS+UNIVERSITARIOS%2FAS),
+I. eranskinak IE01-A-P08 profilaren plaza bakarra Gasteizko aireportuari esleitzen
+dio, eta IV. eranskinak lantokia berresten du. III. eranskinak Ingeniaritzako,
+Arkitekturako edo baliokide den unibertsitate-master ofizialeko titulua eta
+ingeleseko B1 eskatzen ditu. Uztailaren 10eko ebazpenak izen-emate epea
+2026-07-14ra luzatu zuen. Oinarriak eta lau agiri horiek HTTPS ziurtagiria
+egiaztatuta irakurri dira; haien SHA-256 balioak `institution-aena` sarrerako
+`employmentReview` eremuan daude.
+
+`aena-vitoria-2026` konektoreak plaza historiko itxi hori bakarrik inportatzen
+du. Aenaren PDF esteken sinadurak iraungi egiten dira; konektoreak atari
+ofizialeko dokumentu-identifikatzaile berak erabiltzen ditu iraungitze
+parametrorik gabe, eta edukia hash bidez egiaztatzen du. `robots.txt`-k
+`/documentos/` bidea debekatzen du, baina ez erabilitako `/documentos?get`
+bidea. Gainerako 23 plazak, lan-poltsak, prestakuntza-kontratuak, beste
+deialdiak eta gaurko lanpostu hutsak estalduratik kanpo daude. Ez da plaza
+horretarako gai-zerrenda zenbakiturik egiaztatu. Exekuzio isolatuak fitxa bat
+eta zero gorabehera eman ditu; fitxa horrekin egindako inbentario-auditoriak
+895 sarrera eta Aenaren erregistro bat eman ditu, katalogo osoa hedatu gabe.
+
 ## Iruraiz-Gauna: 2025eko zerbitzu anitzeko operarioa (2026-12-04)
 
 [BOTHA 77/2025eko 2025-02040 iragarkiak](https://www.araba.eus/BOTHA/Boletines/2025/077/2025_077_02040_C.pdf)

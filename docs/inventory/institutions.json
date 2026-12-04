@@ -7073,19 +7073,43 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 89,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "Aenaren enplegu-atari ofizialeko 2026ko 24 tituludunen deialdian Gasteizko aireportuko IE01-A-P08 plaza egiaztatu da oinarriekin eta eranskinekin. Konektoreak plaza historiko hori bakarrik estaltzen du; gainerako prozesuak eta gaurko lanpostu hutsak ez dira estaltzen.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04T12:06:14.888Z",
+      "calls": 1,
+      "sourceIds": [
+        "aena-vitoria-2026"
+      ],
+      "callIds": [
+        "aena-vitoria-2026-b1a43448d403ae652599"
+      ],
+      "matching": "Focused audit of the one-record Aena scrape; confirms this post only, not complete Aena coverage."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-04T12:06:14Z",
+      "status": "official-local-call-connected-partial",
+      "officialPortalUrl": "https://empleo.aena.es/empleo/PFSrv?SEDE=0&accion=inicio",
+      "officialPortalSha256": "6212ca2ed0918f2319113593b8648ba4b92a804d40785c104343621ebb6cc5e5",
+      "callDocumentsUrl": "https://empleo.aena.es/empleo/PFSrv?accion=avisos&codigo=20260630&titulo=24+PLAZAS+TITULADOS%2FAS+UNIVERSITARIOS%2FAS",
+      "callDocumentsPageSha256": "e1b1a503b994f519e9dce11684b66f8f31f3933721c6f73d833f1f0509e48147",
+      "verifiedCall": "20260630 / IE01-A-P08 · Técnico/a de Operaciones, Servicios, Infraestructura y Mantenimiento Aeroportuario (Nivel A), una plaza en el Aeropuerto de Vitoria",
+      "officialPdfSha256": {
+        "bases": "35f0ec19c1577c1c740d550e62324104d749b62128a05cc82b916137ac7e70f4",
+        "annexI": "bc9f3e14a1384ae192a718abbf1e81f0dc944e428d44c11bdc8d38a26fd129c0",
+        "annexIII": "6c170d1e92a1f5641d77d7143766caf6d511b2796a25a519c8d146237f8cba84",
+        "annexIV": "814939bff6cc8cc33b26c93ddbebfbfd8bed6a8ca26616a898627dc1989bf580",
+        "deadlineExtension": "d50c58d17db05a220c8947bcd6a4feffeeeed9c837a14ddb7c8ad7cc12f877fe"
+      },
+      "robotsUrl": "https://empleo.aena.es/robots.txt",
+      "robotsSha256": "ab9c5490e36d1ef07547484edb4eadb3828a3c363a03aaeec5c1c83ac94590d3",
+      "note": "The Aena employment portal lists the external 24 university posts call. Official Annex I allocates exactly one IE01-A-P08 post to Aeropuerto de Vitoria; Annex IV confirms that workplace. Annex III requires a degree in engineering, architecture or an equivalent official university master and English B1. The 10 July resolution extends applications to 14 July 2026. All five PDFs returned HTTP 200 over certificate-verified HTTPS and were text-readable. The signed PDF links expire, but the same official /documentos endpoint serves the reviewed document IDs without the expiring parameters; robots.txt disallows /documentos/ and does not disallow /documentos?get. The scraper checks the listing, document IDs, text and PDF hashes before importing this historical closed post. The other 23 posts, reserve pools, training contracts, other calls and present vacancies are outside this connector. No enumerated syllabus for this post was verified."
     }
   },
   {
