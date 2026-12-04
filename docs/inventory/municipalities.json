@@ -13891,14 +13891,16 @@
     "name": "Ayala",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01010",
     "aliases": [
       "Ayala/Aiara"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "ayala-secretary-2024"
+    ],
+    "note": "BOTHA 73/2024ko 2024-02087 iragarkian bitarteko idazkaritza-kontu-hartzailetzako lan-poltsaren deialdia eta oinarriak egiaztatuta; estaldura partziala. Udaleko gainerako deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.812Z",
@@ -13909,10 +13911,21 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": [
+        "ayala-secretary-2024"
+      ],
+      "matching": "Focused inventory audit against the single-call Ayala scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.araba.eus/botha/Boletines/2024/073/2024_073_02087_C.pdf",
+      "outcome": "historical-municipal-call-and-bases-verified",
+      "note": "BOTHA 73/2024ko 2024-02087 iragarkiaren 12 orrialdeko PDF ofiziala zuzenean kontsultatu da (HTTP 200; SHA-256 4c0e5398591a49793681e6e7a7ddc45da6301095277433e1a8f7615709f3fa28). Deialdia eta oinarriak agiri berean daude: merezimendu-lehiaketako bitarteko idazkaritza-kontu-hartzailetzako lan-poltsa. Hirugarren klausulak A1 azpitaldeko unibertsitate-titulazioa eskatzen du; bigarrenak lanpostuari PL4/C2 profila esleitzen dio, derrigortasun-datarik gabe. Euskara merezimendu gisa baloratzen da, ez hirugarren klausulako sarbide-baldintza gisa. Eskabide-epea argitalpenaren biharamunetik bost egun baliodunekoa zen; ez da amaiera-data absoluturik kalkulatzen. Lan-poltsak ez dakar nahitaez izendapenik, eta azterketako gai-zerrendarik ez dago. BOTHAko robots.txt-ek PDFaren bidea baimentzen du. Konektoreak deialdi historiko bakarra estaltzen du, ez udalaren enplegu-atari osoa edo egungo lanpostu hutsak. HTTPS ziurtagiria egiaztatuta kontsultatu da.",
+      "robotsUrl": "https://www.araba.eus/robots.txt",
+      "robotsSha256": "5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc",
+      "basesSha256": "4c0e5398591a49793681e6e7a7ddc45da6301095277433e1a8f7615709f3fa28"
     }
   },
   {
