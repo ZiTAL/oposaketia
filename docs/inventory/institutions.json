@@ -6904,7 +6904,20 @@
     "province": null,
     "reportLine": 87,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Gendarmerie nationalaren kontratazio-atari ofiziala eta lan-eskaintzak egiaztatu dira; aztertutako deialdi nazionalak eta Nouvelle-Aquitaine eskualdeko lau eskaintzek ez dute Iparraldeko lanposturik identifikatzen. Estaldura tokikoa egiaztatzeko dago.",
+    "employmentReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-national-source-verified-no-iparralde-call",
+      "officialSourceUrl": "https://www.gendarmerie.interieur.gouv.fr/recrutement",
+      "officialSourceSha256": "6b9bb729e63844a9d652ac15164a0e1b80fc84adead4429bad309a92f875242b",
+      "nationalRouteUrl": "https://www.gendarmerie.interieur.gouv.fr/recrutement/parcours-de-candidature/sous-officier-sog-externe",
+      "nationalRouteSha256": "39b828226abecd6463a7a10cb563b47c60a4a37e65c1112769f28ab2de1e50f6",
+      "regionalOffersUrl": "https://www.gendarmerie.interieur.gouv.fr/recrutement/offres-d-emploi?region=nouvelle-aquitaine",
+      "regionalOffersSha256": "4970ae08278d4ece5be14d2aabc34ea2fedb1d46406e703a8c9d5a8fe0595269",
+      "localUnitUrl": "https://www.gendarmerie.interieur.gouv.fr/contact/trouver-ma-gendarmerie/brigade-de-bayonne-pyrenees-atlantiques-64",
+      "localUnitSha256": "4860252846bbc10f52c371128451f1a242ecd3ad406442c88885eba6b25dae89",
+      "note": "The Gendarmerie nationale official recruitment portal, SOG external concours route, Nouvelle-Aquitaine offers listing and Bayonne brigade directory page returned HTTP 200 over certificate-validated HTTPS. The SOG route links to official opening orders for national concours and explains that successful candidates enter a gendarmerie school according to available places and ranking; it does not assign a post in Iparralde. At review time the regional listing showed four offers, located in Mérignac (33), Guéret (23), Bordeaux (33) and La Rochelle (17), none in Pyrénées-Atlantiques. The Bayonne brigade page establishes local institutional presence, not a vacancy. No Iparralde-attributable public call with its official selection documents was verified, so no scraper or catalogue record was added. The site's robots.txt URL returned HTTP 404. This targeted snapshot does not establish that local vacancies are absent or that the listing covers every Gendarmerie recruitment route."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
