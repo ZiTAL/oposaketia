@@ -13054,7 +13054,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneak HTTPS konexioa berrezarri du; egoitza elektronikoaren iragarki-taula robots.txt bidez baztertuta dago. Ez da hautaketa-deialdirik egiaztatu; zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneak HTTPS konexioa berrezarri du; egoitza elektronikoaren iragarki-taula robots.txt bidez baztertuta dago. Cendea de Olzako berdintasun-agentearen 2026ko deialdiak Zabaltza zerbitzu-hitzarmeneko udal gisa aipatzen du, baina plaza Cendea de Olzaren zerbitzukoa da. Zabaltzako zuzeneko estaldura pending da.",
     "aliases": [
       "Zabalza / Zabaltza"
     ],
@@ -13091,7 +13091,23 @@
       "noticeBoard": "https://sedeelectronica.zabalza.es/tablondeanuncios/",
       "noticeBoardRobotsUrl": "https://sedeelectronica.zabalza.es/robots.txt",
       "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
-      "note": "The Navarra local-entity registry returned HTTP 200 and identifies Zabalza / Zabaltza as municipality 2620000, publishing www.zabalza.es. Verified-HTTPS requests to the municipal site's home page and robots.txt reset the connection; the apex home page returned proxy CONNECT 502. The electronic office home returned HTTP 200, identifies ZABALZA / ZABALTZA, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and disallows /tablondeanuncios and child paths, so the notice board and selection documents were not crawled. No municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
+      "note": "The Navarra local-entity registry returned HTTP 200 and identifies Zabalza / Zabaltza as municipality 2620000, publishing www.zabalza.es. Verified-HTTPS requests to the municipal site's home page and robots.txt reset the connection; the apex home page returned proxy CONNECT 502. The electronic office home returned HTTP 200, identifies ZABALZA / ZABALTZA, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and disallows /tablondeanuncios and child paths, so the notice board and selection documents were not crawled. No Zabalza-issued staff call with official selection documents was verified in this direct review; no scraper or catalogue record was added. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "outcome": "municipal-notice-board-robots-blocked-shared-bon-call-verified",
+      "municipalWebsiteUrl": "https://www.zabalza.es/",
+      "electronicOfficeUrl": "https://sedeelectronica.zabalza.es/default.aspx",
+      "noticeBoardUrl": "https://sedeelectronica.zabalza.es/tablondeanuncios/",
+      "noticeBoardRobotsUrl": "https://sedeelectronica.zabalza.es/robots.txt",
+      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "bonSharedCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/216/14",
+      "bonSharedCallSha256": "072c480e7f999855825c910320a2d7d67426bdc4f822e97e79216e246352bdf9",
+      "bonSharedCallCorrectionUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/226/25",
+      "bonSharedCallCorrectionSha256": "133fe54fdcea6f7b3f88c6f2213b4a64ce906869804b1f750866995223d512b8",
+      "bonRobotsUrl": "https://bon.navarra.es/robots.txt",
+      "bonRobotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
+      "note": "Verified-HTTPS requests to the municipal website and its robots.txt still reset the connection. The electronic office home and robots.txt returned HTTP 200; robots.txt disallows /tablondeanuncios and descendants, so the municipal board and its selection documents were not fetched. BON 2026/216/14 returned HTTP 200 with the published bases and Annex III syllabus for a 2026 equality officer call; clause 1.9 names Zabalza / Zabaltza as one of eight municipalities in a service agreement. The call expressly places the position in the service of Cendea de Olza / Oltza Zendea, which publishes the selection, and BON 2026/226/25 corrects its Basque text and merit cutoff. Both BON announcement paths are allowed by the consulted robots.txt. This verifies a shared-service call, not a Zabalza-issued call or a direct municipal employment feed. No Zabalza scraper or catalogue record was added. Direct coverage remains pending; the review does not prove an absence of vacancies or exhaust the BON archive."
     }
   },
   {
