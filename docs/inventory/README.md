@@ -1,5 +1,9 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Asparrena: 2024ko bitarteko idazkaritza-kontu-hartzailetza
+
+`asparrena-secretary-2024` konektoreak [BOTHA 74/2024ko 2024-02104 iragarkia](https://www.araba.eus/botha/Boletines/2024/074/2024_074_02104_C.pdf) irakurtzen du. 2026-12-04an PDF ofiziala zuzenean egiaztatu da (8 orrialde, SHA-256 `e702d4c591efd92610f096f36380113bbc921facf4234be546d093ed3d0cb01a`): udaleko idazkaritza-kontu-hartzailetzako bitarteko lan-poltsaren deialdia eta oinarriak agiri berean daude. Titulazioa, 3. hizkuntza-eskakizuna eta B gidabaimena oinarrietatik hartzen dira. Hamar egun balioduneko epe erlatibotik ez da amaiera-data absoluturik kalkulatzen; 2024ko prozesua itxita dago. Oinarriek ohartarazten dute poltsa eratzeak ez dakarrela nahitaez izendapenik. Ez dago gai-zerrendarik. Konektoreak deialdi historiko bakarra estaltzen du; udalaren beste deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.
+
 Jarraipen automatikoaren konfigurazioa: [automation.md](automation.md).
 
 Erabiltzaileak emandako txostena `original-report.md` fitxategian dago.

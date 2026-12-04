@@ -13842,8 +13842,10 @@
     "officialCode": "01009",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "asparrena-secretary-2024"
+    ],
+    "note": "BOTHAko 2024ko idazkaritza-kontu-hartzailetzako bitarteko lan-poltsaren deialdi eta oinarri ofizialak egiaztatu dira. Konektoreak prozesu historiko hori soilik hartzen du; udalaren enplegu-atariaren estaldura orokorra pending dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.812Z",
@@ -13852,6 +13854,15 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:16:35.636Z",
       "candidates": []
+    },
+    "directReview": {
+      "checkedAt": "2026-12-04",
+      "status": "single-historical-call-verified",
+      "officialMunicipalWebsite": "https://www.asparrena.eus/",
+      "officialMunicipalRobotsUrl": "https://www.asparrena.eus/robots.txt",
+      "officialCallAndBasesUrl": "https://www.araba.eus/botha/Boletines/2024/074/2024_074_02104_C.pdf",
+      "officialCallAndBasesSha256": "e702d4c591efd92610f096f36380113bbc921facf4234be546d093ed3d0cb01a",
+      "note": "BOTHA 74/2024ko 2024-02104 iragarkiaren PDF ofiziala zuzenean deskargatu da (8 orrialde, HTTP 200). Deialdiak Asparrenako idazkaritza-kontu-hartzailetzako bitarteko lan-poltsa eratzea eta merezimendu-lehiaketaren oinarriak jasotzen ditu. 3. oinarriak graduko titulazioa edo baliokidea, 3. hizkuntza-eskakizuna eta B gidabaimena eskatzen ditu. 4. oinarriak 2024-07-03ko argitalpenaren biharamunetik hamar egun baliodun ematen ditu; ez da azken egun absoluturik ondorioztatu. Lan-poltsa eratzeak ez du nahitaez izendapenik ekartzen. Udal-webguneko hasierako prospekzioak ez zuen enplegu-estekarik aurkitu; BOTHAko prozesu historiko bakarraren scraper-ak ez du zuzeneko udal-atariaren edo beste deialdien estaldura frogatzen. Ez da gai-zerrendarik edo gaur egungo eskaintzarik asmatu."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
