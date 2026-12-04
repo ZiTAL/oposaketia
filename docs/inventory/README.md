@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Correos: enplegu-atari ofizialen berrikuspena (2026-12-04)
+
+[Correosen «Personas y talento» orriak](https://www.correos.com/personas-y-talento/)
+(HTTP 200; SHA-256 `fa66aad9f69e3c95a3e75d8b0822b01be726b5ad1423f073a2977bde6524754e`)
+[enplegu-ataria](https://empleo.correos.com/viewalljobs/) eta
+[deialdi publikoen eta lekualdatzeen ataria](https://procesosmasivos.correos.es/)
+bereizten ditu. Enplegu-orria HTTP 200 bidez eskuratu da (SHA-256
+`9e5c8f434a6405e6432ca7b113895d15ecc5b9c1169e9f1ebe5038be9b20b814`):
+kategoriak eta zortzi emaitzako kontagailua ageri dira, baina kontsultatutako
+HTMLak ez du lanpostu bakoitzaren iragarki irakurgarririk eman.
+[Kanpoko prozesuen oinarri orokorrek](https://empleo.correos.com/content/Bases-y-Condiciones-Procesos-Externos/)
+(HTTP 200; SHA-256 `bf32e56548f6dba403e2f137ad2d18f5cda63a505bdafeb27be3ad2c14726fa0`)
+lanpostu bakoitzaren betekizunak eta eskabide-epea dagokion eskaintzan
+adierazten direla diote. Oinarri orokorrak ez dira lanpostu zehatz baten
+deialdia.
+
+Deialdi publikoen ataria `/es/es/home/detalle` helbidera birbideratu da
+(HTTP 200; SHA-256 `cbaf4bdcf33e6ed30ecf3c970115bd56d00bab8cf546cd7d83d735c0367e0733`),
+baina jasotako edukia JavaScript aktibatzea eskatzen duen azal hutsa da.
+Hiru domeinuetako `robots.txt` fitxategiak kontsultatutako bideak baimentzen
+ditu; HTTPS ziurtagiriak egiaztatuta irakurri dira. Berrikuspen honetan ez da
+Euskadi edo Nafarroako lanpostu zehatzik bere hautaketa-agiri ofizialekin
+batera egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko
+estaldurak `pending` jarraitzen du. Honek ez du lanpostu hutsik eza edo
+Correosen deialdi guztien estaldura frogatzen.
+
 ## Elciego: 2025eko udalekuetako monitoreak (2026-12-04)
 
 [Udalaren deialdi-orriak](https://www.elciego.es/es/actualidad-municipal/convocatoria-contratacion-personal-laboral-temporal-ayuntamiento-elciego)

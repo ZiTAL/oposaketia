@@ -6791,7 +6791,26 @@
     "province": null,
     "reportLine": 89,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Correosen enplegu-atari ofizialak eta deialdi/lekualdatzeen ataria identifikatu dira. Ez da Euskadi edo Nafarroako lanpostu zehatzik bere hautaketa-agiri ofizialekin batera egiaztatu; zuzeneko estaldura pending da.",
+    "employmentReview": {
+      "checkedAt": "2026-12-04T03:40:38Z",
+      "status": "official-portals-verified-no-scoped-call-documents",
+      "corporateEmploymentUrl": "https://www.correos.com/personas-y-talento/",
+      "corporateEmploymentSha256": "fa66aad9f69e3c95a3e75d8b0822b01be726b5ad1423f073a2977bde6524754e",
+      "jobsUrl": "https://empleo.correos.com/viewalljobs/",
+      "jobsSha256": "9e5c8f434a6405e6432ca7b113895d15ecc5b9c1169e9f1ebe5038be9b20b814",
+      "generalBasesUrl": "https://empleo.correos.com/content/Bases-y-Condiciones-Procesos-Externos/",
+      "generalBasesSha256": "bf32e56548f6dba403e2f137ad2d18f5cda63a505bdafeb27be3ad2c14726fa0",
+      "publicCallsUrl": "https://procesosmasivos.correos.es/",
+      "publicCallsResolvedUrl": "https://procesosmasivos.correos.es/es/es/home/detalle",
+      "publicCallsSha256": "cbaf4bdcf33e6ed30ecf3c970115bd56d00bab8cf546cd7d83d735c0367e0733",
+      "robotsUrls": [
+        "https://www.correos.com/robots.txt",
+        "https://empleo.correos.com/robots.txt",
+        "https://procesosmasivos.correos.es/robots.txt"
+      ],
+      "note": "Correosen orri korporatiboak enplegu-ataria eta deialdi publikoen/lekualdatzeen ataria bereizten ditu. Enplegu-atariak eskaintza-kategorien zerrenda eta kanpoko hautaketa-prozesuen oinarri orokorrak erakutsi ditu; azken horiek diote lanpostu bakoitzaren baldintzak eta epea eskaintza bakoitzean argitaratzen direla. Deialdi publikoen atariaren HTTP erantzunak JavaScript aktibatzea eskatzen duen azal hutsa eman du. Ez da Euskadi edo Nafarroako lanpostu jakin baten iragarkia bere hautaketa-agiri ofizialekin batera egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; berrikuspenak ez du gaurko lanpostu hutsik eza edo atarien estaldura osoa frogatzen. Hiru domeinuetako robots.txt fitxategiak kontsultatutako bideak baimentzen ditu; HTTPS ziurtagiriak egiaztatuta kontsultatu dira."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
