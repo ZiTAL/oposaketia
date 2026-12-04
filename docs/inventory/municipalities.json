@@ -10509,14 +10509,23 @@
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
-    "employmentSourceReview": {
-      "checkedAt": "2026-12-03",
-      "status": "access-limited",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "outcome": "official-shared-site-http-only-no-verified-call",
       "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2110000",
-      "officialDirectorySha256": "984d10d7946bc025913952820ce81d126468147d49d1a4157d532c2e5858ea63",
+      "officialDirectorySha256": "9aca2bab348092deedae3729c4933d77c25e45722a0b286627cecd1a89204ca8",
       "directoryWebsite": "www.burguete.es",
-      "reviewedWebsite": "https://www.burguete.es/",
-      "note": "The Navarra local-entity registry returned HTTP 200 and identifies Orreaga / Roncesvalles as a separate municipality (code 2110000), while listing www.burguete.es and ayuntamiento@burguete.es as shared contact details. HTTPS requests to www.burguete.es and burguete.es both failed with connection resets before any page content was received; no municipal employment page or notice board was read. Official BON searches found a 2024 budget notice for the Auritz/Burguete–Orreaga/Roncesvalles–Erro municipal grouping, not a staff selection call. A shared website or grouping notice does not establish that Burguete's calls belong to Orreaga council. No Orreaga council call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review does not prove that no vacancies exist or exhaust the BON archive."
+      "reviewedWebsite": "http://www.burguete.es/",
+      "websiteSha256": "ee35fc4c4940aeef423fac1868758e8b2695b79b69f39e0917f6241d58f3799d",
+      "robotsUrl": "http://www.burguete.es/robots.txt",
+      "robotsSha256": "defd153350f9e7765ca3dcdd279bbbffd27e1b55e5d45e267e20bc94caa577d9",
+      "postSitemapUrl": "http://www.burguete.es/post-sitemap.xml",
+      "postSitemapSha256": "a76b1ea6f866fb9108b64164ab00e8e9a2fe5e6b4c5ff43b44948aba6aca5c3e",
+      "pageSitemapUrl": "http://www.burguete.es/page-sitemap.xml",
+      "pageSitemapSha256": "9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910",
+      "orreagaNoticeUrl": "http://www.burguete.es/subvenciones-plan-del-pirineo-ayuntamiento-orreaga-roncesvalles/",
+      "orreagaNoticeSha256": "caf9e51c855da09b118a8e3b3e58593ab78b9c8bb20a9b17ca792e5d02640589",
+      "note": "The official Navarra local-entity registry returned HTTP 200 and identifies Orreaga / Roncesvalles as a separate municipality (code 2110000), while listing www.burguete.es as its website and sharing ayuntamiento@burguete.es with Auritz/Burguete. On this review the shared site, robots.txt and its published post/page sitemaps returned content over HTTP; HTTPS to www.burguete.es still reset the connection. The site explicitly published an Orreaga council subsidy notice, so it can carry Orreaga material, but the reviewed sitemap entries showed no Orreaga staff-selection call or official selection documents. Its historical merits-competition page belongs to Auritz/Burguete and cannot be assigned to Orreaga. The earlier BON search found a joint-grouping budget notice, not a staff-selection call. No attributable Orreaga call and documents were verified, so no scraper or catalogue record was added. Direct coverage remains pending: HTTP-only access is incompatible with the HTTPS-only OfficialClient, the site navigation review is limited, and neither it nor the prior BON search proves there are no vacancies."
     }
   },
   {
