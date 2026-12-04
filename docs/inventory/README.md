@@ -1,5 +1,29 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Ribera Alta / Erriberagoitia: 2025eko peoiaren lan-poltsa (2026-12-04)
+
+[BOTHA 63/2025eko 2025-01538 PDF ofizialak](https://www.araba.eus/botha/Boletines/2025/063/2025_063_01538_C.pdf)
+(HTTP 200, 8 orrialde; SHA-256 `92cb267b58cfe321ad67980e1335f90c1d5021d18c91063218a30a6cb9bed21c`)
+peoiaren aldi baterako lan-poltsaren deialdia eta oinarriak jasotzen ditu.
+Eskolatze-ziurtagiria eta B gidabaimena eskatzen dira. PL1 ez da derrigorrezkoa;
+euskara B1 meritua da. Meritu-lehiaketak ez du plaza finko kopururik edo
+azterketako gai-zerrendarik. Hamar egun balioduneko epe erlatiboa amaituta
+dago; ez da azken egun absoluturik kalkulatzen.
+
+`ribera-alta-peon-2025` konektoreak PDFaren SHA-256 eta edukia egiaztatzen
+ditu. [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+PDFaren bidea baimentzen du. [Udalaren hasierako orria](https://erriberagoitia.com/)
+(HTTP 200; SHA-256 `8d8cd6c6b35e0e09f911592d5e92e1c30c83f46f02049b24236762ab21be9b28`),
+[enplegu-kategoria](https://erriberagoitia.com/category/empleo/) (HTTP 200;
+SHA-256 `1a5cfa5189c3efb3e525baf524fca5aaa00408530f567423b5d21ee9e6b571cc`)
+eta [`robots.txt`](https://erriberagoitia.com/robots.txt) (HTTP 200;
+SHA-256 `5d0be1448d9b916c4c1cc6a58ef293dfee4c3ba593e790361070804dea105366`)
+ere irakurri dira; azkenak enplegu-kategoria baimentzen du. HTTPS
+ziurtagiria egiaztatuta kontsultatu dira. Konektoreak deialdi historiko
+hori bakarrik estaltzen du; udalaren beste prozesuak eta gaurko lanpostu
+hutsak berrikusteko daude.
+
 ## Elvillar/Bilar: 2026ko sorosleen deialdiaren berrikuspena (2026-12-04)
 
 [BOTHA 58/2026ko 2026-01415 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2026/058/2026_058_01415_C.pdf)
