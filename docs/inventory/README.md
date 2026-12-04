@@ -9131,3 +9131,26 @@ Konektoreak deialdi historiko hori bakarrik egiaztatzen du, ez udalaren beste
 prozesuak edo gaurko lanpostu hutsak. Iturri isolatuaren auditorian 895
 inbentario-sarreretatik Zugarramurdi bakarrik parekatu da; horrek ez du
 katalogo osoaren edo udal-enpleguaren estaldura osoa frogatzen.
+
+## Zabalza / Zabaltza: udal-webgunearen eta iragarki-taularen sarbide-muga (2026-12-04)
+
+[Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2620000)
+Zabalza / Zabaltza `2620000` kodeko udalerri konposatu gisa identifikatzen du
+eta `www.zabalza.es` argitaratzen du (HTTP 200; SHA-256:
+`93ad183a4ff1a1091b70e4a578f68505d93b3d15e5734f9628ddddfcc7a0e3d7`).
+[Udal-webguneko](https://www.zabalza.es/) hasierako orriaren eta `robots.txt`
+fitxategiaren HTTPS eskaerek konexioa berrezarri dute; `www` gabeko hasierako
+orriaren eskaerak proxyaren CONNECT 502 erantzuna jaso du. Ez da webgunearen
+edukirik irakurri, eta HTTPS ziurtagiriaren egiaztapena aktibo egon da.
+
+[Egoitza elektronikoaren hasierako orriak](https://sedeelectronica.zabalza.es/default.aspx)
+udalerria identifikatzen du eta iragarki-taula lotzen du (HTTP 200; SHA-256:
+`c739daa346538de86d9212622f1b8eb78a31ab42f3544bfba7158141c2c83c42`).
+[Egoitzako `robots.txt` fitxategiak](https://sedeelectronica.zabalza.es/robots.txt)
+(HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios/` bidea baztertzen du; ez dira taula eta haren agiriak
+kontsultatu. Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin
+egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
+`pending` jarraitzen du. Berrikuspen honek ez du lanpostu hutsik eza edo
+BONeko artxibo osoaren estaldura frogatzen.

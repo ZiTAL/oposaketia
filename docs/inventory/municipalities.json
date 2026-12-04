@@ -12963,7 +12963,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneak HTTPS konexioa berrezarri du; egoitza elektronikoaren iragarki-taula robots.txt bidez baztertuta dago. Ez da hautaketa-deialdirik egiaztatu; zuzeneko estaldura pending da.",
     "aliases": [
       "Zabalza / Zabaltza"
     ],
@@ -12988,6 +12988,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-04",
+      "status": "pending",
+      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2620000",
+      "officialDirectorySha256": "93ad183a4ff1a1091b70e4a578f68505d93b3d15e5734f9628ddddfcc7a0e3d7",
+      "officialWebsite": "https://www.zabalza.es/",
+      "electronicOffice": "https://sedeelectronica.zabalza.es/default.aspx",
+      "electronicOfficeSha256": "c739daa346538de86d9212622f1b8eb78a31ab42f3544bfba7158141c2c83c42",
+      "noticeBoard": "https://sedeelectronica.zabalza.es/tablondeanuncios/",
+      "noticeBoardRobotsUrl": "https://sedeelectronica.zabalza.es/robots.txt",
+      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "note": "The Navarra local-entity registry returned HTTP 200 and identifies Zabalza / Zabaltza as municipality 2620000, publishing www.zabalza.es. Verified-HTTPS requests to the municipal site's home page and robots.txt reset the connection; the apex home page returned proxy CONNECT 502. The electronic office home returned HTTP 200, identifies ZABALZA / ZABALTZA, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and disallows /tablondeanuncios and child paths, so the notice board and selection documents were not crawled. No municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
     }
   },
   {
