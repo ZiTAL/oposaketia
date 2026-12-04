@@ -9400,6 +9400,14 @@
       "auditCalls": 0,
       "auditCatalogueCalls": 2502,
       "note": "The Navarra local-entity registry identifies Olejua and lists www.olejua.es. The municipal homepage and public news listing returned HTTP 200 but displayed no employment call or linked selection documents. The municipal privacy notice names Olejua as owner and identifies olejua.sedelectronica.es as its electronic office. Its public homepage returned HTTP 200 and links to a notice board and human-resources area, but robots.txt allows only / and /info.0 for generic crawlers, so those paths were not accessed. No municipal employment call and its official selection documents were verified; no scraper or catalogue record was added. This review does not establish that no vacancies exist, and aggregate BON monitoring remains partial. TLS was verified using the configured CA for the municipal and registry hosts and the system trust store for the electronic office."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.olejua.es/portal/seccion.aspx?S=9",
+      "outcome": "official-site-reviewed-office-redirect-loop-no-call-verified",
+      "electronicOffice": "https://olejua.sedelectronica.es/",
+      "robotsUrl": "https://olejua.sedelectronica.es/robots.txt",
+      "note": "The Navarra local-entity registry and the municipal privacy notice identify www.olejua.es and olejua.sedelectronica.es as Olejua's official sources (see directReview). On 2026-12-04 the municipal homepage and news listing returned HTTP 200 with verified TLS; their SHA-256 hashes were a512f0d70ebb85ad5812787de054f604d6f8d485bf6b807cb7a04e5840163f17 and b7e5e55027e2bdcea8334e1a0193441cc4e8af4525625b80eb78921c1f24d1fc. The public news listing showed no employment call or linked selection bases. The electronic office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits generic crawlers only / and /info.0. The office homepage redirected to /info, while /info.0 redirected to itself until the client reached its 50-redirect limit; the notice board and human-resources paths were not accessed because robots.txt disallows them. A public search found no Olejua municipal selection call with official bases. No call and its official documents were verified, so no scraper or catalogue record was added. This limited review does not establish that there are no vacancies; the earlier BON monitoring covers only a recent window."
     }
   },
   {
