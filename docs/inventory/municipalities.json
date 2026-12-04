@@ -14594,12 +14594,14 @@
     "name": "Lagrán",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01030",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lagran-secretary-2026"
+    ],
+    "note": "BOTHA 88/2026ko Lagrán eta Haranako udalen idazkaritza-kontu-hartzailetzako bitarteko lan-poltsaren deialdia eta oinarriak egiaztatu dira. Konektoreak deialdi historiko hori bakarrik estaltzen du; udalaren beste prozesuak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14611,12 +14613,25 @@
       "error": "The operation was aborted due to timeout"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
+      "auditedAt": "2026-12-04",
+      "calls": 1,
       "sourceIds": [
-        "araba"
+        "lagran-secretary-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source inventory audit of the verified joint Lagrán–Valle de Arana pool call; it does not establish full municipal employment coverage or replace the earlier aggregate observation."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://enplegupublikoa.araba.eus/es/-/ayuntamientos-de-lagran-y-valle-de-arana-convocatoria-y-bases",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "bb72be5ffaeda64300be9380259509d7e40846517aaaaf990c3bd475e5f70d33",
+      "officialSourceUrl": "https://www.araba.eus/botha/Boletines/2026/088/2026_088_02265_C.pdf",
+      "officialSourceSha256": "eb5b4f5df6eed1ffbe7f7e6b902ce03180ec41fddc74763dbddb25cad64be710",
+      "officialSourcePages": 8,
+      "officialRobotsUrl": "https://www.araba.eus/robots.txt",
+      "officialRobotsSha256": "5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc",
+      "municipalWebsiteUrl": "https://lagran.eus/es/",
+      "note": "The Álava public-employment portal and linked official BOTHA 88/2026 PDF returned HTTP 200 over certificate-validated HTTPS. Announcement 2026-02265 publishes the full bases for an interim secretary-intervention candidate pool shared by Lagrán and Valle de Arana. It requires a university degree or equivalent, Spanish nationality and accredited C1 Basque; selection is by merits. The ten-working-day application period after publication on 3 August 2026 is closed, with no absolute deadline inferred. The pool does not guarantee appointment, specify a fixed number of appointments or contain an exam syllabus. BOTHA robots.txt permits the PDF. The municipality's current homepage at lagran.eus also returned HTTP 200; the directory-listed lagran.org and the old discovery timeout are retained as historical evidence. This review covers the single BOTHA call, not the full municipal news archive, electronic notice board, later appointments or current vacancies. The earlier two aggregate matches remain a partial observation and are not represented as two verified direct calls."
     }
   },
   {
