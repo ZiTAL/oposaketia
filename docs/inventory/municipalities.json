@@ -14235,12 +14235,14 @@
     "name": "Kuartango",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01020",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "kuartango-secretary-2024"
+    ],
+    "note": "2024ko bitarteko idazkaritza-kontu-hartzailetzako lan-poltsaren deialdia eta oinarriak BOTHAren PDF ofizialean egiaztatu dira. Konektoreak deialdi historiko hori bakarrik estaltzen du; udal-atariaren gainerako prozesuak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14250,6 +14252,16 @@
       "checkedAt": "2026-11-18T15:00:36.400Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentSourceReview": {
+      "checkedAt": "2026-12-04",
+      "status": "single-official-call-verified",
+      "officialSourceUrl": "https://www.araba.eus/botha/Boletines/2024/064/2024_064_01733_C.pdf",
+      "officialSourceSha256": "802f7e5fd3bd44aee2663d7b88f3abc296c6fcd6f27db209aa992826cef87fa2",
+      "officialSourcePages": 8,
+      "officialRobotsUrl": "https://www.araba.eus/robots.txt",
+      "municipalWebsiteUrl": "https://www.kuartango.org/",
+      "note": "BOTHA 64/2024, anuncio 2024-01733, publishes the Kuartango interim secretary-comptroller pool call and full bases. It is a merit contest; university degree or equivalent, Spanish nationality and driving permit B appear in the admission conditions. The post has PL4 (C2) without a mandatory date, but admission clause three does not require the profile. The pool does not guarantee appointment. Applications had ten working days from the day after 7 June 2024; no absolute deadline is inferred, and the period is closed. No exam syllabus or fixed number of appointments is published. BOTHA robots.txt permits the PDF path; its TLS certificate was verified. The directory-listed municipal website and robots.txt failed TLS validation, including with the configured proxy CA, so its employment archive and current vacancies remain unverified. This source proves only the historical call, not full municipal coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

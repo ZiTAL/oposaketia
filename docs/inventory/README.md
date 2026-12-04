@@ -1,5 +1,27 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Kuartango: 2024ko bitarteko idazkaritza-kontu-hartzailetzako lan-poltsa (2026-12-04)
+
+[BOTHA 64/2024ko 2024-01733 PDF ofizialak](https://www.araba.eus/botha/Boletines/2024/064/2024_064_01733_C.pdf)
+(HTTP 200, 8 orrialde; SHA-256 `802f7e5fd3bd44aee2663d7b88f3abc296c6fcd6f27db209aa992826cef87fa2`)
+Kuartangoko Udalaren bitarteko idazkaritza-kontu-hartzailetzako lan-poltsaren
+deialdia eta hautaketa-oinarriak jasotzen ditu. Meritu-lehiaketa da; hirugarren
+klausulak unibertsitate-gradua edo baliokidea, Espainiako nazionalitatea eta B
+gidabaimena eskatzen ditu. Lanpostuak PL4 (C2) du, derrigortasun-datarik gabe;
+hirugarren klausulak ez du hizkuntza-eskakizun hori onartzeko baldintza gisa
+ezartzen. Lan-poltsak ez dakar nahitaez izendapenik. Hamar egun balioduneko
+epe erlatiboa itxita dago; ez da azken egun absoluturik kalkulatzen. Ez dago
+plaza finko kopururik edo azterketako gai-zerrendarik.
+
+`kuartango-secretary-2024` konektoreak PDFaren SHA-256 eta edukia egiaztatzen
+ditu. [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt) fitxategiak
+PDFaren bidea baimentzen du; PDFa HTTPS ziurtagiria egiaztatuta irakurri da.
+Direktorioko `www.kuartango.org` udal-webguneak eta haren `robots.txt`-k
+ziurtagiriaren egiaztapenean huts egin dute, baita konfiguratutako proxy-CA
+erabilita ere. Horregatik, udal-atariaren gainerako prozesuak eta gaurko
+lanpostu hutsak ez dira egiaztatu. Konektoreak deialdi historiko hori bakarrik
+estaltzen du.
+
 ## Basque Team: enplegu-iturriaren 2026-12-04ko egiaztapena
 
 [Fundazioaren hasierako orria](https://basqueteam.eus/) (HTTP 200; SHA-256
