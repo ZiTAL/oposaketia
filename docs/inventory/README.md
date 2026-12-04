@@ -1,5 +1,27 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Elvillar/Bilar: 2026ko sorosleen deialdiaren berrikuspena (2026-12-04)
+
+[BOTHA 58/2026ko 2026-01415 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2026/058/2026_058_01415_C.pdf)
+(HTTP 200, orrialde bat; SHA-256 `0905e8b5c7f909aae5fac9e4fd32bbce977e42fc560811446efb25707aa1a4a9`)
+2026ko udako udal-igerilekuetarako **uretako bi sorosle** bitarteko izendatzeko
+deialdia egiaztatzen du. Eskabideetarako hamar egun baliodun ematen ditu BOTHAko
+argitalpenetik; epea itxita dago, baina ez da azken egun absoluturik kalkulatzen.
+Iragarkiak oinarriak [udalaren egoitza elektronikoko iragarki-taulan](https://udalenegoitza.araba.eus/bilar/web/tablonEdictos.do?entidad=ELVILLAR&idioma=1&opcion=0)
+argitaratzeko agintzen du; ez ditu oinarriak berak jasotzen.
+
+`ELVILLAR` entitatearen taula HTTP 200 bidez irakurri da. 2026ko maiatza eta
+ekaina bilatuta, ez da oinarrien agiri deskargagarririk berreskuratu. Uneko
+udal-webguneak `www.elvillar-bilar.eus` helbidea erabiltzen du, baina zuzeneko
+HTTPS kontsultak ez du haren ziurtagiri-katea egiaztatu ahal izan;
+direktorioko `www.elvillar.es` helbideak 502 proxy-errorea eman du. [BOTHAko
+`robots.txt`](https://www.araba.eus/robots.txt) fitxategiak (HTTP 200;
+SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+PDFaren bidea baimentzen du; PDFa HTTPS ziurtagiria egiaztatuta irakurri da.
+Oinarririk gabe ezin dira titulazioa, hautaketa-irizpideak edo gai-zerrenda
+egiaztatu. Ez da scraper gehitu; zuzeneko estaldura `pending` da. Horrek ez du
+gaurko lanpostu hutsik eza edo udalaren deialdi guztien estaldura frogatzen.
+
 ## Correos: enplegu-atari ofizialen berrikuspena (2026-12-04)
 
 [Correosen «Personas y talento» orriak](https://www.correos.com/personas-y-talento/)

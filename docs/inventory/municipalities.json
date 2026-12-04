@@ -14322,7 +14322,7 @@
     ],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "BOTHAk 2026ko bi sorosleren deialdia egiaztatzen du, baina oinarriak udalaren iragarki-taulan argitaratzeko agindu zuen eta ez dira bertan berreskuratu. Zuzeneko estaldura pending da; ez da scraper gehitu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14332,6 +14332,14 @@
       "checkedAt": "2026-11-18T15:00:36.647Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.araba.eus/botha/Boletines/2026/058/2026_058_01415_C.pdf",
+      "outcome": "official-notice-verified-bases-unavailable",
+      "noticeSha256": "0905e8b5c7f909aae5fac9e4fd32bbce977e42fc560811446efb25707aa1a4a9",
+      "noticeBoardUrl": "https://udalenegoitza.araba.eus/bilar/web/tablonEdictos.do?entidad=ELVILLAR&idioma=1&opcion=0",
+      "note": "BOTHA 58/2026, 2026-01415 (HTTP 200, 1 orrialde) agiriak Elvillarreko udal-igerilekuetarako 2026ko udako aldi baterako bi sorosleren bitarteko izendapena eta argitalpenetik hamar egun balioduneko eskabide-epea egiaztatzen ditu. Oinarriak udalaren egoitza elektronikoko iragarki-taulan argitaratzeko agintzen du; ez ditu oinarriak berak jasotzen. ELVILLAR entitateko taula HTTP 200 bidez eskuratu da, baina 2026ko maiatza-ekaina bilatzean ez da oinarrien agiri deskargagarririk aurkitu. Udal-webgune berriak www.elvillar-bilar.eus helbidea erabiltzen du, baina zuzeneko HTTPS kontsultak ziurtagiri-katea ezin izan du egiaztatu; direktorioko www.elvillar.es helbideak 502 proxy-errorea eman du. Ez dira titulazioak, hautaketa-irizpideak edo gai-zerrenda ondorioztatu. Ez da scraper gehitu; beste deialdiak eta gaurko lanpostuak egiaztatu gabe daude."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
