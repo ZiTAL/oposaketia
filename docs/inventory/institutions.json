@@ -6717,7 +6717,7 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "Espetxe Erakundeen hautaketa-prozesuen atari ofiziala egiaztatu da. Aztertutako 2026ko Estatuko deialdiak ez du EAEri esleitutako lanposturik zehazten; Euskadiko estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -6729,6 +6729,20 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "employmentPageReview": {
+      "url": "https://www.institucionpenitenciaria.es/es/web/home/administracion-penitenciaria/recursos-humanos/procesos-selectivos",
+      "status": "official-source-verified-no-euskadi-assignment-in-reviewed-call",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "2ffa0ec813535f61ef83be1cdd92396ed7d1686880fafb6bfe097ffed63caf7c",
+      "reviewedCallUrl": "https://www.institucionpenitenciaria.es/es/web/home/administracion-penitenciaria/recursos-humanos/cuerpo-de-ayudantes",
+      "reviewedCallSha256": "96915864afa56a3cbbef68b3a54adf7d6171d598d2c4bb485dcc05089e211bd5",
+      "officialBasesUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13226",
+      "officialBasesSha256": "68ee5cc0fc8626954f7ba96c337f1b268e92f7f49f24f31caaff62fee4126405",
+      "robotsUrl": "https://www.institucionpenitenciaria.es/robots.txt",
+      "robotsSha256": "1a64ba72fb329dda8e1b4cada84d07776d28b86e3a4fc4df7e4d6688195b77bf",
+      "ministrySourceUrl": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/",
+      "note": "The Secretariat's official selection-process index and Ayudantes page returned HTTP 200 over certificate-validated HTTPS using the configured CA bundle; its robots.txt allows the reviewed paths. The index links separate corps and says calls are published in the BOE, although its overview still cites the 2023 offer. The Ayudantes page links the 14 June 2026 public-access call; BOE-A-2026-13226 returned HTTP 200 and contains its bases and programme. The call offers 1,050 places without assigning any to Euskadi. The Ministry of the Interior's parallel corps index returned HTTP 403 to direct HTTPS GET despite accessible robots.txt and search indexing. No Euskadi-specific call record or scraper was added from this nationwide process. This review covers the index and one example call only; it does not establish vacancy absence or complete penitentiary recruitment coverage."
     }
   },
   {
