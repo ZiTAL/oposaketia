@@ -9,8 +9,12 @@ amaitzeko adina token egongo direla bermatzen.
 `--loop` aukerak iturri bat amaitu ondoren erabilera-baimena berriro galdetzen
 du eta hurrengo iturriarekin jarraitzen du. Erabilera agortzen bada, saioa
 gelditzen da; orduko cron-ak berriro saiatzen da. Blokeo bakar batek saio osoa
-babesten du, orduko exekuzioek elkar ez zapaltzeko. Akats batek edo osatu ezin
-den gehikuntza batek begizta eteten du hurrengo orduko saiakerara arte.
+babesten du, orduko exekuzioek elkar ez zapaltzeko. Akats batek begizta
+eteten du hurrengo orduko saiakerara arte.
+Hautagaia inbentarioko oraindik berrikusi gabeko `pending` sarrera batetik
+aukeratzen da. Saioak ez badu aldaketarik egiten, sarrera hori 24 orduz
+atzeratzen da eta hurrengo hautagaia probatzen da; horrela ez da sarrera bera
+orduro errepikatzen.
 
 Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
 Codexek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza

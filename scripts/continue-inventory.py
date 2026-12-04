@@ -21,14 +21,16 @@ import yaml
 REPO = Path(__file__).resolve().parent.parent
 STATE = Path.home() / ".local" / "state" / "oposaketia"
 PENDING_DEPLOY = STATE / "pending-deploy"
+NO_CHANGE_CANDIDATES = STATE / "no-change-candidates.json"
 PROMPT = """Continue the Oposaketia official public-employment source inventory.
 
-This is an unattended, bounded run. Work on exactly ONE pending institution or
-municipality from docs/inventory and the original report. Find its official
+This is an unattended, bounded run. Work on exactly the ONE institution or
+municipality identified at the end of this prompt. Find its official
 employment source, add a scraper only if real public calls and their official
 documents can be verified, and record the evidence and limits in the inventory.
 Never invent a call, requirement, deadline, or syllabus. If the official source
-is inaccessible, record a useful verified review instead. Follow existing
+is inaccessible, record a useful verified review in its inventory entry instead.
+Follow existing
 scraper patterns and repository instructions. Run focused tests and the inventory
 audit where appropriate. Do not modify the untracked codex.sh in the main checkout.
 
@@ -102,6 +104,28 @@ def services_for_changes(paths):
     if any(path.startswith(app_prefixes) or path in app_files for path in runtime):
         return ("app", "scraper", "web")
     return ("scraper",)
+
+
+def next_inventory_candidate():
+    skipped = json.loads(NO_CHANGE_CANDIDATES.read_text()) if NO_CHANGE_CANDIDATES.exists() else {}
+    now = time.time()
+    for filename in ("institutions.json", "municipalities.json"):
+        entries = json.loads((REPO / "docs" / "inventory" / filename).read_text())
+        for entry in entries:
+            if entry.get("status") != "pending":
+                continue
+            if entry.get("employmentPageReview") or entry.get("employmentReview"):
+                continue
+            if now - skipped.get(entry["id"], 0) < 24 * 3600:
+                continue
+            return entry
+    return None
+
+
+def defer_candidate(candidate_id):
+    skipped = json.loads(NO_CHANGE_CANDIDATES.read_text()) if NO_CHANGE_CANDIDATES.exists() else {}
+    skipped[candidate_id] = time.time()
+    NO_CHANGE_CANDIDATES.write_text(json.dumps(skipped, indent=2) + "\n")
 
 
 def deploy_containers(services=("app", "scraper", "web")):
@@ -219,6 +243,10 @@ def continue_inventory():
             deploy_containers(services)
         PENDING_DEPLOY.unlink()
         return True
+    candidate = next_inventory_candidate()
+    if candidate is None:
+        print("No unreviewed pending inventory candidate is available")
+        return False
 
     worktree = Path(tempfile.mkdtemp(prefix="oposaketia-inventory-"))
     added = False
@@ -233,10 +261,15 @@ def continue_inventory():
                 (linked_dependencies / item.name).symlink_to(item,
                                                               target_is_directory=item.is_dir())
 
+        target = (f"\nTarget inventory entry: {candidate['id']} — {candidate['name']} "
+                  f"({candidate.get('province', candidate.get('territory', ''))}).\n"
+                  "Review this entry only. If a call is not verifiable, record the "
+                  "official source and access limits in this entry's "
+                  "employmentPageReview or employmentReview field.\n")
         command = ["codex", "exec", "-C", str(worktree), "--ephemeral",
                    "--sandbox", "danger-full-access", "-c", "approval_policy=never",
-                   PROMPT]
-        print("Codex has capacity; continuing one inventory increment", flush=True)
+                   PROMPT + target]
+        print(f"Codex has capacity; reviewing {candidate['id']}", flush=True)
         environment = os.environ.copy()
         environment.update({
             "GIT_AUTHOR_NAME": "zital",
@@ -253,7 +286,12 @@ def continue_inventory():
         if run("git", "status", "--porcelain=v1", cwd=worktree):
             print("Worktree is not clean; no push")
             return False
-        if run("git", "rev-list", "--count", f"{start}..HEAD", cwd=worktree) != "1":
+        commit_count = run("git", "rev-list", "--count", f"{start}..HEAD", cwd=worktree)
+        if commit_count == "0":
+            defer_candidate(candidate["id"])
+            print(f"No increment for {candidate['id']}; trying another candidate")
+            return True
+        if commit_count != "1":
             print("Expected exactly one completed commit; no push")
             return False
         author = run("git", "show", "-s", "--format=%an <%ae>", cwd=worktree)
