@@ -6347,6 +6347,18 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "url": "https://www.ac-bordeaux.fr/dsden64/Recrutement",
+      "status": "official-source-verified-no-local-call-documents",
+      "checkedAt": "2026-12-04",
+      "sha256": "0fb5b910b0b8e9a7ccc450110d86fb481dbf9a04fa34d5db658e9bd4856167d6",
+      "institutionUrl": "https://www.ac-bordeaux.fr/dsden64/presentation",
+      "portalUrl": "https://recrutement.education.gouv.fr/recrutement/",
+      "portalSha256": "26a2b8e9e45c15e825572ec23939e0c361ecdc4ca88d0fa6830c00c305a4f393",
+      "robotsUrl": "https://recrutement.education.gouv.fr/robots.txt",
+      "robotsSha256": "b1ec27c2d2855aa367ba8cb255e0d7abd453262b3d50930ec750c4725d471b37",
+      "note": "The official academy site identifies DSDEN 64 as the departmental state education service based in Pau. Its recruitment page returned HTTPS 200 and directs applicants to the Ministry of Education's recruitment portal for non-competitive hiring; it lists no individual call or supporting document. The portal landing page returned HTTPS 200 but contains only a JavaScript application shell in the fetched HTML. Its robots.txt permits /recrutement while disallowing /recrutement/offres, so offer pages were not crawled. The DSDEN teachers page publishes staff mobility documents, which do not establish an open public recruitment call. No Iparralde-specific call with official documents was verified; no scraper or call was added. This review does not establish that there are no vacancies or that all education recruitment channels are covered."
     }
   },
   {
