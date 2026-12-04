@@ -13933,14 +13933,16 @@
     "name": "Baños de Ebro",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01011",
     "aliases": [
       "Baños de Ebro/Mañueta"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "banos-de-ebro-lifeguards-2026"
+    ],
+    "note": "BOTHA 55/2026ko 2026-01342 zuzenketan argitaratutako sorosleen aldi baterako lan-poltsaren oinarriak egiaztatuta; estaldura partziala. Lehen iragarkiak oinarriak falta zituen. Beste udal-deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -13951,12 +13953,31 @@
       "candidates": []
     },
     "recordEvidence": {
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": [
+        "banos-de-ebro-lifeguards-2026"
+      ],
+      "matching": "Focused inventory audit against the single-call Baños de Ebro scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "priorAggregateRecordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
       "sourceIds": [
         "araba"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.araba.eus/botha/Boletines/2026/055/2026_055_01342_C.pdf",
+      "outcome": "historical-municipal-call-and-bases-verified",
+      "note": "BOTHA 51/2026ko 2026-01218 lehen iragarkiak deialdia argitaratu zuen baina oinarriak ez. BOTHA 55/2026ko 2026-01342 zuzenketaren 10 orrialdeko PDF ofizialak oinarriak gehitzen ditu (HTTP 200; SHA-256 67bd4bbbd81e7e01b286486878306aa9513b11d1b95bd5f15436f0b88713bb77). Sorosleen 2026ko aldi baterako lan-poltsa da, merezimendu-lehiaketaz; DBH eta uretako sorospeneko titulu ofizial gaitzailea eskatzen ditu. Ez da euskara-profilik eskatzen; merezimendua da. Hamar egun balioduneko epe erlatibotik ez da amaiera-data absoluturik kalkulatzen; 2026ko izen-ematea itxita dago. Ez da plaza finkorik edo azterketako gai-zerrendarik argitaratzen. BOTHAko robots.txt-ek PDFaren bidea baimentzen du; HTTPS ziurtagiria egiaztatu da. Scraper-ak prozesu historiko bakarra estaltzen du, ez udalaren atari osoa edo egungo lanpostu hutsak.",
+      "robotsUrl": "https://www.araba.eus/robots.txt",
+      "robotsSha256": "5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc",
+      "announcementUrl": "https://www.araba.eus/BOTHA/Boletines/pdfni/2026/051/2026_051_01218_C.pdf",
+      "announcementSha256": "bbeb0ced381caf036c99570aada5a9678a78889c2766356fcc2f4e2023b491ec",
+      "basesSha256": "67bd4bbbd81e7e01b286486878306aa9513b11d1b95bd5f15436f0b88713bb77"
     }
   },
   {

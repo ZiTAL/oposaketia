@@ -1,5 +1,24 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Baños de Ebro / Mañueta: 2026ko sorosleen lan-poltsa (2026-12-04)
+
+[BOTHA 51/2026ko lehen iragarkiak](https://www.araba.eus/BOTHA/Boletines/pdfni/2026/051/2026_051_01218_C.pdf)
+(HTTP 200; SHA-256 `bbeb0ced381caf036c99570aada5a9678a78889c2766356fcc2f4e2023b491ec`)
+deialdia argitaratu zuen, baina oinarriak falta ziren. [BOTHA 55/2026ko 2026-01342
+zuzenketak](https://www.araba.eus/botha/Boletines/2026/055/2026_055_01342_C.pdf)
+(HTTP 200, 10 orrialde; SHA-256 `67bd4bbbd81e7e01b286486878306aa9513b11d1b95bd5f15436f0b88713bb77`)
+oinarriak argitaratzen ditu. [BOTHAko `robots.txt` fitxategiak](https://www.araba.eus/robots.txt)
+(HTTP 200; SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
+PDFaren bidea baimentzen du. Agiriak HTTPS ziurtagiria egiaztatuta kontsultatu dira.
+
+Oinarriek 2026ko sorosleen aldi baterako lan-poltsa ezartzen dute, merezimendu-lehiaketaz;
+DBH titulua eta uretako sorospeneko titulu ofizial gaitzailea eskatzen dituzte.
+Euskara merezimendua da, ez sartzeko baldintza. Ez da plaza finkorik edo azterketako
+gai-zerrendarik argitaratzen. Hamar egun balioduneko epe erlatibotik ez da amaiera-data
+absoluturik kalkulatzen; 2026ko izen-ematea itxita dago. `banos-de-ebro-lifeguards-2026`
+konektoreak prozesu historiko hori bakarrik estaltzen du. Udaleko gainerako deialdiak
+eta zuzeneko enplegu-atari osoa berrikusteko daude.
+
 ## Asparrena: 2024ko bitarteko idazkaritza-kontu-hartzailetza
 
 `asparrena-secretary-2024` konektoreak [BOTHA 74/2024ko 2024-02104 iragarkia](https://www.araba.eus/botha/Boletines/2024/074/2024_074_02104_C.pdf) irakurtzen du. 2026-12-04an PDF ofiziala zuzenean egiaztatu da (8 orrialde, SHA-256 `e702d4c591efd92610f096f36380113bbc921facf4234be546d093ed3d0cb01a`): udaleko idazkaritza-kontu-hartzailetzako bitarteko lan-poltsaren deialdia eta oinarriak agiri berean daude. Titulazioa, 3. hizkuntza-eskakizuna eta B gidabaimena oinarrietatik hartzen dira. Hamar egun balioduneko epe erlatibotik ez da amaiera-data absoluturik kalkulatzen; 2024ko prozesua itxita dago. Oinarriek ohartarazten dute poltsa eratzeak ez dakarrela nahitaez izendapenik. Ez dago gai-zerrendarik. Konektoreak deialdi historiko bakarra estaltzen du; udalaren beste deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.
