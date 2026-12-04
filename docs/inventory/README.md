@@ -1,5 +1,24 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Elburgo/Burgelu: 2025eko peoi-konpostatzailearen lan-poltsa (2026-12-04)
+
+[BOTHA 119/2025eko 2025-02974 PDF ofizialak](https://www.araba.eus/BOTHA/Boletines/2025/119/2025_119_02974_C.pdf)
+(HTTP 200, 8 orrialde, SHA-256 `9b390c45ff9a101f4da61dd3f42fe3aca515bdd95837278ef4773e0590382cc8`)
+138/2025 Alkatetza Dekretuak onartutako peoi-konpostatzailearen aldi baterako
+lan-poltsaren deialdia eta oinarriak jasotzen ditu. Eskolatze-ziurtagiria,
+2. mailako konpostaje-titulazioa eta B gidabaimena eskatzen dira. PL1 ez da
+derrigorrezkoa; euskara B1 meritua da. Meritu-lehiaketa da, plaza finko
+kopururik eta azterketako gai-zerrendarik gabe. Hamar egun balioduneko epe
+erlatiboa itxita dago; ez da azken egun absoluturik kalkulatzen.
+
+`elburgo-compostador-2025` konektoreak PDFaren SHA-256 eta edukia egiaztatzen
+ditu. [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt) fitxategiak
+PDFaren bidea baimentzen du. [Udalaren hasierako orria](https://elburgo-burgelu.eus/)
+eta [`robots.txt`](https://elburgo-burgelu.eus/robots.txt) HTTP 200 bidez
+irakurri dira; azkenak hasierako orria baimentzen du. HTTPS ziurtagiria
+egiaztatuta kontsultatu dira. Konektoreak deialdi historiko hori bakarrik
+estaltzen du; udalaren beste prozesuak eta gaurko hutsuneak berrikusteko daude.
+
 ## Campezo / Kanpezu: 2026ko operario/a deialdia (2026-12-04)
 
 [BOTHA 46/2026ko 2026-01079 PDF ofizialak](https://www.araba.eus/botha/Boletines/2026/046/2026_046_01079_C.pdf)

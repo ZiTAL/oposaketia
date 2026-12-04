@@ -14236,12 +14236,14 @@
     "name": "Elburgo/Burgelu",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01021",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "elburgo-compostador-2025"
+    ],
+    "note": "BOTHA 119/2025eko peoi-konpostatzailearen lan-poltsaren deialdia eta oinarriak egiaztatuta; konektoreak prozesu historiko bakarra estaltzen du. Udalaren gainerako enplegu-ataria berrikusteko dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14251,13 +14253,20 @@
       "checkedAt": "2026-11-18T08:16:49.492Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.araba.eus/BOTHA/Boletines/2025/119/2025_119_02974_C.pdf",
+      "outcome": "single-historical-call-verified",
+      "basesSha256": "9b390c45ff9a101f4da61dd3f42fe3aca515bdd95837278ef4773e0590382cc8",
+      "note": "BOTHA 119/2025eko 2025-02974 PDF ofiziala zuzenean deskargatu da HTTPS ziurtagiria egiaztatuta (HTTP 200, 8 orrialde). 138/2025 Alkatetza Dekretuak peoi-konpostatzaileen aldi baterako lan-poltsaren deialdia eta oinarriak onartzen ditu. Eskolatze-ziurtagiria, 2. mailako konpostaje-titulazioa eta B gidabaimena eskatzen dira. PL1 ez da derrigorrezkoa; euskara B1 meritua da. Meritu-lehiaketak ez du azterketako gai-zerrendarik edo plaza finkoen kopururik. BOTHAko argitalpenaren biharamunetik hamar egun balioduneko epea ematen du; epea itxita dago baina ez da azken egun absoluturik kalkulatzen. BOTHAko robots.txt-ek PDFaren bidea baimentzen du. Udal-webguneko hasierako orria eta robots.txt irakurri dira (HTTP 200); atari osoaren deialdiak eta gaurko hutsuneak ez dira egiaztatu."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-04T03:12:41.545Z",
       "calls": 1,
       "sourceIds": [
-        "araba"
+        "elburgo-compostador-2025"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source inventory audit of the verified historical Elburgo call; it does not establish full municipal employment coverage."
     }
   },
   {
