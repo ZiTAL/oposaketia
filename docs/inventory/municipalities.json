@@ -12553,6 +12553,12 @@
       "candidates": [],
       "error": "The operation was aborted due to timeout"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04T12:49:05Z",
+      "url": "https://www.bidaurreta.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "official-employment-page-reviewed-no-municipal-call-verified",
+      "note": "The official municipal site's robots.txt (HTTP 200; SHA-256 f8c885a59cdc34a7f900322f013566022b21cac0949965ba4a644b639d4deaa5) permits public pages. Its sitemap index (HTTP 200; SHA-256 e2ccca2a517c8d63c4e720a8fb48488239408a0f534e709ebf8be01a53041684) links a page sitemap that lists the extraordinary temporary-employment stabilization page. That page was retrieved directly with HTTPS certificate validation (HTTP 200; SHA-256 9a3e7d47b373b27687ed14cb57a43a28287a139db7556d94772d1392f3440dc5), but has no visible call details or selection documents. The municipal home page (HTTP 200; SHA-256 a1ad592aaa5450fc74d9bc73734ba1f45071df7947a96a625ce16135b1c7b034) links the electronic office. The office robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so that board and its documents were not crawled. No Bidaurreta staff call paired with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending. This bounded review does not prove absence of vacancies or exhaust the BON archive."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
@@ -12561,10 +12567,10 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-04T12:49:48.687Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Live audit of 2595 catalogue calls against all 895 inventory entities found no Bidaurreta match. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
     },
     "directReview": {
       "checkedAt": "2026-12-03",
