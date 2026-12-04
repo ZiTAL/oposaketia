@@ -14825,6 +14825,15 @@
       "candidates": [],
       "error": "robots.txt no permite www.laudio.eus/"
     },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-employment-pages-disallowed-by-robots",
+      "officialEmploymentPageUrl": "https://www.laudio.eus/es/oferta-publica-de-empleo",
+      "otherOfficialEmploymentPageUrl": "https://www.laudio.eus/es/ayuntamiento/ofertas-empleo",
+      "robotsUrl": "https://www.laudio.eus/robots.txt",
+      "robotsSha256": "4054601403da390ff959325768c179a73ec8618a6e820e859b2506b0b1832fcc",
+      "note": "The verified Basque local-entity directory lists www.laudio.eus for Laudio/Llodio. Search-index results identify the municipality's Oferta Pública de Empleo and Ofertas de empleo pages at the URLs above, but their contents and linked selection documents were not used as call evidence. The municipal robots.txt was retrieved directly over certificate-validated HTTPS (HTTP 200); its User-agent: * group has Disallow: / and Crawl-delay: 300. Consequently the employment pages and document paths were not crawled. No municipal call together with its official selection documents was verified, so no scraper or catalogue record was added. Direct employment coverage remains pending; this access-limited review does not establish an absence of vacancies or full coverage of municipal or bulletin calls."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
