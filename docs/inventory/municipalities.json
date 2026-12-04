@@ -14274,12 +14274,14 @@
     "name": "Elciego",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01022",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "elciego-monitors-2025"
+    ],
+    "note": "Udal-webguneko 2025eko udalekuetako monitoreen aldi baterako deialdia eta lotutako oinarri sinatuak egiaztatuta; konektoreak prozesu historiko bakarra estaltzen du. Udalaren gainerako enplegu-ataria berrikusteko dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14290,10 +14292,22 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": [
+        "elciego-monitors-2025"
+      ],
+      "matching": "Single-source inventory audit of the verified historical Elciego call; it does not establish full municipal employment coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.elciego.es/es/actualidad-municipal/convocatoria-contratacion-personal-laboral-temporal-ayuntamiento-elciego",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "503a695fc5d4fd9852416722a225f37192e79c61550d54e40d4275dbdad20473",
+      "basesUrl": "https://www.elciego.es/sites/default/files/bases_de_seleccion_monitores_rincones_de_juego.pdf",
+      "basesSha256": "ff4e195485bed3f70039d0e9e9946b55b2551137ac474982cd70ceee9d319539",
+      "robotsSha256": "278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762",
+      "note": "Udalaren deialdi-orria (HTTP 200) eta bertatik lotutako 6 orrialdeko oinarri sinatuen PDFa (HTTP 200) HTTPS ziurtagiria egiaztatuta irakurri dira. 2025eko udalekuetako monitoreen aldi baterako kontratazioa da. Bi edo hiru plaza estimatzen dira parte-hartzaileen arabera; ez da kopuru finkorik ezartzen. Oinarriek eskatutako titulazio-aukerak, curriculumaren eta proiektuaren balorazioa, 2025-06-13ko 14:00etako epea eta lan-poltsa argitaratzen dituzte. Euskara meritua da; ez dago azterketako gai-zerrendarik. Udalaren robots.txt-ek orria eta PDFa baimentzen ditu. Konektoreak deialdi historiko bakarra estaltzen du, ez udalaren beste prozesuak edo gaurko hutsuneak."
     }
   },
   {

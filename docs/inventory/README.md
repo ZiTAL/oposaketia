@@ -1,5 +1,29 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Elciego: 2025eko udalekuetako monitoreak (2026-12-04)
+
+[Udalaren deialdi-orriak](https://www.elciego.es/es/actualidad-municipal/convocatoria-contratacion-personal-laboral-temporal-ayuntamiento-elciego)
+(HTTP 200; SHA-256 `503a695fc5d4fd9852416722a225f37192e79c61550d54e40d4275dbdad20473`)
+[sinatutako oinarriak](https://www.elciego.es/sites/default/files/bases_de_seleccion_monitores_rincones_de_juego.pdf)
+lotzen ditu (HTTP 200, 6 orrialde; SHA-256
+`ff4e195485bed3f70039d0e9e9946b55b2551137ac474982cd70ceee9d319539`).
+Oinarriek 2025eko udalekuetako monitoreen aldi baterako kontratazioa jasotzen
+dute. Bi edo hiru kontratazio **estimatzen** dira parte-hartzaileen arabera;
+ez da plaza-kopuru finkorik argitaratzen. Aisialdiko monitore-titulua,
+Magisteritzako edo Pedagogiako lehen bi ikasturteak, Haur Hezkuntzako Goi
+Mailako Teknikariaren lehen bi ikasturteak edo baliokidea eskatzen dira.
+Curriculuma eta jarduera-proiektua baloratzen dira, proiektuaren ahozko
+aurkezpenarekin; B1, B2 eta C1 euskara merezimenduak dira. 2025-06-13ko
+14:00etako eskabide-epea itxita dago. Lan-poltsa aurreikusten da; ez dago
+azterketako gai-zerrendarik.
+
+`elciego-monitors-2025` konektoreak PDFaren SHA-256 eta edukia egiaztatzen
+ditu. [Udalaren `robots.txt`](https://www.elciego.es/robots.txt) fitxategiak
+(HTTP 200; SHA-256 `278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762`)
+orria eta PDFa baimentzen ditu. HTTPS ziurtagiria egiaztatuta kontsultatu dira.
+Konektoreak deialdi historiko hori bakarrik estaltzen du; udalaren beste
+prozesuak eta gaurko lanpostu hutsak berrikusteko daude.
+
 ## Elburgo/Burgelu: 2025eko peoi-konpostatzailearen lan-poltsa (2026-12-04)
 
 [BOTHA 119/2025eko 2025-02974 PDF ofizialak](https://www.araba.eus/BOTHA/Boletines/2025/119/2025_119_02974_C.pdf)
