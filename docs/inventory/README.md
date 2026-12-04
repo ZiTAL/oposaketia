@@ -9184,3 +9184,33 @@ BONeko artxibo osoaren estaldura frogatzen. 2026-12-04ko inbentario-auditoriak
 2.570 katalogo-fitxa eta 895 sarrera aztertu ditu; Zúñigaren izenarekin bat
 datorren fitxarik ez du aurkitu. Izen-parekatzearen zero emaitzak ez du
 deialdirik eza frogatzen.
+
+## Zizur Mayor / Zizur Nagusia: udal-enpleguaren iragarki-taulako muga (2026-12-04)
+
+[Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=9070000)
+Zizur Mayor / Zizur Nagusia udalerri soil gisa identifikatzen du eta
+`www.zizurmayor.es` webgunea argitaratzen du (HTTP 200; SHA-256:
+`85424948057d92de7caaaa123be04248f164bdf206bc9e12edd6e8e69fa628c3`).
+[Udalaren enplegu-orriak](https://www.zizurmayor.es/desarrollolocal/ofertas-de-empleo/)
+(HTTP 200; SHA-256:
+`d800bccbc2b4970f67fbb9c6dc386ffff052c954b851718ce6e1b6553cd7d397`)
+hautaketa-prozesuekin lotutako hiru orri eta «Oferta de Empleo» esteka erakusten
+ditu. [Udalaren `robots.txt` fitxategiak](https://www.zizurmayor.es/robots.txt)
+(HTTP 200; SHA-256:
+`c13abb3123dbbb85748d0d031fda2bd9cf645e408b11f540ab23bc76b70d265a`)
+orria kontsultatzea baimentzen du. Udalaren aldi baterako hirigintza-zerbitzuetako
+lanpostuaren [orriak](https://www.zizurmayor.es/concurso-oposicion-contratacion-temporal-jefe-a-de-servicios-urbanisticos-aparejador-a-tecnico-a/)
+izenburua baino ez du ematen; ez du hautaketa-agiririk erakusten.
+
+«Oferta de Empleo» estekak [egoitza elektronikoaren iragarki-taulara](https://sedeelectronica.zizurmayor.es/tablondeanuncios/)
+birbideratzen du. [Egoitzako `robots.txt` fitxategiak](https://sedeelectronica.zizurmayor.es/robots.txt)
+(HTTP 200; SHA-256:
+`d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600`)
+`/tablondeanuncios` bidea eta haren azpibideak baztertzen ditu. Ez da taulako
+edukirik edo agiririk deialdiaren froga gisa erabili. Ezin izan da zuzeneko
+udal-deialdi bat haren hautaketa-agiri ofizialekin egiaztatu; ez da scraper edo
+katalogo-fitxarik gehitu. `euskadi` eta `bon-local` iturrietako sei izen-parekatzek
+estaldura agregatu partziala bakarrik erakusten dute. Zuzeneko estaldurak
+`pending` jarraitzen du; berrikuspen honek ez du lanpostu hutsik eza edo BONeko
+artxibo osoaren estaldura frogatzen. HTTPS ziurtagiriaren egiaztapena aktibo
+egon da.

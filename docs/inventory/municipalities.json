@@ -13551,10 +13551,18 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:40.182Z",
+      "reviewedAt": "2026-12-04T01:09:06Z",
       "url": "https://www.zizurmayor.es/desarrollolocal/ofertas-de-empleo/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "official-notice-board-robots-disallowed",
+      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=9070000",
+      "officialRegistrySha256": "85424948057d92de7caaaa123be04248f164bdf206bc9e12edd6e8e69fa628c3",
+      "municipalEmploymentPageSha256": "d800bccbc2b4970f67fbb9c6dc386ffff052c954b851718ce6e1b6553cd7d397",
+      "municipalRobotsUrl": "https://www.zizurmayor.es/robots.txt",
+      "municipalRobotsSha256": "c13abb3123dbbb85748d0d031fda2bd9cf645e408b11f540ab23bc76b70d265a",
+      "electronicOfficeUrl": "https://sedeelectronica.zizurmayor.es/tablondeanuncios/",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.zizurmayor.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "note": "The Navarra Local Entities Register identifies Zizur Mayor / Zizur Nagusia as a municipality and lists www.zizurmayor.es (HTTP 200). The municipal employment page and municipal robots.txt returned HTTP 200 over verified HTTPS. The page links three selection-related pages and an 'Oferta de Empleo' link which redirects to the electronic office notice board. The electronic office robots.txt disallows /tablondeanuncios and its children; the notice board and selection documents were not used as evidence. The linked municipal page for a temporary urban-services position provides only a title, without selection documents. No direct municipal call with official selection documents was verified for a scraper. Existing euskadi and bon-local matches are partial aggregate presence, not direct municipal coverage. Keep the status pending; this review does not prove no vacancies or cover the full bulletin archive."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
