@@ -12714,7 +12714,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-03an udal-webgune ofizialaren HTTPS sarbidea huts egin du; ez da langileen deialdirik agiri ofizialekin egiaztatu. BONeko jarraipen agregatuak ez du zuzeneko estaldura ordezkatzen.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-04an udal-webgunea HTTP bidez ireki da, baina enplegu-orriak ez du deialdiaren agiririk eta egoitza elektronikoak 403 erantzun du. Ez da langileen deialdirik agiri ofizialekin egiaztatu; BONeko jarraipen agregatuak ez du zuzeneko estaldura ordezkatzen.",
     "aliases": [
       "Hiriberri / Villanueva de Aezkoa"
     ],
@@ -12734,6 +12734,21 @@
       "officialDirectorySha256": "10fd3c25485581ba47c564eb36b6a2ea1a84c367539d8050f3031a292855fe36",
       "officialWebsite": "https://www.hiriberri-villanuevadeaezkoa.es/es/",
       "note": "The Navarra local-entity registry returned HTTP 200 and identifies municipality 2560000 as Hiriberri / Villanueva de Aezkoa, with www.hiriberri-villanuevadeaezkoa.es as its website. Direct HTTPS requests to the published host's /es/ and /robots.txt and the apex host's / and /robots.txt reset the connection (curl 35), so municipal employment pages and their documents could not be reviewed. No municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this does not establish an absence of vacancies. The existing BON local-section monitoring covers only a recent aggregate window."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-04",
+      "status": "official-site-reviewed-employment-page-empty-seat-blocked",
+      "officialDirectoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2560000",
+      "homepageUrl": "http://www.hiriberri-villanuevadeaezkoa.es/",
+      "homepageSha256": "34944d2f584d1e5076e93acb0c002bfa3ced4ef4895318793c3853b7afdbf434",
+      "robotsUrl": "http://www.hiriberri-villanuevadeaezkoa.es/robots.txt",
+      "robotsSha256": "22c39c1a2b3a5ef063a9714594ab6ed8e30614e5b0a4d8f",
+      "employmentPageUrl": "http://www.hiriberri-villanuevadeaezkoa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "employmentPageSha256": "891e3ac7625571b4204f4ecf4b9ebc31b54e8198b2fd12aff0ab04fcdbe58804",
+      "seatUrl": "https://hiriberri.tecsoluciones.es/sede-portal/home",
+      "seatRobotsUrl": "https://hiriberri.tecsoluciones.es/robots.txt",
+      "seatRobotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "note": "The Navarra local-entity registry identifies this municipal website. The published HTTPS host still reset connections, but its HTTP homepage and news page returned HTTP 200; the HTTP robots.txt has an empty Disallow for User-agent *. The homepage links to the electronic seat and its public navigation has no staff-recruitment section. The site's search for 'empleo' returned a page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10), but the page's entry-content is empty: no position, bases, deadline or official documents can be verified there. The linked electronic seat returned HTTP 403 with a Cloudflare 'Attention Required' page; its robots.txt returned HTTP 200 and allows /. No municipal staff call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review and the 90-day BON aggregate window do not establish an absence of vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
