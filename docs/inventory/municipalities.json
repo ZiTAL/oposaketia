@@ -14683,14 +14683,16 @@
     "name": "Lanciego",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01032",
     "aliases": [
       "Lanciego/Lantziego"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lanciego-stabilization-2022"
+    ],
+    "note": "BOTHA 144/2022ko bi udal-plazen oinarriak eta BOEko deialdia egiaztatuta; konektoreak egonkortze-prozesu historiko hori bakarrik estaltzen du. Udalaren gainerako enplegu-ataria berrikusteko dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14707,6 +14709,15 @@
         "araba"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://www.lanciego.org/index.php/es/ayuntamiento/portal-de-transparencia",
+      "outcome": "two-historical-posts-verified",
+      "officialSourceUrl": "https://www.araba.eus/botha/Boletines/2022/144/2022_144_03405_C.pdf",
+      "basesSha256": "c49a1a4fd6e48902386996c8204ce821e94ffec575325a03722c3fc50a95cd39",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7991",
+      "note": "The municipal transparency page was retrieved directly (HTTP 200) and links the BOTHA 62/2022 employment offer, BOTHA 144/2022 general and specific selection bases, and later process documents. The official 42-page BOTHA 144/2022 PDF was downloaded from both the municipal link and BOTHA with identical SHA-256; BOE-A-2023-7991 confirms publication on 29 March 2023 of one permanent labour operario/a de servicios múltiples post and one encargado/a de agencia de lectura post, both by open merit competition. The bases require ESO graduation or equivalent for both; the reading-agency post has mandatory PL2 dated 30 January 2015, while the operario post has PL1 without a mandatory date. The bases specify 20 working days after the BOE extract; this historical period is closed, with no absolute end date calculated. No exam syllabus is published. BOTHA robots.txt permits the bases path. The heading identifies Lanciego but the signed locality line says Kripan; this inconsistency is retained as a document limit, and the BOE independently confirms Lanciego as the convening council. This scraper covers only these two historical posts, not the full municipal personnel page, subsequent outcomes, other municipal calls, or current vacancies. The earlier single aggregate Araba match remains a partial observation, not a direct-coverage count."
     }
   },
   {
