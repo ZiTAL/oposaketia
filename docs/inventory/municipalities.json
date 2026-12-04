@@ -11106,16 +11106,17 @@
     "name": "SORLADA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31225",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sorlada-shared-admin-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "The Navarra local-entity register identifies Sorlada as a simple municipality (NIF P3122500F) and publishes no municipal website (HTTP 200; SHA-256 fdd9a834e62859afd84c36a6150e1b78d8ed4c13d18b29274df4cc5f1fb8c6a4). BON 2026/40/46 (HTTP 200; SHA-256 c361ab407df116e539a686cf1bfad42cf0efe93e4842b660e5b2dcbbad01b938) is Lana's definitive 2026 staffing plan, shared with Sorlada, Piedramillera and Mues; its vacant shared secretary post is not a selection call with application bases. BON 2026/216/35 (HTTP 200; SHA-256 c45ad3d7972f004af225ec01c4a4db4c3e6801894118e115c233631a111d3286) announces Sorlada's justice-of-the-peace and substitute vacancies, which are judicial offices rather than municipal staff posts. The BON robots.txt (HTTP 200; SHA-256 8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32) permits the consulted announcement paths. All three official pages were fetched with the configured CA for HTTPS validation. No Sorlada municipal staff call with official selection bases or direct employment portal was verified. No scraper or catalogue record is added; direct coverage remains pending. The 90-day BON aggregate window, search and this review do not prove absence of vacancies or exhaust the archive.",
+    "note": "The Navarra local-entity register identifies Sorlada as a simple municipality (NIF P3122500F) and publishes no municipal website (HTTP 200; SHA-256 fdd9a834e62859afd84c36a6150e1b78d8ed4c13d18b29274df4cc5f1fb8c6a4). BON 2025/26/35 (HTTP 200; SHA-256 6f88742702958200ba6d350f6d2c7f9cb3d6f131b78d18317ebcbc8db398863a) publishes official selection bases and a 14-topic syllabus for a full-time level-D auxiliary administrative post shared with Sorlada, Mues and Piedramillera. The Valle de Lana council convenes the selection and holds the employee on its payroll and staffing plan; this is a shared post, not a Sorlada-only appointment. Its 30-calendar-day relative application period is closed; no absolute deadline is inferred. A focused historical scraper covers this call only. BON 2026/40/46 is a staffing plan, not a selection call; BON 2026/216/35 concerns judicial offices, not municipal staff. No Sorlada-owned employment portal or other municipal staff call was verified. Direct coverage remains partial; the 90-day BON aggregate window and this review do not prove absence of newer vacancies or exhaust the archive.",
     "aliases": [
       "Sorlada"
     ],
@@ -11130,10 +11131,21 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-12-02T16:08:34.224Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Live audit of 2519 catalogue calls against all 895 inventory entities found no Sorlada match. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
+      "auditedAt": "2026-12-04T12:30:15.993Z",
+      "calls": 1,
+      "sourceIds": [
+        "sorlada-shared-admin-2025"
+      ],
+      "matching": "Focused audit of one exported historical shared-post call against all 895 inventory entities matched Sorlada; it also matched Lana, Mues and Piedramillera by the stated joint organization. This is not a full catalogue audit or complete municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04T12:30:51Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/26/35",
+      "outcome": "historical-shared-call-and-official-bases-verified",
+      "note": "BON 2025/26/35 (HTTP 200; SHA-256 6f88742702958200ba6d350f6d2c7f9cb3d6f131b78d18317ebcbc8db398863a), fetched with the configured CA for HTTPS verification, publishes the Valle de Lana council’s competition and complete bases for one full-time level-D auxiliary administrative civil-service post shared with Sorlada, Mues and Piedramillera. The successful candidate belongs to Lana’s payroll and staffing plan. The minimum education is Graduado Escolar, first-degree vocational training or an officially equivalent qualification; Annex II contains 14 published topics. The bases set 30 calendar days from the day after BON publication and extend a Saturday or non-working last day to the next working day. The application period is historical and closed; no absolute deadline is calculated. The existing official directory review found no Sorlada municipal website; BON 2026/40/46 is a staffing plan and BON 2026/216/35 advertises justice-of-the-peace offices, not municipal staff selection. This single-call scraper does not cover a Sorlada-owned employment page or prove absence of newer calls.",
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2250000",
+      "staffingPlanUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/40/46",
+      "justiceNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/216/35"
     }
   },
   {

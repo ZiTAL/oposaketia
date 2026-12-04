@@ -7309,35 +7309,42 @@ berrikuspen honek ez du gaurko lanpostu hutsik eza frogatzen.
 2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Sesmarekin ez du bat datorren fitxarik aurkitu.
 
-## Sorlada: udal-langileen deialdirik eta hautaketa-oinarririk ez egiaztatuta
+## Sorlada: 2025eko administrari laguntzaile partekatua
 
-2026-12-02an Nafarroako [toki-entitateen erregistroko Sorlada fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2250000)
-kontsultatu da (HTTP 200; SHA-256
-`fdd9a834e62859afd84c36a6150e1b78d8ed4c13d18b29274df4cc5f1fb8c6a4`).
-Udalerri soil gisa identifikatzen du, NIF `P3122500F` duela, eta ez du
-udal-webgunerik argitaratzen. [BON 2026/40/46ko plantilla organikoak](https://bon.navarra.es/es/anuncio/-/texto/2026/40/46)
-(HTTP 200; SHA-256
-`c361ab407df116e539a686cf1bfad42cf0efe93e4842b660e5b2dcbbad01b938`)
-Lana, Sorlada, Piedramillera eta Muesek partekatutako idazkari-postua hutsik
-dagoela adierazten du. Plantilla ez da hautaketa-deialdia edo eskabide-epea.
+2026-12-04an [BON 2025/26/35eko deialdia eta
+hautaketa-oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2025/26/35)
+egiaztatu dira (HTTP 200; SHA-256
+`6f88742702958200ba6d350f6d2c7f9cb3d6f131b78d18317ebcbc8db398863a`).
+Lanako Udalak deitutako D mailako administrari laguntzailearen lanaldi osoko
+plaza bat da, Sorlada, Mues eta Piedramillerarekin partekatua. Izendatutako
+pertsona Lanako plantillan eta nominan geratzen da. Oinarriek Eskola
+Graduatua, lehen mailako LH edo titulazio ofizialki baliokidea eskatzen dute;
+II. eranskinean 14 gai daude. Eskabideetarako epea BONen argitaratu eta
+hurrengo egunetik 30 egun naturalekoa zen, azken eguna larunbata edo egun
+baliogabea izanez gero hurrengo egun baliodunera luzatuta. Epea amaituta
+dago; ez da azken egun absoluturik kalkulatu.
 
-[BON 2026/216/35eko iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/216/35)
-(HTTP 200; SHA-256
-`c45ad3d7972f004af225ec01c4a4db4c3e6801894118e115c233631a111d3286`)
-bake-epailearen eta ordezkoaren hutsuneak iragartzen ditu. Kargu judizialak
-dira, ez udal-langileen lanpostuak; ez dira inbentarioko udal-deialditzat hartu.
-[BONeko robots.txt](https://bon.navarra.es/robots.txt) fitxategiak (HTTP 200;
-SHA-256 `8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32`)
-kontsultatutako iragarki-bideak baimentzen ditu. Hiru orri ofizialak HTTPS
-ziurtagiria egiaztatzeko konfiguratutako CA erabiliz eskuratu dira.
+[Sorladako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2250000)
+(2026-12-02an egiaztatua; HTTP 200; SHA-256
+`fdd9a834e62859afd84c36a6150e1b78d8ed4c13d18b29274df4cc5f1fb8c6a4`)
+ez du udal-webgunerik argitaratzen. [BON 2026/40/46ko plantilla
+organikoa](https://bon.navarra.es/es/anuncio/-/texto/2026/40/46) ez da
+deialdia; [BON 2026/216/35eko bake-epailearen
+iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/216/35) ez da
+udal-langileen hautaketa. Aurreko egiaztapenetako xehetasunak
+`municipalities.json` fitxako oharrean daude. BONeko orriak HTTPS
+ziurtagiria egiaztatzeko konfiguratutako CA erabiliz eskuratu dira;
+`robots.txt`-ek iragarki-bideak baimentzen ditu.
 
-Ez da Sorlada udalaren langileen deialdi bat hautaketa-oinarri ofizialekin
-batera egiaztatu, ezta zuzeneko enplegu-ataririk ere. Ez da scraper edo
-katalogo-fitxarik gehitu; zuzeneko estaldurak `pending` jarraitzen du.
-BONeko azken 90 eguneko bilketak, bilaketak eta berrikuspen honek ez dute
-deialdirik eza frogatzen, ezta artxibo osoa estaltzen ere. 2026-12-02ko
-inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera aztertu ditu;
-Sorlada izenarekin ez du bat datorren fitxarik aurkitu.
+`sorlada-shared-admin-2025` konektoreak deialdi historiko hori bakarrik
+jasotzen du, itxita. Zuzeneko bilketan fitxa bat itzuli du gorabeherarik gabe.
+2026-12-04ko inbentario-auditoria fokalizatuak fitxa hori 895 erakunderekin
+alderatu du, eta Sorlada, Lana, Mues eta Piedramillerarekin bat etorri da
+lanpostu partekatuagatik. Ez da katalogo osoaren auditoria. Ez da Sorladaren
+enplegu-atari propiorik edo beste udal-langileen deialdirik egiaztatu;
+zuzeneko estaldura `connected-partial` da. BONeko 90 eguneko bilketak eta
+berrikuspen honek ez dute deialdi berririk eza frogatzen, ezta artxibo osoa
+estaltzen ere.
 
 ## Tiebas-Muruarte de Reta: 2017ko deialdia eta udal-webgunearen TLS muga
 
