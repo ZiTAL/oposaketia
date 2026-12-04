@@ -6251,13 +6251,31 @@
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 81,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "Pyrénées-Atlantiques-eko Chambre d’agricultureren 2026ko Saint-Palaiseko ardi-hazkuntzako sei hilabeteko eskaintza historikoa PDF ofizialarekin egiaztatuta; gainerako eskaintzak, bereziki Pau edo Saint-Palais kokapena duen deialdia, estalduratik kanpo.",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-04T02:43:53.013Z",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The live catalogue audit saw 2,580 calls and no match for this chamber before the newly verified connector is collected. Name matching and zero current records do not establish absence of vacancies or full coverage."
+    },
+    "sourceIds": [
+      "chambre-agriculture-pa-ovins-2026"
+    ],
+    "directReview": {
+      "checkedAt": "2026-12-04",
+      "status": "connected-partial",
+      "officialDirectory": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/7d18fdae-8fe6-4bae-8375-02f5959d75a6",
+      "officialWebsite": "https://pa.chambres-agriculture.fr/",
+      "employmentPage": "https://pa.chambres-agriculture.fr/votre-chambre/nous-rejoindre/offres-demploi-et-de-stage",
+      "employmentPageSha256": "e7a588109271a821945585e30df766aa9d46d5005b9d15a66dddff11ade710ac",
+      "robotsUrl": "https://pa.chambres-agriculture.fr/robots.txt",
+      "robotsSha256": "a7dbfdda20d179972fced66ea68a5635e93bab1b3c16f6db88fce1d208042015",
+      "verifiedOffer": "https://pa.chambres-agriculture.fr/fileadmin/user_upload/298_chambre_dagriculture_des_pyrenees-atlantiques/4-votre_Chambre/OffresEmploisStages/CA64_Offre_DD_6_mois_rempla_Suzanne_R_Conseiller_spe._Ovins_FH_04.2026.pdf",
+      "verifiedOfferSha256": "ca15b35870a006e49957efaeb19048034074c202b7b2f4712cd34c7d9ff8f1ba",
+      "excludedOffer": "https://pa.chambres-agriculture.fr/fileadmin/user_upload/298_chambre_dagriculture_des_pyrenees-atlantiques/4-votre_Chambre/OffresEmploisStages/CA64_Offre_CDI_Cons._volailles_palmipedes_FH_03.2026.pdf",
+      "excludedOfferSha256": "f6c2fe7f935574eb3c35195cafeba24f5716a0cd0dafe1cd507f649d8c148310",
+      "note": "The French state directory identifies the Pyrénées-Atlantiques chamber and its official site. The chamber employment page returned HTTP 200 and links two official PDFs. The ovine-adviser PDF returned HTTP 200 and states Saint-Palais, a six-month mission, engineer agri-agro training, permit B and applications before 7 May 2026. Its application window is closed; it publishes no competitive examination syllabus or number of posts. The other PDF says Pau or Saint-Palais, so no confirmed Iparralde workplace is attributed to it. The site robots.txt allows the consulted employment page and chamber PDF path. HTTPS was validated with the configured proxy environment. The connector covers only the verified historical Saint-Palais offer, not the chamber’s entire recruitment portal or current vacancies."
     }
   },
   {

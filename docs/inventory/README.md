@@ -1,5 +1,26 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Pyrénées-Atlantiques-eko Chambre d’agriculture: ardi-hazkuntzako aholkularia (2026-12-04)
+
+[Frantziako administrazio-direktorioak](https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/7d18fdae-8fe6-4bae-8375-02f5959d75a6)
+erakundea eta haren webgune ofiziala identifikatzen ditu.
+[Enplegu-orriak](https://pa.chambres-agriculture.fr/votre-chambre/nous-rejoindre/offres-demploi-et-de-stage)
+(HTTP 200; SHA-256 `e7a588109271a821945585e30df766aa9d46d5005b9d15a66dddff11ade710ac`)
+bi eskaintza-PDF lotzen ditu. [Saint-Palaiseko ardi-hazkuntzako
+aholkulariaren PDFak](https://pa.chambres-agriculture.fr/fileadmin/user_upload/298_chambre_dagriculture_des_pyrenees-atlantiques/4-votre_Chambre/OffresEmploisStages/CA64_Offre_DD_6_mois_rempla_Suzanne_R_Conseiller_spe._Ovins_FH_04.2026.pdf)
+(HTTP 200; SHA-256 `ca15b35870a006e49957efaeb19048034074c202b7b2f4712cd34c7d9ff8f1ba`)
+sei hilabeteko lana, ingeniari agri-agro prestakuntza, B gidabaimena eta
+2026-05-07ko hautagaitza-epea jasotzen ditu. Epea amaituta dago; ez du
+oposizio-gai zerrendarik edo plaza kopururik argitaratzen.
+
+`chambre-agriculture-pa-ovins-2026` konektoreak eskaintza historiko hori
+bakarrik irakurtzen du, PDFaren SHA-256 eta edukia egiaztatuz. Beste PDFak
+«Pau ou St Palais» dioenez, lanpostuaren kokapena ezin da Iparralden baieztatu;
+ez da inportatu. [Robots arauek](https://pa.chambres-agriculture.fr/robots.txt)
+(HTTP 200; SHA-256 `a7dbfdda20d179972fced66ea68a5635e93bab1b3c16f6db88fce1d208042015`)
+PDFaren URL normalizatua baimentzen dute. Gainerako enplegu-ataria eta gaurko
+eskaintzak estalduratik kanpo daude.
+
 ## Berantevilla: 2022ko egonkortzeko administrari laguntzaileak (2026-12-04)
 
 [BOTHA 145/2022ko 2022-03426 PDF ofizialak](https://www.araba.eus/botha/Boletines/2022/145/2022_145_03426_C.pdf)
