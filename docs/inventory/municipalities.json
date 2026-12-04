@@ -14767,27 +14767,39 @@
     "name": "Leza",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01034",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["leza-lifeguards-2026"],
+    "note": "Udalaren iragarki-taulan 2026ko bi sorosleen deialdia eta sinatutako oinarriak egiaztatu dira. Estaldura deialdi historiko horretara mugatzen da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.815Z",
     "websiteFromDirectory": "www.ayuntamientodeleza.com",
     "employmentDiscovery": {
-      "status": "unavailable",
-      "checkedAt": "2026-11-18T15:00:38.249Z",
-      "candidates": [],
-      "error": "URL fuera de las fuentes oficiales permitidas"
+      "status": "candidates-found",
+      "checkedAt": "2026-12-04",
+      "candidates": [{
+        "title": "Tablón de anuncios",
+        "url": "https://ayuntamientodeleza.eus/es/tablon-de-anuncios"
+      }]
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-04",
+      "url": "https://ayuntamientodeleza.eus/es/tablon-de-anuncios",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "ab790808e986631ead5a6237b3f8b34a751632b1d7d59fc6d5fdc3bc6dfa9994",
+      "officialSourceUrl": "https://ayuntamientodeleza.eus/documents/2608629/eefea52c-9d3e-537d-561f-ae6bddde24f2",
+      "officialSourceSha256": "58f2452425f94daef3b2e8648e71da2a0659982ba04af20ba9777f3b0c6eca90",
+      "officialSourcePages": 5,
+      "note": "The municipal noticeboard and linked signed five-page PDF returned HTTP 200 over certificate-validated HTTPS. The directory's older ayuntamientodeleza.com reference is printed in the signed PDF, while the verified noticeboard is at ayuntamientodeleza.eus. The image-only PDF was read visually and pinned by SHA-256: the 18 May 2026 notice and bases call for two temporary aquatic lifeguards for 1 July to 31 August 2026, selected by merits; applications closed 2 June 2026 at 14:00. The bases require an aquatic lifeguard title and certificate concerning sexual offences against minors; Basque and experience are scored merits. No exam syllabus is published. The annex form has an internal 'dos (3)' typo and additionally says aquatic and terrestrial, so the call follows the signed notice and bases for the count and does not infer a separate terrestrial qualification. The municipal robots.txt permits the noticeboard and document paths. The old discovery failure was an allowlist restriction, not evidence that the site was inaccessible. This connector covers only the 2026 lifeguard campaign, not the 2024/2025 notices, stabilization posts, other municipal calls, or current vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-04",
+      "calls": 1,
+      "sourceIds": ["leza-lifeguards-2026"],
+      "matching": "Single-source inventory audit of the verified 2026 municipal lifeguard call; it does not establish full municipal employment coverage."
     }
   },
   {
