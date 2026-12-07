@@ -20316,6 +20316,13 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T22:56:42Z",
+      "url": "https://www.berriatua.eus/es-ES/Ayuntamiento/Paginas/default.aspx",
+      "outcome": "municipal-employment-list-unverified",
+      "historicalCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7788",
+      "note": "The directory's www.berriatua.org redirects to www.berriatua.eus. The municipal homepage and Ayuntamiento page returned HTTP 200 when TLS verification was disabled because certificate validation failed in this environment. Their fetched links and the municipal sitemap did not reveal an employment listing; a possible Empleo procedures-category URL returned HTTP 403 and its existence as the municipality's employment page could not be established. The official BOE resolution BOE-A-2023-7788 verifies a historical Berriatua selection call for one administrative post, one music-teacher post and one labourer post, and cites the bases in BOB 245/2022; it is not evidence of a current opening. No dependable municipal call index or linked municipal selection documents were verified, so no direct scraper is connected and no current deadline, requirements or syllabus is inferred. The earlier discovery fetch failure is superseded by this targeted review."
     }
   },
   {
