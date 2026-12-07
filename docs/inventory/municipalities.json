@@ -15615,12 +15615,12 @@
     "name": "Zalduondo",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01061",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["zalduondo-stabilization-2022"],
+    "note": "BOTHAko 2022ko administrari laguntzailearen egonkortze-deialdi historikoa egiaztatua; udalaren enplegu-atariaren estaldura ez da egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15630,6 +15630,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.zalduondo.eus/noticias",
+      "outcome": "connected-partial",
+      "officialCallUrl": "https://www.araba.eus/botha/Boletines/2022/146/2022_146_03449_C.pdf",
+      "officialCallSha256": "98bcf86e7aed490b94bc635bab5b8e959665d49133da6a7cbc95fa5463732623",
+      "boeUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-7980",
+      "note": "The Álava provincial municipality directory links zalduondo.eus as the municipal website. Its news page lists the 2022 stabilization selection bases and later auxiliary administrative process notices, but is a general news archive, not verified complete employment coverage. The official BOTHA 146/2022 announcement 2022-03449 returned HTTP 200 and contains the full bases for one C2 auxiliary administrative post by merit competition, requiring ESO or equivalent and a preceptive PL2. BOE-A-2023-7980 confirms the 29 March 2023 extract and a twenty-working-day application window; this is a closed historical call, with no exam syllabus or employment pool. The isolated scraper returned one call without warnings, and the focused inventory audit matched only Zalduondo; the older recordEvidence value predates this source. The scraper covers only the BOTHA PDF and does not monitor the municipal news archive, noticeboard, other calls or current vacancies. HTTPS certificate verification for zalduondo.eus failed in this environment, so its navigation was checked through the web reader."
     }
   },
   {
