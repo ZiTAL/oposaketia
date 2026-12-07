@@ -181,6 +181,7 @@ import {scrapeLagranSecretary2026} from './scrapers/lagran-secretary-2026';
 import {scrapeLaguardiaOperarios2026} from './scrapers/laguardia-operarios-2026';
 import {scrapeBerantevillaStabilization2022} from './scrapers/berantevilla-stabilization-2022';
 import {scrapeMoredaStabilization2022} from './scrapers/moreda-stabilization-2022';
+import {scrapeNavaridasStabilization2022} from './scrapers/navaridas-stabilization-2022';
 import {scrapeArtziniegaSecretary2024} from './scrapers/artziniega-secretary-2024';
 import {scrapeAyalaSecretary2024} from './scrapers/ayala-secretary-2024';
 import {scrapeBarrundiaMaintenance2022} from './scrapers/barrundia-maintenance-2022';
@@ -248,6 +249,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'laguardia-operarios-2026':()=>scrapeLaguardiaOperarios2026(client,now),
           'berantevilla-stabilization-2022':()=>scrapeBerantevillaStabilization2022(client,now),
           'moreda-stabilization-2022':()=>scrapeMoredaStabilization2022(client,now),
+          'navaridas-stabilization-2022':()=>scrapeNavaridasStabilization2022(client,now),
           'artziniega-secretary-2024':()=>scrapeArtziniegaSecretary2024(client,now),
           'ayala-secretary-2024':()=>scrapeAyalaSecretary2024(client,now),
           'barrundia-maintenance-2022':()=>scrapeBarrundiaMaintenance2022(client,now),

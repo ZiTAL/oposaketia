@@ -14924,12 +14924,12 @@
     "name": "Navaridas",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01041",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["navaridas-stabilization-2022"],
+    "note": "BOTHA 143/2022ko bi egonkortze-plazen oinarriak eta BOE-A-2023-7990ko deialdia egiaztatuta; estaldura partziala. Udalaren beste deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -14945,6 +14945,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.araba.eus/botha/Boletines/2022/143/2022_143_03400_C.pdf",
+      "outcome": "two-historical-posts-verified",
+      "officialSourceSha256": "a5eed7b4115a8433c6af0f8730b421d0ed7cd6465e5ee67ce92f6d76977e0b7e",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7990",
+      "municipalWebsite": "https://ayuntamientodenavaridas.eus/es/",
+      "additionalOfficialNotice": "https://www.araba.eus/botha/Boletines/2026/023/2026_023_00477_C.pdf",
+      "note": "The Euskadi directory still lists www.ayuntamientodenavaridas.com; the previous discovery attempt rejected it as outside the allowed sources. A municipal website now responds at ayuntamientodenavaridas.eus, but its homepage does not show a dedicated employment feed; no complete current-vacancy coverage is claimed. BOTHA 143/2022 announcement 2022-03400 was downloaded from the official Álava site over certificate-validated HTTPS (28 pages, SHA-256 above). Its specific bases verify one C2 auxiliary administrative post requiring Graduado Escolar, FP1 or equivalent and PL2 preceptive since 01/05/2016, and one E/AP official-of-second-grade / multi-services post requiring a schooling certificate or equivalent and carrying PL1 without a preceptivity date. BOE-A-2023-7990 confirms both posts and a twenty-working-day application window from the day after 29/03/2023; no absolute last day is inferred. This merit-only process is closed and has no exam syllabus. BOTHA 23/2026 announcement 2026-00477 separately verifies a five-working-day provision procedure for the joint Leza–Navaridas secretary-intervention post reserved to nationally qualified local-government officials; it is outside this scraper's scope and its historical window is closed. This scraper covers only the two 2022 municipal stabilization posts, not the municipality's full employment feed. The earlier zero-match catalogue audit is a partial earlier observation."
     }
   },
   {
