@@ -18168,12 +18168,12 @@
     "name": "Mutriku",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20056",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["mutriku-peon-pool-2025"],
+    "note": "Udalaren 2025eko brigadako peoien aldi baterako lan-poltsaren oinarri ofizialak egiaztatu dira; konektoreak deialdi historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.825Z",
@@ -18183,11 +18183,21 @@
       "checkedAt": "2026-11-18T08:18:40.468Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.mutriku.eus/eu/tramiteak/lan-eskaintza-publikoa",
+      "outcome": "single-historical-pool-verified",
+      "pageSha256": "e6875630e533297f984344a1722b9d780ad5883d775706493088995800f61de2",
+      "officialSourceUrl": "https://www.mutriku.eus/eu/albisteak/oinarriak-peoi-lan-poltsa-2025.pdf",
+      "officialSourceSha256": "2a0de07b4181d1129464c116db141198326daa112d95c230eba99d2171d4259c",
+      "robotsSha256": "136cec299a4f99c103e2b8675019e83d6490a96f46555e8d88293bd5cf488da9",
+      "note": "The municipal public-employment page and official bases PDF were retrieved directly over certificate-validated HTTPS (HTTP 200). The employment page displayed a 2022 municipal-police pool; the 2025 peon-pool bases were found separately on the same official municipal domain. The 14-page PDF establishes a temporary brigade peon pool with explicitly zero fixed places, school certificate or equivalent, driving licence B, required Basque PL1 and eleven exam topics. It gives a relative ten-working-day application period but no verified absolute closing date; the historical 2025 process is closed. Municipal robots.txt returned HTTP 200 and permits the consulted employment page and PDF. This scraper covers only the verified 2025 bases; the employment page is not a complete index and current vacancies, other municipal calls and the present validity of the pool were not verified. The earlier discovery and zero aggregate matches were partial observations, not evidence of no vacancies."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["mutriku-peon-pool-2025"],
+      "matching": "Single-source audit of the verified historical pool; no complete municipal coverage is implied."
     }
   },
   {

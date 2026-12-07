@@ -1,5 +1,27 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Mutriku: 2025eko brigadako peoien lan-poltsa (2026-12-07)
+
+[Udalaren lan-eskaintza publikoaren orriak](https://www.mutriku.eus/eu/tramiteak/lan-eskaintza-publikoa)
+(HTTP 200; SHA-256 `e6875630e533297f984344a1722b9d780ad5883d775706493088995800f61de2`)
+2022ko udaltzainen lan-poltsa erakusten du. [Udalaren domeinu bereko 2025eko
+peoien oinarri PDFak](https://www.mutriku.eus/eu/albisteak/oinarriak-peoi-lan-poltsa-2025.pdf)
+(HTTP 200, 14 orrialde; SHA-256 `2a0de07b4181d1129464c116db141198326daa112d95c230eba99d2171d4259c`)
+brigadako zerbitzu anitzetako peoien aldi baterako lan-poltsa ezartzen du.
+Oinarriek espresuki zero plaza finko adierazten dituzte. Eskolatze-ziurtagiria
+edo baliokidea, B gidabaimena eta PL1 euskara eskatzen dituzte; I. eranskinean
+11 azterketa-gai daude. Eskabideetarako hamar egun balioduneko epe erlatiboa
+ematen dute, baina ez da azken egun absoluturik egiaztatu. 2025eko prozesu
+historikoa itxita dago.
+
+`mutriku-peon-pool-2025` konektoreak PDFaren hash eta edukia egiaztatzen ditu.
+[Udaleko `robots.txt`](https://www.mutriku.eus/robots.txt) (HTTP 200; SHA-256
+`136cec299a4f99c103e2b8675019e83d6490a96f46555e8d88293bd5cf488da9`)
+fitxategiak kontsultatutako orria eta PDFa baimentzen ditu. Enplegu-orri
+orokorra ez da deialdi guztien aurkibide osoa: konektoreak PDF historiko hori
+bakarrik estaltzen du. Beste prozesuak, poltsaren gaurko indarraldia eta
+egungo lanpostu hutsak ez dira egiaztatu.
+
 ## Arraia-Maeztu: Zumaldeko 2026ko igerilekuetako lan-poltsa (2026-12-04)
 
 [Udalaren deialdi-orriak](https://www.arraia-maeztu.eus/convocatoria-bolsa-de-trabajo-de-socorristas-y-taquilleros-verano-2026/)
