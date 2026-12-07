@@ -15722,14 +15722,14 @@
     "name": "Iruña de Oca",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01901",
     "aliases": [
       "Iruña Oka/Iruña de Oca"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["iruna-oca-tag-pool-2025"],
+    "note": "2025eko A1 administrazio orokorreko teknikariaren aldi baterako lan-poltsaren deialdi historikoa egiaztatua; udalaren beste deialdien eta gaurko hutsuneen estaldura ez da osoa.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
@@ -15744,6 +15744,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.irunadeoca.com/anuncios-botha-boe/",
+      "outcome": "connected-partial",
+      "officialCallUrl": "https://www.araba.eus/BOTHA/Boletines/2025/118/2025_118_02972_C.pdf",
+      "officialCallSha256": "4508fbcec4edb313fd7efbc2a75e16f0c928c0418b8c59b0b57be12d84e17293",
+      "basesUrl": "https://www.irunadeoca.com/wp-content/uploads/BASES_CONVOCATORIA_BOLSA_TECNICO-PUBLICACION_93755_12784_6.pdf",
+      "basesSha256": "16be9222d473672b36fbc9705f1bc1f6ccb55719815e51934e4f53c414a9183f",
+      "note": "The municipal BOTHA/BOE archive links the 17/10/2025 employment-pool notice. Both the official BOTHA 118/2025 notice (2025-02972) and the municipal resolution 724/25 with full bases returned HTTP 200 as PDFs. They establish one A1 temporary technical administration pool selected by merit competition, the listed degree alternatives, preceptive Basque PL3/C1 from 14/07/2025, and a ten-working-day application window from the day after BOTHA publication. Registration is historical and closed; no absolute deadline or exam syllabus is inferred. The current validity of the pool is unverified. This scraper covers only that call, not the mixed municipal archive, other employment notices, or current vacancies. The prior recordEvidence value predates this source."
     }
   },
   {
