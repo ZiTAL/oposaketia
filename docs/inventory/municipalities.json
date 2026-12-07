@@ -18448,6 +18448,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T16:08:55Z",
+      "url": "https://ormaiztegi.eus/kudeaketak/Langileak%20eta%20enplegu%20publikoa",
+      "outcome": "historical-call-verified-source-robots-disallowed",
+      "note": "The municipal home page links to this official 'Langileak eta Enplegu publikoa' page. It describes the application procedure but does not list specific calls. The municipality's robots.txt returns 'User-agent: * / Disallow: /', so its pages cannot be used as an automated scraper source. Euskadi's official employment portal independently records a 2024 Ormaiztegi administrative post (https://www.euskadi.eus/web01-sedeopec/eu/contenidos/empleo_publico/ormaiztegi_adminis/eu_def/index.shtml) and links the municipality's published selection bases (https://www.euskadi.eus/contenidos/empleo_publico/ormaiztegi_adminis/eu_def/adjuntos/Oinarriak_Ormaitzegi_Adminis.pdf). The portal dates that application period 2024-08-22 to 2024-09-18; this historical call does not verify a current vacancy or a complete municipal listing. No scraper was added, and direct-source coverage remains pending."
     }
   },
   {
