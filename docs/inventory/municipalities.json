@@ -15686,12 +15686,12 @@
     "name": "Zuia",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01063",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["zuia-admin-2022"],
+    "note": "2022ko administrari laguntzailearen egonkortze-deialdi historikoa egiaztatua; udalaren iragarki-taula eta gainerako deialdien estaldura ez da osoa.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
@@ -15706,6 +15706,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.zuia.eus/es/seccion/tablon-de-anuncios-2",
+      "outcome": "connected-partial",
+      "officialCallUrl": "https://www.araba.eus/botha/Boletines/2022/144/2022_144_03415_C.pdf",
+      "officialCallSha256": "c6b209b2b59c7ca44627cb88c123dea0d1eeb8980f1e0b58c31f21b67c080f00",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-11146",
+      "note": "The municipal noticeboard at zuia.eus is accessible through the web reader and contains later 2024 tribunal notices for Zuia stabilization processes, but it is a mixed notice archive and does not establish complete employment coverage. The official BOTHA 144/2022 announcement 2022-03415 returned HTTP 200 and has full general and specific bases for several posts. This scraper extracts only the one C2 auxiliary administrative post: a free-turn merit competition requiring secondary education or first-degree vocational training or equivalent, and preceptive Basque PL2 dated 14/04/2000. BOE-A-2023-11146 confirms the 11 May 2023 extract and a twenty-working-day application window from the following day. It is a closed historical call; no absolute deadline or exam syllabus is inferred. The isolated scraper returned one call, and the focused inventory audit matched only Zuia. The source does not monitor the municipal noticeboard, other posts in the same BOTHA announcement, other calls or current vacancies. The prior recordEvidence value predates this source. Direct HTTPS access to zuia.eus failed certificate verification in this environment, so municipal navigation was checked through the web reader."
     }
   },
   {
