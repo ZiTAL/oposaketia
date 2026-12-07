@@ -19587,6 +19587,12 @@
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
     "websiteFromDirectory": null,
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T00:00:00Z",
+      "url": "https://www.gaztelu.eus/eu/",
+      "outcome": "historical-calls-verified-direct-site-blocked",
+      "note": "The municipal homepage identifies Gazteluko Udala and has a Lan eskaintzak menu; an official Euskadi procurement record (https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso645073/eu_doc/adjuntos/fichaExpediente.pdf) also names https://www.gaztelu.eus/eu/ as the town's website. The site's robots.txt returns HTTP 200 and disallows / for ChatGPT-User, while normal TLS validation fails, so the employment page and its coverage were not crawled. Official BOE-A-2023-12558 verifies a historical free-turn Auxiliar Administrativo call and cites Gipuzkoa bulletin 246/2022 bases and 28/2023 correction; an indexed PDF hosted by the municipality contains the 246/2022 official bases (https://www.gaztelu.eus/documents/65555/31724534/Oinarriak.pdf/0caf9f87-1ad2-b35b-ec2d-9abef04daa11). Official BOE-A-2024-9489 verifies a historical free-turn Operario call and cites Gipuzkoa bulletin 246/2022 bases and 83/2024 correction. BOE notices: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-12558 and https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9489. These closed calls do not establish a permitted, stable direct employment index or current vacancy. No scraper or catalogue record was added."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
