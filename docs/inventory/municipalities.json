@@ -16879,6 +16879,12 @@
       "candidates": [],
       "error": "HTTP 404 en www.zerain.com/"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T14:06:46Z",
+      "url": "https://www.zerain.eus/udala/ordenantzak-deiak-eta-arau-subsidiarioa/",
+      "outcome": "no-verifiable-call",
+      "note": "The local-entities directory lists the older www.zerain.com address, which returned HTTP 404; the live Zeraingo Udala site is https://www.zerain.eus/ (HTTP 200). Its municipal Ordenantzak, deiak eta arau subsidiarioa page says it publishes municipal ordinances and calls, but the reviewed page lists ordinances and planning documents without an identifiable public-employment call or recruitment bases. The same official site has a separate Zerain Dezagun Fundazioa page (https://www.zerain.eus/zerain-ezagutu/herria/zerain-dezagun-fundazioa/) with three temporary job-pool notices and linked bases; its heading names the foundation, and the tourism-technician bases (https://www.zerain.eus/Deskargatu/3975/, HTTP 200 PDF) assign the work schedule to that foundation. These are not verified as calls by Zeraingo Udala. No municipal call or suitable municipal scraper was verified in this review; this does not establish absence of vacancies or complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
