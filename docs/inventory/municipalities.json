@@ -18264,6 +18264,14 @@
       "checkedAt": "2026-11-18T08:18:42.812Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T16:06:59Z",
+      "url": "https://www.olaberria.eus/eu/",
+      "outcome": "official-offer-no-verifiable-call",
+      "note": "The municipal homepage and its Udala, Berriak, Gardentasuna and Tramiteak pages were reachable, but their navigation showed no dedicated public-employment page. The official Gipuzkoa bulletin published Olaberria's 2025 employment offer on 10 March 2026 for a shared architect post (70% Lazkao, 30% Olaberria). That notice approves an offer, not a selection call: it gives no application period or call bases. No current Olaberria selection call and its official documents were verified, so no scraper or vacancy record is added. The missing municipal navigation link and zero matched catalogue records do not establish that no vacancies exist.",
+      "officialNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/03/10/c2601198.pdf",
+      "officialNoticeSha256": "8f5c2672e05e8653fe79d974c2267ce7aafd8595584c33da539294488b9c45a8"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
