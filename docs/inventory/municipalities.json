@@ -18836,12 +18836,12 @@
     "name": "Tolosa",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20071",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["tolosa-librarian-2026"],
+    "note": "Udalaren enplegu-aurkibidea eta 2026PDLP0009 liburuzain deialdiko oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.827Z",
@@ -18851,13 +18851,25 @@
       "checkedAt": "2026-11-18T08:19:19.312Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://udala.tolosa.eus/eu/udal-administrazioa/lan-eskaintza",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://udala.tolosa.eus/eu/udal-administrazioa/lan-eskaintza/liburuzaina",
+      "outcome": "single-call-verified",
+      "indexSha256": "fa314fe82d029bdfe90fdef152cdc8478dce8112499fb1649ff72b4b6c06838a",
+      "pageSha256": "33f12d62bac311e36f4a1ebcade07be1a4be9eb69ca26bae51903fea2efab470",
+      "officialSourceUrl": "https://udala.tolosa.eus/sites/default/files/01%20Oinarriak-2.pdf",
+      "officialSourceSha256": "7ea81c4d761393d6647ad190e7f55b976a905a0317ee0e24e4217054ae64c3b6",
+      "robotsSha256": "278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762",
+      "note": "The municipal employment index links a librarian call marked open. Its municipal detail page and 11-page official bases PDF were retrieved (HTTP 200). The bases identify expediente 2026PDLP0009, one A2 half-time librarian post, specified library/information qualifications, and Basque C2 with C1 admitted if no C2 candidates exist. They provide five working days from Lanbide's announcement and an eliminatory test on job functions, without an enumerated syllabus. The announcement publication date and absolute closing date were not verified, so the open label alone does not establish that applications remain open. The Lanbide offer link could not be inspected with the web retrieval tool. Municipal robots.txt permits the reviewed paths and specifies a 10-second crawl delay. The old no-link discovery result is superseded by this verified source. This connector covers only this call; other listed municipal calls and current vacancies are not audited."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 16,
+      "auditedAt": "2026-12-07",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "tolosa-librarian-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source audit confirms the verified librarian call. A prior aggregate audit separately observed 16 Euskadi-source matches using normalized organization name; neither observation establishes complete municipal coverage."
     }
   },
   {

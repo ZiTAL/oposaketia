@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Tolosa: 2026ko liburuzain plaza (2026-12-07)
+
+[Udalaren lan-eskaintzaren aurkibideak](https://udala.tolosa.eus/eu/udal-administrazioa/lan-eskaintza)
+(HTTP 200; SHA-256 `fa314fe82d029bdfe90fdef152cdc8478dce8112499fb1649ff72b4b6c06838a`)
+[liburuzainaren fitxa](https://udala.tolosa.eus/eu/udal-administrazioa/lan-eskaintza/liburuzaina)
+lotzen du (HTTP 200; SHA-256 `33f12d62bac311e36f4a1ebcade07be1a4be9eb69ca26bae51903fea2efab470`).
+Fitxak [2026PDLP0009 espedienteko 11 orrialdeko oinarriak](https://udala.tolosa.eus/sites/default/files/01%20Oinarriak-2.pdf)
+argitaratzen ditu (HTTP 200; SHA-256 `7ea81c4d761393d6647ad190e7f55b976a905a0317ee0e24e4217054ae64c3b6`).
+Oinarriek jardunaldi erdiko A2 liburuzain plaza bakarra deitzen dute,
+Bibliotekonomiako, Dokumentazioko edo Informazioko adierazitako titulazioekin.
+C2 euskara eskatzen dute, baina C2ko hautagairik ez badago C1 dutenak onartzen
+dituzte. Lanpostuaren eginkizunei buruzko proba kanporatzailea aurreikusten
+dute, gai-zerrenda zenbakiturik gabe.
+
+Lanbideren iragarkia argitaratu eta bost egun balioduneko epea ematen dute
+oinarriek. Iragarkiaren data eta azken egun absolutua ez dira egiaztatu;
+udal-fitxak «Deialdia zabalik» dioen arren, izen-ematearen egungo egoera
+baieztatu gabe uzten da. Lanbideren eskaintzaren esteka ezin izan da web
+kontsulta-tresnarekin ireki. `tolosa-librarian-2026` konektoreak espediente
+hori bakarrik jasotzen du, PDFaren hasha eta edukia egiaztatuz. [Udaleko
+`robots.txt`](https://udala.tolosa.eus/robots.txt) (HTTP 200; SHA-256
+`278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762`)
+fitxategiak kontsultatutako bideak baimentzen ditu eta 10 segundoko
+`Crawl-delay` ezartzen du. Aurkibideko beste deialdiak eta gaurko hutsuneak
+ez dira estaltzen.
+
 ## Segura: 2022ko eginkizun anitzeko bi langileen egonkortzea (2026-12-07)
 
 [Udalaren egonkortze-orriak](https://www.segura.eus/eu/lanpostuak-egonkortzeko-udal-prozesua-2023)

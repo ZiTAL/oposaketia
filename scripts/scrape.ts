@@ -208,6 +208,7 @@ import {scrapeLapueblaOperario2021} from './scrapers/lapuebla-operario-2021';
 import {scrapeMutrikuPeonPool2025} from './scrapers/mutriku-peon-pool-2025';
 import {scrapeSeguraMultitask2022} from './scrapers/segura-multitask-2022';
 import {scrapeSoraluzeCare2026} from './scrapers/soraluze-care-2026';
+import {scrapeTolosaLibrarian2026} from './scrapers/tolosa-librarian-2026';
 import {scrapeLezoMusicDirector2026} from './scrapers/lezo-music-director-2026';
 import {scrapeArraiaMaeztuPools2026} from './scrapers/arraia-maeztu-pools-2026';
 import {scrapeIruraizGaunaServices2025} from './scrapers/iruraiz-gauna-services-2025';
@@ -295,6 +296,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'mutriku-peon-pool-2025':()=>scrapeMutrikuPeonPool2025(client,now),
           'segura-multitask-2022':()=>scrapeSeguraMultitask2022(client,now),
           'soraluze-care-2026':()=>scrapeSoraluzeCare2026(client,now),
+          'tolosa-librarian-2026':()=>scrapeTolosaLibrarian2026(client,now),
           'lezo-music-director-2026':()=>scrapeLezoMusicDirector2026(client,now),
           'arraia-maeztu-pools-2026':()=>scrapeArraiaMaeztuPools2026(client,now),
           'iruraiz-gauna-services-2025':()=>scrapeIruraizGaunaServices2025(client,now),
