@@ -19917,14 +19917,16 @@
     "name": "Arrankudiaga-Zollo",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48009",
     "aliases": [
       "Arrankudiaga"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "arrankudiaga-secretary-2025"
+    ],
+    "note": "2025eko idazkari-kontuhartzaile bitarteko plaza historikoaren udal-deialdia, BOBeko oinarriak eta 2025eko abenduko lan-poltsaren zuzenketa egiaztatuta. Izen-emate epea amaituta dago; egungo lanpostu hutsik ez da egiaztatu. 2018ko prozesua eta egonkortze-prozesuak kanpoan daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.830Z",
@@ -19940,7 +19942,22 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T21:37:39Z",
+      "url": "https://www.arrankudiaga-zollo.eus/es-ES/Ayuntamiento/OfertasPublicasdeempleo/Paginas/default.aspx",
+      "outcome": "connected-partial",
+      "pageSha256": "4e1d2aea540e3cc2ec0fbd1ad12825641f3f2e91a5608dd791986e8db9655d10",
+      "callUrl": "https://www.arrankudiaga-zollo.eus/es-ES/Ayuntamiento/OfertasPublicasdeempleo/Paginas/empleo_secretaria-intervencion-2025.aspx",
+      "callPageSha256": "707c2601752d06992a3916e17eb0124b945da0b9988d36b64e7e19fc33e9159f",
+      "basesUrl": "https://www.arrankudiaga-zollo.eus/es-ES/Ayuntamiento/OfertasPublicasdeempleo/secretaria_intervencion_2025/20250425-idazkari-kontuhartzaile-bases.pdf",
+      "basesSha256": "61548cfe92592bb6ee2388932a77b0c3e3c0c207812a55e793f15eeedf76e7bf",
+      "resolutionUrl": "https://www.arrankudiaga-zollo.eus/es-ES/Ayuntamiento/OfertasPublicasdeempleo/secretaria_intervencion_2025/20251210-idazkari-kontuhartzailea-lan-poltsa-zuzenketa.pdf",
+      "resolutionSha256": "04757dd7decf89c8826087b7a6886530b069921241778bf6626407e080b063f7",
+      "note": "The official directory still lists www.arrankudiaga.org, which redirects to www.arrankudiaga-zollo.eus. The current municipal public-employment index, 2025 Secretary-Intervention call page, original BOB 78/2025 bases PDF and December 2025 work-pool correction PDF were retrieved directly with valid HTTPS (HTTP 200); robots.txt does not disallow these paths. The BOB bases establish one interim A1 post, open competition, university qualification for A1, PL4 with a conditional PL3 exception, a 20-working-day relative application period, and a syllabus in Annex II. The later decree establishes that the selection concluded with a work pool; its current validity is not confirmed. No absolute deadline or current vacancy is inferred. The index also links a 2018 process and temporary-employment stabilization, outside this connector. Earlier fetch-failed discovery is superseded by this review."
+    },
+    "officialEmploymentUrl": "https://www.arrankudiaga-zollo.eus/es-ES/Ayuntamiento/OfertasPublicasdeempleo/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-07T21:37:39Z"
   },
   {
     "id": "municipality-arrieta",
