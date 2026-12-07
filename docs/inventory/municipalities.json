@@ -19793,6 +19793,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T21:15:05Z",
+      "url": "https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/Paginas/default.aspx",
+      "outcome": "official-calls-verified-municipal-tls-untrusted",
+      "note": "The directory-listed https://www.arakaldo.org/ returned HTTP 401. The municipal employment page at www.arakaldo.eus and its robots.txt returned HTTP 200 only with TLS certificate verification disabled; normal verified HTTPS failed because the certificate issuer could not be validated. Its robots.txt does not disallow the employment path. The page links to a municipal PDF of the full BOB 248/2022 stabilization bases (https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/oferta_empleo_publico_2023/20220105-bob-anuncio-01.pdf), retrieved as a PDF over unverified TLS. The official BOE notice https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9663 independently confirms the 20 April 2023 free-turn, merit-competition calls for one administrative and one alguacil post, with a relative 20-working-day application period. The municipal page also links to 2025 temporary-hiring bases and completed selection minutes, and to 2026 Lanbide vacation-cover offers; its linked June 2026 PDFs are tribunal minutes for contracts ending 4 September 2026, not current open calls. No current application period was verified. No municipal scraper was added because the source fails certificate-verified HTTPS and the verified selection documents are historical. This review does not establish complete coverage or absence of other vacancies."
     }
   },
   {
