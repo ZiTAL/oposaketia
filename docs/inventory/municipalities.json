@@ -19826,6 +19826,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T21:17:35Z",
+      "url": "https://www.arantzazukoudala.com/",
+      "outcome": "municipal-site-tls-untrusted-employment-page-unverified",
+      "note": "The official directory lists www.arantzazukoudala.com. HTTP redirects to HTTPS, but certificate-verified HTTPS fails; the municipal homepage returned HTTP 200 only with TLS verification disabled. Its homepage identifies the Ayuntamiento de Arantzazu and has no employment link. Its Ayuntamiento and site-map links returned HTTP 404, as did the employment path used by some other municipal sites; robots.txt and sitemap.xml also returned HTTP 404. Searches for Arantzazu municipal employment did not establish a working official employment page, public call, or call documents. No scraper was added. This review does not establish that Arantzazu has no vacancies or that the bulletin has complete coverage."
     }
   },
   {
