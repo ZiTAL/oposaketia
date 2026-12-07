@@ -6,6 +6,7 @@ export const municipalPortals = {
   asteasu:{url:'https://www.asteasu.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Asteasu',code:'14'},
   berastegi:{url:'https://www.berastegi.eus/eu/lan-eskaintza',name:'Ayuntamiento de Berastegi',code:'22'},
   berrobi:{url:'https://www.berrobi.eus/eu/epe-lan-eskaintzak',name:'Ayuntamiento de Berrobi',code:'23'},
+  bidania:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=24',name:'Ayuntamiento de Bidania-Goiatz',code:'24'},
   irura:{url:'https://www.irura.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Irura',code:'46'},
   lizartza:{url:'https://www.lizartza.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Lizartza',code:'54'},
   mendaro:{url:'https://www.mendaro.eus/eu/lan-eskaintza',name:'Ayuntamiento de Mendaro',code:'82'},

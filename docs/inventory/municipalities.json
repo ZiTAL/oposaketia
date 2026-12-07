@@ -16775,12 +16775,14 @@
     "name": "Bidania-Goiatz",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20024",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "bidania"
+    ],
+    "note": "Gipuzkoako udal-egoitzako 024 hautaketa-indizea eta bertako bi deialdi historikoak egiaztatuta. Izen-emate epea 2023an amaitu zen; zerrendak ez du gaurko lanpostu hutsik baieztatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.821Z",
@@ -16790,10 +16792,25 @@
       "checkedAt": "2026-11-18T08:17:58.756Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T14:02:31Z",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/024?idioma=eu",
+      "outcome": "connected-partial",
+      "note": "The official Bidania-Goiatz municipal electronic office (ayto=24) links from EPE Lan eskaintzak to this municipality's Gipuzkoa selection index (024). Its two public merit-competition records, administrative assistant at 50% and librarian at 25%, link to the official Gipuzkoa bulletin bases and BOE-A-2023-12719. The assistant detail page gives an application period of 2023-05-31 to 2023-06-27; the librarian page gives 2023-05-31 to 2023-06-26. Both periods are closed. The scraper follows this public index and verifies municipality code 24. It does not assert current vacancies, complete historical coverage, or the state of any process outside this index; no requirements or syllabus are inferred from the titles.",
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=24",
+      "callUrls": [
+        "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6215/0/24/ver",
+        "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6218/0/24/ver"
+      ],
+      "basesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2022/12/30/c2208373.pdf",
+      "boeUrl": "https://www.boe.es/boe/dias/2023/05/30/pdfs/BOE-A-2023-12719.pdf"
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
+      "auditedAt": "2026-12-07T14:03:19.329Z",
+      "calls": 2,
+      "sourceIds": [
+        "bidania"
+      ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     }
   },
