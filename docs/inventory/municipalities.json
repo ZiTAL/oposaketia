@@ -17406,6 +17406,12 @@
       "checkedAt": "2026-11-18T08:18:27.980Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T14:13:59.656Z",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/038?idioma=eu",
+      "outcome": "no-municipal-call-verified",
+      "note": "Gabiria’s official electronic office links to the Gipuzkoa selection listing for municipality code 038. The Basque and Spanish listings were retrieved directly (HTTP 200); both identify GABIRIA and show an empty public-employment panel, with no process or selection-document links. The municipal Iragarki ofizialak page was also retrieved directly; the visible notices concern works procurement and a property valuation announcement, not staff selection. No Gabiria staff call with official selection documents was verified, so direct coverage remains pending. This is a snapshot of the checked pages, not evidence that no vacancies exist or that the full archive is covered."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
