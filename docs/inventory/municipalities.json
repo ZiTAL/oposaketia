@@ -15314,6 +15314,16 @@
       "candidates": [],
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T09:15:25Z",
+      "url": "https://donemiliaga.eus/tablon-de-anuncios/",
+      "outcome": "official-sources-verified-site-unavailable",
+      "note": "The municipal legal notice identifies donemiliaga.eus and the directory-listed donemiliaga.org as Ayuntamiento de San Millán domains. The indexed municipal noticeboard showed an urban-planning notice, not an employment call. Direct HTTPS requests to both municipal domains failed TLS certificate validation, so the current noticeboard and any employment documents on the site could not be verified directly. The municipal site links to the official electronic office at udalenegoitza.araba.eus/sanmillan/es/, which returned HTTP 200 but only a 'Bienvenido, por favor espere' loading page; its notices could not be inspected. BOTHA 143/2022, announcement 2022-03382, returned HTTP 200 as a 34-page PDF and contains the municipality's general and specific bases for three stabilization posts and the decree convening selection. A BOTHA 136/2024 appointment notice confirms later progress on the alguacil post. These are historical proceedings and do not establish an open call or a reliable current municipal listing to scrape. No current employment call, deadline or complete coverage was verified.",
+      "sedeUrl": "https://udalenegoitza.araba.eus/sanmillan/es/",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2022/143/2022_143_03382_C.pdf",
+      "basesSha256": "8f87e0a286a86352b4fbee84f35ddf1f4f4832e62bb65f4ad0db2b7953121ff7",
+      "laterActUrl": "https://www.araba.eus/BOTHA/Boletines/2024/136/2024_136_03696_C.pdf"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
