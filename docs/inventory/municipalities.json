@@ -17043,6 +17043,12 @@
       "candidates": [],
       "error": "HTTP 403 en www.eibar.eus/"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T14:10:20Z",
+      "url": "https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal",
+      "outcome": "official-source-inaccessible",
+      "note": "The municipal Employment - Staff Selection section is the official source; its navigation includes permanent posts and temporary posts/work pools. An archived municipal page for the sports-facilities caretaker work pool (https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal/temporales-y-bolsas-de-trabajo/bolsa-de-trabajo-del-puesto-de-conserje-de-instalaciones-deportivas) identifies a 2025-03-19 to 2025-04-01 application period and links official bases (https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal/temporales-y-bolsas-de-trabajo/bolsa-de-trabajo-del-puesto-de-conserje-de-instalaciones-deportivas/lanpoltsa-atezainak-onartuta-argitaratzeko.pdf); the PDF was fetched directly (HTTP 200) and names Eibar council as employer. Direct requests to the section, its category listings, and that call page returned HTTP 403, so live listings cannot be enumerated or monitored reliably. The archived call is closed; no current call or complete archive is inferred. Keep direct scraper coverage pending until the HTML source is accessible."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 11,
