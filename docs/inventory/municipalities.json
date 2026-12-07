@@ -19964,11 +19964,13 @@
     "name": "Arrieta",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48010",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "arrieta-admin-2022"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -19984,7 +19986,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T21:53:09Z",
+      "url": "https://www.arrieta-udala.net/es-ES/Ayuntamiento/Paginas/oferta-publica-de-empleo.aspx",
+      "outcome": "connected-partial",
+      "officialArchiveUrl": "https://www.euskadi.eus/gobierno-vasco/contenidos/empleo_publico/arrieta_aux_adminis/es_def/index.shtml",
+      "officialArchivePageSha256": "396e4541afbb6f9f51761f93f5330e548c14037557447ce4a829388e9598c2a9",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/arrieta_aux_adminis/es_def/adjuntos/Bases_Arrieta_Aux_Adminis.pdf",
+      "basesSha256": "0d0715a8a31c3d22881b348b03fe6367f39392160da05e2d478e34c1f98de6c6",
+      "note": "The municipal homepage resolves with HTTP 200, but the former municipal employment URL cited by Euskadi's official listing returns HTTP 404. Euskadi's official archived listing and its linked BOB 202/2022 bases PDF both returned HTTP 200; robots.txt permits retrieval. They verify one historical C2 Auxiliar Administrativo/a career post by open concurso-oposición, an Annex I syllabus, mandatory PL2/B2, and the listing's 14/11/2022–13/12/2022 application window. Registration is closed. The bases provide alternative education credentials and anticipate a work pool, whose current validity is unverified. This connector covers only that historical call; other municipal calls and current vacancies remain unverified. The earlier homepage no-link discovery does not establish absence of public employment."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/gobierno-vasco/contenidos/empleo_publico/arrieta_aux_adminis/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-07T21:53:09Z"
   },
   {
     "id": "municipality-arrigorriaga",
