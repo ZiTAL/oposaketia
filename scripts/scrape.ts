@@ -191,6 +191,7 @@ import {scrapeCampezoOperario2026} from './scrapers/campezo-operario-2026';
 import {scrapeElburgoCompostador2025} from './scrapers/elburgo-compostador-2025';
 import {scrapeRiberaAltaPeon2025} from './scrapers/ribera-alta-peon-2025';
 import {scrapeRiberaBajaAdminPool2025} from './scrapers/ribera-baja-admin-pool-2025';
+import {scrapeAnanaCleaner2022} from './scrapers/anana-cleaner-2022';
 import {scrapeLanciegoStabilization2022} from './scrapers/lanciego-stabilization-2022';
 import {scrapeKripanOperario2022} from './scrapers/kripan-operario-2022';
 import {scrapeLapueblaOperario2021} from './scrapers/lapuebla-operario-2021';
@@ -262,6 +263,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'elburgo-compostador-2025':()=>scrapeElburgoCompostador2025(client,now),
           'ribera-alta-peon-2025':()=>scrapeRiberaAltaPeon2025(client,now),
           'ribera-baja-admin-pool-2025':()=>scrapeRiberaBajaAdminPool2025(client,now),
+          'anana-cleaner-2022':()=>scrapeAnanaCleaner2022(client,now),
           'lanciego-stabilization-2022':()=>scrapeLanciegoStabilization2022(client,now),
           'kripan-operario-2022':()=>scrapeKripanOperario2022(client,now),
           'lapuebla-operario-2021':()=>scrapeLapueblaOperario2021(client,now),

@@ -2812,12 +2812,12 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
+      "auditedAt": "2026-12-07T08:59:59Z",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "anana-cleaner-2022"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source inventory audit of the verified historical Añana cleaner call: 1 of 895 entries matched. The prior Euskadi name match established partial aggregate presence only and was not checked against this call. This audit does not establish full municipal employment coverage."
     },
     "employmentPageReview": {
       "reviewedAt": "2026-11-30T07:18:42Z",
@@ -15167,12 +15167,14 @@
     "name": "Añana",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01049",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "anana-cleaner-2022"
+    ],
+    "note": "2022ko garbitzailearen udal-plaza historiko bakarra egiaztatuta; ez da udal-enplegu osoaren estaldura.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -15189,6 +15191,17 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.araba.eus/botha/Boletines/2022/147/2022_147_03531_C.pdf",
+      "outcome": "single-historical-call-verified",
+      "basesSha256": "62f69afd3b0de4d4c880d79d7f9abc90307263d0a7dbfb2b4bc8dc2e9049150f",
+      "noticeUrl": "https://www.boe.es/boe/dias/2023/05/01/pdfs/BOE-A-2023-10506.pdf",
+      "noticeSha256": "baaee423c9b017fba5762b7eca35a3008e3c1ecf7384262dce21cbe98d1afa5b",
+      "appointmentUrl": "https://www.araba.eus/BOTHA/Boletines/2024/142/2024_142_03909_C.pdf",
+      "appointmentSha256": "36b1fc0ea61d01776284bd13e5f2de2165d716b146470644d822f1ddd483d6fc",
+      "note": "BOTHA 147/2022ko 35 orrialdeko oinarriak, BOE 103/2023ko orrialde bateko deialdia eta BOTHA 142/2024ko orrialde bateko izendapena HTTPS bidez zuzenean irakurri dira (HTTP 200). Udalaren garbitzaile-plaza bakarra da, % 20ko lanaldikoa eta hizkuntza-eskakizunik gabea; eskolatze-ziurtagiria edo baliokidea eskatzen da. Merezimendu-lehiaketako hogei egun balioduneko epea amaituta dago, azken egun absoluturik kalkulatu gabe; ez dago azterketako gai-zerrendarik. BOTHAko eta BOEko robots.txt-ek dokumentuak baimentzen dituzte. Erregistro ofizialeko www.cuadrilladeanana.es/anana bideak domeinuko hasierara birbideratzen du (HTTP 301); ez da udalaren enplegu-orririk egiaztatu. Cuadrilla de Añana beste erakunde bat da. Gainerako udal-deialdiak eta gaurko hutsuneak ez dira egiaztatu; aurreko Euskadi izen-parekatzea ez da deialdi hauen identitatearen froga."
     }
   },
   {
