@@ -16667,6 +16667,15 @@
       "checkedAt": "2026-11-18T08:17:53.600Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T11:31:38Z",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/021?idioma=eu",
+      "outcome": "no-verifiable-call",
+      "note": "The official municipal homepage links to its Gipuzkoa electronic office (ayto=21), whose EPE Lan eskaintzak section links to this Belauntza selection index (021). The live index identifies BELAUNTZA and its Enplegu Publikoaren Eskaintza panel contains no process links or documents. The official Gipuzkoa bulletin of 2025-04-08 publishes Belauntza's 2025 public employment offer for one general-services worker position, but that approval is not a recruitment call and supplies no call bases or application period. No current public call with official recruitment documents was verified, so no scraper is justified. The empty index does not establish absence of vacancies or complete coverage.",
+      "municipalUrl": "https://www.belauntza.eus/eu/",
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=21&hizkuntza=EU",
+      "offerNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/04/08/c2502450.pdf"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
