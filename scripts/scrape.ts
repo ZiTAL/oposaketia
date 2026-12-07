@@ -178,6 +178,7 @@ import {scrapeAsparrenaSecretary2024} from './scrapers/asparrena-secretary-2024'
 import {scrapeAsparrenaSecretary2026} from './scrapers/asparrena-secretary-2026';
 import {scrapeKuartangoSecretary2024} from './scrapers/kuartango-secretary-2024';
 import {scrapeLagranSecretary2026} from './scrapers/lagran-secretary-2026';
+import {scrapeLantaronSecretary2025} from './scrapers/lantaron-secretary-2025';
 import {scrapeHaranaAdmin2024} from './scrapers/harana-admin-2024';
 import {scrapeVillabuenaAdmin2025} from './scrapers/villabuena-admin-2025';
 import {scrapeYecoraLifeguards2026} from './scrapers/yecora-lifeguards-2026';
@@ -258,6 +259,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'asparrena-secretary-2026':()=>scrapeAsparrenaSecretary2026(client,now),
           'kuartango-secretary-2024':()=>scrapeKuartangoSecretary2024(client,now),
           'lagran-secretary-2026':()=>scrapeLagranSecretary2026(client,now),
+          'lantaron-secretary-2025':()=>scrapeLantaronSecretary2025(client,now),
           'harana-admin-2024':()=>scrapeHaranaAdmin2024(client,now),
           'villabuena-admin-2025':()=>scrapeVillabuenaAdmin2025(client,now),
           'yecora-lifeguards-2026':()=>scrapeYecoraLifeguards2026(client,now),
