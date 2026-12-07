@@ -18038,12 +18038,12 @@
     "name": "Lezo",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20053",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["lezo-music-director-2026"],
+    "note": "GAO-I-2026-05728ko Musika Eskolako zuzendariaren plaza eta oinarriak egiaztatu dira. Konektorea deialdi historiko horretara mugatzen da; udal-webguneko HTTPS ziurtagiria ezin da balioztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.825Z",
@@ -18055,12 +18055,21 @@
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
-      "sourceIds": [
-        "euskadi"
-      ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["lezo-music-director-2026"],
+      "matching": "Single-source inventory audit of the verified historical Music School director call; the earlier two aggregate Euskadi matches were partial observations and do not establish full municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.lezo.eus/eu/tramiteak/lan-eskaintzak/lan-eskaintza-orokorra",
+      "outcome": "single-historical-call-verified-municipal-site-unavailable",
+      "officialSourceUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/09/01/c2605728.pdf",
+      "officialSourceSha256": "5050c2ddc970b4a22f42f59b4f71ba5003903af3cf1ec6f1bf688d6696a6bf6b",
+      "officialSourcePages": 20,
+      "ivapUrl": "https://www.ivap.euskadi.eus/enplegu_publiko/lezoko-udala-musika-eskolako-zuzendaria/webivap00-a2enpleg/eu/",
+      "gaoRobotsSha256": "7169ea4b95e5a891d641bb2e1d72d1f5738e33af3c3d35b3c97ce9ec6617a5db",
+      "note": "The municipal employment URL is linked from the official IVAP entry, but certificate-validated HTTPS requests to lezo.eus and lezo.net fail with an untrusted issuer; the municipal page and current vacancies could not be inspected. The IVAP entry links the BOG 165/2026 bases. The BOG PDF returned HTTP 200 over certificate-validated HTTPS, contains GAO-I-2026-05728 and the full bases for one A2 career civil servant Music School director post by open concurso-oposición, with the specified music or dance higher arts degree or listed equivalent and mandatory PL3/C1. Annex I contains 90 topics. The bases set a relative 20-working-day application period after the BOE extract; this historical period is closed, with no absolute last day inferred. BOG robots.txt permits the PDF path for the scraper's undici user agent. The scraper verifies this single PDF by SHA-256 and covers only this historical call, not the employment portal, later results, other processes, or current vacancies."
     }
   },
   {
