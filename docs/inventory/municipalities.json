@@ -20154,7 +20154,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T22:23:58Z",
+      "url": "https://www.barrika.eu/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Empleo",
+      "outcome": "municipal-employment-page-inaccessible",
+      "secondaryUrl": "https://www.barrika.eus/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Empleo",
+      "historicalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/bolsa-de-trabajo-de-operarios-de-jardineria/webivap00-a2enpleg/es/",
+      "historicalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/barrika_bolsa_ope_jardi/es_def/adjuntos/Bases_Barrika_bol_jardi.pdf",
+      "historicalBasesSha256": "5555b27263eaceaf7803499b9509c94ac111fda304992cbc487a172abd929a57",
+      "note": "The IVAP's official Barrika gardening work-pool notice identifies Ayuntamiento de Barrika, gives a 26/04/2024–10/05/2024 application period, links an official bases PDF (HTTP 200, SHA-256 verified), and points to the municipal Empleo procedures category as its web source. On review, that www.barrika.eu category redirected to a login page and returned HTTP 401; the equivalent www.barrika.eus category returned HTTP 403. The www.barrika.eus homepage returned HTTP 200, but did not expose a usable employment listing in its fetched HTML. The verified 2024 notice is historical, and no current municipal call or complete municipal listing was verified. No direct municipal scraper is connected; the earlier homepage fetch failure is superseded by this targeted review."
+    },
+    "officialEmploymentUrl": "https://www.barrika.eu/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Empleo",
+    "siteCheckedAt": "2026-12-07T22:23:58Z"
   },
   {
     "id": "municipality-basauri",
