@@ -17858,12 +17858,12 @@
     "name": "Lazkao",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20049",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["lazkao-admin-2026"],
+    "note": "Udalaren iragarki-taulako 2026ko azaroaren 25eko Harrera eta Dirubilketa administrariaren aldi baterako deialdia eta sinatutako PDFa egiaztatu dira. Konektoreak deialdi historiko hori bakarrik estaltzen du; beste iragarkiak eta gaurko lanpostuak ez.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.824Z",
@@ -17873,11 +17873,20 @@
       "checkedAt": "2026-11-18T15:00:51.055Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://lazkao.eus/es/tablon-de-anuncios-y-edictos/digitalairagarkias.html?ItemId=380&motta=1",
+      "outcome": "single-call-verified",
+      "pageSha256": "3518f7247342f9c1c72d5aaf9de2186ece69f14a9c2142bd147a4a68dc398451",
+      "noticeUrl": "https://lazkao.eus/iragarkitaula/HAZ-iragarkia-sinatuta.pdf",
+      "noticeSha256": "961985ef9ee64c815a17c1fa662d9926b20b7a89b1d508d7c3ffabe1227f5242",
+      "note": "The municipal employment notice board lists a 2026-11-25 administrative hiring notice and links its signed one-page PDF. Both returned HTTP 200 over certificate-validated HTTPS. The PDF calls for one temporary replacement in Citizen Services and Collection until the employee's temporary incapacity ends. It requires Bachiller, Higher Vocational Technician or equivalent and C1 Basque; municipal administrative experience is a merit. Applications were due 2026-12-02. It publishes no selection method, examination syllabus or classification group. The /robots.txt request redirects to an HTML homepage rather than serving robots rules. This connector verifies only this expired notice, not the other board entries or current vacancies."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["lazkao-admin-2026"],
+      "matching": "Single-source audit of the verified historical municipal notice; no complete employment coverage is implied."
     }
   },
   {
