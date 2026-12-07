@@ -17007,6 +17007,12 @@
       "candidates": [],
       "error": "HTTP 403 en www.deba.eus/"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T14:07:47Z",
+      "url": "https://www.deba.eus/eu/tramiteak/lan-eskaintza-publikoa",
+      "outcome": "source-inaccessible",
+      "note": "The official Deba municipal homepage links to its Lan eskaintza publikoa page, and the indexed page shows open, in-progress and completed categories with recruitment entries. Direct requests to the official employment page, its Spanish employment path and an individual call page returned HTTP 403 (Anubis challenge). The indexed listing is not sufficient to verify a current call or its official documents, and the blocked pages cannot support a reliable scraper. No call was imported from this municipal page. This does not establish absence of vacancies or complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
