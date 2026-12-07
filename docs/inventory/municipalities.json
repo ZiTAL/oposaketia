@@ -20236,7 +20236,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T22:40:05Z",
+      "url": "https://www.berango.eus/empleoPublico?lang=es",
+      "outcome": "official-page-challenged-no-direct-scraper",
+      "historicalCallUrl": "https://www.berango.eus/?a=detalle&id=92",
+      "historicalNoticeUrl": "https://www.berango.eus/views/ficheros/anuncios/20260717-decreto-aldald-a.pdf",
+      "historicalBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/28/II-358_cas.pdf",
+      "offerNoticeUrl": "https://www.euskadi.eus/bopv2/datos/2026/06/2602380a.pdf",
+      "note": "The current Berango municipal site links an Empleo publico page; its October 2026 public-offers PDF is a broad Lanbide/Bizkaia job roundup, not a municipal selection-process index. The municipal announcements page links a 17/07/2026 provisional admitted/excluded notice for the Intervencion work pool, and the Bizkaia official bulletin indexed the 28/01/2026 call and bases. The Basque official bulletin confirms Berango's 2026 public employment offer, but an offer of posts is not itself a selection call. In this runtime, direct GETs for the municipal employment page and municipal notice PDF returned HTTP 202 HTML challenge pages; the official Bizkaia bases PDF connection was reset. The historical process and indexed documents therefore do not provide a reliably retrievable, hash-verified input for a scraper here. No current open municipal call, deadline, requirements or syllabus is inferred, and no direct Berango scraper is connected. The earlier berango.net discovery error is superseded by this targeted review of berango.eus."
+    },
+    "officialEmploymentUrl": "https://www.berango.eus/empleoPublico?lang=es",
+    "siteCheckedAt": "2026-12-07T22:40:05Z"
   },
   {
     "id": "municipality-bermeo",
