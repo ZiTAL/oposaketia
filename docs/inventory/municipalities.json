@@ -15455,14 +15455,14 @@
     "name": "Villabuena de Álava",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01057",
     "aliases": [
       "Villabuena de Álava/Eskuernaga"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["villabuena-admin-2025"],
+    "note": "2025eko administrari laguntzailearen plaza historikoaren deialdia, oinarriak eta onartuen behin betiko zerrenda egiaztatu dira. Gainerako udal-deialdiak eta gaurko lan-eskaintzak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15473,10 +15473,22 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["villabuena-admin-2025"],
+      "matching": "Single-source inventory audit of the verified municipal auxiliary administrative call. Earlier aggregate matching found no records; this is partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://udalenegoitza.araba.eus/villabuena/web/tablonEdictos.do?opcion=0&entidad=VILLABUENA&idioma=1",
+      "outcome": "single-historical-call-verified",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2025/101/2025_101_02564_C.pdf",
+      "basesSha256": "921d9f4f3e79c7504ff1f607b05a1257f17eb36b43353f2e387b14f36b394d28",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-18403",
+      "admittedUrl": "https://www.araba.eus/botha/Boletines/2026/011/2026_011_00149_C.pdf",
+      "admittedSha256": "20e60fc98e6c547e2039d8e3de794a70598cf6dd81b0220756665d9f9989110a",
+      "municipalWebsiteUrl": "https://www.villabuenadealava.org/es/",
+      "note": "The municipal homepage returned HTTP 200 and links its official electronic office; the BOTHA bases identify the office noticeboard as the channel for subsequent notices. The official BOTHA 101/2025 bases PDF returned HTTP 200 (19 pages, SHA-256 above) and specifies one C2 career civil-service auxiliary administrative post, ESO or equivalent, required driving licence B, and PL2 without a preceptivity date. Annex I contains 30 exam topics. BOE-A-2025-18403, published 17 September 2025, confirms the free-turn competition/examination and a twenty-working-day application window from the following day. BOTHA 11/2026 announcement 2026-00149 (HTTP 200, SHA-256 above) publishes the definitive admitted/excluded list, confirming that applications are closed. No absolute last day is inferred. This scraper covers only this historical call, not the full municipal noticeboard, other calls or current vacancies. The earlier homepage discovery found no employment link and the earlier aggregate audit found no matching records; neither proves absence of other calls."
     }
   },
   {
