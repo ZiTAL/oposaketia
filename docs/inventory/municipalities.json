@@ -18726,6 +18726,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-07",
+      "status": "official-employment-plan-only-no-selection-documents",
+      "municipalNoticeboardUrl": "https://www.leintzgatzaga.eus/eu/iragarki-taula",
+      "officialGazetteUrl": "https://www.euskadi.eus/bopv2/datos/2024/06/2402794e.shtml",
+      "officialGazetteSha256": "1e8507cd40aa1776d844d24b52db4cb37ae232fb553c04e0a8ecb9b2bad4c748",
+      "robotsUrl": "https://www.leintzgatzaga.eus/robots.txt",
+      "robotsSha256": "57e137f795ac171e8cab17445777eea9ad7c40738568f128634fb43c624d695c",
+      "note": "The municipal homepage links an Iragarki taula (noticeboard), but no dedicated public-employment page was identified in its navigation. On 7 December 2026 the noticeboard and its first three archive pages returned HTTP 200; their visible announcement titles did not include a public-employment call. The municipal robots.txt returned HTTP 200 and disallows all paths for ChatGPT-User and GPTBot, while its general rules also disallow asset-publisher pagination URLs; this prevents a compliant automated municipal feed. The official Basque gazette's 10 June 2024 notice (2794) confirms a 2024 public-employment plan naming an administrative post, but it is approval of the plan, not a selection call, and does not provide selection bases or application documents. No verifiable call paired with official selection documents was found, so no scraper or catalogue record was added. This review does not establish that the municipality has no current vacancies."
     }
   },
   {
