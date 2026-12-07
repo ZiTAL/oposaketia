@@ -19256,6 +19256,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T20:39:17Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/080?idioma=es",
+      "outcome": "official-selection-seat-integrated",
+      "note": "The Gipuzkoa municipal selection index identifies ZUMARRAGA and lists 15 public processes for municipality code 80 (5849, 5850, 5863, 5869, 5870, 5871, 5872, 5873, 5875, 5879, 5880, 5886, 5887, 5888, 6444). On 2026-12-07 each official process page returned HTTP 200, identified Zumarragako Udala, and linked an official Gipuzkoa bulletin PDF; both linked bulletin PDFs returned HTTP 206 with application/pdf on range requests. The listings are historical 2022 calls and do not establish an open application period. The connector imports listing titles and official process links only; it does not extract requirements, deadlines, syllabi or attached documents. The municipal homepage failed TLS certificate validation during this review, so other municipal employment pages or pools are not covered. The earlier discovery found no employment link, and the previous catalogue audit found no matching records; neither proves absence of vacancies."
     }
   },
   {

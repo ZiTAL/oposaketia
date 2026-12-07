@@ -49,3 +49,15 @@ test('Zarautz seat index keeps only its public processes',()=>{
   assert.match(calls[0].description,/índice de selección/);
   assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/79/ver','/78/ver'),'zarautz',now,index),[]);
 });
+test('Zumarraga seat index stays scoped to municipality code 80',()=>{
+  const index='https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/080?idioma=es';
+  const publicCall='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/5850/0/80/ver">Técnico/a Superior de Servicios y Urbanismo (2022PEEA0001)</a>';
+  const calls=parseMunicipalGipuzkoa(publicCall,'zumarraga',now,index);
+  assert.equal(calls.length,1);
+  assert.equal(calls[0].sourceUrl,'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/5850/0/80/ver');
+  assert.equal(calls[0].organization,'Ayuntamiento de Zumarraga');
+  assert.equal(calls[0].deadline,null);
+  assert.deepEqual(calls[0].documents,[]);
+  assert.match(calls[0].description,/índice de selección/);
+  assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/80/ver','/79/ver'),'zumarraga',now,index),[]);
+});
