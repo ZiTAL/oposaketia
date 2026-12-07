@@ -18668,12 +18668,14 @@
     "name": "Errenteria",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20067",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "errenteria"
+    ],
+    "note": "Gipuzkoako egoitza ofizialeko Errenteriaren 67 udal-kodeko hautaketa-zerrenda egiaztatuta. Prozesu historikoak ere ageri dira; zerrendak ez du izena emateko epea zabalik dagoenik baieztatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
@@ -18683,6 +18685,12 @@
       "checkedAt": "2026-11-18T15:00:53.434Z",
       "candidates": [],
       "error": "The operation was aborted due to timeout"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T16:27:18Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/67?idioma=es",
+      "outcome": "connected-partial",
+      "note": "Gipuzkoako hautaketa-egoitza ofizialeko Errenteriaren 67 udal-kodeko zerrenda eta 7148/0/67 prozesuaren fitxa zuzenean eskuratu dira (HTTP 200). Fitxak 2026_09 espedientea, Udaltzaingoko komisario-ondoko plaza bat, 2026-09-01etik 2026-09-28ra amaitutako izen-ematea, eta oinarri ofizialak estekatzen ditu: https://egoitza.gipuzkoa.eus/gao-bog/euskera/gao/2026/08/20/e2605523.htm (HTTP 200; SHA-256 b0c8f95ca624356bfebb93bde2a06468d8bb3a2e7cc04d98e66e8986d731). BOEren https://www.boe.es/boe/dias/2026/08/31/pdfs/BOE-A-2026-18349.pdf iragarkia ere eskuratu da (HTTP 200; SHA-256 e1d43678b89eb2e3659c65ca35f09e0d6e01d831f812d684393e051a03fcebc4). Udalaren enplegu-orria https://errenteria.eus/es/zu/anuncios/ayuntamiento-errenteria/empleo/ helbidean IVAPeko fitxa ofizialak aipatzen du, baina gaur HTTP 404 eman du; beraz egoitzako zerrenda da iturri konektatua. Konektoreak 67 kodeko fitxak bereizten ditu eta barne-sustapena, lanpostu-hornidura eta zerbitzu-eginkizunak baztertzen ditu. Ez ditu oinarrietako baldintzak, gai-zerrendak edo izen-emate epeak automatikoki ateratzen; zerrendako prozesu historikoak ez dira deialdi ireki gisa interpretatzen. Beste udal-orri edo lan-poltsen estaldura ez dago egiaztatuta."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

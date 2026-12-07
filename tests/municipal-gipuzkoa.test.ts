@@ -26,3 +26,13 @@ test('empty municipal seats require the specific employment module and municipal
   assert.equal(isEmptyMunicipalSeat(html,'arama'),true);assert.equal(isEmptyMunicipalSeat(html,'asteasu'),false);
   assert.equal(isEmptyMunicipalSeat(html.replace('<p></p>','<p>Connection error</p>'),'arama'),false);assert.equal(isEmptyMunicipalSeat('<h1>ARAMA</h1>','arama'),false);
 });
+test('Errenteria seat index accepts its public calls and excludes internal provision',()=>{
+  const index='https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/67?idioma=es';
+  const publicCall='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/7148/0/67/ver">ORDINARIA - Concurso-oposición (turno libre) - Subcomisario/a</a>';
+  const internal='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6878/0/67/ver">PROVISIÓN DE PUESTOS - Concurso específico - Agentes</a>';
+  const calls=parseMunicipalGipuzkoa(publicCall+internal,'errenteria',now,index);
+  assert.equal(calls.length,1);
+  assert.equal(calls[0].sourceUrl,'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/7148/0/67/ver');
+  assert.match(calls[0].description,/índice de selección/);
+  assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/67/ver','/68/ver'),'errenteria',now,index),[]);
+});

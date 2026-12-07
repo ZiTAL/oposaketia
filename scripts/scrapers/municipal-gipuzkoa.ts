@@ -16,7 +16,8 @@ export function parseMunicipalGipuzkoa(html:string,id:MunicipalPortal,now:string
   const portal=municipalPortals[id],$=load(html),calls=new Map<string,Call>();
   $('a[href]').each((_,element)=>{
     const title=clean($(element).text());
-    if(!title||/zerbitzu eginkizun|barne sustapen|barne mugikortasun|promocion interna|traslado|comision de servicios/.test(normalize(title)))return;
+    const normalizedTitle=normalize(title);
+    if(!title||/zerbitzu eginkizun|barne sustapen|barne mugikortasun|promocion interna|traslado|comision de servicios/.test(normalizedTitle)||(id==='errenteria'&&/provision de puestos?/.test(normalizedTitle)))return;
     let url:URL;
     try{url=new URL($(element).attr('href')!,baseUrl);}catch{return;}
     if(url.protocol!=='https:'||url.username||url.password||url.port||!seatHosts.includes(url.hostname))return;
@@ -27,7 +28,7 @@ export function parseMunicipalGipuzkoa(html:string,id:MunicipalPortal,now:string
     // Both published municipal seat hostnames identify the same process.
     call.id=stableId(id,`${portal.code}/${match[1]}`);
     call.title=title;call.organization=portal.name;call.location=portal.name.replace('Ayuntamiento de ','');call.province='Gipuzkoa';call.category=categoryFor(title);
-    call.description='Proceso enlazado expresamente desde la página de empleo del ayuntamiento. El listado no confirma que el plazo de inscripción esté abierto. Requisitos, fechas y temario deben consultarse en la ficha de la sede oficial.';
+    call.description=`Proceso publicado en ${id==='errenteria'?'el índice de selección de la sede oficial de Gipuzkoa':'la página de empleo del ayuntamiento'}. El listado no confirma que el plazo de inscripción esté abierto. Requisitos, fechas y temario deben consultarse en la ficha de la sede oficial.`;
     call.sourceHash=hash($.html(element));
     calls.set(call.id,callSchema.parse(call));
   });
