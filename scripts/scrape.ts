@@ -50,6 +50,7 @@ import {scrapeLeioa} from './scrapers/leioa';
 import {scrapeAbantoZierbena} from './scrapers/abanto-zierbena';
 import {scrapeArrankudiagaSecretary2025} from './scrapers/arrankudiaga-secretary-2025';
 import {scrapeArrietaAdmin2022} from './scrapers/arrieta-admin-2022';
+import {scrapeBakioOperario2026} from './scrapers/bakio-operario-2026';
 import {scrapeBerrioplano} from './scrapers/berrioplano';
 import {scrapeOrkoien} from './scrapers/orkoien';
 import {scrapeManeru} from './scrapers/maneru';
@@ -449,6 +450,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           'arrankudiaga-secretary-2025':()=>scrapeArrankudiagaSecretary2025(client,now),
           'arrieta-admin-2022':()=>scrapeArrietaAdmin2022(client,now),
+          'bakio-operario-2026':()=>scrapeBakioOperario2026(client,now),
           berrioplano:()=>scrapeBerrioplano(client,now,warn),
           orkoien:()=>scrapeOrkoien(client,now,warn),
           osatek:()=>scrapeOsatek(client,now,warn),

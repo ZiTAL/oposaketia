@@ -20049,11 +20049,13 @@
     "name": "Bakio",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48012",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "bakio-operario-2026"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -20071,7 +20073,20 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T22:08:01Z",
+      "url": "https://www.bakio.eus/es-ES/Ayuntamiento/Empleo/Paginas/default.aspx",
+      "outcome": "connected-partial",
+      "callUrl": "https://www.bakio.eus/es-ES/Ayuntamiento/Empleo/Paginas/bolsa-personal-temporal-para-la-categoria-operario-cometidos-multiples.aspx",
+      "basesUrl": "https://www.bakio.eus/es-ES/Ayuntamiento/Empleo/operario_cometidos_multiples/01-bases-operario-multiple-cas.pdf",
+      "basesSha256": "c945da9e05bb9a2d19c5ddecfa782a40a399fd71d051124c3f3b306e1991f6c3",
+      "resultsUrl": "https://www.bakio.eus/es-ES/Ayuntamiento/Empleo/operario_cometidos_multiples/04-aldi-baterako-langileen-lan-poltsarako-behin-behineko-emaitzak.pdf",
+      "resultsSha256": "a9d7cd7a891be9b44fe3dcab1423af23070a7504e722aa5c1c52992784d8881a",
+      "note": "The municipal employment index and linked 2026 operario work-pool page returned HTTP 200 through the repository's official HTTP client; the linked revised bases and signed 19/11/2026 provisional first-exercise results were retrieved as PDFs and verified by SHA-256. The municipal bases are explicitly labelled as revised and establish a temporary work pool by concurso-oposición, require Certificado de Escolaridad or equivalent and a B/B1 driving licence, make Euskera a merit rather than a requirement, and set a relative ten-working-day application period. The later results establish that registration is closed, but neither an absolute deadline nor current work-pool validity is inferred. The practical test has no numbered syllabus. The index also lists other municipal processes, which this connector does not cover. The earlier homepage no-link discovery is superseded by this review."
+    },
+    "officialEmploymentUrl": "https://www.bakio.eus/es-ES/Ayuntamiento/Empleo/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-07T22:08:01Z"
   },
   {
     "id": "municipality-barakaldo",
