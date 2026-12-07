@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Munitibar: 2022ko liburutegiko laguntzailearen egonkortzea (2026-12-07)
+
+[IVAPeko deialdi-fitxak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/index.shtml)
+(HTTP 200; SHA-256 `051b7eda3e893176b73e824485f849426bfe4a782d76ffc98df2793b823b7e1c`)
+[BOB 248/2022ko oinarri orokorrak eta bereziak](https://www.ivap.euskadi.eus/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/adjuntos/MUNITIBAR_BASESII-5434_cas.pdf)
+lotzen ditu (HTTP 200, 45 orrialde; SHA-256
+`bcce0cf23c2816293ff4588c7fa68b92ae098f680a566b63b77dda429e84eef3`).
+Oinarri bereziek liburutegiko laguntzailearen eginkizunak dituen C2 taldeko
+lan-kontratuko plaza bakarra deitzen dute, txanda irekiko merezimendu-lehiaketa
+bidez, % 62,5eko dedikazioarekin. Derrigorrezko Bigarren Hezkuntzako Graduatua
+edo baliokidea eskatzen dute. PL2 hizkuntza-eskakizuna derrigortasun-data igarota
+duten lanpostuetan da sarbide-betekizuna; taulak ez du data zehatzik ematen.
+Euskararen proba egon daiteke, baina ez dago azterketako gai-zerrendarik.
+
+IVAPeko fitxak 2023-05-17tik 2023-06-13ra arteko eskabide-epea erakusten du;
+deialdi historikoa itxita dago. `munitibar-library-2022` konektoreak IVAPeko
+orria eta PDFaren edukia zein hasha egiaztatzen ditu, eta deialdi hori bakarrik
+jasotzen du. [IVAPeko `robots.txt`](https://www.ivap.euskadi.eus/robots.txt)
+(HTTP 200; SHA-256 `4d21decedc90f0c34565e144f104e64bb39a36e458ce1fd47bf5184b284e3c88`)
+fitxategiak kontsultatutako bideak baimentzen ditu. Erregistro ofizialeko
+`www.munitibar.org` webguneak HTTPS ziurtagiriaren egiaztapenean huts egin du;
+hasierako orria, `robots.txt`, sitemap-a eta liburutegiko prozesuaren emaitzak
+erakusten dituen iragarki-taula TLS egiaztapena desgaituta bakarrik irakurri
+dira. Ez dira scraper-aren iturri. Udaleko gainerako deialdiak eta gaurko
+lanpostu hutsak ez dira egiaztatu.
+
 ## Tolosa: 2026ko liburuzain plaza (2026-12-07)
 
 [Udalaren lan-eskaintzaren aurkibideak](https://udala.tolosa.eus/eu/udal-administrazioa/lan-eskaintza)

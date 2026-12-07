@@ -19839,14 +19839,14 @@
     "name": "Munitibar -Arbatzegi Gerrikaitz-",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48007",
     "aliases": [
       "Munitibar-Arbatzegi Gerrikaitz"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["munitibar-library-2022"],
+    "note": "2022ko liburutegiko laguntzailearen egonkortze-deialdi historikoa IVAPeko BOB oinarriekin egiaztatu da; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.830Z",
@@ -19856,11 +19856,22 @@
       "checkedAt": "2026-11-18T08:20:04.604Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/index.shtml",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/index.shtml",
+      "outcome": "single-historical-call-verified-municipal-site-tls-untrusted",
+      "pageSha256": "051b7eda3e893176b73e824485f849426bfe4a782d76ffc98df2793b823b7e1c",
+      "officialSourceUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/adjuntos/MUNITIBAR_BASESII-5434_cas.pdf",
+      "officialSourceSha256": "bcce0cf23c2816293ff4588c7fa68b92ae098f680a566b63b77dda429e84eef3",
+      "robotsSha256": "4d21decedc90f0c34565e144f104e64bb39a36e458ce1fd47bf5184b284e3c88",
+      "note": "The official IVAP employment page and linked BOB 248/2022 PDF returned HTTP 200 with certificate verification enabled. The 45-page PDF includes general and specific bases for one open-turn C2 labour post with library assistant duties, ESO or equivalent, and merits selection. PL2 is required for posts whose preceptivity date has passed; the specific table does not give a concrete date, so the scraper does not claim that every applicant must already hold PL2. IVAP lists the application period as 17 May to 13 June 2023; it is historical and closed. The IVAP robots.txt returned HTTP 200 and permits the reviewed page and PDF. The official directory identifies www.munitibar.org; its homepage, robots.txt and sitemap returned HTTP 200 only with TLS verification disabled, while verified HTTPS failed with an untrusted issuer. Its bulletin-board page showed library assistant selection results under that same TLS limitation, so those pages and PDFs were not scraper inputs. Direct municipal portal coverage and current vacancies remain unverified."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["munitibar-library-2022"],
+      "matching": "Single-source audit of the verified historical library assistant call; no complete municipal coverage is implied."
     }
   },
   {
