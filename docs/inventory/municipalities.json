@@ -15575,14 +15575,14 @@
     "name": "Yécora",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01060",
     "aliases": [
       "Yécora/Iekora"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["yecora-lifeguards-2026"],
+    "note": "BOTHAko 2026ko sorosleen udal-deialdi historikoa egiaztatua; udalaren enplegu-atariaren estaldura ez da egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15600,6 +15600,14 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.yecora.es/",
+      "outcome": "connected-partial",
+      "officialCallUrl": "https://www.araba.eus/botha/Boletines/2026/054/2026_054_01274_C.pdf",
+      "officialCallSha256": "63c2deeacf5a9bc307cd55b391272f388c7e0a0102a012daf7f03c4fb91ff88b",
+      "note": "The municipal site identifies itself as Ayuntamiento de Yécora and links the official electronic office, but its visible navigation has no dedicated employment page. The directory-listed ayuntamientodeyecora.com was inaccessible in this environment (proxy connection failure). The official BOTHA 54/2026 announcement 2026-01274 returned HTTP 200 and contains the selection bases and application form for two temporary lifeguards; it states applications must arrive before 9 June 2026 at 14:00. This is a closed historical call, with no exam syllabus. The scraper is limited to this one PDF; it does not monitor the municipal noticeboard, other calls or current vacancies. HTTPS certificate verification for yecora.es failed in this environment, so its navigation was checked through the web reader and a diagnostic request without certificate verification."
     }
   },
   {
