@@ -15805,7 +15805,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026ko Idazkaritza bitarteko deialdiaren iragarkia GAOn egiaztatuta; udaleko oinarriak ezin izan dira egiaztatu robots murrizketagatik, eta enplegu-estaldura egiaztatzeko dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
@@ -15820,6 +15820,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T11:28:46Z",
+      "url": "https://www.abaltzisketa.eus/eu/deialdia-abaltzisketa-baliarrain-orendainelkarteko-idazkaritza-lanpostua",
+      "outcome": "robots-restricted-bulletin-notice-only",
+      "municipalRobotsUrl": "https://www.abaltzisketa.eus/robots.txt",
+      "officialNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/01/07/c2508650.pdf",
+      "bulletinRobotsUrl": "https://egoitza.gipuzkoa.eus/robots.txt",
+      "officialNoticeSha256": "1c8b315f2ed55950afcee2013b1501679fd2ae96e52d253a0793a822c098a279",
+      "officialNoticePages": 1,
+      "note": "The Euskadi local-entities register identifies www.abaltzisketa.eus. The municipal homepage returned HTTP 200 after redirecting to /eu/ and linked the Secretary post page above. The official Gipuzkoa bulletin notice of 7 January 2026 returned HTTP 200 as a one-page PDF and announces an interim, concurso-oposicion selection for the class-three Secretary post shared by Abaltzisketa, Baliarrain and Orendain. It says the call and bases are published on Abaltzisketa's electronic office and gives an application period of ten working days from the day after bulletin publication; this is historical, with no absolute deadline inferred. Both municipal and bulletin robots.txt returned HTTP 200 and explicitly disallow all paths for ChatGPT-User. The municipal bases were not directly checked, so requirements, detailed selection criteria and any syllabus are unverified. No scraper or catalogue call was added; the earlier no-link-found employmentDiscovery predates this review and complete municipal employment coverage remains pending."
     }
   },
   {
