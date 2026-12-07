@@ -19640,12 +19640,14 @@
     "name": "Abanto y Ciérvana-Abanto Zierbena",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48002",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "abanto-zierbena"
+    ],
+    "note": "Udalaren txanda libreko indizeko hiru 2026ko prozesuak eta beren oinarri PDF ofizialak egiaztatuta. Izen-emate epea ez da irekitzat hartzen udalaren 'Abiertos' etiketagatik; betekizunak eta gai-zerrendak egiaztatu gabe daude. Barne-sustapena eta prozesu amaituen artxiboa ez dira estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.829Z",
@@ -19662,7 +19664,15 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T20:54:25Z",
+      "url": "https://www.abanto-zierbena.eus/es-ES/soy-abanto-zierbena/empleo-formacion/Paginas/procesos-selectivos.aspx",
+      "outcome": "connected-partial",
+      "note": "The municipal selection-process page links separate free-turn, internal-promotion and finished-process sections. The free-turn index lists 2026 Bibliotecario/a (1), Administrativo/a (5) and Técnico de Administración General (1). Each individual municipal page links an original bases PDF; all four relevant PDFs, including the administrative correction, were fetched and verified as PDFs. The TAG page explicitly gives an application deadline of 6 May 2026; the other two pages do not establish a current open application period. The source covers only the free-turn index, not internal promotion, the finished archive or other municipal boards. Requirements and syllabi have not been extracted from the bases. The earlier discovery result of no-link-found is superseded by this direct review."
+    },
+    "officialEmploymentUrl": "https://www.abanto-zierbena.eus/es-ES/soy-abanto-zierbena/empleo-formacion/Paginas/procesos-selectivos.aspx",
+    "siteCheckedAt": "2026-12-07T20:54:25Z"
   },
   {
     "id": "municipality-amorebieta-etxano",

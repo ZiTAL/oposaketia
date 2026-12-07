@@ -22,6 +22,8 @@ const aliases: Record<string,string[]> = {
 function words(text:string) { return normalize(text).replace(/[^a-z0-9]+/g,' ').trim(); }
 function matches(entity:z.infer<typeof entitySchema>,call:Call) {
   if (entity.territory !== call.territory) return false;
+  // Abanto Zierbena and the separate municipality of Zierbena share a name fragment.
+  if (call.sourceId === 'abanto-zierbena') return entity.id === 'municipality-abanto-y-ciervana-abanto-zierbena';
   // BON 2026/197/7 explicitly assigns this public call to Euskarabidea,
   // while the catalogue correctly names Función Pública as the publisher.
   if (entity.id === 'institution-euskarabidea'

@@ -47,6 +47,7 @@ import {scrapeNavarraParliament} from './scrapers/navarra-parliament';
 import {scrapeOsatek} from './scrapers/osatek';
 import {scrapeLaSecuRecrute} from './scrapers/la-secu-recrute';
 import {scrapeLeioa} from './scrapers/leioa';
+import {scrapeAbantoZierbena} from './scrapers/abanto-zierbena';
 import {scrapeBerrioplano} from './scrapers/berrioplano';
 import {scrapeOrkoien} from './scrapers/orkoien';
 import {scrapeManeru} from './scrapers/maneru';
@@ -441,6 +442,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           neiker:()=>scrapeNeiker(client,now),
           maneru:()=>scrapeManeru(client,now,warn),
           leioa:()=>scrapeLeioa(client,now,warn),
+          'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           berrioplano:()=>scrapeBerrioplano(client,now,warn),
           orkoien:()=>scrapeOrkoien(client,now,warn),
           osatek:()=>scrapeOsatek(client,now,warn),

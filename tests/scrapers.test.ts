@@ -3,6 +3,7 @@ import {parseDataset,parseEuskadiDetail}from'../scripts/scrapers/euskadi';
 import {parseNavarraList,parseNavarraDetail,enrichFromBon}from'../scripts/scrapers/navarra';
 import {discoverCalendar,parseFrenchCalendar}from'../scripts/scrapers/cdg64';
 import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
+import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
 import {parseDonostiaList,parseDonostiaDetail}from'../scripts/scrapers/donostia';
 import {parseArabaList,parseArabaDetail}from'../scripts/scrapers/araba';
 import {parseEhuList,parseEhuDetail}from'../scripts/scrapers/ehu';
@@ -25,6 +26,13 @@ test('EITB parses current public recruitment calls and links their official base
  const listing=parseEitbList(html)[0];assert.equal(listing.title,'Administrativo/a');assert.equal(listing.deadline,'2026-11-21');assert.equal(listing.places,3);
  const call=parseEitbDetail('<div id="pdf-list"><a href="/descargaFichero.php?cod_ope=1">BASES ADMINISTRATIVO</a></div>',listing,now);
  assert.equal(call.sourceId,'eitb');assert.equal(call.organization,'EITB Media S.A.U. - ETB');assert.equal(call.status,'Abierta');assert.equal(call.documents[0].kind,'bases');
+});
+test('Abanto Zierbena follows free-turn calls with municipal bases without inferring an open deadline',()=>{
+ const list='<div class="link-item"><a href="/es-ES/soy-abanto-zierbena/empleo-formacion/Paginas/vigente_turno_libre-1-plaza-biblioteca.aspx">1 plaza de Bibliotecario/a</a></div><div class="link-item"><a href="/es-ES/soy-abanto-zierbena/empleo-formacion/Paginas/promocion-interna.aspx">Promoción interna</a></div>';
+ const [listing]=parseAbantoList(list);assert.equal(parseAbantoList(list).length,1);
+ const detail='<h3 class="ms-WPTitle">1 plaza de Bibliotecario/a</h3><table><tr><td class="CSPFileName"><a href="/es-ES/soy-abanto-zierbena/empleo-formacion/2026_bibliotecarioa/01-aprobacion-y-bases.pdf">Aprobación de la convocatoria y bases</a></td></tr><tr><td class="CSPFileName"><a href="/TablonDocumentos/admitidos.pdf">Lista de admitidos</a></td></tr></table>';
+ const call=parseAbantoDetail(detail,listing,now);assert.equal(call.places,1);assert.equal(call.status,'En curso');assert.equal(call.deadline,null);assert.equal(call.documents.length,1);assert.equal(call.documents[0].kind,'bases');
+ assert.throws(()=>parseAbantoDetail(detail.replace('Bibliotecario/a','Administrativo/a'),listing,now));
 });
 test('Donostia only exposes published in-deadline records and preserves explicit requirements',()=>{
  const html='<div id="lista_enmarcha"><p><a href="/app/info/ofertadeempleo.nsf/vFichaId/abc?OpenDocument"><strong>Donostiako Udala: 2 Agente Guardia Municipal. Año 2026</strong></a><strong> (2 plazas)</strong></p><p><strong>Plazo de inscripción </strong>desde 13/11/2026 hasta 11/12/2026</p><p><strong>Requisitos: </strong>Bachiller, nivel 0 de euskara</p><p><strong>Tipo de Oferta: </strong>Convocatoria</p></div>';
