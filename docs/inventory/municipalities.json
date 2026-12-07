@@ -15646,12 +15646,12 @@
     "name": "Zambrana",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01062",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["zambrana-services-2025"],
+    "note": "2025eko zerbitzu anitzeko ofizialaren udal-deialdi historikoa egiaztatua; udalaren enplegu-orriak kanpoko atarietara bideratzen du eta estaldura osoa ez da egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15669,6 +15669,16 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://zambrana.eus/es/ayuntamiento/empleo-publico",
+      "outcome": "connected-partial",
+      "officialCallUrl": "https://www.araba.eus/BOTHA/Boletines/2025/083/2025_083_02120_C.pdf",
+      "officialCallSha256": "3fdeb43acf09e4a59b49ff6ad56c62b5d06d7b83d5b8c633bd62a67f701016dc",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-17967",
+      "municipalCallUrl": "https://zambrana.eus/es/-/abierto-el-plazo-de-presentaci%C3%B3n-de-solicitudes-para-la-convocatoria-mediante-concurso-oposici%C3%B3n-de-una-plaza-de-personal-laboral",
+      "note": "The Euskadi local-entity register still lists ayuntamientodezambrana.com, which the earlier discovery rejected as outside its allowed hosts; the live zambrana.eus municipal site has an Empleo público page that links to Lanbide and the Álava employment portal, not a complete municipal call feed. A municipal news item dated 10 September 2025 links the official BOTHA 83/2025 announcement 2025-02120 and BOE-A-2025-17967 and states an 11 September to 8 October 2025 application window. The BOTHA PDF returned HTTP 200 and has full bases and 23 syllabus topics for one fixed C2 official of multiple services, requiring ESO or equivalent and a B driving licence. PL1 (B1) has no mandatory date and is scored as a merit; the bases anticipate a temporary employment pool, whose present status is unverified. The isolated scraper returned one call without warnings, and the focused inventory audit matched only Zambrana. This is a closed historical call; the scraper monitors only the BOTHA PDF and BOE extract, not the municipal news archive, noticeboard, other calls or current vacancies. The prior recordEvidence euskadi match predates this source and does not prove complete coverage."
     }
   },
   {
