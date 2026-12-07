@@ -19894,6 +19894,17 @@
       "checkedAt": "2026-11-18T08:20:05.728Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.artzentales.org/es-ES/Ayuntamiento/Tablon-Anuncios/Paginas/bandos.aspx",
+      "outcome": "municipal-bulletin-board-tls-untrusted-no-verified-call",
+      "pageSha256": "8d4bae77aa4739f27a8ed5639334b3b3ad6fb5f1421e906197269c16354c2ecd",
+      "candidateUrl": "https://www.artzentales.org/es-ES/Ayuntamiento/Tablon-Anuncios/Paginas/20231018-oferta-publica-de-empleo-ordinaria.aspx",
+      "candidatePageSha256": "a96dd6979255d52a21bfecc9c528eda82811cee95f8346fd66d66d524c4f5f66",
+      "candidateDocumentUrl": "https://www.artzentales.org/es-ES/Ayuntamiento/Tablon-Anuncios/Documents/20231018-anuncio-bob-oferta-publica-de-empleo_cas.pdf",
+      "robotsSha256": "ea1adda919e1063420bd0c13de32d6e03e91175395edca9c4d6a8d114f243788",
+      "note": "The official directory identifies www.artzentales.org. Its municipal bulletin board, 2023 ordinary public-employment-offer page, linked announcement PDF, robots.txt and sitemap returned HTTP 200 only with TLS verification disabled; verified HTTPS failed because the certificate issuer is untrusted. The sitemap also lists older municipal hiring notices, including a 2022 multiservice worker notice, but the reviewed pages do not establish verified selection bases and an application window for a specific public call. The 2023 page labels its document as an employment offer, not a selection call. No scraper or current-vacancy coverage is claimed until an official call and its documents can be retrieved with trusted TLS or independently verified from another official source."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
