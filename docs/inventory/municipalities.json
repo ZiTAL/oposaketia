@@ -14886,14 +14886,14 @@
     "name": "Moreda de Álava",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01039",
     "aliases": [
       "Moreda de Álava/Moreda Araba"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["moreda-stabilization-2022"],
+    "note": "BOTHA 147/2022ko hiru egonkortze-plazen oinarriak eta BOE-A-2024-17157ko deialdia egiaztatuta; estaldura partziala. Udalaren beste deialdiak eta zuzeneko enplegu-ataria berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.815Z",
@@ -14908,6 +14908,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.araba.eus/BOTHA/Boletines/2022/147/2022_147_03538_C.pdf",
+      "outcome": "three-historical-posts-verified",
+      "officialSourceSha256": "ebc23b2d3333d57a7aec72a79f3901241ad28fb43c26f5b3ecad3bab319f9d99",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-17157",
+      "municipalWebsite": "https://www.moredadealava.com/",
+      "note": "The municipal website is identified by the official Euskadi directory. Its discovery scan found no employment link; this is not evidence that the municipality has no calls. BOTHA 147/2022 announcement 2022-03538 was downloaded from the official Álava site over certificate-validated HTTPS (HTTP 200, 14 pages, SHA-256 above); its annex II specifies three distinct municipal posts: one part-time C2 auxiliary administrative post requiring FP1, secondary graduation or equivalent and PL1 with a 2017 preceptivity date; one part-time E cleaning post requiring a schooling certificate or equivalent; and one full-time E public-services post requiring a schooling certificate. The latter two have PL1 without a preceptivity date. Higher qualifications and listed certificates are merits, not access requirements. BOE-A-2024-17157 confirms all three posts and an application window of twenty working days from the day after 21 August 2024; no absolute last day is inferred. The merit-only process has no exam syllabus or employment pool, and the 2024 application window is closed. The BOTHA and BOE robots rules allow these URLs. This scraper covers only these historical posts, not the municipality's complete employment feed or current vacancies. The prior zero-match catalogue audit is a partial earlier observation."
     }
   },
   {
