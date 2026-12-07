@@ -206,6 +206,7 @@ import {scrapeLanciegoStabilization2022} from './scrapers/lanciego-stabilization
 import {scrapeKripanOperario2022} from './scrapers/kripan-operario-2022';
 import {scrapeLapueblaOperario2021} from './scrapers/lapuebla-operario-2021';
 import {scrapeMutrikuPeonPool2025} from './scrapers/mutriku-peon-pool-2025';
+import {scrapeSeguraMultitask2022} from './scrapers/segura-multitask-2022';
 import {scrapeSoraluzeCare2026} from './scrapers/soraluze-care-2026';
 import {scrapeLezoMusicDirector2026} from './scrapers/lezo-music-director-2026';
 import {scrapeArraiaMaeztuPools2026} from './scrapers/arraia-maeztu-pools-2026';
@@ -292,6 +293,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'kripan-operario-2022':()=>scrapeKripanOperario2022(client,now),
           'lapuebla-operario-2021':()=>scrapeLapueblaOperario2021(client,now),
           'mutriku-peon-pool-2025':()=>scrapeMutrikuPeonPool2025(client,now),
+          'segura-multitask-2022':()=>scrapeSeguraMultitask2022(client,now),
           'soraluze-care-2026':()=>scrapeSoraluzeCare2026(client,now),
           'lezo-music-director-2026':()=>scrapeLezoMusicDirector2026(client,now),
           'arraia-maeztu-pools-2026':()=>scrapeArraiaMaeztuPools2026(client,now),

@@ -18796,12 +18796,12 @@
     "name": "Segura",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20070",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["segura-multitask-2022"],
+    "note": "Udalaren 2022ko eginkizun anitzeko bi langileen egonkortze-deialdi historikoa eta oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.827Z",
@@ -18811,11 +18811,24 @@
       "checkedAt": "2026-11-18T08:19:53.256Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.segura.eus/eu/lanpostuak-egonkortzeko-udal-prozesua-2023",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.segura.eus/eu/lanpostuak-egonkortzeko-udal-prozesua-2023",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "3a1040b3d7d9a0a340769540440c7f8500e55ce4e8e28a74558fb7c690cc3215",
+      "officialSourceUrl": "https://www.segura.eus/files/posts/2023/86fdf597ae2d85d436247cc8111127b1iragarkia-2022-12-30-gao-oinarri-espezifikoak-eginkizun-anitzeko-langilea-2-plazapdf.pdf",
+      "officialSourceSha256": "5e2f0a9e50af99151d69e795ebb707160735305adfdd62e4bddc70864f690a31",
+      "generalBasesSha256": "eaa73f38bb0ba6757f24406baba6d118336f4e7a77e37411ded69ceddec588ff",
+      "provisionalMeritsSha256": "9337ddd3f5f4a9ceb78156d88b14a4a367eded7405b63cbf0d8b81c36acfc13e",
+      "robotsSha256": "235dbd84f355b64dbf018075df825ad31792bd955fdcd8fb4fad974a6d4b1edb",
+      "note": "The municipal stabilization page, its BOG 247/2022 specific and general bases PDFs, and the June 2024 provisional-merits notice were retrieved from the official municipal domain (HTTP 200). The specific bases call two AP multitask worker posts through an open-turn merits competition, requiring Graduado escolar or equivalent and preceptive Basque PL2. They list additional particular conditions that may apply to certain posts; these are not asserted for both posts. General bases provide twenty working days from the BOE extract, but no absolute closing date is calculated. The later merits notice confirms this is a historical closed application process, not proof of final appointment. The municipal robots.txt returned HTTP 200, permits the reviewed paths, and declares a 60-second crawl delay. The scraper covers only these two posts; other municipal calls, current vacancies and the ultimate outcome are not verified. The older discovery result and zero aggregate matches did not establish absence of vacancies."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["segura-multitask-2022"],
+      "matching": "Single-source audit of the verified historical two-post call; no complete municipal coverage is implied."
     }
   },
   {

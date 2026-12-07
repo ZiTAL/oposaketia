@@ -1,5 +1,32 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Segura: 2022ko eginkizun anitzeko bi langileen egonkortzea (2026-12-07)
+
+[Udalaren egonkortze-orriak](https://www.segura.eus/eu/lanpostuak-egonkortzeko-udal-prozesua-2023)
+(HTTP 200; SHA-256 `3a1040b3d7d9a0a340769540440c7f8500e55ce4e8e28a74558fb7c690cc3215`)
+[GAO 247/2022ko oinarri bereziak](https://www.segura.eus/files/posts/2023/86fdf597ae2d85d436247cc8111127b1iragarkia-2022-12-30-gao-oinarri-espezifikoak-eginkizun-anitzeko-langilea-2-plazapdf.pdf)
+(HTTP 200, 5 orrialde; SHA-256 `5e2f0a9e50af99151d69e795ebb707160735305adfdd62e4bddc70864f690a31`)
+eta [oinarri orokorrak](https://www.segura.eus/files/posts/2023/a9e0f71a56ed1162a8ee489f53a450c0iragarkia-2022-12-30-gao-oinarri-orokorrakpdf.pdf)
+(HTTP 200, 26 orrialde; SHA-256 `eaa73f38bb0ba6757f24406baba6d118336f4e7a77e37411ded69ceddec588ff`)
+lotzen ditu. Oinarri bereziek AP taldeko eginkizun anitzeko bi lanpostu deitzen
+dituzte, txanda irekiko merezimendu-lehiaketa bidez. Eskola graduatua edo
+baliokidea eta derrigorrezko PL2 euskara eskatzen dituzte. Ofizioen ezagutza,
+bioziden aplikatzaile-titulua eta lan-arriskuen prebentzioaren ezagutza lanpostu
+jakin batzuei egoki dakizkieke; ez dira bi plazen baldintza orokor gisa hartzen.
+Ez dago azterketako gai-zerrendarik. Oinarri orokorrek BOEko laburpenetik
+hogei egun balioduneko epea ematen dute; azken egun absolutua ez da kalkulatu.
+
+[2024-06-24ko behin-behineko merezimendu-balorazioak](https://www.segura.eus/files/posts/2024/8bb93c20935e03a794b6eda08fb2249fgao-2024-06-24-eginkizun-anitzeko-langileakpdf.pdf)
+(HTTP 200; SHA-256 `9337ddd3f5f4a9ceb78156d88b14a4a367eded7405b63cbf0d8b81c36acfc13e`)
+izen-emate historikoa itxita dagoela berresten du, baina ez azken izendapena.
+`segura-multitask-2022` konektoreak bi oinarri PDFen hashak eta edukia
+egiaztatzen ditu, eta bi plaza horiek bakarrik jasotzen ditu. [Udaleko
+`robots.txt`](https://www.segura.eus/robots.txt) (HTTP 200; SHA-256
+`235dbd84f355b64dbf018075df825ad31792bd955fdcd8fb4fad974a6d4b1edb`)
+fitxategiak kontsultatutako bideak baimentzen ditu eta 60 segundoko
+`Crawl-delay` ezartzen du. Udaleko gainerako deialdiak, gaurko hutsuneak eta
+azken izendapenak ez dira estaltzen.
+
 ## Soraluze: 2026ko zaintzako komunitate-ekosistemaren dinamizatzailea (2026-12-07)
 
 [Udalaren enplegu-aurkibideak](https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico)
