@@ -19223,6 +19223,12 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T20:25:40Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/079?idioma=eu",
+      "outcome": "official-selection-seat-integrated",
+      "note": "The Gipuzkoa municipal selection index identifies ZARAUTZ and lists eight public processes for municipality code 79 (6944, 6974, 7063, 7087, 7088, 7089, 7090, 7100). Each official process page identified Zarauzko Udala and linked an official Gipuzkoa PDF that returned HTTP 200 with application/pdf on 2026-12-07; the architect process 6944 also linked the specific-bases PDF CE006944-20251218114245.pdf, checked separately with HTTP 200. The same index lists an internal-promotion process, which the connector excludes. The earlier www.zarautz.org homepage check failed; the newer municipal domain www.zarautz.eus is separate from this verified selection seat. This index includes historical processes and does not establish an open application period. The connector imports listing titles and official process links only; it does not extract requirements, deadlines, syllabi or attached documents. The existing Euskadi catalogue matches are partial evidence, not proof of complete municipal coverage."
     }
   },
   {

@@ -36,3 +36,16 @@ test('Errenteria seat index accepts its public calls and excludes internal provi
   assert.match(calls[0].description,/índice de selección/);
   assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/67/ver','/68/ver'),'errenteria',now,index),[]);
 });
+test('Zarautz seat index keeps only its public processes',()=>{
+  const index='https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/079?idioma=eu';
+  const publicCall='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6944/0/79/ver">ARRUNTA. ARKITEKTOA (OP01/2025)</a>';
+  const internal='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6700/0/79/ver">BARNE SUSTAPENA. Ofizialordea</a>';
+  const calls=parseMunicipalGipuzkoa(publicCall+internal,'zarautz',now,index);
+  assert.equal(calls.length,1);
+  assert.equal(calls[0].sourceUrl,'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6944/0/79/ver');
+  assert.equal(calls[0].organization,'Ayuntamiento de Zarautz');
+  assert.equal(calls[0].deadline,null);
+  assert.deepEqual(calls[0].documents,[]);
+  assert.match(calls[0].description,/índice de selección/);
+  assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/79/ver','/78/ver'),'zarautz',now,index),[]);
+});

@@ -24,5 +24,6 @@ export const municipalPortals = {
   ibarra: {url:'https://www.ibarra.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Ibarra',code:'42'},
   orio: {url:'https://orio.eus/lan-eskaintzak/',name:'Ayuntamiento de Orio',code:'61'},
   errenteria: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/67?idioma=es',name:'Ayuntamiento de Errenteria',code:'67'},
+  zarautz: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/079?idioma=eu',name:'Ayuntamiento de Zarautz',code:'79'},
 } as const;
 export type MunicipalPortal = keyof typeof municipalPortals;
