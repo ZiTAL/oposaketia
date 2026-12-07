@@ -20117,7 +20117,16 @@
         "lanbide"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T22:21:37Z",
+      "url": "https://barakaldo.eus/OficinaVirtualBarakaldo/procesosSelectivos.do",
+      "outcome": "robots-disallowed",
+      "robotsUrl": "https://barakaldo.eus/robots.txt",
+      "note": "The municipal Procesos Selectivos page returned HTTP 200 and visibly lists Ayuntamiento de Barakaldo processes, including OPE 2023-2024-2026 Administrativo/a (2025/00000009-FC), 16 places, at the allegations stage on review. The portal also lists municipal companies and other process types, so its entries cannot all be treated as municipal public calls. Both barakaldo.eus and www.barakaldo.eus publish User-agent: * / Disallow: / in robots.txt; the repository OfficialClient rejected the portal with 'robots.txt no permite'. No process documents, requirements, application deadline or syllabus were verified through an allowed fetch, and no direct scraper is connected. The earlier homepage fetch failure is superseded by this source review; Euskadi and Lanbide records remain partial evidence only."
+    },
+    "officialEmploymentUrl": "https://barakaldo.eus/OficinaVirtualBarakaldo/procesosSelectivos.do",
+    "siteCheckedAt": "2026-12-07T22:21:37Z"
   },
   {
     "id": "municipality-barrika",
