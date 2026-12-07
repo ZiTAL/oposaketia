@@ -15125,14 +15125,16 @@
     "name": "Ribera Baja",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01047",
     "aliases": [
       "Ribera Baja/Erribera Beitia"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "ribera-baja-admin-pool-2025"
+    ],
+    "note": "2025eko administrari laguntzaileen aldi baterako lan-poltsaren udal-orria, oinarriak eta BOTHAko iragarkia egiaztatuta; konektoreak prozesu historiko bakarra estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -15143,12 +15145,21 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-07T08:45:40Z",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "ribera-baja-admin-pool-2025"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source inventory audit of the verified historical Ribera Baja work pool: 1 of 895 entries matched. The prior Euskadi name match establishes only partial aggregate presence; this audit does not establish full municipal employment coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.riberabaja.eus/bolsa-de-empleo-de-auxiliar-administrativo/",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "8de698c4226b5e6bbe4e0226fec1088a3d1b06dea0e3babe20983779b7328c4e",
+      "basesSha256": "7024a9344544220c48925dc91c7ffaaa443a87e1954b0f1b72c588946a90cb51",
+      "noticeSha256": "c5883c5a6d727a94f50ac46fdc3da9b00ee10a682a38c0476494be37dda1c4c1",
+      "note": "Udalaren deialdi-orria (HTTP 200), 12 orrialdeko oinarri PDFa (HTTP 200) eta BOTHA 129/2025eko 2025-03269 iragarkia (HTTP 200, orrialde bat) zuzenean irakurri dira, HTTPS ziurtagiriak egiaztatuta. Oinarriek DBHko graduatua edo bertan zerrendatutako baliokideak eskatzen dituzte. Meritu-lehiaketako aldi baterako poltsa da; I. eranskineko bi C2 postuak erreferentziakoak dira, ez bi kontratazio bermatu. Postu batek PL2 (B2) derrigorrezkoa du, besteak ez; PL2 gabeko hautagaiak ere onartzen dira derrigortasun-datarik gabeko posturako. BOTHAko hamar egun balioduneko epea amaituta dago, azken egun absoluturik kalkulatu gabe. Ez dago azterketako gai-zerrendarik. Udaleko robots.txt-ek eta BOTHAko arauek kontsultatutako bideak baimentzen dituzte. Udalaren beste deialdiak eta gaurko lanpostu hutsak ez dira egiaztatu; aurreko Euskadi iturriko izen-parekatzearen deialdi zehatza ez da hemen egiaztatu."
     }
   },
   {
