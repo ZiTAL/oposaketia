@@ -15374,14 +15374,14 @@
     "name": "Valdegovía",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01055",
     "aliases": [
       "Valdegovía/Gaubea"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["valdegovia-stabilization-2022"],
+    "note": "BOTHA 145/2022ko bost egonkortze-plazen oinarriak, 150/2022ko zuzenketa eta BOE-A-2023-9570ko deialdia egiaztatuta; estaldura partziala. Udalaren beste deialdiak eta gaurko enplegu-atariaren estaldura berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15398,6 +15398,17 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://valdegovia.eus/es/anuncios",
+      "outcome": "five-historical-posts-verified-current-coverage-unverified",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2022/145/2022_145_03427_C.pdf",
+      "basesSha256": "ded6b4d49025ae163afeaf447469ffc22a2dc469d43b14ffa8942c83b86e4182",
+      "correctionUrl": "https://www.araba.eus/botha/Boletines/2022/150/2022_150_03647_C.pdf",
+      "correctionSha256": "dd87f24add6affefe237d185e4b32d771e30cc3813387440a3da98955ec49696",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9570",
+      "note": "The municipal noticeboard is a mixed announcements list, not a dedicated or complete employment feed. Its 2024 entries show later stages of the 2022 stabilization process; a 2026 'Personal servicio madrugador' notice has no verified selection bases or supporting documents, so it is outside this scraper. Official BOTHA 145/2022 announcement 2022-03427 was downloaded directly (HTTP 200, 28 pages, SHA-256 above) and specifies five distinct municipal labor posts: one C2 assistant for administrative councils requiring ESO or equivalent, two C1 administrators for the library and tourism office requiring Bachiller or Técnico, one AP aquatic monitor/lifeguard and one AP school caretaker requiring Graduado Escolar or equivalent. PL2 has no preceptivity date for the first four, while the caretaker's PL2 was preceptive from 31/12/2016. BOTHA 150/2022 announcement 2022-03647 (HTTP 200, one page, SHA-256 above) corrects only the municipal electronic-office URL. BOE-A-2023-9570 confirms all five posts and a twenty-working-day application window from the day after its publication in the BOTHA; no absolute last day is inferred. The merit-only process is historical and closed, with no exam syllabus. The scraper covers only these five posts, not the municipality's other processes or current vacancies. The earlier discovery scan found no employment link, and the earlier one-record catalogue audit is partial presence only."
     }
   },
   {
