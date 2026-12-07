@@ -49,6 +49,7 @@ import {scrapeLaSecuRecrute} from './scrapers/la-secu-recrute';
 import {scrapeLeioa} from './scrapers/leioa';
 import {scrapeAbantoZierbena} from './scrapers/abanto-zierbena';
 import {scrapeBasauriMaintenance2026} from './scrapers/basauri-maintenance-2026';
+import {scrapeBermeoSecretary2025} from './scrapers/bermeo-secretary-2025';
 import {scrapeArrankudiagaSecretary2025} from './scrapers/arrankudiaga-secretary-2025';
 import {scrapeArrietaAdmin2022} from './scrapers/arrieta-admin-2022';
 import {scrapeBakioOperario2026} from './scrapers/bakio-operario-2026';
@@ -450,6 +451,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           leioa:()=>scrapeLeioa(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           'basauri-maintenance-2026':()=>scrapeBasauriMaintenance2026(client,now),
+          'bermeo-secretary-2025':()=>scrapeBermeoSecretary2025(client,now),
           'arrankudiaga-secretary-2025':()=>scrapeArrankudiagaSecretary2025(client,now),
           'arrieta-admin-2022':()=>scrapeArrietaAdmin2022(client,now),
           'bakio-operario-2026':()=>scrapeBakioOperario2026(client,now),

@@ -20255,12 +20255,12 @@
     "name": "Bermeo",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48017",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["bermeo-secretary-2025"],
+    "note": "Udalaren lan-eskaintzen orri ofiziala eta 2025eko Idazkari lanpostuaren deialdia, oinarriak eta lan-poltsaren eraketa egiaztatuta; konektoreak prozesu historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.831Z",
@@ -20276,7 +20276,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T22:43:02Z",
+      "url": "https://www.bermeo.eus/udala/lan-eskaintzak",
+      "outcome": "verified-single-historical-municipal-call",
+      "basesUrl": "https://www.bermeo.eus/fileadmin/user_upload/II-4473_cas.pdf",
+      "basesSha256": "352bfe91bc9f909fe973706a2e265b92183a61c9915f4a0c1dfbe4f496dae2c7",
+      "resolutionUrl": "https://www.bermeo.eus/fileadmin/bermeokoudala/doc_bermeo/Egonkortzea/Dekretu_idazkari.pdf",
+      "resolutionSha256": "ad305abbd1245757de417e0789bdf111ab0c18890129aaf0e94e14a02506d4fd",
+      "note": "The municipal employment page was accessible (HTTP 200) and links the Secretary interinity/work-pool selection process, its BOB 140/2025 call and bases, and a January 2026 decree approving the resulting work pool. Both official PDFs were retrieved (HTTP 200) and SHA-256 verified. This is a closed historical process, not an open application. The focused scraper covers only this call and revalidates the page links and document hashes. The 2026 public employment offer is an offer of posts, not itself a selection call. Other calls, work pools, electronic-office procedures and the archive remain outside this scraper; no current opening, absolute deadline, requirements or syllabus is inferred. The earlier discovery error is superseded by this targeted review. The previous recordEvidence is a historical catalogue snapshot and does not measure this new source."
+    },
+    "officialEmploymentUrl": "https://www.bermeo.eus/udala/lan-eskaintzak",
+    "siteCheckedAt": "2026-12-07T22:43:02Z"
   },
   {
     "id": "municipality-berriatua",
