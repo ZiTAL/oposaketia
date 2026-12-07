@@ -15254,12 +15254,14 @@
     "name": "Samaniego",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01052",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "araba"
+    ],
+    "note": "Arabako enplegu-atariaren bidez Samaniegoko 2026ko zerbitzu anitzeko operarioen aldi baterako lan-poltsaren deialdia eta BOTHAko oinarriak egiaztatu dira. Estaldura partziala da; udaleko gainerako prozesuak eta uneko egoera ez dira egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -15268,6 +15270,15 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:17:18.912Z",
       "candidates": []
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T09:12:28Z",
+      "url": "https://enplegupublikoa.araba.eus/es/administracion-local",
+      "outcome": "verified-partial",
+      "note": "The official Álava local-administration list and Samaniego notice returned HTTP 200. The notice links to BOTHA 131/2026, announcement 2026-03235, whose six-page PDF returned HTTP 200 and contains both the call and signed bases for a temporary multiple-services worker pool (municipal decree 94/2026, file 2026-149). Selection is by merits, with no examination syllabus. The bases require a school-attendance certificate or equivalent and a category B driving licence; Basque language profile 1 has no compulsory date and is assessed as a merit. Applications were allowed for ten working days from the day after BOTHA publication on 2026-11-13; no absolute closing date is inferred. Later acts are published on the municipal electronic noticeboard according to the bases, and their current state was not verified. The municipality website from the official directory could not be read with TLS certificate validation because its certificate failed validation; no separate municipal employment page was established. The existing araba scraper covers dated provincial portal notices only and does not prove complete municipal coverage. The portal and BOTHA robots.txt files permit the reviewed paths.",
+      "noticeUrl": "https://enplegupublikoa.araba.eus/es/-/aprobacion-de-bases-y-convocatoria-bolsa-de-trabajo-de-operario-a-de-servicios-multiples",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2026/131/2026_131_03235_C.pdf",
+      "basesSha256": "5b209c05b2eadd07dacc02b4f2dc97575210cec0859ca5f1cea7343bfcd2c73d"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
