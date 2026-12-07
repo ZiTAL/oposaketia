@@ -18,6 +18,8 @@ test('municipal seat relative links stay scoped to their published municipality'
   assert.equal(parseMunicipalGipuzkoa(relative,'asteasu',now,root).length,1);
   assert.deepEqual(parseMunicipalGipuzkoa(relative,'arama',now,root),[]);
   assert.equal(parseMunicipalGipuzkoa(link('erakunde.egoitza.gipuzkoa.eus','8'),'amezketa',now).length,1);
+  assert.equal(parseMunicipalGipuzkoa(link('udal.egoitza.gipuzkoa.eus','47','GAZTERIA-KULTURA TEKNIKARIA OP01/2026','6986'),'itsasondo',now).length,1);
+  assert.deepEqual(parseMunicipalGipuzkoa(link('udal.egoitza.gipuzkoa.eus','48','GAZTERIA-KULTURA TEKNIKARIA OP01/2026','6986'),'itsasondo',now),[]);
 });
 test('empty municipal seats require the specific employment module and municipality identity',()=>{
   const html='<div class="textoAyuntamiento">ARAMA<span>Zerbitzu Telematikoak</span></div><div class="actualidad"><h2>ENPLEGU PUBLIKOAREN ESKAINTZA</h2><div class="panel-body noticiaHome"><p></p></div></div>';

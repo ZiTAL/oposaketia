@@ -17776,12 +17776,14 @@
     "name": "Itsasondo",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20047",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "itsasondo"
+    ],
+    "note": "Udalaren webguneak Gipuzkoako hautaketa-egoitza ofizialera estekatzen du. Egoitzako 47 udal-kodeko hautaketa-zerrendaren estaldura partziala; izena emateko epeak, baldintzak eta gai-zerrendak ez dira zerrendatik ondorioztatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.824Z",
@@ -17791,6 +17793,12 @@
       "checkedAt": "2026-11-18T15:00:50.778Z",
       "candidates": [],
       "error": "URL fuera de las fuentes oficiales permitidas"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T15:09:35.000Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/047?idioma=eu",
+      "outcome": "connected-partial",
+      "note": "Itsasondoko udal-webgune berriko https://www.itsasondo.eus/udala orriak udalaren zerbitzu telematikoetara estekatzen du; handik 'EPE-en zerrenda' estekak 47 udal-kodeko hautaketa-zerrenda honetara darama. Zerrenda eta 5977/0/47, 6704/0/47 eta 6986/0/47 prozesuen fitxak zuzenean eskuratu dira (HTTP 200). Hiru deialdi historikoak dira: 2022ko administrari laguntzailea, 2025eko elkarteko idazkaritza eta 2026ko Gazteria-Kultura teknikaria. Fitxek oinarri ofizialak estekatzen dituzte: 2022ko GAO PDFa https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2022/12/30/c2208237.pdf (HTTP 200; SHA-256 9571f5cd8bc4364a9104630fb0048b0e2489a881d6495b26818a3f2561e69303), 2025eko oinarriak https://ssl7.gipuzkoa.net/convocatorias/seleccion/apuntes/CE000000-20250115123137.pdf (aurreko berrikuspenak egiaztatuak), eta 2026ko GAO PDFa https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/03/02/c2600990.pdf (HTTP 200; SHA-256 47383650d1ab407e874f95f6ec2c3b76fd22d3b2689b3727a59eb8ae76278e3a). 2026ko fitxak https://ssl7.gipuzkoa.net/convocatorias/seleccion/apuntes/CE006986-20260429121022.pdf zuzenketa ofiziala eta https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9925 iragarkia ere estekatzen ditu; zuzenketak hasierako 20 egutegi-egunak 20 egun baliodun bihurtzen ditu. Egoitzan 2026ko izen-ematea 2026-05-08tik 2026-06-04ra ageri da, amaituta. Direktorioko www.itsasondo.net eta udalaren www.itsasondo.eus domeinuek TLS ziurtagiri-katearen baliozkotzean huts egin dute ingurune honetako HTTPS eskaera zuzenetan; horregatik, konektoreak udalak estekatutako Gipuzkoako egoitza erabiltzen du. Ez da udalaren webgune osoaren, bestelako lan-poltsen edo egungo lanpostu hutsen estaldura baieztatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

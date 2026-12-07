@@ -1,5 +1,5 @@
-// Employment pages verified against the official municipal directory and
-// their actual links to the Gipuzkoa selection seat, on 2026-11-18.
+// Employment pages and municipality selection seats verified against official
+// municipal links and Gipuzkoa's selection portal.
 export const municipalPortals = {
   alkiza:{url:'https://www.alkiza.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Alkiza',code:'6'},
   arama:{url:'https://www.arama.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Arama',code:'12'},
@@ -8,6 +8,7 @@ export const municipalPortals = {
   berrobi:{url:'https://www.berrobi.eus/eu/epe-lan-eskaintzak',name:'Ayuntamiento de Berrobi',code:'23'},
   bidania:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=24',name:'Ayuntamiento de Bidania-Goiatz',code:'24'},
   irura:{url:'https://www.irura.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Irura',code:'46'},
+  itsasondo:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/047?idioma=eu',name:'Ayuntamiento de Itsasondo',code:'47'},
   lizartza:{url:'https://www.lizartza.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Lizartza',code:'54'},
   mendaro:{url:'https://www.mendaro.eus/eu/lan-eskaintza',name:'Ayuntamiento de Mendaro',code:'82'},
   pasaia:{url:'https://www.pasaia.eus/eu/lep',name:'Ayuntamiento de Pasaia',code:'64'},
