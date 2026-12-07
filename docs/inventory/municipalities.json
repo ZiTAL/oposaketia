@@ -15351,6 +15351,17 @@
       "checkedAt": "2026-11-18T08:17:19.048Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07T09:18:42Z",
+      "url": "https://www.urkabustaiz.eus/ayuntamiento/tablon-de-anuncios/",
+      "outcome": "verified-historical-call-current-coverage-unverified",
+      "note": "The municipal homepage and noticeboard returned HTTP 200. The noticeboard is a mixed municipal resolutions list; its newest visible entries and the first WordPress API results are dated 2025-03-28, so it does not establish a current or complete employment feed. A municipal post dated 2023-11-27 and a noticeboard resolution dated 2023-11-28 both link to the same signed, 17-page municipal PDF containing the bases and call for temporary replacement pools for alguacil, administrative assistant, library assistant and lifeguard. The PDF returned HTTP 200 and was checked directly. The bases set an application period of 20 working days after the BOTHA announcement; no current deadline is inferred. A 2026-01-19 municipal news post advertises a seven-month work-group supervisor contract with a February 6 application date, but links to no official bases or call document, so it is not sufficient for a scraper. The linked municipal electronic office redirects repeatedly to itself on direct requests, preventing verification of its current notices. No open call or reliable current municipal employment listing with attached official documents was verified; no scraper or complete coverage is claimed.",
+      "callPostUrl": "https://www.urkabustaiz.eus/convocatoria-para-bolsa-de-trabajo-de-sustituciones-en-puestos-del-ayuntamiento/",
+      "noticeUrl": "https://www.urkabustaiz.eus/resoluciones/abierta-convocatoria-para-bolsa-de-trabajo-de-sustituciones-en-puestos-del-ayuntamiento/",
+      "basesUrl": "https://www.urkabustaiz.eus/wp-content/uploads/2023/11/BASES-BOLSA-DE-TRABAJO-TEMPORAL-AYUNTAMIENTO-DE-URKABUSTAIZ-1.pdf",
+      "basesSha256": "c69f2bdff3d8bf1526785aa90d24a2ada106c74dbf801b76de737bb80e54517f",
+      "sedeUrl": "https://urkabustaiz.egoitzaelektronikoa.eus/info.0"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
