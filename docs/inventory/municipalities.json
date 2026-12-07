@@ -15047,7 +15047,7 @@
     ],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "Udalaren egungo .eus webgunea EUDELen udal-direktorioan egiaztatu da. 2020ko peoi-lanpostuaren udal-albisteak ez du oinarririk edo deialdi-agiririk erakusten; enplegu-deialdi egiaztaturik gabe, estaldura egiteke dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -15063,6 +15063,21 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.penacerrada-urizaharra.eus/",
+      "outcome": "official-site-verified-call-documents-unverified",
+      "directoryUrl": "https://udalengida.eudel.eus/penacerrada-urizaharra/",
+      "sitemapUrl": "https://www.penacerrada-urizaharra.eus/sitemap_index.xml",
+      "sitemapSha256": "a4763a0d8cfc2a651a415051f3a1307e1adb285f27b7bfaf0d0c8c19a99526d8",
+      "postSitemapUrl": "https://www.penacerrada-urizaharra.eus/post-sitemap.xml",
+      "postSitemapSha256": "4ffedec957a7be08b53c8a434aa9ea730848ee5af26fc783a6a3e6036d902c22",
+      "historicalPostUrl": "https://www.penacerrada-urizaharra.eus/oferta-de-empleo-ayto-penacerrada-urizaharra-1-peon-peona/",
+      "historicalPostSha256": "30b1b555999a3e9b8d4b4df52559384665b14013aebcdc6f7c209a42c1ddd02d",
+      "robotsUrl": "https://www.penacerrada-urizaharra.eus/robots.txt",
+      "robotsSha256": "bcfdbdee552de9b32ec7b076868d99388d2ea5f2807a6fc4ef228e78b2b1be9b",
+      "note": "EUDEL's municipality directory identifies www.penacerrada-urizaharra.eus as the official website, superseding the .com address in the earlier register; the .com request still timed out. On 2026-12-07, the official .eus sitemap index and post sitemap returned HTTP 200. The latter lists a municipal post titled 'OFERTA DE EMPLEO (Ayto Peñacerrada-Urizaharra 1 peon/peona)' dated 2020-11-19; the post itself returned HTTP 200, but its body contains no call notice, bases, application details, or linked selection documents. The homepage returned an HTTP 403 Zscaler block through this environment, while robots.txt returned HTTP 200 and permits the consulted post and sitemap paths. The page sitemap (HTTP 200) showed no dedicated employment page. No municipal call and its official documents were jointly verified, so no scraper or catalogue record was added. This review does not establish that no vacancies or other calls exist; the municipal electronic noticeboard and complete BOTHA history remain unverified. The earlier zero-record audit predates this review and is not evidence of no employment."
     }
   },
   {
