@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Soraluze: 2026ko zaintzako komunitate-ekosistemaren dinamizatzailea (2026-12-07)
+
+[Udalaren enplegu-aurkibideak](https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico)
+(HTTP 200; SHA-256 `ab322c40c1e19640e2c1a8422ef1b7f36b2d580e36a6043304d184dc9c5b013a`)
+[2026LES001 prozesuaren fitxa](https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico/dinamizador-a-del-ecosistema-comunitario-de-cuidados)
+lotzen du (HTTP 200; SHA-256 `b145b05797813fe09009bc4c92836b5e61fc258c46aeb59a45983affd62b6607`).
+Fitxak [13 orrialdeko oinarriak](https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico/dinamizador-a-del-ecosistema-comunitario-de-cuidados/oinarriak.pdf/@@download/file/Oinarriak.pdf)
+(HTTP 200; SHA-256 `37476285466f598e8a2dc5df033a7cdb0ba3b4f79ca3aacbc210ef6c9531e73a`)
+eta [behin betiko emaitzak](https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico/dinamizador-a-del-ecosistema-comunitario-de-cuidados/behin-betiko-emaitzak-sin.pdf/@@download/file/Behin-betiko%20emaitzak%20sin.pdf)
+(HTTP 200; SHA-256 `a648ff50b1e5f5ceb1d4e04641e6a3e8506acfe4fdb32b5477ebd1f51d3959ee`)
+argitaratzen ditu. Oinarriek A2 taldeko bitarteko lanpostu bakarra, Gizarte
+Langintzako, Gizarte Hezkuntzako edo Pedagogiako gradua edo diplomatura,
+eta derrigorrezko PL3 euskara ezartzen dituzte. Merezimenduak eta euskarazko
+elkarrizketa baloratzen dira; ez dago azterketako gai-zerrendarik.
+
+Eskabideetarako bost egun balioduneko epea Lanbideren iragarkiaren biharamunetik
+hasten da. Argitalpen-data hori ez da egiaztatu, eta ez da azken egun absoluturik
+finkatzen. Epaimahaiak 2026-06-23an behin betiko emaitzak onartu zituen; izen-emate
+historikoa amaituta dago, prozesuaren udal-fitxak «Abierto» erakusten badu ere.
+`soraluze-care-2026` konektoreak prozesu hori bakarrik jasotzen du, PDFen
+hashak eta edukia egiaztatuz. [Udaleko `robots.txt`](https://www.soraluze.eus/robots.txt)
+(HTTP 200; SHA-256 `a733957f75176d761b1a0949fedbd6a97e7201bba12e0d48dc1998190e20f823`)
+fitxategiak kontsultatutako bideak baimentzen ditu. Gainerako udal-deialdiak,
+gaurko hutsuneak, izendapenaren emaitza eta lan-poltsaren indarraldia ez dira
+estaltzen.
+
 ## Mutriku: 2025eko brigadako peoien lan-poltsa (2026-12-07)
 
 [Udalaren lan-eskaintza publikoaren orriak](https://www.mutriku.eus/eu/tramiteak/lan-eskaintza-publikoa)

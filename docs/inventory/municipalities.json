@@ -18583,12 +18583,12 @@
     "name": "Soraluze-Placencia de las Armas",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20065",
-    "aliases": [],
+    "aliases": ["Soraluze"],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["soraluze-care-2026"],
+    "note": "Udalaren 2026LES001 bitarteko zaintza-ekosistemako dinamizatzailearen oinarriak eta behin betiko emaitzak egiaztatu dira. Konektoreak prozesu historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
@@ -18598,11 +18598,25 @@
       "checkedAt": "2026-11-18T08:18:48.344Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico",
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "ab322c40c1e19640e2c1a8422ef1b7f36b2d580e36a6043304d184dc9c5b013a",
+      "callUrl": "https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico/dinamizador-a-del-ecosistema-comunitario-de-cuidados",
+      "callPageSha256": "b145b05797813fe09009bc4c92836b5e61fc258c46aeb59a45983affd62b6607",
+      "basesUrl": "https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico/dinamizador-a-del-ecosistema-comunitario-de-cuidados/oinarriak.pdf/@@download/file/Oinarriak.pdf",
+      "basesSha256": "37476285466f598e8a2dc5df033a7cdb0ba3b4f79ca3aacbc210ef6c9531e73a",
+      "finalResultsUrl": "https://www.soraluze.eus/es/tramites/oferta-de-empleo-publico/dinamizador-a-del-ecosistema-comunitario-de-cuidados/behin-betiko-emaitzak-sin.pdf/@@download/file/Behin-betiko%20emaitzak%20sin.pdf",
+      "finalResultsSha256": "a648ff50b1e5f5ceb1d4e04641e6a3e8506acfe4fdb32b5477ebd1f51d3959ee",
+      "robotsSha256": "a733957f75176d761b1a0949fedbd6a97e7201bba12e0d48dc1998190e20f823",
+      "note": "Municipal employment index, process page, 13-page bases PDF, signed final-results PDF and robots.txt returned HTTP 200 over certificate-validated HTTPS. The 2026LES001 bases establish one interim A2 care-ecosystem coordinator post, degree or diplomatura in Social Work, Social Education or Pedagogy, compulsory Basque PL3, merit phase and interview; no numbered exam syllabus. The application period is five working days from Lanbide's separate announcement, whose publication date was not verified, so no absolute deadline is assigned. Final results dated 2026-06-23 establish that historical registration has closed. The process page still labels the case open, which should not be read as an open application period. Robots rules permit the consulted paths. Only this call is connected; the other index entries, present vacancies, the appointment outcome and current pool validity are not covered. The earlier discovery result and zero aggregate matches were partial observations."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["soraluze-care-2026"],
+      "matching": "Single-source audit of the verified historical process; no complete municipal coverage is implied."
     }
   },
   {
