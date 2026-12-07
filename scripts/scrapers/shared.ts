@@ -76,13 +76,13 @@ export function extractTopics(text: string) {
   }
   return topics;
 }
-export async function pdfText(client: OfficialClient, url: string) {
+export async function pdfText(client: OfficialClient, url: string, layout = true) {
   const result = await client.get(url);
   if (!result.body.subarray(0,5).equals(Buffer.from('%PDF-'))) throw new Error('El enlace no contiene un PDF');
   const dir = await mkdtemp(join(tmpdir(), 'oposaketia-pdf-'));
   try {
     await writeFile(join(dir,'source.pdf'),result.body);
-    await promisify(execFile)('pdftotext', ['-layout','-enc','UTF-8',join(dir,'source.pdf'),join(dir,'source.txt')], { timeout: 20000, maxBuffer: 2_000_000 });
+    await promisify(execFile)('pdftotext', [layout ? '-layout' : '-raw','-enc','UTF-8',join(dir,'source.pdf'),join(dir,'source.txt')], { timeout: 20000, maxBuffer: 2_000_000 });
     return { text: await readFile(join(dir,'source.txt'),'utf8'), sha256: hash(result.body) };
   } finally { await rm(dir,{recursive:true,force:true}); }
 }

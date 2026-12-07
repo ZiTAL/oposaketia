@@ -14962,12 +14962,12 @@
     "name": "Okondo",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01042",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["okondo-youth-2026"],
+    "note": "2026ko gazteentzako tokiko kontratazio-planeko lau kontratazioak udaleko bando ofizialean egiaztatuta; estaldura partziala. Beste udal-deialdiak eta Lanbideko eskaintzen uneko egoera ez daude egiaztatuta.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.816Z",
@@ -14982,6 +14982,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://okondokoudala.eus/es/inicio/-/asset_publisher/ktlMEt8SRCsR/content/plan-de-contrataci%C3%B3n-local-para-j%C3%B3venes",
+      "outcome": "two-historical-roles-four-hires-verified",
+      "documentUrl": "https://okondokoudala.eus/documents/d/okondo/bando-jovenes-1-pdf",
+      "documentSha256": "61c26de1c3154683227ecc819909b79aa43294fd02f3ce4dcce03f1ab3f460a7",
+      "historicalPublicCallUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/okondo_aux_biblio/es_def/index.shtml",
+      "note": "The municipal homepage and its 16/11/2026 news item are visible over HTTPS; the earlier homepage discovery missed the employment item. The site robots.txt disallows the Liferay asset_publisher news path, so the scraper reads only the linked public PDF. The one-page municipal bando was downloaded over certificate-validated HTTPS and its SHA-256 is recorded above. Dated 13/11/2026, it verifies three gardener hires and one auxiliary administrative hire sent to Lanbide, applicants over 16 and under 30 with a medium or higher vocational cycle or bachillerato, and a 25/11/2026 deadline. This deadline has passed. The notice gives no exam syllabus and does not establish whether the Lanbide listings remain available. Separately, Euskadi's official public-employment portal records a historical 2023 library-assistant stabilization call with linked BOTHA bases; it is outside this scraper's scope. The scraper covers only the 2026 youth plan, not the municipality's complete employment feed. The earlier zero-match catalogue audit is a partial earlier observation."
     }
   },
   {
