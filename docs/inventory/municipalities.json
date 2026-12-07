@@ -15416,14 +15416,14 @@
     "name": "Valle de Arana",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01056",
     "aliases": [
       "Harana/Valle de Arana"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["harana-admin-2024"],
+    "note": "2024ko administrari-plaza historikoaren deialdia eta jatorrizko oinarriak egiaztatu dira. BOTHA 23/2023ko zuzenketa eta udalaren gainerako enplegu-deialdiak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15434,12 +15434,20 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
-      "sourceIds": [
-        "araba"
-      ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-07",
+      "calls": 1,
+      "sourceIds": ["harana-admin-2024"],
+      "matching": "Single-source inventory audit of the verified municipal administrative call. The earlier two aggregate Araba matches were partial observations and do not establish two verified direct calls or complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-07",
+      "url": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/valle_de_arana_adminis/es_def/index.shtml",
+      "outcome": "single-historical-call-verified-correction-unavailable",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2022/147/2022_147_03494_C.pdf",
+      "basesSha256": "028204eb8f39c3168bc93061afd7760714ef0c6584f4596086c982180c0e14d6",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-16058",
+      "municipalWebsiteUrl": "https://www.valledearana.net/",
+      "note": "The Basque Government public-employment listing identifies one municipal C1 administrative post and links the original official BOTHA 147/2022 bases (HTTP 200, 31 pages, SHA-256 above). BOTHA announcement 2022-03494 specifies one fixed labor post, Bachiller or Técnico, compulsory Basque PL2 dated 4 August 2018, and an examination syllabus annex. BOE-A-2024-16058 (published 3 August 2024) confirms the free-turn stabilization competition/examination and a twenty-working-day application window from the following day; the period is closed without inferring an absolute last day. The BOE expressly cites a correction in BOTHA 23/2023 dated 24 February 2023; its text could not be retrieved, so the scraper does not extract exam details or syllabus topics and the corrected bases should be checked before using them. The directory-listed municipal homepage timed out on direct HTTPS access; its prior no-link discovery remains historical evidence. This review covers one historical call only, not the municipal noticeboard, other calls, the joint Lagrán–Valle de Arana pool already represented under Lagrán, or current vacancies. The earlier two aggregate Araba matches are not treated as two verified direct calls."
     }
   },
   {
