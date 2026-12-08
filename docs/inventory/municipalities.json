@@ -21580,12 +21580,12 @@
     "name": "Izurtza",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48050",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["izurtza-alguacil-pool-2018"],
+    "note": "Udalaren domeinu berriko 2018ko aguazilen lan-poltsaren oinarri ofizialak egiaztatu dira; konektoreak deialdi historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.836Z",
@@ -21596,11 +21596,23 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.izurtza.eus/es-ES/Ayuntamiento/Ofertas-trabajo/Paginas/AlguacilesdelAyuntamientodeIzurtza.aspx",
+      "outcome": "single-historical-pool-verified",
+      "pageSha256": "21b013051e3263949ca9409870140fc7a8a7b567da5f53cfe2a592fb9fbae386",
+      "officialSourceUrl": "https://www.izurtza.eus/es-ES/Ayuntamiento/Ofertas-trabajo/Alguacil/01_Convocatoria_bases.pdf",
+      "officialSourceSha256": "88343e13caf0dc8f38e0a27ca1b5d734a63f8abad72b2a374344c36bd7a61f54",
+      "robotsSha256": "db335cd62632ff0cc69f5987ca1cc7bd0e228aae91189ce8663a55a979595157",
+      "note": "The Euskadi official local-entity directory still lists www.izurtza.net, which returned a proxy CONNECT 403; the electronic office at egoitza.izurtza.eus points to the live municipal site www.izurtza.eus. That site, its sitemap and robots.txt returned HTTP 200 over certificate-validated HTTPS. The sitemap lists the municipal employment page, which links a genuine ten-page scanned BOB 140/2018 PDF. Visual inspection of pages 1-3 and 10 verified the 2018 temporary alguacil work pool, school certificate or equivalent, driving permit B1 as worded in the bases, required Basque PL1, a twenty-calendar-day period from publication, and six common exam topics. The process is historical and closed; no absolute closing date or fixed vacancy is inferred. The PDF has no extractable text, so the scraper verifies its exact SHA-256 and the page link. The other municipal cleaner process, current openings and the pool's current validity are outside scope. The earlier discovery snapshot predates this source; a focused audit observed this one historical record, not full municipal coverage."
+    },
+    "officialEmploymentUrl": "https://www.izurtza.eus/es-ES/Ayuntamiento/Ofertas-trabajo/Paginas/AlguacilesdelAyuntamientodeIzurtza.aspx",
+    "siteCheckedAt": "2026-12-08",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-08",
+      "calls": 1,
+      "sourceIds": ["izurtza-alguacil-pool-2018"],
+      "matching": "Focused audit of the single verified historical pool against the one-call scraper output; partial presence only, not complete municipal coverage."
     }
   },
   {
