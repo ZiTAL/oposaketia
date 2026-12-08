@@ -22204,11 +22204,11 @@
     "name": "Meñaka",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48064",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["menaka-stabilization-2023"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22218,6 +22218,24 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:22:08.928Z",
       "candidates": []
+    },
+    "officialEmploymentUrl": "https://www.xn--meaka-pta.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.xn--meaka-pta.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+      "outcome": "verified-three-historical-stabilization-calls",
+      "sitemapUrl": "https://www.xn--meaka-pta.eus/sitemap0.xml",
+      "processUrls": [
+        "https://www.xn--meaka-pta.eus/es-ES/Tramites/Paginas/ope-auxiliar-administrativo.aspx",
+        "https://www.xn--meaka-pta.eus/es-ES/Tramites/Paginas/ope-auxiliar-bibliotecario.aspx",
+        "https://www.xn--meaka-pta.eus/es-ES/Tramites/Paginas/ope-operario-servicios-multiples.aspx"
+      ],
+      "boeNoticeUrl": "https://boe.es/boe/dias/2023/03/27/pdfs/BOE-A-2023-7814.pdf",
+      "boeNoticeSha256": "96023d57b06cc8c43774999d1ff89a39994a9daccedc9119568a1438fb434cad",
+      "bobBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2022/12/28/II-5915_cas.pdf",
+      "bobCorrectionUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2023/02/03/II-358_cas.pdf",
+      "note": "The municipal homepage and sitemap were accessible. The sitemap exposed the stabilization portal missed by earlier generic discovery. The portal and all three process pages were directly readable and link BOE-A-2023-7814, whose PDF signature, text and SHA-256 were verified. The BOE confirms three distinct free-turn merit-contest places. Municipal process pages state 28/03/2023 to 27/04/2023, with PL2P for administrative assistant, PL2NP for library assistant and PL1NP for multiple-services employee; they also list later appointments. Both linked Bizkaia bases PDFs returned HTTP 200 text/html access-control pages rather than PDF files on 08/12/2026, so education, other entry requirements and syllabus are not extracted. The portal summary incorrectly shows the same start and end date; the individual pages are used for deadlines. Coverage is limited to these closed historical processes; the news archive also contains a separate 2019 summer-camp monitor offer, and current vacancies are not established. The prior recordEvidence is a historical catalogue snapshot."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
