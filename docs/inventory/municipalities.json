@@ -20893,6 +20893,16 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-elorrio-arquitecto-tecnico-o-arquitecta-tecnica/webivap00-a3lanesk/es/",
+      "outcome": "official-historical-call-found-bases-not-reliably-machine-accessible",
+      "officialCallNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12572",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/06/04/II-2999_cas.pdf",
+      "basesSha256": "923e9a8ef881695dbcb450251f4cbf7fbecf0680b5d5a18e6616ad8f5c00830a",
+      "municipalWebsiteUrl": "https://www.elorrio.eus/",
+      "note": "The official IVAP employment record returned HTTP 200 and links the BOB 104/2026 bases. BOE-A-2026-12572 confirms Elorrio's one open-turn technical architect post, published on 10 June 2026, with a relative application period of 20 working days. The BOB II-2999 PDF was retrieved as a PDF (HTTP 200, SHA-256 above) with a browser user agent and its first pages identify the municipal call, decree 335/2026, and the complete bases. IVAP records the historical application period as 11 June to 8 July 2026, now closed. A request using the scraper's undici user agent instead received an HTTP 200 human-verification HTML page at the same BOB PDF URL, so the existing PDF-verifying client cannot reliably ingest the bases. The municipality's directory-listed www.elorrio.eus site failed normal TLS certificate validation in this environment; its homepage was reachable only with certificate verification disabled and did not reveal a current employment listing in the fetched HTML. No scraper or catalogue call was added. The November no-link-found discovery and seven Euskadi catalogue matches are partial evidence, not proof of complete municipal coverage; other calls and current vacancies remain unreviewed."
     }
   },
   {
