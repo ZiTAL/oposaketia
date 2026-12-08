@@ -21667,11 +21667,13 @@
     "name": "Larrabetzu",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48052",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "larrabetzu-services-2018"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -21689,7 +21691,20 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T10:03:21Z",
+      "url": "https://www.larrabetzu.eus/es-ES/Servicios/Empleo/Paginas/default.aspx",
+      "outcome": "connected-partial",
+      "callUrl": "https://www.larrabetzu.eus/es-ES/Servicios/Empleo/Paginas/ConvocatoriadeBolsadeTrabajodeOperariodeServiciosMultiples.aspx",
+      "basesUrl": "https://www.larrabetzu.eus/es-ES/Servicios/Empleo/2018_Operario_Servicios_Multiples/Bolsa%20de%20Trabajo%20Operario%20de%20Servicios%20Multiples%20II-2076_cas.pdf",
+      "basesSha256": "9c184c569668cffeac9559b2efc88800cc6df89ba95351eb2d7a9330eed637cb",
+      "suspensionUrl": "https://www.larrabetzu.eus/es-ES/Servicios/Empleo/2018_Operario_Servicios_Multiples/lan%20poltsa%20prozedura%20gelditu.pdf",
+      "suspensionSha256": "4b8435193c6c6e38e104f3289075462f3d839d6e23685a529e3b2fae5c4ad1b1",
+      "note": "The municipal employment index and linked services-worker pool page returned HTTP 200. The page links the official BOB 90/2018 bases PDF and municipal suspension notice, both retrieved as PDF and verified by SHA-256; their first pages were visually inspected because text extraction yields no text. BOB notice II-2076 confirms a 2018 work-pool call for multi-service workers. The municipal notice dated 4/12/2018 suspended selection due to tribunal composition deficiencies and cancelled the 11/12/2018 exam. A later resumption, final pool and present validity were not verified. The index also links an older cleaner pool; it does not display the 2026 administrative pool found in BOB 69/2026, whose direct PDF was inaccessible during this review. The previous homepage no-link discovery is superseded by direct review of this employment index. This connector covers only the verified 2018 process, not all municipal calls or present vacancies."
+    },
+    "officialEmploymentUrl": "https://www.larrabetzu.eus/es-ES/Servicios/Empleo/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-08T10:03:21Z"
   },
   {
     "id": "municipality-laukiz",
