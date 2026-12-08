@@ -20528,12 +20528,14 @@
     "name": "Zeanuri",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48024",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zeanuri-peoi-2022"
+    ],
+    "note": "IVAPen argitaratutako 2022ko peoi-deialdi historikoa eta BOBeko oinarri espezifikoak egiaztatuta; estaldura partziala. Udaleko enplegu-izapideen orriak HTTP 403 eman du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.832Z",
@@ -20544,10 +20546,26 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-08",
+      "calls": 1,
+      "sourceIds": [
+        "zeanuri-peoi-2022"
+      ],
+      "matching": "Focused inventory audit against the single-call Zeanuri scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/enplegu_publiko/peoi/zeanuri/webivap00-a3lanesk/eu/",
+      "outcome": "historical-municipal-call-and-bases-verified-partial-coverage",
+      "siteUrl": "https://www.zeanuri.eus/",
+      "municipalEmploymentUrl": "https://www.zeanuri.eus/eu-ES/Izapideak/Orriak/lista-procedimientos.aspx?mode=category&category=Empleo",
+      "basesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/zeanuri_peoi/eu_def/adjuntos/Zeanuri_Peoi.pdf",
+      "generalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/zeanuri_peoi/es_def/adjuntos/Zeanuri_Peoi_orokorrak.pdf",
+      "robotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "robotsSha256": "4d21decedc90f0c34565e144f104e64bb39a36e458ce1fd47bf5184b284e3c88",
+      "basesSha256": "f9201bd7bd7e739cc645b518a1737e3f74fdf1e65e38a0e2d85e77adee256454",
+      "generalBasesSha256": "939eaeef38621ab2f1cb862b95cac566e64ae115c2944c973f7d0b873c2a58cd",
+      "note": "IVAPen Zeanuriko Udalaren Peoi fitxa (HTTP 200) egiaztatu da: 2023-12-04tik 2024-01-04ra arteko eskabide-epea eta oinarri espezifikoetarako eta orokorretarako estekak ditu. BOB 248/2022ko oinarri espezifikoen PDF ofiziala (HTTP 200) eta oinarri orokorrak (HTTP 200) zuzenean irakurri dira HTTPS ziurtagiria egiaztatuta. Oinarri espezifikoek AP taldeko lan-kontratuko peoi-plaza finko bat, txanda irekiko lehiaketa-oposizioa, eskolatze-ziurtagiria, derrigorrezko PL1, B gidabaimena eta I. eranskineko temarioa jasotzen dituzte. IVAPeko robots.txt-ek kontsultatutako bideak baimentzen ditu. Udalaren hasierako orria HTTP 200 da; IVAPek lotutako udaleko enplegu-izapideen orriak HTTP 403 eman du. 2026-10-23ko BOBeko II-5417_cas.pdf helbideak gizakiaren egiaztapen-orria itzuli du, ez PDFa; beraz 2026ko enplegu-eskaintzaren xehetasunak eta ondorengo deialdiak ez dira konektorean sartu. Konektoreak itxitako deialdi historiko bakarra estaltzen du; ez du udaleko gainerako prozesuen edo gaurko lanpostu hutsen estaldura osoa frogatzen."
     }
   },
   {
