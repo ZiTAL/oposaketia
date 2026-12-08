@@ -20775,6 +20775,15 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.etxebarri.eus/es-ES/Ayuntamiento/Empleo-Publico/Paginas/default.aspx",
+      "outcome": "official-employment-page-found-bases-not-securely-verifiable",
+      "verifiedCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/tecnicoa-del-area-sociocultural-deportes/webivap00-a3lanesk/es/",
+      "officialCallNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9553",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/09/II-513_cas.pdf",
+      "note": "Udalaren enplegu-orri ofiziala aurkitu da: 2026ko Kirol Arloko teknikariaren prozesua eta oinarrien, akats-zuzenketen eta ondorengo iragarkien estekak erakusten ditu. Udal-domeinuko HTTPS ziurtagiriaren egiaztapenak huts egiten du; orria TLS egiaztapena desgaituta bakarrik irakurri ahal izan da, eta bertako PDFak ez dira agiri egiaztatu gisa erabili. IVAPeko fitxa ofiziala HTTP 200 bidez irakurri da (SHA-256: 4707d1144ea4cdeaf71946c16b14cfb8407114ecfddccf506a87f5b625307e30) eta Etxebarriko Udalaren A2 mailako Kirol Arloko teknikariaren plaza bakarra eta 2026-05-04tik 2026-05-29ra arteko izen-emate historikoa erakusten ditu. BOE-A-2026-9553 ebazpen ofizialak deialdia, txanda libreko lehiaketa-oposizioa eta BOB 26/2026ko oinarriak zein BOB 40/2026ko zuzenketa berresten ditu. IVAPek lotutako BOBeko oinarri PDFaren GET eskaerak HTTP 200 baina gizakiaren egiaztapenerako HTML orria itzuli du, ez PDFa. Horregatik, oinarriak, zuzenketak, baldintza zehatzak eta gai-zerrenda ezin izan dira modu fidagarrian egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Aurreko 'no-link-found' aurkikuntza automatikoa zaharkituta dago. Zuzeneko estaldurak pending jarraitzen du; berrikuspenak ez ditu gainerako udal-deialdiak edo gaurko lanpostu hutsak estaltzen."
     }
   },
   {
