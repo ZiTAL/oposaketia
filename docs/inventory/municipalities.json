@@ -22462,7 +22462,7 @@
     "officialCode": "48070",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["aulesti-peon-2022"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22472,6 +22472,16 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:22:19.052Z",
       "candidates": []
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/aulesti_peoi/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/aulesti_peoi/es_def/index.shtml",
+      "outcome": "verified-single-historical-call-via-ivap",
+      "basesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/aulesti_peoi/es_def/adjuntos/Aulesti_peoi.pdf",
+      "basesSha256": "b17de3d5be06fe3d1bb4385b44310aa2fea8c41e4db1ff59205327a5113256be",
+      "note": "The municipal homepage returned HTTP 200 over verified HTTPS, but the prior municipal portal discovery found no employment link; full municipal employment coverage is unverified. The official IVAP employment record returned HTTP 200 and links the BOB 248/2022 bases PDF (HTTP 200, SHA-256 recorded above). IVAP identifies one peon post and applications from 15/12/2023 to 15/01/2024. The BOB bases confirm one AP labour post, open competition-examination, a school certificate or equivalent, and eight syllabus topics in annex I. PL1 has no preceptivity date and is explicitly not a provision requirement for this post; euskera is a merit. The focused scraper covers only this closed historical call. Other municipal processes and current vacancies remain unverified. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

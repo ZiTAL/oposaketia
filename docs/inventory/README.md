@@ -1,5 +1,25 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Aulesti: 2022ko peoi plaza egonkortzea (2026-12-08)
+
+[IVAPeko enplegu-fitxak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/aulesti_peoi/es_def/index.shtml)
+(HTTP 200; SHA-256 `e3555d6841b85d2ac55c853c4bf4d7cf54919933e2d230ec49583fa4efacf5a4`)
+[BOB 248/2022ko oinarri orokorrak, bereziak eta gai-zerrenda](https://www.ivap.euskadi.eus/contenidos/empleo_publico/aulesti_peoi/es_def/adjuntos/Aulesti_peoi.pdf)
+lotzen ditu (HTTP 200; SHA-256
+`b17de3d5be06fe3d1bb4385b44310aa2fea8c41e4db1ff59205327a5113256be`).
+Oinarri bereziek AP taldeko peoiaren lan-kontratuko plaza bakarra deitzen dute,
+txanda irekiko lehiaketa-oposizioz. Eskolatze-ziurtagiria edo baliokidea
+eskatzen dute. PL1ek ez du derrigortasun-datarik eta ez da postua betetzeko
+baldintza; euskara merezimendua da. I. eranskinean zortzi azterketa-gai daude.
+IVAPeko fitxaren arabera, eskabide-epea 2023-12-15etik 2024-01-15era izan zen.
+
+`aulesti-peon-2022` konektoreak PDFaren hasha eta edukia egiaztatzen ditu eta
+deialdi historiko itxi hori bakarrik jasotzen du. Udalaren hasierako orria
+HTTPS egiaztatuarekin iritsi zen, baina aurreko atari-bilaketak ez zuen
+enplegurako estekarik aurkitu. [IVAPeko `robots.txt`](https://www.ivap.euskadi.eus/robots.txt)
+fitxategiak kontsultatutako bideak baimentzen ditu. Udaleko gainerako
+deialdiak eta gaurko lanpostu hutsak ez dira egiaztatu.
+
 ## Mungia: 2023ko modernizazio teknikariaren deialdi zuzendua (2026-12-08)
 
 [Udalaren enplegu-orriak](https://www.mungia.eus/lan-eskaintza-publikoa)
