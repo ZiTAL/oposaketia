@@ -22307,6 +22307,18 @@
       "checkedAt": "2026-11-18T08:22:12.028Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.morga.eus/eu-ES/Baliabideak/Albisteak/Orriak/ELAYUNTAMIENTODEMORGAOFERTAUNPUESTODETRABAJOENLABIBLIOTECAMUNICIPAL,QUEAMPLIAR%C3%81ELSERVICIOEXISTENTEYENELQUEELEUSKERASER%C3%81PRIO.aspx",
+      "outcome": "historical-municipal-offer-and-poster-verified-scraper-blocked-by-tls",
+      "municipalSitemapUrl": "https://www.morga.eus/sitemap0.xml",
+      "officialPosterUrl": "https://www.morga.eus/es-ES/Recursos/Noticias/Documents/LIBURUTEGIRAKO%20PERTSONALA.pdf",
+      "officialPosterSha256": "f456a2d236d9a42f22352670fc5867be884606c78c4b62091fa60db1038c30e2",
+      "laterEmploymentNewsUrl": "https://www.morga.eus/eu-ES/Baliabideak/Albisteak/Orriak/20251030-lan-eskaintzak.aspx",
+      "boeHistoricalCallUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2016-6177",
+      "note": "The directory-listed municipal site, robots.txt and sitemap returned HTTP 200 only with TLS certificate verification disabled; a verified HTTPS request failed certificate validation, and Node fetch timed out. The sitemap exposed no dedicated municipal employment index. It does link the council's 17/10/2014 library hiring news item, whose linked municipal poster returned PDF bytes and was SHA-256 checked. This is a closed historical curriculum-submission offer, not evidence of a current vacancy. The 30/10/2025 'Lan eskaintzak' news item links two regional Ibili Ibilian Lanbide offers with ARRATZU in their URLs; it does not establish Morga as the hiring body. The official BOE notice BOE-A-2016-6177 also confirms a historical internal-promotion Administrative call and points to full bases in BOB 104/2016, but those bases were not verified here. No reliable unattended municipal scraper can use the current TLS endpoint, and the isolated historical items do not establish complete coverage. No current call, requirements, syllabus, or deadline is inferred."
+    },
+    "siteCheckedAt": "2026-12-08",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
