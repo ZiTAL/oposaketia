@@ -9817,6 +9817,32 @@ Udalaren `.eus` hasierako orriak HTTP 403 eman du; direktorioan agertzen den
 `.com` domeinuak proxyaren CONNECT 502 erantzuna eman du. Horregatik, zuzeneko
 udal-atari osoaren estaldura ez dago egiaztatuta.
 
+## Garai: 2022ko egonkortze-deialdiko bi plaza (2026-12-08)
+
+[Udalaren egonkortze-orriak](https://www.garai-udala.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx)
+(HTTP 200; SHA-256: `ddb0fea03cbb93c1a059ac799f54d3c3db825f08dfadceece271d3b8b9ff769a`)
+garbitzailearen eta peoiaren deialdiak eta BOB 244/2022ko oinarriak lotzen ditu.
+[BOE-A-2023-9665 iragarkiak](https://boe.es/diario_boe/txt.php?id=BOE-A-2023-9665)
+(HTTP 200) `garai-udala.eus` udal-webgunea eta bi plaza horiek berresten ditu.
+Udalak lotutako BOBeko PDFaren URLak HTTP 200rekin HTML erronka itzuli du;
+ez da PDF gisa erabili. [Euskadiko enplegu-fitxak](https://www.euskadi.eus/empleo_publico/operarioa-de-limpieza/web01-sedeopec/es/)
+lotzen duen [BOBeko oinarrien kopia ofiziala](https://www.euskadi.eus/contenidos/empleo_publico/garai_opera_limpie/es_def/adjuntos/basesgarai.pdf)
+65 orrialdeko benetako PDFa da (HTTP 200; SHA-256:
+`1fb084905a06c47803403e4986d251d9f4bc0cc15a51175419fe9ed974b39467`).
+
+Oinarriek txanda irekiko lan-kontratu finkoko bi plaza deitzen dituzte, bana
+garbitzaile eta peoi kategorietan, merezimendu-lehiaketaz. Garbitzailearen
+lanaldia % 22,86koa da eta peoiarena osoa. Biek eskola-ziurtagiria edo
+baliokidea eta 1. hizkuntza-eskakizun prezeptiboa dituzte; ez dago azterketako
+gai-zerrendarik. BOEk hogei egun balioduneko epe erlatiboa ezartzen du
+2023-04-20ko argitalpenaren biharamunetik; ez da azken egun absoluturik
+kalkulatu. Bi deialdiak historikoak eta itxiak dira. `garai-stabilization-2022`
+konektoreak bi hauek bakarrik estaltzen ditu, ez udalaren enplegu-orri guztiak
+edo egungo hutsuneak. Udaleko `robots.txt` fitxategiak kontsultatutako orria
+baimentzen du; Euskadikoak ez du PDFaren bidea baztertzen. HTTPS ziurtagiriak
+egiaztatuta kontsultatu dira. Direktorioko `.org` helbide zaharrak ziurtagiri-
+errorea eman du.
+
 ## Ayala / Aiara: 2024ko bitarteko idazkaritza-kontu-hartzailetzako lan-poltsa (2026-12-04)
 
 [BOTHA 73/2024ko 2024-02087 iragarki ofizialak](https://www.araba.eus/botha/Boletines/2024/073/2024_073_02087_C.pdf)

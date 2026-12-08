@@ -21146,12 +21146,14 @@
     "name": "Garai",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48039",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "garai-stabilization-2022"
+    ],
+    "note": "2022ko garbitzaile eta peoi plazen udal-deialdi historikoak eta oinarri ofizialak egiaztatuta; estaldura partziala. Direktorioko .org helbidea ezin izan da ziurtagiri baliozkoarekin kontsultatu; BOEk aipatutako .eus webguneak funtzionatzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.834Z",
@@ -21163,10 +21165,22 @@
       "error": "fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-08",
+      "calls": 2,
+      "sourceIds": [
+        "garai-stabilization-2022"
+      ],
+      "matching": "Focused inventory audit against the two-call Garai scrape export; observed records prove partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.garai-udala.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+      "outcome": "two-historical-municipal-calls-and-bases-verified",
+      "municipalPageSha256": "ddb0fea03cbb93c1a059ac799f54d3c3db825f08dfadceece271d3b8b9ff769a",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/garai_opera_limpie/es_def/adjuntos/basesgarai.pdf",
+      "basesSha256": "1fb084905a06c47803403e4986d251d9f4bc0cc15a51175419fe9ed974b39467",
+      "boeUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-9665",
+      "note": "The BOE notice identifies www.garai-udala.eus as the municipal website. Its Proceso de Estabilización de Empleo page returned HTTP 200 and links the cleaning-worker and peon calls plus BOB 244/2022 bases. The linked BOB host returned HTTP 200 with an HTML challenge, not a PDF, but Euskadi's official employment record links an accessible 65-page copy of the same BOB II-5823 bases (HTTP 200, SHA-256 above). The bases approve and call one open-turn fixed-labor cleaning-worker post (22.86% hours, PL1 preceptive since 07/07/2001) and one open-turn fixed-labor peon post (full time, PL1 preceptive since 27/12/2010), both by merit competition. They require a school-attendance certificate or equivalent; no exam syllabus is published. BOE-A-2023-9665 returned HTTP 200 and states twenty working days from the day after 20/04/2023 publication; no absolute deadline is inferred. Both processes are historical and closed. The municipality's robots.txt returned HTTP 200 and does not disallow the reviewed page; Euskadi's robots.txt does not disallow the PDF path. TLS verification was active. The old directory-listed www.garaikoudala.org failed certificate verification. The scraper covers only these two historical calls, not the entire municipal employment site or current vacancies."
     }
   },
   {
