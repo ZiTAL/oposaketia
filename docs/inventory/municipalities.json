@@ -22376,7 +22376,7 @@
     "officialCode": "48068",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["mundaka-coordinator-2025"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22387,6 +22387,21 @@
       "checkedAt": "2026-11-18T15:01:09.019Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "officialEmploymentUrl": "https://www.mundaka.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.mundaka.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+      "outcome": "verified-single-historical-municipal-call",
+      "noticeUrl": "https://www.mundaka.eus/es-ES/Tramites/Documents/20251111-anuncio-bob-6482-cas.pdf",
+      "noticeSha256": "ae15f649d41cc98a8edb5b144e4e14f9e7ac15b9e899316b0d2f70d29db75359",
+      "specificBasesUrl": "https://www.mundaka.eus/es-ES/Tramites/Documents/20251111-bases-especificas.pdf",
+      "specificBasesSha256": "ff143ece5000a27e85d6cbd36e3f81c7a03e1fce8f85a547d88ebe2bda21dfac",
+      "generalBasesUrl": "https://www.mundaka.eus/es-ES/Tramites/Documents/20251111-bases-generales.pdf",
+      "generalBasesSha256": "b46dd0a43028c41dfe86194cf27ee42e75dbd81e1d0c504c140e765e0a793fb8",
+      "ivapUrl": "https://www.ivap.euskadi.eus/empleo_publico/coordinadora-cultural-y-deportivo/webivap00-a3lanesk/es/",
+      "note": "The municipal employment page, robots.txt and three linked PDFs responded over verified HTTPS. The page labels the 2025 coordinator process 'Convocatoria actual' but explicitly dates applications 02/12/2025–31/12/2025; the IVAP public employment record agrees. The municipal copy of BOB 224/2025 and specific bases confirm one cultural and sports coordinator post, open competition and the Bachiller/FPII or equivalent qualification; the specific bases state PL3 with preceptivity date 30/05/1997. The focused scraper revalidates the notice and specific bases by SHA-256 and reports a closed call. The page also lists older processes, including a previous coordinator call marked without effect; these and other municipal employment notices are outside this source. The directory's mundaka.org reference has a certificate error, while mundaka.eus is the current responding municipal site. The prior employmentDiscovery and recordEvidence remain historical snapshots; no current vacancy or full municipal coverage is inferred."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
