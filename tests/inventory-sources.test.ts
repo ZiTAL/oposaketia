@@ -7,8 +7,21 @@ import { parseTerritorialDetail } from '../scripts/scrapers/emploi-territorial';
 import { parseIvapList } from '../scripts/scrapers/ivap';
 import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scripts/scrapers/busturia-animador-2025';
 import {PORTUGALETE_BASES,PORTUGALETE_DETAIL,parsePortugaleteDumper2026} from '../scripts/scrapers/portugalete-dumper-2026';
+import {ERRIGOITI_BASES,ERRIGOITI_DETAIL,parseErrigoitiOperario2026} from '../scripts/scrapers/errigoiti-operario-2026';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Errigoiti accepts only the indexed call with its verified municipal bases',()=>{
+  const index=`<a href="${ERRIGOITI_DETAIL}">Una plaza de operario de servicios múltiples</a>`;
+  const detail=`<a href="${ERRIGOITI_BASES}">Bases (PDF 711KB)</a>`;
+  const bases='Ayuntamiento de Errigoiti BOB-2026a151-(II-4318) 1 plaza de Empleado/a de servicios múltiples Concurso-oposición libre';
+  const sha='1fa5c3d6cca90082c36b68ca1284388406ba04b0a64048c8ea0e90159f232333';
+  const call=parseErrigoitiOperario2026(index,detail,bases,sha,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,null);assert.equal(call.places,1);
+  assert.equal(call.documents[0].sha256,sha);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parseErrigoitiOperario2026(index,detail,bases,'changed',now));
+  assert.throws(()=>parseErrigoitiOperario2026('<a href="/other">Other</a>',detail,bases,sha,now));
+});
 
 test('Portugalete keeps the Dumper application closed and requires its original bases',()=>{
   const index=`<a href="${PORTUGALETE_DETAIL}">Operario/a Conductor/a Dumper</a>`;

@@ -58,6 +58,7 @@ import {scrapeMenakaStabilization2023} from './scrapers/menaka-stabilization-202
 import {scrapeMuxikaPools2021} from './scrapers/muxika-pools-2021';
 import {scrapeBusturiaAnimador2025} from './scrapers/busturia-animador-2025';
 import {scrapePortugaleteDumper2026} from './scrapers/portugalete-dumper-2026';
+import {scrapeErrigoitiOperario2026} from './scrapers/errigoiti-operario-2026';
 import {scrapeMundakaCoordinator2025} from './scrapers/mundaka-coordinator-2025';
 import {scrapeKarrantzaTractor2025} from './scrapers/karrantza-tractor-2025';
 import {scrapeArrankudiagaSecretary2025} from './scrapers/arrankudiaga-secretary-2025';
@@ -511,6 +512,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'muxika-pools-2021':()=>scrapeMuxikaPools2021(client,now),
           'busturia-animador-2025':()=>scrapeBusturiaAnimador2025(client,now),
           'portugalete-dumper-2026':()=>scrapePortugaleteDumper2026(client,now),
+          'errigoiti-operario-2026':()=>scrapeErrigoitiOperario2026(client,now),
           'mundaka-coordinator-2025':()=>scrapeMundakaCoordinator2025(client,now),
           'karrantza-tractor-2025':()=>scrapeKarrantzaTractor2025(client,now),
           'arrankudiaga-secretary-2025':()=>scrapeArrankudiagaSecretary2025(client,now),
