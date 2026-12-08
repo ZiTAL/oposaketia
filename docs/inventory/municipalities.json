@@ -22421,7 +22421,7 @@
     "officialCode": "48069",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["mungia-modernization-2023"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22432,6 +22432,19 @@
       "checkedAt": "2026-11-18T15:01:09.256Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "officialEmploymentUrl": "https://www.mungia.eus/lan-eskaintza-publikoa",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.mungia.eus/lan-eskaintza-publikoa",
+      "outcome": "verified-single-historical-call-via-euskadi",
+      "officialCallUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/munguia_tecnico_modernizacion/es_def/index.shtml",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/munguia_tecnico_modernizacion/es_def/Munguia__tecnico_modernizacion_cas_generales-y-especificas.pdf",
+      "basesSha256": "f696af7a6c006f13e1b64e6d7177bff3f3ea8d75917f233ce18041d6f802ea7d",
+      "convocaUrl": "https://mungia.convoca.online/",
+      "sedeUrl": "https://sede.mungia.eus/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO",
+      "note": "The municipal employment page was identified through the municipality's own site and links to Convoca for calls and documents; direct HTTPS access to that page returned HTTP 403. Convoca returned HTTP 200 but its initial HTML is a JavaScript application with unresolved templates, so no individual call or documents were verified there. The municipal electronic office returned HTTP 200 and listed employment publications, but its list entries alone do not identify a complete call and bases. The official Euskadi employment record returned HTTP 200 and links the 24-page BOB 212/2023 corrected bases PDF (HTTP 200, SHA-256 recorded above). The record confirms one 2023 modernization and technological transformation technician call and applications from 15/11/2023 to 14/12/2023. The corrected BOB bases supersede the September 2023 publications, specify an A1 post, open competition-examination, an Informatics or Telecommunications Engineering degree or equivalent, mandatory PL4 with the stated PL3 fallback, and a general and specific syllabus in annex I. The focused scraper covers only this closed historical call. Other municipal processes and current vacancies are unverified. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

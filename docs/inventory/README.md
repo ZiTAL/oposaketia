@@ -1,5 +1,33 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Mungia: 2023ko modernizazio teknikariaren deialdi zuzendua (2026-12-08)
+
+[Udalaren enplegu-orriak](https://www.mungia.eus/lan-eskaintza-publikoa)
+Convoca plataformara bidaltzen du deialdien eta agirien bila. Udal-orria
+HTTP 403rekin itzuli zen zuzeneko HTTPS kontsultan; [Convoca](https://mungia.convoca.online/)
+HTTP 200rekin baina datuak kargatu gabeko JavaScript txantiloi gisa iritsi zen.
+[Udalaren egoitza elektronikoko enplegu-taulak](https://sede.mungia.eus/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO)
+HTTP 200rekin argitalpen-zerrenda erakutsi zuen, baina ez deialdi zehatzaren
+oinarriak eta baldintzak batera.
+
+[Euskadiko enplegu-fitxak](https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/munguia_tecnico_modernizacion/es_def/index.shtml)
+(HTTP 200; SHA-256 `d326b390ac40960a6a00058290c8e41a96d4118be66e517391218cb46c86cf9c`)
+[BOB 212/2023ko oinarri zuzenduak eta gai-zerrenda](https://www.euskadi.eus/contenidos/empleo_publico/munguia_tecnico_modernizacion/es_def/Munguia__tecnico_modernizacion_cas_generales-y-especificas.pdf)
+lotzen ditu (HTTP 200, 24 orrialde; SHA-256
+`f696af7a6c006f13e1b64e6d7177bff3f3ea8d75917f233ce18041d6f802ea7d`).
+Oinarriek 2023ko irailaren argitalpenak indarrik gabe uzten dituzte, eta A1
+taldeko modernizazio eta eraldaketa teknologikoko teknikari-plaza bakarra
+deitzen dute txanda irekiko lehiaketa-oposizioz. Informatikako edo
+Telekomunikazioetako Ingeniaritzako gradua edo baliokidea eta derrigorrezko
+PL4 eskatzen dituzte; inork PL4 egiaztatzen ez badu, PL3ko salbuespena dago.
+I. eranskinean gai-zerrenda orokorra eta espezifikoa daude. Euskadiko fitxaren
+arabera, eskabide-epea 2023-12-14an amaitu zen. `mungia-modernization-2023`
+konektoreak PDFaren hasha eta edukia egiaztatzen ditu eta deialdi historiko
+hori bakarrik jasotzen du. Lan-poltsaren gaurko indarraldia, udaleko beste
+deialdiak eta egungo lanpostu hutsak ez dira egiaztatu. [Euskadiko
+`robots.txt`](https://www.euskadi.eus/robots.txt) fitxategiak kontsultatutako
+bideak baimentzen ditu.
+
 ## Lemoa: 2022ko hiru peoi plazen egonkortzea (2026-12-08)
 
 [Euskadiko enplegu-fitxak](https://www.euskadi.eus/gobierno-vasco/-/empleo_publico/procesos-selectivos-de-estabilizacion-de-empleo-temporal/lemoa/www.lemoa.net)
