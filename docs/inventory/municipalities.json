@@ -20738,6 +20738,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.eakoudala.net/",
+      "outcome": "municipal-site-and-official-bases-inaccessible",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/enplegu_publiko/adminstrari-laguntzale-lan-poltsa-eako-udalan/webivap00-a2enpleg/eu/",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/08/20160823a160.pdf",
+      "note": "Erregistro ofizialak eta IVAPeko 2016ko Eako Udalaren administrari laguntzaileen lan-poltsaren fitxak www.eakoudala.net udal-webgunea identifikatzen dute. IVAPeko fitxa ofiziala irakurgarria da eta 2016/08/24-2016/09/12ko prozesu historikoa eta BOBeko oinarrietarako lotura erakusten ditu; ez du egungo deialdirik frogatzen. Udal-webguneko GET eskaerak Zscalerren blokeatze-orria itzuli du (aurreko aurkikuntzak HTTP 403 jaso zuen), eta web-irakurgailuak ere ezin izan du orria ireki; HEAD eskaeraren HTTP 200 erantzunak ez du edukia irakurgarria dela frogatzen. IVAPek lotutako BOBeko PDFak gizakiaren egiaztapen-orria itzuli du web-irakurgailuan, eta zuzeneko deskargaren konexioa berrezarri da; beraz, ezin izan dira hautaketa-oinarri ofizialak aztertu. Ez da udalaren enplegu-atari funtzionalik, egungo deialdirik edo deialdiari dagokion agiri ofizial irakurgarririk egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu, eta gaurko hutsuneen absentziarik ez da ondorioztatu."
     }
   },
   {
