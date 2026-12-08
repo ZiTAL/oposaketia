@@ -20666,30 +20666,51 @@
     "name": "Durango",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48027",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "durango-admin-pool-2020"
+    ],
+    "note": "Udalaren enplegu-ataria eta 2020ko administrari lan-poltsaren BOBeko oinarri ofizialak egiaztatu dira. Konektoreak amaitutako prozesu historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.833Z",
     "websiteFromDirectory": "www.durango-udala.net",
     "employmentDiscovery": {
-      "status": "unavailable",
-      "checkedAt": "2026-11-18T15:00:57.516Z",
-      "candidates": [],
-      "error": "The operation was aborted due to timeout"
+      "status": "candidates-found",
+      "checkedAt": "2026-12-08",
+      "candidates": [
+        {
+          "title": "Empleo público · Ayuntamiento de Durango",
+          "url": "https://www.durango.eus/es/empleo-publico"
+        }
+      ],
+      "note": "Erregistroko www.durango-udala.net helbideak denbora-muga gainditu du; udalaren www.durango.eus webgunea HTTP 200 da eta enplegu-ataria lotzen du."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 5,
+      "auditedAt": "2026-12-08",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "durango-admin-pool-2020"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "matching": "Focused inventory audit against the single-call Durango scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.durango.eus/es/empleo-publico",
+      "outcome": "verified-single-historical-municipal-pool-and-bases-partial-coverage",
+      "detailUrl": "https://www.durango.eus/es/convocatorias-finalizadas/-/asset_publisher/OqtbbIe44VzA/content/id/70966",
+      "detailSha256": "a3cd7be871847755b40ac00683372a10788b7ca5248b112308b76ac13bc1612b",
+      "basesUrl": "https://www.durango.eus/documents/36953/69113/Bases+BOB+n%C2%BA+108+de+9+de+junio+de+2020.pdf/bb37018c-3e00-d5a2-67c8-34ae62729412?t=1605522772046",
+      "basesSha256": "93191b27bfd2b8554a43cf3136246bcfba1615c84234d2a198848b87947f24d4",
+      "robotsUrl": "https://www.durango.eus/robots.txt",
+      "robotsSha256": "82c82b0406c98a3164c076499912c4fa75e750ecb1704ae5824d16a6870a8bff",
+      "note": "www.durango.eus hasierako orria, enplegu-ataria, amaitutako prozesuaren fitxa eta bertatik lotutako BOB 108/2020ko II-1637 oinarri PDFa HTTP 200 dira, HTTPS ziurtagiria egiaztatuta. PDFak 13 orrialde ditu eta administrari C1eko aldi baterako lan-poltsaren txanda irekiko lehiaketa-oposizioa, Batxiler edo Teknikari titulua edo baliokidea, derrigorrezko PL3a eta 30 gaiak jasotzen ditu. Oinarri aldatuek argitalpenaren biharamunetik hamar egun balioduneko epea ematen dute; ez da azken egun absolutua kalkulatu. Udal-fitxak prozesua amaitutakoen artean dauka. Lan-poltsa ez da plaza finko gisa zenbatu eta gaurko indarraldia ez da egiaztatu. Udalaren robots.txt fitxategiak kontsultatutako bideak baimentzen ditu. Erregistro ofizialeko www.durango-udala.net helbideak denbora-muga gainditu du; udalaren egungo www.durango.eus domeinua irakurri ahal izan da. Enplegu-atariak durango.convoca.online plataforma dinamikora bideratzen du; bertako beste deialdiak eta gaurko hutsuneak ez dira konektore honetan estaltzen. Scraper isolatuak fitxa bat eta zero gorabehera eman ditu; inbentario-auditoriak 895 sarreretatik Durango bakarrik parekatu du."
+    },
+    "officialEmploymentUrl": "https://www.durango.eus/es/empleo-publico",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-ea",
