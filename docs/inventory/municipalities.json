@@ -21453,6 +21453,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.gernika-lumo.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/Empleo.aspx",
+      "outcome": "official-employment-board-found-original-call-and-bases-not-verified",
+      "exampleNoticeUrl": "https://www.gernika-lumo.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/20260819-anuncio-01.aspx",
+      "exampleDocumentUrl": "https://www.gernika-lumo.eus/TablonDocumentos/20260919-contratacion-personal-fijo-ciencias-cas.pdf",
+      "exampleDocumentSha256": "93564ae4021e25a365c427a2ccaca272160fcf9ed94934611b21fed351239d59",
+      "note": "The municipal Empleo Público notice board returned HTTP 200 on 8 December 2026 and listed 248 notices in eight-item pages. Its first two pages (the latest 16 notices, dated May 2026 through October 2026 and December 2025 through February 2026) show appointments, definitive hiring decisions and later selection results, rather than an original public application call with bases. The linked municipal PDF above returned HTTP 200 and confirms a definitive hire for Profesor/a Sociolaboral (Ciencias), not a new call. The board listing is accessible, but its robots.txt is malformed: all Disallow directives are concatenated on one line, so the repository's robots parser does not recognize them. The directory-listed www.gernika-lumo.net host also failed TLS verification in this environment. Older notices were not exhaustively reviewed, so this does not establish an absence of historical calls. No original public call, application window, requirements or syllabus was verified here; no scraper or catalogue record was added. The earlier catalogue audit found no matching records, which does not establish that the municipality has no vacancies."
     }
   },
   {
