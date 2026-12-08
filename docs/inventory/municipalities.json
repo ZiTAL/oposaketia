@@ -21306,12 +21306,14 @@
     "name": "Gorliz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48043",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gorliz-gardeners-2025"
+    ],
+    "note": "2025eko lorezainen aldi baterako lan-poltsa bakarra egiaztatuta, udal-orria, BOBeko oinarriak eta behin betiko dekretua barne; udaleko gainerako deialdiak ez daude estalita. Direktorioko .eu domeinuaren TLS egiaztapenak huts egin du eta egiaztapenik gabeko eskaerak HTTP 401 itzuli du; .eus udal-webgunea eskuragarri dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -21321,6 +21323,21 @@
       "checkedAt": "2026-11-18T15:01:06.796Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.gorliz.eus/es-ES/Ciudadania/Trabajo-Empleo/EmpleoPublico/Paginas/default.aspx",
+      "outcome": "one-historical-municipal-pool-and-documents-verified",
+      "focusedAudit": "2026-12-08: one call matched municipality-gorliz from the Gorliz-only scrape export; this does not audit the complete catalogue.",
+      "activeIndexUrl": "https://www.gorliz.eus/es-ES/Ciudadania/Trabajo-Empleo/EmpleoPublico/Paginas/convocatorias-vigor.aspx",
+      "finishedIndexUrl": "https://www.gorliz.eus/es-ES/Ciudadania/Trabajo-Empleo/EmpleoPublico/Paginas/convocatorias-finalizadas.aspx",
+      "callUrl": "https://www.gorliz.eus/es-ES/Ciudadania/Trabajo-Empleo/EmpleoPublico/Paginas/bolsa-de-trabajo-para-jardineras.aspx",
+      "callPageSha256": "246fc8328de70882772eaa0c61807beddbf78bba2165e6dabadd418f339cbf9c",
+      "basesUrl": "https://www.gorliz.eus/es-ES/Ciudadania/Trabajo-Empleo/EmpleoPublico/2025jardineras/01-bases.pdf",
+      "basesSha256": "d4e2676343587f824ca04ea66d5d80c76cb3ba4e582754dff5f04ba59094567e",
+      "resolutionUrl": "https://www.gorliz.eus/es-ES/Ciudadania/Trabajo-Empleo/EmpleoPublico/2025jardineras/05-decreto-bolsa-jardineras.pdf",
+      "resolutionSha256": "ccface2ff633112e9d6b88c55479da9d277c3fefea0952306eaf74c884cbb55d",
+      "note": "The municipal .eus home page, employment landing page, current and finished listings, gardener-pool page, both linked PDFs, robots.txt and sitemap returned HTTP 200 with TLS verification active. The employment landing page links separate current and finished listings; the current listing includes the gardener pool among other entries. The official BOB 115/2025 bases create a temporary gardener pool by merits competition, reserve it to women, and close applications on 8 July 2025. No specific academic qualification or exam syllabus is required. The linked municipal decree confirms the pool was constituted in November 2025, but its current validity is not verified. The .eus robots.txt does not disallow the reviewed content paths. The directory-listed .eu domain failed TLS verification; exploratory requests with verification disabled to its home page, robots.txt and sitemap redirected to a login page and returned HTTP 401. Its direct employment coverage remains unavailable. This scraper covers only the verified 2025 pool, not the other municipal calls or full archive. The current-listing label does not establish an open application period or a current vacancy."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
