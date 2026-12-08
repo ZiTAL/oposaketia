@@ -21857,12 +21857,14 @@
     "name": "Lemoiz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48056",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lemoiz-admin-2021"
+    ],
+    "note": "Euskadiko 2021eko administrari-plaza historikoa eta BOBeko oinarri ofizialak egiaztatuta; estaldura partziala. Udal-webguneak HTTPS ziurtagiriaren egiaztapenean huts egin du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.837Z",
@@ -21874,11 +21876,28 @@
       "error": "fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "auditedAt": "2026-12-08",
+      "calls": 1,
+      "sourceIds": [
+        "lemoiz-admin-2021"
+      ],
+      "matching": "Focused inventory audit against the one-call Lemoiz scrape export. Observed records do not prove full municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.euskadi.eus/web01-sedeep/es/contenidos/empleo_publico/lemoiz_administrativa/es_def/index.shtml",
+      "outcome": "one-historical-call-and-official-bases-verified",
+      "pageSha256": "e3ba9c5350c8e567bd4815beef2e60a102c042ba19738b5e0daf2b1464ed5102",
+      "documents": [
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/lemoiz_administrativa/es_def/adjuntos/Bases_Lemoiz_Administrativa.pdf",
+          "sha256": "5d7ee52f0923a0052f27a2c4ac26040c97d18d86517e1cb4115078316b85f12c"
+        }
+      ],
+      "note": "Euskadi's official employment record returned HTTP 200 and links the BOB 40/2021 bases, which returned a genuine PDF with the recorded SHA-256. Both sources establish one C1 career civil-service Administrativo/a post by open-turn concurso-oposición. The bases require Bachiller or Técnico and preceptive PL2; annex III contains the official syllabus. The Euskadi record publishes applications from 12/03/2021 to 14/04/2021, so this is a closed historical call. Euskadi robots.txt permits both paths and TLS verification was active. Directory-listed www.lemoiz.eu and the redirected egoitza.lemoiz.eus failed TLS certificate validation. Other municipal calls and current vacancies are unverified."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/web01-sedeep/es/contenidos/empleo_publico/lemoiz_administrativa/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-lekeitio",
