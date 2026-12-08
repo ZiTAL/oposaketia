@@ -20616,27 +20616,50 @@
     "name": "Dima",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48026",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "dima-peon-2022"
+    ],
+    "note": "Udaleko lan-eskaintzen orria eta 2022ko egonkortzeko bi peoi-plazen deialdi historikoa, BOBeko oinarri orokor eta espezifikoekin eta BOEko iragarkiarekin egiaztatu dira. Konektoreak prozesu hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.833Z",
     "websiteFromDirectory": "www.dima.eus",
     "employmentDiscovery": {
-      "status": "no-link-found",
-      "checkedAt": "2026-11-18T08:20:26.364Z",
-      "candidates": []
+      "status": "candidates-found",
+      "checkedAt": "2026-12-08T03:15:40.453Z",
+      "candidates": [
+        {
+          "title": "Oferta pública de empleo · Convocatorias en vigor",
+          "url": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/Paginas/convocatorias-en-vigor.aspx"
+        }
+      ]
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "auditedAt": "2026-12-08T03:15:40.453Z",
+      "calls": 1,
+      "sourceIds": [
+        "dima-peon-2022"
+      ],
+      "matching": "Focused inventory audit against the single-call Dima scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/Paginas/convocatorias-en-vigor.aspx",
+      "outcome": "verified-single-historical-municipal-call-and-bases-partial-coverage",
+      "detailUrl": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/Paginas/vigor_plaza-peon-2022.aspx",
+      "generalBasesUrl": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/2022plazapeon/20230116-bases-generales.pdf",
+      "generalBasesSha256": "2dfa325709159a1e06a05bec5ea90331b29b60a56c8d49081f74ffbd6338b65d",
+      "specificBasesUrl": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/2022plazapeon/20230116-bases-especificas.pdf",
+      "specificBasesSha256": "a26e0377574c54cc3207c1662a93a6c1d693d5284dc7305c61d7c7d01fdd70e1",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-22911",
+      "note": "Udaleko sitemap.xml eta sitemap0.xml bidez enplegu-ataria aurkitu da; deialdien indizea eta peoi-plazaren fitxa HTTP 200 dira. Fitxak BOB 246/2022ko oinarri orokor eta espezifikoen PDF ofizialak lotzen ditu; biak HTTP 200 dira eta SHA-256 bidez finkatu dira. Oinarri espezifikoen II-5905 PDFa irudi bidezkoa da: 2. orrialdean eskolatze-ziurtagiria, B gidabaimena, derrigorrezkoa ez den PL1a eta lehiaketa-oposizioa egiaztatu dira; 7. orrialdeko I. eranskinean lau gai daude. BOE-A-2023-22911ek bi lan-kontratuko plaza finko eta hogei egun balioduneko epe erlatiboa berresten ditu. Azken egun absolutua ez da kalkulatu. 2022ko maiatzeko lan-eskaintzak merezimendu-lehiaketa aurreikusi zuen, baina ondorengo oinarriek eta BOEk lehiaketa-oposizioa diote. Indizeak 2022ko prozesua oraindik 'Convocatorias en vigor' atalean dauka; 2023ko eskabide-epea amaituta dago eta ez da gaurko lanpostu hutsa. BOBren zuzeneko webguneak gizakiaren egiaztapen-orria itzuli zuen, baina udalaren zerbitzarian dauden BOB PDF ofizialak irakurri ahal izan dira. Konektoreak deialdi historiko bakarra estaltzen du; ez ditu indizeko 2023ko eskaintza, hezitzaile-poltsa, artxiboko beste prozesuak edo gaurko hutsuneak estaltzen."
+    },
+    "officialEmploymentUrl": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/Paginas/convocatorias-en-vigor.aspx",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-durango",

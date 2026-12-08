@@ -1151,11 +1151,15 @@
       "id": "municipality-dima",
       "name": "Dima",
       "homepage": "https://www.dima.eus/",
-      "status": "no-link-found",
-      "candidates": [],
-      "checkedAt": "2026-11-18T08:20:26.364Z",
-      "fromCache": true,
-      "hash": "8b2da03ec45f1c2579ab685963f667b7188dd3908972b4812398efd08a4a099e"
+      "status": "candidates-found",
+      "candidates": [
+        {
+          "title": "Oferta pública de empleo · Convocatorias en vigor",
+          "url": "https://www.dima.eus/es-ES/Ayuntamiento/Oferta-Publica-Empleo/Paginas/convocatorias-en-vigor.aspx"
+        }
+      ],
+      "checkedAt": "2026-12-08T03:15:40.453Z",
+      "note": "Enlace verificado en el sitemap oficial y página HTTP 200; el índice aún clasifica como 'en vigor' una convocatoria de 2022 cuyo plazo de solicitud ya terminó."
     },
     {
       "id": "municipality-donostia-san-sebastian",
