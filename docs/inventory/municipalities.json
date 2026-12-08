@@ -22036,12 +22036,14 @@
     "name": "Markina-Xemein",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48060",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "markina-brigade-2026"
+    ],
+    "note": "2026ko udal brigadako bost peoi plazen deialdia eta BAOko oinarriak udal iragarki-taulan egiaztatuta; estaldura partziala. BOEko laburpena eta izen-emateko azken eguna ez dira egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.837Z",
@@ -22051,11 +22053,31 @@
       "checkedAt": "2026-11-18T08:21:55.884Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.markina-xemein.eus/eu-ES/Udala/Iragarkitaula/Orriak/default.aspx",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.markina-xemein.eus/eu-ES/Udala/Iragarkitaula/Orriak/default.aspx",
+      "outcome": "one-call-and-corrected-official-bases-verified",
+      "documents": [
+        {
+          "url": "https://www.markina-xemein.eus/eu-ES/Udala/Iragarkitaula/Documents/Udal%20brigadari%20atxikitako%20bost%20Peoi%20plaza%20lehiaketa-oposizio%20bidez%20jabetzan%20betetzeko%20hautaprobetarako%20deialdiaren%20oinarrien%20aldaketak%202026-05-04.pdf",
+          "sha256": "7e48bf920dd7a16af5a77266f7bd26d628401cbe5882d4365a0f029443adea92"
+        },
+        {
+          "url": "https://www.markina-xemein.eus/eu-ES/Udala/Iragarkitaula/Documents/Akats%20zuzenketa%20-%20Udal%20Brigadari%20atxikitako%205%20Peoi%20plaza%20lehiaketa-oposizio%20bidez%20betetzeko%20hautaprobetarako%20deialdiaren%20oinarriak%202026-06-22.pdf",
+          "sha256": "7a5e4a4964ef2b9fae0ba973952df6efc05f298264d070d2285ff352281122a0"
+        }
+      ],
+      "note": "The municipal notice board and page 2 returned HTTP 200 and directly linked both official BOB PDFs; the PDFs returned HTTP 200 with TLS verification active. BOB 81/2026 publishes the revised bases and ten-topic syllabus for five full-time fixed-labor brigade peón posts by open concurso-oposición. BOB 116/2026 republishes the corrected bases; these require Certificado de Escolaridad, preceptive PL1/B1 Euskera (with an assessment route), and driving licence B. The bases set twenty working days from the BOE extract, but no BOE extract or absolute closing date was verified; application status remains unconfirmed. The notice board includes other personnel notices, which are outside this source. This review does not establish full coverage or current vacancies."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-08",
+      "calls": 1,
+      "sourceIds": [
+        "markina-brigade-2026"
+      ],
+      "matching": "Focused inventory audit against the one-call Markina-Xemein scrape export. Observed records do not prove full municipal coverage."
     }
   },
   {
