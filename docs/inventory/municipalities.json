@@ -21711,12 +21711,14 @@
     "name": "Laukiz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48053",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "laukiz-cleaner-2022"
+    ],
+    "note": "2022ko garbitzaile plaza historikoa egiaztatuta, Eusko Jaurlaritzaren enplegu-fitxaren eta BOBeko bi PDFen bidez. Udalaren gainerako deialdien eta egungo lanpostuen estaldura ez dago egiaztatuta.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.836Z",
@@ -21726,6 +21728,18 @@
       "checkedAt": "2026-11-18T08:21:40.052Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T10:17:36Z",
+      "url": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/laukiz_garbitzaile/es_def/index.shtml",
+      "outcome": "historical-call-verified-partial",
+      "generalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/laukiz_garbitzaile/es_def/adjuntos/BASES_GENER_Laukiz.pdf",
+      "generalBasesSha256": "5a9297cc1600180f7b25c6b261cf5338522c360bbf8a88c9ccbd9fccd2dfd3ee",
+      "specificBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/laukiz_garbitzaile/es_def/adjuntos/Bases_espec_limp_Laukiz.pdf",
+      "specificBasesSha256": "a6d4b9af863a60e4897b67e6f33dd38ada82fdbbbda092618195d7c9088e3679",
+      "note": "The municipal homepage https://www.laukiz.eus/es-ES/Paginas/default.aspx returned HTTP 200 but its retrieved HTML exposed no employment link, consistent with the earlier no-link discovery. The official Euskadi employment record for Laukiz cleaner was retrieved directly and links the BOB 239/2022 general bases (II-5543) and cleaner-specific bases (II-5852); both PDFs were downloaded and their SHA-256 digests verified. The record gives an application window of 21/04/2023–19/05/2023. The specific bases confirm one E (AP) cleaner post, 80% working time, certificate of schooling or equivalent, a non-mandatory PL1, and selection by merit competition. The focused inventory audit matched one scraper call to Laukiz; it was run against a one-call catalogue and does not establish full coverage. This connector covers only that closed historical call. The municipal employment index, other calls, selection outcome and current vacancies were not verified; no absence of vacancies is inferred."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/laukiz_garbitzaile/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-08T10:17:36Z",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
