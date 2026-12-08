@@ -211,6 +211,7 @@ import {scrapeGaraiStabilization2022} from './scrapers/garai-stabilization-2022'
 import {scrapeLemoaPeon2022} from './scrapers/lemoa-peon-2022';
 import {scrapeLemoizAdmin2021} from './scrapers/lemoiz-admin-2021';
 import {scrapeLekeitioWorksHead2021} from './scrapers/lekeitio-works-head-2021';
+import {scrapeMallabiaAdmin2023} from './scrapers/mallabia-admin-2023';
 import {scrapeGatikaPeon2026} from './scrapers/gatika-peon-2026';
 import {scrapeZeanuriPeoi2022} from './scrapers/zeanuri-peoi-2022';
 import {scrapeZeberioLibrary2022} from './scrapers/zeberio-library-2022';
@@ -314,6 +315,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'lemoa-peon-2022':()=>scrapeLemoaPeon2022(client,now),
           'lemoiz-admin-2021':()=>scrapeLemoizAdmin2021(client,now),
           'lekeitio-works-head-2021':()=>scrapeLekeitioWorksHead2021(client,now),
+          'mallabia-admin-2023':()=>scrapeMallabiaAdmin2023(client,now),
           'gatika-peon-2026':()=>scrapeGatikaPeon2026(client,now),
           'gorliz-gardeners-2025':()=>scrapeGorlizGardeners2025(client,now),
           'guenes-admin-2026':()=>scrapeGuenesAdmin2026(client,now),

@@ -21950,12 +21950,14 @@
     "name": "Mallabia",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48058",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "mallabia-admin-2023"
+    ],
+    "note": "2023ko administrari-plazen egonkortze-deialdi historikoa, udal-fitxa eta BOBeko oinarriak egiaztatuta; estaldura partziala. Udalak eta Euskadik azken egun desberdinak erakusten dituzte.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.837Z",
@@ -21966,11 +21968,28 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "auditedAt": "2026-12-08",
+      "calls": 1,
+      "sourceIds": [
+        "mallabia-admin-2023"
+      ],
+      "matching": "Focused inventory audit against the one-call Mallabia scrape export. Observed records do not prove full municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.mallabia.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+      "outcome": "one-historical-call-and-official-bases-verified",
+      "pageSha256": "00acd67bc7485f1ad4a6acc6460a58f585d9fa846cb9abda8a0bb11a64d97ff9",
+      "documents": [
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/mallabia_administrativo/es_def/adjuntos/BASES-Mallabia.pdf",
+          "sha256": "cc126755fd740c14e377ddafffc93b6ba28a6833bd1a15f289ebc66ab1ba7d76"
+        }
+      ],
+      "note": "The municipal stabilization index, municipal administrative process page, Euskadi employment record, and Euskadi-hosted BOB 241/2022 bases all returned HTTP 200 with TLS verification active. The 45-page PDF establishes three C1 career civil-service administrative posts by merit-only stabilization concurso: two full-time and one accounting post at 16% time. Bachiller Superior or equivalent and preceptive PL2, PL3, and PL2 respectively are stated in the bases. No exam syllabus is given. The municipality says applications ended 19/05/2023, while Euskadi says 22/05/2023; the scraper leaves the absolute deadline unset. The municipal index also links a peón/a process, which is not covered. The municipal BOB PDF link returned HTML rather than a PDF, so the verified official Euskadi-hosted copy is used. Both consulted robots.txt files do not disallow the consulted pages. This is a closed historical process; other municipal calls and current vacancies are unverified."
+    },
+    "officialEmploymentUrl": "https://www.mallabia.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-manaria",
