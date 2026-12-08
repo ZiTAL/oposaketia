@@ -21542,12 +21542,12 @@
     "name": "Ispaster",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48049",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ispaster-cleaner-2023"],
+    "note": "Udalaren egonkortze-prozesuen ataria eta 2023ko garbitzaile plaza historikoaren oinarri espezifikoak eta BOE deialdia egiaztatuta. Konektoreak plaza hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.836Z",
@@ -21562,6 +21562,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T09:14:00Z",
+      "url": "https://www.ispaster.net/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+      "outcome": "verified-single-historical-municipal-call",
+      "municipalBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2022/12/12/II-5353_cas.pdf",
+      "specificBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ispaster_operario_limpieza/es_def/ISPASTER_OPERRIOLIMPIEZAESPECIFICASII-5353_cas.pdf",
+      "specificBasesSha256": "062ee1d96c4de74161ea278ed2183b8ccaf8ffcd791d168fe323e1b15c61ef74",
+      "boeUrl": "https://www.boe.es/boe/dias/2023/06/19/pdfs/BOE-A-2023-14514.pdf",
+      "boeSha256": "f7bef786a7d7501ff5790c1e53dd41ab9e419d047c1cec0d726a0169187b1016",
+      "note": "The directory-listed municipal site and its stabilization employment page returned HTTP 200 on 8 December 2026. Its cleaner panel lists one free-turn place and an application window ending 17 July 2023. The linked municipal BOB PDF URL returned HTTP 200 HTML access-control content, but the same BOB II-5353 specific bases were retrieved as a PDF from the official Euskadi employment record, and the linked BOE-A-2023-14514 PDF was also retrieved; both identities and SHA-256 hashes were checked. The focused scraper covers only the closed historical cleaner process and rechecks the municipal links and both official PDFs. The portal also lists auxiliary-administrator and multiple-services stabilization processes, which remain outside this source. No current opening or syllabus is inferred. The earlier discovery and catalogue-audit snapshots do not measure this new source."
     }
   },
   {

@@ -51,6 +51,7 @@ import {scrapeAbantoZierbena} from './scrapers/abanto-zierbena';
 import {scrapeBerrizServices2026} from './scrapers/berriz-services-2026';
 import {scrapeBasauriMaintenance2026} from './scrapers/basauri-maintenance-2026';
 import {scrapeBermeoSecretary2025} from './scrapers/bermeo-secretary-2025';
+import {scrapeIspasterCleaner2023} from './scrapers/ispaster-cleaner-2023';
 import {scrapeBusturiaAnimador2025} from './scrapers/busturia-animador-2025';
 import {scrapeKarrantzaTractor2025} from './scrapers/karrantza-tractor-2025';
 import {scrapeArrankudiagaSecretary2025} from './scrapers/arrankudiaga-secretary-2025';
@@ -474,6 +475,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'berriz-services-2026':()=>scrapeBerrizServices2026(client,now),
           'basauri-maintenance-2026':()=>scrapeBasauriMaintenance2026(client,now),
           'bermeo-secretary-2025':()=>scrapeBermeoSecretary2025(client,now),
+          'ispaster-cleaner-2023':()=>scrapeIspasterCleaner2023(client,now),
           'busturia-animador-2025':()=>scrapeBusturiaAnimador2025(client,now),
           'karrantza-tractor-2025':()=>scrapeKarrantzaTractor2025(client,now),
           'arrankudiaga-secretary-2025':()=>scrapeArrankudiagaSecretary2025(client,now),
