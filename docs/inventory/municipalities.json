@@ -22100,6 +22100,18 @@
       "checkedAt": "2026-11-18T08:21:59.468Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-11582",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-11582",
+      "outcome": "historical-call-verified-bases-inaccessible",
+      "officialCallPdfUrl": "https://www.boe.es/boe/dias/2023/05/16/pdfs/BOE-A-2023-11582.pdf",
+      "officialCallPdfSha256": "4a3b0cac731bfe89167966c5cecf3e741bfe38bd5ec12ff4b8c3d50ba4eb78c1",
+      "municipalUrl": "https://www.maruri-jatabe.eus/es-ES/Paginas/default.aspx",
+      "bobResultsUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20221230&_IYBIWBCC_bnum=248&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "The municipal home page and the one-page official BOE PDF returned HTTP 200 with TLS verification active. The BOE resolution of 16/05/2023 verifies a historical open merit-competition call for one polyvalent administrative manager, one social worker, one library assistant, two home care assistants, and two specialist laborers. It sets an application period of twenty working days from the day after BOE publication and directs later notices to the municipal website, notice board, and BOB. The complete bases and corrections are cited in BOB 248/2022, 39/2023, 49/2023, and 63/2023, but the BOB results page and a 2026 BOB PDF request returned an HTML human-verification challenge instead of the official documents. The retrieved municipal HTML did not expose a verifiable employment page or those bases. The 2023 application window has passed; no current vacancy, requirements, syllabus, or complete municipal coverage is inferred. No scraper was added because the full official selection documents could not be verified."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
