@@ -22554,6 +22554,17 @@
       "checkedAt": "2026-11-18T08:22:24.488Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7771",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7771",
+      "outcome": "historical-call-verified-bases-inaccessible",
+      "municipalUrl": "https://www.otxandio.eus/",
+      "bobResultsUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20221226&_IYBIWBCC_bnum=244&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "The official BOE resolution BOE-A-2023-7771, published 27/03/2023, verifies two fixed labour cleaner posts by open merit competition and a twenty-working-day application window following BOE publication. It cites the full bases in BOB 244/2022 of 26/12/2022 and says later notices appear on the municipal board, website and/or BOB. Direct verified-HTTPS access to the directory-listed municipal website failed certificate validation; a diagnostic fetch without certificate verification reached a mostly empty SharePoint home page with no employment navigation. The BOB issue results page presented a human-verification challenge, so the full bases, requirements and any syllabus could not be verified. A separate 2026 Lanbide local-employment job offer appears in the official SEPE offer listing, but municipal selection documents for it were not verified. The BOE call is historical and its application window has passed; no current vacancy or complete municipal coverage is inferred. No scraper was added because complete official selection documents could not be checked. The earlier employmentDiscovery and recordEvidence remain historical snapshots.",
+      "secondaryOfferUrl": "https://www.sistemanacionalempleo.es/SNE_ListadoOfertasDifusionWEB/consultarOfertasFrm.do?CA=&filtroCA=16&idFlujo=NnBI2Yaa784nsX9oFXTJ3MN6269&modo=verPDF"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
