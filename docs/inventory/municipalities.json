@@ -21048,6 +21048,15 @@
         "lanbide"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.galdakao.eus/convocatorias/",
+      "outcome": "official-employment-page-found-no-verifiable-public-call-in-current-listing",
+      "alternativeLanguageUrl": "https://www.galdakao.eus/deialdiak",
+      "internalPromotionBasesUrl": "https://www.galdakao.eus/Documentos/Convocatorias/2000093/20260813_Beste_II-4347_cas.pdf",
+      "internalPromotionBasesSha256": "3dec6c8948a6a8ddc9cc89f06ab9ba4cd832b256e27f94899d694511158deea4",
+      "note": "The directory-listed www.galdakao.net redirects to the municipal www.galdakao.eus site. Its official Convocatorias page returned HTTP 200 on 8 December 2026 and listed one pending selection process, Técnico/a Informático/a dated 13 August 2026, plus the 2025 and 2024 public employment plans (OPE). The process is expressly marked promoción interna; its linked BOB 153/2026 PDF (HTTP 200, SHA-256 above) confirms one A2 IT technician place by internal promotion. The OPE entries are staffing plans rather than verified open-turn selection calls, and their displayed application periods are 00/00/00 placeholders. The municipal robots.txt permits the listing but disallows /Documentos/, where the linked PDFs reside, so the existing robots-aware scraper cannot retrieve those documents from the municipal host. The electronic office's robots.txt permits only its information pages, not its notice board. No public call with its original official documents, current application window, requirements or syllabus was verified from this listing, so no scraper or catalogue call was added. The six Euskadi/Lanbide name matches are partial evidence, not proof of municipal portal coverage or current vacancies."
     }
   },
   {
