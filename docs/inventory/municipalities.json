@@ -20931,6 +20931,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.xn--ereo-iqa.eus/eu-ES/Udala/Lan-eskaintza-publikoa/Orriak/default.aspx",
+      "outcome": "official-historical-call-found-bases-not-reliably-machine-accessible",
+      "officialCallNoticeUrl": "https://boe.es/buscar/doc.php?id=BOE-A-2023-7810",
+      "officialCorrectionUrl": "https://boe.es/buscar/doc.php?id=BOE-A-2023-8390",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2022/12/23/II-5751_eus.pdf?hash=f69354627fff2af5b8c26c0e7a14821e",
+      "basesSha256": "1914a7f801e50b94176b024000ab2468134d7dbe80993de8baa8251d842b5f43",
+      "note": "The directory-listed www.ereno.org HTTPS homepage failed certificate validation, while its HTTP address redirected to the official www.ereño.eus site. The municipal Lan Eskaintza Publikoa page returned HTTP 200 and links one Ofiziozko Ofiziala stabilization call, explicitly marked Deialdia amaituta (completed). Its detail page returned HTTP 200, gives the historical application dates 28 March to 27 April 2023, and links the BOB 243/2022 bases, BOE notice and later corrections and results. The BOB II-5751 PDF was retrieved with a browser user agent (HTTP 200, 28-page PDF, SHA-256 above); its first page identifies Ereño's general and specific bases for one Oficial de Oficios post. BOE-A-2023-7810 confirms one open-turn permanent labor post, and BOE-A-2023-8390 corrects the application period from 20 calendar to 20 working days. The same BOB PDF URL returned an HTTP 200 human-verification HTML page to the scraper's undici user agent, so the existing PDF-verifying client cannot reliably ingest these bases. No scraper or catalogue call was added. This page currently exposes only the completed historical process; it does not establish that no other or current vacancies exist. The November discovery failure and zero catalogue matches are partial evidence only."
     }
   },
   {
