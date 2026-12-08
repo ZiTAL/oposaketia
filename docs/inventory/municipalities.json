@@ -21519,6 +21519,17 @@
       "checkedAt": "2026-11-18T08:21:27.868Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T09:12:58Z",
+      "url": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/default.aspx",
+      "currentWebsiteDirectoryUrl": "https://udalengida.eudel.eus/ibarrangelu/",
+      "outcome": "historical-municipal-call-and-documents-verified-scraper-blocked-by-tls",
+      "callPageUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/concurso-oposicion.aspx",
+      "detailUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/administrativo.aspx",
+      "specificBasesUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Documents/20240223-bases-especificas-ibarrangelu.pdf",
+      "boeNoticeUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Documents/20240229-anuncio-boe-concurso-oposicion-ibarrangelu.pdf",
+      "note": "The directory-listed www.ibarrangelu.net returned HTTP 200 but now displays unrelated tourism articles, not the council. The current municipal site www.ibarrangelu.eus is also listed by Eudel. Its employment index and linked concurso-oposicion and Administrativo/a pages returned HTTP 200 and show one historical free-turn administrative place, with an application period displayed as 1 March to 2 April 2024 and a later appointment notice. The linked specific bases and BOE announcement returned HTTP 200 as PDFs; the general bases were linked but not downloaded. The linked application procedure returned HTTP 403. Standard HTTPS certificate validation failed on both municipal domains; pages and PDFs were inspected with verification disabled for research only. This prevents a reliable unattended municipal scraper, so direct coverage remains pending. The review does not establish whether other calls exist or whether vacancies are currently open."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
