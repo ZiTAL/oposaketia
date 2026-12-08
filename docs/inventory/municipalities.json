@@ -20512,6 +20512,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T02:41:10Z",
+      "url": "https://www.artea.eus/es-ES/Servicios/Trabajo/Paginas/Lanbide.aspx",
+      "outcome": "official-municipal-site-verified-no-call-index-or-current-documents-verified",
+      "siteUrl": "https://www.artea.eus/es-ES/Paginas/default.aspx",
+      "sitemapUrl": "https://www.artea.eus/sitemap0.xml",
+      "historicalNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-12281",
+      "note": "The municipal homepage identifies itself as Ayuntamiento de Artea and returned HTTP 200 at artea.eus through the local HTTPS proxy. Its published sitemap (HTTP 200) lists four Servicios/Trabajo pages, for Lanbide, Gorbeialde, Fundación Errota and sindicatos, but no municipal employment-call index. The checked Lanbide page (HTTP 200) provides general job-seeker guidance and contact details, not a municipal vacancy or selection notice. The registry-listed artea-udala.org homepage still redirects to a SharePoint login that returns HTTP 401; its HTTP version redirects to artea.eus. The official BOE notice BOE-A-2008-12281 verifies a historical Artea alguacil call and references bases in BOB 96 and 126 of 2008, but those original bases and any current municipal call documents were not verified in this review. The BOE notice is closed historical evidence, not an open vacancy or a recurring municipal feed. No scraper or source ID was added. The older recordEvidence is a catalogue snapshot and does not establish absence of vacancies."
     }
   },
   {
