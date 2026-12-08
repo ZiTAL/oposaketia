@@ -20791,12 +20791,14 @@
     "name": "Etxebarria",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48030",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "etxebarria-services-2025"
+    ],
+    "note": "IVAPeko fitxa ofiziala eta bertatik lotutako udalaren BOB 48/2025eko oinarriak egiaztatu dira. Konektoreak zerbitzu anitzeko langilearen 2025eko deialdi historiko itxia bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.833Z",
@@ -20807,13 +20809,24 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-08T03:48:39.919Z",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "etxebarria-services-2025"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "matching": "Focused inventory audit against the single-call Etxebarria scrape export; only Etxebarria matched, not the separate Etxebarri municipality. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/copia_etxebarria_op_serv/es_def/index.shtml",
+      "outcome": "verified-single-historical-municipal-call-and-bases-partial-coverage",
+      "municipalBasesUrl": "https://www.etxebarria.biz/es-ES/Ayuntamiento/OfertasPublicasdeEmpleo/2025_operarioaserviciosmultiples/20250311-convocatoria-puesto-operario-servicios-multiples.pdf",
+      "municipalBasesSha256": "3e94d429f7eb79cedeb87ef96cfd555319f9cb22cfbc2dafc08da7746788439f",
+      "municipalProcedureUrl": "https://www.etxebarria.biz/es-ES/Tramites/Paginas/procedimiento-detalle.aspx?idt=770ccee0-7fa6-e211-9a15-00237d32b322",
+      "note": "IVAPeko Etxebarriako Udalaren 'Operario de servicios múltiples' fitxa ofiziala eta bertatik lotutako udalaren 11 orrialdeko BOB 48/2025eko II-1226 oinarri PDFa HTTPS bidez irakurri dira (HTTP 200). Oinarriek txanda irekiko lehiaketa-oposizioa, C2 taldea, derrigorrezko PL1, B1 gidabaimena eta II. eranskineko bost gaiak jasotzen dituzte. Titulazio akademiko ofiziala eskatzen dute baina ez dute zehazten; ez da titulaziorik asmatu. IVAPek plaza bakarra, lan-kontratu finkoa eta 2025-04-25etik 2025-05-23ra arteko izen-ematea adierazten ditu; epea itxita dago. IVAPek adierazitako udal-izapidearen orriak HTTP 403 itzuli du, baina oinarrien PDFa irakurgarria da. Aurreko 'no-link-found' aurkikuntza automatikoa zaharkituta dago. Scraper isolatuak fitxa bat eta zero gorabehera eman ditu; inbentario-auditoriak 895 sarreretatik Etxebarria bakarrik parekatu du, Etxebarri ez. Beste udal-deialdiak eta gaurko lanpostu hutsak ez dira estaltzen."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/copia_etxebarria_op_serv/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-elantxobe",
