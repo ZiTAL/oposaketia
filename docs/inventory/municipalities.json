@@ -21248,6 +21248,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.gautegizarteaga.eus/eu-ES/Albisteak/Orriak/Convocatoriaparalacontrataciondeunhondartzaina.aspx",
+      "outcome": "historical-municipal-notice-selection-documents-unavailable",
+      "municipalPageSha256": "f1b1ba7a22f81ce91aec01f064586fe54511f2883f89b9c65fd1447a5623b063",
+      "noticeUrl": "https://www.gautegizarteaga.eus/es-ES/Noticias/Documents/Bandoa%201.pdf",
+      "noticeSha256": "22830ad2bb2766ba71293c9783a989d5ff620500b6b89021612e65d32d853616",
+      "note": "The directory-listed www.gautegizarteaga.com failed TLS certificate verification. The municipal www.gautegizarteaga.eus site, robots.txt, sitemap and linked one-page PDF returned HTTP 200 with TLS verification active; robots.txt does not disallow the reviewed paths. The municipal news page and scanned mayoral notice verify a historical 2012 seasonal Kanalape beach attendant hiring notice, dated 13 April 2012. The notice directs applicants to submit by 30 April 2012 and says service conditions and evaluation criteria are available only in the municipal offices; those selection documents were not available online for verification. The 18 November 2025 municipal page titled 'Convocatoria' is for a council meeting, not employment. No dedicated employment listing or verifiable current municipal selection call was found in the accessible sitemap or official-source search. The 2012 notice is closed; no scraper or call record is added. This review does not establish that the municipality has no current vacancies."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
