@@ -5,7 +5,21 @@ import { parseGipuzkoaList } from '../scripts/scrapers/gipuzkoa';
 import { parseBizkaiaList } from '../scripts/scrapers/bizkaia';
 import { parseTerritorialDetail } from '../scripts/scrapers/emploi-territorial';
 import { parseIvapList } from '../scripts/scrapers/ivap';
+import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scripts/scrapers/busturia-animador-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Busturia includes only the verified historical process and rejects changed bases',()=>{
+  const list=`<a href="${BUSTURIA_DETAIL}">Proceso animador sociocultural/bibliotecario</a>`;
+  const detail=`<h3>Proceso animador sociocultural/bibliotecario</h3><a href="${BUSTURIA_BASES}">Convocatoria y bases para la provisión en propiedad de una plaza de Animador/a Socio-Cultural/Bibliotecario/a</a>`;
+  const bases='Ayuntamiento de Busturia. BOB-2025a147-(II-4704). Convocatoria y bases para la provisión en propiedad de una plaza de Animador/a Socio-Cultural/Bibliotecario/a. acceso libre por Concurso-Oposición';
+  const verified='9d53cd6bc73600b49926dba8a31a7bf1a289b0f4f9bfe522ed7f53baac9cb311';
+  const call=parseBusturiaAnimador2025(list,detail,bases,verified,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,null);assert.equal(call.places,1);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.equal(call.documents[0].sha256,verified);
+  assert.throws(()=>parseBusturiaAnimador2025(list,detail,bases,'changed',now));
+  assert.throws(()=>parseBusturiaAnimador2025('<a href="/other">Other</a>',detail,bases,verified,now));
+});
 
 test('CPEN follows only its own job links and pagination, and reads the actual employer and requirements',()=>{
   const list=parseCpenList('<a class="job-card" href="/jobs/architect">Arquitecto</a><a class="job-card" href="https://example.com/jobs/other">Other</a><a class="next" rel="next" href="/jobs?page=2">Next</a>');

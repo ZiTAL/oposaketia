@@ -20416,12 +20416,12 @@
     "name": "Busturia",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48021",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["busturia-animador-2025"],
+    "note": "Udalaren enplegu publikoko indizea eta 2025eko animatzaile soziokultural/liburuzainaren deialdi historikoa, jatorrizko oinarri PDFarekin, egiaztatuta. Konektoreak prozesu hori bakarrik estaltzen du; beste hiru prozesuak aztertu gabe daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.832Z",
@@ -20437,7 +20437,18 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T02:10:37Z",
+      "url": "https://www.busturia.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/default.aspx",
+      "outcome": "verified-single-historical-municipal-call",
+      "detailUrl": "https://www.busturia.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/empleo-proceso-animador-sociocultural-bibliotecario.aspx",
+      "basesUrl": "https://www.busturia.eus/es-ES/Ayuntamiento/empleo-publico/2025procesoanimador/01-bases-cas.pdf",
+      "basesSha256": "9d53cd6bc73600b49926dba8a31a7bf1a289b0f4f9bfe522ed7f53baac9cb311",
+      "note": "The municipal employment index and 2025 sociocultural animator/librarian detail page returned HTTP 200 through the local proxy during review. The index lists four processes. The selected detail page links the original BOB 147/2025 call and bases PDF, retrieved as a PDF (HTTP 200) and checked by SHA-256; it specifies one open-access C1 fixed-labour post. The detail page contains selection-stage documents through April 2026, and the official Euskadi employment catalogue records the application period as 12 August to 10 September 2025, so this is a historical call with registration closed. The scraper checks only this process and its bases, and does not calculate a deadline or extract requirements or syllabus. The architect, labourer and administrative processes, other municipal boards and any current vacancies remain outside coverage. The directory's busturia.org address redirects to busturia.eus; the earlier discovery fetch failure is superseded by this targeted review. The local HTTPS proxy initially caused a certificate-chain error; the focused scraper succeeded with normal TLS verification after Node was given the installed proxy CA certificate via NODE_EXTRA_CA_CERTS. The previous recordEvidence is an older catalogue snapshot, not a measure of this new source."
+    },
+    "officialEmploymentUrl": "https://www.busturia.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-08T02:10:37Z"
   },
   {
     "id": "municipality-karrantza-harana-valle-de-carranza",
