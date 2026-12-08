@@ -22249,12 +22249,12 @@
     "name": "Ugao-Miraballes",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48065",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ugao-pools-2026"],
+    "note": "Udalaren enplegu publikoko ataria eta 2026ko bi lan-poltsa historiko egiaztatu dira; estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.838Z",
@@ -22265,13 +22265,26 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "officialEmploymentUrl": "https://www.ugao-miraballes.eus/es-ES/Servicios/Empleopublico/Paginas/Empleopublico.aspx",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ugao-miraballes.eus/es-ES/Servicios/Empleopublico/Paginas/Empleopublico.aspx",
+      "outcome": "two-historical-pools-and-official-bases-verified",
+      "documents": [
+        {"url": "https://www.ugao-miraballes.eus/es-ES/Servicios/Empleopublico/2026_bolsa_trabajo_aparejador/20260216-bases-convocatoria-bolsa-aparejador_BOB.pdf", "sha256": "fb876eb8d7eb8f2331b7d09beb047a0d5a8716beda861c56555161ac4069b21e"},
+        {"url": "https://www.ugao-miraballes.eus/es-ES/Servicios/Empleopublico/bolsa_trabajo_economista/20260310-bases-reguladoras-y-convocatoria.pdf", "sha256": "e7d59003b3e154537d9b7cf44cc6e5fe30621ffa88947c07179966934e159ff4"},
+        {"url": "https://www.ugao-miraballes.eus/es-ES/Servicios/Empleopublico/bolsa_trabajo_economista/20260525-correccion-de-error-material-en-la-valoracion-definitiva-de-meritos.pdf", "sha256": "7282bad21ebd90fad0b812a8fac8adb5309dcda1090bb9302208e7877c9b3065"}
+      ],
+      "note": "The municipal .eus sitemap and employment index were readable and link both 2026 process pages. Their official BOB bases PDFs and the later economist merit-scoring correction returned real PDF bytes and were SHA-256 checked. The Aparejador/a notice states 17/02–02/03/2026; the economist news and municipal board state 11/03–25/03/2026, while the official Gazteaukera listing gives 24/03/2026, so no single economist deadline is asserted in the scrape. Both pages publish final results. These are closed historical temporary pools, with no verified current validity or fixed places. The index also lists Police and Sociocultural Animator processes outside this scraper. The old .net directory URL redirects to the current .eus site; the earlier fetch-failed discovery is retained as historical evidence. Direct Bizkaia PDF requests returned an HTML anti-bot challenge, while the municipal copies were accessible."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-08",
       "calls": 2,
       "sourceIds": [
-        "euskadi"
+        "ugao-pools-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Focused inventory audit against the two-call Ugao-Miraballes scrape export. Observed records do not prove full municipal coverage; the previous Euskadi catalogue snapshot also observed two matching calls."
     }
   },
   {
