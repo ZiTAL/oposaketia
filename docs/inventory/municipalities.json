@@ -21798,12 +21798,15 @@
     "name": "Lemoa",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48055",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "euskadi",
+      "lemoa-peon-2022"
+    ],
+    "note": "2022ko hiru peoi plazen egonkortze-deialdi historikoa eta Euskadik gordetako BOBeko oinarri ofizialak egiaztatuta; estaldura partziala. Udaleko .net eta .eus domeinuek HTTPS ziurtagiriaren egiaztapenean huts egin dute.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.836Z",
@@ -21814,13 +21817,40 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
+      "auditedAt": "2026-12-08",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "lemoa-peon-2022"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "matching": "Focused inventory audit against the one-call Lemoa scrape export; previous Euskadi name matches are partial and are not counted in this focused result. Observed records do not prove full municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.euskadi.eus/gobierno-vasco/-/empleo_publico/procesos-selectivos-de-estabilizacion-de-empleo-temporal/lemoa/www.lemoa.net",
+      "outcome": "one-historical-call-and-official-bases-verified",
+      "pageSha256": "b5da6690fe718f367cec29ade7d01a0f2c3eb8195d0b0189e806d9e324374d70",
+      "documents": [
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Peoi_6y8.pdf",
+          "sha256": "58890a358cb3a4670d087cd57b6c5805f43b1c1cb326f2570e72bfbf244440b5"
+        },
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Peoi_zuzenketa.pdf",
+          "sha256": "fb5e2b03c1c247424777b6b8785c1b48c5087d759cf187146956ba09e9f72a65"
+        },
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Peoi_zuzenketa2.pdf",
+          "sha256": "27164dc8dac2e2bb7ea108f3acb04bfd367c0e595b36dc8e42ca044cf5d09035"
+        },
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Orokorrak_zuzenketa.pdf",
+          "sha256": "28493ac1e43221447eefc708031651e1d7eb2d9adbbf70b7b04dd973835f3cef"
+        }
+      ],
+      "note": "The official Euskadi employment record returned HTTP 200 and links four accessible PDF copies of the BOB specific bases, two corrections, and corrected general bases; all returned genuine PDFs with the recorded hashes. The specific bases and first correction establish three open-turn fixed-labor peon posts by merit competition. Graduado escolar or equivalent and preceptive PL1 are stated; no exam syllabus or employment pool is provided. The Euskadi record publishes applications from 02/11/2023 to 29/11/2023; this is a closed historical call. Euskadi robots.txt does not disallow the consulted paths. TLS verification was active. Directory-listed www.lemoa.net and the Euskadi-listed www.lemoa.eus failed TLS certificate validation. The 2026 TAG record is visible on Euskadi, but its linked Bizkaia PDF returned HTTP 200 HTML challenge rather than a PDF; it is not scraped. Other municipal calls and current vacancies are unverified."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/gobierno-vasco/-/empleo_publico/procesos-selectivos-de-estabilizacion-de-empleo-temporal/lemoa/www.lemoa.net",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-lemoiz",

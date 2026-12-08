@@ -1,5 +1,35 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Lemoa: 2022ko hiru peoi plazen egonkortzea (2026-12-08)
+
+[Euskadiko enplegu-fitxak](https://www.euskadi.eus/gobierno-vasco/-/empleo_publico/procesos-selectivos-de-estabilizacion-de-empleo-temporal/lemoa/www.lemoa.net)
+(HTTP 200; SHA-256 `b5da6690fe718f367cec29ade7d01a0f2c3eb8195d0b0189e806d9e324374d70`)
+Lemoako Udalaren hiru peoi plaza laboral finko historikoak erakusten ditu, txanda
+irekiko merezimendu-lehiaketaz. Fitxak [BOB 244/2022ko oinarri bereziak](https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Peoi_6y8.pdf)
+(HTTP 200, SHA-256 `58890a358cb3a4670d087cd57b6c5805f43b1c1cb326f2570e72bfbf244440b5`),
+[BOB 30/2023ko zuzenketa](https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Peoi_zuzenketa.pdf)
+(HTTP 200, SHA-256 `fb5e2b03c1c247424777b6b8785c1b48c5087d759cf187146956ba09e9f72a65`),
+[BOB 192/2023ko bigarren zuzenketa](https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Peoi_zuzenketa2.pdf)
+(HTTP 200, SHA-256 `27164dc8dac2e2bb7ea108f3acb04bfd367c0e595b36dc8e42ca044cf5d09035`)
+eta [oinarri orokor zuzenduak](https://www.euskadi.eus/contenidos/empleo_publico/lemoa_batzuk/es_def/adjuntos/Lemoa_Orokorrak_zuzenketa.pdf)
+(HTTP 200, SHA-256 `28493ac1e43221447eefc708031651e1d7eb2d9adbbf70b7b04dd973835f3cef`)
+lotzen ditu. Lehen zuzenketak hiru plaza horiek peoi-postuak direla argitzen du;
+bigarrenak esperientziaren baremoaren idazkera zuzentzen du.
+
+Oinarri bereziek eskola graduatua edo baliokidea eskatzen dute; argitaratutako
+lanpostuaren taulak 1. hizkuntza-eskakizun derrigorrezkoa erakusten du.
+Euskara-proba egon daiteke, baina ez dago
+azterketa-gairik eta ez da lan-poltsarik sortzen. Euskadiko fitxak
+2023-11-29ko eskabideen amaiera-data argitaratzen du; deialdia itxita dago.
+`lemoa-peon-2022` konektoreak prozesu historiko hori bakarrik jasotzen du.
+[Euskadiko `robots.txt`](https://www.euskadi.eus/robots.txt) fitxategiak
+kontsultatutako bideak baimentzen ditu. Direktorioko `www.lemoa.net` eta
+fitxan aipatutako `www.lemoa.eus` domeinuek HTTPS ziurtagiriaren egiaztapenean
+huts egin dute. [2026ko administrazio orokorreko teknikariaren fitxak](https://www.euskadi.eus/empleo_publico/ayuntamiento-de-lemoa-tecnicoa-de-administracion-general/web01-sedeopec/es/)
+deialdia erakusten du, baina lotutako BOBeko PDFaren URLak HTTP 200rekin HTML
+erronka itzuli du; ez da prozesu hori konektorean sartu. Udaleko gainerako
+deialdiak eta gaurko lanpostu hutsak ez dira estaltzen.
+
 ## Munitibar: 2022ko liburutegiko laguntzailearen egonkortzea (2026-12-07)
 
 [IVAPeko deialdi-fitxak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/index.shtml)
