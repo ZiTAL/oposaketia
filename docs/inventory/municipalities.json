@@ -22626,7 +22626,7 @@
       "Urduña/Orduña"
     ],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["orduna-management-2022"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22636,6 +22636,21 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:22:30.244Z",
       "candidates": []
+    },
+    "officialEmploymentUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/default.aspx",
+      "outcome": "verified-single-historical-call",
+      "currentCallsUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/Vigentes.aspx",
+      "previousCallsUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/Anteriores.aspx",
+      "officialCallUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/2024-tecnico-gestion.aspx",
+      "basesUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/2024_tecnico_gestion/03-tec-gestion-cas.pdf",
+      "basesSha256": "493ba4ba4b66b1f8f45097467fb0f05f69c54518e5bb04a9fea36ae43e100897",
+      "appointmentUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/2024_tecnico_gestion/08-nombramiento-funcionario-carrera-cas.pdf",
+      "appointmentSha256": "74cf6d490a8ffb84d0e8ad5332a536838999039520cd3293784cac733aa756b4",
+      "note": "The municipal Empleo Público landing page returned HTTP 200 and links Vigentes and Anteriores. Vigentes returned HTTP 200 but had no call entries in the retrieved HTML; this does not establish that no vacancies exist. Anteriores returned HTTP 200 and lists multiple historical processes. The selected Técnico/a de Gestión page returned HTTP 200 and links the BOB 248/2022 bases (34-page PDF, HTTP 200) and BOB 184/2024 appointment (one-page PDF, HTTP 200), both verified by the SHA-256 values above. The bases establish one A2 civil-service post through open merit competition, Diplomatura universitaria or equivalent, and mandatory PL3; the appointment confirms that this process ended. No examination syllabus or absolute application deadline is inferred. The focused scraper covers only this closed historical call, not the other archived processes or current vacancies. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
