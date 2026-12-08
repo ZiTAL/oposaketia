@@ -51,6 +51,7 @@ import {scrapeAbantoZierbena} from './scrapers/abanto-zierbena';
 import {scrapeBerrizServices2026} from './scrapers/berriz-services-2026';
 import {scrapeBasauriMaintenance2026} from './scrapers/basauri-maintenance-2026';
 import {scrapeBermeoSecretary2025} from './scrapers/bermeo-secretary-2025';
+import {scrapeMuskizArchitect2026} from './scrapers/muskiz-architect-2026';
 import {scrapeIspasterCleaner2023} from './scrapers/ispaster-cleaner-2023';
 import {scrapeMendexaOta2026} from './scrapers/mendexa-ota-2026';
 import {scrapeMenakaStabilization2023} from './scrapers/menaka-stabilization-2023';
@@ -500,6 +501,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'berriz-services-2026':()=>scrapeBerrizServices2026(client,now),
           'basauri-maintenance-2026':()=>scrapeBasauriMaintenance2026(client,now),
           'bermeo-secretary-2025':()=>scrapeBermeoSecretary2025(client,now),
+          'muskiz-architect-2026':()=>scrapeMuskizArchitect2026(client,now),
           'ispaster-cleaner-2023':()=>scrapeIspasterCleaner2023(client,now),
           'mendexa-ota-2026':()=>scrapeMendexaOta2026(client,now),
           'menaka-stabilization-2023':()=>scrapeMenakaStabilization2023(client,now),
