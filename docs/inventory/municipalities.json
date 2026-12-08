@@ -21620,12 +21620,14 @@
     "name": "Lanestosa",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48051",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lanestosa-worker-pool-2022"
+    ],
+    "note": "2022ko udal-langileen aldi baterako kontratu eta lan-poltsa historikoaren oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.836Z",
@@ -21637,11 +21639,28 @@
       "error": "HTTP 403 en lanestosa.net/"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "auditedAt": "2026-12-08T09:50:24.362Z",
+      "calls": 1,
+      "sourceIds": [
+        "lanestosa-worker-pool-2022"
+      ],
+      "matching": "Focused inventory audit against the single verified 2022 scraper call. Partial presence only; this does not establish full municipal coverage or a current vacancy."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.lanestosa.eus/es-ES/Noticias/Paginas/20220506-bolsa-de-trabajo-para-la-contratacion-de-personal-laboral-temporal-por-el-ayuntamiento-de-lanestosa.aspx",
+      "outcome": "single-historical-temporary-worker-pool-verified",
+      "pageSha256": "de119e094a72ff66399f030b2e0b35b67b4155218d8851b4b2cb584b3af7cc8f",
+      "officialSourceUrl": "https://www.lanestosa.eus/es-ES/Noticias/Documents/20220506-bases-proceso-seleccion.pdf",
+      "officialSourceSha256": "ac573863af30fdee1b959fd513d11a2ef8198a3ab445b79d5a621e3f836a03ed",
+      "applicationFormUrl": "https://www.lanestosa.eus/es-ES/Noticias/Documents/20220506-anexo.pdf",
+      "applicationFormSha256": "3f4e3ef51f38bbe54c0ddb1e5a1b14fa8e45dc4d2e6ecb28b0e6ca1c761f4c2a",
+      "resultsUrl": "https://www.lanestosa.eus/es-ES/Noticias/Paginas/20220603-resultado-convocatoria-seleccion-operario.aspx",
+      "siteDirectoryUrl": "https://udalengida.eudel.eus/lanestosa/",
+      "note": "The existing Euskadi directory snapshot points to www.lanestosa.net; the current EUDEL local-government directory points to www.lanestosa.eus. The former now redirects to unrelated gambling content and must not be used as an official source. The .eus municipal site, robots.txt, sitemap, 6 May 2022 news page, selection bases PDF, application form PDF and 3 June results page returned HTTP 200. The notice and bases verify one temporary worker contract and a merit-based work pool for paving repair, path cleaning and urgent similar tasks. The bases set ten calendar days from publication on the notice board and electronic office; an absolute deadline was not established. Driving permit B is a scored merit, not a mandatory requirement; no specific academic qualification or exam syllabus is stated. The planned contract ended 30 November 2022. The pool’s current validity and other municipal calls are outside this source. Python requests failed certificate validation through the local proxy, but curl and the repository OfficialClient completed HTTPS requests. The earlier discovery snapshot predates the .eus review; the focused audit used a one-call catalogue, not a full municipal coverage audit."
+    },
+    "officialEmploymentUrl": "https://www.lanestosa.eus/es-ES/Noticias/Paginas/20220506-bolsa-de-trabajo-para-la-contratacion-de-personal-laboral-temporal-por-el-ayuntamiento-de-lanestosa.aspx",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-larrabetzu",
