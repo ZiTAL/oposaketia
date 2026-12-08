@@ -22600,6 +22600,19 @@
         "lanbide"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ondarroa.eus/eu-ES/Udala/Lan-Eskaintza-Publikoa/Orriak/default.aspx",
+      "outcome": "official-calls-verified-bases-inaccessible",
+      "officialCallUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/varios_ondarroa/es_def/index.shtml",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20562",
+      "basesUrls": [
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4946_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4953_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4955_cas.pdf"
+      ],
+      "note": "The directory-listed municipal website was reachable, but its public-employment page, linked by an official IVAP listing, returned HTTP 403 to a direct verified-HTTPS request. The IVAP listing returned HTTP 200 and identifies three Ondarroa council posts: one each for Culture, Organization and Sports technicians, with a displayed application period of 05/10/2026–03/11/2026. BOE-A-2026-20562, published 03/10/2026, independently confirms the three open-turn concurso-oposición calls and refers their bases to BOB 185/2026 of 28/09/2026. IVAP links the three BOB base PDFs above, but each direct request returned HTTP 200 with an HTML human-verification challenge instead of a PDF. Their full requirements, syllabuses and subsequent municipal notices could not be verified. The listed application period is historical and closed; no current vacancy or complete municipal coverage is inferred. No scraper was added because the official selection documents could not be retrieved and checked. Earlier employmentDiscovery and recordEvidence remain partial historical snapshots."
     }
   },
   {
