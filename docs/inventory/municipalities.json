@@ -21086,6 +21086,18 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/enplegu_publiko/galdamesko-udala-goi-mailako-arkitektoa-lanaldi-erdikoa/webivap00-a3lanesk/eu/",
+      "outcome": "official-historical-call-found-municipal-source-and-bob-not-reliably-machine-accessible",
+      "municipalCallUrl": "https://www.galdames.org/eu-ES/Udala/Kontratatzaile-profila/Orriak/concurso-oposicion-arquitecto-superior.aspx",
+      "linkedMunicipalBasesUrl": "https://www.galdames.org/eu-ES/Udala/Kontratatzaile-profila/concursooposicionarquitectotecnico/01-bases-convocatoria-eus.pdf",
+      "officialBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/04/07/II-1574_cas.pdf",
+      "officialBasesSha256": "712f532c0f6fbc8e8df84692d7a4ec4f1dec4904e417e20088f2f00ca9613ee6",
+      "laterNoticeUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/24/II-6076_cas.pdf",
+      "laterNoticeSha256": "869e1d6cf1d25576d56e986449ea883a193b09e64d51afbb57ada534425eb44b",
+      "note": "The official IVAP employment page returned HTTP 200 on 8 December 2026 and identifies one half-time A1 architect call by Galdames, with an application period of 24 April to 22 May 2026. It links the municipal call page and a municipal bases PDF. The original BOB 63/2026 notice and bases (22-page PDF, HTTP 200, SHA-256 above when fetched with a browser user agent) confirm one half-time architect post selected by concurso-oposición, an architecture degree or licentiate plus the professional qualifying title, non-mandatory PL4/C2, and an Annex I syllabus. BOB 226/2026 (HTTP 200 PDF, SHA-256 above) published the final admitted list and a first exercise scheduled for 21 January 2027, so this is a historical closed application period, not a current opening. The directory-listed municipal .org site and the .eus variant failed normal HTTPS certificate validation for the homepage, robots.txt and call page; the municipal PDF could not be verified directly. The BOB PDF URL returned an HTTP 200 human-verification HTML page to the existing undici user agent, while its robots.txt request also returned HTML. Thus the original bases cannot be reliably retrieved by the current robots-aware scraper, and no new scraper or catalogue call was added. The single Euskadi name match is partial catalogue presence, not proof of municipal portal coverage or present vacancies."
     }
   },
   {
