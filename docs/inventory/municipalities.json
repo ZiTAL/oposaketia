@@ -22720,6 +22720,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.sukarrieta.eus/",
+      "outcome": "official-site-identified-no-verifiable-public-call",
+      "officialDirectoryUrl": "https://udalengida.eudel.eus/sukarrieta/",
+      "formerDirectoryUrl": "https://www.sukarrieta-pedernales.com/",
+      "bobNoticeUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/03/31/I-349_cas.pdf",
+      "note": "EUDEL's local-government directory identifies www.sukarrieta.eus as the municipal website, superseding the older websiteFromDirectory snapshot. On 08/12/2026, verified HTTPS requests to both municipal domains failed certificate validation. A diagnostic request without certificate verification reached the new site's bilingual home page (HTTP 200), but its retrieved HTML yielded no employment link; this is insufficient to establish a scrapeable employment page. The old domain redirected to a login page and returned HTTP 401. A search surfaced a 31/03/2026 BOB notice concerning the municipality's vacant Secretaría-Intervención post reserved for nationally qualified local-government officials, but direct retrieval of the official PDF returned HTTP 200 with an HTML human-verification challenge rather than PDF content. The notice cannot establish a general public selection call, current opening, selection bases, or syllabus. No scraper was added. The earlier employmentDiscovery and recordEvidence remain historical partial snapshots; no complete municipal employment coverage or absence of vacancies is inferred."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
