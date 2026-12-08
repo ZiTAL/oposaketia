@@ -22679,6 +22679,17 @@
       "checkedAt": "2026-11-18T08:22:33.060Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/orozko_adm_bob248/es_def/index.shtml",
+      "outcome": "official-call-verified-corrected-bases-inaccessible",
+      "municipalUrl": "https://www.orozkoudala.com/",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9924",
+      "originalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/orozko_adm/es_def/adjuntos/Orozko_Adm.pdf",
+      "originalBasesSha256": "70d3583f9f37723835bac72ecc7e9ac6b96d35b4d7cba31df121194c358bf274",
+      "correctedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/22/II-7383_cas.pdf",
+      "note": "The official Euskadi employment listing returned HTTP 200 and identifies two Orozko administrative posts, group C1, with an application period of 07/05/2026–04/06/2026. BOE-A-2026-9924, published 07/05/2026, independently confirms two open-turn concurso-oposicion posts and says the BOB 248/2022 bases were corrected in BOB 244/2025. The original bases remain available as a 58-page PDF from Euskadi (HTTP 200; SHA-256 above), but they describe the earlier one-post version and cannot establish the corrected terms or syllabus. The Euskadi listing links the original BOB PDF, which returned HTTP 200 with an HTML human-verification challenge rather than PDF content; the corrected BOB PDF likewise returned that challenge. Direct verified-HTTPS access to the directory-listed municipal website and its robots.txt failed certificate validation. A diagnostic request without certificate verification reached the municipal home page but found no employment link in its retrieved HTML; it is not a scraper source. The listed application period is historical and closed. No current vacancy or complete municipal coverage is inferred. No scraper was added because the corrected official selection documents could not be retrieved and checked. Earlier employmentDiscovery and recordEvidence remain partial historical snapshots."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
