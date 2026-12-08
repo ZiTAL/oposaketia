@@ -20573,12 +20573,14 @@
     "name": "Zeberio",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48025",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zeberio-library-2022"
+    ],
+    "note": "IVAPen argitaratutako 2022ko administrari eta liburutegiko laguntzailearen egonkortze-deialdi historikoa eta BOBeko oinarriak egiaztatuta; estaldura partziala. Udal-webguneak HTTP 401 eman du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.832Z",
@@ -20590,10 +20592,23 @@
       "error": "fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-08",
+      "calls": 1,
+      "sourceIds": [
+        "zeberio-library-2022"
+      ],
+      "matching": "Focused inventory audit against the single-call Zeberio scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/zeberio_lib_adm_lagun/es_def/index.shtml",
+      "outcome": "historical-municipal-call-and-bases-verified-partial-coverage",
+      "siteUrl": "https://www.zeberio.net/",
+      "basesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/zeberio_lib_adm_lagun/es_def/adjuntos/Bases_zeberio.pdf",
+      "robotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "robotsSha256": "4d21decedc90f0c34565e144f104e64bb39a36e458ce1fd47bf5184b284e3c88",
+      "basesSha256": "e2f0189d5783679d8f0001e957ad3e2e633ba6961f0762f6b941f03ef739b658",
+      "note": "IVAPeko Zeberioko Udalaren Auxiliar Administrativo/a y de Biblioteca fitxa (HTTP 200) egiaztatu da: 2023-05-17tik 2023-06-13ra arteko eskabide-epea eta oinarrietarako lotura ditu. Lotutako BOB 248/2022ko oinarri orokor eta espezifikoen PDF ofiziala (HTTP 200) irakurri da HTTPS ziurtagiria egiaztatuta. Oinarri espezifikoek txanda irekiko C2 lan-kontratuko plaza bat, merezimendu-lehiaketa, eskola-graduatua edo lehen mailako LH edo baliokidea, eta derrigorrezko PL2 jasotzen dituzte. I. eranskina merezimenduen baremoa da, ez oposizioko gai-zerrenda. IVAPeko fitxak kontratua 'Laboral temporal' gisa sailkatzen du; oinarriek egonkortze-deialdia deskribatzen dute. IVAPeko robots.txt-ek kontsultatutako bideak baimentzen ditu. Erregistro ofizialeko www.zeberio.net webguneak HTTPS ziurtagiriaren egiaztapenean huts egin du eta ziurtagiri-kontrolik gabe HTTP 401 eman du; egoitza.zeberio.net ere ezin izan da ziurtagiri egiaztatuarekin ireki. Konektoreak itxitako deialdi historiko bakarra estaltzen du; ez du udaleko gainerako prozesuen edo gaurko lanpostu hutsen estaldura osoa frogatzen."
     }
   },
   {
