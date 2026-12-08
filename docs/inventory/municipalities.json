@@ -21284,6 +21284,16 @@
       "checkedAt": "2026-11-18T08:21:21.688Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.gordexola.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/empleo.aspx",
+      "outcome": "municipal-employment-board-no-call-verified",
+      "municipalPageSha256": "b8afab1ab678810e2c880f0cc5397f5f68503db07d5b3c59cefe02ff8b8e77a6",
+      "sitemapUrl": "https://www.gordexola.eus/sitemap0.xml",
+      "historicalCallUrl": "https://www.euskadi.eus/web01-sedeep/es/contenidos/empleo_publico/empleo_publico_1656497904844/es_def/index.shtml",
+      "historicalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/gordexola_aux_admn/es_def/adjuntos/Bases_Gordezola_Auxiliar_Administrativa.pdf",
+      "note": "The municipal /robots.txt, sitemap and Spanish employment notice-board page returned HTTP 200 via curl with TLS verification; robots.txt does not disallow the reviewed paths. The returned employment page identifies the official Empleo section but contains no call entries or document links in its HTML, so it cannot establish a current selection call or complete archive coverage. The nine 2026 municipal notice pages listed in sitemap0.xml concern council meetings, grants, sanitation works or notifications, not a staff selection call. The Euskadi public-employment portal independently preserves a Gordexola auxiliary-administrative call with linked official Bizkaia bases and BOE notice from 2022; its stated application deadline was 22 July 2022 and is closed. The Euskadi-hosted copy of the bases returned HTTP 200 and a PDF; direct Bizkaia links presented a human-verification challenge during this review. No current Gordexola call with official documents or stable populated municipal listing was verified, so no scraper or call record is added. This review does not establish an absence of vacancies."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
