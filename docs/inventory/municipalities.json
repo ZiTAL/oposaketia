@@ -20455,14 +20455,14 @@
     "name": "Valle de Carranza",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48022",
     "aliases": [
       "Karrantza Harana/Valle de Carranza"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["karrantza-tractor-2025"],
+    "note": "Udalaren lan-eskaintzen orria eta 2025eko traktore desbrozadorako gidariaren deialdi historikoa, jatorrizko iragarkiarekin, egiaztatuta. Konektoreak prozesu hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.832Z",
@@ -20472,7 +20472,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T02:26:33Z",
+      "url": "https://www.karrantza.org/es-ES/Ayuntamiento/Trabajo/Paginas/ofertas-vigentes.aspx",
+      "outcome": "verified-single-historical-municipal-offer",
+      "detailUrl": "https://www.karrantza.org/es-ES/Ayuntamiento/Trabajo/Paginas/puesto-conductor-a-tractor-desbrozadora.aspx",
+      "announcementUrl": "https://www.karrantza.org/es-ES/Ayuntamiento/Trabajo/conductortractordesbrozadora/02-anuncio-conductor-a-tractor-desbrozadora.pdf",
+      "announcementSha256": "0137bd488d08552db9728ac6ae09f2c74270c7cbdf6d0dfe3edd014ed4e117e0",
+      "completionUrl": "https://www.karrantza.org/es-ES/Ayuntamiento/Trabajo/conductortractordesbrozadora/07-decreto-contratacion-conductor-tractor-desbrozadora.pdf",
+      "note": "The municipal sitemap links the official Trabajo pages. The 'Oferta de empleo' index and tractor driver detail returned HTTP 200 through the local proxy. The detail links the municipal inscription announcement PDF, retrieved as a PDF (HTTP 200) and checked by SHA-256. It identifies Lanbide offer 162025004126 and explicitly gives 14–24 April 2025 for registration. A later municipal decree on the same detail page records the hire, so this is a closed historical offer even though it remains under 'ofertas vigentes'. The scraper checks only this listing and announcement; it does not infer requirements or syllabus. The archived selections, stabilization processes, pools, other municipal pages and any new vacancies remain outside coverage. The BOPV announcement at https://www.euskadi.eus/bopv2/datos/2026/03/2601154a.shtml verifies approval of the 2026 employment plan, not an open application call. The prior recordEvidence is an older catalogue snapshot, not a measure of this source. The local HTTPS proxy required its installed CA certificate to retrieve the municipal site with normal TLS verification."
+    },
+    "officialEmploymentUrl": "https://www.karrantza.org/es-ES/Ayuntamiento/Trabajo/Paginas/ofertas-vigentes.aspx",
+    "siteCheckedAt": "2026-12-08T02:26:33Z"
   },
   {
     "id": "municipality-artea",

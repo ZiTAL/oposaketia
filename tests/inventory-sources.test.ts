@@ -6,7 +6,20 @@ import { parseBizkaiaList } from '../scripts/scrapers/bizkaia';
 import { parseTerritorialDetail } from '../scripts/scrapers/emploi-territorial';
 import { parseIvapList } from '../scripts/scrapers/ivap';
 import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scripts/scrapers/busturia-animador-2025';
+import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Karrantza includes only its verified completed tractor offer',()=>{
+  const list=`<a href="${KARRANTZA_DETAIL}">Puesto conductor/a tractor desbrozadora</a>`;
+  const detail=`<h3>Puesto conductor/a tractor desbrozadora</h3><a href="${KARRANTZA_ANNOUNCEMENT}">Inscripción (PDF 177KB)</a>`;
+  const announcement='OFERTA NÚMERO: 162025004126. Periodo de inscripción: desde 14 de abril hasta el 24 de abril, incluido. En Karrantza, a 14 de abril de 2025.';
+  const verified='0137bd488d08552db9728ac6ae09f2c74270c7cbdf6d0dfe3edd014ed4e117e0';
+  const call=parseKarrantzaTractor2025(list,detail,announcement,verified,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2025-04-24');assert.equal(call.places,1);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parseKarrantzaTractor2025(list,detail,announcement,'changed',now));
+  assert.throws(()=>parseKarrantzaTractor2025('<a href="/other">Other</a>',detail,announcement,verified,now));
+});
 
 test('Busturia includes only the verified historical process and rejects changed bases',()=>{
   const list=`<a href="${BUSTURIA_DETAIL}">Proceso animador sociocultural/bibliotecario</a>`;
