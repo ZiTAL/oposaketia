@@ -21126,6 +21126,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.gamiz-fika.eus/es-ES/Ayuntamiento/Empleo/Paginas/default.aspx",
+      "outcome": "official-employment-page-found-no-verifiable-current-public-selection-call",
+      "offerPageUrl": "https://www.gamiz-fika.eus/es-ES/Ayuntamiento/Empleo/Paginas/oferta-de-empleo-publico.aspx",
+      "offerDocumentUrl": "https://www.gamiz-fika.eus/es-ES/Ayuntamiento/Empleo/ofertadeempleopublico/01-oferta-empleo-publico-cas.pdf",
+      "offerDocumentSha256": "e0f1ffeea1830e9e8a0815ebbbb57b0fcd910ea6a061239f154536c51580dd6a",
+      "historicalCallUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/gamiz_adm_laguntz/es_def/index.shtml",
+      "historicalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/gamiz_adm_laguntz/es_def/adjuntos/Bases_Gamiz.pdf",
+      "historicalBasesSha256": "38d71d1ec7e1c152d431bf3e8adad09a035bab42fe1da2926686095c53412fa1",
+      "selectionProceduresUrl": "https://www.gamiz-fika.eus/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=cb60acff-5cc2-4430-9c31-b36a2aafe8d3",
+      "note": "The directory-listed .com address has an official .eus counterpart linked by IVAP. On 8 December 2026 the municipal Empleo Público page and its Oferta de empleo público 2026 subpage returned HTTP 200. The latter links a one-page BOB 217/2026 PDF (HTTP 200, SHA-256 above) approving one jefe/a brigada post expressly under promoción interna; this is a staffing offer, not an open public selection call. The municipal Procesos selectivos procedure category returned HTTP 200 and stated that no procedures exist in that category. IVAP's official Auxiliar administrativo/a page identifies a historical Gamiz-Fika public stabilization call, and its linked 38-page BOB 248/2022 bases PDF returned HTTP 200 (SHA-256 above); the PDF also contains the specific bases for two multiple-services posts and one cleaner post. These historical documents establish that municipal public calls have existed, but the reviewed municipal listing supplies no current public call with a live application period and linked call documents. No new scraper or catalogue record was added. The existing zero catalogue name matches do not establish an absence of vacancies outside the reviewed pages."
     }
   },
   {
