@@ -21007,6 +21007,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20221229&_IYBIWBCC_bnum=247&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "outcome": "official-historical-call-found-bases-not-reliably-machine-accessible",
+      "officialCallNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-11578",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2022/12/29/II-5996_cas.pdf",
+      "basesSha256": "648da25858d45b20a497c677730eac2cf8ac1a7b26b7139fb58ed90dd4ac34fa",
+      "municipalWebsiteUrl": "https://www.fruiz.eus/",
+      "note": "The official BOB 247/2022 issue page lists Fruiz's general and specific bases for its long-term temporary-employment stabilization process and links the II-5996 PDF. BOE-A-2023-11578 confirms one open-turn Operario/a de Servicios Generales-Enterrador/a post by concurso, published on 16 May 2023, with a historical application period of 20 working days from the following day. The BOB bases were retrieved as a 31-page PDF (HTTP 200, SHA-256 above) with a browser user agent; its first page identifies the Fruiz call, but the substantive pages are scans without extractable text. The same PDF URL returned an HTTP 200 human-verification HTML page to an undici user agent, so the existing scraper client cannot reliably ingest or extract the bases. The directory-listed municipal website and egoitza.fruiz.eus failed normal TLS validation; with certificate checks disabled both returned the municipal homepage (HTTP 200), whose fetched HTML contained no usable employment or notice-board links. No current municipal employment listing, current vacancy status, requirements, or syllabus was verified, and no scraper or catalogue call was added. The November no-link-found discovery and zero catalogue matches are partial evidence only, not proof of complete coverage."
     }
   },
   {
