@@ -22780,12 +22780,12 @@
     "name": "Portugalete",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48078",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["portugalete-dumper-2026"],
+    "note": "Udalaren En proceso indizeko Dumper gidariaren 2026ko deialdia, jatorrizko oinarrien PDFarekin, egiaztatuta. Konektoreak prozesu hori bakarrik estaltzen du; gainerako prozesuak aztertu gabe daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.839Z",
@@ -22795,6 +22795,17 @@
       "checkedAt": "2026-11-18T08:22:36.312Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T20:21:52Z",
+      "url": "https://www.portugalete.org/es-ES/VivirenPortugalete/Recursos-Humanos/Paginas/procesos-selectivos-en-proceso.aspx",
+      "outcome": "verified-single-municipal-call",
+      "detailUrl": "https://www.portugalete.org/es-ES/VivirenPortugalete/Recursos-Humanos/Paginas/conductor-dumper-pl1np.aspx",
+      "basesUrl": "https://www.portugalete.org/es-ES/VivirenPortugalete/Recursos-Humanos/opes2025/20260310-anuncio-opes-ordinarias.pdf",
+      "basesSha256": "167cb755839c0ef6cd476c6a5679ae5aa9c3f372058dcd9e3c56da29e98d1fdf",
+      "note": "The municipal homepage returned HTTP 200 and links the Recursos Humanos OPE and En proceso pages. The En proceso page and Dumper detail page both returned HTTP 200 with TLS verified using the installed proxy CA. The detail states one free-turn PL1NP place and an application window from 11/05/2026 through 08/06/2026, now closed despite the En proceso heading. Its linked municipal OPE 2025 announcement and original bases returned HTTP 200 as application/pdf, with SHA-256 recorded here; the PDF includes the CONDUCTOR/A DE DUMPER post. The detail also links later documents under /noindex/. The municipality's robots.txt names /NOINDEX/ in a malformed concatenated Disallow line; the scraper conservatively does not fetch those later documents. This connector covers only the Dumper call, not the other processes, requirements, syllabus, later selection stages, or current vacancies. The earlier employmentDiscovery and recordEvidence are historical partial snapshots, not proof of complete coverage or absence of vacancies."
+    },
+    "officialEmploymentUrl": "https://www.portugalete.org/es-ES/VivirenPortugalete/Recursos-Humanos/Paginas/procesos-selectivos-en-proceso.aspx",
+    "siteCheckedAt": "2026-12-08T20:21:52Z",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 6,

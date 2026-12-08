@@ -6,8 +6,21 @@ import { parseBizkaiaList } from '../scripts/scrapers/bizkaia';
 import { parseTerritorialDetail } from '../scripts/scrapers/emploi-territorial';
 import { parseIvapList } from '../scripts/scrapers/ivap';
 import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scripts/scrapers/busturia-animador-2025';
+import {PORTUGALETE_BASES,PORTUGALETE_DETAIL,parsePortugaleteDumper2026} from '../scripts/scrapers/portugalete-dumper-2026';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Portugalete keeps the Dumper application closed and requires its original bases',()=>{
+  const index=`<a href="${PORTUGALETE_DETAIL}">Operario/a Conductor/a Dumper</a>`;
+  const detail=`<h3 class="ms-WPTitle">Operario/a Conductor/a Dumper PL1NP</h3><div>Turno libre PL1NP 1</div><div>Fecha inicio: 11/05/2026 Fecha fin: 08/06/2026</div><a href="${PORTUGALETE_BASES}">Bases (PDF 1,27MB)</a>`;
+  const sha='167cb755839c0ef6cd476c6a5679ae5aa9c3f372058dcd9e3c56da29e98d1fdf';
+  const call=parsePortugaleteDumper2026(index,detail,sha,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2026-06-08');assert.equal(call.places,1);
+  assert.equal(call.documents[0].sha256,sha);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parsePortugaleteDumper2026(index,detail,'changed',now));
+  assert.throws(()=>parsePortugaleteDumper2026(index,detail.replace('08/06/2026','08/07/2026'),sha,now));
+  assert.throws(()=>parsePortugaleteDumper2026('<a href="/other">Other</a>',detail,sha,now));
+});
 
 test('Karrantza includes only its verified completed tractor offer',()=>{
   const list=`<a href="${KARRANTZA_DETAIL}">Puesto conductor/a tractor desbrozadora</a>`;
