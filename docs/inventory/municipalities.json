@@ -22011,6 +22011,19 @@
       "checkedAt": "2026-11-18T08:21:52.356Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20950",
+      "outcome": "historical-call-verified-bases-inaccessible",
+      "officialCallPdfUrl": "https://www.boe.es/boe/dias/2023/10/10/pdfs/BOE-A-2023-20950.pdf",
+      "officialCallPdfSha256": "238f5b23048d81a9584480c87818c7c5b32cf3cb44578e4d6c32db5d151b41d1",
+      "municipalUrl": "https://www.xn--maaria-xwa.eus/es-ES/Paginas/default.aspx",
+      "municipalSedeUrl": "https://egoitza.xn--maaria-xwa.eus/",
+      "bobResultsUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20230224&_IYBIWBCC_bnum=39&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "The BOE resolution and its one-page official PDF returned HTTP 200 with TLS verification active. They establish one historical auxiliary administrative library post by open merit competition, published 10/10/2023, with a twenty-working-day application window; the PDF points to the full and corrected bases in BOB 248/2022 and 39/2023 and says later notices appear on the municipal electronic office and notice board. The municipal home page returned HTTP 200, but the retrieved HTML exposed no employment link, and the electronic-office root redirected to the municipal home page. The BOB results page for 39/2023 presented a human-verification challenge, so the complete corrected bases and their requirements could not be checked. The BOE call is historical and its application window has passed; no current vacancy or complete municipal coverage is inferred. No scraper was added because the full official selection documents were not verified."
+    },
+    "officialEmploymentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20950",
+    "siteCheckedAt": "2026-12-08",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
