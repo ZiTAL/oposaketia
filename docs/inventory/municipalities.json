@@ -20855,6 +20855,15 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/elantxobe_aux_admin_bob87/es_def/index.shtml",
+      "outcome": "official-historical-call-found-bases-and-correction-not-machine-verifiable",
+      "officialCallNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10951",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/12/II-2379_cas.pdf",
+      "correctionUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/06/11/II-3202_cas.pdf",
+      "note": "IVAPeko fitxa ofiziala HTTPS bidez irakurri da (HTTP 200; SHA-256: b77167895826671558e6474ed143952fb32251c0ee6d2b0e29c36cb8f207278b). Elantxobeko Udalaren administrari laguntzailearen C2 plaza bakarra, lan-kontratu finkoa, txanda-kontratua, lehiaketa-oposizioa, derrigorrezko PL2 eta 2026-05-22tik 2026-06-18ra arteko izen-emate historiko itxia erakusten ditu. BOE-A-2026-10951 ebazpen ofizialak BOB 87/2026ko oinarrien argitalpena, txanda librea eta BOEko argitalpenaren biharamunetik hogei egun balioduneko epea berresten ditu. IVAPek lotutako BOBeko 27 orrialdeko II-2379 oinarrien PDFa web kontsultan irakurri ahal izan da, baina scraper-aren HTTPS GET eskaerak HTTP 200rekin gizakiaren egiaztapenerako HTML orria itzuli du, ez PDFa. BOB 109/2026ko II-3202 akats-zuzenketak oposizioaren puntuazioa eta kontratua sinatzerakoan langabezian egoteko baldintza aldatzen ditu; PDF zuzendua ez da scraper-aren HTTPS bidez egiaztatu. Erregistro ofizialeko www.elantxobe.eu webguneak TLS ziurtagiriaren egiaztapenean huts egin du. Beraz, oinarri zuzenduak eta gai-zerrenda ezin dira konektore automatiko fidagarri batean egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Aurreko 'no-link-found' aurkikuntza automatikoa zaharkituta dago. Estaldura pending da; berrikuspenak ez ditu gainerako udal-deialdiak edo gaurko lanpostu hutsak estaltzen."
     }
   },
   {
