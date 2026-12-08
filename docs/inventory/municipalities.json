@@ -20398,7 +20398,18 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T02:06:46Z",
+      "url": "https://www.bilbao.eus/cs/Satellite?c=Page&cid=3000020559&language=es&pageid=3000020559&pagename=Bilbaonet%2FPage%2FBIO_sinContenido",
+      "outcome": "official-employment-portal-robots-blocked",
+      "note": "The municipality's indexed Empleo y Oposiciones page identifies the official Oferta Pública de Empleo application, and an official Euskadi-hosted municipal selection document names https://ope.bilbao.eus as the application. Direct requests to the robots.txt files on www.bilbao.eus and ope.bilbao.eus returned HTTP 200; both contain User-agent: * / Disallow: /. A technical request to the application's root returned HTTP 200 and redirected to /open/, but the published robots rule excludes crawling its listings and selection documents. No individual municipal call with its official selection documents was verified in this review, so no direct scraper or call was added. The existing Euskadi catalogue matches are partial publisher evidence and do not establish direct municipal coverage or the absence of other vacancies. Bilbao Ekintza and Viviendas Municipales de Bilbao have separate employment portals and are not this municipality's own selection source.",
+      "applicationUrl": "https://ope.bilbao.eus/open/",
+      "municipalRobotsUrl": "https://www.bilbao.eus/robots.txt",
+      "applicationRobotsUrl": "https://ope.bilbao.eus/robots.txt"
+    },
+    "officialEmploymentUrl": "https://ope.bilbao.eus/open/",
+    "siteCheckedAt": "2026-12-08T02:06:46Z"
   },
   {
     "id": "municipality-busturia",
