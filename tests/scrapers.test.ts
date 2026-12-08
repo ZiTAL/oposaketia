@@ -4,6 +4,7 @@ import {parseNavarraList,parseNavarraDetail,enrichFromBon}from'../scripts/scrape
 import {discoverCalendar,parseFrenchCalendar}from'../scripts/scrapers/cdg64';
 import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
 import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
+import {parseBerrizServices2026,INDEX as BERRIZ_INDEX,PAGE as BERRIZ_PAGE}from'../scripts/scrapers/berriz-services-2026';
 import {parseDonostiaList,parseDonostiaDetail}from'../scripts/scrapers/donostia';
 import {parseArabaList,parseArabaDetail}from'../scripts/scrapers/araba';
 import {parseEhuList,parseEhuDetail}from'../scripts/scrapers/ehu';
@@ -33,6 +34,19 @@ test('Abanto Zierbena follows free-turn calls with municipal bases without infer
  const detail='<h3 class="ms-WPTitle">1 plaza de Bibliotecario/a</h3><table><tr><td class="CSPFileName"><a href="/es-ES/soy-abanto-zierbena/empleo-formacion/2026_bibliotecarioa/01-aprobacion-y-bases.pdf">Aprobación de la convocatoria y bases</a></td></tr><tr><td class="CSPFileName"><a href="/TablonDocumentos/admitidos.pdf">Lista de admitidos</a></td></tr></table>';
  const call=parseAbantoDetail(detail,listing,now);assert.equal(call.places,1);assert.equal(call.status,'En curso');assert.equal(call.deadline,null);assert.equal(call.documents.length,1);assert.equal(call.documents[0].kind,'bases');
  assert.throws(()=>parseAbantoDetail(detail.replace('Bibliotecario/a','Administrativo/a'),listing,now));
+});
+test('Berriz requires the municipal call and all three official documents',()=>{
+ const name='Zerbitzu anitzetako langile lanpostu bat (1) jabetzan betetzeko deialdia';
+ const index=`<div class="slm-layout-main"><div class="link-item"><a href="${BERRIZ_PAGE}">${name}</a></div></div>`;
+ const path='https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/operarioserviciosmultiples/';
+ const docs=['01-bases-generales-eus.pdf','02-bases-especificas-eus.pdf','03-convocatoria-operario-servicios-multiples.pdf'];
+ const titles=['Oinarri orokorrak','Oinarri espezifikoak','Deialdia'];
+ const page=`<h3 class="ms-WPTitle">${name}</h3><table>`+docs.map((doc,i)=>`<tr><td class="CSPFileName"><a href="${path+doc}">${titles[i]}</a></td></tr>`).join('')+'</table>';
+ const call=parseBerrizServices2026(index,page,now);
+ assert.equal(call.sourceId,'berriz-services-2026');assert.equal(call.places,1);assert.equal(call.deadline,null);
+ assert.equal(call.status,'Pendiente de confirmar');assert.equal(call.documents.length,3);
+ assert.throws(()=>parseBerrizServices2026(index,page.replace(docs[1],'unrelated.pdf'),now));
+ assert.throws(()=>parseBerrizServices2026(index.replace(BERRIZ_PAGE,BERRIZ_INDEX),page,now));
 });
 test('Donostia only exposes published in-deadline records and preserves explicit requirements',()=>{
  const html='<div id="lista_enmarcha"><p><a href="/app/info/ofertadeempleo.nsf/vFichaId/abc?OpenDocument"><strong>Donostiako Udala: 2 Agente Guardia Municipal. Año 2026</strong></a><strong> (2 plazas)</strong></p><p><strong>Plazo de inscripción </strong>desde 13/11/2026 hasta 11/12/2026</p><p><strong>Requisitos: </strong>Bachiller, nivel 0 de euskara</p><p><strong>Tipo de Oferta: </strong>Convocatoria</p></div>';

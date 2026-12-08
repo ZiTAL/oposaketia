@@ -20330,12 +20330,12 @@
     "name": "Berriz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48019",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["berriz-services-2026"],
+    "note": "Udalaren lan-eskaintzen orri ofiziala, 2026ko zerbitzu anitzetako langilearen deialdia eta hiru agiri ofizial egiaztatuta. Konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.832Z",
@@ -20353,7 +20353,22 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T02:05:02Z",
+      "url": "https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/Orriak/default.aspx",
+      "outcome": "verified-single-municipal-call",
+      "callUrl": "https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/Orriak/convocatoria-para-la-provision-en-propiedad-de-una-1-plaza-de-operario-a-de-servicios-multiples.aspx",
+      "generalBasesUrl": "https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/operarioserviciosmultiples/01-bases-generales-eus.pdf",
+      "generalBasesSha256": "672d6d7258af03c16b858b6cdf284db6455983cbdca877f9e0925cc8cf5b93bd",
+      "specificBasesUrl": "https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/operarioserviciosmultiples/02-bases-especificas-eus.pdf",
+      "specificBasesSha256": "faf1c0f5b54de5e56b576adb6b0dc30902ca6c6482510d49e8008ca73d3fc28e",
+      "noticeUrl": "https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/operarioserviciosmultiples/03-convocatoria-operario-servicios-multiples.pdf",
+      "noticeSha256": "9f45739118921953744ec4ccb45a4292a1ad0ef0104348bdc1f6046635ef6328",
+      "note": "The municipal employment page and linked selection page returned HTTP 200. The selection page links three official PDFs, all retrieved and verified as PDFs. The specific bases in BOB 221/2026 confirm one open-turn C2 municipal services post; the linked BOE-A-2026-24658 notice gives twenty working days from BOE publication on 24 November 2026. IVAP separately lists 23 December 2026 as the application end, but this focused connector leaves the absolute deadline pending rather than computing it from a relative rule. It covers this single call, not the 2026 public employment offer (which is not itself a selection call), historical archive, other municipal calls or electronic-office applications. Requirements and syllabus are not extracted. The previous discovery timeout is superseded by this targeted review; the earlier recordEvidence is a historical catalogue snapshot."
+    },
+    "officialEmploymentUrl": "https://www.berriz.eus/eu-ES/Udala/Lan-eskaintzak/Orriak/default.aspx",
+    "siteCheckedAt": "2026-12-08T02:05:02Z"
   },
   {
     "id": "municipality-bilbao",
