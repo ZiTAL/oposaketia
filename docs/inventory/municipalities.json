@@ -21188,12 +21188,15 @@
     "name": "Gatika",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48040",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "euskadi",
+      "gatika-peon-2026"
+    ],
+    "note": "2026ko Peón Especialista plaza bakarraren udal-deialdi historikoa, BOBeko oinarriak eta BOEko laburpena egiaztatuta; estaldura partziala. Direktorioko .net domeinua ezin izan da atzitu; .eus udal-webgunea eskuragarri dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -21211,6 +21214,17 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.gatika.eus/es-ES/Noticias/Paginas/20260218-bases-reguladoras-que-regiran-las-pruebas-selectivas-para-la-provision-mediante-el-sistema-de-concurso-oposicion.aspx",
+      "outcome": "one-historical-municipal-call-and-bases-verified",
+      "focusedAudit": "2026-12-08: one call matched municipality-gatika from the Gatika-only scrape export; this does not audit the complete catalogue.",
+      "municipalPageSha256": "57a7af6788324a6a362f3eb2eacb4c95c7c0e50d4a1491b970fa8c6853065f04",
+      "basesUrl": "https://www.gatika.eus/es-ES/Noticias/Documents/2026/20260218-convocatoria-provision-peon-especialista.pdf",
+      "basesSha256": "25d5f887d6436dbb93963c8486df7d934a2013c494ff9febb3852d29f3ed81c5",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4574",
+      "note": "The municipal news page returned HTTP 200 and links the official 13-page BOB 31/2026 II-701 bases PDF (HTTP 200, SHA-256 above). The bases call one open-turn fixed-labor Peón Especialista post, group E, by concurso-oposición, with school-attendance certificate or equivalent, driving permit B or equivalent, and mandatory PL1 euskera (accreditable by test). Annex I publishes 11 syllabus topics. The bases also provide for a work pool of successful opposition candidates; current pool status is unverified. BOE-A-2026-4574 returned HTTP 200 and opens twenty working days from the day after 27/02/2026 publication; no absolute closing date is inferred. Registration is historical and closed. The directory-listed www.gatika.net timed out in this review; the municipal www.gatika.eus site was accessible. The municipal robots.txt returned HTTP 200 and does not disallow the reviewed page or PDF. TLS verification was active for curl requests. This scraper covers only the one historical call, not the full municipal employment site or current vacancies."
     }
   },
   {
