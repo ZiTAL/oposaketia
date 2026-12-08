@@ -22167,7 +22167,7 @@
     "officialCode": "48063",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["mendexa-ota-2026"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22177,6 +22177,20 @@
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:22:05.752Z",
       "candidates": []
+    },
+    "officialEmploymentUrl": "https://www.mendexa.net/es-ES/Noticias/Paginas/20260331-taoko-langile-bi-kontratatzeko-deialdia.aspx",
+    "siteCheckedAt": "2026-12-08",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.mendexa.net/es-ES/Noticias/Paginas/20260331-taoko-langile-bi-kontratatzeko-deialdia.aspx",
+      "outcome": "verified-single-historical-municipal-call",
+      "newsIndexUrl": "https://www.mendexa.net/es-ES/Noticias/Paginas/default.aspx",
+      "sitemapUrl": "https://www.mendexa.net/sitemap0.xml",
+      "noticeUrl": "https://www.mendexa.net/es-ES/Noticias/Documents/20260331-tao-iragarkia.pdf",
+      "noticeSha256": "d592cb5b28380d3d1a65a3b4db56925bc518b68beeb0a85200dba47a11fc5437",
+      "applicationFormUrl": "https://www.mendexa.net/es-ES/Noticias/Documents/20260331-eskaera-orria.pdf",
+      "applicationFormSha256": "8d221ad2552a7a496e07cd47c511a49d3c0b36a7847e9a2a4dbcaa16481b0f64",
+      "note": "The municipal homepage, robots.txt, sitemap, news archive, 31/03/2026 call page and linked PDF documents were directly accessible over HTTPS. The sitemap exposed the call page despite earlier generic discovery finding no employment link. The official one-page scanned notice, verified by PDF signature and SHA-256 and read visually, confirms two summer 2026 OTA-TAO workers and a job pool; it states alternative school qualifications, knowledge of Basque without a specified level, CV assessment and interview. The call page and notice agree on applications from 1 to 22 April 2026. The notice has no syllabus and the application period is closed. The separate form is not selection rules. The news archive mixes categories and other employers; the focused scraper covers only this call, not the entire municipal employment output, current vacancies, or present validity of the pool. The earlier recordEvidence remains a historical catalogue snapshot."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
