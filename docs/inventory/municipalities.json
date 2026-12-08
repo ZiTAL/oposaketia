@@ -21904,12 +21904,14 @@
     "name": "Lekeitio",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48057",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lekeitio-works-head-2021"
+    ],
+    "note": "2021eko Kaleko Lanak buruaren udal-deialdi historikoa eta Euskadik gordetako BAOko oinarriak egiaztatuta; estaldura partziala. Udal-webguneek TLS egiaztapenean huts egin dute.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.837Z",
@@ -21920,13 +21922,28 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-08",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "lekeitio-works-head-2021"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "matching": "Focused inventory audit against the one-call Lekeitio scrape export. Observed records do not prove full municipal coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.euskadi.eus/web01-sedeep/eu/contenidos/empleo_publico/lekeitio_jefe_obra/eu_def/index.shtml",
+      "outcome": "one-historical-call-and-official-bases-verified",
+      "pageSha256": "e59718bcec6da39db082f04430bde3e49dc5dc5ac7ff7f4da42917a3b41cf018",
+      "documents": [
+        {
+          "url": "https://www.euskadi.eus/contenidos/empleo_publico/lekeitio_jefe_obra/eu_def/Oinarriak_Lekeitio_Jef.obra.pdf",
+          "sha256": "99f5c7673d8b01c416b911c90c97db5e2767c661c574e0bcada082abc90a5007"
+        }
+      ],
+      "note": "The official Euskadi record returned HTTP 200 and links the BAO 116/2021 bases, which returned a genuine eleven-page PDF with the recorded SHA-256. Together they establish one C1 permanent labor public works brigade head post by concurso-oposición. The bases list field-specific vocational or alternative university qualifications, preceptive PL2, and 40 syllabus topics. Euskadi publishes applications from 29/06/2021 to 26/07/2021; this is a closed historical call. The bases anticipate an employment pool but do not establish its current validity. Euskadi robots.txt does not disallow the consulted paths. TLS verification was active. Directory-listed www.lekeitio.com and www.lekeitio.eus failed TLS validation. Other municipal calls and current vacancies are unverified."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/web01-sedeep/eu/contenidos/empleo_publico/lekeitio_jefe_obra/eu_def/index.shtml",
+    "siteCheckedAt": "2026-12-08"
   },
   {
     "id": "municipality-mallabia",
