@@ -21366,8 +21366,17 @@
       "checkedAt": "2026-11-18T08:21:23.404Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://eudala.getxo.eus/OPE/MenuOPE.aspx?ChangeIdioma=CA&OpcionMNU_Llamado=534",
+      "outcome": "official-ope-listing-found-direct-access-unavailable",
+      "municipalLinkUrl": "https://www.getxo.eus/es/gobierno-abierto/portal-transparencianuevo/corporacion-organizacion-001",
+      "currentProcessesUrl": "https://eudala.getxo.eus/ope/plazas.aspx?ChangeIdioma=CA&O=AG",
+      "noticeboardUrl": "https://eudala.getxo.eus/webtablon/Menutablon.aspx",
+      "note": "The municipal transparency page links its 'Oferta Pública de Empleo del Ayuntamiento (OPE)' to the eudala.getxo.eus portal. A search-indexed rendering of the official portal shows a current-processes table with 30 entries across three pages and dates in 2026; the separate municipal electronic noticeboard includes an employment-selection section. The listing's 'vigentes' label does not establish an open application period. Direct TLS-verified curl requests from this worker to the OPE menu, current-processes page and robots.txt, and to the main site's robots.txt, all timed out after eight seconds without an HTTP response. The table's 'Más datos' actions did not expose stable document links in the indexed rendering, so no individual call, official bases, requirements, deadline or syllabus could be independently verified for a scraper. The existing 19 Euskadi catalogue matches show partial coverage from a separate official source, not verification of the full municipal OPE. Recheck direct portal access and linked documents before adding a municipal scraper; this review does not establish an absence of calls."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-08T08:48:36.801Z",
       "calls": 19,
       "sourceIds": [
         "euskadi"
