@@ -20971,6 +20971,15 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://ermua.egoitzaelektronikoa.eus/board/9753e838-f59b-11de-b600-00237da12c6a/",
+      "outcome": "official-board-found-original-call-documents-not-verified",
+      "municipalReferralUrl": "https://www.ermua.eus/es/personal-ayuntamiento",
+      "alternativeBoardUrl": "https://abiapuntu.ermua.eus/abiapuntu/Tablon.aspx",
+      "exampleProceedingUrl": "https://ermua.egoitzaelektronikoa.eus/preview-document/dbef7b50-89b9-4a43-ab03-fadf7f6328eb",
+      "note": "The municipal Personal al servicio del Ayuntamiento page explicitly refers public-employment offers to the Abiapuntu notice board; its Gestión de personas page also links the electronic office's Oferta pública de empleo board. Direct HTTPS requests to www.ermua.eus returned HTTP 403 (Cloudflare) and Abiapuntu returned a proxy HTTP 502 in this environment. The electronic office board returned HTTP 200 on 8 December 2026 and listed ten recent employment-category documents, followed by a Wicket/AJAX 'Mostrar más' control. These were later-stage notices for selection processes, including file 11713/2025 for eight administrative posts; the linked example is an official PDF preview page for first-exercise results and the second-exercise notice, with a CSV verification code. The visible first page did not contain the original call announcement or bases, and the older notices behind pagination were not verified. Thus no application period, requirements, syllabus, current vacancy status, or complete call record can be derived safely, and no scraper or catalogue call was added. The nine Euskadi catalogue name matches are partial evidence, not proof of municipal portal coverage."
     }
   },
   {
