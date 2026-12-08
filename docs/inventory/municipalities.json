@@ -21389,12 +21389,14 @@
     "name": "Güeñes",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48045",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "guenes-admin-2026"
+    ],
+    "note": "Administrariaren hiru plaza C1eko 2026ko deialdia udal-orriarekin, oinarrien PDFarekin, BOEarekin eta IVAPekin egiaztatuta. Izen-ematea itxita dago; gainerako udal-deialdiak ez daude estalita.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -21404,6 +21406,17 @@
       "checkedAt": "2026-11-18T15:01:07.081Z",
       "candidates": [],
       "error": "fetch failed"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08",
+      "url": "https://www.guenes.eus/es-ES/empleo/OfertasPublicasdeEmpleo/Paginas/Convocatoriasvigentes.aspx",
+      "outcome": "one-municipal-call-and-official-documents-verified",
+      "callUrl": "https://www.guenes.eus/es-ES/empleo/OfertasPublicasdeEmpleo/Paginas/EP_vigente_convocatoria-3-plazas-administrativo-concurso-oposicion.aspx",
+      "basesUrl": "https://www.guenes.eus/es-ES/empleo/OfertasPublicasdeEmpleo/ep_convocatoria_3_plazas_administrativo_concurso_o/01-bases.pdf",
+      "basesSha256": "79b46aa973b20c1566eda0ebd61982dfe71273a1b520bfea072d63346704cba1",
+      "ivapUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/guenes_admin_bob197/es_def/index.shtml",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5743",
+      "note": "TLS-verified requests returned HTTP 200 for the municipal employment index, call page, linked bases PDF and robots.txt, and for the IVAP and BOE records. The index lists five 'vigentes' processes, including this three-place administrative call; the label does not mean applications remain open. The linked municipal bases PDF has 22 scanned pages and no extractable text. BOE-A-2026-5743 confirms three free-turn administrative places by concurso-oposición and states that BOB 235/2025 corrected the original BOB 197/2025 bases. IVAP records Bachiller or intermediate vocational technician, mandatory PL2, and applications 13 March–15 April 2026. The call page links admission lists and first-exam results, so registration is closed while selection activity is documented. The scraper covers only this call; it does not extract a syllabus from the scanned bases or verify the other four listed processes, the full municipal archive, or the current vacancy count. The official directory's older guenes.net address failed TLS verification from this worker, while the municipality's guenes.eus site was accessible."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

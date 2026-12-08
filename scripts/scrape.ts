@@ -251,6 +251,7 @@ import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
 import {scrapePetillaStabilization2022} from './scrapers/petilla-stabilization-2022';
 import {scrapeRoncalServices2025} from './scrapers/roncal-services-2025';
 import {scrapeGorlizGardeners2025} from './scrapers/gorliz-gardeners-2025';
+import {scrapeGuenesAdmin2026} from './scrapers/guenes-admin-2026';
 export type SourceReport = { id:string; attemptedAt:string; succeededAt:string|null; status:'ok'|'partial'|'error'; count:number; warnings:string[]; warningCount:number; error?:string };
 export async function recordReport(report:SourceReport) {
   if(!process.env.DATABASE_URL)return;
@@ -304,6 +305,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'garai-stabilization-2022':()=>scrapeGaraiStabilization2022(client,now),
           'gatika-peon-2026':()=>scrapeGatikaPeon2026(client,now),
           'gorliz-gardeners-2025':()=>scrapeGorlizGardeners2025(client,now),
+          'guenes-admin-2026':()=>scrapeGuenesAdmin2026(client,now),
           'zeanuri-peoi-2022':()=>scrapeZeanuriPeoi2022(client,now),
           'zeberio-library-2022':()=>scrapeZeberioLibrary2022(client,now),
           'dima-peon-2022':()=>scrapeDimaPeon2022(client,now),
