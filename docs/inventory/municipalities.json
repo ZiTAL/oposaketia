@@ -22757,6 +22757,17 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-08T20:17:45Z",
+      "url": "https://www.plentzia.eus/es-ES/Ayuntamiento/OfertaPublicadeEmpleo/Paginas/default.aspx",
+      "outcome": "official-employment-page-found-current-lanbide-offer-not-verified",
+      "municipalNoticeUrl": "https://www.plentzia.eus/es-ES/Noticias/Paginas/20261030-herri-lanetako-peoia.aspx",
+      "municipalAnnouncementUrl": "https://www.plentzia.eus/eu-ES/Albisteak/Documents/20261030-herri-lanetako-peoia.pdf",
+      "municipalAnnouncementSha256": "37ea665b74767dbb28a6e387808d95c0914dc4705c49d63a8c681af0b3cfeaa5",
+      "note": "The municipal Oferta Pública de Empleo page returned HTTP 200 on 08/12/2026, but its retrieved HTML exposed no call listings or documents. The municipal news page dated 30/10/2026 and its linked bilingual announcement PDF both returned HTTP 200 with certificate verification using the installed proxy CA; the PDF was confirmed as application/pdf and hashed. They describe a local employment programme for three Plentzia public-works labourers, with offers to be published on Lanbide from 09/11/2026. The PDF says offers disappear from Lanbide after reaching a technical candidate limit and states that contracts will be signed before 31/12/2026; this is not an application deadline. No current Lanbide offer, offer identifier, application window, selection bases, or syllabus was verified, so no scraper or call record was added. The older directory address www.plentzia.org redirected to a login page returning HTTP 401; the municipality's public site is www.plentzia.eus. The earlier employmentDiscovery and recordEvidence are historical snapshots, not proof of complete coverage or absence of vacancies."
+    },
+    "officialEmploymentUrl": "https://www.plentzia.eus/es-ES/Ayuntamiento/OfertaPublicadeEmpleo/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-08T20:17:45Z",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
