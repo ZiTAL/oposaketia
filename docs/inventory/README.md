@@ -1,5 +1,38 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Zamudio: 2022ko administrari-plazaren egonkortzea (2026-12-14)
+
+[Udalaren lehiaketa-oposizio orriak](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/concurso-oposicion.aspx)
+administrariaren deialdi historikoa eta bost PDF ofizial lotzen ditu:
+[oinarri orokorrak](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Documents/20240221-anuncio-bob-bases-generales-concurso-oposicion-publicadas-cas.pdf)
+(`5584d72b7eeed8d92d019fda8c991dc44e06290609dc6a2fbf2f5ec44f64ac5d`),
+[oinarri bereziak eta gai-zerrenda](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Documents/20240221-anuncio-bob-convocatoria-bases-concurso-oposicion-administrativo-cas.pdf)
+(`3dc1fe909a5a37d3646861b6a9b1dd7e654bbc09f443a64b73a40dc1975ba18c`),
+[lehen zuzenketa](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Documents/20240221-anuncio-bob-correccion-errores-convocatoria-administrativo-concurso-oposicion-cas.pdf)
+(`4eeb64b417069e72910c29f181f2b7b0fa2aa031fb100f81e58d417bdad11c10`),
+[gai-zerrendaren bigarren zuzenketa](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Documents/20240229-correccion-errores-admin-zamudio-cas.pdf)
+(`23062af2c037adb2419e1acd26c096cac3408ed0e1cb54652b6b30112177d057`),
+eta [BOEko deialdia](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Documents/20240229-anuncio-boe-convocatoria-concurso-oposicion-zamudio.pdf)
+(`fba728a90a46f4a90b4241e53200f5641a6ae406305062ec2736c1e71e9b6478`).
+Guztiek HTTP 200 erantzun zuten HTTPS egiaztatuarekin; udaleko `robots.txt`-ek
+ez ditu bide horiek baztertzen.
+
+BOB 248/2022ko oinarri bereziek C1eko administrari funtzionario-plaza bat
+deitzen dute, txanda irekiko lehiaketa-oposizioz, 2022ko egonkortze-eskaintzan,
+derrigorrezko PL3rekin. 2023ko zuzenketak probaren puntuazioa aldatzen du,
+eta 2024koak gai-zerrenda orokorreko hiru gai. BOE-A-2024-3908k 2024-02-29an
+argitaratu zuen deialdia eta hurrengo egunetik hogei laneguneko epea ezarri
+zuen. Udal-orriak 2024-03-01etik 2024-04-02ra ematen du; epea itxita dago.
+
+`zamudio-administrativo-2022` konektoreak deialdi hori bakarrik jasotzen du,
+bost PDFen hashak eta edukia egiaztatuz. Ez ditu titulazioa edo beste
+betekizunak ateratzen, ezta gai-zerrenda zuzenduaren edukia transkribatzen ere.
+Orri berean agertzen diren arkitektoaren eta lurralde-arloko teknikariaren
+deialdiak ez daude estalduran. 2025eko eta 2026ko lan-eskaintza publikoak
+plangintza dira, ez egiaztatutako eskabide-deialdiak. Direktorioko
+`www.zamudiokoudala.net` helbide zaharraren aurreko bilaketak huts egin zuen;
+zero deialdiko `recordEvidence` erregistroa ere une bateko estaldura partziala da.
+
 ## Igorre: 2022ko administrari laguntzaile anitzaren egonkortzea (2026-12-14)
 
 [Euskadiko enplegu-fitxak](https://www.euskadi.eus/empleo_publico/auxiliar-administrativo-multiservicio/web01-sedeopec/es/)
