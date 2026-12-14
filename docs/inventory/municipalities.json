@@ -24297,6 +24297,15 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/amorots-succos",
     "websiteDirectoryCheckedAt": "2026-11-18T08:55:08.891Z",
+    "employmentReview": {
+      "checkedAt": "2026-12-14",
+      "status": "official-directory-and-notices-no-verifiable-call",
+      "officialSourceUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/amorots-succos",
+      "publicDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/7fd8a649-1520-469a-9d57-4840c4861575",
+      "municipalIdentityUrl": "https://www.banatic.interieur.gouv.fr/commune/64019-Amorots-Succos",
+      "municipalNoticesUrl": "https://app.panneaupocket.com/ville/1793957692-amorots-succos-64120",
+      "note": "The CAPB commune profile and French public-service directory identify the municipality and provide contact details, but neither lists a municipal website or recruitment page. BANATIC identifies municipal SIREN 216400192 separately from CAPB SIREN 200067106; its Emploi section contains population employment statistics, not vacancies. The municipality's PanneauPocket notice channel showed three notices on 14 December 2026, about vegetation clearance, town-hall contact details and identity documents; none was a recruitment call. CAPB's site-wide Nos offres d'emploi link belongs to the intermunicipal authority, not this municipality. Name-based searches of Emploi Territorial and CDG 64 did not verify a municipal call with official selection documents; these searches and the visible notice list do not establish complete archive coverage. Normal HTTPS certificate verification failed in this environment for the official pages; diagnostic reads with verification disabled and web-index results supplied the evidence. No scraper or call was added, and municipal recruitment coverage remains unverified."
+    },
     "provinceNameInSource": "Amorots-Succos",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
