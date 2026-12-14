@@ -23853,6 +23853,16 @@
       "checkedAt": "2026-11-18T08:25:38.376Z",
       "candidates": []
     },
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5676",
+      "outcome": "official-call-verified-bases-direct-access-blocked-no-scraper",
+      "municipalUrl": "https://www.kortezubi.eus/es-ES/Paginas/default.aspx",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5676",
+      "basesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/26/II-972_cas.pdf",
+      "note": "BOE-A-2026-5676 returned HTTP 200 over verified HTTPS on 14 December 2026. It confirms one Kortezubi permanent labour Operario de Servicios Múltiples post, open-turn concurso-oposición, with twenty working days for applications from the day after its 11 March 2026 publication; that application period has passed. It cites BOB 39/2026 of 26 February for the bases. The official Bizkaia PDF was readable through the web index and identifies an Oficial de Servicios Múltiples post, but direct retrieval from this worktree returned HTTP 200 text/html with a CAPTCHA instead of a PDF. Its base 4 states fifteen working days from the BOB announcement, conflicting with the BOE's twenty working days; no calendar deadline or requirements were inferred. The municipal homepage returned HTTP 200 but exposed no usable employment navigation or call listing, so a complete municipal source and subsequent notices could not be verified. No scraper was added because the bases are not reliably retrievable by the runtime. The November no-link discovery and one-call recordEvidence are historical partial snapshots, not proof of complete coverage or current vacancies."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
