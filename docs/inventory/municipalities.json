@@ -22960,6 +22960,14 @@
       "candidates": [],
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
+    "officialEmploymentUrl": "https://www.santurtzi.eus/es-ES/Paginas/empleo-publico.aspx",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.santurtzi.eus/es-ES/Paginas/empleo-publico.aspx",
+      "outcome": "official-page-accessible-documents-unverified",
+      "note": "The municipal homepage redirects from santurtzi.net to santurtzi.eus and links to this official employment page, which returned HTTP 200. Its 'Procesos selectivos en vigor' section lists five Administrativo/a posts, one Profesor/a de Txistu post and one Profesor/a de euskera post; this section label does not establish an open application period. The two teaching entries link to official BOB 184/2026 bases at https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/25/II-4983_cas.pdf and https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/25/II-4987_cas.pdf, but both downloads failed TLS certificate verification through the installed proxy CA, so their contents could not be checked. The Administrativo/a link labelled 'Bases' instead targets /es-ES/empleo_publico/20260721-plazas-admitidos.pdf; its filename indicates an admissions list, not verified bases. The 'Documentación' and 'Ir a la convocatoria' links for all three listed processes are '#' placeholders. The completed police-officer entry is a commission-of-services post and is not treated as an open public call. No call-specific requirements, syllabus, application deadline or scraper are asserted from this review. The earlier employmentDiscovery failure and one matching Euskadi record are historical partial snapshots, not evidence of complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
