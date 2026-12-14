@@ -23576,12 +23576,14 @@
     "name": "Derio",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48901",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "derio-tag-2024"
+    ],
+    "note": "Euskadiko fitxan eta BOB 5/2024ko oinarri zuzenduetan A1 administrazio orokorreko teknikariaren deialdi historiko bat egiaztatuta. Estaldura partziala; udalaren webgunea ez zen zuzenean iritsi.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.842Z",
@@ -23593,12 +23595,23 @@
       "error": "fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
+      "auditedAt": "2026-12-14",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "derio-tag-2024"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Focused inventory audit against the single-call Derio scrape export: one of 895 entities matched. This historical record proves partial presence only, not complete municipal or catalogue coverage."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/empleo_publico/tecnicoa-de-administracion-general/derio/web01-sedeopec/es/",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/empleo_publico/tecnicoa-de-administracion-general/derio/web01-sedeopec/es/",
+      "outcome": "official-historical-call-and-bases-verified-municipal-site-unavailable",
+      "municipalEmploymentUrl": "https://www.derio.eus/es/ciudadania/empleo-y-oposiciones/",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/derio_aot/es_def/adjuntos/Derio_AOT_cas.pdf",
+      "basesSha256": "cd9f0a30e9e46328235c1283ecf9bc24bcbcd69f58292039503c1e8f0a7db612",
+      "note": "The official Euskadi employment listing returned HTTP 200 on 14 December 2026 and identifies one historical Ayuntamiento de Derio Técnico/a de Administración General post with applications from 23 January to 19 February 2024. Its linked 22-page corrected BOB 5/2024 bases PDF returned HTTP 200 over verified HTTPS. The bases confirm one A1 civil-service post by open-turn concurso-oposición, a specified university qualification, mandatory PL3 and a syllabus in annex I. The scraper links the syllabus PDF without extracting individual topics. The municipality's newer Empleo y Oposiciones page and a 2026 delineante call were visible in a web-indexed municipal snapshot, but direct HTTPS access to www.derio.eus failed with an SSL unexpected EOF in this environment, so current municipal notices and their documents could not be checked directly. The directory's www.deriokoudala.net address and November discovery failure are historical snapshots. An earlier aggregate audit observed two Euskadi records for Derio; they were not individually verified in this review. The isolated live scraper produced one closed historical call with zero warnings; the focused audit matched Derio once among 895 entities. No current vacancy, other Derio calls or complete coverage is inferred."
     }
   },
   {
