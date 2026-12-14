@@ -23966,6 +23966,24 @@
       "checkedAt": "2026-11-18T08:25:41.044Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/default.aspx",
+      "outcome": "municipal-employment-section-and-2026-call-verified-tls-untrusted-no-scraper",
+      "currentCallsUrl": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/Convocatoriasen_vigor.aspx",
+      "finishedCallsUrl": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/Convocatoriasfinalizadas.aspx",
+      "callUrl": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/tecnicos-de-administracion-general.aspx",
+      "basesUrl": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/tecnicos_administracion_general/01-bases.pdf",
+      "basesSha256": "001229ab7aaf35b77a58e70ea216d8d46ae7b4166edbc3c3a4bd97daaab77d9d",
+      "correctionUrl": "https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/tecnicos_administracion_general/04-anuncio-modificacion.pdf",
+      "correctionSha256": "ad9ae1b6334ede0667ebce47a3adec526115c52d16f98634f995d5043a9ef133",
+      "ivapUrl": "https://www.ivap.euskadi.eus/empleo_publico/tecnicao-de-administracion-general-del-ayuntamiento-de-iurreta/webivap00-a3lanesk/es/",
+      "boeUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-10372",
+      "reopeningBoeUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-15343",
+      "note": "The municipal employment index exposes separate current-call, public-offer and finished-call pages. On 14 December 2026, ordinary HTTPS requests to www.iurreta.eus failed certificate-chain validation. Diagnostic requests with TLS verification disabled returned HTTP 200 for the index, current-call listing, technician call page, linked bases and correction PDFs, and robots.txt. The call page lists two Técnico/a de Administración General posts and seven linked documents. Its bases PDF (hash above) describes two A1 career civil-service posts by open concurso-oposición with mandatory Basque PL4; the linked BOB 129/2026 correction PDF (hash above) changes the date through which merits count. IVAP's official fiche was reachable over verified HTTPS (HTTP 200), identifies the same two posts and gives an original application window of 14 May to 10 June 2026. BOE-A-2026-10372 confirms the original call and BOE-A-2026-15343, published 14 July 2026, opens a new twenty-working-day application window for the corrected posts. The BOE pages were readable in the web index, but direct HTTPS retrieval from this worktree also failed certificate validation. No exact revised closing date or present vacancy status is inferred from the municipality's 'current calls' label. The 2026 public employment offer is a plan, not an opened application call. Because the municipal source and selection PDFs cannot be fetched with verified HTTPS from this worktree, no scraper or new call record was added. The November no-link-found employmentDiscovery and two-call recordEvidence are partial historical snapshots, not proof of complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 2,
