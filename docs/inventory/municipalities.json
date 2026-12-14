@@ -23619,12 +23619,14 @@
     "name": "Erandio",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48902",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "erandio-social-worker-2023"
+    ],
+    "note": "Euskadiko fitxan eta BAO 237/2022 eta 241/2022ko oinarrietan gizarte-langileen bi plaza historiko egiaztatuta. Estaldura partziala; udalaren enplegu-orriak TLS ziurtagiriaren egiaztapenean huts egiten du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.842Z",
@@ -23635,10 +23637,25 @@
       "candidates": []
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-14",
+      "calls": 1,
+      "sourceIds": [
+        "erandio-social-worker-2023"
+      ],
+      "matching": "Focused inventory audit against the single-call Erandio scrape export: one of 895 entities matched. This historical record proves partial presence only, not complete municipal or catalogue coverage."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/erandio_trabaj_soci/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/erandio_trabaj_soci/es_def/index.shtml",
+      "outcome": "official-historical-call-and-bases-verified-municipal-tls-untrusted",
+      "municipalEmploymentUrl": "https://www.erandio.eus/es-ES/Ayuntamiento/Hacienda/Paginas/FuncionPublica-prueba.aspx",
+      "generalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/erandio_trabaj_soci/es_def/adjuntos/Bases_generales_erandio_estabili.pdf",
+      "generalBasesSha256": "414144b1d3048a297f0b7604560325280030d9ebc97353cff314ace5aa1de898",
+      "specificBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/erandio_trabaj_soci/es_def/adjuntos/Bases_Erandio_Trab_Soci.pdf",
+      "specificBasesSha256": "9269b0e83410040b4322a159145a01245325a36bad138bd6b4ee182f79fd866c",
+      "note": "The official Euskadi employment listing returned HTTP 200 over verified HTTPS on 14 December 2026 and identifies a historical Ayuntamiento de Erandio Trabajador/a social process with two A2 civil-service posts and applications from 11 October to 9 November 2023. Both linked official BOB PDFs returned HTTP 200 over verified HTTPS. BOB 237/2022 contains the general stabilization rules; BOB 241/2022 specific bases announce two social worker posts by open merit competition. The latter PDF has an internal inconsistency: its announcement and vacancy table identify two posts, while section 1 says 'Se convoca 1 plaza'. The scraper follows the announcement, two-row table and Euskadi listing, and does not resolve that wording conflict. The bases require a general university qualification for participation and Diplomatura or Grado en Trabajo Social or equivalent for post allocation. One post has mandatory PL3 and the other non-mandatory PL3; the single catalogue call therefore records the distinction in prose and does not apply one language filter to both. The annex is a merit scale, not an examination syllabus, and the bases say no employment pool will be created. The municipal employment URL is linked from other official Euskadi employment listings, but direct HTTPS access failed certificate-chain verification (unable to get local issuer certificate). A request with verification disabled returned HTTP 200, which does not establish trusted access or current municipal coverage. The November no-link-found employmentDiscovery is a historical snapshot. The isolated live scraper produced one closed historical call with zero warnings; a focused audit matched Erandio once among 895 entities. No current vacancy, other Erandio calls or complete coverage is inferred."
     }
   },
   {
