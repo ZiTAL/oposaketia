@@ -25921,6 +25921,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:07:13Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "outcome": "official-general-source-no-verifiable-municipal-call",
+      "note": "The CAPB commune profile identifies the Camou-Cihigue mairie but lists no municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish job offers. An official CDG 64 vacancy-declaration order names COMMUNE DE CAMOU-CIHIGUE 64470 CAMOU-CIHIGUE for declaration V064250515001349001 (secrétaire général de mairie, May 2025). This administrative vacancy declaration is not a public application notice and supplies no selection rules, application deadline or syllabus. Searches of the official territorial-employment and national public-service portals did not verify an attributable municipal call with accessible official selection documents. The CDG 64 recruitment listing inspected during this review did not show Camou-Cihigue. No dedicated scraper or call record is justified. This review does not establish absence of other past or future vacancies.",
+      "communeProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/camou-cihigue",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13459&t=f&token=4f7120d31315a94c5852b1ba11e64c44dcfd1d36#page=7"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
