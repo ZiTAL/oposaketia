@@ -23174,12 +23174,14 @@
     "name": "Ubide",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48088",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "ubide-admin-pool-2016"
+    ],
+    "note": "Udalaren Lan atala eta 2016ko administrari lan-poltsaren oinarriak egiaztatuta; konektoreak deialdi historiko hori soilik jasotzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -23190,11 +23192,25 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "officialEmploymentUrl": "https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Paginas/Noticias.aspx",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Paginas/Noticias.aspx",
+      "outcome": "historical-admin-pool-verified-partial-coverage",
+      "callPageUrl": "https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Paginas/20160726_Bolsadetrabajoparaadministrativo.aspx",
+      "basesUrl": "https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Bolsa%20de%20trabajo%20para%20administrativo/04_ADMINISTRARI_bases.pdf",
+      "basesSha256": "c3a9a0fbe26720eadef971f2d373ac1288ea9ad9a83c1076c4a90e3026cf75e7",
+      "sitemapUrl": "https://www.ubide.eus/sitemap0.xml",
+      "note": "The municipal sitemap exposes an official Trabajo section at www.ubide.eus. Its 2016 administrative-pool page and linked eight-page bases PDF returned HTTP 200 with TLS verification; the bases identify the Ayuntamiento de Ubide, an open concurso-oposición for a C1 administrative pool, PL2 preceptivo, Bachiller/FP Segundo Grado, basic Word and Excel IT Txartela, and a temario. The Basque and Spanish versions disagree on the application-period length (10 versus 20 working days), so no exact deadline is inferred. The same section also exposes a separate 2016 auxiliary pool, and the municipal news includes 2025 administrative-support job notices linking to Lanbide; they are outside this connector. The directory's older www.ubidekoudala.net address failed TLS verification and returned a proxy 403 in an insecure diagnostic request. The 2016 process is closed; the pool's current validity, any current vacancy, and complete municipal coverage are unverified."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-14T09:11:50.384Z",
+      "calls": 1,
+      "sourceIds": [
+        "ubide-admin-pool-2016"
+      ],
+      "matching": "Focused inventory audit against the one-call Ubide scrape export. Observed record is historical and does not prove complete municipal coverage."
     }
   },
   {

@@ -1,5 +1,28 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Ubide: 2016ko administrari lan-poltsa (2026-12-14)
+
+[Udalaren Lan atalak](https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Paginas/Noticias.aspx)
+[2016ko administrari lan-poltsaren orria](https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Paginas/20160726_Bolsadetrabajoparaadministrativo.aspx)
+eta bertako [oinarriak](https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Bolsa%20de%20trabajo%20para%20administrativo/04_ADMINISTRARI_bases.pdf)
+lotzen ditu. PDFak zortzi orrialde ditu eta HTTPS egiaztatuarekin HTTP 200
+erantzun zuen (SHA-256 `c3a9a0fbe26720eadef971f2d373ac1288ea9ad9a83c1076c4a90e3026cf75e7`).
+Oinarriek 2016ko uztailaren 22ko dekretuz administrari C1eko lan-poltsa
+deitzen dute, lehiaketa-oposizio irekiaren bidez. Batxilergoa, bigarren
+mailako lanbide heziketa edo baliokidea, derrigorrezko PL2 eta Word eta
+Excel oinarrizko IT Txartelak eskatzen dituzte; gai-zerrenda ere badago.
+
+`ubide-admin-pool-2016` konektoreak deialdi historiko hori soilik jasotzen
+du. Oinarrien euskarazko eta gaztelaniazko bertsioek eskabide-epearen
+iraupenean kontraesana dute (10 eta 20 lanegun), beraz ez da amaiera-data
+zehatzik ematen. Lan atalean 2016ko administrari laguntzaileen beste poltsa
+bat ere badago; udal albisteetan 2025eko Lanbidera bidaltzen duten
+administrazio-laguntzako iragarkiak daude. Horiek ez daude konektorearen
+estalduran, eta ez da egungo lan-poltsaren indarraldirik edo lanpostu hutsik
+ondorioztatzen. Direktorioko `www.ubidekoudala.net` helbide zaharrak
+ziurtagiriaren egiaztapenean huts egin zuen; udalaren sitemapak
+`www.ubide.eus` domeinuko Lan atala agerian utzi zuen.
+
 ## Lezama: 2022ko aparejadore-plazaren egonkortzea (2026-12-14)
 
 [Udalaren enplegu-orriak](https://www.lezama.eus/es-ES/Ayuntamiento/empleo/Paginas/OfertaPublicadeEmpleo.aspx)
