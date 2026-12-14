@@ -23663,11 +23663,13 @@
     "name": "Loiu",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48903",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "loiu-police-2026"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -23683,6 +23685,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/index.shtml",
+      "outcome": "official-joint-police-call-and-bases-verified-municipal-tls-untrusted",
+      "municipalHomepageUrl": "https://www.loiu.eus/",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/Bases-gastelaniaz.pdf",
+      "basesSha256": "6b7ef7b3492b29fdc98f0e123802a758cbaff21bf598cf06d9c58d18eb92c67a",
+      "offerUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/06/2602842a.pdf",
+      "offerSha256": "69a6b6d5a6ba08c905da2afa6e1a7f32385cfd64990990ecf94ef9f07020304f",
+      "note": "The official Euskadi employment ficha returned HTTP 200 over verified HTTPS on 14 December 2026 and links the BOPV 207/2026 joint police bases PDF, also HTTP 200 over verified HTTPS. Annex I assigns two C1 Policía Local places to Loiu, both with linguistic profile 2 and a passed mandatory date. The ficha gives 26 November 2026 as the application deadline, now closed; the process may continue. BOPV 119/2026 separately lists those two police places in Loiu's 2026 public employment offer, but that offer alone was not treated as an application call. The joint call covers 593 places across many bodies; the narrow scraper records only Loiu's two and does not infer a separate municipal application or assign other places to Loiu. The existing Arkaute source can publish the aggregate joint call, which overlaps this municipal slice; their vacancy counts must not be summed. The municipal homepage failed HTTPS certificate-chain validation on direct requests to both www.loiu.eus and loiu.eus, so its employment section and other municipal calls remain unverified. The November no-link-found employmentDiscovery and November zero-call recordEvidence are historical snapshots, not proof of no calls or complete coverage."
     }
   },
   {
