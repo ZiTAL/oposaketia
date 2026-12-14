@@ -4,6 +4,7 @@ import {parseNavarraList,parseNavarraDetail,enrichFromBon}from'../scripts/scrape
 import {discoverCalendar,parseFrenchCalendar}from'../scripts/scrapers/cdg64';
 import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
 import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
+import {parseZierbenaOperario2026,INDEX as ZIERBENA_INDEX,PAGE as ZIERBENA_PAGE}from'../scripts/scrapers/zierbena-operario-2026';
 import {parseBerrizServices2026,INDEX as BERRIZ_INDEX,PAGE as BERRIZ_PAGE}from'../scripts/scrapers/berriz-services-2026';
 import {parseDonostiaList,parseDonostiaDetail}from'../scripts/scrapers/donostia';
 import {parseArabaList,parseArabaDetail}from'../scripts/scrapers/araba';
@@ -34,6 +35,17 @@ test('Abanto Zierbena follows free-turn calls with municipal bases without infer
  const detail='<h3 class="ms-WPTitle">1 plaza de Bibliotecario/a</h3><table><tr><td class="CSPFileName"><a href="/es-ES/soy-abanto-zierbena/empleo-formacion/2026_bibliotecarioa/01-aprobacion-y-bases.pdf">Aprobación de la convocatoria y bases</a></td></tr><tr><td class="CSPFileName"><a href="/TablonDocumentos/admitidos.pdf">Lista de admitidos</a></td></tr></table>';
  const call=parseAbantoDetail(detail,listing,now);assert.equal(call.places,1);assert.equal(call.status,'En curso');assert.equal(call.deadline,null);assert.equal(call.documents.length,1);assert.equal(call.documents[0].kind,'bases');
  assert.throws(()=>parseAbantoDetail(detail.replace('Bibliotecario/a','Administrativo/a'),listing,now));
+});
+test('Zierbena requires its municipal listing and full modified bases',()=>{
+ const index=`<a href="${ZIERBENA_PAGE}">Una plaza de Operario/a 2026</a>`;
+ const doc='https://www.zierbena.net/es-ES/Ayuntamiento/Trabajo/2026_operario/03-modificacion-bases-provision-propiedad-plaza-operario-cas.pdf';
+ const page=`<h3 class="ms-WPTitle">Una plaza de Operario/a 2026</h3><table><tr><td class="CSPFileName"><a href="${doc}">Modificación de las bases</a></td></tr></table>`;
+ const call=parseZierbenaOperario2026(index,page,now);
+ assert.equal(call.organization,'Ayuntamiento de Zierbena');assert.equal(call.places,1);
+ assert.equal(call.deadline,null);assert.equal(call.status,'Pendiente de confirmar');
+ assert.equal(call.documents[0].kind,'bases');assert.equal(call.documents[0].url,doc);
+ assert.throws(()=>parseZierbenaOperario2026(index.replace(ZIERBENA_PAGE,ZIERBENA_INDEX),page,now));
+ assert.throws(()=>parseZierbenaOperario2026(index,page.replace(doc,'https://www.zierbena.net/unrelated.pdf'),now));
 });
 test('Berriz requires the municipal call and all three official documents',()=>{
  const name='Zerbitzu anitzetako langile lanpostu bat (1) jabetzan betetzeko deialdia';
