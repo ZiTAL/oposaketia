@@ -25679,6 +25679,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:55:51Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "outcome": "official-general-source-no-verifiable-municipal-call",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish their offers. The CAPB Caro profile and the national Service Public directory identify this Pyrénées-Atlantiques commune and give town-hall contact details, but neither provides a municipal recruitment page. Searches of indexed official public sources for Caro, Çaro, Zaro, postal code 64220 and municipality SIREN 216401661 did not yield an attributable municipal call with publicly accessible selection documents. The general Emploi Territorial search page was accessible, but no municipality-specific employer page was verified. Searches for 'Caro' also return unrelated Communauté d'Agglomération Rochefort Océan (CARO) offers and the municipality of Caro in Morbihan; these are not evidence for this entry. The directory's mairie-caro64.fr address is an email domain, not a verified municipal website; direct HTTPS access to that domain failed in this environment. No dedicated scraper or call record is justified. Search and access limits do not establish that the commune has never recruited or will have no future vacancies.",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/9243ec27-8dea-48ac-926b-d00558112272",
+      "communeIdentityUrl": "https://www.banatic.interieur.gouv.fr/commune/64166-Caro"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
