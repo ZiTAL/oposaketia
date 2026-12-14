@@ -230,6 +230,7 @@ import {scrapeMarkinaBrigade2026} from './scrapers/markina-brigade-2026';
 import {scrapeUgaoPools2026} from './scrapers/ugao-pools-2026';
 import {scrapeGatikaPeon2026} from './scrapers/gatika-peon-2026';
 import {scrapeZeanuriPeoi2022} from './scrapers/zeanuri-peoi-2022';
+import {scrapeAreatzaOficios2022} from './scrapers/areatza-oficios-2022';
 import {scrapeZeberioLibrary2022} from './scrapers/zeberio-library-2022';
 import {scrapeDimaPeon2022} from './scrapers/dima-peon-2022';
 import {scrapeDurangoAdminPool2020} from './scrapers/durango-admin-pool-2020';
@@ -340,6 +341,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'gorliz-gardeners-2025':()=>scrapeGorlizGardeners2025(client,now),
           'guenes-admin-2026':()=>scrapeGuenesAdmin2026(client,now),
           'zeanuri-peoi-2022':()=>scrapeZeanuriPeoi2022(client,now),
+          'areatza-oficios-2022':()=>scrapeAreatzaOficios2022(client,now),
           'zeberio-library-2022':()=>scrapeZeberioLibrary2022(client,now),
           'dima-peon-2022':()=>scrapeDimaPeon2022(client,now),
           'durango-admin-pool-2020':()=>scrapeDurangoAdminPool2020(client,now),

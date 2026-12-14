@@ -23371,12 +23371,14 @@
     "name": "Areatza",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48093",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "areatza-oficios-2022"
+    ],
+    "note": "Euskadiko enplegu publikoko fitxa eta BOB 248/2022ko ofizioetako langilearen deialdi historikoaren oinarriak egiaztatuta. Estaldura partziala; udal webguneak HTTP 401 ematen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.841Z",
@@ -23388,10 +23390,20 @@
       "error": "HTTP 401 en www.areatza.net/_layouts/15/iam/loginforms.aspx"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-14",
+      "calls": 1,
+      "sourceIds": [
+        "areatza-oficios-2022"
+      ],
+      "matching": "Focused inventory audit against the single-call Areatza scrape export: one of 895 entities matched. This historical record proves partial presence only, not complete municipal or catalogue coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/empleo_publico/personal-de-oficios-varios/web01-sedeopec/es/",
+      "outcome": "official-historical-call-connected-municipal-site-unavailable",
+      "municipalUrl": "https://www.areatza.net/",
+      "officialBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/aretaza_perso_ofi/es_def/adjuntos/Bases_Areatza_Oficios.pdf",
+      "note": "The directory-listed municipal homepage redirected to a login page returning HTTP 401 on 14 December 2026, so no municipal employment index or current vacancy status was verified. The Euskadi public-employment listing and its linked official BOB 248/2022, II-6239 bases returned HTTP 200. The 36-page PDF has a PDF signature and SHA-256 504a004c370ff1a41d2c4a938573ada6f2b2674be105646740657a9e59508138. The bases confirm one C2 Personal de oficios varios post by open-turn concurso-oposición, Graduado Escolar/FP1 or equivalent, PL1 without a preceptivity date and counted as a merit, plus an 11-topic syllabus. The Spanish listing says applications ran 01/03/2024–02/04/2024. The Basque listing shows a contradictory Bake Epailea role label despite linking the corresponding Basque bases; the scraper uses the matching Spanish listing and bases. The isolated live scraper returned one closed historical call with zero warnings and the focused inventory audit matched Areatza once. This does not verify later notices, the outcome, other calls or current vacancies."
     }
   },
   {
