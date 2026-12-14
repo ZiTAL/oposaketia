@@ -24013,6 +24013,18 @@
       "checkedAt": "2026-11-18T08:25:43.656Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.ajangiz.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/Personal.aspx",
+      "outcome": "historical-personnel-notices-verified-tls-untrusted-no-scraper",
+      "sitemapUrl": "https://www.ajangiz.eus/sitemap.xml",
+      "workPoolNoticeUrl": "https://www.ajangiz.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/20260122-anuncio-01.aspx",
+      "workPoolDocumentUrl": "https://www.ajangiz.eus/TablonDocumentos/20260122-servicios-multiples-zerbitzu-orokorrak.pdf",
+      "workPoolDocumentSha256": "4e614353efb0c5c37a2e5af96333995fda89607139280232967716f9c49e5b40",
+      "historicalCallDocumentUrl": "https://www.ajangiz.eus/TablonDocumentos/20230412-boe-anuncio-convocatoria.pdf",
+      "historicalCallDocumentSha256": "081d8d5095d6473579c23d8b0139fae38d681f67ec244ab7c12528d7763ea845",
+      "note": "The municipal directory identifies www.ajangiz.eus as the town website. On 14 December 2026, ordinary HTTPS requests to the municipal homepage, robots.txt and sitemap failed certificate-chain validation. Diagnostic requests with TLS verification disabled returned HTTP 200 for the homepage, sitemap, both pages of the official Ayuntamiento > Tablón de anuncios > Área personal listing, the 2026 work-pool notice and its linked PDF, and the linked 2023 call notice PDF; the PDFs had PDF signatures and the hashes above. The personnel listing contains 14 notices: a work pool for multiple-services operatives posted 23 January to 24 March 2026, later results for a multiple-services operative selection, and older auxiliary-administrative stabilization notices. Its second page links a 2023 BOE announcement for one multiple-services operative post. The work-pool PDF is a three-page image-only scan with no extractable text; its detailed eligibility rules, application deadline and syllabus were not inferred from the listing's notice-validity dates. The listed notice windows have passed, and no open call with readable selection bases was verified. Because the municipal listing and PDFs cannot be fetched over verified HTTPS from this worktree, no scraper or call record was added. The November no-link-found employmentDiscovery and zero-call recordEvidence are partial earlier snapshots, not proof that the municipality has never published calls."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
