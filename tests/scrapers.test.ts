@@ -5,6 +5,7 @@ import {discoverCalendar,parseFrenchCalendar}from'../scripts/scrapers/cdg64';
 import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
 import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
 import {parseZierbenaOperario2026,INDEX as ZIERBENA_INDEX,PAGE as ZIERBENA_PAGE}from'../scripts/scrapers/zierbena-operario-2026';
+import {parseArratzuServices2025,INDEX as ARRATZU_INDEX,PAGE as ARRATZU_PAGE,BASES as ARRATZU_BASES}from'../scripts/scrapers/arratzu-services-2025';
 import {parseBerrizServices2026,INDEX as BERRIZ_INDEX,PAGE as BERRIZ_PAGE}from'../scripts/scrapers/berriz-services-2026';
 import {parseDonostiaList,parseDonostiaDetail}from'../scripts/scrapers/donostia';
 import {parseArabaList,parseArabaDetail}from'../scripts/scrapers/araba';
@@ -46,6 +47,16 @@ test('Zierbena requires its municipal listing and full modified bases',()=>{
  assert.equal(call.documents[0].kind,'bases');assert.equal(call.documents[0].url,doc);
  assert.throws(()=>parseZierbenaOperario2026(index.replace(ZIERBENA_PAGE,ZIERBENA_INDEX),page,now));
  assert.throws(()=>parseZierbenaOperario2026(index,page.replace(doc,'https://www.zierbena.net/unrelated.pdf'),now));
+});
+test('Arratzu requires the municipal call and corrected bases while keeping the expired call closed',()=>{
+ const index=`<a href="${ARRATZU_PAGE}">Oficial de servicios múltiples</a>`;
+ const page=`<h3 class="ms-WPTitle">Oficial de servicios múltiples</h3><table><tr><td class="CSPFileName"><a href="${ARRATZU_BASES}">Corrección de errores</a></td></tr></table>`;
+ const call=parseArratzuServices2025(index,page,now);
+ assert.equal(call.sourceId,'arratzu-services-2025');assert.equal(call.organization,'Ayuntamiento de Arratzu');
+ assert.equal(call.places,1);assert.equal(call.status,'Cerrada');assert.equal(call.deadline,null);
+ assert.equal(call.documents[0].url,ARRATZU_BASES);assert.equal(call.documents[0].kind,'bases');
+ assert.throws(()=>parseArratzuServices2025(index.replace(ARRATZU_PAGE,ARRATZU_INDEX),page,now));
+ assert.throws(()=>parseArratzuServices2025(index,page.replace(ARRATZU_BASES,'https://www.arratzu.eus/other.pdf'),now));
 });
 test('Berriz requires the municipal call and all three official documents',()=>{
  const name='Zerbitzu anitzetako langile lanpostu bat (1) jabetzan betetzeko deialdia';
