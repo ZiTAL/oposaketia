@@ -23035,6 +23035,16 @@
       "checkedAt": "2026-11-18T08:22:49.860Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.sestao.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.sestao.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/default.aspx",
+      "outcome": "official-notice-board-documents-unverified",
+      "noticeUrl": "https://www.sestao.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/20260601-anuncio-01.aspx",
+      "bobOfferUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/06/05/II-3075_cas.pdf",
+      "note": "The directory-listed municipal site, its robots.txt, and the Ayuntamiento notice-board landing and individual notice pages returned HTTP 200 with TLS verified using the installed proxy CA. The individual 1 June 2026 personnel notice is a provisional admitted/excluded list for Jefe/a Sección Urbanismo, with an expired notice-board validity period of 01/06/2026–01/07/2026; it is not a verified open application call. Its linked PDF is under /TablonDocumentos/, which the municipal robots.txt excludes, so it was not fetched. The official BOB 105/2026 PDF URL for Sestao's 2026 public employment offer could not be downloaded because TLS certificate validation failed even with the proxy CA; an employment offer alone does not establish a call, bases or application deadline. The notice-board landing page returned a generic 'Inicio' title and did not expose a usable public list of personnel notices in the fetched HTML. No call-specific requirements, syllabus, deadline or scraper are asserted. The earlier no-link-found discovery and zero matching records are historical partial snapshots, not evidence of no vacancies or complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
