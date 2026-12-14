@@ -8,8 +8,23 @@ import { parseIvapList } from '../scripts/scrapers/ivap';
 import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scripts/scrapers/busturia-animador-2025';
 import {PORTUGALETE_BASES,PORTUGALETE_DETAIL,parsePortugaleteDumper2026} from '../scripts/scrapers/portugalete-dumper-2026';
 import {ERRIGOITI_BASES,ERRIGOITI_DETAIL,parseErrigoitiOperario2026} from '../scripts/scrapers/errigoiti-operario-2026';
+import {TRAPAGARAN_BASES,TRAPAGARAN_DETAIL,parseTrapagaranAuxiliar2026} from '../scripts/scrapers/trapagaran-auxiliar-2026';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Trapagaran accepts only its indexed call and verified original bases',()=>{
+  const index=`<a href="${TRAPAGARAN_DETAIL}">Concurso-oposición: Auxiliar administrativo de servicios generales</a>`;
+  const detail=`<h3>Concurso-oposición: Auxiliar administrativo de servicios generales</h3><p>plazo de presentación de solicitudes, comprendido entre el 3 de diciembre de 2026 y el 4 de enero de 2027</p><a href="${TRAPAGARAN_BASES}">Bases de convocatoria (PDF)</a>`;
+  const bases='Ayuntamiento de Valle de Trápaga-Trapagaran. Bases para una (1) plaza de Auxiliar Administrativo de Registro de Entrada y Servicios Generales por concurso-oposición libre.';
+  const sha='489b2b5ad365ff85b15b5e15e85690335852623d5a261843021afbbf4dc8d865';
+  const call=parseTrapagaranAuxiliar2026(index,detail,bases,sha,'2026-12-14T00:00:00Z');
+  assert.equal(call.status,'Abierta');assert.equal(call.deadline,'2027-01-04');assert.equal(call.places,1);
+  assert.equal(call.documents[0].sha256,sha);assert.deepEqual(call.topics,[]);
+  assert.equal(parseTrapagaranAuxiliar2026(index,detail,bases,sha,'2027-01-05T00:00:00Z').status,'Cerrada');
+  assert.throws(()=>parseTrapagaranAuxiliar2026(index,detail,bases,'changed','2026-12-14T00:00:00Z'));
+  assert.throws(()=>parseTrapagaranAuxiliar2026(index,detail.replace('4 de enero','5 de enero'),bases,sha,'2026-12-14T00:00:00Z'));
+  assert.throws(()=>parseTrapagaranAuxiliar2026('<a href="/other">Other</a>',detail,bases,sha,'2026-12-14T00:00:00Z'));
+});
 
 test('Errigoiti accepts only the indexed call with its verified municipal bases',()=>{
   const index=`<a href="${ERRIGOITI_DETAIL}">Una plaza de operario de servicios múltiples</a>`;

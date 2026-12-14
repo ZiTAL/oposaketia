@@ -22863,12 +22863,12 @@
     "name": "Valle de Trápaga-Trapagaran",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48080",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["trapagaran-auxiliar-2026"],
+    "note": "Udalaren prozesu irekien zerrendako 2026ko administrari laguntzailearen deialdia eta jatorrizko BOB oinarriak egiaztatuta. Konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.839Z",
@@ -22878,6 +22878,17 @@
       "checkedAt": "2026-11-18T08:22:43.108Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.trapagaran.net/es-ES/Ayuntamiento/Ofertapublicadeempleo/Paginas/Procesosselectivosabiertos.aspx",
+      "outcome": "verified-single-municipal-call",
+      "detailUrl": "https://www.trapagaran.net/es-ES/Ayuntamiento/Ofertapublicadeempleo/Paginas/abierto_concurso-oposicion-auxiliar-administrativo-de-servicios-generales.aspx",
+      "basesUrl": "https://www.trapagaran.net/es-ES/Ayuntamiento/Ofertapublicadeempleo/auxiliar_admi_servicios_generales/20260720-bases-de-convocatoria-cas.pdf",
+      "basesSha256": "489b2b5ad365ff85b15b5e15e85690335852623d5a261843021afbbf4dc8d865",
+      "note": "The municipal employment index, open-process list, and linked auxiliary administrative detail all returned HTTP 200 with TLS verified using the installed proxy CA. The detail explicitly gives an application window from 03/12/2026 through 04/01/2027, both inclusive. Its municipal copy of the original BOB 136/2026 bases returned HTTP 200 as application/pdf; the SHA-256 is recorded above. The bases confirm one C2 Auxiliar Administrativo de Registro de Entrada y Servicios Generales post by open concurso-oposición. The connector covers only this call and does not extract qualifications, other requirements, or syllabus. The same index lists six other processes, which are outside this connector. An index heading saying open processes does not prove that every listed application window is still open. Earlier employmentDiscovery and recordEvidence are historical partial snapshots, not proof of complete coverage or absence of vacancies."
+    },
+    "officialEmploymentUrl": "https://www.trapagaran.net/es-ES/Ayuntamiento/Ofertapublicadeempleo/Paginas/Procesosselectivosabiertos.aspx",
+    "siteCheckedAt": "2026-12-14",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 3,

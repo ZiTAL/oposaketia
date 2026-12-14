@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "tests/fixtures/torres-del-rio-admin-2022.html"
+        ],
+        "createdAt": "2026-12-14T08:04:23.994Z",
+        "reason": "Agent review: captured official HTML test fixture, not rendered product UI"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "tests/fixtures/torres-del-rio-admin-2022.html"
+        ],
+        "createdAt": "2026-12-14T08:04:24.000Z",
+        "reason": "Agent review: captured official HTML test fixture, not rendered product UI"
+      },
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-14T08:04:24.007Z",
+        "reason": "Agent review: incumbent Arial body font is an intentional conventional interface choice"
+      }
+    ]
+  }
+}
