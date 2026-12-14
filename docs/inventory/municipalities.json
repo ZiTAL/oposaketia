@@ -23451,12 +23451,14 @@
     "name": "Zaldibar",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48095",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zaldibar-admin-2024"
+    ],
+    "note": "2024ko hirigintza eta berdintasun administrariaren udal-deialdi historiko bakarra egiaztatuta; enplegu-atariaren estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.842Z",
@@ -23471,6 +23473,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.zaldibar.eus/es-ES/Empleo/Oferta-Empleo-Publica/Paginas/concurso-oposicion-administrativo.aspx",
+      "outcome": "one-historical-municipal-call-and-official-documents-verified",
+      "focusedAudit": "2026-12-14: the Zaldibar-only scrape exported one closed call with zero warnings; the inventory audit matched municipality-zaldibar once among 895 entities. This does not audit the complete catalogue.",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/zaldibar_adm_/es_def/adjuntos/Zaldibar_Adm.pdf",
+      "basesSha256": "b312827b068efe9951707ed223526bc698535a3d30c4f2eb491208b28b312539",
+      "boeUrl": "https://www.boe.es/boe/dias/2024/02/06/pdfs/BOE-A-2024-2219.pdf",
+      "boeSha256": "23eff87fcaa5026819b9326b1896b15d0c07549f0f01f2f8d2da186fb9d78017",
+      "note": "The municipal concurso-oposicion page and its Administrativo Urbanismo e Igualdad detail page returned HTTP 200 on 14 December 2026. The detail page links BOB 247/2022 II-6086 bases and BOE-A-2024-2219, lists one open-turn PL3 preceptive post and applications from 7 February to 5 March 2024, and publishes later results and destination assignment. The direct BOB PDF triggered an anti-bot challenge in this environment. The Euskadi public-employment listing links an official 32-page copy of the BOB bases, downloaded as a PDF with the SHA-256 above; it is mostly scanned, so its specific requirements and syllabus, including the later listed syllabus modification, were not extracted. The Euskadi listing states Bachiller, técnico or equivalent and preceptive PL3. The BOE PDF returned HTTP 200 with the SHA-256 above and confirms one administrative post by open-turn concurso-oposición. The process is closed. This source covers only this historical call, not the whole municipal employment site or current vacancies. The November discovery result of no-link-found is stale; the reviewed municipal employment page is now known."
     }
   },
   {
