@@ -23411,12 +23411,14 @@
     "name": "Igorre",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48094",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "igorre-aux-admin-2022"
+    ],
+    "note": "Euskadiko enplegu publikoko fitxa eta BOB 248/2022ko administrari laguntzaile anitzaren deialdi historikoaren oinarriak egiaztatuta. Estaldura partziala; udal webguneak HTTP 401 ematen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.841Z",
@@ -23428,10 +23430,20 @@
       "error": "HTTP 401 en www.igorre.net/_layouts/15/iam/loginforms.aspx"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-14",
+      "calls": 1,
+      "sourceIds": [
+        "igorre-aux-admin-2022"
+      ],
+      "matching": "Focused inventory audit against the single-call Igorre scrape export: one of 895 entities matched. This historical record proves partial presence only, not complete municipal or catalogue coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/empleo_publico/auxiliar-administrativo-multiservicio/web01-sedeopec/es/",
+      "outcome": "official-historical-call-connected-municipal-site-unavailable",
+      "municipalUrl": "https://www.igorre.net/es-ES/Ayuntamiento/Oferta-Empleo/Paginas/default.aspx",
+      "officialBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/igorre_aux_administ_multiservi/es_def/adjuntos/IGORRE_BasesII-6139_cas.pdf",
+      "note": "The municipal employment URL linked from the official Euskadi listing redirected to a login page returning HTTP 401 on 14 December 2026, so its index and current vacancies could not be checked. The Euskadi listing and its linked official BOB 248/2022, II-6139 bases returned HTTP 200 over verified HTTPS. The 83-page PDF has SHA-256 6027fa575916818b8706d7145a2d40516fccec2b4006baddfe4777cad7ab6994. Its specific bases confirm one C2 Auxiliar Administrativo Multiservicio civil-service post by open-turn merit competition, ESO, Basic Vocational Training or equivalent, and PL3 with a preceptivity date of 2008-07-21. Annex I is a merit scale, not an examination syllabus. The Euskadi listing gives an application period of 17 May to 13 June 2023. The isolated live scraper returned one closed historical call with zero warnings; the focused audit matched Igorre once among 895 entities. Later notices, other calls and current vacancies have not been verified."
     }
   },
   {

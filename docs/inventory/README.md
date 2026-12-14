@@ -1,5 +1,26 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Igorre: 2022ko administrari laguntzaile anitzaren egonkortzea (2026-12-14)
+
+[Euskadiko enplegu-fitxak](https://www.euskadi.eus/empleo_publico/auxiliar-administrativo-multiservicio/web01-sedeopec/es/)
+[BOB 248/2022ko oinarri orokor eta bereziak](https://www.euskadi.eus/contenidos/empleo_publico/igorre_aux_administ_multiservi/es_def/adjuntos/IGORRE_BasesII-6139_cas.pdf)
+lotzen ditu. Biak HTTPS egiaztatuarekin HTTP 200 dira. 83 orrialdeko PDFaren
+SHA-256a `6027fa575916818b8706d7145a2d40516fccec2b4006baddfe4777cad7ab6994`
+da. Oinarri bereziek txanda irekiko C2 administrari laguntzaile anitzaren
+funtzionario-plaza bat jasotzen dute, merezimendu-lehiaketaz. DBHko graduatua,
+oinarrizko LH edo baliokidea eskatzen dute; lanpostuak derrigorrezko PL3a du,
+2008-07-21eko derrigortasun-datarekin. I. eranskina merezimenduen baremoa da,
+ez azterketako gai-zerrenda. Euskadiko fitxaren arabera, eskabide-epea
+2023-05-17tik 2023-06-13ra izan zen.
+
+`igorre-aux-admin-2022` konektoreak fitxako oinarri-esteka eta PDFaren hasha
+egiaztatzen ditu, eta deialdi historiko itxi hori bakarrik jasotzen du.
+Udalaren [enplegu-orriak](https://www.igorre.net/es-ES/Ayuntamiento/Oferta-Empleo/Paginas/default.aspx)
+saio-hasierako orrira birbideratu eta HTTP 401 erantzun zuen. Scraper isolatuak
+fitxa bat eta zero gorabehera eman ditu; inbentario-auditoriak 895 sarreretatik
+Igorre bakarrik parekatu du. Ez dira beste udal-deialdiak, ondorengo ebazpenak
+edo gaurko lanpostu hutsak egiaztatu.
+
 ## Ubide: 2016ko administrari lan-poltsa (2026-12-14)
 
 [Udalaren Lan atalak](https://www.ubide.eus/es-ES/Ayuntamiento/Trabajo/Paginas/Noticias.aspx)
