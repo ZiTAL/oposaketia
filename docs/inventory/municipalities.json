@@ -25638,6 +25638,18 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:54:21Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39064",
+      "outcome": "historical-offer-no-current-selection-documents",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish their offers. Its employer page for COMMUNE D'AHAXE-ALCIETTE-BASCASSAN showed 0 current results on 14 December 2026. The portal retains municipal offer O064260716000239 for a four-hour-per-week building-cleaning agent, published 16 July 2026 with applications due 27 July 2026; the offer itself says the application period has expired. Its PDF export redirected to the portal login, and no separate public selection rules or syllabus were verified. A CDG 64 2024 vacancy-declaration PDF names the commune for a different technical post; that declaration is not the 2026 offer or a selection notice. The CAPB commune profile and national Service Public directory provide town-hall contact details but no municipal recruitment page. A 2026 periscolaire offer at the same location names the separate Syndicat du regroupement pedagogique Hergaray as employer, so it is not attributed to the municipality. Direct HTTPS verification of Emploi Territorial failed certificate validation in this environment; the official pages were read through the web reader. The general Emploi Territorial scraper already exists, but no current municipal call paired with independently accessible official selection documents was verified for a dedicated scraper or catalogue record. This review does not prove absence of future or other historical vacancies.",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260716000239-agent-entretien-batiments-communaux",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "restrictedDocumentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260716000239-agent-entretien-batiments-communaux",
+      "historicalVacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12544&t=f&token=cda55b249c3e2998e6acc87329ddd537fe9363d2",
+      "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/d087cee6-a609-4ad9-9de2-3d418b6ef952",
+      "otherEmployerOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-periscolaire---syndicat-du-regroupement-pedagogique-hergaray-reference-O064260706000718/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
