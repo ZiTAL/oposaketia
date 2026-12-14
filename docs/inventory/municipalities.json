@@ -24614,6 +24614,14 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/labets-biscay",
     "websiteDirectoryCheckedAt": "2026-11-18T08:55:13.437Z",
+    "employmentReview": {
+      "checkedAt": "2026-12-14",
+      "status": "official-channel-no-verified-call",
+      "officialSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "municipalDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/7e32a19e-5067-420b-90fa-f2d5264f8a55",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "note": "The national Service Public directory and CAPB commune profile identify the Labets-Biscay mairie and its contact details but publish no municipal website or recruitment page. CDG 64 names Emploi Territorial as the reference portal for territorial job offers. The CDG 64 recruitment list was readable on 14 December 2026 and had no Labets-Biscay employer entry; it covers only recruitments followed by CDG 64, so this is not a complete vacancy check. Targeted searches of Emploi Territorial, CDG 64 and the commune name did not verify a specific public call together with official selection documents. Direct HTTPS requests in this environment failed certificate verification for these sites because of the local proxy; their public pages were checked through the web reader and, for the CDG recruitment list, a diagnostic request without certificate verification. No scraper or call was added. This review does not prove that there are no current or historical vacancies."
+    },
     "provinceNameInSource": "Labets-Biscay",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
