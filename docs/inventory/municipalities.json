@@ -23101,7 +23101,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "Udalaren webgunea ezin izan da zuzenean atzitu. Euskadiko enplegu-fitxa eta BOBeko jatorrizko oinarriak egiaztatu dira; ondorengo plaza-gehikuntza eta sarbide-mugak berrikusteko daude, konektorerik gabe.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -23111,6 +23111,19 @@
       "checkedAt": "2026-11-18T08:22:49.744Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/empleo_publico/operario/web01-sedeopec/es/",
+      "outcome": "official-record-verified-municipal-source-inaccessible",
+      "municipalUrl": "https://www.sopuerta.biz/",
+      "municipalSeatUrl": "https://egoitza.sopuerta.eus/",
+      "basesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/25/II-2702_cas.pdf",
+      "boeUrl": "https://www.boe.es/boe/dias/2026/06/03/pdfs/BOE-A-2026-11885.pdf",
+      "amendmentIndexUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20260717&_IYBIWBCC_bnum=135&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "The official Euskadi employment record returned HTTP 200 on 14 December 2026 and identifies a Sopuerta Operario process with an application period of 04/06/2026–02/07/2026, now expired, and links the original bases. The linked BOB 96/2026 PDF was readable through the official document viewer: it announces one Operario de Servicios Múltiples post by open opposition, under the 2023 employment offer. The official BOE notice of 03/06/2026 confirms that call and starts its twenty-working-day application period. The official BOB 135/2026 index lists a later 'Incremento del número de plazas en proceso selectivo' for Sopuerta; its full amendment could not be reliably fetched in the scraper runtime, so the final place count is not asserted here. Euskadi's record describes the post as permanent labour employment and requires Bachiller/Técnico, while the original BOB bases describe a civil-service AP post with no academic qualification requirement; these conflicting fields are not imported. The municipal homepage failed TLS verification and the electronic seat at egoitza.sopuerta.eus was inaccessible from this environment. A direct runtime fetch of the BOB bases URL returned HTML rather than PDF bytes, preventing document-hash verification for a scraper. No current open call, complete municipal coverage, or document-backed scraper is asserted. The earlier discovery result and one matching Euskadi record are historical partial snapshots."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/empleo_publico/operario/web01-sedeopec/es/",
+    "siteCheckedAt": "2026-12-14",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 1,
