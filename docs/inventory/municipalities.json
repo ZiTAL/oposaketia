@@ -24258,6 +24258,16 @@
       "checkedAt": "2026-11-18T08:59:51.684Z",
       "candidates": []
     },
+    "employmentReview": {
+      "checkedAt": "2026-12-14",
+      "status": "historical-offers-no-current-selection-documents",
+      "officialSourceUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39034",
+      "municipalSiteUrl": "https://www.irissarry.fr/",
+      "municipalDeliberationsUrl": "https://irissarry.fr/deliberations.php",
+      "historicalAtsemOfferUrl": "https://www.emploi-territorial.fr/offre/o064250707001365-atsem-h-f",
+      "historicalTechnicalOfferUrl": "https://www.cdg-64.fr/recrutement/pdfOffre/1899_Offre%20IRISSARRY.pdf",
+      "note": "The CAPB commune profile and the French public-service directory identify irissarry.fr as the municipal website. Its home page, municipal-services page, deliberations page and published sitemap show no dedicated recruitment page; this is a limited review, not proof that no other municipal notice exists. The official Emploi Territorial employer page for COMMUNE D'IRISSARRY showed 0 current results on 14 December 2026. Its ATSEM offer O064250707001365 explicitly says applications expired on 8 August 2025. A CDG 64 PDF advertises a municipal technical-worker post with an 18 April 2025 deadline; both are historical offers, not verified current selection calls with complete selection documents. The municipal 6 July 2026 deliberation concerns pay indexation for two existing permanent-contract agents, not an open call. Normal HTTPS certificate verification failed in this environment for the municipal and Emploi Territorial sites; diagnostic requests with verification disabled and web-index reads supplied the page evidence. Municipal robots.txt disallows /pdf/, so linked municipal PDFs were not crawled. No scraper or call was added; current municipal recruitment coverage remains unverified."
+    },
     "provinceNameInSource": "Irissarry",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.096Z",
