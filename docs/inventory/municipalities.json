@@ -23318,6 +23318,17 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.atxondo.eus/es-ES/Paginas/default.aspx",
+      "outcome": "official-historical-call-verified-municipal-listing-unavailable-for-scraping",
+      "electronicOfficeUrl": "https://egoitza.atxondo.eus/",
+      "officialCallNoticeUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-11032",
+      "reopenedPeriodNoticeUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-12949",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/15/II-2599_cas.pdf",
+      "correctionUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/22/II-2781_cas.pdf",
+      "note": "The directory-listed municipal homepage and its electronic office returned HTTP 200 on 14 December 2026, but their fetched SharePoint HTML exposed no usable employment listing or call-document links. Official BOE-A-2026-11032 (HTTP 200) verifies one open-turn Administrativo post by concurso-oposición and cites BOB 90/2026 for the bases. The 21-page BOB II-2599 bases were retrieved as a PDF with a browser user agent (HTTP 200, SHA-256 8e5bf64b552c6f6329faa7c1e41f5dde5b27ca74d3a68a4c660cf6fa745b4383); they identify a C1 career-civil-service post. The six-page BOB II-2781 correction (HTTP 200 PDF with a browser user agent, SHA-256 43a9a7e23bbdca714eb8737ea297860b3a0f717464551d5f69ff2f516d678f2f) corrects the mandatory language test from PL2 to PL3. BOE-A-2026-12949 (HTTP 200) confirms the correction and reopened applications for the affected post for 20 working days after its 15 June 2026 publication; this is a historical, closed application period, not a current opening. Both BOB PDF URLs returned HTTP 200 human-verification HTML instead of PDF with the ordinary curl user agent; Node fetch failed on both URLs in this environment. Document fetching is therefore not reliable for the existing scraper path. No stable municipal listing was verified, so no direct scraper or catalogue call was added. The November no-link-found discovery and single Euskadi catalogue name match are partial historical evidence, not proof of complete coverage or absence of other vacancies."
     }
   },
   {
