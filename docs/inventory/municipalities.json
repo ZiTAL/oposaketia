@@ -25262,6 +25262,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/arrast-larrebieu",
     "websiteDirectoryCheckedAt": "2026-11-18T08:55:28.921Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:39:39Z",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "outcome": "official-employment-portal-no-verifiable-call",
+      "note": "The national Service Public mairie directory and the Pays Basque agglomeration's Arrast-Larrebieu page identify the commune and its contact details but do not list a municipal website or employment page. CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish job offers. CDG 64 order DEJIC70_110823 records a 9-hour-per-week secretary-of-mairie vacancy for COMMUNE D'ARRAST-LARREBIEU (declaration V064230601098737001, published 11 August 2023, proposed start 1 October 2023), but this is a vacancy declaration rather than a recruitment notice with application terms or selection documents. The accessible CDG 64 recruitment listing had no Arrast-Larrebieu match. Targeted searches did not verify a municipal recruitment call with official application documents. Emploi Territorial search is interactive and the CDG 64 recruitment listing covers only recruitments it supports, so this review does not establish complete coverage or prove that no vacancy exists. No scraper or call was added.",
+      "mairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/90ce4880-4313-4f77-b886-e8b2ed2c5084",
+      "communeDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/arrast-larrebieu",
+      "officialEmploymentPortalUrl": "https://www.emploi-territorial.fr/accueil",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=11329&t=f&token=b08f5c00c36c4dbff29c2f7a81c4427f694f287a#page=2"
+    },
     "provinceNameInSource": "Arrast-Larrebieu",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
