@@ -6,6 +6,7 @@ import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
 import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
 import {parseZierbenaOperario2026,INDEX as ZIERBENA_INDEX,PAGE as ZIERBENA_PAGE}from'../scripts/scrapers/zierbena-operario-2026';
 import {parseArratzuServices2025,INDEX as ARRATZU_INDEX,PAGE as ARRATZU_PAGE,BASES as ARRATZU_BASES}from'../scripts/scrapers/arratzu-services-2025';
+import {parseZiortzaBolibarMuseum2019,INDEX as ZIORTZA_INDEX,PAGE as ZIORTZA_PAGE,BASES as ZIORTZA_BASES,TEMARIO as ZIORTZA_TEMARIO}from'../scripts/scrapers/ziortza-bolibar-museum-2019';
 import {parseBerrizServices2026,INDEX as BERRIZ_INDEX,PAGE as BERRIZ_PAGE}from'../scripts/scrapers/berriz-services-2026';
 import {parseDonostiaList,parseDonostiaDetail}from'../scripts/scrapers/donostia';
 import {parseArabaList,parseArabaDetail}from'../scripts/scrapers/araba';
@@ -57,6 +58,16 @@ test('Arratzu requires the municipal call and corrected bases while keeping the 
  assert.equal(call.documents[0].url,ARRATZU_BASES);assert.equal(call.documents[0].kind,'bases');
  assert.throws(()=>parseArratzuServices2025(index.replace(ARRATZU_PAGE,ARRATZU_INDEX),page,now));
  assert.throws(()=>parseArratzuServices2025(index,page.replace(ARRATZU_BASES,'https://www.arratzu.eus/other.pdf'),now));
+});
+test('Ziortza-Bolibar requires its indexed public call, bases and syllabus and marks the historical call closed',()=>{
+ const index=`<a href="${ZIORTZA_PAGE}">2019 Técnica/o medio interina/o</a>`;
+ const page=`<h3 class="ms-WPTitle">Técnica/o medio interina/o</h3><table><tr><td class="CSPFileName"><a href="${ZIORTZA_BASES}">Bases</a><a href="${ZIORTZA_TEMARIO}">Temario</a></td></tr></table>`;
+ const call=parseZiortzaBolibarMuseum2019(index,page,now);
+ assert.equal(call.organization,'Ayuntamiento de Ziortza-Bolibar');assert.equal(call.places,1);
+ assert.equal(call.status,'Cerrada');assert.equal(call.deadline,null);
+ assert.deepEqual(call.documents.map(doc=>doc.kind),['bases','temario']);
+ assert.throws(()=>parseZiortzaBolibarMuseum2019(index.replace(ZIORTZA_PAGE,ZIORTZA_INDEX),page,now));
+ assert.throws(()=>parseZiortzaBolibarMuseum2019(index,page.replace(ZIORTZA_TEMARIO,'/other.pdf'),now));
 });
 test('Berriz requires the municipal call and all three official documents',()=>{
  const name='Zerbitzu anitzetako langile lanpostu bat (1) jabetzan betetzeko deialdia';
