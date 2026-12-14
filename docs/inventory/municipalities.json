@@ -24745,6 +24745,18 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:18:19Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39899",
+      "outcome": "verified-current-offer-covered-by-existing-source",
+      "note": "The official Emploi Territorial employer page listed one COMMUNE DE PAGOLLE offer on 14 December 2026. Offer O064261214000703 and its official PDF export agree on the employer, Pagolle workplace, 14 December 2026 publication date, 17 January 2027 application deadline, 16-hour weekly technical post, and application through CDG 64. The offer explicitly requires a driving licence B and describes electrical authorisation BS as desired. It allows direct recruitment without a concours for an entry-level category C grade; the offer and PDF do not publish examination rules or a syllabus. The existing emploi-territorial departmental scraper parsed the live HTML with the correct commune, Baja Navarra province and deadline, so no dedicated scraper was added. The municipal homepage was accessible over HTTP and did not display this offer in the reviewed homepage content; HTTPS failed certificate validation in this environment. The PDF is an export of the same offer, not separate selection bases. The earlier inventory discovery failure remains historical, and this review does not establish complete municipal archive coverage or guarantee the offer remains open after the review date.",
+      "municipalSiteUrl": "http://www.pagolle.fr/",
+      "offerUrl": "https://www.emploi-territorial.fr/offre/o064261214000703-agent-polyvalent-entretien-espaces-verts",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261214000703-agent-polyvalent-entretien-espaces-verts",
+      "documentSha256": "99748cbbb2243ce3fb26336c65b4d328f9c289832ff3ba20e98635cd682bbbc5",
+      "applicationUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/postuler-a-un-recrutement-suivi-par-le-cdg-64/",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/"
+    },
     "provinceNameInSource": "Pagolle",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
