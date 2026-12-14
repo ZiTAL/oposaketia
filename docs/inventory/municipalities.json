@@ -23233,6 +23233,17 @@
       "checkedAt": "2026-11-18T08:22:53.456Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.urduliz.eus/es-ES/Ayuntamiento/tablonanuncios/ayuntamiento/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.urduliz.eus/es-ES/Ayuntamiento/tablonanuncios/ayuntamiento/Paginas/default.aspx",
+      "outcome": "official-notice-board-no-current-call-verified",
+      "bopvOfferUrl": "https://www.euskadi.eus/bopv2/datos/2026/03/2601241a.pdf",
+      "bopvOfferSha256": "ae6dd1c2442de4672e4850bb0bf245f7274b23236aad17205db31994d6fbd383",
+      "historicalBoeCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7773",
+      "note": "The directory-listed municipal site and its Ayuntamiento notice-board list returned HTTP 200 on 14 December 2026. The seven visible notices dated May–December 2026 concern budget, planning, a jury list and a staffing-table amendment; none is a public selection call. The official BOPV 54/2026 PDF was downloaded and verified as a two-page employment offer for one Administrativo de Gestión Tributaria and one Conserje post. It explicitly says that subsequent calls will set the procedures and access requirements, so this offer supplies no application window, selection bases or syllabus. BOE-A-2023-7773 verifies a historical stabilization call for Auxiliar OAC and Auxiliar Bibliotecario and directs later announcements to the municipal website and notice board, but the BOB 246/2022 bases it cites were not retrieved in this review. The board's visible list is only a snapshot and cannot establish absence of other municipal calls or complete coverage. No document-backed current call or scraper was added; the earlier employmentDiscovery and recordEvidence remain historical partial snapshots."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
