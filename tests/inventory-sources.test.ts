@@ -9,9 +9,24 @@ import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scrip
 import {PORTUGALETE_BASES,PORTUGALETE_DETAIL,parsePortugaleteDumper2026} from '../scripts/scrapers/portugalete-dumper-2026';
 import {ERRIGOITI_BASES,ERRIGOITI_DETAIL,parseErrigoitiOperario2026} from '../scripts/scrapers/errigoiti-operario-2026';
 import {TRAPAGARAN_BASES,TRAPAGARAN_DETAIL,parseTrapagaranAuxiliar2026} from '../scripts/scrapers/trapagaran-auxiliar-2026';
+import {ORTUELLA_BASES,ORTUELLA_DETAIL,parseOrtuellaInnovation2026} from '../scripts/scrapers/ortuella-innovation-2026';
 import {LEZAMA_BASES,LEZAMA_CORRECTION,LEZAMA_BOE,parseLezamaAparejador2022} from '../scripts/scrapers/lezama-aparejador-2022';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Ortuella requires the indexed municipal call, published dates and original bases',()=>{
+  const index=`<a href="${ORTUELLA_DETAIL}">Convocatoria de un/a agente de innovación para la ejecución de programa temporal</a>`;
+  const detail=`<p>El plazo de inscripción es desde el 24 de octubre hasta el 13 de noviembre de 2026, ambos inclusive.</p><a href="${ORTUELLA_BASES}">Bases reguladoras proceso selectivo Agente de Innovación</a>`;
+  const bases='BOB-2026a204-(II-5441) Ayuntamiento de Ortuella selección, mediante el sistema de concurso, de un/una funcionario/a interino/a, encuadrado en el subgrupo de titulación A2';
+  const sha='f9a8fd0d18184437dbec271e39e987e1db7ed1ae52e5047ffa34938c557f553f';
+  const parse=(list=index,page=detail,pdf=bases,digest=sha)=>parseOrtuellaInnovation2026(list,page,pdf,digest,'2026-12-14T00:00:00Z');
+  const call=parse();
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2026-11-13');assert.equal(call.places,1);
+  assert.equal(call.documents[0].sha256,sha);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parse('<a href="/other">Other</a>'));
+  assert.throws(()=>parse(index,detail.replace('13 de noviembre','14 de noviembre')));
+  assert.throws(()=>parse(index,detail,bases,'changed'));
+});
 
 test('Lezama requires the linked original, corrected bases and BOE notice',()=>{
   const page=`<main id="main-content">Convocatoria de estabilización de empleo temporal para el nombramiento mediante el sistema de concurso-oposición de un/a Aparejador/a<a href="${LEZAMA_BASES}">Bases</a><a href="${LEZAMA_CORRECTION}">Rectificación</a><a href="${LEZAMA_BOE}">Resolución</a></main>`;

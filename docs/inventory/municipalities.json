@@ -22982,12 +22982,12 @@
     "name": "Ortuella",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48083",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ortuella-innovation-2026"],
+    "note": "Udalaren enplegu-indizeko 2026ko Berrikuntza Agente baten deialdia eta udalaren zerbitzariko jatorrizko BOB oinarriak egiaztatuta. Konektoreak amaitutako deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -22997,6 +22997,17 @@
       "checkedAt": "2026-11-18T08:22:46.472Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.ortuella.eus/es-ES/Servicios/Trabajo/Paginas/OfertaPublicadeEmpleo.aspx",
+      "outcome": "verified-single-historical-municipal-call",
+      "detailUrl": "https://www.ortuella.eus/es-ES/Servicios/Trabajo/Paginas/20261028-convocatoria-sistema-concurso-agente-innovacion-programa-temporal.aspx",
+      "basesUrl": "https://www.ortuella.eus/es-ES/Servicios/Trabajo/convocatoria_proceso_selectivo_seleccin_mediante e/20261026-bases-reguladoras-proceso-selectivo-agente-innovación.pdf",
+      "basesSha256": "f9a8fd0d18184437dbec271e39e987e1db7ed1ae52e5047ffa34938c557f553f",
+      "note": "The municipal employment index links to the Agente de Innovación call; the detail page and its linked municipality-hosted original BOB 204/2026 bases PDF returned HTTP 200 with TLS verified using the installed proxy CA. The bases identify the Ayuntamiento de Ortuella, one interim A2 post for a temporary programme and selection by concurso. The detail page explicitly gives registration from 24/10/2026 through 13/11/2026, both inclusive; this is historical and closed. The connector checks the index link, detail dates and PDF SHA-256, but does not extract qualifications, other requirements or merit criteria. The index also lists older calls, work pools and public employment offers, none of which this connector covers. The earlier no-link-found discovery and aggregate recordEvidence are historical partial snapshots, not proof of complete coverage or absence of vacancies."
+    },
+    "officialEmploymentUrl": "https://www.ortuella.eus/es-ES/Servicios/Trabajo/Paginas/OfertaPublicadeEmpleo.aspx",
+    "siteCheckedAt": "2026-12-14",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
