@@ -23356,6 +23356,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.bedia.biz/eu-ES/Orriak/default.aspx",
+      "outcome": "official-call-verified-municipal-listing-unavailable-for-scraping",
+      "electronicOfficeUrl": "https://egoitza.bedia.biz/",
+      "officialCallAndBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/13/II-5923_cas.pdf",
+      "note": "The directory-listed municipal homepage and electronic office returned HTTP 200 on 14 December 2026, but the office redirected to the same municipal SharePoint homepage and the fetched HTML exposed no usable employment listing or call-document links. Official BOB 219/2026, II-5923 (HTTP 200, seven-page PDF with a browser user agent, SHA-256 b04f66bf50f12d461fcc99cdbc372e3528572f4981c3148fdc4c5d12f69f910f), verifies a call to create a temporary Peón de Servicios Generales work pool and includes the bases. Its announcement states 10 working days for applications, while section four of the attached bases states 15 working days; no deadline is inferred from these conflicting official statements. Both initial periods would have elapsed by this review, but later changes or the pool's current status were not verified. The same BOB URL returned HTTP 200 human-verification HTML instead of PDF with the ordinary curl user agent, and Node fetch timed out in this environment. No stable municipal employment listing or reliable document-fetch path was verified, so no direct scraper or catalogue call was added. The November no-link-found discovery and zero matching catalogue records are partial historical evidence, not proof of no vacancies or complete coverage."
     }
   },
   {
