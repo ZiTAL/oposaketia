@@ -23533,12 +23533,14 @@
     "name": "Zaratamo",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48097",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zaratamo-library-2022"
+    ],
+    "note": "Euskadiko fitxan eta BOB 248/2022ko oinarrietan liburutegiko laguntzailearen deialdi historiko bat egiaztatuta. Estaldura partziala; udalaren enplegu-orriak HTTP 401 ematen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.842Z",
@@ -23550,10 +23552,23 @@
       "error": "HTTP 401 en www.zaratamo.com/_layouts/15/iam/loginforms.aspx"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-14",
+      "calls": 1,
+      "sourceIds": [
+        "zaratamo-library-2022"
+      ],
+      "matching": "Focused inventory audit against the single-call Zaratamo scrape export: one of 895 entities matched. This historical record proves partial presence only, not complete municipal or catalogue coverage."
+    },
+    "officialEmploymentUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/zaratamo_procesos_estabi/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/zaratamo_procesos_estabi/es_def/index.shtml",
+      "outcome": "official-historical-call-and-bases-verified-municipal-site-unavailable",
+      "municipalEmploymentUrl": "https://www.zaratamo.com/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Enplegua",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/zaratamo_procesos_estabi/es_def/adjuntos/Bases_Zaratamo_Varias_plazas.pdf",
+      "basesSha256": "170ec82668104d5e405b18c0387532bf695ccef3788a0bd28eede4f6983d6165",
+      "note": "The official Euskadi employment listing returned HTTP 200 on 14 December 2026 and identifies Zaratamo's historical stabilization processes, with an application period of 1 March to 2 April 2024. Its linked official BOB 248/2022 bases PDF returned HTTP 200 over verified HTTPS. The specific bases on page 35 confirm one civil-service Auxiliar de Biblioteca post at 50% working time, by open-turn merit competition, requiring Graduado escolar, FP1 or equivalent; the post has PL2 with a preceptivity date of 31 December 2017. Its annex is a merit scale, not an examination syllabus. The Euskadi listing also names five other job categories, which this source does not extract. The municipality's employment-procedures URL, linked from the official listing, redirected to a login page returning HTTP 401, so current municipal notices could not be checked. The isolated live scraper produced one closed historical call with zero warnings; the focused audit matched Zaratamo once among 895 entities. No current vacancy, other municipal calls or complete coverage is inferred from this result. The November employmentDiscovery failure was a historical access snapshot."
     }
   },
   {
