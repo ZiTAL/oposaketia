@@ -25523,6 +25523,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:47:37Z",
+      "url": "https://www.saintmartindarrossa.fr/actualites",
+      "outcome": "historical-notices-removed-no-current-coverage",
+      "note": "The CAPB commune profile and national Service Public directory identify www.saintmartindarrossa.fr as the official municipal website. Its live news page currently lists three articles and no employment notice; the live site map has no employment section. The older municipal site map still indexed a 16 May 2025 cleaning-agent offer and a 13 June 2025 notice for two sociolinguistic survey workers, but both article URLs now return HTTP 404 on the redesigned live site. The former survey notice remains visible in a search-engine cache, not as a live official document. Council-session publications concern staffing decisions rather than accessible public vacancy calls. No current call, original call document, selection rules, deadline, or syllabus was verified; absence from the current news page does not establish complete municipal coverage. No scraper or call is added.",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/saint-martin-d-arrossa",
+      "siteMapUrl": "https://www.saintmartindarrossa.fr/plan-du-site",
+      "historicalOfferUrl": "https://www.saintmartindarrossa.fr/offre-demploi-agent-dentretien/",
+      "historicalSurveyUrl": "https://www.saintmartindarrossa.fr/recherche-2-vacataires-pour-enquete-socilinguistique-sur-la-commune/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
