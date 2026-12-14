@@ -25836,6 +25836,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:03:23Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "outcome": "official-general-source-no-verifiable-municipal-call",
+      "note": "The CAPB commune profile and national Service Public directory identify the Licq-Athérey mairie but provide no municipal recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for territorial-authority offers. A CDG 64 official vacancy-declaration order names COMMUNE DE LICQ-ATHEREY 64560 LICQ-ATHÉREY for declaration V064240201356346001 (agent d'entretien des espaces verts, 2024), but that administrative declaration does not provide a public application notice, selection rules or accompanying call documents. Emploi Territorial offer O064260813000259 is located at the school in Licq-Athérey, but explicitly names SRPI BASABURUA, a separate intercommunal school syndicate, as employer; it must not be attributed to the commune. Searches of the official territorial-employment and public-service portals did not verify an attributable municipal call with accessible official selection documents. No dedicated scraper or call record is justified. This review does not establish that the commune has never recruited or will have no future vacancies.",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/7b43e7da-e465-4274-8b75-ce56cc463f82",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12068&t=f&token=ab5837e53d16c8fc37da8f56773f3e06a216e3ac#page=7",
+      "differentEmployerOfferUrl": "https://www.emploi-territorial.fr/offre/o064260813000259-agent-periscolaire-polyvalent"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
