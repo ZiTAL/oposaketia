@@ -25798,6 +25798,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:01:52Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "outcome": "official-general-source-no-verifiable-municipal-call",
+      "note": "The CAPB Haux commune profile and the national Service Public directory identify the mairie at Haux 64470 but provide no municipal recruitment page. CDG 64 names Emploi Territorial as the reference portal where territorial authorities publish offers. A CDG 64 official vacancy-declaration order lists COMMUNE DE HAUX 64470 HAUX, declaration V064240621001965001 (agent d'entretien, 2024); this administrative declaration does not supply a public application notice, selection rules or accompanying call documents. Searches of the official territorial employment and public-service portals did not verify an attributable Haux 64470 public call with accessible official selection documents. A current-looking MAIRIE DE HAUX listing with reference O033261120000877 and a haux33.fr application address concerns Haux in Gironde (33), not this Pyrénées-Atlantiques commune (64). No dedicated scraper or call record is justified. This review does not establish that Haux has never recruited or will have no future vacancies.",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/641ed75e-d59d-4daa-9299-71955bcbc2ab",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12448&t=f&token=2cd6c0f9c0b8473070eae446cae026da556ffa0c#page=3"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
