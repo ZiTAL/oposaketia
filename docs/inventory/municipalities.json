@@ -23073,6 +23073,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://udala.sopela.eus/empleo-publico/",
+      "outcome": "official-employment-page-documents-unverified",
+      "oppositionPortalUrl": "https://sopela.convoca.online/",
+      "secondaryCallUrl": "https://www.euskadi.eus/empleo_publico/ayuntamiento-de-sopela-subalternoa/web01-sedeopec/es/",
+      "basesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/08/04/II-4173_cas.pdf",
+      "note": "The municipal Empleo Público page returned HTTP 200 on 14 December 2026 and links to the municipality's Convoca opposition portal. Its visible process cards are dated November 2023; the sampled Oficial and Peón detail pages describe expired application periods without linking original bases. The Convoca landing page also returned HTTP 200, but the fetched HTML is a JavaScript template with unresolved process fields, so no calls or documents could be verified from it. The official Euskadi employment record identifies a Sopela Subalterno/a call with an application period of 18/09/2026–16/10/2026 and links the bases to the Bizkaia official gazette. That gazette PDF URL returned an HTML anti-bot challenge rather than PDF bytes, so the original bases, requirements and syllabus were not verified. The 2026 period has expired; no current open call, document-backed scraper or complete municipal coverage is asserted. The earlier discovery fetch failure and 13 Euskadi matching records are historical partial snapshots, not proof of no vacancies or complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 13,
