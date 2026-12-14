@@ -1,5 +1,33 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Usansolo: zerbitzu anitzeko bi langileen deialdia (2026-12-14)
+
+[EUDELen udal-direktorioak](https://udalengida.eudel.eus/eu/usansolo/)
+`www.usansolo.eu` ematen du Usansoloko Udalaren webgune gisa. Udalaren
+[enplegu publikoaren orriak](https://www.usansolo.eu/es-ES/servicios/Paginas/empleo-publico.aspx)
+[zerbitzu anitzeko langileen deialdia](https://www.usansolo.eu/es-ES/servicios/Paginas/enplegu-publikoa-zerbitzu-anitzak.aspx)
+eta [sinatutako oinarriak](https://www.usansolo.eu/es-ES/servicios/enplegu_publikoa_zerbitzu_anitzak/01-convocatoria-y-bases.pdf)
+lotzen ditu. PDFak HTTP 200 erantzun zuen, testu erauzgarria du, eta SHA-256a
+`08731ecd4686dba42b06c0eaf22acc147c1a6aa91efdd933385afefd76a2c6ab` da.
+
+2026-11-09ko 2026-640 dekretuak AP taldeko bi lanpostu aldi baterako betetzea
+onartu zuen, gehienez hiru urterako. Oinarriek eskola-ziurtagiria edo
+baliokidea, B gidabaimena eta sexu-delituen ziurtagiria eskatzen dituzte.
+Lanpostuak PL1 du, baina oinarriek euskara merezimendu gisa puntuatzen dute;
+ez da derrigorrezko hizkuntza-mailarik ondorioztatzen. Hautaketa lehiaketaz
+egiten da, azterketako gai-zerrendarik gabe. Eskaintzak Lanbideren bidez
+kudeatzen dira. Udal-orriak eta oinarriek ez dute eskabideak aurkezteko azken
+eguna ematen, eta ez da Lanbideko egungo iragarkia egiaztatu. Horregatik,
+eskabideen egoera egiaztatu gabe uzten da.
+
+`usansolo-services-2026` konektoreak udaleko aurkibidea, deialdiaren orria
+eta oinarrien hasha egiaztatzen ditu. Aurkibidean dagoen arkitekto teknikoaren
+Lanbide-prozesua ez du estaltzen. Udaleko `Ayuntamiento/Empleo Público` orri
+hutsa ez da deialdi honen aurkibidea. Kontsulta diagnostikoetan HTTPS
+ziurtagiriaren egiaztapenak huts egin zuen; edukia egiaztatzeko irakurketak
+egiaztapen hori desgaituta egin ziren, baina konektoreak TLS egiaztapen arrunta
+mantentzen du. Udaleko `robots.txt`-ek ez ditu erabilitako bideak baztertzen.
+
 ## Zamudio: 2022ko administrari-plazaren egonkortzea (2026-12-14)
 
 [Udalaren lehiaketa-oposizio orriak](https://www.zamudio.eus/es-ES/Ayuntamiento/empleo-publico/Paginas/concurso-oposicion.aspx)
