@@ -1,5 +1,28 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Lezama: 2022ko aparejadore-plazaren egonkortzea (2026-12-14)
+
+[Udalaren enplegu-orriak](https://www.lezama.eus/es-ES/Ayuntamiento/empleo/Paginas/OfertaPublicadeEmpleo.aspx)
+eta bertan lotutako [BOB 244/2022ko oinarriek](https://www.lezama.eus/es-ES/Ayuntamiento/empleo/convocatoria_aparejador/20221226-aparejador-bases.pdf)
+(SHA-256 `74fc27aea065489b5c3656be6aa8c1db9396052084a3aa1e024b147e0db091b1`),
+[BOB 6/2023ko zuzenketak](https://www.lezama.eus/es-ES/Ayuntamiento/empleo/convocatoria_aparejador/20221226-anuncio-rectificacion-aparejador-bases.pdf)
+(SHA-256 `f34111187e25dff7d85fe18b9ea84d4435fc381f1a286ae28a83d4e706b744be`)
+eta [BOE 99/2024ko deialdi-iragarkiak](https://www.lezama.eus/es-ES/Ayuntamiento/empleo/convocatoria_aparejador/20240423-boe-resolucion-convocatoria-plaza.pdf)
+(SHA-256 `2e255860e7778a0ed5194eb3e84710f139078516da61db97ada389c3abe30e9d`)
+HTTP 200 erantzun zuten HTTPS egiaztatuarekin. Oinarriek A2 taldeko aparejadore-plaza
+bat deitzen dute egonkortzeko, txanda irekiko lehiaketa-oposizioz. Zuzenketak
+euskarazko eskabide-epearen idazkera konpontzen du. BOEk 2024-04-23an argitaratu
+zuen deialdia, eta biharamunetik hogei laneguneko epea ezarri zuen; epea itxita dago.
+
+`lezama-aparejador-2022` konektoreak hiru PDFen hashak eta edukia egiaztatzen
+ditu, eta deialdi historiko hori bakarrik jasotzen du. Ez du epearen azken egun
+zehatza kalkulatzen, ezta titulazioa, gainerako betekizunak edo gai-zerrenda
+ateratzen ere. Enplegu-orrian administrari-prozesuaren agiriak ere badaude, eta
+artxiboan beste prozesu historiko batzuk; horiek eta egungo lanpostu hutsak ez
+daude konektorearen estalduran. Aurreko enplegu-estekaren bilaketak ez zuen
+orria aurkitu, eta erregistro-agregatuak zero deialdi zituen; biak une bateko
+estaldura partzialak dira. Udalaren sitemapak enplegu-orriaren URL zuzena eman zuen.
+
 ## Aulesti: 2022ko peoi plaza egonkortzea (2026-12-08)
 
 [IVAPeko enplegu-fitxak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/aulesti_peoi/es_def/index.shtml)

@@ -9,8 +9,25 @@ import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scrip
 import {PORTUGALETE_BASES,PORTUGALETE_DETAIL,parsePortugaleteDumper2026} from '../scripts/scrapers/portugalete-dumper-2026';
 import {ERRIGOITI_BASES,ERRIGOITI_DETAIL,parseErrigoitiOperario2026} from '../scripts/scrapers/errigoiti-operario-2026';
 import {TRAPAGARAN_BASES,TRAPAGARAN_DETAIL,parseTrapagaranAuxiliar2026} from '../scripts/scrapers/trapagaran-auxiliar-2026';
+import {LEZAMA_BASES,LEZAMA_CORRECTION,LEZAMA_BOE,parseLezamaAparejador2022} from '../scripts/scrapers/lezama-aparejador-2022';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Lezama requires the linked original, corrected bases and BOE notice',()=>{
+  const page=`<main id="main-content">Convocatoria de estabilización de empleo temporal para el nombramiento mediante el sistema de concurso-oposición de un/a Aparejador/a<a href="${LEZAMA_BASES}">Bases</a><a href="${LEZAMA_CORRECTION}">Rectificación</a><a href="${LEZAMA_BOE}">Resolución</a></main>`;
+  const bases='BOB-2022a244-(II-5769) para la provisión de 1 plaza de Aparejador/a, pertenecientes a la Escala de Administración Especial, Grupo A, Subgrupo A2';
+  const correction='BOB-2023a006-(II-6462) error material observado en el texto en euskera';
+  const boe='BOE-A-2024-8101 Una plaza de Aparejador/a. veinte días hábiles';
+  const hashes=['74fc27aea065489b5c3656be6aa8c1db9396052084a3aa1e024b147e0db091b1','f34111187e25dff7d85fe18b9ea84d4435fc381f1a286ae28a83d4e706b744be','2e255860e7778a0ed5194eb3e84710f139078516da61db97ada389c3abe30e9d'];
+  const parse=(html=page,baseHash=hashes[0],correctedHash=hashes[1],noticeHash=hashes[2])=>parseLezamaAparejador2022(html,bases,baseHash,correction,correctedHash,boe,noticeHash,now);
+  const call=parse();
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,null);assert.equal(call.places,1);
+  assert.equal(call.documents.length,3);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parse(page.replace(LEZAMA_CORRECTION,'/missing')));
+  assert.throws(()=>parse(page,'changed'));
+  assert.throws(()=>parse(page,hashes[0],'changed'));
+  assert.throws(()=>parse(page,hashes[0],hashes[1],'changed'));
+});
 
 test('Trapagaran accepts only its indexed call and verified original bases',()=>{
   const index=`<a href="${TRAPAGARAN_DETAIL}">Concurso-oposición: Auxiliar administrativo de servicios generales</a>`;
