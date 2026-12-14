@@ -26004,6 +26004,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:11:03Z",
+      "url": "https://www.mauleon-licharre.fr/blog/categories/actualites",
+      "outcome": "official-notices-found-document-unverified",
+      "note": "The official municipal ACTUALITES feed publishes Mauléon-Licharre recruitment notices. Its 11 September 2026 posting for an agent polyvalent des services techniques states a 2 October 2026 application deadline and a 2 November 2026 start date; the official municipal page says a complete PDF offer is available through a Wix download button. The PDF has no direct URL in the rendered HTML, and the button did not yield an independently verifiable document in this review. A 30 December 2025 municipal posting for a similar technical-services role also advertises a PDF and is likewise historical. The corresponding 2026 Choisir le service public posting now redirects to an unpublished-offer page. These notices prove that the municipality uses its news feed for recruitment, but their complete official documents and selection conditions could not be verified. No scraper or call record is added; this review does not establish complete coverage or current vacancies.",
+      "observedNoticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-des-services-techniques-%C3%A0-temps-complet",
+      "olderNoticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-dans-les-services-techniques-de-la-mairie",
+      "unpublishedNationalOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-des-interventions-techniques-polyvalent-en-milieu-rural-hf---commune-de-maulon-licharre-reference-O064260908000839/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
