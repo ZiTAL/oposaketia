@@ -24786,6 +24786,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/luxe-sumberraute",
     "websiteDirectoryCheckedAt": "2026-11-18T08:55:16.598Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:20:00Z",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "outcome": "official-source-no-verified-call",
+      "note": "The national Service Public directory and CAPB commune profile identify the mairie and its contact details but do not provide a municipal website. The domain suggested by the official email address, www.luxe-sumberraute.com, returned only a 'Site en construction' page over HTTP; HTTPS failed during the TLS handshake, so it is not a verified municipal employment site. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. The readable CDG 64 recruitment list contained no Luxe-Sumberraute employer entry on 14 December 2026; it covers only recruitments handled by CDG 64, not the full territorial archive. An official CDG 64 vacancy-declaration PDF names the commune for an eight-hour-per-week secrétaire général de mairie post transmitted on 2 December 2024, with a stated internal-promotion reason. This declaration is not a public selection call and supplies no application or selection documents. No verified municipal call or scraper was added. This review does not establish an absence of vacancies or full historical coverage.",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/9a74b500-d8a4-499a-8ef3-8419783f5496",
+      "capbProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/luxe-sumberraute",
+      "constructionPageUrl": "http://www.luxe-sumberraute.com/",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=11655&t=f&token=263ea5d167e7c01323e89aa265d5b2c0f8f992c7"
+    },
     "provinceNameInSource": "Luxe-Sumberraute",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
