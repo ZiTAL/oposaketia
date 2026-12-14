@@ -23929,6 +23929,16 @@
       "checkedAt": "2026-11-18T08:25:40.376Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.nabarniz.eus/",
+      "outcome": "historical-municipal-call-and-bases-verified-tls-untrusted-no-scraper",
+      "municipalDirectoryUrl": "https://udalengida.eudel.eus/nabarniz/",
+      "sitemapUrl": "https://www.nabarniz.eus/sitemap0.xml",
+      "historicalCallUrl": "https://www.nabarniz.eus/es-ES/Noticias/Paginas/CONTRATACIONDEUNAPEON.aspx",
+      "basesUrl": "https://www.nabarniz.eus/es-ES/Noticias/Documents/peoia.oinarriak.2015.pdf",
+      "note": "EUDEL's municipal directory confirms www.nabarniz.eus as the town website. On 14 December 2026, verified HTTPS requests to the municipal site failed certificate-chain validation. A diagnostic request with TLS verification disabled reached the homepage, sitemap and a municipal news notice (HTTP 200). The notice, dated 27 March 2015, announced a six-month peon hire, an application deadline of 17 April 2015 and linked the bases approved by the council on 26 March. The linked municipal PDF returned HTTP 200 with a PDF signature, but is image-only in text extraction, so its detailed requirements and syllabus were not transcribed. The sitemap exposes this historical notice but no dedicated public-employment listing or current call with selection documents was verified. Because normal verified HTTPS access fails and the only documented call found is long closed, no scraper or call record was added. The November no-link-found discovery and zero-call recordEvidence are partial historical snapshots, not proof that no other calls exist."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
