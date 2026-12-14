@@ -23153,6 +23153,15 @@
       "checkedAt": "2026-11-18T08:22:52.976Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T08:59:37Z",
+      "url": "https://www.turtzioz.org/",
+      "outcome": "official-site-inaccessible-no-verified-current-call",
+      "note": "The official local-entity directory identifies www.turtzioz.org as the municipal website. BOE-A-2023-9671 confirms a historical Auxiliar Administrativo selection call and explicitly names that website and its notice board for later announcements; it points to the bases in BOB 236/2022 and correction in BOB 247/2022. The BOB 102/2024 official index also lists a later admitted-applicants notice for an Auxiliar Administrativo/a selection process. On 14 December 2026, direct HTTPS requests to the municipal site and egoitza.turtzioz.org failed certificate validation, and the web reader could not open either site. An insecure diagnostic request reached the municipal home page, but cannot establish a dependable employment listing or linked official documents for a scraper. No current open call, complete site coverage, or absence of vacancies is inferred; no scraper or call is added.",
+      "boeCallUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-9671",
+      "bobIndexUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20240528&_IYBIWBCC_bnum=102&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "electronicSeatUrl": "https://egoitza.turtzioz.org/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
