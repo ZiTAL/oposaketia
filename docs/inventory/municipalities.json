@@ -25880,6 +25880,18 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:05:20Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39194",
+      "outcome": "historical-municipal-offer-no-verifiable-selection-documents",
+      "note": "The CAPB commune profile identifies gotein-libarrenx.fr as the town hall's website. Its home, mairie and news pages show no employment or recruitment section. CDG 64 identifies Emploi Territorial as the reference portal for territorial-authority offers. The Emploi Territorial employer page for COMMUNE DE GOTEIN-LIBARRENX showed 0 current results on 14 December 2026. Its archived offer O064260723000506, published 23 July 2026 for an animateur périscolaire polyvalent, explicitly names the commune as employer, gives a 22 August 2026 application deadline and states that applications have expired. The same offer appears on the national Choisir le service public portal. The territorial offer's PDF export redirected to login; the national portal links a PDF export but that file could not be retrieved through the web reader. No separate public selection rules or syllabus were verified. A CDG 64 vacancy-declaration order also names the commune for an animateur enfance-jeunesse post in April 2025, but is an administrative vacancy declaration, not selection rules or the 2026 offer. Direct HTTPS requests failed certificate validation in this environment; the official pages were verified through the web reader. The existing general Emploi Territorial scraper covers departmental listings; no dedicated scraper or call record is justified by this closed offer alone. This review does not establish absence of other past or future vacancies.",
+      "municipalWebsiteUrl": "https://gotein-libarrenx.fr/",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260723000506-animateur-periscolaire-polyvalent",
+      "nationalOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/O064260723000506/",
+      "restrictedDocumentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260723000506-animateur-periscolaire-polyvalent",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13325&t=f&token=1d847e84a40db99c91ae4c47e64e9cdf6a13370d#page=7"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
