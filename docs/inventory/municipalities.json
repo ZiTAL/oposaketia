@@ -23893,6 +23893,15 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.murueta.eus/",
+      "outcome": "historical-official-call-and-bases-verified-municipal-tls-untrusted-no-scraper",
+      "municipalDirectoryUrl": "https://udalengida.eudel.eus/murueta/",
+      "historicalCallUrl": "https://www.ivap.euskadi.eus/enplegu_publiko/balio-anitzeko-peoia/webivap00-a3lanesk/eu/",
+      "basesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/murueta_peon/eu_def/adjuntos/Oinarriak_Murueta_balio_anitzeko_peoia.pdf",
+      "note": "EUDEL's municipal directory lists www.murueta.eus as Murueta's website, while the older Euskadi local-entity registry lists www.murueta.es. On 14 December 2026, verified HTTPS requests to the municipal domains failed certificate-chain validation. A diagnostic request with TLS verification disabled reached the www.murueta.eus homepage (HTTP 200), but its public links exposed no employment listing; the municipal site's employment coverage and subsequent notices remain unverified. IVAP's official employment ficha identifies one temporary multi-purpose labourer post offered by Murueta and an application window of 12–21 November 2019. Its linked seven-page BOB 215/2019 bases PDF is readable in the web index and confirms the call; that window is long closed. Direct IVAP retrieval from this worktree timed out. No current call with accessible municipal listing and selection documents was verified, so no scraper or call record was added. The November unavailable discovery and zero-call recordEvidence are historical partial snapshots, not proof that no other calls exist."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
