@@ -24499,6 +24499,16 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentReview": {
+      "checkedAt": "2026-12-14",
+      "status": "historical-recruitment-no-current-selection-documents",
+      "officialSourceUrl": "https://www.ayherre.fr/",
+      "councilMinutesUrl": "https://www.ayherre.fr/aiherrayherre/vie-municipale/informations-pratiques.html",
+      "historicalNoticeUrl": "https://www.ayherre.fr/medias/files/compte-rendu-du-conseil-municipal-du-26-septembre-2025.pdf",
+      "laterMinutesUrl": "https://www.ayherre.fr/medias/files/compte-rendu-seance-du-conseil-municipal-du-26-juin-2026.pdf",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "note": "The municipal website is the official Ayherre source. Its visible navigation links to council deliberations and minutes but shows no dedicated recruitment page. The 26 September 2025 municipal minutes invite applications for two census agents for early 2026; this is historical and supplies no selection rules or syllabus. The 26 June 2026 minutes discuss a temporary technical post and explicitly propose a named recruit for 6–24 July 2026, so the associated job-creation deliberation is not evidence of an open call. CDG 64 identifies Emploi Territorial as the reference portal for local-government offers; a targeted search did not verify an Ayherre offer with official selection documents, and the CDG 64 assisted-recruitment list showed no Ayherre entry. Direct HTTPS requests failed certificate validation in this environment; diagnostic requests with validation disabled reached the municipal pages after a redirect to HTTP, and the PDFs were fetched over HTTP. No scraper or call is added. This review does not cover every past notice or prove that there are no vacancies."
+    },
     "provinceNameInSource": "Ayherre",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
