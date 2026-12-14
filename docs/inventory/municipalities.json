@@ -24053,6 +24053,19 @@
       "candidates": [],
       "error": "HTTP 401 en www.alonsotegi.net/_layouts/15/iam/loginforms.aspx"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.alonsotegi.net/es-ES/Trabaja/OfertasPublicasdeEmpleo/Paginas/default.aspx",
+      "outcome": "municipal-employment-page-login-401-no-scraper",
+      "euskadiCallUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/alonsotegi_bolsa_tecnico_obras/es_def/index.shtml",
+      "boeCallUrl": "https://www.boe.es/boe/dias/2026/02/17/pdfs/BOE-A-2026-3687.pdf",
+      "boeCallSha256": "dbc07e1d2bbbe35c40b04a0d186cd2b65a4ab7fbd0381949c50182e4207c7846",
+      "bizkaiaBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/03/II-6972_cas.pdf",
+      "bizkaiaBasesCorrectionUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/03/II-409_cas.pdf",
+      "note": "The official Basque Government employment record links this municipal Ofertas Públicas de Empleo page and identifies a one-place Técnico/a de Obras y Servicios call, dated 18 February to 17 March 2026, with links to the original Bizkaia bases and correction. On 14 December 2026, verified HTTPS requests to both the directory-listed municipal homepage and that employment page redirected to /_layouts/15/iam/loginforms.aspx and ended in HTTP 401; the municipal listing and its documents could not be inspected. The official BOE-A-2026-3687 PDF returned HTTP 200 as application/pdf and confirms the 2025 Bizkaia bases, their 2026 correction and the one-place free-turn concurso-oposición; its SHA-256 is recorded above. Direct requests to the linked Bizkaia bases returned an HTML human-verification page rather than a PDF. The Euskadi record shows that this call's application period has passed. Because the municipal employment listing is inaccessible and its linked bases cannot be fetched reliably here, no municipal scraper or call record was added. The earlier employmentDiscovery and two-call recordEvidence are partial historical snapshots, not proof of complete coverage or a current vacancy."
+    },
+    "officialEmploymentUrl": "https://www.alonsotegi.net/es-ES/Trabaja/OfertasPublicasdeEmpleo/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-14",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 2,
