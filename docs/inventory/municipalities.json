@@ -25724,6 +25724,14 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:57:49Z",
+      "url": "https://www.hopital-saint-blaise.fr/mairie",
+      "outcome": "official-vacancy-declaration-no-verifiable-public-call",
+      "note": "The live municipal website identifies the mairie and has no employment or recruitment section in its visible navigation or mairie page. CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish offers. A CDG 64 official vacancy-declaration order lists this commune's adjoint au patrimoine post (declaration V064231101241604001, published 6 November 2023), but that table is a vacancy declaration, not a complete public call: no linked application notice, selection rules, deadline, syllabus, or original call documents were verified. Searches of the municipal site, CDG 64, and Emploi Territorial did not establish a current attributable call. Area-wide commercial job listings are not evidence of municipal recruitment. No dedicated scraper or call record is justified; this review does not establish that the commune has no other or future vacancies.",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=11560&t=f&token=e22e7400a0d05d27fa05dcb19a59fce2197ca928#page=7"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
