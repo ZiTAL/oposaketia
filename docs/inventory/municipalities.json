@@ -26042,6 +26042,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:14:25Z",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "outcome": "historical-vacancy-declaration-no-selection-documents",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish their offers. Its official 29 March 2024 vacancy-declaration order lists COMMUNE D'AINHARP, declaration V064240322001463001, for a 12-hour-per-week secretaire general de mairie post to be filled on 1 April 2024. The order is historical and is a vacancy declaration, not a complete recruitment offer or selection notice; no corresponding public offer, application conditions, selection documents or syllabus could be verified. The current CDG 64 recruitment listing did not name Ainharp when reviewed. The CAPB Ainharp profile provides municipal contact details but no municipal recruitment page; CAPB's own offers page concerns the agglomeration's recruitment and cannot be attributed to Ainharp. No scraper or call record is added. This review does not prove that the municipality has no current or other historical vacancies.",
+      "historicalVacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12198&t=f&token=3d7c263c9f35a8c43a704d3d631f30282f9f4bf3",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "officialMunicipalProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/ainharp",
+      "agglomerationOffersUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
