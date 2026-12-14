@@ -25433,6 +25433,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:45:09Z",
+      "url": "https://www.emploi-territorial.fr/offre/o064260928000749-secretaire-general-mairie",
+      "outcome": "historical-call-depublished-no-current-coverage",
+      "note": "The official Emploi Territorial portal identifies the employer as COMMUNE D'ASCARAT and notice O064260928000749 for a temporary secretary general of mairie replacement; its indexed detail gave a 28 October 2026 application deadline and 16 November 2026 start. The live page now says the offer is no longer published, and the linked PDF export returns HTTP 404. Choisir le service public also identifies this notice but now redirects to its withdrawn-offer page. The CAPB commune profile and national Service Public directory provide contact details, not a municipal employment page. No accessible original call documents, selection rules, or syllabus were verified; the expired notice does not establish a current vacancy or complete municipal coverage. No dedicated scraper or call is added.",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/42c70c8b-23e2-4653-8183-fd56c8680067",
+      "secondaryCallUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/O064260928000749/",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260928000749-secretaire-general-mairie"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
