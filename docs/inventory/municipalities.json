@@ -24657,6 +24657,19 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T18:14:33Z",
+      "url": "http://www.osserain-rivareyte.fr/",
+      "outcome": "official-site-no-verified-call",
+      "note": "The CAPB commune profile and national Service Public directory identify this as the municipal website. Its HTTP homepage, site map and three-page news archive were readable on 14 December 2026. The site map has no recruitment section, the news archive showed no recruitment notice, and the municipal Petites annonces page displayed zero listings. The CDG 64 recruitment list showed no Osserain-Rivareyte employer entry; it includes only recruitments handled by CDG 64. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. Targeted searches did not verify a specific municipal public-employment call together with official selection documents. Direct HTTPS access to the municipal website failed certificate verification in this environment, while HTTP worked. No scraper or call was added. This review does not establish full portal or historical coverage or prove the absence of vacancies.",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/b80f0bb0-a8d0-47e4-a5a5-fbdeae3924e8",
+      "capbProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/osserain-rivareyte",
+      "siteMapUrl": "http://www.osserain-rivareyte.fr/fr/plan-du-site",
+      "newsArchiveUrl": "http://www.osserain-rivareyte.fr/fr/actualites",
+      "municipalListingsUrl": "http://www.osserain-rivareyte.fr/fr/petites-annonces",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php"
+    },
     "provinceNameInSource": "Osserain-Rivareyte",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
