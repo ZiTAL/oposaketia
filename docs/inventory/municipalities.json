@@ -25960,6 +25960,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14T19:08:42Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "outcome": "official-general-source-no-verifiable-municipal-call",
+      "note": "The CAPB commune profile and the national public-service directory identify the Garindein mairie but provide no municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish job offers and also links to its own recruitment site. Searches for Garindein on the official territorial-employment, national public-service and CDG 64 sources did not verify an attributable municipal public call with accessible official application or selection documents. The CDG 64 recruitment site did not yield a readable listing in this review. CDG 64 documents mentioning Garindein concern personnel representation or administration, not a public application notice. No dedicated scraper or call record is justified. This review does not establish absence of other past or future vacancies.",
+      "communeProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/garindein",
+      "nationalDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/8b8e08b0-419f-4487-b359-7668b3cb7427",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
