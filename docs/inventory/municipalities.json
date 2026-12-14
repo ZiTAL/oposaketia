@@ -23705,11 +23705,13 @@
     "name": "Sondika",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48904",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "sondika-oficios-2025"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -23727,6 +23729,19 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "officialEmploymentUrl": "https://www.sondika.eus/es-ES/Servicios/Trabajo/Paginas/personal-de-oficios.aspx",
+    "siteCheckedAt": "2026-12-14",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-14",
+      "url": "https://www.sondika.eus/es-ES/Servicios/Trabajo/Paginas/personal-de-oficios.aspx",
+      "outcome": "official-historical-call-bases-and-boe-verified-deadline-conflict",
+      "basesUrl": "https://www.sondika.eus/es-ES/Servicios/Trabajo/Documents/20250211-bases-personal-oficios.pdf",
+      "basesSha256": "69979d3a32585d164ef3b00e342ad98863c3b15a5c80f87ffa5e08cc78264307",
+      "boeUrl": "https://www.sondika.eus/es-ES/Servicios/Trabajo/Documents/20250515-boe-sondika-personal-oficios.pdf",
+      "boeSha256": "60b1e48d355363bb7510b490f8ecb8d058b0995b606ce79b1e2632a359f4c63c",
+      "euskadiListingUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/copia_sondika_personalservicio/es_def/index.shtml",
+      "note": "The municipal process page and its linked BOB 3/2025 bases and BOE 117/2025 call PDFs returned HTTP 200 over verified HTTPS on 14 December 2026. BOB-2025a003-(II-27) replaces the withdrawn November 2024 bases and calls for two open-turn career civil-service personal de oficios posts in Agrupaciones Profesionales by concurso-oposición. The specific bases assign mandatory PL1 with a 30 July 1995 preceptivity date and contain an 11-topic syllabus in annex I. BOE-A-2025-9553, published 15 May 2025, gives twenty working days from the next day for applications. The municipal page gives 16 June 2025 as its end date, while the official Euskadi employment listing gives 13 June 2025. Because these conflict, the scraper leaves the absolute deadline unset; the application window is historical and closed. The municipal page publishes selection-stage material through November 2026, but the latest outcome and any current vacancy are not inferred. This narrow source covers only the two personal de oficios posts. Other Sondika calls and a complete municipal employment index were not verified. The November no-link-found employmentDiscovery and one-call aggregate recordEvidence are historical partial snapshots, not proof of complete coverage."
     }
   },
   {
