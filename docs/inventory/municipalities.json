@@ -26582,6 +26582,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:21:26Z",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/masparraute",
+      "outcome": "official-directory-and-cdg-no-verified-municipal-call",
+      "note": "The official CAPB Masparraute profile and the French government mairie directory identify the commune and its contact details, but neither provides a municipal employment page or links to a municipal website. The CDG 64 identifies Emploi Territorial as the territorial public-employment offer source; its separate assisted-recruitment list was accessible and did not name Masparraute on 15 December 2026. A CDG 64 publication mentioning Masparraute names an intercommunal school syndicate as employer, not the commune, and includes an annulled staffing declaration rather than a verifiable municipal public call with selection documents. Searches of the official employment sources did not establish a Masparraute municipal call or official call documents, so no scraper or call was added. These checks do not prove that the commune has no vacancies or that all recruitment channels are covered. Direct HTTPS requests in this environment failed certificate verification; diagnostic reads used verification disabled.",
+      "governmentDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/84a7ac64-f04d-46f0-bdd1-d96201a5650d",
+      "employmentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "assistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "otherEmployerEvidenceUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12559&t=f&token=a8ad1968744ee51a5e68caf741dbf036aa39f268"
     }
   },
   {
