@@ -29344,6 +29344,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/mendive",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:43.590Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-employment-source-reviewed-no-municipal-call-verified",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/mendive",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "relatedOfferUrl": "https://www.emploi-territorial.fr/offre/o064260302000817-gerant-chalet-etxola",
+      "relatedCooperationOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-periscolaire---syndicat-du-regroupement-pedagogique-hergaray-reference-O064260706000718/",
+      "note": "The live Pays Basque agglomeration profile identifies Mendive's mairie and contact details but provides no municipal website or municipal employment page. Its generic recruitment link concerns the agglomeration's own jobs. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. Emploi Territorial offer O064260302000817 gives Mendive as the work location but names the Commission Syndicale du Pays de Cize as employer. The Choisir le service public offer O064260706000718 mentions work at Mendive's school canteen but names the Syndicat du regroupement pédagogique Hergaray, not the commune. Neither is evidence of a recruitment call issued by the Commune de Mendive. No Mendive municipal call with linked official selection documents was verified, so no dedicated scraper or catalogue call was added. The existing recordEvidence count of zero is a partial name-based catalogue observation, not proof that no vacancy exists or that historical and current calls are fully covered."
+    },
     "provinceNameInSource": "Mendive",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
