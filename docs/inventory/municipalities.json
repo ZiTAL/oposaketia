@@ -29548,6 +29548,15 @@
       "candidates": [],
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-employment-source-reviewed-no-municipal-call-verified",
+      "url": "https://www.sainte-engrace.fr/index.php/fr/",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/sainte-engrace",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Sainte-Engrace",
+      "note": "The CAPB commune profile still points to sainte-engrace.com, but direct HTTPS access was blocked and following its redirects led to unrelated domains, so that address cannot substantiate a municipal employment page. The accessible sainte-engrace.fr site identifies the mairie in its contact and legal-notice pages; its visible navigation is for tourism and has no employment or recruitment section. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. A direct keyword search there for Sainte-Engrace returned no results at review time, and targeted searches found no verifiable call issued by Commune de Sainte-Engrâce (INSEE 64475) with official selection documents. No scraper or catalogue call was added. This review does not establish an absence of vacancies or complete historical coverage; the existing zero-call recordEvidence is only a partial catalogue observation."
+    },
     "provinceNameInSource": "Sainte-Engrâce",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
