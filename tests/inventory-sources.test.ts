@@ -16,7 +16,26 @@ import {SAINT_JUST_IBARRE_NOTICE,parseSaintJustIbarreSecretary2020} from '../scr
 import {MENDIONDE_NOTICE,parseMendiondeCook2026} from '../scripts/scrapers/mendionde-cook-2026';
 import {IDAUX_MENDY_NOTICE,parseIdauxMendySecretary2024} from '../scripts/scrapers/idaux-mendy-secretary-2024';
 import {LARRESSORE_NOTICE,parseLarressoreTechnical2025} from '../scripts/scrapers/larressore-technical-2025';
+import {CIBOURE_CENSUS_PDF,CIBOURE_SEASONAL_PDF,parseCiboureEmployment} from '../scripts/scrapers/ciboure-employment-2026-2027';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Ciboure imports only its two reviewed municipal notices and documents',()=>{
+  const offers=`<div id="texte"><h2>OFFRE Agents recenseurs (h/f)</h2><p>Date limite de candidature : 9 novembre 2026</p><a href="${CIBOURE_CENSUS_PDF}">Fiche de poste</a></div>`;
+  const seasonal=`<div id="texte"><h2>La Ville de Ciboure recrute son personnel saisonnier pour l'été 2027</h2><p>avant le 19 février 2027</p><a href="${CIBOURE_SEASONAL_PDF}">Fiche de renseignement</a></div>`;
+  const census='Objet : offre d’emploi d’agents recenseurs. Avoir le permis B et/ou BSR et disposer d’un véhicule. Candidatures avant le 9 novembre 2026.';
+  const form='EMPLOIS SAISONNIERS – ETE 2027. BAFA et/ou BPJEPS obligatoire. Agent de surveillance de la voie publique (ASVP). Candidatures avant le 19 février 2027.';
+  const hashes=['0ce564ef8ae207e90bcae083943ad880d599148327979fbecb839d76aaa6ea99','e6972d98c2e62ea14396fee90401d67b796a38084ac4cc7a99a7fee7fc40b071'];
+  const parse=(a=offers,b=census,c=hashes[0],d=seasonal,e=form,f=hashes[1])=>parseCiboureEmployment(a,b,c,d,e,f,'2026-12-15T00:00:00Z');
+  const calls=parse();
+  assert.equal(calls.length,2);assert.equal(calls[0].status,'Cerrada');assert.equal(calls[0].deadline,'2026-11-09');
+  assert.equal(calls[1].status,'Pendiente de confirmar');assert.equal(calls[1].deadline,null);
+  assert.deepEqual(calls.map(call=>call.places),[null,null]);
+  assert.deepEqual(calls.map(call=>call.documents[0].sha256),hashes);
+  assert.throws(()=>parse(offers.replace(CIBOURE_CENSUS_PDF,'/other.pdf')));
+  assert.throws(()=>parse(offers,census,'changed'));
+  assert.throws(()=>parse(offers,census,hashes[0],seasonal,form,'changed'));
+  assert.throws(()=>parse(offers,census,hashes[0],seasonal.replace('19 février','20 février')));
+});
 
 test('Larressore imports only its reviewed closed municipal technical notice',()=>{
   const notice='LA COMMUNE DE LARRESSORE RECRUTE UN AGENT TECHNIQUE POLYVALENT REFERENT DES SERVICES TECHNIQUES (H/F) Poste à temps complet Formation requise : CAP, Brevet professionnel Permis B exigé. Date limite de dépôt des candidatures : le 7 mars 2025 à 8 heures.';

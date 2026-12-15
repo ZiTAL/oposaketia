@@ -1123,11 +1123,19 @@
     {
       "id": "municipality-ciboure",
       "name": "Ciboure",
-      "homepage": "https://www.mairie-ciboure.com/",
-      "status": "unavailable",
-      "candidates": [],
-      "checkedAt": "2026-11-18T15:01:13.455Z",
-      "error": "URL fuera de las fuentes oficiales permitidas"
+      "homepage": "https://mairie-ciboure.fr/",
+      "status": "candidates-found",
+      "candidates": [
+        {
+          "title": "Offres d'emploi",
+          "url": "https://mairie-ciboure.fr/offres-d-emploi"
+        },
+        {
+          "title": "Recrutement Saisonniers - Été 2027",
+          "url": "https://mairie-ciboure.fr/emplois-saisonniers-2027"
+        }
+      ],
+      "checkedAt": "2026-12-15"
     },
     {
       "id": "municipality-deba",

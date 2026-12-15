@@ -28469,12 +28469,12 @@
     "name": "Ciboure",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "64189",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ciboure-employment-2026-2027"],
+    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Udaleko 2026–2027ko bi enplegu-iragarki eta haien PDFak egiaztatu dira; estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.220Z",
@@ -28491,16 +28491,36 @@
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/ciboure",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:25.383Z",
     "employmentDiscovery": {
-      "status": "unavailable",
-      "checkedAt": "2026-11-18T15:01:13.455Z",
-      "candidates": [],
-      "error": "URL fuera de las fuentes oficiales permitidas"
+      "status": "candidates-found",
+      "checkedAt": "2026-12-15",
+      "candidates": [
+        {
+          "title": "Offres d'emploi",
+          "url": "https://mairie-ciboure.fr/offres-d-emploi"
+        },
+        {
+          "title": "Recrutement Saisonniers - Été 2027",
+          "url": "https://mairie-ciboure.fr/emplois-saisonniers-2027"
+        }
+      ]
     },
     "provinceNameInSource": "Ciboure",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
-    "provinceLookupStatus": "classified"
+    "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "verified-partial-municipal-scraper",
+      "url": "https://mairie-ciboure.fr/offres-d-emploi",
+      "seasonalUrl": "https://mairie-ciboure.fr/emplois-saisonniers-2027",
+      "censusPdfUrl": "https://mairie-ciboure.fr/media/ciboure/offre-d-emploi-agents-recenseurs-131026.pdf",
+      "censusPdfSha256": "0ce564ef8ae207e90bcae083943ad880d599148327979fbecb839d76aaa6ea99",
+      "seasonalPdfUrl": "https://mairie-ciboure.fr/media/ciboure/actualites/emplois-saisonniers-fiche-de-renseignements-2027.pdf",
+      "seasonalPdfSha256": "e6972d98c2e62ea14396fee90401d67b796a38084ac4cc7a99a7fee7fc40b071",
+      "territorialOfferUrl": "https://www.emploi-territorial.fr/offre/o064261126000671-agent-polyvalent-espaces-verts-terrains-sports",
+      "note": "The .com homepage in the directory redirects to the current mairie-ciboure.fr site. Its employment page links a one-page official PDF dated 13 October 2026 for census agents, with applications before 9 November 2026; it is closed. A separate municipal news page and two-page official application form announce multiple summer 2027 seasonal jobs and require applications before 19 February 2027. That wording does not establish an inclusive final day, so the scraper leaves the absolute deadline null. Both PDFs were fetched and text-checked, with SHA-256 guards; neither publishes a vacancy count or exam syllabus. The seasonal qualifications differ by role. A separate Emploi Territorial vacancy O064261126000671 for Ciboure green-space work was published on 26 November 2026 with a 26 December 2026 deadline; its public HTML is readable but PDF export redirects to login. The existing territorial scraper may cover that offer, and this municipal scraper does not duplicate it. The historical four-call record audit is not proof of complete coverage or current availability."
+    }
   },
   {
     "id": "municipality-oregue",
