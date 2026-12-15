@@ -29630,6 +29630,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/irouleguy",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:49.270Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "historical-recruitment-notice-verified-no-current-call",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/irouleguy",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Irouleguy",
+      "historicalRecruitmentNoticeUrl": "https://www.urt.fr/wp-content/uploads/2022/02/IROULEGUY-Secretaire-de-Mairie-20220210.pdf",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=14122&t=f&token=57454b5a24118c711a3ce9f8fce8ec99b91c3757",
+      "note": "The CAPB commune profile lists no municipal website. CDG 64 names Emploi Territorial as the reference portal for local-authority offers; a direct Irouleguy keyword search there returned no results on 2026-12-15. A CDG 64-authored recruitment notice preserved on the official Urt municipal site confirms that Commune d'Irouléguy and SIVU Hiruen Artean jointly recruited a part-time secretary of mairie, with applications due 2022-02-10; it is an expired, isolated PDF, not a live municipal listing or a set of selection bases or syllabus. A CDG 64 vacancy-declaration order (V064260122001314001) identifies COMMUNE D'IROULEGUY and a secretary-general position transmitted 2026-01-22, but a vacancy declaration alone does not establish a public call, application deadline, or selection documents. No dedicated scraper or catalogue call was added. The existing departmental Emploi Territorial source may cover future offers; the older zero-call recordEvidence is only a partial catalogue observation, not proof of no vacancies."
+    },
     "provinceNameInSource": "Irouléguy",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
