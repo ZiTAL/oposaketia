@@ -29831,6 +29831,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/aincille",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:53.263Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "historical-offer-no-selection-documents",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/aincille",
+      "publicServiceDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/020b8d2b-0794-45ec-b500-360fe835deac",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39065",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260917000145-secretaire-general-mairie",
+      "nationalOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/O064260917000145/",
+      "note": "The CAPB commune profile and national public-service directory identify the Aincille mairie but list no municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. The COMMUNE D'AINCILLE employer search returned 0 current results on 2026-12-15. An official offer (O064260917000145), also mirrored on Choisir le service public, records a secretary-general-of-mairie recruitment published 17 September 2026 with a 17 October 2026 application deadline and is marked expired. The offer provides job duties and a profile, but no separate selection rules or syllabus; its PDF export redirects to login. The national portal links a PDF download, but its URL returned HTTP 403 to a direct request, so its contents were not verified. No public call with official selection documents was verified, so no dedicated scraper or catalogue call was added. The current employer search is not a complete historical archive or proof that no vacancy exists; the older zero-call recordEvidence is partial catalogue evidence only."
+    },
     "provinceNameInSource": "Aincille",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
