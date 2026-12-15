@@ -96,6 +96,7 @@ import {scrapeMendiondeCook2026} from './scrapers/mendionde-cook-2026';
 import {scrapeIdauxMendySecretary2024} from './scrapers/idaux-mendy-secretary-2024';
 import {scrapeLarressoreTechnical2025} from './scrapers/larressore-technical-2025';
 import {scrapeCiboureEmployment} from './scrapers/ciboure-employment-2026-2027';
+import {scrapeUrtRecruitment} from './scrapers/urt-recruitment-2024';
 import {scrapeBoucauCcas} from './scrapers/boucau-ccas';
 import {scrapeDgtTraffic2025} from './scrapers/dgt-traffic-2025';
 import {scrapeJusticeEuskadi2025} from './scrapers/justice-euskadi-2025';
@@ -422,6 +423,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'idaux-mendy-secretary-2024':()=>scrapeIdauxMendySecretary2024(client,now),
           'larressore-technical-2025':()=>scrapeLarressoreTechnical2025(client,now),
           'ciboure-employment-2026-2027':()=>scrapeCiboureEmployment(client,now),
+          'urt-recruitment-2024':()=>scrapeUrtRecruitment(client,now),
           'dgt-traffic-2025':()=>scrapeDgtTraffic2025(client,now),
           'justice-euskadi-2025':()=>scrapeJusticeEuskadi2025(client,now),
           'amurrio-sports-2025':()=>scrapeAmurrioSports2025(client,now),

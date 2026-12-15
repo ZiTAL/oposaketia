@@ -1,5 +1,30 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Urt: 2024ko bi udal kontratazio-iragarki (2026-12-15)
+
+[Udalaren hasierako orriak](https://www.urt.fr/) enplegu-atala dauka, baina
+gaur egun bertan agertzen diren iragarkiak beste udal batzuenak dira.
+[Administrari polibalentearen iragarkiak](https://www.urt.fr/urt-agent-administratif-polyvalent-19-03-2024/)
+eta [teknikari polibalentearenak](https://www.urt.fr/urt-agent-technique-polyvalent-19-03-2024/)
+CDG 64k idatzitako PDF ofizialak lotzen dituzte, Urt udalaren zerbitzarian:
+[administraria](https://www.urt.fr/wp-content/uploads/2024/02/URT-agent-administratif-20240319.pdf)
+(`02e7f8ca11ad94985db0e0de59892329432ff8893ea1e1eae03a79cd471037bd`)
+eta [teknikaria](https://www.urt.fr/wp-content/uploads/2024/02/URT-agent-technique-20240319.pdf)
+(`356c9356c01568b309762393ca17fd78efeb13cc8a353386439644d066ea2b44`).
+Bi PDFek HTTP 200 erantzun zuten eta testua erauzi ahal izan zen. 2024-02-22an
+argitaratutako bi postek 2024-03-19ko 08:00etako epea ematen dute; itxita dago.
+
+Administrariaren eskaintza hiru hilabeteko eta astean 30 orduko kontratua zen;
+ez du nahitaezko titulaziorik zehazten. Teknikariaren iragarkiak lanaldi osoa,
+berdeguneetako titulazioa edo kualifikazio diplomatua, B gidabaimena eta
+CACES R482 A kategoria eskatzen ditu. Ez dago hautaketa-oinarririk edo
+azterketa-gai-zerrendarik bi iragarkietan. `urt-recruitment-2024` konektoreak
+bi orri horiek eta PDFen hashak soilik egiaztatzen ditu. Udalak beste
+udalerrietako eskaintzak ere partekatzen ditu; Emploi Territorialen
+[2026ko hiru animatzaileen eskaintza](https://www.emploi-territorial.fr/offre/o064260622000272-3-animateurs-h)
+bestelako iragarkia da eta konektore honen estalduratik kanpo dago. Ez da
+egungo hutsunerik edo udaleko deialdi guztien estaldurarik ondorioztatzen.
+
 ## Usansolo: zerbitzu anitzeko bi langileen deialdia (2026-12-14)
 
 [EUDELen udal-direktorioak](https://udalengida.eudel.eus/eu/usansolo/)

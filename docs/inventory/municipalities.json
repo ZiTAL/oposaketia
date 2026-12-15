@@ -30242,22 +30242,33 @@
     "name": "Urt",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "64546",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["urt-recruitment-2024"],
+    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). 2024ko udaleko bi kontratazio-iragarki eta haien PDF ofizialak egiaztatu dira; estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.224Z",
     "websiteFromDirectory": "http://www.urt.fr/",
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/urt",
     "websiteDirectoryCheckedAt": "2026-11-18T08:57:01.793Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "verified-partial-municipal-scraper",
+      "officialEmploymentSourceUrl": "https://www.urt.fr/",
+      "municipalNoticeUrls": ["https://www.urt.fr/urt-agent-administratif-polyvalent-19-03-2024/", "https://www.urt.fr/urt-agent-technique-polyvalent-19-03-2024/"],
+      "documentUrls": ["https://www.urt.fr/wp-content/uploads/2024/02/URT-agent-administratif-20240319.pdf", "https://www.urt.fr/wp-content/uploads/2024/02/URT-agent-technique-20240319.pdf"],
+      "note": "The municipal homepage has a Les offres d'EMPLOI section, currently showing older offers for other communes. Two Urt posts dated 2024-02-22 link to CDG 64-authored recruitment notices hosted on the municipal site. Both PDFs returned HTTP 200 with extractable text and SHA-256 02e7f8ca11ad94985db0e0de59892329432ff8893ea1e1eae03a79cd471037bd (administrative) and 356c9356c01568b309762393ca17fd78efeb13cc8a353386439644d066ea2b44 (technical). Both notices set a 2024-03-19 08:00 deadline and are closed. The administrative notice is a three-month, 30-hour CDD; the technical notice is full-time and explicitly requires an environmental/green-space qualification, permit B and CACES R482 category A. Neither notice contains selection bases or an examination syllabus. The 2026 Emploi Territorial offer O064260622000272 for three Urt animators is a separate expired offer and is outside this scraper. The municipal homepage mixes other communes' offers; this review does not establish a complete Urt vacancy history or current openings. The older zero-call recordEvidence is partial catalogue observation, not proof of no vacancies."
+    },
     "employmentDiscovery": {
-      "status": "no-link-found",
-      "checkedAt": "2026-11-18T09:00:53.932Z",
-      "candidates": []
+      "status": "candidates-found",
+      "checkedAt": "2026-12-15",
+      "candidates": [
+        {"title": "URT – Agent administratif polyvalent – 19/03/2024", "url": "https://www.urt.fr/urt-agent-administratif-polyvalent-19-03-2024/"},
+        {"title": "URT – Agent technique polyvalent – 19/03/2024", "url": "https://www.urt.fr/urt-agent-technique-polyvalent-19-03-2024/"}
+      ]
     },
     "provinceNameInSource": "Urt",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
