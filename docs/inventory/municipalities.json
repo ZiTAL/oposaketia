@@ -26950,6 +26950,15 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:35:06Z",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/gabat",
+      "outcome": "official-directory-verified-no-municipal-call-verified",
+      "note": "The official Communauté d'Agglomération Pays Basque commune profile identifies Gabat's mairie and contact details but lists no municipal website or recruitment page. The French public-service directory confirms the mairie at 20 place de la Mairie, 64120 Gabat, with the same contact address. The official Emploi Territorial search is a general territorial employment source, but targeted searches for Gabat as the employer did not identify a municipal offer with its official recruitment documents. The CDG 64 recruitment portal exposed no readable offer in this review. Direct HTTPS requests from the audit environment failed certificate validation for the CAPB, Emploi Territorial and CDG 64 hosts; certificate checks were not bypassed. Search-result absence and the prior zero-record catalogue audit do not prove that Gabat has no vacancies or that historical coverage is complete. No municipality-specific scraper or call is justified on this evidence.",
+      "officialMairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/313a3537-e7c3-4969-88cc-be489b7cc30c",
+      "territorialSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/"
     }
   },
   {
