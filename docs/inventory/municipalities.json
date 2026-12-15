@@ -28544,6 +28544,17 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-sources-reviewed-no-call-documents",
+      "url": "https://oregue.fr/",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/c0bb4eb1-2489-453e-8ef5-d7f118c155cf",
+      "municipalNewsUrl": "https://oregue.fr/actualites/",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "historicalDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13299&t=f&token=28329191c5d174436f451d8d116f6608a73b2890",
+      "otherEmployerOfferUrl": "https://www.emploi-territorial.fr/offre/o064260415000359-responsable-administratif-polyvalent",
+      "note": "The national Service Public directory identifies oregue.fr as the mairie website. Its homepage navigation and current news listing were readable through the web index on 15 December 2026, but showed no municipal employment section or recruitment notice. Direct certificate-verified HTTPS requests from this worktree to the mairie site and Emploi Territorial failed certificate validation, so a live portal search and linked documents could not be independently checked. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. Its official March 2025 vacancy declaration V064250324000801001 names Commune d'Orègue as employer for a six-hour technical post; a vacancy declaration is not a public selection call and supplies no application deadline, selection rules or syllabus. The indexed 2026 Emploi Territorial offer O064260415000359 names Commission syndicale du bois de mixe as employer, with the mairie only as workplace, so it is not attributed to the commune. No verifiable municipal call with official selection documents was found; no scraper or catalogue record was added. The historical zero-call inventory audit does not prove that there are no vacancies or that all sources are covered."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
