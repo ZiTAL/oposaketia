@@ -26248,6 +26248,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.mairie-ascain.fr/offre-d-emploi",
+      "outcome": "historical-municipal-offer-no-current-selection-documents",
+      "note": "The municipal website is accessible at its root (HTTP 200), while the /fr/ address in the CAPB directory returns HTTP 404. The municipality's official Offre d'Emploi page is accessible (HTTP 200) and advertises an agent des espaces verts polyvalent post, but its application deadline was 15 November 2024 and the page has no linked selection notice or syllabus. The municipality also republishes a 2026 seasonal recruitment notice and downloadable PDF (both HTTP 200), but they explicitly name the Communauté d'Agglomération Pays Basque as employer and give a 25 February 2026 deadline; they are not Ascain municipal calls. A scoped review found no verifiable current Ascain call with official selection documents. No scraper or call was added; this does not establish complete coverage or absence of other vacancies.",
+      "obsoleteDirectoryUrl": "https://www.mairie-ascain.fr/fr/",
+      "agglomerationNoticeUrl": "https://www.mairie-ascain.fr/emplois-saisonniers",
+      "agglomerationPdfUrl": "https://www.mairie-ascain.fr/media/ascain/actualites/017-2026-pcvd-saisonniers.pdf"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
