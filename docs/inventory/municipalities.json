@@ -29264,6 +29264,15 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/lecumberry",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:41.557Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "no-verifiable-call",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/lecumberry",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "assistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "note": "The live Pays Basque agglomeration profile for Lecumberry lists mairie contact details but no municipal website or employment page. Its generic 'Nos offres d'emploi' link belongs to the agglomeration, not this commune. CDG 64 identifies Emploi Territorial as the public territorial-employment source for local authorities; its separate live assisted-recruitment listing showed no Lecumberry entry at review time. Searches did not yield a verifiable Lecumberry municipal call with linked official selection documents. No dedicated scraper or catalogue call was added. These checks do not prove that the commune has no vacancies, and the assisted-recruitment listing is not a complete historical archive."
+    },
     "provinceNameInSource": "Lecumberry",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
