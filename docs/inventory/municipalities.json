@@ -29669,6 +29669,15 @@
     "websiteFromDirectory": "http://www.arneguy.fr/",
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/arneguy",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:49.750Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "municipal-site-inaccessible-no-call-verified",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/arneguy",
+      "municipalWebsiteUrl": "https://www.arneguy.fr/",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=11454&t=f&token=4baf7306ca6680e8c4833f2d13db2ab78375f934",
+      "note": "The CAPB commune profile lists arneguy.fr as the municipal website, but direct HTTPS access returned a proxy HTTP 502 and the web reader could not retrieve the site on 2026-12-15; its employment pages and notice board could not be inspected. CDG 64 identifies Emploi Territorial as the reference portal for local-authority offers. A CDG 64 vacancy-declaration order lists a 2023 secretary-of-mairie position (V064230901201376001), spelling the commune ARNEGUGY in the source; this is a historical vacancy declaration, not a verified public call or selection documents. Searches did not establish a current Arnéguy municipal call with official documents. No dedicated scraper or catalogue call was added. The existing departmental employment source may cover future offers; the older zero-call recordEvidence is partial catalogue evidence, not proof that the commune has no vacancies."
+    },
     "employmentDiscovery": {
       "status": "unavailable",
       "checkedAt": "2026-11-18T15:01:14.527Z",
