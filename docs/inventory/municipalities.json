@@ -30304,6 +30304,12 @@
       "checkedAt": "2026-11-18T09:00:53.108Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T11:51:00Z",
+      "url": "https://recrutement.cdg-64.fr/recrutement/",
+      "outcome": "no-current-municipal-call-verified",
+      "note": "The official Bardos website (https://www.bardos.fr/) and its Ma Mairie navigation were retrieved; the visible municipal sections have no dedicated employment or staff-selection page. Its Bardos Info archive (https://www.bardos.fr/le-magazine-bardos-info) publishes weekly PDFs, but the three latest issues available at review (9 and 2 December and 25 November 2026) yielded no municipal recruitment notice. The CDG 64 recruitment portal lists assisted local-authority recruitments and links to the broader Site Emploi Territorial; its current visible list has no Bardos entry. An official CDG 64 PDF (https://www.cdg-64.fr/recrutement/pdfOffre/753_AVIS%20RECRUT%20BARDOS.pdf) verifies a Bardos ludo-mediatheque recruitment, but its application deadline was 6 April 2020, so it is historical evidence only. Direct HTTPS requests in this environment failed certificate verification for bardos.fr and cdg-64.fr (and the CDG recruitment host ended the TLS handshake); the municipal pages and recent PDFs were inspected with local TLS verification disabled, while the CDG listing and historical PDF were also readable through the web fetch. No current Bardos call paired with official selection documents was verified. No scraper or catalogue record was added; this snapshot and the limited bulletin sample do not establish an absence of vacancies or full source coverage."
+    },
     "provinceNameInSource": "Bardos",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
