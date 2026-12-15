@@ -27540,6 +27540,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "outcome": "official-portal-no-verified-municipal-call",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish job offers. Its public department 64 search was reachable, but the displayed results did not identify Musculdy; the search is paginated and this review does not establish a complete current or historical archive. The separate CDG 64 recruitment list was reachable and did not list Musculdy among its displayed offers. Targeted searches for Musculdy as employer did not locate an official public call or its recruitment documents. The CAPB commune profile and national mairie directory provide contact details but no municipal recruitment page; an email address at musculdy.fr in the latter does not verify a municipal website. No call or municipality-specific scraper was added. These checks do not prove that the commune has no vacancies.",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "officialDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/musculdy",
+      "mairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/caed3bd2-3105-49dd-9233-57eb79f0eacd"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
