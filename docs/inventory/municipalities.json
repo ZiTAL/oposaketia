@@ -28984,6 +28984,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-sources-reviewed-no-call-documents",
+      "url": "https://www.iholdy.fr/plan-du-site",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/d75ce02c-5ad3-439e-93f3-3ce60b3f23f2",
+      "territorialOffersUrl": "https://www.emploi-territorial.fr/",
+      "cdgOffersUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "otherEmployerOfferUrl": "https://www.emploi-territorial.fr/offre/o064241003001402-coordinateur-reseau-mediatheques-communautaires",
+      "note": "The national Service Public directory identifies www.iholdy.fr as the Commune d'Iholdy's website. Its sitemap has no employment or recruitment section, and the visible municipal news page contains no recruitment notice. CDG 64 directs territorial job seekers to Emploi Territorial. Targeted searches of the municipal site, Emploi Territorial, and CDG 64 found no verifiable Commune d'Iholdy public call with official selection documents. An Emploi Territorial offer whose workplace is Iholdy explicitly names the Communauté d'agglomération du Pays Basque as employer; workplace alone does not establish a municipal call. No scraper or catalogue record was added. The earlier zero-call record audit is partial evidence only and does not establish that no vacancy exists."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
