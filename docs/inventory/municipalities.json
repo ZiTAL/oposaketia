@@ -27459,6 +27459,15 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/lichans-sunhar",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:05.967Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/details_offre/o064251023000123-secretaire-general-mairie-h-f",
+      "outcome": "official-historical-offer-no-separate-documents-verified",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. Its official offer O064251023000123 names COMMUNE DE LICHANS-SUNHAR as employer and Lichans-Sunhar as workplace. The page says the permanent, nine-hour-per-week secretary-general-of-mairie vacancy was published on 19 February 2026, had an application deadline of 19 March 2026, and is now closed. It directed applications to CDG 64. The profile describes desired experience and Basque as appreciated, but does not state a mandatory diploma or examination syllabus. A CDG 64 vacancy-declaration order separately records the nine-hour post (V064251023000123001); that order is not selection rules or a recruitment notice. No separate official selection bases, syllabus, or downloadable offer document was verified for this historical call. Direct HTTPS requests to the portal and CDG 64 failed certificate-chain verification in this worktree; the official pages were read through the web index. The municipality has no website in the reviewed CAPB or national mairie directory entries. The existing Emploi Territorial scraper covers current departmental listings, not necessarily closed historical offers; no dedicated scraper or catalogue call was added. This review does not establish a complete municipal archive or absence of other vacancies.",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "mairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/39b550a1-6a6e-436d-9673-ff8818edb269",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13826&t=f&token=b03325b80be4d10e2ce25000f19cb8205d45715e#page=10"
+    },
     "provinceNameInSource": "Lichans-Sunhar",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
