@@ -26621,6 +26621,18 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:24:24Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39315",
+      "outcome": "verified-historical-offer-no-current-results",
+      "note": "The French government mairie directory confirms beyriesurjoyeuse.fr as the commune's official website. On 15 December 2026 the official Emploi Territorial employer page for COMMUNE DE BEYRIE-SUR-JOYEUSE returned 0 current results. Its archived secretary-general offer O064260120000376 and the official PDF export agree on the municipal employer, Beyrie-sur-Joyeuse workplace, 20-hour week, publication on 20 January 2026 and application deadline of 15 February 2026; the offer explicitly says applications have expired. The PDF is an export of that offer, not separate selection rules or a syllabus. The municipal document page links a March 2026 resolution authorizing a vacataire for 12 January to 15 April 2026; it is an authorization for a past engagement, not an open application notice. The existing emploi-territorial departmental scraper already covers qualifying live offers in this commune, so no dedicated scraper or current call was added. This review does not prove complete coverage of municipal recruitment channels. Diagnostic HTTPS reads in this environment required certificate verification disabled; the official PDF export was publicly retrievable by direct request although the web reader redirected its PDF link to login.",
+      "municipalSiteUrl": "https://www.beyriesurjoyeuse.fr/",
+      "governmentDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/cf7773de-a2f9-4144-b38c-9e7983bad5bf",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260120000376-secretaire-general-mairie",
+      "historicalDocumentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260120000376-secretaire-general-mairie",
+      "historicalDocumentSha256": "1d3a618dcf5459a68074ec7488182c20700d5dbd249b89268864e0dedf1b3741",
+      "municipalDeliberationUrl": "https://www.beyriesurjoyeuse.fr/fileadmin/uploads/2_vie-municipale/1_equipe-municipale/2_deliberations/D2026_03_Recrutement_vacataire.pdf"
     }
   },
   {
