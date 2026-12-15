@@ -30834,6 +30834,15 @@
       "checkedAt": "2026-11-18T08:59:59.704Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/",
+      "outcome": "official-employment-page-verified-no-documented-current-municipal-call",
+      "seasonalCampaignUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/candidature-a-un-emploi-saisonnier/",
+      "censusRoleUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/agent-recenseur/",
+      "seasonalAsvpRoleUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/saisonnier-agent-de-surveillance-de-la-voie-publique/",
+      "note": "The municipal Hendaye recrute page is readable through the web reader and links CCAS employment separately from municipal seasonal roles. The linked municipal seasonal application page explicitly limits its 2026 campaign to 15 February–15 March 2026, now closed; it describes possible roles and application documents but links no separate official vacancy notice or selection bases. The ASVP role page describes six seasonal workers without a year-specific application period. The census role page still refers to collection on 18 February 2022 and says applications are due before 30 November for the following census, while the parent page says before 24 November; neither establishes a current call or reliable current deadline. The listed CCAS posts belong to a separate employer, and service civique is not a public-employment call. Direct HTTPS requests in this environment failed certificate-chain verification, including the official page, so an unattended scraper cannot safely fetch this source here. No current municipal call with its official supporting documents was verified for a dedicated scraper. The older aggregate recordEvidence shows partial presence through Emploi Territorial and Choisir le service public only; neither it nor this review proves complete coverage or absence of vacancies."
+    },
     "provinceNameInSource": "Hendaye",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
