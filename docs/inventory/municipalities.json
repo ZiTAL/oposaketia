@@ -27286,6 +27286,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/moncayolle-larrory-mendibieu",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:02.182Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T01:15:35Z",
+      "url": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/8179f4ec-91ed-4d34-9b6f-2b9f6547e4e8",
+      "outcome": "official-directory-and-vacancy-declaration-no-verified-call-documents",
+      "note": "The French public-service directory identifies the CAPB commune profile as the mairie's website; the profile gives municipal contact details but no municipality-specific employment page. Its generic 'Nos offres d'emploi' link belongs to CAPB, a different employer. CDG 64 identifies Site Emploi Territorial as the reference portal for territorial job offers, already covered by the repository's departmental scraper. The CDG 64 official vacancy-declaration order lists V064240201349364001 for COMMUNE DE MONCAYOLLE, a 5h15-per-week secrétaire général de mairie post transmitted on 9 February 2024. CDG 64's guide distinguishes a regulatory vacancy declaration from a public offer inviting applications; the order supplies no application terms, separate notice, or selection documents, and its dates must not be treated as an application deadline. The live CDG 64 assisted-recruitment list did not name Moncayolle when reviewed, but covers only recruitments handled by CDG 64. Targeted searches did not verify a corresponding official municipal call and its documents, so no scraper or call was added. These checks do not establish that the commune has no vacancies or that all recruitment channels or historical offers are covered.",
+      "officialCommuneProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/moncayolle-larrory-mendibieu",
+      "territorialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12039&t=f&token=f62fea83526256c639089bff1f35d7a5f0ef5d58",
+      "declarationVsOfferGuideUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=570&t=f&token=ef725e464e9525fedbd1476a7b05181cdbd7ea36",
+      "assistedRecruitmentListUrl": "https://recrutement.cdg-64.fr/recrutement/"
+    },
     "provinceNameInSource": "Moncayolle-Larrory-Mendibieu",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
