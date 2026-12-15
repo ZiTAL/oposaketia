@@ -29503,6 +29503,16 @@
       "candidates": [],
       "error": "HTTP 403 en www.larrau.org/"
     },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-offer-verified-no-selection-documents",
+      "url": "https://www.larrau.org/",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39174",
+      "verifiedOfferUrl": "https://www.emploi-territorial.fr/offre/o064250929001177-agent-animation-pour-ecole-h-f",
+      "assistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "note": "The municipal homepage returned HTTP 403 on direct access at review time; search-indexed content identifies it as the mairie site but does not expose a municipal employment page. CDG 64 names Emploi Territorial as the reference portal where local authorities publish offers. Its employer listing identifies COMMUNE DE LARRAU, and offer O064250929001177 confirms a school animation post in Larrau, published 30 September 2025 with an expired application deadline of 23 October 2025. The offer text gives application instructions but links no separate selection bases or syllabus; its PDF export redirects to a login page. The live CDG 64 assisted-recruitment listing showed no Larrau entry at review time and is not a historical archive. A direct anonymous fetch of Emploi Territorial was rejected in this environment, while its public page was readable through search indexing. No dedicated scraper or new catalogue call was added without accessible linked official selection documents. The older zero-call recordEvidence is a partial catalogue observation, not proof of no vacancies or complete coverage."
+    },
     "provinceNameInSource": "Larrau",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
