@@ -30922,6 +30922,16 @@
       "checkedAt": "2026-11-18T09:00:56.068Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.biriatou.fr/",
+      "outcome": "official-site-verified-no-documented-municipal-call",
+      "siteMapUrl": "https://www.biriatou.fr/plan-du-site",
+      "municipalPublicationsUrl": "https://www.biriatou.fr/publications",
+      "councilDecisionUrl": "https://www.biriatou.fr/media/biriatou/publications/deliberations-du-conseil-municipal-du-03-novembre-2025.pdf",
+      "robotsUrl": "https://www.biriatou.fr/robots.txt",
+      "note": "The CAPB commune directory identifies www.biriatou.fr as Biriatou's municipal website. On 15 December 2026 its homepage, site map, municipal publications page, council decision PDF and robots.txt returned HTTP 200; robots.txt allows crawling. The site map lists municipal services, deliberations and administrative acts but no employment or recruitment section. The 3 November 2025 council decision creates a temporary administrative post for 19 November–31 December 2025; it is an authorization to staff a post, not a public application notice with a candidate deadline or supporting recruitment documents. Searches of the municipal site and public employment portals did not verify a Biriatou municipal call. The site's sitemap.xml returns HTTP 404, so discovery is limited to the visible site navigation, publications and indexed pages; this does not prove that no vacancies exist. No dedicated scraper was added. Existing recordEvidence indicates only partial aggregate presence."
+    },
     "provinceNameInSource": "Biriatou",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
