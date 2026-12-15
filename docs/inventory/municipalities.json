@@ -28347,6 +28347,21 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39694",
+      "outcome": "verified-historical-offer-no-current-coverage",
+      "note": "The national Service Public directory and CAPB commune profile identify louhossoa.eus as the mairie website. Direct certificate-verified HTTPS requests to its homepage and /actus/ returned HTTP 403, although the web index can read them; no municipal recruitment page or call documents were verified there. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. Its COMMUNE DE LOUHOSSOA employer search returned zero current offers on 15 December 2026. Historical offer O064260402000913 for a full-time agent administratif polyvalent was directly accessible on the official portal, and its PDF export agreed on the employer, Louhossoa workplace, 2 April 2026 publication, and 30 April 2026 application deadline. The deadline has passed. The PDF is an export of the notice, not separate selection rules; neither the offer nor PDF provides an examination syllabus. Emploi Territorial robots.txt disallows /exportoffres/, so the repository's OfficialClient cannot fetch that PDF for a dedicated scraper. The existing departmental scraper covers live search results, not a complete archive of closed municipal offers. No dedicated scraper or current catalogue call was added; zero current search results do not establish an absence of vacancies outside this portal.",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/0e983846-d10e-4781-868b-d31284606aac",
+      "municipalSiteUrl": "https://louhossoa.eus/",
+      "municipalSiteHttpStatus": 403,
+      "offerUrl": "https://www.emploi-territorial.fr/offre/o064260402000913-agent-administratif-polyvalent",
+      "offerSha256": "e68bb303c142d8818d1b72b0cad17490667fb0b58abac35561ab14a0668bafd9",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260402000913-agent-administratif-polyvalent",
+      "documentSha256": "d3c2dea2cc10e5efd841861cee6d96817bf29f292dc196feae55cb904afa928a",
+      "robotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
