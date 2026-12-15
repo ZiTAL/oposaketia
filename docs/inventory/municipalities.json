@@ -28126,6 +28126,12 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T06:17:22Z",
+      "url": "https://www.mairie-espelette.fr/fr/actualites/",
+      "outcome": "source-access-limited",
+      "note": "The CAPB commune directory identifies mairie-espelette.fr as Espelette's official municipal site. Its indexed Actualités archive contains a municipal seasonal recruitment notice at https://www.mairie-espelette.fr/fr/commune-despelette-postes-a-pourvoir/ for a full-time technical maintenance agent in July/August 2023, requiring a B driving licence and CV plus cover letter. The notice has no linked official recruitment document or application deadline, and the municipal services page at https://www.mairie-espelette.fr/fr/la-mairie/services-municipaux/ only describes seasonal technical staffing generally. Municipal council minutes about creating posts do not themselves establish an open public call. Direct requests to the homepage, notice, services page and robots.txt all timed out during this review; the indexed pages could be read through web search, but live source content and crawl permission could not be verified. No current documented call or stable employment listing was verified, so no scraper is justified. This does not establish absence of vacancies or complete coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
