@@ -29713,6 +29713,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/berrogain-laruns",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:50.257Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-employment-portal-no-verifiable-call",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/berrogain-laruns",
+      "publicServiceDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/aba9a05e-725a-41d7-902c-c085a2806979",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Berrogain-Laruns",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "note": "The national public-service directory identifies the Berrogain-Laruns mairie and points to a Pays Basque agglomeration commune profile; that profile provides contact details but no municipal recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for local-authority job offers. Direct keyword searches there for Berrogain and Berrogain-Laruns returned no results on 2026-12-15. The accessible CDG 64 list of recruitments it assists did not name the commune. Targeted searches did not verify a Berrogain-Laruns public call with official selection documents. These current listings and searches are not an exhaustive historical archive or proof that no vacancy exists. No dedicated scraper or catalogue call was added; the older zero-call recordEvidence is partial catalogue evidence only."
+    },
     "provinceNameInSource": "Berrogain-Laruns",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
