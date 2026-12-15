@@ -26703,6 +26703,17 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:28:00Z",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "outcome": "official-source-no-verified-municipal-call",
+      "note": "The French government mairie directory and the official CAPB commune profile give Arraute-Charritte's contact details but no municipal website or employment page. CDG 64 identifies Emploi Territorial as the reference portal for territorial public-job offers. Searches for the commune as employer did not verify a municipal call with official application documents. A 2026 CAPB notice for an animator-director at the Arraute-Charritte leisure centre directs applications to the CAPB president and recruitment service, so the workplace name does not make this a commune call. CDG 64 vacancy declarations mentioning Arraute-Charritte in the name of the Amorots-Arraute-Charritte-Beguios-Masparraute-Oregue school union likewise name a separate employer and do not establish a municipal call. No dedicated scraper or call was added. These checks do not prove that the commune has no vacancies or that all recruitment channels are covered.",
+      "governmentDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/0980fba9-c830-4923-8da7-fb9c988929e7",
+      "communeProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/arraute-charritte",
+      "employmentSourceUrl": "https://www.emploi-territorial.fr/accueil",
+      "differentEmployerNoticeUrl": "https://www.communaute-paysbasque.fr/fileadmin/user_upload/032-2026-PLSP_Animateur_Directeur.pdf",
+      "schoolUnionVacancyOrderUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=14512&t=f&token=f6b899d2bdcdb091eaaa8bcbda6fe82869a9a88b"
     }
   },
   {
