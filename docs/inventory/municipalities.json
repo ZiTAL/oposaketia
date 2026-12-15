@@ -29752,6 +29752,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/jaxu",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:51.680Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "historical-offer-no-current-selection-documents",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/jaxu",
+      "publicServiceDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/28ecbf5e-6f80-4a94-93ae-0dfc0b2c244d",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39638",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064250601401013-secretaire-general-mairie-f-h",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12684&t=f&token=1865398b5781f644b2296befe30e769e96bbcf41",
+      "note": "The CAPB commune profile and the national public-service directory identify the Jaxu mairie and provide contact details, but neither lists a municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for local-authority offers. Its COMMUNE DE JAXU employer search returned 0 current results on 2026-12-15. An official offer (O064250601401013) documents a secretary-general-of-mairie recruitment published 30 June 2025 with a 31 July 2025 application deadline; the offer is marked expired. A CDG 64 PDF vacancy declaration separately names COMMUNE DE JAXU and a 10-hour secretary-general position (V064250704002106001). The declaration is not selection rules or a syllabus, and the offer's PDF export redirects to login. No current call with separate official selection documents was verified, so no dedicated scraper or catalogue call was added. This search does not cover a complete municipal notice archive, and the older zero-call recordEvidence is partial catalogue evidence only. Normal HTTPS certificate verification failed in this environment for Emploi Territorial; a diagnostic request with verification disabled and the web reader supplied the page evidence."
+    },
     "provinceNameInSource": "Jaxu",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
