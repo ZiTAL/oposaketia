@@ -27075,6 +27075,17 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:40:46Z",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/uhart-mixe",
+      "outcome": "official-directory-verified-no-municipal-call-verified",
+      "note": "The official Communauté d'Agglomération Pays Basque profile identifies Uhart-Mixe's mairie and contact details but gives no municipal website or recruitment page. The national Service Public directory confirms the mairie's address and contact details. CDG 64 identifies the Site Emploi Territorial as the reference portal for territorial public-service vacancies. Its live departmental results and the CDG 64 recruitment list had no Uhart-Mixe entry when checked; targeted searches of official employment sources did not reveal an attributable municipal public call with official recruitment documents. A CDG 64 table of 2020 grade advancements mentions the commune, but it concerns existing civil servants and is not a public recruitment call. No Uhart-Mixe-specific scraper, call, requirements, deadline or syllabus can be verified. These live listings and searches do not establish absence of vacancies or complete historical coverage; the mairie contact is the verified route for further inquiry.",
+      "officialMairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/b96f669c-e83a-4220-b932-b6112c55d31a",
+      "territorialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "recruitmentListUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "nonRecruitmentDocumentUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=5655&t=f&token=f91bff53bf4c99c2ea36427893e4163b9740e2e2"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
