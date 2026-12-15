@@ -1,5 +1,30 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Macaye: 2026ko errolda-langilearen udal-iragarkia (2026-12-15)
+
+[Udalaren albiste-artxiboak](https://macaye.fr/blog/) [2025-09-30eko
+iragarkia](https://macaye.fr/recrutement-dun-agent-recenseur-de-janvier-a-fevrier-2026/)
+lotzen du. Bertan dagoen [udalaren kontratazio-oharra](https://macaye.fr/wp-content/uploads/2025/09/FIche_recrutement_agent_recenseur.jpg)
+JPEG irudia da (HTTP 200, HTTPS ziurtagiria egiaztatuta; SHA-256
+`8664838ee16f33559f1a04b12cbaa51d6157f2c8936820783c483ef2542330b2`).
+[Udaleko `robots.txt`](https://macaye.fr/robots.txt) fitxategiak bide horiek
+baimentzen ditu.
+
+Oharrak Macaye udalerriko errolda-langile bakarra eskaintzen du, 2026-01-15etik
+2026-02-14ra. Eskaerak udaletxera posta elektronikoz edo gutunez bidaltzeko
+aukera ematen du. Astelehenetik larunbatera erabilgarri egotea eta harremanetarako
+eta tresna digitalen oinarrizko gaitasunak aipatzen ditu. Euskara jakitea
+ahal bada nahi du, baina ez du maila derrigortasunik zehazten. Ez du eskabideen
+azken egun zehatzik, nahitaezko titulaziorik, hautaketa-oinarririk edo
+azterketa-gai-zerrendarik argitaratzen. Lanaldia historikoa eta amaitua da.
+
+`macaye-census-2026` konektoreak udaleko orria eta oharraren hasha egiaztatzen
+ditu, eta iragarki hori bakarrik jasotzen du. Albiste-artxiboak Mendionde,
+Louhossoa, CAPB eta beste enplegatzaile batzuen iragarkiak ere partekatzen ditu;
+ez dira Macayeko deialdiak. Aurreko enplegu-estekaren zero emaitzak eta katalogoko
+zero deialdiek estaldura partziala erakusten dute, ez lanpostu hutsen eza.
+Ez da udal-enpleguaren estaldura osoa edo gaurko lanpostu hutsik egiaztatu.
+
 ## Urt: 2024ko bi udal kontratazio-iragarki (2026-12-15)
 
 [Udalaren hasierako orriak](https://www.urt.fr/) enplegu-atala dauka, baina
