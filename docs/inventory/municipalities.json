@@ -27331,6 +27331,20 @@
       "checkedAt": "2026-11-18T09:00:45.136Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/offre/o064260807000161-secrEtaire-gEnEral",
+      "outcome": "official-historical-offer-and-pdf-verified-no-current-municipal-source",
+      "note": "The official Site Emploi Territorial offer O064260807000161 and its public PDF export both identify Commune de Saint-Étienne-de-Baïgorry as employer, a full-time secrétaire général vacancy in the mairie, publication on 7 August 2026, and a 27 September 2026 application deadline. The offer page now says applications have expired. The PDF is an export of that offer, not separate selection rules or a syllabus; neither document establishes an open call today. The municipal website homepage, actualités page, publications page and services-de-la-mairie page were accessible but showed no dedicated employment page or matching recruitment notice in their visible links. CDG 64 points job seekers to Site Emploi Territorial, whose departmental current-offer search is already covered by the repository's existing scraper; that search need not retain expired offers. The portal's robots.txt disallows automated access to /exportoffres/, so the verified PDF is evidence rather than a new scraper target. Normal HTTPS certificate validation failed in this review environment; diagnostic requests with validation disabled and the indexed official offer supplied the evidence. No municipality-specific scraper or new call was added. This limited review does not establish that the commune has no current vacancies or that all historical recruitment is covered.",
+      "municipalWebsiteUrl": "https://www.baigorry.fr/",
+      "municipalNewsUrl": "https://www.baigorry.fr/actualites",
+      "municipalPublicationsUrl": "https://www.baigorry.fr/publications",
+      "officialMunicipalDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/c93db0ec-8291-43bc-b916-d7b73473c599",
+      "officialOfferPdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260807000161-secrEtaire-gEnEral",
+      "officialOfferPdfSha256": "95744c788a120f9ab8b002df95c2cfd0cf8092d63863769e20d370b5f5e6f88d",
+      "portalRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "territorialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/"
+    },
     "provinceNameInSource": "Saint-Etienne-de-Baïgorry",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
