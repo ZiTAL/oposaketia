@@ -30786,6 +30786,17 @@
       "candidates": [],
       "error": "HTTP 418 en www.bayonne.fr/robots.txt"
     },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-employment-page-inaccessible",
+      "officialSiteUrl": "https://www.bayonne.fr/",
+      "employmentPageCandidateUrl": "https://www.bayonne.fr/ma-mairie/vie-municipale/emplois-et-stages",
+      "robotsUrl": "https://www.bayonne.fr/robots.txt",
+      "historicalNoticeUrl": "https://www.bayonne.fr/fileadmin/Ma_mairie/Vie_municipale/Emplois_et_stages/Annonce_Charg%C3%A9_de_logistique_H-F_2026_23.pdf",
+      "historicalNoticeSha256": "9afa8acfadf8bde9d07d55d079a5995a057e0bfff197538003c5b96466e94b87",
+      "territorialEmployerOffersUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39212",
+      "note": "The CAPB commune directory identifies bayonne.fr as the municipal website. On 15 December 2026 its homepage, inferred employment-page URL and robots.txt each returned HTTP 418 over certificate-verified HTTPS. The page URL is a candidate based on the navigation path printed in a city notice; its contents could not be verified. A city-hosted PDF notice returned HTTP 200 and the recorded SHA-256. It names the Ville de Bayonne as employer, describes a logistics post at the Maison des Associations, and gives a 25 April 2026 application deadline, now past. It is an individual historical call, not evidence that the city employment page is currently scrapeable. The official Emploi Territorial employer search returned HTTP 200 and listed Bayonne municipal offers, but it is a changing source already handled by the shared Emploi Territorial scraper. The municipal robots endpoint's HTTP 418 prevents the repository client from safely fetching even the accessible PDF, so no separate Bayonne scraper or catalogue record was added. This review does not establish full coverage or the absence of other current vacancies."
+    },
     "provinceNameInSource": "Bayonne",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
