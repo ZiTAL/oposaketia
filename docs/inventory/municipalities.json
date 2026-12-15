@@ -29911,6 +29911,18 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/esterencuby",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:54.845Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "historical-vacancy-declaration-no-selection-documents",
+      "directoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/esterencuby",
+      "publicServiceDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/d4a4d609-7907-4be7-a6f9-e8b147178624",
+      "municipalWebsiteUrl": "https://www.esterencuby.com/",
+      "municipalInformationUrl": "https://www.esterencuby.com/infos/",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Esterencuby",
+      "vacancyDeclaration2024Url": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12012&t=f&token=eebed5cbf304cc23f3bfce267d149c6ce79e3cb7#page=3",
+      "note": "The national public-service directory identifies https://www.esterencuby.com/ as the mairie website. Its navigation and information archive showed no dedicated municipal recruitment page or verifiable public call on 2026-12-15. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers; a keyword search for Esterencuby returned no current results. An official CDG 64 declaration (V064241230000919001) records a historical 11h45 secretary-of-mairie vacancy for COMMUNE D'ESTÉRENÇUBY, declared 30 December 2024. The declaration is a vacancy notice, not an application deadline, selection rules, or syllabus. No corresponding public call with official selection documents was verified, so no dedicated scraper or catalogue call was added. The portal keyword search is not an exhaustive historical archive or proof that no vacancy exists; the older zero-call recordEvidence is partial catalogue evidence only."
+    },
     "provinceNameInSource": "Estérençuby",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
