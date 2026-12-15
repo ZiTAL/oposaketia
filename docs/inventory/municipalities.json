@@ -30078,6 +30078,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/charritte-de-bas",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:58.716Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/offre/o064260302000964-secretaire-general-mairie",
+      "outcome": "verified-historical-offer-pdf-requires-login",
+      "note": "The official CAPB commune profile lists Charritte-de-Bas's mairie contact details but no municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for territorial public employment. Official offer O064260302000964 names COMMUNE DE CHARRITTE-DE-BAS as employer and advertises a permanent, 16-hour-per-week secrétaire général de mairie post. It was published on 27 April 2026, with applications due 20 May 2026; the offer now says the deadline has expired. The notice lists sought skills and says municipal secretariat experience is desired, but publishes no minimum diploma, examination rules or syllabus. Its PDF export redirects to the portal's login page, and no separate public selection documents were verified. The commune's employer-filtered live search returned zero results on review; that search is not a complete historical archive and does not establish that the commune has no other vacancies. A CDG 64 PDF records a separate 2024 vacancy declaration for this commune, but a vacancy declaration is not selection bases for the 2026 offer. No municipality-specific scraper or call record was added because the official supporting documents are not publicly accessible.",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39647",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260302000964-secretaire-general-mairie",
+      "officialMunicipalityDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/charritte-de-bas",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12012&t=f&token=eebed5cbf304cc23f3bfce267d149c6ce79e3cb7#page=2"
+    },
     "provinceNameInSource": "Charritte-de-Bas",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
