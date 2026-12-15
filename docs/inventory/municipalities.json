@@ -26295,6 +26295,30 @@
       "checkedAt": "2026-11-18T09:00:44.952Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:08:41Z",
+      "url": "https://www.cambolesbains.fr/fr/la-commune-recrute/",
+      "outcome": "verified-current-offers-covered-by-existing-source",
+      "note": "The municipal La commune recrute page links three PDF copies of Emploi Territorial offers for COMMUNE DE CAMBO-LES-BAINS. The PDFs and live offer pages agree on the employer, Cambo-les-Bains workplace, offer IDs, publication dates and application deadlines: one permanent education/jeunesse/politique linguistique role (O064261204001403, deadline 3 January 2027), three permanent museum reception/mediation posts under one offer (O064261208000108, deadline 6 January 2027), and a six-month seasonal museum reception/mediation offer (O064261208000365, deadline 6 January 2027). The existing emploi-territorial departmental parser correctly extracted the employer, Lapurdi workplace and deadlines from all three live HTML pages; no duplicate municipal scraper or catalogue record was added. These PDFs are copies of job offers, not separate selection bases or syllabi; the offers do not publish an examination syllabus. The Emploi Territorial PDF export redirects to login and its robots.txt disallows /exportoffres/, so the municipality-hosted copies are the accessible official documents. Direct HTTPS requests in this environment failed certificate verification for both hosts; the HTTP 200 page and PDF checks used diagnostic requests with certificate verification disabled. The earlier no-link-found discovery and two-call record audit are historical snapshots, not proof of current or complete coverage. Offer availability after this review is unverified.",
+      "territorialEmployerUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39165",
+      "offers": [
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261204001403-responsable-service-Education-jeunesse-politique-linguistique",
+          "documentUrl": "https://www.cambolesbains.fr/wp-content/uploads/2026/12/o064261204001403-responsable-service-education-jeunesse-politique-linguistique.pdf",
+          "documentSha256": "11e354f24e29271af949ba7d207fabf04c9e179aa61f162ba5cda6d6f19804d8"
+        },
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261208000108-agent-accueil-mediation",
+          "documentUrl": "https://www.cambolesbains.fr/wp-content/uploads/2026/12/o064261208000108-emploi-permanent-agent-accueil-mediation.pdf",
+          "documentSha256": "5a50cbeaaf9b182a0ea538fbddcb708a7c8dc4afa66d52ae31122415743d2d89"
+        },
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261208000365-agent-accueil-mediation",
+          "documentUrl": "https://www.cambolesbains.fr/wp-content/uploads/2026/12/o064261208000365-saisonniers-agent-accueil-mediation.pdf",
+          "documentSha256": "c2d583b061b30537586d54f36466739b29e0cda30405c838df9066195299b9fb"
+        }
+      ]
+    },
     "provinceNameInSource": "Cambo-les-Bains",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
