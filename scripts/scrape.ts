@@ -93,6 +93,7 @@ import {scrapeAngletTourisme} from './scrapers/anglet-tourisme';
 import {scrapeSarePool2026} from './scrapers/sare-pool-2026';
 import {scrapeSaintJustIbarreSecretary2020} from './scrapers/saint-just-ibarre-secretary-2020';
 import {scrapeMendiondeCook2026} from './scrapers/mendionde-cook-2026';
+import {scrapeIdauxMendySecretary2024} from './scrapers/idaux-mendy-secretary-2024';
 import {scrapeBoucauCcas} from './scrapers/boucau-ccas';
 import {scrapeDgtTraffic2025} from './scrapers/dgt-traffic-2025';
 import {scrapeJusticeEuskadi2025} from './scrapers/justice-euskadi-2025';
@@ -416,6 +417,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'sare-pool-2026':()=>scrapeSarePool2026(client,now),
           'saint-just-ibarre-secretary-2020':()=>scrapeSaintJustIbarreSecretary2020(client,now),
           'mendionde-cook-2026':()=>scrapeMendiondeCook2026(client,now),
+          'idaux-mendy-secretary-2024':()=>scrapeIdauxMendySecretary2024(client,now),
           'dgt-traffic-2025':()=>scrapeDgtTraffic2025(client,now),
           'justice-euskadi-2025':()=>scrapeJusticeEuskadi2025(client,now),
           'amurrio-sports-2025':()=>scrapeAmurrioSports2025(client,now),

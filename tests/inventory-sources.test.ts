@@ -14,7 +14,19 @@ import {LEZAMA_BASES,LEZAMA_CORRECTION,LEZAMA_BOE,parseLezamaAparejador2022} fro
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 import {SAINT_JUST_IBARRE_NOTICE,parseSaintJustIbarreSecretary2020} from '../scripts/scrapers/saint-just-ibarre-secretary-2020';
 import {MENDIONDE_NOTICE,parseMendiondeCook2026} from '../scripts/scrapers/mendionde-cook-2026';
+import {IDAUX_MENDY_NOTICE,parseIdauxMendySecretary2024} from '../scripts/scrapers/idaux-mendy-secretary-2024';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Idaux-Mendy imports only its reviewed closed municipal notice',()=>{
+  const notice='LA COMMUNE DE IDAUX-MENDY RECRUTE UN SECRÉTAIRE GENERAL DE MAIRIE (H/F) Poste à temps non complet : 21h/semaine Date limite de dépôt des candidatures : le 11 février 2024, à 8 heures.';
+  const sha='b7d17efd590ad04b15c0e36babec273f22369cc5d53900e90354ba4d5b15bdb3';
+  const call=parseIdauxMendySecretary2024(notice,sha,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2024-02-11');assert.equal(call.places,1);
+  assert.equal(call.sourceUrl,IDAUX_MENDY_NOTICE);assert.equal(call.documents[0].sha256,sha);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parseIdauxMendySecretary2024(notice,'changed',now));
+  assert.throws(()=>parseIdauxMendySecretary2024(notice.replace('11 février','12 février'),sha,now));
+});
 
 test('Mendionde imports only its reviewed municipal school cook offer',()=>{
   const html=`<h2>Offre d’emploi – commune de Mendionde</h2><a href="${MENDIONDE_NOTICE}">Offre d’emploi – Chef cuisinier de restauration scolaire</a>`;
