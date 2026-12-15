@@ -13,7 +13,19 @@ import {ORTUELLA_BASES,ORTUELLA_DETAIL,parseOrtuellaInnovation2026} from '../scr
 import {LEZAMA_BASES,LEZAMA_CORRECTION,LEZAMA_BOE,parseLezamaAparejador2022} from '../scripts/scrapers/lezama-aparejador-2022';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
 import {SAINT_JUST_IBARRE_NOTICE,parseSaintJustIbarreSecretary2020} from '../scripts/scrapers/saint-just-ibarre-secretary-2020';
+import {MENDIONDE_NOTICE,parseMendiondeCook2026} from '../scripts/scrapers/mendionde-cook-2026';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Mendionde imports only its reviewed municipal school cook offer',()=>{
+  const html=`<h2>Offre d’emploi – commune de Mendionde</h2><a href="${MENDIONDE_NOTICE}">Offre d’emploi – Chef cuisinier de restauration scolaire</a>`;
+  const sha='bf7d0a53141707d3bbc7a0766eaaa87283225c9d8e09f66c924c74eed79f8ea4';
+  const call=parseMendiondeCook2026(html,sha,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2026-10-11');assert.equal(call.places,1);
+  assert.equal(call.documents[0].sha256,sha);assert.equal(call.documents[0].url,MENDIONDE_NOTICE);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parseMendiondeCook2026(html,'changed',now));
+  assert.throws(()=>parseMendiondeCook2026(html.replace(MENDIONDE_NOTICE,'/other.pdf'),sha,now));
+});
 
 test('Saint-Just-Ibarre imports only its verified closed CDG 64 notice',()=>{
   const notice='LA COMMUNE DE SAINT-JUST-IBARRE RECRUTE UN(E) SECRÉTAIRE DE MAIRIE Cadre d’emplois des ADJOINTS ADMINISTRATIFS TERRITORIAUX Date limite de dépôt des candidatures : le 3 SEPTEMBRE 2020, à 12 heures. VI. POSTE À POURVOIR OCTOBRE 2020.';

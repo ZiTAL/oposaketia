@@ -27225,12 +27225,14 @@
     "name": "Mendionde",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "64377",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "mendionde-cook-2026"
+    ],
+    "note": "Mendiondeko udalaren 2026ko eskola-sukaldari lan-eskaintza eta PDF ofizial eskaneatua egiaztatu dira; 2026-10-11ko eskaera-epea amaituta dago. Konektoreak iragarki historiko hori bakarrik hartzen du, ez gaur egungo eskaintza guztiak.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.218Z",
@@ -27242,6 +27244,18 @@
       "checkedAt": "2026-11-18T15:01:12.675Z",
       "candidates": [],
       "error": "The operation was aborted due to timeout"
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T01:02:40Z",
+      "url": "https://mendionde.fr/offre-demploi-commune-de-mendionde/",
+      "outcome": "official-historical-call-and-scanned-document-verified",
+      "note": "The French public-service directory identifies mendionde.fr as the municipality's current official website, superseding the older mendionde-lekorne.org address recorded by the CAPB profile and the November discovery timeout. The municipality's news archive links its 2 October 2026 school-cook offer to a two-page official PDF. The PDF was downloaded and reviewed visually because it is a scan without extractable text. It names Commune de Mendionde as recruiter for one chef cuisinier de restauration scolaire on a 28-hour annualized private-law permanent contract, and fixes the application deadline at 11 October 2026 through CDG 64. It requires CAP Cuisine, CQP Cuisine or the professional cook title plus solid cooking experience; Basque is desired, not mandatory. It does not publish an exam syllabus. CDG 64's live application list no longer shows Mendionde, and Site Emploi Territorial's employer search currently returns no results; those live views do not prove complete historical coverage. The connector covers only this closed municipal offer and rejects changes to its scanned PDF pending new visual review. The older recordEvidence audit predates this connector.",
+      "officialMunicipalDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/585a1e49-014a-4308-a46e-8b77f912d8a7",
+      "municipalNewsUrl": "https://mendionde.fr/actualites/",
+      "noticeUrl": "https://mendionde.fr/wp-content/uploads/2026/10/Offre-demploi-Chef-cuisinier-de-restauration-scolaire.pdf",
+      "noticeSha256": "bf7d0a53141707d3bbc7a0766eaaa87283225c9d8e09f66c924c74eed79f8ea4",
+      "cdg64ApplicationUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "territorialEmployerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39158"
     },
     "provinceNameInSource": "Mendionde",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
