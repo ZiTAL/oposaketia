@@ -26456,7 +26456,14 @@
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
-    "provinceLookupStatus": "classified"
+    "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:13:02Z",
+      "url": "https://www.anglet.fr/ma-ville/economie-et-emploi/fiche-pratique/actualites/offres-demploi/",
+      "outcome": "official-board-inaccessible",
+      "applicationPortalUrl": "https://teleservices.anglet.fr/WEBDEMANDES_WEB/FR/offreemploi/PageListeAnnonces.awp",
+      "note": "The Ville d'Anglet official Économie et Emploi section links to this municipal offers page. The page returned HTTP 200 on 15 December 2026 and embeds the teleservices.anglet.fr job board in an iframe; it says applications must use the form associated with each announcement. Direct HTTPS requests to the embedded board and its robots.txt timed out after 12 seconds, and the board was also inaccessible through the web reader. Consequently no live municipal announcement or official attachment, selection bases, deadline, requirements or syllabus could be verified from this board. Existing Emploi Territorial and Choisir le service public records provide partial Anglet presence only. No dedicated scraper is justified by this review, and the inaccessible board does not establish an absence of vacancies or complete coverage."
+    }
   },
   {
     "id": "municipality-guethary",
