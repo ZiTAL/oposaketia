@@ -28826,8 +28826,19 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-sources-reviewed-no-call-documents",
+      "url": "https://mairie-came.fr/",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/9e9a2bea-0156-4512-ac5d-aeb98c534136",
+      "publicationsUrl": "https://mairie-came.fr/les-publications-dactes/",
+      "territorialOffersUrl": "https://www.emploi-territorial.fr/",
+      "employmentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "assistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "note": "The national Service Public directory identifies mairie-came.fr as Came's municipal website. The live municipal homepage and navigation contain no recruitment or employment section. Its publications-of-acts page exposes year headings for 2022–2024 and archives but no visible selection call or linked call documents; the news page and site searches for recrutement, emploi and concours did not identify a municipal staff selection notice. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. Its current assisted-recruitment listing has no Came entry, and targeted searches of official employment sources did not verify a Came public call with official selection documents. The assisted-recruitment list covers only recruitments followed by CDG 64, and site searches, indexed results and the zero-call inventory audit do not prove the absence of other vacancies or complete archive coverage. No scraper or catalogue record was added; direct coverage remains pending."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-15T07:02:43.298Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
