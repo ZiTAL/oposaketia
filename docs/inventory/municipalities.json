@@ -26911,7 +26911,17 @@
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
-    "provinceLookupStatus": "classified"
+    "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:33:00Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39616",
+      "outcome": "historical-call-verified-document-unavailable",
+      "note": "The CAPB official commune profile supplies the town hall contact but no municipal website or recruitment page. Emploi Territorial still serves the municipality's secretary general vacancy O064261022000460, published 22 October 2026; its employer listing currently returns zero results because the call has closed. The detail gives a 21 November 2026 application deadline in its summary but 22 November in its application instructions, so neither conflicting date should be silently preferred. Choisir le service public has depublished its copy. The Emploi Territorial PDF export redirects to a login page, and the offer PDF previously linked from Guiche's municipal site now returns HTTP 404. CDG 64's application form for this vacancy remains reachable, but its live recruitment list no longer shows the offer and the corresponding offer PDF returns HTTP 404. The existing generic Emploi Territorial scraper covers eligible live departmental listings; no separate municipality scraper is justified without a verifiable official recruitment document. This review does not establish complete historical coverage or absence of other vacancies.",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064261022000460-secretaire-general-mairie",
+      "applicationFormUrl": "https://recrutement.cdg-64.fr/recrutement/offre.php?offre=1898",
+      "unavailableDocumentUrl": "https://www.guiche.fr/wp-content/uploads/2026/11/offre_emploi_secretaire_mairie_Lohitzun.pdf",
+      "officialDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/lohitzun-oyhercq"
+    }
   },
   {
     "id": "municipality-gabat",
