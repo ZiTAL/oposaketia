@@ -29591,6 +29591,16 @@
       "checkedAt": "2026-11-18T09:00:56.960Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "historical-offer-verified-no-selection-documents",
+      "municipalUrl": "https://cheraute.fr/",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39507",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260811001102-agent-interventions-techniques-polyvalent-milieu-rural",
+      "territorialRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "note": "The municipal homepage was accessible on 2026-12-15, but its visible navigation has no employment or recruitment section; searches of its public WordPress index for recrutement and emploi found no municipal recruitment notice. CDG 64 identifies Emploi Territorial as the reference portal for local-authority offers. Its employer search for MAIRIE DE CHERAUTE (search-col=39507) returned zero current results. The portal's historical offer O064260811001102 identifies MAIRIE DE CHERAUTE as the employer of a rural polyvalent technical agent, published 2026-08-11 with an application deadline of 2026-09-10, and explicitly marks applications expired. The offer links no separate selection bases or syllabus. Its PDF export endpoint responded, but robots.txt disallows /exportoffres/, so the repository's official HTTP client cannot scrape that document. No dedicated scraper or catalogue call was added. The existing departmental Emploi Territorial scraper can monitor current public listings but does not provide complete historical municipal coverage; the older zero-call recordEvidence is only a partial catalogue observation."
+    },
     "provinceNameInSource": "Chéraute",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
