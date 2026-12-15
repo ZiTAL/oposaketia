@@ -27617,6 +27617,18 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Gamarthe",
+      "outcome": "official-vacancy-declarations-only-no-public-call-documents-verified",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish job offers. A keyword search for Gamarthe on that portal returned zero results on review; this current-offer search is not a historical archive. The CAPB municipal directory gives Gamarthe's contact details but no separate municipal website or municipal recruitment page. Two official CDG 64 vacancy-declaration orders identify COMMUNE DE GAMARTHE secretary-general posts: declaration V064250502000041001 (transmitted 2025-05-02, 14 hours, post to fill 2025-07-01) and V064250812000827001 (transmitted 2025-08-12, 16 hours, post to fill 2025-11-01). These are declarations of vacancies caused by changes in working time, not verified public selection calls; their PDFs do not provide application instructions, selection rules, a syllabus, or separate call documents. No Gamarthe-specific scraper or call record was added. The search result does not establish that the commune has no other or current vacancies.",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "officialMunicipalityDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/gamarthe",
+      "vacancyDeclarationUrls": [
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12414&t=f&token=35e6dcd61c2725684ac1c633202ece0287e23198",
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13688&t=f&token=33126904f85bda2dad816bf3b3f8dd11414c9739"
+      ]
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
