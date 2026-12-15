@@ -4,6 +4,7 @@ import {parseNavarraList,parseNavarraDetail,enrichFromBon}from'../scripts/scrape
 import {discoverCalendar,parseFrenchCalendar}from'../scripts/scrapers/cdg64';
 import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
 import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
+import {parseBoucauCcas,PAGE as BOUCAU_PAGE,OFFERS as BOUCAU_OFFERS}from'../scripts/scrapers/boucau-ccas';
 import {parseZierbenaOperario2026,INDEX as ZIERBENA_INDEX,PAGE as ZIERBENA_PAGE}from'../scripts/scrapers/zierbena-operario-2026';
 import {parseArratzuServices2025,INDEX as ARRATZU_INDEX,PAGE as ARRATZU_PAGE,BASES as ARRATZU_BASES}from'../scripts/scrapers/arratzu-services-2025';
 import {parseZiortzaBolibarMuseum2019,INDEX as ZIORTZA_INDEX,PAGE as ZIORTZA_PAGE,BASES as ZIORTZA_BASES,TEMARIO as ZIORTZA_TEMARIO}from'../scripts/scrapers/ziortza-bolibar-museum-2019';
@@ -17,6 +18,16 @@ import {allowedUrl,decodeOfficialText}from'../scripts/scrapers/http';
 import {baseCall,educationIds,extractTopics,parseDate}from'../scripts/scrapers/shared';
 import {assess,defaultProfile}from'../src/lib/catalogue';
 const now='2026-11-16T12:00:00.000Z';
+test('Boucau CCAS requires both current official offers and their matching PDFs',()=>{
+ const page=`<h1>Boucau recrute</h1><div class="wrap-more-links"><h2 class="more-links-title">Offres en cours</h2>${BOUCAU_OFFERS.map(offer=>`<a class="download" href="${offer.url}">${offer.title}</a>`).join('')}</div>`;
+ const documents=BOUCAU_OFFERS.map(offer=>({text:`LE CENTRE COMMUNAL D’ACTION SOCIALE RECRUTE ${offer.heading} Lieu de travail : BOUCAU Type de contrat : CDD de 1 mois renouvelable Durée de travail : 28h hebdomadaire Avoir le permis B et être véhiculé rh.ccas@boucau.fr`,sha256:'a'.repeat(64)}));
+ const calls=parseBoucauCcas(page,documents,now);
+ assert.equal(calls.length,2);assert.equal(calls[0].sourceUrl,BOUCAU_PAGE);assert.equal(calls[0].organization,'Centre communal d’action sociale de Boucau');
+ assert.equal(calls[0].deadline,null);assert.equal(calls[0].places,null);assert.deepEqual(calls[0].topics,[]);
+ assert.equal(calls[1].documents[0].url,BOUCAU_OFFERS[1].url);
+ assert.throws(()=>parseBoucauCcas(page.replace(BOUCAU_OFFERS[1].url,'https://www.boucau.fr/other.pdf'),documents,now));
+ assert.throws(()=>parseBoucauCcas(page,[documents[0],{...documents[1],text:documents[0].text}],now));
+});
 const row={documentName:'Título antiguo',physicalUrl:'https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/prueba/es_def/index.shtml',rrhhTerritory:'Comunidad Autónoma del País Vasco',territory:'Gipuzkoa',rrhhStartDate:'01/11/2026',rrhhEndDate:'30/11/2026',rrhhSponsor:'Ayuntamiento',rrhhRules:'',rrhhVacancies:'1'};
 test('official open dataset retains Navarra municipal calls and rejects contradictory regional metadata',()=>{
  const navarra={...row,rrhhTerritory:'Navarra',territory:'',rrhhSponsor:'Ayuntamiento de Tudela'};

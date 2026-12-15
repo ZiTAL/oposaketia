@@ -91,6 +91,7 @@ import {scrapeDefensorNavarra} from './scrapers/defensor-navarra';
 import {scrapeHazi} from './scrapers/hazi';
 import {scrapeAngletTourisme} from './scrapers/anglet-tourisme';
 import {scrapeSarePool2026} from './scrapers/sare-pool-2026';
+import {scrapeBoucauCcas} from './scrapers/boucau-ccas';
 import {scrapeDgtTraffic2025} from './scrapers/dgt-traffic-2025';
 import {scrapeJusticeEuskadi2025} from './scrapers/justice-euskadi-2025';
 import {scrapeAmurrioSports2025} from './scrapers/amurrio-sports-2025';
@@ -503,6 +504,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'urdazubi-stabilization-2022':()=>scrapeUrdazubiStabilization2022(client,now),
           'urdiain-stabilization-2022':()=>scrapeUrdiainStabilization2022(client,now),
           'luzaide-cleaner-2022':()=>scrapeLuzaideCleaner2022(client,now),
+          'boucau-ccas':()=>scrapeBoucauCcas(client,now),
           'bera-cleaning-2026':()=>scrapeBeraCleaning2026(client,now),
           'urraul-alto-stabilization-2022':()=>scrapeUrraulAltoStabilization2022(client,now),
           'burlada-treasury-2025':()=>scrapeBurladaTreasury2025(client,now),
