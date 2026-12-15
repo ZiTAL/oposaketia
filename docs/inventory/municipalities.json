@@ -26086,6 +26086,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:00:53Z",
+      "url": "https://www.lahonce.fr/lahonce-recrute-des-agents-recenseurs",
+      "outcome": "historical-official-notices-no-current-verifiable-call",
+      "note": "The official Lahonce site publishes a recruitment notice for five census agents for 15 January to 14 February 2026, with applications due 15 December 2025; it has no linked selection document or syllabus. A separate official CDG 64 recruitment PDF verifies a complete historical call for a 3-10-year-old leisure-centre manager, with applications due 5 October 2020. A CDG 64 vacancy-declaration order also names the commune for an agent postal post transmitted 29 December 2025, but that administrative declaration is not a public application notice. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. The CDG 64 recruitment listing checked for this review did not name Lahonce. These historical records do not establish an open call or a repeatable Lahonce-specific source with current official selection documents, so no dedicated scraper or call record is added. This review does not establish absence of other past or future vacancies.",
+      "historicalRecruitmentNoticeUrl": "https://www.cdg-64.fr/recrutement/pdfOffre/852_AVIS%20RESPONSABLE.pdf",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=14036&t=f&token=cdb8e80e6b434a47ce8dbfd24f795a880818fd2a#page=8",
+      "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
