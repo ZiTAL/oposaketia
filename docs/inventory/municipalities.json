@@ -29458,6 +29458,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/saint-michel",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:46.007Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-employment-source-reviewed-no-municipal-call-verified",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/saint-michel",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/6925bc22-fc0d-463c-8847-43695a8d5ca8",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/accueil",
+      "relatedEmploymentUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "note": "The Pays Basque agglomeration's Saint-Michel profile and the national Service Public mairie directory both identify the commune and give contact details, but neither lists a municipal website or municipal employment page. The recruitment link on the agglomeration profile leads to the agglomeration's own offers, not offers issued by Saint-Michel. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers; its separate live list of CDG-assisted recruitments did not list Saint-Michel at review time. Targeted searches of Emploi Territorial and Choisir le service public did not verify a call issued by Commune de Saint-Michel (INSEE 64492), nor linked official selection documents. No scraper or catalogue call was added. The existing zero-call recordEvidence is a partial name-based catalogue observation, not proof of no vacancies or complete historical coverage."
+    },
     "provinceNameInSource": "Saint-Michel",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
