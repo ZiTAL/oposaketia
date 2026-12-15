@@ -26497,6 +26497,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:15:46Z",
+      "url": "https://www.guethary.fr/recrutement-agent-d-entretien-des-espaces-verts",
+      "outcome": "verified-offers-no-public-document-export",
+      "territorialEmployerUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39379",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260814000299-agent-entretien-espaces-verts",
+      "currentOfferUrl": "https://www.emploi-territorial.fr/offre/o064261124001632-Econome-flux",
+      "documentExportUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261124001632-Econome-flux",
+      "note": "The Guéthary municipal recruitment page returned HTTP 200 on 15 December 2026 and links to Emploi Territorial offer O064260814000299 for an agent d'entretien des espaces verts. The official offer page identifies COMMUNE DE GUÉTHARY as employer, a Guéthary workplace, a 13 September 2026 application deadline, and an expired application period. The official Emploi Territorial page for offer O064261124001632 identifies the same employer and a Guéthary workplace, with publication on 24 November 2026 and an application deadline of 24 December 2026 for an économe de flux. Its PDF export redirected to the portal login page, and no separate public selection bases or syllabus were verified. The existing emploi-territorial departmental scraper already targets this portal and filters offers by Basque-country workplace; a dedicated municipal scraper is not justified by these pages. Direct HTTPS requests in this environment failed certificate verification; diagnostic requests with verification disabled reached the municipal page, while direct territorial requests returned short HTML without offer content. The employer search page viewed through the web reader showed an older single result, so it cannot establish a complete current listing. The prior no-link-found discovery and zero-call record audit are historical snapshots, not evidence that Guéthary had no vacancies or that coverage is complete."
     }
   },
   {
