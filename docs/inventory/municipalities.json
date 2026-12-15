@@ -28946,6 +28946,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-sources-reviewed-no-call-documents",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/f50bb13e-1d33-4a84-9416-1bbf66d8d009",
+      "territorialOffersUrl": "https://www.emploi-territorial.fr/",
+      "otherEmployerDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=10250&t=f&token=f24af0ab73bc04eebf2799958bd7075c3e752da1",
+      "note": "The national Service Public directory and the Pays Basque agglomeration's Armendarits profile identify the mairie and its mairie@armendarits.fr address, but provide no municipal website or recruitment page. The email domain alone does not verify a municipal website; direct attempts to reach armendarits.fr and www.armendarits.fr returned proxy connection errors in this review. CDG 64 identifies Emploi Territorial as the reference portal for territorial vacancies. Targeted searches of official employment sources found no verifiable call by the Commune d'Armendarits with official selection documents. A CDG 64 vacancy declaration naming SIVU Armendarits-Méharin belongs to a separate intermunicipal body and is not evidence of a municipal call. No scraper or catalogue record was added. The earlier zero-call record audit is partial evidence only and does not establish that no vacancy exists."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
