@@ -30168,6 +30168,17 @@
       "checkedAt": "2026-11-18T09:00:52.500Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/offre/o064261124000190-agent-entretien-locaux",
+      "outcome": "verified-live-offer-pdf-requires-login",
+      "note": "The CAPB commune profile links to Briscous's official municipal website. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. Its employer-filtered search displayed one live result on review: official offer O064261124000190 names COMMUNE DE BRISCOUS as employer and advertises a permanent, 31h50-per-week agent d'entretien des locaux post. Published on 24 November 2026, it lists 24 December 2026 as the application deadline. The offer describes desired experience and skills, but publishes no minimum diploma, examination rules or syllabus. Its PDF export redirects to the portal login page, and no separate public selection documents were verified. The municipal website has an indexed offres d'emploi article for another public employer, Bil Ta Garbi; that article is not a Briscous municipal call. The employer search is a live snapshot, not a complete archive. No municipality-specific scraper or call record was added because the official supporting document is not publicly accessible; this review does not establish full coverage of Briscous recruitment.",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39147",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261124000190-agent-entretien-locaux",
+      "officialMunicipalityDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/briscous",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "municipalOtherEmployerArticleUrl": "https://www.briscous.fr/actualites/offres-demploi/bil-ta-garbi"
+    },
     "provinceNameInSource": "Briscous",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
