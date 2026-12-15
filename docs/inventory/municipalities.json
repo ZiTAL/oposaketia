@@ -29311,6 +29311,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/banca",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:43.257Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-offer-verified-no-selection-documents",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/banca",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "verifiedOfferUrl": "https://www.emploi-territorial.fr/offre/o064261113000943-charge-e-animation-territoriale-patrimoine",
+      "republishedOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-d-animation-territoriale-du-patrimoine---commune-de-banca-reference-O064261113000943/",
+      "note": "The live Pays Basque agglomeration profile identifies Banca's mairie and contact details but gives no municipal website or employment page. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. Its live offer O064261113000943 names COMMUNE DE BANCA as employer and locates the heritage animation post in Banca; it was published 13 November 2026 and is closed at review time. The portal gives 13 December 2026 as the deadline, but the application instructions on the same page say Friday 11 December 2026, so the exact application deadline is inconsistent. No separate selection bases or syllabus is linked; the offer's PDF export redirects to a login page. A different Emploi Territorial offer O064261030001189 names Banca as employer but places the work in Urepel and describes a director role for the proposed GECT Kintoan Barna, so it is not evidence of a Banca municipal post. The older recordEvidence count of four is a partial name-based catalogue match, not four verified municipal calls. No dedicated scraper or new catalogue call was added without accessible linked selection documents. Direct HTTPS verification of the agglomeration profile failed certificate validation in this environment; its live HTML was read with verification disabled. This review does not establish complete historical or current vacancy coverage."
+    },
     "provinceNameInSource": "Banca",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
