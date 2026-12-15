@@ -26360,7 +26360,17 @@
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
-    "provinceLookupStatus": "classified"
+    "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:11:04Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39697",
+      "outcome": "historical-offers-no-current-selection-documents",
+      "municipalNewsUrl": "https://www.jatxou.fr/accueil/actualites",
+      "historicalMunicipalPdfUrl": "https://www.jatxou.fr/fileadmin/uploads/0_accueil/1_actualites/Recrutement_agent_technique_polyvalent-Jatxou.pdf",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260727001117-agent-entretien-polyvalent",
+      "historicalOfferPdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260727001117-agent-entretien-polyvalent",
+      "note": "The official Emploi Territorial employer search for COMMUNE DE JATXOU returned HTTP 200 and 0 current results on 15 December 2026. Its 2026 agent d'entretien polyvalent offer and official PDF export returned HTTP 200; the HTML marks the offer expired and gives a 26 August 2026 application deadline. A second verified Jatxou offer, O064260713001395 (animateur/trice periscolaire polyvalent), is also marked expired. The official municipal homepage and actualites page returned HTTP 200 but showed no recruitment link in the reviewed content. A formerly indexed municipal recruitment PDF for a 2024 technical-agent vacancy now returns HTTP 404. These offers are job advertisements, not selection bases or syllabi; no current public selection call with official selection documents was verified. The existing emploi-territorial departmental scraper already parses Jatxou workplaces, so no separate scraper or catalogue record was added. Direct HTTPS requests failed certificate verification for both hosts in this environment; the HTTP status and content checks used diagnostic requests with verification disabled. The checked pages and employer search do not establish complete municipal employment coverage or prove the absence of future vacancies."
+    }
   },
   {
     "id": "municipality-biarritz",
