@@ -26788,6 +26788,16 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:29:47Z",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "outcome": "official-source-no-verified-municipal-call",
+      "note": "The French government mairie directory and CAPB's Orsanco commune profile give municipal contact details but no municipal website or recruitment page. CDG 64 identifies Site Emploi Territorial as the reference portal where territorial authorities publish job offers. The accessible CDG 64 list of recruitments it handles did not name Orsanco on review, and targeted searches of official territorial employment sources did not verify an Orsanco commune call with its application documents. A CAPB employment link in the commune profile belongs to the intercommunal authority, not the municipality. No dedicated scraper or call was added. The CDG 64 recruitment list covers only recruitments it handles, and indexed searches are not an exhaustive archive; this review does not establish that the commune has no vacancies or that all recruitment channels are covered.",
+      "governmentDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/a7edb1bf-00a8-4037-9740-5347be0d0e3a",
+      "communeProfileUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/orsanco",
+      "employmentSourceUrl": "https://www.emploi-territorial.fr/accueil",
+      "cdgRecruitmentListUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php"
     }
   },
   {
