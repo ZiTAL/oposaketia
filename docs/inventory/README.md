@@ -9670,6 +9670,25 @@ guztiak edo azken destinoak estaltzen. Ez da Euskadiri egotzitako deialdirik
 bere agiri ofizialekin egiaztatu; ez da scraper edo katalogo-fitxarik gehitu.
 `pending` egoerak ez du lanposturik eza frogatzen.
 
+## Saint-Pée-sur-Nivelle: 2027ko erroldako langileak (2026-12-15)
+
+[Udalaren iragarkiak](https://saintpeesurnivelle.fr/offre-d-emploi-agents-recenseurs-vacataires)
+[PDF ofiziala](https://saintpeesurnivelle.fr/media/stpee/actualites/annonce-recrutement-agents-recenseurs-rp2027.pdf)
+lotzen du. Agiriak 17 errolda-langile aldi baterako iragartzen ditu,
+2027-01-12tik 2027-02-25era. Ibilgailua eta gidabaimena, mugikorra eta
+larunbatetako prestasuna eskatzen ditu. Euskara eta udalerriaren ezagutza
+baloratzekoak dira. Hautagaitzen epea 2026-11-27an amaitu zen; ez dago
+azterketa-gai zerrendarik.
+
+Orriak (SHA-256 `ebd01ffd9a08d41dfc85a240c2d8cacd01c3901a8a8d81da2013d02376e3e7fe`),
+PDFak (`1fa48be982f7621e01f459cfff0fdf47ff88f48ab4faf932d3c7215d503b90c7`)
+eta [`robots.txt`](https://saintpeesurnivelle.fr/robots.txt) fitxategiak
+(`44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a`)
+HTTP 200 itzuli dute HTTPS egiaztatuarekin; robots arauek bideak baimentzen
+dituzte. `saint-pee-census-2027` konektoreak fitxa historiko bakarra itzuli du
+gorabeherarik gabe. Ez ditu udaleko beste iragarkiak edo deialdi berriak
+estaltzen, eta ez du egungo lanpostu hutsik dagoenik ondorioztatzen.
+
 ## Sare: udal-igerilekuko sasoiko kontratazioa (2026-12-03)
 
 [Sareko udal-enplegu orriak](https://www.sare.fr/la-mairie-recrute) [udalaren

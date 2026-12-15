@@ -30518,12 +30518,14 @@
     "name": "Saint-Pée-sur-Nivelle",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "64495",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "saint-pee-census-2027"
+    ],
+    "note": "Udalaren 2027ko erroldarako 17 aldi baterako langileren iragarki eta PDF ofiziala egiaztatuta; eskaera-epea 2026-11-27an amaitu zen. Konektoreak iragarki historiko hori bakarrik hartzen du; udaleko gainerako eskaintzak ez ditu estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.225Z",
@@ -30548,7 +30550,18 @@
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
-    "provinceLookupStatus": "classified"
+    "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-historical-call-and-pdf-verified",
+      "url": "https://saintpeesurnivelle.fr/offre-d-emploi-agents-recenseurs-vacataires",
+      "pageSha256": "ebd01ffd9a08d41dfc85a240c2d8cacd01c3901a8a8d81da2013d02376e3e7fe",
+      "offerUrl": "https://saintpeesurnivelle.fr/media/stpee/actualites/annonce-recrutement-agents-recenseurs-rp2027.pdf",
+      "offerSha256": "1fa48be982f7621e01f459cfff0fdf47ff88f48ab4faf932d3c7215d503b90c7",
+      "robotsUrl": "https://saintpeesurnivelle.fr/robots.txt",
+      "robotsSha256": "44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a",
+      "note": "The municipal page links a one-page official PDF for a single recruitment of 17 temporary census enumerators for 12 January to 25 February 2027. The PDF requires a vehicle and driving licence, mobile phone, availability including Saturdays, and professional discretion; Basque and knowledge of the commune are appreciated, not mandatory. Applications closed on 27 November 2026. The page, PDF and robots.txt returned HTTP 200 over certificate-verified HTTPS on 15 December 2026; robots.txt permits both paths. This connector covers only that closed notice, not the municipality’s other recruitment notices or future calls. No exam syllabus is published and no current vacancy is inferred."
+    }
   },
   {
     "id": "municipality-bassussarry",
