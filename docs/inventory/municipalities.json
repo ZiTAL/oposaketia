@@ -27033,6 +27033,19 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:39:30Z",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/suhescun",
+      "outcome": "official-vacancy-declarations-verified-no-public-call-documents",
+      "note": "The official Communauté d'Agglomération Pays Basque profile identifies Suhescun's mairie but provides no municipal website or recruitment page; the French public-service directory confirms the mairie's contact details. CDG 64's official vacancy-declaration orders list a Commune de Suhescun technical post in November 2022 and an agent d'entretien post (5 hours weekly, transmitted 4 June 2026) in June 2026. These declarations record vacant posts and proposed start dates, not a verified public selection call or application deadline. A commercial job mirror reproduces an apparent 2026 municipal offer, but its original official posting and selection documents could not be verified. The current CDG 64 recruitment list contains no Suhescun entry, and targeted searches found no official call notice or selection documents for these posts. No Suhescun-specific scraper or call is justified. The checks do not prove that there are no other vacancies or establish complete historical coverage.",
+      "officialMairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/a9352166-5033-4e31-8ca2-3757326fd3d9",
+      "recruitmentListUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "territorialSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "vacancyDeclarationUrls": [
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=10096&t=f&token=3a4af16fd44a779f8634cc66df7d7bc67427ec3d",
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=14584&t=f&token=409d1afe28bb87d0f2d496582df616daf930abb8"
+      ]
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
