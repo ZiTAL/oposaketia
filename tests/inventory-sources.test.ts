@@ -12,7 +12,19 @@ import {TRAPAGARAN_BASES,TRAPAGARAN_DETAIL,parseTrapagaranAuxiliar2026} from '..
 import {ORTUELLA_BASES,ORTUELLA_DETAIL,parseOrtuellaInnovation2026} from '../scripts/scrapers/ortuella-innovation-2026';
 import {LEZAMA_BASES,LEZAMA_CORRECTION,LEZAMA_BOE,parseLezamaAparejador2022} from '../scripts/scrapers/lezama-aparejador-2022';
 import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from '../scripts/scrapers/karrantza-tractor-2025';
+import {SAINT_JUST_IBARRE_NOTICE,parseSaintJustIbarreSecretary2020} from '../scripts/scrapers/saint-just-ibarre-secretary-2020';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Saint-Just-Ibarre imports only its verified closed CDG 64 notice',()=>{
+  const notice='LA COMMUNE DE SAINT-JUST-IBARRE RECRUTE UN(E) SECRÉTAIRE DE MAIRIE Cadre d’emplois des ADJOINTS ADMINISTRATIFS TERRITORIAUX Date limite de dépôt des candidatures : le 3 SEPTEMBRE 2020, à 12 heures. VI. POSTE À POURVOIR OCTOBRE 2020.';
+  const sha='af94a9f8281b195f44ce0075fa1f7a4236af8ee168de22cd27c79e1a397fb7e5';
+  const call=parseSaintJustIbarreSecretary2020(notice,sha,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2020-09-03');assert.equal(call.places,1);
+  assert.equal(call.sourceUrl,SAINT_JUST_IBARRE_NOTICE);assert.equal(call.documents[0].sha256,sha);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parseSaintJustIbarreSecretary2020(notice,'changed',now));
+  assert.throws(()=>parseSaintJustIbarreSecretary2020(notice.replace('3 SEPTEMBRE','4 SEPTEMBRE'),sha,now));
+});
 
 test('Ortuella requires the indexed municipal call, published dates and original bases',()=>{
   const index=`<a href="${ORTUELLA_DETAIL}">Convocatoria de un/a agente de innovación para la ejecución de programa temporal</a>`;

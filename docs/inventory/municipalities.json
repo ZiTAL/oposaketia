@@ -27098,12 +27098,14 @@
     "name": "Saint-Just-Ibarre",
     "territory": "País Vasco francés",
     "province": "Baja Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "64487",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "saint-just-ibarre-secretary-2020"
+    ],
+    "note": "CDG 64ren 2020ko abuztuko udal-idazkari lanpostu bakarraren iragarki ofiziala eta 2020-09-03ko eskaera-epea egiaztatu dira. Konektoreak itxitako iragarki historiko hori bakarrik hartzen du; gaur egungo eskaintzak ez daude estalita.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.218Z",
@@ -27115,6 +27117,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:43:12Z",
+      "url": "https://www.cdg-64.fr/recrutement/pdfOffre/831_AVIS%20RECRUTEMENT.pdf",
+      "outcome": "official-historical-call-and-document-verified",
+      "note": "The official CDG 64 PDF dated August 2020 names the Commune de Saint-Just-Ibarre as recruiter for one 16-hour-per-week secretary of mairie post. It states a 3 September 2020 noon application deadline and an October 2020 intended start. The notice mentions the territorial administrative assistants' employment framework from its second grade and possible contractual appointment; it does not state a mandatory diploma or exam syllabus. The official CAPB commune profile and national Service Public directory identify the mairie and provide contact details, without a municipal website or recruitment page. CDG 64 identifies Site Emploi Territorial as the reference portal for territorial vacancies. This connector covers only the verified, closed 2020 notice; it does not establish current vacancy status or complete historical coverage. The older recordEvidence audit predates this connector.",
+      "noticeSha256": "af94a9f8281b195f44ce0075fa1f7a4236af8ee168de22cd27c79e1a397fb7e5",
+      "officialDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/saint-just-ibarre",
+      "officialMairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/e2de1847-1dfd-46d8-9d1a-5cbc5eb82fc5",
+      "territorialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
