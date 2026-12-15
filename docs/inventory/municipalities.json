@@ -27780,6 +27780,17 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/offre/o064250501397860-secretaire-general-mairie-h-f",
+      "outcome": "official-employment-offer-verified-selection-documents-not-verified",
+      "note": "CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish their offers. Its archived offer O064250501397860 names COMMUNE DE TARDETS-SORHOLUS as employer and advertises a full-time secretary general of the town hall, published 2025-05-09; applications have expired. The offer summary gives 2025-07-08 as the deadline, while its application instructions give 2025-08-20 at 08:00, so no single deadline is adopted. A municipality-authored notice with the latter date is indexed on another town's website, but its PDF returned HTTP 403 to a direct request; no municipality-hosted selection rules or complete application documents were verified. The French government mairie directory now points to the commune's IntraMuros page, whereas the CAPB directory still lists tardets.com. Direct requests to IntraMuros returned HTTP 403 and the directory's HTTP tardets.com home page returned HTTP 404. The Emploi Territorial offer was readable only with TLS verification disabled in the local request environment; the indexed official page was also readable through web search. Other offers located in Tardets name SIVOM du Canton de Tardets or SRPI Basaburua as employer and are not municipal calls. The existing regional Emploi Territorial scraper may cover current offers by workplace; this review does not prove complete historical coverage or current municipal vacancies. No municipality-specific scraper or call record was added.",
+      "nationalMunicipalityDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/1892fb1d-b121-47be-816f-0e5fa129719a",
+      "officialMunicipalityDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/tardets-sorholus",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "municipalityNoticeUrl": "https://www.salies-de-bearn.fr/images/5_En_1_clic/offre_emploi/2025/Avis_TARDETS_V.pdf",
+      "otherEmployerOfferUrl": "https://www.emploi-territorial.fr/offre/o064261014000333-secretaire-administratif-comptable"
+    },
     "provinceNameInSource": "Tardets-Sorholus",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
