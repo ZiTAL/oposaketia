@@ -28584,6 +28584,15 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-sources-reviewed-no-call-documents",
+      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/40b6640c-d0dc-4212-bac2-50dff817f0e6",
+      "municipalDomainUrl": "http://www.aroue.fr/",
+      "territorialOffersUrl": "https://www.emploi-territorial.fr/",
+      "note": "The national Service Public directory identifies the mairie and its mairie@aroue.fr address but does not publish a municipal website. The aroue.fr HTTP homepage redirects to www.aroue.fr and returns an OVH 'Site en construction' placeholder with no employment listings or municipal documents; the email domain alone does not establish that this is an operational mairie site. HTTPS requests to aroue.fr were reset. CDG 64 names Emploi Territorial as the reference portal where local authorities publish territorial job offers, and also links Choisir le service public. Direct certificate-verified HTTPS requests from this worktree to CDG 64 and Emploi Territorial failed certificate validation, so a live employer-filtered offer search and any linked documents could not be independently checked. Searches for this commune as an employer found no verifiable public call with official selection documents. No scraper or catalogue record was added. The historical zero-call record audit is partial evidence only; it does not establish that no vacancy exists or that the official portals are completely covered."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
