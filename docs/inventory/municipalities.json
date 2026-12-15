@@ -30039,6 +30039,16 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/espes-undurein",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:57.334Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T11:35:08Z",
+      "url": "https://www.emploi-territorial.fr/offre/o064260731000704-agent-entretien",
+      "outcome": "verified-historical-offer-pdf-robots-restricted",
+      "note": "The CAPB commune profile identifies Espès-Undurein's mairie but lists no municipal website or recruitment page. CDG 64 names Emploi Territorial as the reference portal for territorial public employment. Its official offer O064260731000704 identifies COMMUNE D'ESPÈS-UNDUREIN as employer and Espès-Undurein as workplace. Published on 31 July 2026, it advertises a permanent, five-hour-per-week school cleaning post, with applications due 21 August 2026; the page now says the deadline has expired. It describes desired experience and cleaning skills, but publishes no minimum diploma, examination rules or syllabus. The linked PDF is an export of the offer, not separate selection bases. Emploi Territorial's robots.txt disallows /exportoffres/, so the repository's OfficialClient cannot fetch that PDF for a dedicated scraper. The employer's live search returned zero results on review, and the existing departmental scraper covers live search results rather than this closed historical offer. No scraper or call record was added. This review does not establish full historical coverage or the absence of current vacancies elsewhere.",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39171",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260731000704-agent-entretien",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "robotsUrl": "https://www.emploi-territorial.fr/robots.txt"
+    },
     "provinceNameInSource": "Espès-Undurein",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
