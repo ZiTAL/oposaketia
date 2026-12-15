@@ -29383,6 +29383,15 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/barcus",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:44.065Z",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-employment-source-reviewed-no-municipal-call-verified",
+      "url": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/barcus",
+      "officialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "territorialEmploymentPortalUrl": "https://www.emploi-territorial.fr/emploi-mobilite/",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13940&t=f&token=e98322f724b0610637efd338e58f9cbf5aa9b8a0#page=11",
+      "note": "The live Pays Basque agglomeration profile identifies Barcus's mairie and contact details but lists no municipal website or employment page. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. A CDG 64 vacancy register published on 28 November 2025 names COMMUNE DE BARCUS for an agent technique polyvalent post (declaration V064251110000708001, transmitted 27 November 2025, intended start 1 January 2026). This register verifies a historical vacancy declaration, but no corresponding accessible offer or official recruitment documents, including application terms or a deadline, were verified. It cannot support a catalogue call or a dedicated scraper. The existing recordEvidence count of zero is a partial name-based catalogue observation, not proof that no vacancy exists or that historical and current calls are fully covered."
+    },
     "provinceNameInSource": "Barcus",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
