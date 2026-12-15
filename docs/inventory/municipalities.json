@@ -26988,6 +26988,22 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:37:26Z",
+      "url": "https://helette.fr/actualites/",
+      "outcome": "official-vacancy-declarations-verified-no-public-call-documents",
+      "note": "The CAPB official commune profile identifies helette.fr as Hélette's municipal website. Its news archive contains an 'Offre d'emploi' dated 11 August 2022, but the post explicitly concerns an épicerie, not municipal employment, and has no recruitment documents. CDG 64's official vacancy-declaration orders identify the Commune de Hélette as employer for an ATSEM post (July 2025), an administrative post (September 2025), and a technical post (November 2025). These are declarations of vacant posts with proposed start dates, not verified public selection calls or application deadlines. The CDG 64 live recruitment list showed no Hélette entry during this review, and targeted searches did not locate the corresponding official call notices or selection documents. Direct HTTPS requests to the municipal site and CAPB profile failed certificate validation in this environment; indexed official pages were readable through the web tool, without bypassing certificate checks. No Hélette-specific scraper or call is justified from this evidence. The checked sources do not establish absence of other vacancies or complete historical coverage.",
+      "officialDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/helette",
+      "municipalNewsUrl": "https://helette.fr/actualites/",
+      "privateEmploymentPostUrl": "https://helette.fr/offre-demploi/",
+      "territorialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "recruitmentListUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "vacancyDeclarationUrls": [
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13632&t=f&token=6d2229cc1617a0e78abcc4454f329d3c14124d26",
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13736&t=f&token=872e756e67537a64f375acf19c87208d800fd66f",
+        "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13940&t=f&token=e98322f724b0610637efd338e58f9cbf5aa9b8a0"
+      ]
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
