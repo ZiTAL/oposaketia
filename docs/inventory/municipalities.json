@@ -30680,6 +30680,23 @@
       "checkedAt": "2026-11-18T08:59:57.044Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-historical-offers-no-municipal-documents",
+      "url": "https://itxassou.fr/plan-du-site",
+      "siteMapSha256": "fd7eb6018f2d65427ef4816cb16e8ec59ac2fe7c9e0c5d937ffaf23fa43c581b",
+      "robotsUrl": "https://itxassou.fr/robots.txt",
+      "robotsSha256": "44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a",
+      "officialOfferUrls": [
+        "https://www.emploi-territorial.fr/offre/o064261006001442-agent-accueil-polyvalent",
+        "https://www.emploi-territorial.fr/offre/o064260728000054-agent-polyvalent-restauration-entretien-locaux-communaux"
+      ],
+      "officialOfferSha256": [
+        "358de4b7bf42807b214de0ea184bcd7b48ce90195f6c008cecdbfbf0f64a9390",
+        "b3c483b3d129ba7a3b833d049f327501dc3661df7406f6d9beeb6b92446a5d2e"
+      ],
+      "note": "The CAPB official commune directory links to itxassou.fr. On 15 December 2026 its site map and robots.txt returned HTTP 200 over certificate-verified HTTPS; the site map contains no municipal recruitment page and robots.txt allows crawling. Direct searches of the municipal site for emploi, recrutement and candidature found no staff call; the candidature result concerns operation of a restaurant premises, not a public employment post. Emploi Territorial returned HTTP 200 for two offers explicitly naming Commune d'Itxassou: administrative reception (O064261006001442, published 6 October 2026) and school catering/premises upkeep (O064260728000054, published 28 July 2026). Both are marked expired. The former Choisir le service public page for the reception offer now redirects to an unpublished-offer page. No municipal recruitment documents, selection rules or syllabus were verified for either offer. The shared Emploi Territorial scraper already covers the departmental source; no new municipal scraper or catalogue record was added. This review does not prove absence of current vacancies or complete coverage."
+    },
     "provinceNameInSource": "Itxassou",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
