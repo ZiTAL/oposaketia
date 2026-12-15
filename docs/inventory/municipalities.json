@@ -30854,12 +30854,14 @@
     "name": "Urrugne",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "64545",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "urrugne-animators-2027"
+    ],
+    "note": "Udalaren enplegu-orrian eta 2027ko udako animatzaileentzako udal-iragarkian sasoiko kontratazio bat egiaztatu da. Konektoreak iragarki hori bakarrik hartzen du; udalaren gainerako enplegu-eskaintzen estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.225Z",
@@ -30867,9 +30869,24 @@
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/urrugne",
     "websiteDirectoryCheckedAt": "2026-11-18T08:57:11.107Z",
     "employmentDiscovery": {
-      "status": "no-link-found",
-      "checkedAt": "2026-11-18T09:00:56.028Z",
-      "candidates": []
+      "status": "candidates-found",
+      "checkedAt": "2026-12-15T17:02:52Z",
+      "candidates": [
+        {
+          "title": "Offres d'emploi",
+          "url": "https://www.urrugne.fr/offres-d-emploi"
+        }
+      ]
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-html-notices-verified",
+      "url": "https://www.urrugne.fr/offres-d-emploi",
+      "pageSha256": "e25b367055ba60c4cadc1a17b620835e504fe529a3b56190baf7da81db9dc31d",
+      "noticeUrl": "https://www.urrugne.fr/recrutement-d-animateurs-animatrices-ete-2027",
+      "noticeSha256": "6307488b1d5a7e8d41476a6cc3115e77f677d3fec871d6fcbd5173a83267df55",
+      "robotsUrl": "https://www.urrugne.fr/robots.txt",
+      "note": "The municipal 'Votre mairie' navigation links to the official Offres d'emploi page. On 15 December 2026 that page and the separate municipal news notice returned HTTP 200 over certificate-verified HTTPS; robots.txt returned HTTP 200 and permits crawling. Both HTML pages identify Urrugne's summer 2027 leisure-centre animator recruitment and the 31 January 2027 application deadline. The employment page lists BAFA in its profile, while the related news notice accepts BAFA or an early-childhood diploma and says applicants must be older than 17. Basque is a plus on the employment page, not a mandatory requirement. No separate PDF, selection rules, number of posts or exam syllabus is linked or stated. The single-source scrape produced one validated call without warnings, and the isolated inventory audit matched it to Urrugne. The scraper records the official news notice as its supporting document and covers only this seasonal recruitment; both pages may be replaced as hiring changes. Existing recordEvidence predates this source and represents partial aggregate presence only."
     },
     "provinceNameInSource": "Urrugne",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
