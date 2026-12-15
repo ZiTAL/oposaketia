@@ -29142,6 +29142,16 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-offers-verified-automation-limited",
+      "url": "https://www.saint-palais.fr/commune-de-saint-palais-recrute-agents-recenseurs/",
+      "territorialOfferUrl": "https://www.emploi-territorial.fr/offre/o064260114000740-agent-entretien-batiments-publics",
+      "territorialPdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260114000740-agent-entretien-batiments-publics",
+      "territorialPdfSha256": "bec118d885ba91e9f6fd037440ca0445d507230d9702a41c90912c3464194d8e",
+      "territorialRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "note": "The municipal website's indexed recruitment notice names Saint-Palais as the employer of part-time census agents for 21 January to 20 February 2027, with applications due 12 October 2026. Its page links no selection PDF; direct requests to the municipal site returned HTTP 403, so the live page and any attachments could not be independently fetched. The official Emploi Territorial offer O064260114000740 names COMMUNE DE SAINT-PALAIS as the employer of a 10h29-per-week building-cleaning agent and currently marks applications expired. Its PDF export was retrieved and checked, but robots.txt disallows /exportoffres/, so the repository's official HTTP client cannot scrape that document. Neither offer supplies an exam syllabus; no unverified requirement, vacancy count or application deadline is inferred from the cleaning offer. The existing Emploi Territorial department scraper may cover public current listings but is not a historical archive. No dedicated municipal scraper or catalogue call was added. This review does not establish complete vacancy coverage."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
