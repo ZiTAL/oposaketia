@@ -30393,6 +30393,12 @@
       "checkedAt": "2026-11-18T09:00:55.492Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.sames64.fr/",
+      "outcome": "no-verifiable-municipal-call",
+      "note": "The official Sames website is reachable, but its visible municipal navigation has no dedicated employment page. Its site search for emploi and recrutement yielded no Sames municipal vacancy notice with official selection documents. The homepage's 'Avec recrute' link is a 2021 post without a verifiable municipal call. Guiche's municipal employment discovery on 18 November 2026 linked https://www.guiche.fr/wp-content/uploads/2026/11/offre_emploi_secretaire_Sames.pdf, but that PDF returned HTTP 404 on 15 December 2026, so its contents, employer and deadline could not be verified. Direct HTTPS requests in this environment failed certificate verification; the Sames pages were checked through the web fetch and with local TLS verification disabled, and the Guiche PDF's 404 was checked with local TLS verification disabled. The older Choisir le service public recordEvidence is partial catalogue presence only. No scraper or call was added; this review does not establish an absence of vacancies or complete coverage."
+    },
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
