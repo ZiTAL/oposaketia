@@ -28305,6 +28305,19 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-15",
+      "status": "official-municipal-site-in-maintenance",
+      "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/5a00c221-b9c9-4279-aa4e-0779c7062d9c",
+      "municipalSiteUrl": "https://commune-souraide.fr/",
+      "municipalSiteSha256": "4ab7e5e1377fa67b56db98073d1704f8d39d3a693b178ac9e147ca0bd538b490",
+      "robotsUrl": "https://commune-souraide.fr/robots.txt",
+      "portalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260811000149-agent-interventions-techniques-polyvalent-milieu-rural",
+      "portalOfferSha256": "4e9a80cbcb6ca48940f13e65088ebf8de6e9c2f0464259e178822c84ab4b23fb",
+      "depublishedOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-des-interventions-techniques-polyvalent-en-milieu-rural-hf---commune-de-sourade-reference-O064260811000149/",
+      "unavailablePdfUrl": "https://www.guiche.fr/wp-content/uploads/2026/01/offre_emploi_agent_polyvalent_souraide.pdf",
+      "note": "The French public service directory identifies commune-souraide.fr as the mairie's website. Its homepage returned HTTP 200 but displays only a maintenance notice saying online services are temporarily suspended; no employment page or call documents are linked. The municipal robots.txt returned HTTP 200 and permits the reviewed homepage. Emploi Territorial directly returned HTTP 200 for Commune de Souraïde offer O064260811000149, a peri-school and premises-cleaning job whose 25 August 2026 application period has expired; the page contains no linked original call PDF or selection documents. The matching Choisir le service public URL redirects to an 'offre dépubliée' page, and a search-indexed Souraïde job PDF hosted by Guiche now returns HTTP 404. These requests used certificate-verified HTTPS with the configured proxy CA. No functioning municipal employment feed or accessible original call document was verified, so no dedicated scraper or catalogue record was added. This does not establish that the municipality has no current vacancies; no exam syllabus is inferred."
     }
   },
   {
