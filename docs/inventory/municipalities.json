@@ -30123,6 +30123,17 @@
       "checkedAt": "2026-11-18T09:00:51.976Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/offre/o064260708001590-agent-polyvalent-maintenance-batiments",
+      "outcome": "verified-historical-offer-pdf-requires-login",
+      "note": "The CAPB commune profile links to Mouguerre's official website. Its municipal services page identifies the HR service, but the prior homepage employment-link discovery found no recruitment page. CDG 64 identifies Emploi Territorial as the reference portal where local authorities publish offers. Official offer O064260708001590 names COMMUNE DE MOUGUERRE as employer and advertises a permanent, full-time building-maintenance post. Published on 8 July 2026, it gave a 31 July 2026 application deadline and now says applications are closed. The offer lists experience, qualifications and technical skills, but no examination rules or syllabus. Its PDF export redirects to the portal login page; no separate public selection documents were verified. The employer-filtered live search returned zero results on review, but it is not a historical archive and does not establish that no other vacancies exist. No municipality-specific scraper or call record was added because the official supporting document is not publicly accessible.",
+      "employerSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39145",
+      "documentUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260708001590-agent-polyvalent-maintenance-batiments",
+      "officialMunicipalityDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/mouguerre",
+      "municipalServicesUrl": "https://mouguerre.fr/services-municipaux",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/"
+    },
     "provinceNameInSource": "Mouguerre",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
