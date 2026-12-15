@@ -15,7 +15,19 @@ import {KARRANTZA_ANNOUNCEMENT,KARRANTZA_DETAIL,parseKarrantzaTractor2025} from 
 import {SAINT_JUST_IBARRE_NOTICE,parseSaintJustIbarreSecretary2020} from '../scripts/scrapers/saint-just-ibarre-secretary-2020';
 import {MENDIONDE_NOTICE,parseMendiondeCook2026} from '../scripts/scrapers/mendionde-cook-2026';
 import {IDAUX_MENDY_NOTICE,parseIdauxMendySecretary2024} from '../scripts/scrapers/idaux-mendy-secretary-2024';
+import {LARRESSORE_NOTICE,parseLarressoreTechnical2025} from '../scripts/scrapers/larressore-technical-2025';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Larressore imports only its reviewed closed municipal technical notice',()=>{
+  const notice='LA COMMUNE DE LARRESSORE RECRUTE UN AGENT TECHNIQUE POLYVALENT REFERENT DES SERVICES TECHNIQUES (H/F) Poste à temps complet Formation requise : CAP, Brevet professionnel Permis B exigé. Date limite de dépôt des candidatures : le 7 mars 2025 à 8 heures.';
+  const sha='674aa50e79a1cf0f49c598c85718b24c636ac0cb6c39668ecddf5d038b5af2a5';
+  const call=parseLarressoreTechnical2025(notice,sha,now);
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2025-03-07');assert.equal(call.places,1);
+  assert.equal(call.sourceUrl,LARRESSORE_NOTICE);assert.equal(call.documents[0].sha256,sha);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.throws(()=>parseLarressoreTechnical2025(notice,'changed',now));
+  assert.throws(()=>parseLarressoreTechnical2025(notice.replace('7 mars','8 mars'),sha,now));
+});
 
 test('Idaux-Mendy imports only its reviewed closed municipal notice',()=>{
   const notice='LA COMMUNE DE IDAUX-MENDY RECRUTE UN SECRÉTAIRE GENERAL DE MAIRIE (H/F) Poste à temps non complet : 21h/semaine Date limite de dépôt des candidatures : le 11 février 2024, à 8 heures.';

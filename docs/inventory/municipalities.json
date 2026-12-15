@@ -28190,12 +28190,14 @@
     "name": "Larressore",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "64317",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "larressore-technical-2025"
+    ],
+    "note": "CDG 64ren 2025eko udal-zerbitzu teknikoetako lanpostuaren iragarkia eta 2025-03-07ko eskaera-epea egiaztatu dira. Konektoreak itxitako iragarki hori bakarrik hartzen du; gaur egungo eskaintzak ez daude estalita.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
     "directoryCheckedAt": "2026-11-18T08:13:05.220Z",
@@ -28212,6 +28214,18 @@
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39699",
+      "outcome": "official-historical-call-and-document-verified-no-current-employer-results",
+      "note": "The national Service Public mairie directory identifies larressore.fr as the official municipal website; the older CAPB profile still links larressore.org, whose live page describes itself as a village associations portal. The official Emploi Territorial employer page for COMMUNE DE LARRESSORE returned zero current results during this review. Its archived offer O064250201393030 names the commune as employer for a full-time technical services post, published 6 February 2025 with an expired 7 March 2025 application deadline. The publicly accessible CDG 64 PDF is the commune's recruitment notice for that same post. It lists CAP and brevet professionnel training in building, green-space or agricultural work and requires a B driving licence; it fixes the deadline at 7 March 2025 at 8:00 and lists interviews for 19 March 2025. It does not publish an examination syllabus. The Emploi Territorial PDF export redirects to login, so the CDG 64 PDF is the verified public document. A CDG 64 vacancy register also records a January 2026 secretary-general position, but a vacancy declaration is not a public application call. A job located in Larressore but published by CAPB belongs to a different employer. The dedicated connector imports only the closed 2025 PDF; the current employer listing and this historical review do not establish complete archive coverage or the absence of vacancies elsewhere. The older employmentDiscovery and recordEvidence entries predate this review and connector.",
+      "officialMunicipalSiteUrl": "https://www.larressore.fr/",
+      "officialMairieDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/3ad892b2-9c0d-426b-9eb1-58deecc21b94",
+      "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064250201393030-agent-technique-polyvalent-referent-services-techniques-h-f",
+      "officialNoticeUrl": "https://www.cdg-64.fr/recrutement/pdfOffre/1883_AVIS%20ATP%20referent%20des%20ST.pdf",
+      "noticeSha256": "674aa50e79a1cf0f49c598c85718b24c636ac0cb6c39668ecddf5d038b5af2a5",
+      "vacancyRegisterUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=14110&t=f&token=7ac562446156c515b367a17aaf76b2ac1653fc3c"
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
