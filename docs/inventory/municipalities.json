@@ -27197,6 +27197,17 @@
     "websiteFromDirectory": null,
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/bonloc",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:01.420Z",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-15T00:59:49Z",
+      "url": "https://communedebonloc.fr/",
+      "outcome": "official-vacancy-declarations-verified-no-call-documents",
+      "note": "The French public-service directory identifies communedebonloc.fr as Bonloc's official municipal website. Its home page and actualites-bonloc page were retrieved, but neither their navigation nor the municipal WordPress search for emploi, recrutement, secretaire and agent exposed a Bonloc recruitment notice. Standard HTTPS certificate validation failed in this review environment; the pages were inspected with certificate checking disabled, so this is not proof of site-wide absence. CDG 64's official vacancy-declaration orders identify Commune de Bonloc in declaration V064250201393161001 for an agent des interventions techniques polyvalent en milieu rural (transmitted 27 February 2025) and declaration V064250703000176001 for an agent d'entretien des espaces verts (transmitted 3 July 2025). These are administrative vacancy declarations, not the recruitment notices or application documents; their listed publication dates are not application deadlines. CDG 64 points job seekers to Site Emploi Territorial, which is already covered by the departmental scraper. Searches did not verify a corresponding Bonloc offer and its public official documents, so no municipality-specific call or scraper was added. This review does not establish current vacancy status or complete historical coverage.",
+      "municipalNewsUrl": "https://communedebonloc.fr/actualites-bonloc/",
+      "officialMunicipalDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/45741917-e2b0-4364-b707-6a959afd9d87",
+      "territorialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "historicalVacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=12199&t=f&token=d878c1f51b847083ca62dfd1b1491711f4811ab3",
+      "secondHistoricalVacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13590&t=f&token=dbb55cf20a7235ad82a5651ad7ed68ee5ab3aef5"
+    },
     "provinceNameInSource": "Bonloc",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
     "provinceCheckedAt": "2026-11-18T13:05:41.097Z",
