@@ -15822,15 +15822,23 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T11:28:46Z",
+      "reviewedAt": "2026-12-16T20:35:27Z",
       "url": "https://www.abaltzisketa.eus/eu/deialdia-abaltzisketa-baliarrain-orendainelkarteko-idazkaritza-lanpostua",
-      "outcome": "robots-restricted-bulletin-notice-only",
+      "outcome": "robots-restricted-bulletin-history-only",
       "municipalRobotsUrl": "https://www.abaltzisketa.eus/robots.txt",
       "officialNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/01/07/c2508650.pdf",
       "bulletinRobotsUrl": "https://egoitza.gipuzkoa.eus/robots.txt",
       "officialNoticeSha256": "1c8b315f2ed55950afcee2013b1501679fd2ae96e52d253a0793a822c098a279",
       "officialNoticePages": 1,
-      "note": "The Euskadi local-entities register identifies www.abaltzisketa.eus. The municipal homepage returned HTTP 200 after redirecting to /eu/ and linked the Secretary post page above. The official Gipuzkoa bulletin notice of 7 January 2026 returned HTTP 200 as a one-page PDF and announces an interim, concurso-oposicion selection for the class-three Secretary post shared by Abaltzisketa, Baliarrain and Orendain. It says the call and bases are published on Abaltzisketa's electronic office and gives an application period of ten working days from the day after bulletin publication; this is historical, with no absolute deadline inferred. Both municipal and bulletin robots.txt returned HTTP 200 and explicitly disallow all paths for ChatGPT-User. The municipal bases were not directly checked, so requirements, detailed selection criteria and any syllabus are unverified. No scraper or catalogue call was added; the earlier no-link-found employmentDiscovery predates this review and complete municipal employment coverage remains pending."
+      "officialCorrectionUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/02/06/c2600351.pdf",
+      "officialCorrectionSha256": "7734cc31538d032a0b4418b69b32eb24d1b43e3ccbae9542934fedc8f806e68b",
+      "officialCorrectionPages": 1,
+      "officialAppointmentUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/09/03/c2605753.pdf",
+      "officialAppointmentSha256": "094dbf23da7518822f40835983cb83fbbd9c0a1755306d40b81c704a77b5f988",
+      "officialAppointmentPages": 2,
+      "municipalElectronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA001",
+      "municipalEmploymentListUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/001?idioma=es",
+      "note": "The Euskadi local-entities register identifies www.abaltzisketa.eus. The municipal homepage linked the Secretary post page above. The official Gipuzkoa bulletin notice of 7 January 2026 announces an interim, concurso-oposicion selection for the class-three Secretary post shared by Abaltzisketa, Baliarrain and Orendain and points to municipal bases; its original application period was ten working days from the day after publication. A second official bulletin PDF, dated 6 February 2026, corrects an error in the bases' merits assessment and extends applications by another ten working days from the day after its publication. The 3 September 2026 official bulletin PDF states that the selection process concluded and records an interim appointment. All three bulletin PDFs returned HTTP 200; their SHA-256 hashes and page counts are recorded. Abaltzisketa's electronic office links to an OPE list, but the inspected list exposed no process records or corrected bases. Municipal and bulletin robots.txt explicitly disallow all paths for ChatGPT-User. The corrected municipal bases remain unverified, so requirements, detailed criteria and any syllabus must not be inferred. No scraper or catalogue call was added; the earlier no-link-found employmentDiscovery predates this review and complete municipal employment coverage remains pending."
     }
   },
   {
