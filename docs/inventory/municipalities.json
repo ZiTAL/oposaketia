@@ -21506,12 +21506,14 @@
     "name": "Gernika-Lumo",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48046",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gernika-aux-admin-2023"
+    ],
+    "note": "2023ko hiru administrari laguntzaileen deialdi historikoa Euskadiko fitxarekin, BOBeko oinarriekin eta BOEarekin egiaztatuta. Izen-ematea itxita dago; ez du gaurko lanpostu hutsik edo gainerako udal-deialdiak frogatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -21529,13 +21531,17 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.gernika-lumo.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/Empleo.aspx",
-      "outcome": "official-employment-board-found-original-call-and-bases-not-verified",
+      "outcome": "historical-official-call-and-bases-verified",
       "exampleNoticeUrl": "https://www.gernika-lumo.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/20260819-anuncio-01.aspx",
       "exampleDocumentUrl": "https://www.gernika-lumo.eus/TablonDocumentos/20260919-contratacion-personal-fijo-ciencias-cas.pdf",
       "exampleDocumentSha256": "93564ae4021e25a365c427a2ccaca272160fcf9ed94934611b21fed351239d59",
-      "note": "The municipal Empleo Público notice board returned HTTP 200 on 8 December 2026 and listed 248 notices in eight-item pages. Its first two pages (the latest 16 notices, dated May 2026 through October 2026 and December 2025 through February 2026) show appointments, definitive hiring decisions and later selection results, rather than an original public application call with bases. The linked municipal PDF above returned HTTP 200 and confirms a definitive hire for Profesor/a Sociolaboral (Ciencias), not a new call. The board listing is accessible, but its robots.txt is malformed: all Disallow directives are concatenated on one line, so the repository's robots parser does not recognize them. The directory-listed www.gernika-lumo.net host also failed TLS verification in this environment. Older notices were not exhaustively reviewed, so this does not establish an absence of historical calls. No original public call, application window, requirements or syllabus was verified here; no scraper or catalogue record was added. The earlier catalogue audit found no matching records, which does not establish that the municipality has no vacancies."
+      "callUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/gernika_lumo_aux_adm/es_def/index.shtml",
+      "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/gernika_lumo_aux_adm/es_def/Gernika_Lumo_Aux_adm_cas_espec_grales.pdf",
+      "basesSha256": "7b8321e3aae179de868fd358961946e4a257815b116d97c554970d3b140109ba",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-23070",
+      "note": "The municipal Empleo Público board still returned HTTP 200 on 16 December 2026 with certificate verification disabled for research; standard HTTPS verification failed certificate-chain validation in this worktree. Its 248 notices across 31 pages were reviewed: they record later selection steps, hires, and a 2024 correction notice, but no original application call with complete bases. The official Euskadi employment ficha returned HTTP 200 with TLS verification and links a 3,322,644-byte BOB 248/2022 bases PDF (SHA-256 above). The specific bases call for three C2 Auxiliar Administrativo de Tramitación de Expedientes posts by free-turn concurso-oposición, require ESO or equivalent and PL2, and include a syllabus in Annex I. BOE-A-2023-23070 confirms the municipal call and warns of a correction in BOB 70/2023; that correction was not independently retrieved, so consult it before relying on the original bases. Euskadi lists applications 15 November–14 December 2023. This is a closed historical process, not evidence of current vacancies. The scraper covers only these three posts, not the other municipal or associated-body calls. The earlier catalogue audit found no matching records; it was partial-presence evidence only. The municipal robots.txt has concatenated Disallow directives that the repository parser does not recognize; the directory-listed .net host previously failed TLS verification."
     }
   },
   {
