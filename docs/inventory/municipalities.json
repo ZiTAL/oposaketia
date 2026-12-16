@@ -20768,12 +20768,17 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.eakoudala.net/",
-      "outcome": "municipal-site-and-official-bases-inaccessible",
+      "outcome": "historical-calls-verified-bases-inaccessible",
       "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/enplegu_publiko/adminstrari-laguntzale-lan-poltsa-eako-udalan/webivap00-a2enpleg/eu/",
       "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/08/20160823a160.pdf",
-      "note": "Erregistro ofizialak eta IVAPeko 2016ko Eako Udalaren administrari laguntzaileen lan-poltsaren fitxak www.eakoudala.net udal-webgunea identifikatzen dute. IVAPeko fitxa ofiziala irakurgarria da eta 2016/08/24-2016/09/12ko prozesu historikoa eta BOBeko oinarrietarako lotura erakusten ditu; ez du egungo deialdirik frogatzen. Udal-webguneko GET eskaerak Zscalerren blokeatze-orria itzuli du (aurreko aurkikuntzak HTTP 403 jaso zuen), eta web-irakurgailuak ere ezin izan du orria ireki; HEAD eskaeraren HTTP 200 erantzunak ez du edukia irakurgarria dela frogatzen. IVAPek lotutako BOBeko PDFak gizakiaren egiaztapen-orria itzuli du web-irakurgailuan, eta zuzeneko deskargaren konexioa berrezarri da; beraz, ezin izan dira hautaketa-oinarri ofizialak aztertu. Ez da udalaren enplegu-atari funtzionalik, egungo deialdirik edo deialdiari dagokion agiri ofizial irakurgarririk egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu, eta gaurko hutsuneen absentziarik ez da ondorioztatu."
+      "officialBoeCallUrls": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-24588",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-24589"
+      ],
+      "officialRecentNoticeUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/13/I-1287_cas.pdf",
+      "note": "Erregistro ofizialak eta IVAPeko 2016ko Eako Udalaren administrari laguntzaileen lan-poltsaren fitxak www.eakoudala.net udal-webgunea identifikatzen dute. IVAPeko fitxa ofiziala irakurgarria da eta 2016/08/24-2016/09/12ko prozesu historikoa eta BOBeko oinarrietarako lotura erakusten ditu; 2016ko oinarrien PDFa ezin izan da zuzenean irakurri. BOE-A-2023-24588 eta BOE-A-2023-24589 iragarki ofizialek 2023/12/01ean txanda irekiko hiru hautaketa-prozesu historiko argitaratu zituzten: garbiketako bi lanpostu lehiaketaz, zerbitzu anitzeko langile bat eta administrari laguntzaileen bi plaza lehiaketa-oposizioz. Biek BOB 23/2023ko oinarrietara bideratzen dute, eta bigarrenak BOB 224/2023ko zuzenketa ere aipatzen du; oinarri horiek ezin izan dira irakurri. BOB 219/2026ko I-1287 iragarki ofiziala web-irakurgailuan irakurgarria da: Eako Idazkaritza-Kontu-hartzailetzako lanpostua hutsik gelditzekoa zela jakinarazi, eta gaikuntza nazionala duten toki-administrazioko funtzionarioei bost egun baliodun eman zizkien interesa agertzeko. Ez da txanda irekiko hautaketa-prozesua edo gai-zerrenda. 2026/12/16an udalaren GET eskaerak HTTP 403 eman du; BOBeko PDFaren zuzeneko GET eskaerak HTTP 200 baina HTML egiaztapen-orria itzuli du. Ez da udalaren enplegu-atari funtzionalik, 2023ko hautaketa-oinarri irakurgarririk edo gaurko eskabide-eperik egiaztatu. Horregatik ez da scraper edo katalogo-fitxarik gehitu. Ez da beste udal-deialdien estaldura osoa edo gaurko hutsuneen absentzia ondorioztatu."
     }
   },
   {
