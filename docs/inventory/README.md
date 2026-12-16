@@ -2818,6 +2818,18 @@ BOEko agiriak deialdi historiko bat frogatzen du, ez egungo izen-emate
 irekia edo udalaren enplegu-iturri osoaren estaldura. Albiztur `pending`
 mantendu da, scraper eta katalogoko fitxa berririk gabe.
 
+2026-12-16ko jarraipenean, [Albizturko udal-egoitza
+elektronikoak](https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=4)
+`EPE Lan eskaintzak` ataletik [udalaren enplegu-orri
+ofizialera](https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/004?idioma=eu)
+estekatzen duela egiaztatu da. Orriak HTTP 200 eman du eta `ALBIZTUR` eta
+`ENPLEGU PUBLIKOAREN ESKAINTZA` erakutsi ditu, baina zerrenda-eremua hutsik
+zegoen. BOEko eta indexatutako GAOko bilaketek ez dute Albizturko hautaketa-
+deialdi berri egiaztagarririk eman. Orri hutsa ez da deialdirik ezaren edo
+artxibo osoaren estalduraren froga; 2025eko deialdiko oinarrien gorputza
+irakurtzeko robots muga ere bere horretan dago. Ez da scraper edo katalogoko
+fitxa berririk gehitu.
+
 ## Alegia: BOEko hiru plazak eta robots mugak
 
 2026-11-28an direktorio ofizialean ageri den [udalaren enplegu-orriko](https://www.alegia.eus/eu/lan-eskaintzak)

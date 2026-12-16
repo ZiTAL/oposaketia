@@ -15947,7 +15947,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. BOEk 2025eko zerbitzuetako langile-plaza baten deialdia baieztatzen du; udal-webgunearen eta GAOren robots arauek oinarriak eta enplegu-ataria zuzenean berrikustea eragozten dute.",
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. BOEk 2025eko zerbitzuetako langile-plaza baten deialdia baieztatzen du. Udal-egoitza elektronikoko enplegu-orria eskuragarri baina hutsik dago; udal-webgunearen eta GAOren robots arauek oinarrien gorputza berrikustea eragozten dute.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
@@ -15964,14 +15964,15 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T01:18:00Z",
-      "url": "https://www.albiztur.eus/",
-      "outcome": "robots-restricted-boe-call-verified",
+      "reviewedAt": "2026-12-16T20:38:43Z",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/004?idioma=eu",
+      "outcome": "official-employment-page-empty-boe-call-verified",
+      "employmentLinkSourceUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=4",
       "robotsUrl": "https://www.albiztur.eus/robots.txt",
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-19615",
       "basesPublicationUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/09/19/c2506324.pdf",
       "basesRobotsUrl": "https://egoitza.gipuzkoa.eus/robots.txt",
-      "note": "The directory-listed municipal root returned HTTP 302 to /eu/; its robots.txt returned HTTP 200 and disallows / for ChatGPT-User, so no municipal pages were crawled. The official BOE text (HTTP 200, published 3 October 2025) confirms one permanent labour-staff Operario de Servicios post, free access by concurso-oposicion, and a 20-working-day application period following BOE publication. It points to bases published in Gipuzkoa bulletin 179 on 19 September 2025. The bulletin PDF responded HTTP 200 to a HEAD request, but its host robots.txt also disallows / for ChatGPT-User; the PDF body and detailed bases were not read. No absolute deadline, eligibility requirement or syllabus was inferred. The BOE proves this historical call, not a currently open application or complete municipal employment coverage; no scraper or catalogue record was added."
+      "note": "On 16 December 2026, Albiztur's official municipal electronic office linked its EPE Lan eskaintzak section to this public employment page. The linked page returned HTTP 200, identified ALBIZTUR and showed an ENPLEGU PUBLIKOAREN ESKAINTZA heading, but its listing area was empty; this does not prove that no calls exist or that the page covers the municipal employment archive. Searches of official BOE notices and indexed Gipuzkoa bulletin results found no independently verifiable new Albiztur selection call. The earlier review remains applicable: the directory-listed municipal website and Gipuzkoa bulletin host disallow / for ChatGPT-User, so their page and bases PDF bodies were not crawled. The official BOE notice of 3 October 2025 verifies one historical permanent Operario de Servicios call with a 20-working-day application period and refers to bases in Gipuzkoa bulletin 179 of 19 September 2025, whose PDF body was not read. No current opening, absolute deadline, detailed eligibility, syllabus or complete employment coverage was verified; no scraper or catalogue record was added."
     }
   },
   {
