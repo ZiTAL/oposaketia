@@ -2852,7 +2852,29 @@ gai-zerrendarik ondorioztatu irakurri gabeko oinarrietatik.
 
 BOEko iragarkiak deialdi historikoa frogatzen du; ez du egungo izen-emate
 irekia edo udalaren enplegu-iturri osoaren estaldura egiaztatzen. Alegia
-`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe.
+`pending` mantendu zen, scraper eta katalogoko fitxa berririk gabe.
+
+2026-12-16ko jarraipenean, aurrez jaso gabeko [2024ko BOEko
+ebazpena](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21446)
+eta [Euskadiko enplegu-fitxa
+ofiziala](https://www.euskadi.eus/empleo_publico/operario-polivalente-de-servicios/web01-sedeopec/es/)
+egiaztatu dira. Fitxak [GAO 197/2024ko oinarriak eta
+gai-zerrenda](https://www.euskadi.eus/contenidos/empleo_publico/alegia_ope_poli_ser/es_def/adjuntos/Oinarriak_Alegia_Zer_Anitze_langi.pdf)
+lotzen ditu; 25 orrialdeko PDFaren SHA-256a
+`f3d41fcc6b7550a5034997b0dd7d19576b2304dea232b02497b96de49f3b3217`
+da. Oinarriek zerbitzu anitzeko langilearen plaza funtzionario bakarra,
+txanda irekiko oposizio-lehiaketa, derrigorrezko PL2, B eta A1 gidabaimenak
+(edo hiru urtetik gorako B baimena) eta III. eranskineko gai-zerrenda
+egiaztatzen dituzte. Euskadiko fitxak 2024-10-22tik 2024-11-19ra bitarteko
+eskaera-epea ematen du. Deialdi historiko itxi horretarako scraper mugatua
+gehitu da: zuzeneko exekuzioak fitxa bat eta zero gorabehera eman ditu, eta
+inbentarioaren auditoria fokalizatuak Alegia behin parekatu du.
+
+Udalaren enplegu-orriaren robots muga bere horretan dago. 2025eko BOEko
+hiru plazen oinarriak ez dira zuzenean irakurri, eta ez zaie scraper edo
+katalogoko fitxarik gehitu. 2024ko erregistroak ez du gaurko lanpostu
+irekirik edo udal-deialdi guztien estaldura frogatzen; Alegia
+`connected-partial` da.
 
 ## Altzaga: udal-webgunearen sarbide-muga eta elkarteko deialdia
 

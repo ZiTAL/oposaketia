@@ -260,6 +260,7 @@ import {scrapeSopuertaArchitect2023} from './scrapers/sopuerta-architect-2023';
 import {scrapeTruciosAuxAdmin2023} from './scrapers/trucios-aux-admin-2023';
 import {scrapeBarrikaArchitect2024} from './scrapers/barrika-architect-2024';
 import {scrapeAreatzaOficios2022} from './scrapers/areatza-oficios-2022';
+import {scrapeAlegiaServices2024} from './scrapers/alegia-services-2024';
 import {scrapeIgorreAuxAdmin2022} from './scrapers/igorre-aux-admin-2022';
 import {scrapeDerioTag2024} from './scrapers/derio-tag-2024';
 import {scrapeErandioSocialWorker2023} from './scrapers/erandio-social-worker-2023';
@@ -387,6 +388,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'trucios-aux-admin-2023':()=>scrapeTruciosAuxAdmin2023(client,now),
           'barrika-architect-2024':()=>scrapeBarrikaArchitect2024(client,now),
           'areatza-oficios-2022':()=>scrapeAreatzaOficios2022(client,now),
+          'alegia-services-2024':()=>scrapeAlegiaServices2024(client,now),
           'igorre-aux-admin-2022':()=>scrapeIgorreAuxAdmin2022(client,now),
           'derio-tag-2024':()=>scrapeDerioTag2024(client,now),
           'erandio-social-worker-2023':()=>scrapeErandioSocialWorker2023(client,now),

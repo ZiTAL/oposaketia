@@ -15980,12 +15980,12 @@
     "name": "Alegia",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20005",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["alegia-services-2024"],
+    "note": "2024ko zerbitzu anitzeko langilearen udal-deialdi historikoa Euskadiko fitxan eta GAOko oinarrietan egiaztatuta. Estaldura partziala; udalaren enplegu-orria robots arauek mugatzen dute.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.819Z",
@@ -16001,14 +16001,17 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T02:18:00Z",
+      "reviewedAt": "2026-12-16T20:42:26Z",
       "url": "https://www.alegia.eus/eu/lan-eskaintzak",
-      "outcome": "robots-restricted-boe-call-verified",
+      "outcome": "official-historical-call-connected-municipal-page-robots-restricted",
       "robotsUrl": "https://www.alegia.eus/robots.txt",
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-13829",
       "candidateBasesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/06/20/c2504303.pdf",
       "basesRobotsUrl": "https://egoitza.gipuzkoa.eus/robots.txt",
-      "note": "The directory-listed municipal employment page responded HTTP 200 to HEAD, but municipal robots.txt (HTTP 200) disallows / for ChatGPT-User, so the page body was not read. The Gipuzkoa bulletin host has the same rule; the apparent 20 June 2025 bases PDF responded HTTP 200 to HEAD only, and its contents were not read. The official BOE notice (HTTP 200, 5 July 2025) verifies three Alegia municipal posts by concurso-oposicion: one Administrative post for internal promotion, one Administrative post for open access, and one Library Manager post for open access. It cites bases in Gipuzkoa bulletin 116 of 20 June 2025 and a 20-working-day application period after BOE publication. No absolute deadline, eligibility requirement or syllabus was inferred. This historical notice does not establish a currently open call or complete municipal employment coverage; no scraper or catalogue record was added."
+      "officialHistoricalSourceUrl": "https://www.euskadi.eus/empleo_publico/operario-polivalente-de-servicios/web01-sedeopec/es/",
+      "officialHistoricalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/alegia_ope_poli_ser/es_def/adjuntos/Oinarriak_Alegia_Zer_Anitze_langi.pdf",
+      "officialHistoricalBoeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21446",
+      "note": "On 16 December 2026 a previously missed 2024 Alegia call was verified in the official Euskadi employment record, its linked 25-page GAO 197/2024 bases PDF (SHA-256 f3d41fcc6b7550a5034997b0dd7d19576b2304dea232b02497b96de49f3b3217), and BOE-A-2024-21446. It is one open-turn career civil-service Operario Polivalente de Servicios post by concurso-oposicion. The bases require PL2 and driving permits B and A1, or B older than three years, and contain a general and specific syllabus; the Euskadi record gives the 22 October to 19 November 2024 application period. The isolated scraper returned one closed historical record with zero warnings, and the focused inventory audit matched Alegia once. The previous review still applies: municipal robots.txt disallows / for ChatGPT-User, so the municipal employment page body was not read; the Gipuzkoa bulletin host has the same rule, and the candidate 2025 bases PDF was only checked by HEAD, not read. BOE-A-2025-13829 verifies three further historical Alegia posts in the 2025 call, but their bases, detailed requirements and syllabus remain unverified and are not scraped. No current opening or complete municipal employment coverage was verified."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
@@ -16017,10 +16020,10 @@
       "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-16T20:42:26Z",
+      "calls": 1,
+      "sourceIds": ["alegia-services-2024"],
+      "matching": "Focused inventory audit against the single-call Alegia scrape export: one of 895 entities matched. This historical record proves partial presence only, not complete municipal or catalogue coverage."
     }
   },
   {
