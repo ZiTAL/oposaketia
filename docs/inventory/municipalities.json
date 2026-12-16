@@ -19728,11 +19728,13 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:16.510Z",
+      "reviewedAt": "2026-12-16T09:03:55Z",
       "url": "https://amorebieta-etxano.eus/eu/udala/antolakuntza/enplegu-publikoa/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
-    }
+      "outcome": "official-calls-found-robots-restricted",
+      "note": "The municipal Enplegu publikoa page exposes a Prozesuan section with three processes: warehouse manager (166/2025), two trades officers (8754/2024), and ten administrative places (2840/2024). Their individual municipal pages and bases PDFs returned HTTP 200 on 16 December 2026; the three bases PDFs opened as PDFs and named the corresponding proceedings. The administrative page links the original bases https://amorebieta-etxano.eus/wp-content/uploads/2024/07/Bases-generales-y-especificas.pdf, a bases correction, a fee correction and a decree expanding the call from eight to ten places; all four PDFs were directly fetched and checked. Its application deadline was 27 November 2025, and it now publishes provisional final results. The Euskadi public-employment listing https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/amorebieta_admin_bob126/es_def/index.shtml independently confirms ten places and that deadline. The municipal robots.txt blocks /wp- for the scraper's undici user agent, including /wp-content/uploads/, and the Euskadi listing links back to the blocked municipal PDF, so an automated source was not connected. Prozesuan does not mean applications remain open. Requirements and syllabi were not extracted; the finished archive and other notice boards were not reviewed. This direct review supersedes the earlier requires-format-review."
+    },
+    "officialEmploymentUrl": "https://amorebieta-etxano.eus/eu/udala/antolakuntza/enplegu-publikoa/",
+    "siteCheckedAt": "2026-12-16T09:03:55Z"
   },
   {
     "id": "municipality-amoroto",
