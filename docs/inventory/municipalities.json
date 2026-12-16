@@ -24199,12 +24199,12 @@
     "name": "Alonsotegi",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48912",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["alonsotegi-sociocultural-2022"],
+    "note": "2022ko egonkortze-deialdiko Teknikari Soziokulturalaren plaza historiko bakarra egiaztatuta dago IVAPek gordetako BOB oinarriekin. Udalaren enplegu-atariak HTTP 401 erantzuten du; estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.843Z",
@@ -24216,25 +24216,26 @@
       "error": "HTTP 401 en www.alonsotegi.net/_layouts/15/iam/loginforms.aspx"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.alonsotegi.net/es-ES/Trabaja/OfertasPublicasdeEmpleo/Paginas/default.aspx",
-      "outcome": "municipal-employment-page-login-401-no-scraper",
+      "outcome": "municipal-employment-page-login-401-historical-ivap-call-verified-partial-coverage",
+      "historicalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/alonsotegi_tec_socio_cultural/es_def/adjuntos/Bases_Alonsotegi.pdf",
+      "historicalBasesSha256": "1087b1ed291dd50211470baaf7a7844a4b240bf31695f243ab890bbd8e4742eb",
+      "historicalBoeCallUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-9661",
       "euskadiCallUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/alonsotegi_bolsa_tecnico_obras/es_def/index.shtml",
       "boeCallUrl": "https://www.boe.es/boe/dias/2026/02/17/pdfs/BOE-A-2026-3687.pdf",
       "boeCallSha256": "dbc07e1d2bbbe35c40b04a0d186cd2b65a4ab7fbd0381949c50182e4207c7846",
       "bizkaiaBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/12/03/II-6972_cas.pdf",
       "bizkaiaBasesCorrectionUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/03/II-409_cas.pdf",
-      "note": "The official Basque Government employment record links this municipal Ofertas Públicas de Empleo page and identifies a one-place Técnico/a de Obras y Servicios call, dated 18 February to 17 March 2026, with links to the original Bizkaia bases and correction. On 14 December 2026, verified HTTPS requests to both the directory-listed municipal homepage and that employment page redirected to /_layouts/15/iam/loginforms.aspx and ended in HTTP 401; the municipal listing and its documents could not be inspected. The official BOE-A-2026-3687 PDF returned HTTP 200 as application/pdf and confirms the 2025 Bizkaia bases, their 2026 correction and the one-place free-turn concurso-oposición; its SHA-256 is recorded above. Direct requests to the linked Bizkaia bases returned an HTML human-verification page rather than a PDF. The Euskadi record shows that this call's application period has passed. Because the municipal employment listing is inaccessible and its linked bases cannot be fetched reliably here, no municipal scraper or call record was added. The earlier employmentDiscovery and two-call recordEvidence are partial historical snapshots, not proof of complete coverage or a current vacancy."
+      "note": "The official Basque Government employment record links this municipal Ofertas Públicas de Empleo page and identifies a one-place Técnico/a de Obras y Servicios call, dated 18 February to 17 March 2026, with links to the original Bizkaia bases and correction. Verified HTTPS requests to the municipal employment page and sitemap again redirected to /_layouts/15/iam/loginforms.aspx and ended in HTTP 401 on 16 December 2026. Direct requests to the linked Bizkaia bases still returned an HTML human-verification page rather than a PDF, so that 2026 call remains outside this connector. A previously missed official IVAP copy of the complete BOB 237/2022 stabilization bases returned HTTP 200 as application/pdf; its signature, SHA-256 and one A2 Técnico/a Sociocultural place by free-turn merit competition were verified. BOE-A-2023-9661 independently confirms that place and its twenty-working-day application period from publication on 20 April 2023. A narrow scraper now covers only this closed historical place. The same BOE announcement includes Arquitecto/a and Auxiliar Administrativo/a places, which remain outside this connector. The November employmentDiscovery is an earlier partial snapshot; the focused one-call audit proves only partial presence, not complete coverage or a current vacancy."
     },
     "officialEmploymentUrl": "https://www.alonsotegi.net/es-ES/Trabaja/OfertasPublicasdeEmpleo/Paginas/default.aspx",
-    "siteCheckedAt": "2026-12-14",
+    "siteCheckedAt": "2026-12-16",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
-      "sourceIds": [
-        "euskadi"
-      ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-16",
+      "calls": 1,
+      "sourceIds": ["alonsotegi-sociocultural-2022"],
+      "matching": "Focused inventory audit against the single-call Alonsotegi scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
     }
   },
   {
