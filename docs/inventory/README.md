@@ -271,6 +271,27 @@ deialdia erakusten du, baina lotutako BOBeko PDFaren URLak HTTP 200rekin HTML
 erronka itzuli du; ez da prozesu hori konektorean sartu. Udaleko gainerako
 deialdiak eta gaurko lanpostu hutsak ez dira estaltzen.
 
+## Artzentales: 2021eko peoi multiservicioen aldi baterako deialdia (2026-12-16)
+
+[Euskadiko enplegu-fitxak](https://www.euskadi.eus/empleo_publico/peona-multiservicios/r61-vedenple/es/)
+(HTTP 200; SHA-256 `149591392c96996b01aab6b61ee2862af46b1086a36c78b3f33ca6c08532a404`)
+[BOB 219/2021eko deialdiaren eta oinarrien PDFa](https://www.euskadi.eus/contenidos/empleo_publico/artzentales_peon_multi/es_def/adjuntos/Artzentales_Peon_multiservicios.pdf)
+lotzen du (HTTP 200, bost orrialde; SHA-256
+`6cd6e48ad9cbee7407fcb5909f0097c08cf6dddf5a14c63849f9c499d6c78f3f`).
+Oinarriek bi peoi multiservicio aldi baterako hautatzeko prozesua eta etorkizuneko
+beharretarako hautagai-zerrenda azaltzen dituzte. Merezimendu-lehiaketa da;
+euskara merezimendu gisa puntuatzen da. Ez da ikasketa-titulazio zehatzik
+ez azterketako gai-zerrendarik zehazten. Euskadiko fitxan eskaera-epea
+2021-11-15etik 2021-12-07ra da; itxita dago.
+
+`artzentales-peon-2021` konektoreak fitxako lotura eta BOBeko PDFaren edukia
+zein SHA-256 egiaztatzen ditu. [Euskadiko `robots.txt`](https://www.euskadi.eus/robots.txt)
+(HTTP 200; SHA-256 `39f77aba7127e8d8e26fb9cc9b46cf9966b0ff3aef3d94d9bd8cc3d52f034d3b`)
+bi bideak baimentzen ditu. 2023ko udal-enplegu-eskaintza ez da hautaketa-deialdi
+gisa hartu. Udal-webguneko TLS ziurtagiriak egiaztapenean huts egiten du;
+hautagai-zerrendaren egungo indarraldia, gainerako udal-deialdiak eta gaurko
+lanpostu hutsak ez dira egiaztatu.
+
 ## Munitibar: 2022ko liburutegiko laguntzailearen egonkortzea (2026-12-07)
 
 [IVAPeko deialdi-fitxak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/munitibar_aux_biblioteca/es_def/index.shtml)
