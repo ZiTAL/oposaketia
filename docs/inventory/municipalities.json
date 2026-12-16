@@ -23120,12 +23120,14 @@
     "name": "Sopuerta",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48086",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Udalaren webgunea ezin izan da zuzenean atzitu. Euskadiko enplegu-fitxa eta BOBeko jatorrizko oinarriak egiaztatu dira; ondorengo plaza-gehikuntza eta sarbide-mugak berrikusteko daude, konektorerik gabe.",
+    "sourceIds": [
+      "sopuerta-architect-2023"
+    ],
+    "note": "2023ko arkitekto teknikoaren egonkortze-deialdi historikoa eta BOBeko oinarriak egiaztatuta; estaldura partziala. 2026ko operario-prozesuaren BOBeko PDFak HTML egiaztapen-orria itzultzen du, eta udalaren webguneak TLS arazoa du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -23136,7 +23138,7 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.euskadi.eus/empleo_publico/operario/web01-sedeopec/es/",
       "outcome": "official-record-verified-municipal-source-inaccessible",
       "municipalUrl": "https://www.sopuerta.biz/",
@@ -23144,17 +23146,20 @@
       "basesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/25/II-2702_cas.pdf",
       "boeUrl": "https://www.boe.es/boe/dias/2026/06/03/pdfs/BOE-A-2026-11885.pdf",
       "amendmentIndexUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20260717&_IYBIWBCC_bnum=135&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
-      "note": "The official Euskadi employment record returned HTTP 200 on 14 December 2026 and identifies a Sopuerta Operario process with an application period of 04/06/2026–02/07/2026, now expired, and links the original bases. The linked BOB 96/2026 PDF was readable through the official document viewer: it announces one Operario de Servicios Múltiples post by open opposition, under the 2023 employment offer. The official BOE notice of 03/06/2026 confirms that call and starts its twenty-working-day application period. The official BOB 135/2026 index lists a later 'Incremento del número de plazas en proceso selectivo' for Sopuerta; its full amendment could not be reliably fetched in the scraper runtime, so the final place count is not asserted here. Euskadi's record describes the post as permanent labour employment and requires Bachiller/Técnico, while the original BOB bases describe a civil-service AP post with no academic qualification requirement; these conflicting fields are not imported. The municipal homepage failed TLS verification and the electronic seat at egoitza.sopuerta.eus was inaccessible from this environment. A direct runtime fetch of the BOB bases URL returned HTML rather than PDF bytes, preventing document-hash verification for a scraper. No current open call, complete municipal coverage, or document-backed scraper is asserted. The earlier discovery result and one matching Euskadi record are historical partial snapshots."
+      "historicalArchitectUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/sopuerta_arquitec/es_def/index.shtml",
+      "historicalArchitectBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/sopuerta_arquitec/es_def/adjuntos/Sopuerta_cas.pdf",
+      "historicalArchitectBasesSha256": "47280e61b9cad6781b4659a3f01dae5c2851e82121be37b0c22477daa8a3b435",
+      "note": "The official Euskadi employment record returned HTTP 200 on 14 December 2026 and identifies a Sopuerta Operario process with an application period of 04/06/2026–02/07/2026, now expired, and links the original bases. The linked BOB 96/2026 PDF was readable through the official document viewer: it announces one Operario de Servicios Múltiples post by open opposition, under the 2023 employment offer. The official BOE notice of 03/06/2026 confirms that call and starts its twenty-working-day application period. The official BOB 135/2026 index lists a later 'Incremento del número de plazas en proceso selectivo' for Sopuerta; its full amendment still returned an HTML challenge on 16 December, so the final place count is not imported. Euskadi's record describes the post as permanent labour employment and requires Bachiller/Técnico, while the original BOB bases describe a civil-service AP post with no academic qualification requirement; these conflicting fields are not imported. The municipal homepage still failed TLS verification and the electronic seat at egoitza.sopuerta.eus was inaccessible. A direct runtime fetch of the BOB bases URL returned HTML rather than PDF bytes, preventing document-hash verification for a 2026 scraper. A previously missed official Euskadi record identifies an Arquitecto/a Técnico/a call with applications 17/05/2023–13/06/2023. Its linked BOB 248/2022 bases PDF returned real PDF bytes and identifies one post by free-turn merit competition; its SHA-256 is recorded above. The bases call it labour employment while Euskadi's record calls it civil-service employment, so that class is omitted from the new historical scraper. No current open call or complete municipal coverage is asserted. The earlier discovery result and one matching Euskadi record are historical partial snapshots."
     },
     "officialEmploymentUrl": "https://www.euskadi.eus/empleo_publico/operario/web01-sedeopec/es/",
-    "siteCheckedAt": "2026-12-14",
+    "siteCheckedAt": "2026-12-16",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-16",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "sopuerta-architect-2023"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Focused inventory audit against the single-call Sopuerta architect scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage. The earlier Euskadi catalogue snapshot is historical and not a completeness measure."
     }
   },
   {

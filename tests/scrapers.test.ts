@@ -6,6 +6,7 @@ import {parseEitbList,parseEitbDetail}from'../scripts/scrapers/eitb';
 import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbena';
 import {parseBoucauCcas,PAGE as BOUCAU_PAGE,OFFERS as BOUCAU_OFFERS}from'../scripts/scrapers/boucau-ccas';
 import {parseZierbenaOperario2026,INDEX as ZIERBENA_INDEX,PAGE as ZIERBENA_PAGE}from'../scripts/scrapers/zierbena-operario-2026';
+import {parseSopuertaArchitect2023,BASES as SOPUERTA_BASES}from'../scripts/scrapers/sopuerta-architect-2023';
 import {parseArratzuServices2025,INDEX as ARRATZU_INDEX,PAGE as ARRATZU_PAGE,BASES as ARRATZU_BASES}from'../scripts/scrapers/arratzu-services-2025';
 import {parseZiortzaBolibarMuseum2019,INDEX as ZIORTZA_INDEX,PAGE as ZIORTZA_PAGE,BASES as ZIORTZA_BASES,TEMARIO as ZIORTZA_TEMARIO}from'../scripts/scrapers/ziortza-bolibar-museum-2019';
 import {parseBerrizServices2026,INDEX as BERRIZ_INDEX,PAGE as BERRIZ_PAGE}from'../scripts/scrapers/berriz-services-2026';
@@ -59,6 +60,19 @@ test('Zierbena requires its municipal listing and full modified bases',()=>{
  assert.equal(call.documents[0].kind,'bases');assert.equal(call.documents[0].url,doc);
  assert.throws(()=>parseZierbenaOperario2026(index.replace(ZIERBENA_PAGE,ZIERBENA_INDEX),page,now));
  assert.throws(()=>parseZierbenaOperario2026(index,page.replace(doc,'https://www.zierbena.net/unrelated.pdf'),now));
+});
+test('Sopuerta imports only the documented historical architect call',()=>{
+ const html=`<body><h1>Arquitecto/a Técnico/a</h1><b>17/05/2023 - 13/06/2023</b><div>Ayuntamiento de Sopuerta</div><a href="${SOPUERTA_BASES}">BASES</a></body>`;
+ const bases='BOB-2022i248-(II-6327) Se convoca 1 plaza de personal laboral, categoría profesional de Arquitecto Técnico. El sistema de selección será el de concurso';
+ const sha='47280e61b9cad6781b4659a3f01dae5c2851e82121be37b0c22477daa8a3b435';
+ const call=parseSopuertaArchitect2023(html,bases,sha,now);
+ assert.equal(call.organization,'Ayuntamiento de Sopuerta');assert.equal(call.places,1);
+ assert.equal(call.deadline,'2023-06-13');assert.equal(call.status,'Cerrada');
+ assert.equal(call.documents[0].url,SOPUERTA_BASES);assert.equal(call.documents[0].sha256,sha);
+ assert.deepEqual(call.topics,[]);
+ assert.throws(()=>parseSopuertaArchitect2023(html.replace(SOPUERTA_BASES,'/other.pdf'),bases,sha,now));
+ assert.throws(()=>parseSopuertaArchitect2023(html,bases,'0'.repeat(64),now));
+ assert.throws(()=>parseSopuertaArchitect2023(html,bases.replace('1 plaza','2 plazas'),sha,now));
 });
 test('Arratzu requires the municipal call and corrected bases while keeping the expired call closed',()=>{
  const index=`<a href="${ARRATZU_PAGE}">Oficial de servicios múltiples</a>`;
