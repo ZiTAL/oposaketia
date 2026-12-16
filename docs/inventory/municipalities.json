@@ -22639,7 +22639,7 @@
       "Urduña/Orduña"
     ],
     "type": "municipality",
-    "sourceIds": ["orduna-management-2022"],
+    "sourceIds": ["orduna-management-2022", "orduna-administrative-2026"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22651,11 +22651,11 @@
       "candidates": []
     },
     "officialEmploymentUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/default.aspx",
-    "siteCheckedAt": "2026-12-08",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/default.aspx",
-      "outcome": "verified-single-historical-call",
+      "outcome": "verified-historical-and-active-selection",
       "currentCallsUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/Vigentes.aspx",
       "previousCallsUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/Anteriores.aspx",
       "officialCallUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/2024-tecnico-gestion.aspx",
@@ -22663,7 +22663,14 @@
       "basesSha256": "493ba4ba4b66b1f8f45097467fb0f05f69c54518e5bb04a9fea36ae43e100897",
       "appointmentUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/2024_tecnico_gestion/08-nombramiento-funcionario-carrera-cas.pdf",
       "appointmentSha256": "74cf6d490a8ffb84d0e8ad5332a536838999039520cd3293784cac733aa756b4",
-      "note": "The municipal Empleo Público landing page returned HTTP 200 and links Vigentes and Anteriores. Vigentes returned HTTP 200 but had no call entries in the retrieved HTML; this does not establish that no vacancies exist. Anteriores returned HTTP 200 and lists multiple historical processes. The selected Técnico/a de Gestión page returned HTTP 200 and links the BOB 248/2022 bases (34-page PDF, HTTP 200) and BOB 184/2024 appointment (one-page PDF, HTTP 200), both verified by the SHA-256 values above. The bases establish one A2 civil-service post through open merit competition, Diplomatura universitaria or equivalent, and mandatory PL3; the appointment confirms that this process ended. No examination syllabus or absolute application deadline is inferred. The focused scraper covers only this closed historical call, not the other archived processes or current vacancies. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
+      "followupCallUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/administrativo.aspx",
+      "followupBasesUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/2026administrativo/01-bases.pdf",
+      "followupBasesSha256": "d1af26d5b3ad17bdf544e794603290f3b3d0240d6a7abfdc312fab850c0facf5",
+      "followupNoticeUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/2026administrativo/02-convocatoria.pdf",
+      "followupNoticeSha256": "53ebd3af7882f37307207d429f2df7592e3c89a0e65f2381b127a4d57f2a2d94",
+      "followupResultsUrl": "https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/2026administrativo/06-resultados-provisionales.pdf",
+      "followupResultsSha256": "41b35bb44df1224def5ab9c2fa1f6f8f3178b16495b4de4f14d83eea26d75fb9",
+      "note": "The municipal Empleo Público landing page returned HTTP 200 and links Vigentes and Anteriores. At the 08/12 review, Vigentes returned HTTP 200 and no direct call entries were recorded; its nested Ayuntamiento section was not checked then. Anteriores returned HTTP 200 and lists multiple historical processes. The selected Técnico/a de Gestión page returned HTTP 200 and links the BOB 248/2022 bases (34-page PDF, HTTP 200) and BOB 184/2024 appointment (one-page PDF, HTTP 200), both verified by the SHA-256 values above. The bases establish one A2 civil-service post through open merit competition, Diplomatura universitaria or equivalent, and mandatory PL3; the appointment confirms that this process ended. No examination syllabus or absolute application deadline is inferred. The focused scraper covers only this closed historical call, not the other archived processes or current vacancies. Follow-up on 16/12/2026 found a previously missed 2026 process under Vigentes → Ayuntamiento: one interim C1 administrative post for Urbanismo, Obras y Servicios. The signed municipal bases and notice were retrieved as PDFs and verified by SHA-256 above; the notice sets Lanbide registration from 16/10/2026 through 26/10/2026, now closed. The bases require Bachillerato/medium-level vocational education or equivalent and C1 Euskera, with selection by merits and interview, no examination syllabus. The linked provisional interview results PDF, signed 14/12/2026, confirms selection remains in progress; it does not establish a final appointment. The scraper covers only this additional process, not all municipal employment or any currently open application. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
