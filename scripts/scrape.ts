@@ -63,6 +63,7 @@ import {scrapeMenakaStabilization2023} from './scrapers/menaka-stabilization-202
 import {scrapeMuxikaPools2021} from './scrapers/muxika-pools-2021';
 import {scrapeBusturiaAnimador2025} from './scrapers/busturia-animador-2025';
 import {scrapePortugaleteDumper2026} from './scrapers/portugalete-dumper-2026';
+import {scrapePlentziaAuxiliar2023} from './scrapers/plentzia-auxiliar-2023';
 import {scrapeErrigoitiOperario2026} from './scrapers/errigoiti-operario-2026';
 import {scrapeTrapagaranAuxiliar2026} from './scrapers/trapagaran-auxiliar-2026';
 import {scrapeOrtuellaInnovation2026} from './scrapers/ortuella-innovation-2026';
@@ -583,6 +584,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'muxika-pools-2021':()=>scrapeMuxikaPools2021(client,now),
           'busturia-animador-2025':()=>scrapeBusturiaAnimador2025(client,now),
           'portugalete-dumper-2026':()=>scrapePortugaleteDumper2026(client,now),
+          'plentzia-auxiliar-2023':()=>scrapePlentziaAuxiliar2023(client,now),
           'errigoiti-operario-2026':()=>scrapeErrigoitiOperario2026(client,now),
           'trapagaran-auxiliar-2026':()=>scrapeTrapagaranAuxiliar2026(client,now),
           'ortuella-innovation-2026':()=>scrapeOrtuellaInnovation2026(client,now),

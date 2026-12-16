@@ -7,6 +7,7 @@ import { parseTerritorialDetail } from '../scripts/scrapers/emploi-territorial';
 import { parseIvapList } from '../scripts/scrapers/ivap';
 import {BUSTURIA_BASES,BUSTURIA_DETAIL,parseBusturiaAnimador2025} from '../scripts/scrapers/busturia-animador-2025';
 import {PORTUGALETE_BASES,PORTUGALETE_DETAIL,parsePortugaleteDumper2026} from '../scripts/scrapers/portugalete-dumper-2026';
+import {PLENTZIA_AUXILIAR,PLENTZIA_BOE,PLENTZIA_RESULTS,parsePlentziaAuxiliar2023} from '../scripts/scrapers/plentzia-auxiliar-2023';
 import {ERRIGOITI_BASES,ERRIGOITI_DETAIL,parseErrigoitiOperario2026} from '../scripts/scrapers/errigoiti-operario-2026';
 import {TRAPAGARAN_BASES,TRAPAGARAN_DETAIL,parseTrapagaranAuxiliar2026} from '../scripts/scrapers/trapagaran-auxiliar-2026';
 import {ORTUELLA_BASES,ORTUELLA_DETAIL,parseOrtuellaInnovation2026} from '../scripts/scrapers/ortuella-innovation-2026';
@@ -18,6 +19,24 @@ import {IDAUX_MENDY_NOTICE,parseIdauxMendySecretary2024} from '../scripts/scrape
 import {LARRESSORE_NOTICE,parseLarressoreTechnical2025} from '../scripts/scrapers/larressore-technical-2025';
 import {CIBOURE_CENSUS_PDF,CIBOURE_SEASONAL_PDF,parseCiboureEmployment} from '../scripts/scrapers/ciboure-employment-2026-2027';
 const now='2026-11-17T00:00:00.000Z';
+
+test('Plentzia imports only the documented closed auxiliary-administrative call',()=>{
+  const index=`<a href="${PLENTZIA_AUXILIAR}">Documentación</a>`;
+  const detail=`<main>Auxiliar administrativo/a Fecha inicio: 28/03/2023 Fecha fin: 27/04/2023 <a href="${PLENTZIA_BOE}">Bases BOE</a><a href="${PLENTZIA_RESULTS.replace('https:','http:')}">Calificaciones definitivas</a></main>`;
+  const boe='Resolución del Ayuntamiento de Plentzia (Bizkaia). Dos plazas de Auxiliar Administrativo, mediante el sistema de concurso, en turno libre.';
+  const results='PROPUESTA DE CALIFICACIONES DEFINITIVAS CORRESPONDIENTES A LA CONVOCATORIA DE DOS PLAZAS DE AUXILIAR ADMINISTRATIVO';
+  const boeHash='2ca08d953aa388a56bf998dd72281c7b996e970e99b2364c3649a8d576c8bfcf';
+  const resultsHash='032eb438f74ca34b43b4dfc7070237f64f9938e3bf68b5754bf5b333ae2aaede';
+  const parse=(i=index,d=detail,b=boe,bh=boeHash,r=results,rh=resultsHash)=>parsePlentziaAuxiliar2023(i,d,b,bh,r,rh,now);
+  const call=parse();
+  assert.equal(call.status,'Cerrada');assert.equal(call.deadline,'2023-04-27');assert.equal(call.places,2);
+  assert.deepEqual(call.acceptedQualifications,[]);assert.deepEqual(call.topics,[]);
+  assert.deepEqual(call.documents.map(document=>document.sha256),[boeHash,resultsHash]);
+  assert.throws(()=>parse(index.replace(PLENTZIA_AUXILIAR,'/other')));
+  assert.throws(()=>parse(index,detail.replace('27/04/2023','28/04/2023')));
+  assert.throws(()=>parse(index,detail,boe,'changed'));
+  assert.throws(()=>parse(index,detail,boe,boeHash,results,'changed'));
+});
 
 test('Ciboure imports only its two reviewed municipal notices and documents',()=>{
   const offers=`<div id="texte"><h2>OFFRE Agents recenseurs (h/f)</h2><p>Date limite de candidature : 9 novembre 2026</p><a href="${CIBOURE_CENSUS_PDF}">Fiche de poste</a></div>`;
