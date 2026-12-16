@@ -70,6 +70,7 @@ import {scrapeSondikaOficios2025} from './scrapers/sondika-oficios-2025';
 import {scrapeZamudioAdministrativo2022} from './scrapers/zamudio-administrativo-2022';
 import {scrapeLoiuPolice2026} from './scrapers/loiu-police-2026';
 import {scrapeMungiaPolice2026} from './scrapers/mungia-police-2026';
+import {scrapeBerangoPolice2026} from './scrapers/berango-police-2026';
 import {scrapeMundakaCoordinator2025} from './scrapers/mundaka-coordinator-2025';
 import {scrapeKarrantzaTractor2025} from './scrapers/karrantza-tractor-2025';
 import {scrapeArrankudiagaSecretary2025} from './scrapers/arrankudiaga-secretary-2025';
@@ -543,6 +544,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'elortzibar-police-2026':()=>scrapeElortzibarPolice2026(client,now),
           'loiu-police-2026':()=>scrapeLoiuPolice2026(client,now),
           'mungia-police-2026':()=>scrapeMungiaPolice2026(client,now),
+          'berango-police-2026':()=>scrapeBerangoPolice2026(client,now),
           'mendavia-culture-2025':()=>scrapeMendaviaCulture2025(client,now),
           'miranda-de-arga-services-2026':()=>scrapeMirandaDeArgaServices2026(client,now),
           'monteagudo-services-2026':()=>scrapeMonteagudoServices2026(client,now),

@@ -20238,11 +20238,11 @@
     "name": "Berango",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48016",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["berango-police-2026"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -20261,17 +20261,21 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T22:40:05Z",
+      "reviewedAt": "2026-12-16T13:25:02Z",
       "url": "https://www.berango.eus/empleoPublico?lang=es",
-      "outcome": "official-page-challenged-no-direct-scraper",
+      "outcome": "official-joint-police-call-verified-municipal-page-accessible",
       "historicalCallUrl": "https://www.berango.eus/?a=detalle&id=92",
       "historicalNoticeUrl": "https://www.berango.eus/views/ficheros/anuncios/20260717-decreto-aldald-a.pdf",
       "historicalBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/28/II-358_cas.pdf",
       "offerNoticeUrl": "https://www.euskadi.eus/bopv2/datos/2026/06/2602380a.pdf",
-      "note": "The current Berango municipal site links an Empleo publico page; its October 2026 public-offers PDF is a broad Lanbide/Bizkaia job roundup, not a municipal selection-process index. The municipal announcements page links a 17/07/2026 provisional admitted/excluded notice for the Intervencion work pool, and the Bizkaia official bulletin indexed the 28/01/2026 call and bases. The Basque official bulletin confirms Berango's 2026 public employment offer, but an offer of posts is not itself a selection call. In this runtime, direct GETs for the municipal employment page and municipal notice PDF returned HTTP 202 HTML challenge pages; the official Bizkaia bases PDF connection was reset. The historical process and indexed documents therefore do not provide a reliably retrievable, hash-verified input for a scraper here. No current open municipal call, deadline, requirements or syllabus is inferred, and no direct Berango scraper is connected. The earlier berango.net discovery error is superseded by this targeted review of berango.eus."
+      "policeCallUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/index.shtml",
+      "policeBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/Bases-gastelaniaz.pdf",
+      "policeBasesSha256": "6b7ef7b3492b29fdc98f0e123802a758cbaff21bf598cf06d9c58d18eb92c67a",
+      "historicalNoticeSha256": "251af1125717f921dc059ca7a383df7fdd0285bee76a822c13b535589c681427",
+      "note": "The 7 December review found that Berango's municipal employment page and Intervencion notice PDF returned HTTP 202 HTML challenge pages, and the Bizkaia bases PDF connection was reset. On 16 December, the municipal employment page and historical Intervencion notice PDF returned HTTP 200; the page still lists external job roundups rather than a municipal selection index. The Bizkaia bases URL returned HTML despite its .pdf suffix, so the historical Intervencion process still has no reliably retrievable official bases for a scraper. The Basque official bulletin confirms a 2026 public employment offer, which is not itself a selection call. The official Euskadi seventh joint police call page and its linked BOPV 207/2026 bases PDF returned HTTP 200 over verified HTTPS. Annex I assigns one C1 Policía Local place to Berango with PL2 preceptive. The bases require permit B by application close and permit A before career appointment; annex 2 contains the syllabus. The call page gives 26/11/2026 as the application cutoff, now closed; the process may continue. The focused scraper covers only Berango's place, which overlaps the Arkaute aggregate and must not be summed with it. Other municipal processes and current vacancies remain unverified. Earlier employmentDiscovery and recordEvidence are historical snapshots."
     },
     "officialEmploymentUrl": "https://www.berango.eus/empleoPublico?lang=es",
-    "siteCheckedAt": "2026-12-07T22:40:05Z"
+    "siteCheckedAt": "2026-12-16T13:25:02Z"
   },
   {
     "id": "municipality-bermeo",
