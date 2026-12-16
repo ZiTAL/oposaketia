@@ -16198,12 +16198,14 @@
     "name": "Anoeta",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20010",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "anoeta-aot-2026"
+    ],
+    "note": "Udalaren enplegu-zerrendako 2026ko Administrazio Orokorreko teknikariaren A1 bitarteko plaza, oinarriak eta onartuen dekretua egiaztatuta. Izen-emate epea itxita dago; azken egun absolutua eta abuztuko oinarri-zuzenketaren testua ez dira egiaztatu. Estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.819Z",
@@ -16219,11 +16221,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731438Z",
+      "reviewedAt": "2026-12-16T20:56:01Z",
       "url": "https://www.anoeta.eus/eu/orria/lan-eskaintzak/1",
-      "outcome": "unavailable",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage.",
-      "error": "The operation was aborted"
+      "outcome": "connected-partial",
+      "note": "The official employment page and linked 2026 interim General Administration Technician article returned HTTP 200 on 2026-12-16; robots.txt allows crawling with a 60-second crawl delay. The article links municipal bases PDF (SHA-256 4882d33fbf6743e7f40a7957d70f0b01d9ead250637fc9f8a3c0b5ff306672c0). Municipal decree 309/2026 PDF (SHA-256 acbb3fea4bf3ac74af09d7fed4c8c08d927d9ea3c9651390a5810719d59cc576) identifies Lanbide offer 162026009060 and says applications had closed after a 15-calendar-day window. It also mentions corrections approved on 2026-08-24, whose text was not verified. No absolute application deadline or examination syllabus is inferred. The connector covers only this one listed call, not the full municipal archive or current vacancies."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",

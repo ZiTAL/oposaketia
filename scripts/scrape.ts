@@ -154,6 +154,7 @@ import {scrapeBeriainCoordinator2026} from './scrapers/beriain-coordinator-2026'
 import {scrapeIgantziServices2025} from './scrapers/igantzi-services-2025';
 import {scrapeImotzGardeners2026} from './scrapers/imotz-gardeners-2026';
 import {scrapeAntzuola} from './scrapers/antzuola';
+import {scrapeAnoetaAot2026} from './scrapers/anoeta-aot-2026';
 import {scrapeAretxabaleta} from './scrapers/aretxabaleta';
 import {scrapeAblitas} from './scrapers/ablitas';
 import {scrapeAgoitz} from './scrapers/agoitz';
@@ -506,6 +507,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'igantzi-services-2025':()=>scrapeIgantziServices2025(client,now),
           'imotz-gardeners-2026':()=>scrapeImotzGardeners2026(client,now),
           antzuola:()=>scrapeAntzuola(client,now),
+          'anoeta-aot-2026':()=>scrapeAnoetaAot2026(client,now),
           aretxabaleta:()=>scrapeAretxabaleta(client,now),
           ablitas:()=>scrapeAblitas(client,now),
           agoitz:()=>scrapeAgoitz(client,now),
