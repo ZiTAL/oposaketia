@@ -226,6 +226,21 @@ deialdiak eta egungo lanpostu hutsak ez dira egiaztatu. [Euskadiko
 `robots.txt`](https://www.euskadi.eus/robots.txt) fitxategiak kontsultatutako
 bideak baimentzen ditu.
 
+### Mungia: 2026ko udaltzainen deialdi bateratua (2026-12-16)
+
+[Euskadiko zazpigarren deialdi bateratuaren fitxak](https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/index.shtml)
+[BOPV 207/2026ko oinarriak](https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/Bases-gastelaniaz.pdf)
+lotzen ditu (biak HTTP 200, HTTPS egiaztatua; PDFaren SHA-256
+`6b7ef7b3492b29fdc98f0e123802a758cbaff21bf598cf06d9c58d18eb92c67a`).
+I. eranskinak Mungiako bi C1 udaltzain-plaza jasotzen ditu, PL2rekin baina
+derrigortasun-data igaro gabe. Oinarriek A2 gidabaimena eskatzen dute
+eskabide-epea bukatzean, eta II. eranskinean gai-zerrenda dago. Fitxak
+2026-11-26an amaitutako eskabide-epea ematen du; prozesuak jarrai dezake.
+`mungia-police-2026` konektoreak Mungiako bi plazak soilik jasotzen ditu.
+Arkaute iturriaren deialdi bateratuaren erregistroarekin gainjartzen dira,
+beraz plaza-kopuruak ez dira batu behar. Udaleko gainerako prozesuak eta
+egungo lanpostu hutsak ez dira egiaztatu.
+
 ## Lemoa: 2022ko hiru peoi plazen egonkortzea (2026-12-08)
 
 [Euskadiko enplegu-fitxak](https://www.euskadi.eus/gobierno-vasco/-/empleo_publico/procesos-selectivos-de-estabilizacion-de-empleo-temporal/lemoa/www.lemoa.net)

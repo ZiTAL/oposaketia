@@ -22425,11 +22425,11 @@
     "name": "Mungia",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48069",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": ["mungia-modernization-2023"],
+    "sourceIds": ["mungia-modernization-2023", "mungia-police-2026"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22442,17 +22442,20 @@
       "error": "fetch failed"
     },
     "officialEmploymentUrl": "https://www.mungia.eus/lan-eskaintza-publikoa",
-    "siteCheckedAt": "2026-12-08",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.mungia.eus/lan-eskaintza-publikoa",
-      "outcome": "verified-single-historical-call-via-euskadi",
+      "outcome": "verified-two-historical-calls-via-euskadi-partial-coverage",
       "officialCallUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/munguia_tecnico_modernizacion/es_def/index.shtml",
       "basesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/munguia_tecnico_modernizacion/es_def/Munguia__tecnico_modernizacion_cas_generales-y-especificas.pdf",
       "basesSha256": "f696af7a6c006f13e1b64e6d7177bff3f3ea8d75917f233ce18041d6f802ea7d",
       "convocaUrl": "https://mungia.convoca.online/",
       "sedeUrl": "https://sede.mungia.eus/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO",
-      "note": "The municipal employment page was identified through the municipality's own site and links to Convoca for calls and documents; direct HTTPS access to that page returned HTTP 403. Convoca returned HTTP 200 but its initial HTML is a JavaScript application with unresolved templates, so no individual call or documents were verified there. The municipal electronic office returned HTTP 200 and listed employment publications, but its list entries alone do not identify a complete call and bases. The official Euskadi employment record returned HTTP 200 and links the 24-page BOB 212/2023 corrected bases PDF (HTTP 200, SHA-256 recorded above). The record confirms one 2023 modernization and technological transformation technician call and applications from 15/11/2023 to 14/12/2023. The corrected BOB bases supersede the September 2023 publications, specify an A1 post, open competition-examination, an Informatics or Telecommunications Engineering degree or equivalent, mandatory PL4 with the stated PL3 fallback, and a general and specific syllabus in annex I. The focused scraper covers only this closed historical call. Other municipal processes and current vacancies are unverified. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
+      "policeCallUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/index.shtml",
+      "policeBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/ope_2026_avpe_conjunta7/es_def/Bases-gastelaniaz.pdf",
+      "policeBasesSha256": "6b7ef7b3492b29fdc98f0e123802a758cbaff21bf598cf06d9c58d18eb92c67a",
+      "note": "The 8 December review verified the closed 2023 modernization technician call via Euskadi and its corrected BOB 212/2023 bases; the municipal employment page returned HTTP 403, Convoca exposed only an unpopulated JavaScript shell, and the municipal electronic office listed publications without complete bases. On 16 December, the official Euskadi seventh joint police call page and its linked BOPV 207/2026 bases PDF returned HTTP 200 over verified HTTPS. Annex I assigns two C1 Policía Local places to Mungia with PL2 without an expired preceptivity date, distinct from Loiu's mandatory PL2 row. The joint bases require an A2 driving permit by the application cutoff and contain a syllabus in annex 2. The call page gives 26/11/2026 as the application cutoff, now closed; the process may continue. The focused new scraper covers only Mungia's two places. They overlap the existing Arkaute aggregate joint call and must not be summed with it. Other municipal processes and current vacancies remain unverified. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
