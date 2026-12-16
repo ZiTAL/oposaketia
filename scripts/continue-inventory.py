@@ -25,6 +25,10 @@ PENDING_DEPLOY = STATE / "pending-deploy"
 NO_CHANGE_CANDIDATES = STATE / "no-change-candidates.json"
 SECOND_PASS_CANDIDATES = STATE / "second-pass-candidates.json"
 SECOND_PASS_RECHECK_SECONDS = 30 * 24 * 3600
+MUNICIPALITY_PROVINCE_ORDER = (
+    "Bizkaia", "Gipuzkoa", "Araba / Álava", "Navarra", "Lapurdi",
+    "Baja Navarra", "Zuberoa",
+)
 PROMPT = """Continue the Oposaketia official public-employment source inventory.
 
 This is an unattended, bounded run. Work on exactly the ONE institution or
@@ -137,16 +141,27 @@ def review_priority(entry):
     return score
 
 
+def candidate_priority(selection):
+    entry, phase = selection
+    municipality = entry.get("type") == "municipality" or entry["id"].startswith("municipality-")
+    province = entry.get("province")
+    province_index = (MUNICIPALITY_PROVINCE_ORDER.index(province)
+                      if province in MUNICIPALITY_PROVINCE_ORDER
+                      else len(MUNICIPALITY_PROVINCE_ORDER))
+    return (0 if municipality else 1, province_index,
+            0 if phase == "first-review" else 1, -review_priority(entry))
+
+
 def select_inventory_candidate(entries, skipped, revisited, now):
-    """Finish first reviews, then make one measured pass over pending coverage."""
+    """Prioritize municipalities by province, then other pending institutions."""
     pending = [entry for entry in entries if entry.get("status") == "pending"]
+    eligible = []
     for entry in pending:
         if entry.get("employmentPageReview") or entry.get("employmentReview"):
             continue
         last_skip = skipped.get(entry["id"])
         if last_skip is None or now - last_skip >= 24 * 3600:
-            return entry, "first-review"
-    followups = []
+            eligible.append((entry, "first-review"))
     for entry in pending:
         if not (entry.get("employmentPageReview") or entry.get("employmentReview")):
             continue
@@ -154,11 +169,8 @@ def select_inventory_candidate(entries, skipped, revisited, now):
         if (previous.get("fingerprint") == review_fingerprint(entry)
                 and now - previous.get("checkedAt", 0) < SECOND_PASS_RECHECK_SECONDS):
             continue
-        followups.append(entry)
-    if followups:
-        followups.sort(key=lambda entry: -review_priority(entry))
-        return followups[0], "coverage-followup"
-    return None
+        eligible.append((entry, "coverage-followup"))
+    return min(eligible, key=candidate_priority) if eligible else None
 
 
 def next_inventory_candidate():

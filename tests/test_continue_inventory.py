@@ -11,8 +11,12 @@ inventory = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(inventory)
 
 
-def entry(identifier, review=None, status="pending"):
+def entry(identifier, review=None, status="pending", province=None, entity_type=None):
     result = {"id": identifier, "status": status}
+    if province is not None:
+        result["province"] = province
+    if entity_type is not None:
+        result["type"] = entity_type
     if review is not None:
         result["employmentPageReview"] = review
     return result
@@ -37,6 +41,25 @@ class CandidateSelectionTests(unittest.TestCase):
         self.assertEqual(inventory.select_inventory_candidate(
             rows, {"first": 1_000}, {}, 1_001),
             (rows[1], "coverage-followup"))
+
+    def test_municipalities_follow_requested_province_order(self):
+        provinces = ["Zuberoa", "Baja Navarra", "Lapurdi", "Navarra",
+                     "Araba / Álava", "Gipuzkoa", "Bizkaia"]
+        rows = [entry("municipality-" + str(index), {"officialCallUrl": "https://example.test/call"},
+                      province=province, entity_type="municipality")
+                for index, province in enumerate(provinces)]
+        ranked = sorted([(row, "coverage-followup") for row in rows],
+                        key=inventory.candidate_priority)
+        self.assertEqual([row["province"] for row, _ in ranked], list(reversed(provinces)))
+
+    def test_bizkaia_municipality_precedes_other_institutions_and_provinces(self):
+        rows = [entry("institution-one", {"officialCallUrl": "https://example.test/call"}),
+                entry("municipality-gipuzkoa", {"officialCallUrl": "https://example.test/call"},
+                      province="Gipuzkoa"),
+                entry("municipality-bizkaia", {"officialEmploymentSourceUrl": "https://example.test/jobs"},
+                      province="Bizkaia")]
+        self.assertEqual(inventory.select_inventory_candidate(rows, {}, {}, 1_000),
+                         (rows[2], "coverage-followup"))
 
     def test_processed_review_waits_until_due_or_evidence_changes(self):
         row = entry("reviewed", {"officialCallUrl": "https://example.test/call"})

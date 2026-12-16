@@ -18,6 +18,11 @@ guztiak amaitzean, bigarren faseak dagoeneko berrikusita baina estaldura
 dituztenak lehenesten dira; blokeatutako atariak amaierarako uzten dira.
 Bigarren fasean ez da aldaketa kosmetikorik egiten: deialdi edo agiri berriak
 egiaztatzen badira soilik gehitzen da scraper-a edo eguneratzen da inbentarioa.
+Udalerrien jarraipena erregistro ofizialeko kode eta izenetan oinarritzen da,
+eta hurrenkera hau du: Bizkaia, Gipuzkoa, Araba, Nafarroa, Lapurdi, Behe
+Nafarroa eta Zuberoa. Probintzia zehaztu gabeko udalerriak eta gainerako
+erakundeak hurrenkera horren ondoren lantzen dira. Probintzia berean,
+deialdi edo oinarri ofizialen aztarnak dituztenak lehenesten dira.
 Saiakera bakoitza `~/.local/state/oposaketia/second-pass-candidates.json`
 fitxategian gordetzen da. Sarrera bera ez da 30 egunetan berriro aukeratzen,
 salbu bere berrikuspenaren ebidentzia aldatzen bada. Horrela, bigarren faseak
