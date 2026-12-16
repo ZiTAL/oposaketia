@@ -20151,12 +20151,12 @@
     "name": "Barrika",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48014",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["barrika-architect-2024"],
+    "note": "2024ko arkitekto teknikoaren egonkortze-deialdi historikoa IVAPeko fitxan eta oinarri ofizialetan egiaztatuta; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.831Z",
@@ -20174,17 +20174,22 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T22:23:58Z",
+      "reviewedAt": "2026-12-16T13:11:57Z",
       "url": "https://www.barrika.eu/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Empleo",
-      "outcome": "municipal-employment-page-inaccessible",
+      "outcome": "verified-single-municipal-call",
       "secondaryUrl": "https://www.barrika.eus/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Empleo",
       "historicalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/bolsa-de-trabajo-de-operarios-de-jardineria/webivap00-a2enpleg/es/",
       "historicalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/barrika_bolsa_ope_jardi/es_def/adjuntos/Bases_Barrika_bol_jardi.pdf",
       "historicalBasesSha256": "5555b27263eaceaf7803499b9509c94ac111fda304992cbc487a172abd929a57",
-      "note": "The IVAP's official Barrika gardening work-pool notice identifies Ayuntamiento de Barrika, gives a 26/04/2024–10/05/2024 application period, links an official bases PDF (HTTP 200, SHA-256 verified), and points to the municipal Empleo procedures category as its web source. On review, that www.barrika.eu category redirected to a login page and returned HTTP 401; the equivalent www.barrika.eus category returned HTTP 403. The www.barrika.eus homepage returned HTTP 200, but did not expose a usable employment listing in its fetched HTML. The verified 2024 notice is historical, and no current municipal call or complete municipal listing was verified. No direct municipal scraper is connected; the earlier homepage fetch failure is superseded by this targeted review."
+      "callUrl": "https://www.barrika.eus/es-ES/Tramites/Paginas/ope-arquitecto-tecnico.aspx",
+      "basesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/barrika_arki_tek/es_def/adjuntos/Barrika_Arkit_tek.pdf",
+      "basesSha256": "248ded1c29d94cd2b18078cbbf46b3912b256fbe9018c2f6227d3a3ea81d1391",
+      "boeUrl": "https://www.barrika.eus/es-ES/Tramites/Documents/20241202-anuncio-boe-arquitecto-tecnico.pdf",
+      "boeSha256": "d267dcff148f821dd1dc61bad1a6867f6ec826e995d521f45b6b238621d4d4f8",
+      "note": "The prior review verified IVAP's closed 2024 gardening work-pool notice and official bases, but the municipal Empleo procedures category still redirects to login on barrika.eu (HTTP 401) and returns HTTP 403 on barrika.eus. A separate municipal stabilization page and process page on barrika.eus returned HTTP 200 when TLS verification was disabled; the certificate failed normal validation. They list one architect technician post, applications 03/12/2024–31/12/2024, link the BOB 226/2024 bases and BOE-A-2024-24986 announcement (both PDFs HTTP 200, SHA-256 verified), and show a subsequent 2026 appointment. IVAP independently lists the same call, its 02/12/2024–31/12/2024 period and an identical official bases PDF, which the focused scraper uses because the municipal TLS certificate fails validation. This is one closed historical process; no complete municipal listing, other call coverage, or current vacancy is verified. The older employmentDiscovery homepage failure is superseded by this targeted review."
     },
-    "officialEmploymentUrl": "https://www.barrika.eu/es-ES/Tramites/Paginas/lista-procedimientos.aspx?mode=category&category=Empleo",
-    "siteCheckedAt": "2026-12-07T22:23:58Z"
+    "officialEmploymentUrl": "https://www.barrika.eus/es-ES/Tramites/Paginas/proceso-estabilizacion-empleo.aspx",
+    "siteCheckedAt": "2026-12-16T13:11:57Z"
   },
   {
     "id": "municipality-basauri",
