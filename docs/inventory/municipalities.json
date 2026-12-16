@@ -24155,12 +24155,12 @@
     "name": "Ajangiz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48911",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ajangiz-operario-2023"],
+    "note": "2023ko zerbitzu anitzeko operarioaren deialdi historikoa eta BOBeko oinarri osoak IVAPen bidez egiaztatuak; estaldura partziala. Udalaren HTTPS ziurtagiriak egiaztapen-hutsa ematen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.843Z",
@@ -24171,22 +24171,27 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.ajangiz.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/Personal.aspx",
-      "outcome": "historical-personnel-notices-verified-tls-untrusted-no-scraper",
+      "outcome": "historical-2023-call-and-bases-verified-partial-coverage-municipal-tls-untrusted",
       "sitemapUrl": "https://www.ajangiz.eus/sitemap.xml",
       "workPoolNoticeUrl": "https://www.ajangiz.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/20260122-anuncio-01.aspx",
       "workPoolDocumentUrl": "https://www.ajangiz.eus/TablonDocumentos/20260122-servicios-multiples-zerbitzu-orokorrak.pdf",
       "workPoolDocumentSha256": "4e614353efb0c5c37a2e5af96333995fda89607139280232967716f9c49e5b40",
       "historicalCallDocumentUrl": "https://www.ajangiz.eus/TablonDocumentos/20230412-boe-anuncio-convocatoria.pdf",
       "historicalCallDocumentSha256": "081d8d5095d6473579c23d8b0139fae38d681f67ec244ab7c12528d7763ea845",
-      "note": "The municipal directory identifies www.ajangiz.eus as the town website. On 14 December 2026, ordinary HTTPS requests to the municipal homepage, robots.txt and sitemap failed certificate-chain validation. Diagnostic requests with TLS verification disabled returned HTTP 200 for the homepage, sitemap, both pages of the official Ayuntamiento > Tablón de anuncios > Área personal listing, the 2026 work-pool notice and its linked PDF, and the linked 2023 call notice PDF; the PDFs had PDF signatures and the hashes above. The personnel listing contains 14 notices: a work pool for multiple-services operatives posted 23 January to 24 March 2026, later results for a multiple-services operative selection, and older auxiliary-administrative stabilization notices. Its second page links a 2023 BOE announcement for one multiple-services operative post. The work-pool PDF is a three-page image-only scan with no extractable text; its detailed eligibility rules, application deadline and syllabus were not inferred from the listing's notice-validity dates. The listed notice windows have passed, and no open call with readable selection bases was verified. Because the municipal listing and PDFs cannot be fetched over verified HTTPS from this worktree, no scraper or call record was added. The November no-link-found employmentDiscovery and zero-call recordEvidence are partial earlier snapshots, not proof that the municipality has never published calls."
+      "verifiedBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/ajangiz_oper_mul/es_def/adjuntos/Bases_Ajangiz_Oper_Ser_Mul.pdf",
+      "verifiedBasesSha256": "edc1d7a032a79b881c8fc22c266050346c79817e46956baaff95a3f0fec2cf9a",
+      "boeCallUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-8909",
+      "note": "The municipal directory identifies www.ajangiz.eus as the town website. Verified HTTPS still fails certificate-chain validation on 16 December 2026. Diagnostic requests with TLS verification disabled returned HTTP 200 for both pages of the official Ayuntamiento > Tablón de anuncios > Área personal listing, which still contains 14 notices and no newer call than the 2026 work pool. The 2026 work-pool PDF is an image-only scan, so its eligibility rules, application deadline and syllabus were not inferred. A previously unverified official copy of the complete BOB 52/2023 bases is now accessible on IVAP over verified HTTPS; the PDF signature, SHA-256, one operario vacancy, school certificate, mandatory PL1, driving permit B and annex I syllabus were checked. BOE-A-2023-8909 independently identifies the call and its relative twenty-working-day application period, published 10 April 2023. A narrow scraper now covers this closed historical call from the IVAP PDF. The municipal listing itself remains inaccessible over verified HTTPS; the 2026 work pool and other notices remain outside coverage. The November employmentDiscovery is an earlier partial snapshot."
     },
+    "officialEmploymentUrl": "https://www.ajangiz.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/Personal.aspx",
+    "siteCheckedAt": "2026-12-16",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-16",
+      "calls": 1,
+      "sourceIds": ["ajangiz-operario-2023"],
+      "matching": "Focused inventory audit against the single-call Ajangiz scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
     }
   },
   {
