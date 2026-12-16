@@ -3,6 +3,7 @@
 
 import argparse
 import fcntl
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -22,6 +23,8 @@ REPO = Path(__file__).resolve().parent.parent
 STATE = Path.home() / ".local" / "state" / "oposaketia"
 PENDING_DEPLOY = STATE / "pending-deploy"
 NO_CHANGE_CANDIDATES = STATE / "no-change-candidates.json"
+SECOND_PASS_CANDIDATES = STATE / "second-pass-candidates.json"
+SECOND_PASS_RECHECK_SECONDS = 30 * 24 * 3600
 PROMPT = """Continue the Oposaketia official public-employment source inventory.
 
 This is an unattended, bounded run. Work on exactly the ONE institution or
@@ -106,26 +109,78 @@ def services_for_changes(paths):
     return ("scraper",)
 
 
+def inventory_entries():
+    entries = []
+    for filename in ("institutions.json", "municipalities.json"):
+        entries.extend(json.loads((REPO / "docs" / "inventory" / filename).read_text()))
+    return entries
+
+
+def review_fingerprint(entry):
+    review = entry.get("employmentPageReview") or entry.get("employmentReview") or {}
+    payload = json.dumps(review, sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def review_priority(entry):
+    review = entry.get("employmentPageReview") or entry.get("employmentReview") or {}
+    keys = set(review)
+    score = 0
+    if keys & {"officialCallUrl", "callUrl", "basesUrl", "officialBasesUrl"}:
+        score += 4
+    if keys & {"officialEmploymentSourceUrl", "employmentPageUrl",
+               "territorialEmploymentSourceUrl", "territorialEmploymentPortalUrl"}:
+        score += 2
+    status = str(review.get("status", "")).lower()
+    if "blocked" in status or "robots" in status:
+        score -= 4
+    return score
+
+
+def select_inventory_candidate(entries, skipped, revisited, now):
+    """Finish first reviews, then make one measured pass over pending coverage."""
+    pending = [entry for entry in entries if entry.get("status") == "pending"]
+    for entry in pending:
+        if entry.get("employmentPageReview") or entry.get("employmentReview"):
+            continue
+        last_skip = skipped.get(entry["id"])
+        if last_skip is None or now - last_skip >= 24 * 3600:
+            return entry, "first-review"
+    followups = []
+    for entry in pending:
+        if not (entry.get("employmentPageReview") or entry.get("employmentReview")):
+            continue
+        previous = revisited.get(entry["id"], {})
+        if (previous.get("fingerprint") == review_fingerprint(entry)
+                and now - previous.get("checkedAt", 0) < SECOND_PASS_RECHECK_SECONDS):
+            continue
+        followups.append(entry)
+    if followups:
+        followups.sort(key=lambda entry: -review_priority(entry))
+        return followups[0], "coverage-followup"
+    return None
+
+
 def next_inventory_candidate():
     skipped = json.loads(NO_CHANGE_CANDIDATES.read_text()) if NO_CHANGE_CANDIDATES.exists() else {}
-    now = time.time()
-    for filename in ("institutions.json", "municipalities.json"):
-        entries = json.loads((REPO / "docs" / "inventory" / filename).read_text())
-        for entry in entries:
-            if entry.get("status") != "pending":
-                continue
-            if entry.get("employmentPageReview") or entry.get("employmentReview"):
-                continue
-            if now - skipped.get(entry["id"], 0) < 24 * 3600:
-                continue
-            return entry
-    return None
+    revisited = json.loads(SECOND_PASS_CANDIDATES.read_text()) if SECOND_PASS_CANDIDATES.exists() else {}
+    return select_inventory_candidate(inventory_entries(), skipped, revisited, time.time())
 
 
 def defer_candidate(candidate_id):
     skipped = json.loads(NO_CHANGE_CANDIDATES.read_text()) if NO_CHANGE_CANDIDATES.exists() else {}
     skipped[candidate_id] = time.time()
     NO_CHANGE_CANDIDATES.write_text(json.dumps(skipped, indent=2) + "\n")
+
+
+def record_second_pass(candidate_id):
+    entry = next(entry for entry in inventory_entries() if entry["id"] == candidate_id)
+    revisited = json.loads(SECOND_PASS_CANDIDATES.read_text()) if SECOND_PASS_CANDIDATES.exists() else {}
+    revisited[candidate_id] = {"fingerprint": review_fingerprint(entry),
+                              "checkedAt": time.time()}
+    temporary = SECOND_PASS_CANDIDATES.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(revisited, indent=2) + "\n")
+    temporary.replace(SECOND_PASS_CANDIDATES)
 
 
 def deploy_containers(services=("app", "scraper", "web")):
@@ -243,10 +298,11 @@ def continue_inventory():
             deploy_containers(services)
         PENDING_DEPLOY.unlink()
         return True
-    candidate = next_inventory_candidate()
-    if candidate is None:
-        print("No unreviewed pending inventory candidate is available")
+    selection = next_inventory_candidate()
+    if selection is None:
+        print("No inventory candidate is due for review")
         return False
+    candidate, phase = selection
 
     worktree = Path(tempfile.mkdtemp(prefix="oposaketia-inventory-"))
     added = False
@@ -261,11 +317,18 @@ def continue_inventory():
                 (linked_dependencies / item.name).symlink_to(item,
                                                               target_is_directory=item.is_dir())
 
-        target = (f"\nTarget inventory entry: {candidate['id']} — {candidate['name']} "
+        target = (f"\nReview phase: {phase}.\n"
+                  f"Target inventory entry: {candidate['id']} — {candidate['name']} "
                   f"({candidate.get('province', candidate.get('territory', ''))}).\n"
-                  "Review this entry only. If a call is not verifiable, record the "
-                  "official source and access limits in this entry's "
-                  "employmentPageReview or employmentReview field.\n")
+                  "Review this entry only. On a coverage follow-up, first read "
+                  "its existing employment review. Look for a new or previously "
+                  "missed public call with official documents, and add a narrowly "
+                  "scoped scraper and focused tests only when the evidence supports "
+                  "it. Update the inventory only for material new evidence. If "
+                  "nothing material has changed, make no edits or commit. On a "
+                  "first review, record the official source and access limits in "
+                  "employmentPageReview or employmentReview if no call is "
+                  "verifiable.\n")
         command = ["codex", "exec", "-C", str(worktree), "--ephemeral",
                    "--sandbox", "danger-full-access", "-c", "approval_policy=never",
                    PROMPT + target]
@@ -288,7 +351,10 @@ def continue_inventory():
             return False
         commit_count = run("git", "rev-list", "--count", f"{start}..HEAD", cwd=worktree)
         if commit_count == "0":
-            defer_candidate(candidate["id"])
+            if phase == "coverage-followup":
+                record_second_pass(candidate["id"])
+            else:
+                defer_candidate(candidate["id"])
             print(f"No increment for {candidate['id']}; trying another candidate")
             return True
         if commit_count != "1":
@@ -307,6 +373,8 @@ def continue_inventory():
             PENDING_DEPLOY.write_text(run("git", "rev-parse", "HEAD", cwd=worktree) + "\n")
         run("git", "fetch", "origin", "main")
         run("git", "merge", "--ff-only", "origin/main")
+        if phase == "coverage-followup":
+            record_second_pass(candidate["id"])
         print(f"Pushed {run('git', 'rev-parse', '--short', 'HEAD')}")
         if services:
             deploy_containers(services)

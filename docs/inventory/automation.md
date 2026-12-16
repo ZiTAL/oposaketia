@@ -11,10 +11,17 @@ du eta hurrengo iturriarekin jarraitzen du. Erabilera agortzen bada, saioa
 gelditzen da; orduko cron-ak berriro saiatzen da. Blokeo bakar batek saio osoa
 babesten du, orduko exekuzioek elkar ez zapaltzeko. Akats batek begizta
 eteten du hurrengo orduko saiakerara arte.
-Hautagaia inbentarioko oraindik berrikusi gabeko `pending` sarrera batetik
-aukeratzen da. Saioak ez badu aldaketarik egiten, sarrera hori 24 orduz
-atzeratzen da eta hurrengo hautagaia probatzen da; horrela ez da sarrera bera
-orduro errepikatzen.
+Lehenik, oraindik berrikusi gabeko `pending` sarrerak aukeratzen dira. Saioak
+aldaketarik egiten ez badu, sarrera 24 orduz atzeratzen da. Lehen berrikuspen
+guztiak amaitzean, bigarren faseak dagoeneko berrikusita baina estaldura
+`pending` duten entitateak lantzen ditu. Deialdi edo oinarri ofizialen aztarnak
+dituztenak lehenesten dira; blokeatutako atariak amaierarako uzten dira.
+Bigarren fasean ez da aldaketa kosmetikorik egiten: deialdi edo agiri berriak
+egiaztatzen badira soilik gehitzen da scraper-a edo eguneratzen da inbentarioa.
+Saiakera bakoitza `~/.local/state/oposaketia/second-pass-candidates.json`
+fitxategian gordetzen da. Sarrera bera ez da 30 egunetan berriro aukeratzen,
+salbu bere berrikuspenaren ebidentzia aldatzen bada. Horrela, bigarren faseak
+ez ditu emaitzarik gabeko bilaketak etengabe errepikatzen.
 
 Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
 Codexek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
