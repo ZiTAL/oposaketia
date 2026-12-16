@@ -21571,12 +21571,18 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.gizaburuaga.eu/es-ES/Servicios/Trabajo/Paginas/default.aspx",
       "outcome": "official-work-page-found-original-call-and-bases-not-verified",
       "exampleNoticeUrl": "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20240125-gizaburuagako-udalean-administrari-postua-betetzeko-lan-eskaintza.aspx",
       "externalOfferUrl": "https://apps.lanbide.euskadi.net/apps/OF_RES_BUSQUEDA_OFERTAS?LG=C&ML=OFEMEN1&MS=Eaa&PM8=162024001124",
-      "note": "The directory-listed municipal site has a Trabajo service page and a municipal sitemap (sitemap0.xml) listing 473 URLs. The service page returned HTTP 200 on 8 December 2026 but displayed no employment notices. The archived municipal news item dated 25 January 2024, titled 'Oferta de empleo para cubrir plaza de Administrativo en el Ayuntamiento de Gizaburuaga', returned HTTP 200 and links only to the Lanbide offer above; it contains no original call, bases or official documents. The Lanbide link could not be opened from this environment (proxy connection failure). Standard HTTPS verification of the municipal site fails with a certificate verification error; the pages and sitemap were inspected with verification disabled for research only. No original public call with its official documents, application window, requirements or syllabus was verified, so no scraper or catalogue record was added. The earlier catalogue audit found no matching records, which does not establish an absence of vacancies."
+      "otherNoticeUrls": [
+        "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20231123-oferta-de-empleo-para-desempleados.aspx",
+        "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20240917-oferta-empleo-tecnico-vivero-empresarial-agricola.aspx",
+        "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20241011-ofertas-de-empleo-lea-artibai.aspx"
+      ],
+      "relatedBulletinIndexUrl": "https://www.bizkaia.eus/eu/bao/emaitzak?_IYBIWBCC_bdate=20260713&_IYBIWBCC_bnum=131&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "The directory-listed municipal site has a Trabajo service page and a municipal sitemap (sitemap0.xml). On 16 December 2026 the sitemap and four employment-related municipal news pages returned HTTP 200 with certificate verification disabled; standard TLS verification still failed. The 25 January 2024 municipal Administrativo notice links only to a Lanbide offer, which remains inaccessible from this environment. Three previously unrecorded news pages dated 23 November 2023, 17 September 2024 and 11 October 2024 link to downloadable PDF job posters for Lanbide or Lea-Artibai regional offers, not original Gizaburuaga public calls or bases. The official Bizkaia bulletin index for 13 July 2026 lists a provincial announcement about provision of the shared Ispaster-Gizaburuaga Secretaría-Intervención post; the official BOPV resolution of 23 May 2024 (https://www.euskadi.eus/bopv2/datos/2024/05/2402476a.pdf) confirms the post belongs to a grouping headed in Ispaster. The Bizkaia bulletin page and linked PDF presented a human-verification challenge during this review, so the complete 2026 notice, terms and documents could not be checked. These findings do not establish an independently verifiable municipal public call with official documents, application window, requirements or syllabus, so no scraper or catalogue record was added. The earlier catalogue audit found no matching records; that is partial-presence evidence only."
     }
   },
   {
