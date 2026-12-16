@@ -23417,15 +23417,16 @@
       "candidates": []
     },
     "officialEmploymentUrl": "https://www.balmaseda.eus/es-ES/Servicios/Trabajo/Paginas/Ofertapublicadeempleo.aspx",
-    "siteCheckedAt": "2026-12-14",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.balmaseda.eus/es-ES/Servicios/Trabajo/Paginas/Ofertapublicadeempleo.aspx",
-      "outcome": "municipal-page-stale-bob-bases-inaccessible",
+      "outcome": "official-bob-bases-verified-municipal-page-stale",
       "boeCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25685",
       "bobBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/01/II-6209_cas.pdf",
+      "bobBasesSha256": "6db3b0ef1681932fce6bb7142fad0e696f342ec990d32e310af808cfd1b83221",
       "ivapSummaryUrl": "https://www.ivap.euskadi.eus/empleo_publico/peona-operarioa/webivap00-a3lanesk/es/",
-      "note": "The directory-listed municipal homepage returned HTTP 200 on 14 December 2026. Its Empleo, Empresas y Vivienda page links to this municipal Oferta pública de empleo page, which also returned HTTP 200 but says 'Actualmente no hay ninguna Oferta Pública de Empleo.' That statement is inconsistent with official BOE-A-2026-25685, published 7 December 2026, which verifies a call for two fixed-labour Peón/a-Operario/a posts by concurso-oposición in turno libre/estabilización and specifies 20 working days from the day after BOE publication for applications. The official IVAP listing also identifies the municipality and links the BOB 231/2026 bases at the URL above. Fetching that BOB URL on 14 December returned HTTP 200 text/html with a human-verification challenge, not the PDF, so the original bases, full requirements and syllabus could not be checked. The municipal page does not list this call and cannot support a reliable listing scraper. No scraper or new call record was added. The earlier no-link-found employmentDiscovery and aggregate recordEvidence are historical partial snapshots, not proof of no vacancies or complete coverage."
+      "note": "On 16 December 2026 the municipal Oferta pública de empleo page still returned HTTP 200 and said 'Actualmente no hay ninguna Oferta Pública de Empleo', despite the official BOE-A-2026-25685 call for two fixed-labour Peón/a-Operario/a posts by concurso-oposición, published 7 December 2026. The BOB 231/2026 consolidated bases (II-6209, 1 December) were retrieved as an HTTP 200 application/pdf with a browser user agent and verified by SHA-256 above. They specify group AP, certificado de escolaridad, a current class B driving licence, a 20-euro examination fee, and PL1 without a mandatory date; Annex I contains ten syllabus topics. The BOE and bases set an application period of 20 working days from the day after BOE publication; no absolute closing date is inferred. The same BOB URL still returned HTTP 200 human-verification HTML with an ordinary curl user agent, so document fetching through the shared scraper client is unverified. The municipal page omits this call and supplies no reliable listing. No scraper or new call record was added. The earlier no-link-found employmentDiscovery and aggregate recordEvidence remain historical partial snapshots, not proof of no vacancies or complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
