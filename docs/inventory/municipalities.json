@@ -16457,12 +16457,14 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T23:18:10Z",
+      "reviewedAt": "2026-12-16T20:33:28Z",
       "url": "https://www.aia.eus/",
-      "outcome": "robots-restricted-historical-bases-verified",
+      "outcome": "robots-restricted-historical-bases-and-boe-call-verified",
       "robotsUrl": "https://www.aia.eus/robots.txt",
       "basesUrl": "https://www.aia.eus/documents/1653150/32707121/Bases%2Bgenerales%2By%2Bespec%C3%ADficas%2Blimpiadoras%2B2023.pdf/f71f93d5-7267-f4ae-db02-580b00a37cce",
-      "note": "The official directory identifies www.aia.eus as the municipal website. Its robots.txt returned HTTP 200 and explicitly disallows ChatGPT-User from /; no further site crawling was performed after that rule was read. A municipal PDF fetched concurrently with the robots check returned HTTP 200. It contains decree 197/2022 of 23 December 2022 and general and specific bases for three cleaner posts in the exceptional stabilization process, with 92%, 70% and 52% schedules. This verifies a historical municipal call and its bases, but not a current opening, an absolute application deadline, or a usable listing for ongoing collection. No scraper or call was added; full employment coverage remains unverified."
+      "boeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-21250",
+      "withdrawalUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20717",
+      "note": "The official directory identifies www.aia.eus as the municipal website. Its robots.txt again returned HTTP 200 on 16 December 2026 and explicitly disallows ChatGPT-User from /; no municipal page crawling was performed. A municipal PDF fetched during the prior review contains decree 197/2022 of 23 December 2022 and general and specific bases for three cleaner posts in the exceptional stabilization process, with 92%, 70% and 52% schedules. A newly verified BOE notice (BOE-A-2023-21250, published 14 October 2023) identifies the same three cleaner posts plus one multiple duties operative post, all by concurso, and cites the full bases in Gipuzkoa bulletin 247 of 30 December 2022 with a correction in bulletin 139 of 18 July 2023. It gave a 20-working-day application period after publication. BOE-A-2023-20717 withdrew the earlier 30 May 2023 notice; that withdrawn notice must not be counted as a separate call. The operative bases and a current municipal employment listing were not accessible or independently read. These historical documents do not establish a current opening, an absolute application deadline, or complete coverage. No scraper or catalogue call was added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
