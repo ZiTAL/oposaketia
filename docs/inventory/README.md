@@ -3040,6 +3040,13 @@ argitaratu zirela dio, eta eskabideak BOEko argitalpenaren biharamunetik 20
 egun baliodunez aurkezteko epea ezartzen du. GAOren `robots.txt` eskaera
 mantentze-orrira birbideratu da; ez dira oinarriak irakurri.
 
+2026-12-16ko jarraipenean udalaren `robots.txt` fitxategiak `/` bidea
+debekatzen jarraitzen du. [IVAPen fitxa ofizialak](https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/admin_intervencion/es_def/index.shtml)
+aurreko deialdiaren [GAOko oinarrien PDFaren esteka zehatza](https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/10/28/c2606866.pdf)
+ematen du. GAOren `robots.txt` fitxategiak orain `ChatGPT-User` erabiltzaileari
+`/` bidea espresuki debekatzen dio; hortaz, PDFa ez da irakurri. Ez da beste
+deialdirik egiaztatu.
+
 Ez da azken egun absoluturik, sarbide-baldintzarik, gai-zerrendarik edo gaur
 egungo izen-ematearen egoerarik ondorioztatu. Udal-webgunearen estaldura ere
 ez dago egiaztatuta; Azkoitia `pending` mantendu da, scraper eta katalogoko

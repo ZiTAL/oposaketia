@@ -16508,12 +16508,14 @@
       "error": "robots.txt no permite www.azkoitia.eus/"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T09:18:00Z",
+      "reviewedAt": "2026-12-16T21:15:00Z",
       "url": "https://azkoitia.eus/udala/lan-eskaintza/12812-liburutegiko-teknikari-laguntzailea-tecnico-a-auxiliar-de-biblioteca",
-      "outcome": "municipal-robots-restricted-boe-call-verified-bases-unavailable",
+      "outcome": "municipal-and-bulletin-robots-restricted-boe-call-verified-bases-unavailable",
       "robotsUrl": "https://www.azkoitia.eus/robots.txt",
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23805",
-      "note": "An indexed page on the directory-listed municipal domain identifies a Lan eskaintza section, but the page was not fetched: www.azkoitia.eus/robots.txt returned HTTP 200 and User-agent: * disallows /. The official BOE notice BOE-A-2026-23805 was retrieved directly (HTTP 200): published 2026-11-13, it verifies one open-turn Administrative Officer for Intervention post by concurso-oposicion. It cites full bases in Gipuzkoa bulletin 206 of 2026-10-28 and sets an application period of 20 working days from the day after BOE publication. The bulletin host's robots.txt redirected to a maintenance page, so the full bases could not be read. No absolute deadline, eligibility requirement, syllabus, current open status or complete municipal coverage was inferred; no scraper or catalogue record was added."
+      "basesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/10/28/c2606866.pdf",
+      "officialEmploymentRecordUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/admin_intervencion/es_def/index.shtml",
+      "note": "Follow-up 2026-12-16: the municipal robots.txt still returns HTTP 200 and User-agent: * disallows /, so the indexed Lan eskaintza pages remain unread. IVAP's official employment record identifies the exact Gipuzkoa bulletin bases PDF for the previously verified Administrative Officer for Intervention call (BOE-A-2026-23805); this is the same call, not a new one. The bulletin host's robots.txt now returns HTTP 200 and explicitly disallows / for ChatGPT-User, so the full bases PDF was not fetched or verified. The BOE notice verifies one open-turn post by concurso-oposicion, cites bulletin 206 of 2026-10-28 and specifies 20 working days from the day after its 2026-11-13 publication. No new call, absolute deadline, full eligibility requirements, syllabus or complete municipal coverage was verified; no scraper or catalogue record was added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
