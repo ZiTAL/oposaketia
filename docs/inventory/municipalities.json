@@ -22254,11 +22254,11 @@
     "name": "Mendexa",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48063",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": ["mendexa-ota-2026"],
+    "sourceIds": ["mendexa-ota-2026", "mendexa-ota-2023"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -22270,7 +22270,7 @@
       "candidates": []
     },
     "officialEmploymentUrl": "https://www.mendexa.net/es-ES/Noticias/Paginas/20260331-taoko-langile-bi-kontratatzeko-deialdia.aspx",
-    "siteCheckedAt": "2026-12-08",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
       "reviewedAt": "2026-12-08",
       "url": "https://www.mendexa.net/es-ES/Noticias/Paginas/20260331-taoko-langile-bi-kontratatzeko-deialdia.aspx",
@@ -22281,7 +22281,15 @@
       "noticeSha256": "d592cb5b28380d3d1a65a3b4db56925bc518b68beeb0a85200dba47a11fc5437",
       "applicationFormUrl": "https://www.mendexa.net/es-ES/Noticias/Documents/20260331-eskaera-orria.pdf",
       "applicationFormSha256": "8d221ad2552a7a496e07cd47c511a49d3c0b36a7847e9a2a4dbcaa16481b0f64",
-      "note": "The municipal homepage, robots.txt, sitemap, news archive, 31/03/2026 call page and linked PDF documents were directly accessible over HTTPS. The sitemap exposed the call page despite earlier generic discovery finding no employment link. The official one-page scanned notice, verified by PDF signature and SHA-256 and read visually, confirms two summer 2026 OTA-TAO workers and a job pool; it states alternative school qualifications, knowledge of Basque without a specified level, CV assessment and interview. The call page and notice agree on applications from 1 to 22 April 2026. The notice has no syllabus and the application period is closed. The separate form is not selection rules. The news archive mixes categories and other employers; the focused scraper covers only this call, not the entire municipal employment output, current vacancies, or present validity of the pool. The earlier recordEvidence remains a historical catalogue snapshot."
+      "note": "The municipal homepage, robots.txt, sitemap, news archive, 31/03/2026 call page and linked PDF documents were directly accessible over HTTPS. The sitemap exposed the call page despite earlier generic discovery finding no employment link. The official one-page scanned notice, verified by PDF signature and SHA-256 and read visually, confirms two summer 2026 OTA-TAO workers and a job pool; it states alternative school qualifications, knowledge of Basque without a specified level, CV assessment and interview. The call page and notice agree on applications from 1 to 22 April 2026. The notice has no syllabus and the application period is closed. The separate form is not selection rules. The news archive mixes categories and other employers; the focused scraper covers only this call, not the entire municipal employment output, current vacancies, or present validity of the pool. The earlier recordEvidence remains a historical catalogue snapshot.",
+      "coverageFollowup": {
+        "reviewedAt": "2026-12-16",
+        "outcome": "verified-additional-historical-municipal-call",
+        "callPageUrl": "https://www.mendexa.net/es-ES/Noticias/Paginas/20230403-contratacion-de-dos-trabajadores-de-ota-2023.aspx",
+        "noticeUrl": "https://www.mendexa.net/es-ES/Noticias/Documents/20230403-ota-iragarkia.pdf",
+        "noticeSha256": "1cbe88c3adf9ce266db7de4a9c43d69a175054bdad634856ba94fb970236520b",
+        "note": "The municipal sitemap and paginated news archive were checked again. The 03/04/2023 page links a one-page municipal PDF, directly retrieved with a PDF signature, verified by SHA-256 and read visually. It confirms two temporary OTA-TAO workers for 01/06/2023–30/09/2023, applications from 1 to 25 April 2023, alternative school qualifications, knowledge of Basque without a specified level, CV assessment and interview. No syllabus is published. This is a separate closed historical call; its scraper checks the municipal page and pinned notice. No other employment-like municipal news item was found in the 2024–2026 sitemap or first seven archive pages. Older calls, BOB publications, present vacancies and present validity of any pool remain outside this coverage. The repository OfficialClient fetched both the 2023 and 2026 calls successfully on this review; the inventory audit matched two Mendexa records in that focused catalogue. A separate Python client needed certificate verification disabled because its local trust store lacked the issuing chain."
+      }
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

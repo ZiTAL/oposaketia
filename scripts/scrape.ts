@@ -58,6 +58,7 @@ import {scrapeBermeoSecretary2025} from './scrapers/bermeo-secretary-2025';
 import {scrapeMuskizArchitect2026} from './scrapers/muskiz-architect-2026';
 import {scrapeIspasterCleaner2023} from './scrapers/ispaster-cleaner-2023';
 import {scrapeMendexaOta2026} from './scrapers/mendexa-ota-2026';
+import {scrapeMendexaOta2023} from './scrapers/mendexa-ota-2023';
 import {scrapeMenakaStabilization2023} from './scrapers/menaka-stabilization-2023';
 import {scrapeMuxikaPools2021} from './scrapers/muxika-pools-2021';
 import {scrapeBusturiaAnimador2025} from './scrapers/busturia-animador-2025';
@@ -577,6 +578,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'muskiz-architect-2026':()=>scrapeMuskizArchitect2026(client,now),
           'ispaster-cleaner-2023':()=>scrapeIspasterCleaner2023(client,now),
           'mendexa-ota-2026':()=>scrapeMendexaOta2026(client,now),
+          'mendexa-ota-2023':()=>scrapeMendexaOta2023(client,now),
           'menaka-stabilization-2023':()=>scrapeMenakaStabilization2023(client,now),
           'muxika-pools-2021':()=>scrapeMuxikaPools2021(client,now),
           'busturia-animador-2025':()=>scrapeBusturiaAnimador2025(client,now),
