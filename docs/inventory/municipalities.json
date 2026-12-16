@@ -21015,13 +21015,19 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://ermua.egoitzaelektronikoa.eus/board/9753e838-f59b-11de-b600-00237da12c6a/",
-      "outcome": "official-board-found-original-call-documents-not-verified",
+      "outcome": "official-historical-call-found-bases-not-reliably-machine-accessible",
       "municipalReferralUrl": "https://www.ermua.eus/es/personal-ayuntamiento",
       "alternativeBoardUrl": "https://abiapuntu.ermua.eus/abiapuntu/Tablon.aspx",
       "exampleProceedingUrl": "https://ermua.egoitzaelektronikoa.eus/preview-document/dbef7b50-89b9-4a43-ab03-fadf7f6328eb",
-      "note": "The municipal Personal al servicio del Ayuntamiento page explicitly refers public-employment offers to the Abiapuntu notice board; its Gestión de personas page also links the electronic office's Oferta pública de empleo board. Direct HTTPS requests to www.ermua.eus returned HTTP 403 (Cloudflare) and Abiapuntu returned a proxy HTTP 502 in this environment. The electronic office board returned HTTP 200 on 8 December 2026 and listed ten recent employment-category documents, followed by a Wicket/AJAX 'Mostrar más' control. These were later-stage notices for selection processes, including file 11713/2025 for eight administrative posts; the linked example is an official PDF preview page for first-exercise results and the second-exercise notice, with a CSV verification code. The visible first page did not contain the original call announcement or bases, and the older notices behind pagination were not verified. Thus no application period, requirements, syllabus, current vacancy status, or complete call record can be derived safely, and no scraper or catalogue call was added. The nine Euskadi catalogue name matches are partial evidence, not proof of municipal portal coverage."
+      "officialCallNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4318",
+      "officialListingUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/ermua_admin_bob4/es_def/index.shtml",
+      "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/01/08/II-7683_cas.pdf",
+      "officialExpansionUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/19/II-2566_cas.pdf",
+      "basesSha256": "36101491a4275ee728ade497be40f13bfa5b5e5484366e4570892729e5135785",
+      "expansionSha256": "57b76bfe5c2382e8a2822d999b6bf92729d4fdd555e16c276a5b02517e554b9b",
+      "note": "The municipal Personal al servicio del Ayuntamiento page refers public-employment offers to Abiapuntu, while Gestión de personas links the electronic office's Oferta pública de empleo board. On 8 December 2026 that board showed later-stage notices, including file 11713/2025 for administrative posts, but not original bases on its visible first page; Abiapuntu returned a proxy HTTP 502 and direct municipal HTTPS requests returned HTTP 403. Follow-up found a specific historical call: BOE-A-2026-4318 confirms seven Administrativo/a posts by open-turn concurso-oposición, with twenty working days for applications after its publication on 25 February 2026. Euskadi's official listing gives 26 February to 26 March 2026, group C1, Bachiller/second-degree vocational training or equivalent, and mandatory Basque PL2/B2. The original BOB 4/2026 bases (II-7683) were fetched as a 597,258-byte PDF with a browser user agent, SHA-256 above; BOB 92/2026 (II-2566), SHA-256 above, adds one post, explicitly making eight in the same process. Both BOB URLs returned HTTP 200 human-verification HTML instead of PDF to the scraper's undici user agent. The original bases and amendment therefore cannot be reliably reverified by the current official PDF client, so no scraper or catalogue call was added. The application period is closed; these documents do not establish the final outcome or other current vacancies. The nine Euskadi catalogue name matches are partial evidence only."
     }
   },
   {
