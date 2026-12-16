@@ -7,6 +7,7 @@ import {parseAbantoList,parseAbantoDetail}from'../scripts/scrapers/abanto-zierbe
 import {parseBoucauCcas,PAGE as BOUCAU_PAGE,OFFERS as BOUCAU_OFFERS}from'../scripts/scrapers/boucau-ccas';
 import {parseZierbenaOperario2026,INDEX as ZIERBENA_INDEX,PAGE as ZIERBENA_PAGE}from'../scripts/scrapers/zierbena-operario-2026';
 import {parseSopuertaArchitect2023,BASES as SOPUERTA_BASES}from'../scripts/scrapers/sopuerta-architect-2023';
+import {parseTruciosAuxAdmin2023,BASES as TRUCIOS_BASES,BOE as TRUCIOS_BOE}from'../scripts/scrapers/trucios-aux-admin-2023';
 import {parseArratzuServices2025,INDEX as ARRATZU_INDEX,PAGE as ARRATZU_PAGE,BASES as ARRATZU_BASES}from'../scripts/scrapers/arratzu-services-2025';
 import {parseZiortzaBolibarMuseum2019,INDEX as ZIORTZA_INDEX,PAGE as ZIORTZA_PAGE,BASES as ZIORTZA_BASES,TEMARIO as ZIORTZA_TEMARIO}from'../scripts/scrapers/ziortza-bolibar-museum-2019';
 import {parseBerrizServices2026,INDEX as BERRIZ_INDEX,PAGE as BERRIZ_PAGE}from'../scripts/scrapers/berriz-services-2026';
@@ -73,6 +74,19 @@ test('Sopuerta imports only the documented historical architect call',()=>{
  assert.throws(()=>parseSopuertaArchitect2023(html.replace(SOPUERTA_BASES,'/other.pdf'),bases,sha,now));
  assert.throws(()=>parseSopuertaArchitect2023(html,bases,'0'.repeat(64),now));
  assert.throws(()=>parseSopuertaArchitect2023(html,bases.replace('1 plaza','2 plazas'),sha,now));
+});
+test('Trucios requires its official fiche, BOE notice and fixed correction PDF',()=>{
+ const page=`<body><h1>auxiliar administrativo</h1><p>21/04/2023 - 22/05/2023</p><p>AYUNTAMIENTO DE TRUCIOS</p><p>Nº Plazas: 1</p><a href="${TRUCIOS_BASES}">BASES</a></body>`;
+ const boe='<body>BOE-A-2023-9671 Ayuntamiento de Trucíos Una plaza de Auxiliar Administrativo, perteneciente al grupo de clasificación profesional C, subgrupo C-2, de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre. «Boletín Oficial de Bizkaia» número 236</body>';
+ const sha='d5a1f634ded9b326379dc9d41ce2c25ac5509815f675606e9e0aa0a32d43b66b';
+ const call=parseTruciosAuxAdmin2023(page,boe,sha,now);
+ assert.equal(call.organization,'Ayuntamiento de Trucios-Turtzioz');assert.equal(call.places,1);
+ assert.equal(call.deadline,'2023-05-22');assert.equal(call.status,'Cerrada');
+ assert.deepEqual(call.documents.map(doc=>doc.url),[TRUCIOS_BOE,TRUCIOS_BASES]);
+ assert.deepEqual(call.topics,[]);
+ assert.throws(()=>parseTruciosAuxAdmin2023(page.replace(TRUCIOS_BASES,'/other.pdf'),boe,sha,now));
+ assert.throws(()=>parseTruciosAuxAdmin2023(page,boe.replace('Una plaza','Dos plazas'),sha,now));
+ assert.throws(()=>parseTruciosAuxAdmin2023(page,boe,'0'.repeat(64),now));
 });
 test('Arratzu requires the municipal call and corrected bases while keeping the expired call closed',()=>{
  const index=`<a href="${ARRATZU_PAGE}">Oficial de servicios múltiples</a>`;

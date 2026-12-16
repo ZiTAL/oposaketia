@@ -255,6 +255,7 @@ import {scrapeUgaoPools2026} from './scrapers/ugao-pools-2026';
 import {scrapeGatikaPeon2026} from './scrapers/gatika-peon-2026';
 import {scrapeZeanuriPeoi2022} from './scrapers/zeanuri-peoi-2022';
 import {scrapeSopuertaArchitect2023} from './scrapers/sopuerta-architect-2023';
+import {scrapeTruciosAuxAdmin2023} from './scrapers/trucios-aux-admin-2023';
 import {scrapeBarrikaArchitect2024} from './scrapers/barrika-architect-2024';
 import {scrapeAreatzaOficios2022} from './scrapers/areatza-oficios-2022';
 import {scrapeIgorreAuxAdmin2022} from './scrapers/igorre-aux-admin-2022';
@@ -379,6 +380,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'gernika-aux-admin-2023':()=>scrapeGernikaAuxAdmin2023(client,now),
           'zeanuri-peoi-2022':()=>scrapeZeanuriPeoi2022(client,now),
           'sopuerta-architect-2023':()=>scrapeSopuertaArchitect2023(client,now),
+          'trucios-aux-admin-2023':()=>scrapeTruciosAuxAdmin2023(client,now),
           'barrika-architect-2024':()=>scrapeBarrikaArchitect2024(client,now),
           'areatza-oficios-2022':()=>scrapeAreatzaOficios2022(client,now),
           'igorre-aux-admin-2022':()=>scrapeIgorreAuxAdmin2022(client,now),

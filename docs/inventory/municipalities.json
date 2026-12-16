@@ -23274,12 +23274,14 @@
     "name": "Trucios-Turtzioz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48087",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "trucios-aux-admin-2023"
+    ],
+    "note": "2023ko administrari laguntzailearen deialdi historikoa Euskadiko fitxan, BOEn eta BOBeko zuzenketa eskaneatuan egiaztatuta; udal-enpleguaren estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -23290,19 +23292,26 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14T08:59:37Z",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.turtzioz.org/",
-      "outcome": "official-site-inaccessible-no-verified-current-call",
-      "note": "The official local-entity directory identifies www.turtzioz.org as the municipal website. BOE-A-2023-9671 confirms a historical Auxiliar Administrativo selection call and explicitly names that website and its notice board for later announcements; it points to the bases in BOB 236/2022 and correction in BOB 247/2022. The BOB 102/2024 official index also lists a later admitted-applicants notice for an Auxiliar Administrativo/a selection process. On 14 December 2026, direct HTTPS requests to the municipal site and egoitza.turtzioz.org failed certificate validation, and the web reader could not open either site. An insecure diagnostic request reached the municipal home page, but cannot establish a dependable employment listing or linked official documents for a scraper. No current open call, complete site coverage, or absence of vacancies is inferred; no scraper or call is added.",
+      "outcome": "official-site-inaccessible-historical-call-verified-elsewhere",
+      "note": "The official local-entity directory identifies www.turtzioz.org as the municipal website. BOE-A-2023-9671 confirms one historical Auxiliar Administrativo C2 labour post by free-turn merit competition; it names that website and its notice board for later announcements and points to specific bases in BOB 236/2022 and a correction in BOB 247/2022. A previously missed official Euskadi employment record was readable on 16 December 2026 and identifies one Auxiliar Administrativo place, ESO or equivalent, and applications 21/04/2023–22/05/2023. It links an official 33-page BOB 247/2022 PDF of corrected general bases; the PDF returned real bytes with SHA-256 d5a1f634ded9b326379dc9d41ce2c25ac5509815f675606e9e0aa0a32d43b66b, but its body is scanned. The specific BOB 236/2022 bases were not directly verified, so no syllabus or further requirements are imported. The BOB 102/2024 official index also lists a later admitted-applicants notice for an Auxiliar Administrativo/a selection process. On 14 December 2026, direct HTTPS requests to the municipal site and egoitza.turtzioz.org failed certificate validation, and the web reader could not open either site. An insecure diagnostic request reached the municipal home page, but cannot establish a dependable employment listing. The new scraper is limited to the closed 2023 call; no current open call, complete site coverage, or absence of vacancies is inferred.",
       "boeCallUrl": "https://boe.es/diario_boe/txt.php?id=BOE-A-2023-9671",
+      "historicalAuxiliaryUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/trucios_aux_admini/es_def/index.shtml",
+      "historicalAuxiliaryBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/trucios_aux_admini/es_def/BASESTrucios.pdf",
+      "historicalAuxiliaryBasesSha256": "d5a1f634ded9b326379dc9d41ce2c25ac5509815f675606e9e0aa0a32d43b66b",
       "bobIndexUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20240528&_IYBIWBCC_bnum=102&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
       "electronicSeatUrl": "https://egoitza.turtzioz.org/"
     },
+    "officialEmploymentUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/trucios_aux_admini/es_def/index.shtml",
+    "siteCheckedAt": "2026-12-16",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-16",
+      "calls": 1,
+      "sourceIds": [
+        "trucios-aux-admin-2023"
+      ],
+      "matching": "Focused inventory audit against the single-call Trucios Auxiliar Administrativo scrape export; observed record proves partial presence only, not municipal or catalogue coverage."
     }
   },
   {
