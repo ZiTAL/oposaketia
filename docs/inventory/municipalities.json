@@ -23662,16 +23662,25 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "officialEmploymentUrl": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-zalla-tecnicoa-de-deporte/webivap00-a3lanesk/es/",
-    "siteCheckedAt": "2026-12-14",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-zalla-tecnicoa-de-deporte/webivap00-a3lanesk/es/",
       "outcome": "official-historical-call-verified-bob-bases-inaccessible",
       "municipalBoardUrl": "https://sac-old.zalla.eus/siac/Tablon.aspx",
       "currentMunicipalSedeUrl": "https://sac.zalla.eus/info.0",
       "boeCallUrl": "https://www.boe.es/boe/dias/2026/08/19/pdfs/BOE-A-2026-17921.pdf",
       "bobBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/08/12/II-4325_cas.pdf",
-      "note": "The official IVAP employment listing returned HTTP 200 on 14 December 2026. It identifies a Zalla sports technician A2 call for one post, lists the application period as 20 July to 17 September 2026, and links the BOB bases. The official BOE-A-2026-17921 PDF was readable through the web source and confirms one Técnico/a de deporte post by open-turn concurso-oposición; it says applications run for 20 working days after its 19 August 2026 publication. These two official application-period descriptions differ, so no exact deadline is adopted here. The BOB 152/2026 bases URL returned HTTP 200 text/html containing a human-verification challenge, rather than a PDF; the original bases, complete requirements and syllabus could not be verified. Direct HTTPS requests to the directory-listed municipal site (www.zalla.eus), its current electronic office (sac.zalla.eus) and old notice board (sac-old.zalla.eus) failed TLS certificate verification in this environment. A web-indexed snapshot of the old board shows only two 2023 employment notices, and a snapshot of the current office shows newer employment notices, but neither supplies a directly accessible, reliable call listing here. No scraper or new call record was added. The November employmentDiscovery failure and aggregate recordEvidence are historical partial snapshots, not proof of no other calls or complete coverage."
+      "additionalOfficialCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/administrativosas/zalla/webivap00-a3lanesk/es/",
+      "additionalBoeCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-4462",
+      "additionalBobBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/02/25/II-913_cas.pdf",
+      "newBobNoticeUrls": [
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6520_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6511_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6506_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6504_cas.pdf"
+      ],
+      "note": "The official IVAP employment listing returned HTTP 200 on 14 December 2026. It identifies a Zalla sports technician A2 call for one post, lists the application period as 20 July to 17 September 2026, and links the BOB bases. The official BOE-A-2026-17921 PDF was readable through the web source and confirms one Técnico/a de deporte post by open-turn concurso-oposición; it says applications run for 20 working days after its 19 August 2026 publication. These two official application-period descriptions differ, so no exact deadline is adopted here. The BOB 152/2026 bases URL returned HTTP 200 text/html containing a human-verification challenge, rather than a PDF; the original bases, complete requirements and syllabus could not be verified. Direct HTTPS requests to the directory-listed municipal site (www.zalla.eus), its current electronic office (sac.zalla.eus) and old notice board (sac-old.zalla.eus) failed TLS certificate verification in this environment. A web-indexed snapshot of the old board shows only two 2023 employment notices, and a snapshot of the current office shows newer employment notices, but neither supplies a directly accessible, reliable call listing here. On 16 December 2026 the official IVAP listing for two Zalla Administrativos/as posts (2025) was readable, and official BOE-A-2025-4462 confirms two open-turn concurso-oposición posts; its linked BOB bases returned a human-verification page, so their full requirements and syllabus were not verified. An independent index of the 15 December 2026 BOB names four new Zalla notices: one Auxiliar Administrativo/a post (II-6520), one Arquitecto/a Técnico/a post (II-6511), a temporary Subalterno pool (II-6506), and one Administrativo/a post (II-6504). Their linked official BOB URLs all returned human-verification pages rather than readable PDFs; these are indexed leads, not verified bases or extracted requirements, deadlines or syllabus. The municipal employment page redirected to SharePoint authentication even with TLS verification disabled, and the current electronic office timed out. No scraper or new call record was added. The November employmentDiscovery failure and aggregate recordEvidence are historical partial snapshots, not proof of no other calls or complete coverage."
     }
   },
   {
