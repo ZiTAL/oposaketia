@@ -23094,13 +23094,17 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
+      "reviewedAt": "2026-12-16",
       "url": "https://udala.sopela.eus/empleo-publico/",
       "outcome": "official-employment-page-documents-unverified",
       "oppositionPortalUrl": "https://sopela.convoca.online/",
       "secondaryCallUrl": "https://www.euskadi.eus/empleo_publico/ayuntamiento-de-sopela-subalternoa/web01-sedeopec/es/",
       "basesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/08/04/II-4173_cas.pdf",
-      "note": "The municipal Empleo Público page returned HTTP 200 on 14 December 2026 and links to the municipality's Convoca opposition portal. Its visible process cards are dated November 2023; the sampled Oficial and Peón detail pages describe expired application periods without linking original bases. The Convoca landing page also returned HTTP 200, but the fetched HTML is a JavaScript template with unresolved process fields, so no calls or documents could be verified from it. The official Euskadi employment record identifies a Sopela Subalterno/a call with an application period of 18/09/2026–16/10/2026 and links the bases to the Bizkaia official gazette. That gazette PDF URL returned an HTML anti-bot challenge rather than PDF bytes, so the original bases, requirements and syllabus were not verified. The 2026 period has expired; no current open call, document-backed scraper or complete municipal coverage is asserted. The earlier discovery fetch failure and 13 Euskadi matching records are historical partial snapshots, not proof of no vacancies or complete coverage."
+      "additionalCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20338",
+      "additionalCallRecordUrl": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-sopela-tecnicoa-superior/webivap00-a2enpleg/es/",
+      "additionalBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/23/II-4865_cas.pdf",
+      "postProvisionNoticeUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2605020a.shtml",
+      "note": "The municipal Empleo Público page returned HTTP 200 on 14 December 2026 and still showed only November 2023 process cards on 16 December. Its sampled Oficial and Peón detail pages describe expired application periods without linking original bases. The linked Convoca portal's fetched HTML remains a JavaScript template with unresolved process fields, so no calls or documents can be verified from it. The official Euskadi employment record identifies a Sopela Subalterno/a call with an application period of 18/09/2026–16/10/2026, but its linked Bizkaia gazette PDF returned an HTML anti-bot challenge rather than bases. A previously missed turno libre Técnico/a Superior call is confirmed by BOE-A-2026-20338 (published 30/09/2026) and the official IVAP record (01/10/2026–29/10/2026); the IVAP-linked BOB bases PDF, II-4865_cas.pdf, also returned a human verification challenge instead of PDF bytes. The BOPV notice of 24/11/2026 concerns provision of an Area de Personal post by merit competition, not new public entry; its bases are cited as BOB 217 of 11/11/2026. The two verified public-entry application periods have expired. No original bases, syllabus, current open call, document-backed scraper or complete municipal coverage is asserted. The earlier discovery fetch failure and 13 Euskadi matching records are historical partial snapshots, not proof of no vacancies or complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
