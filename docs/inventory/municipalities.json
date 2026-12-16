@@ -20905,12 +20905,12 @@
     "name": "Elorrio",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "48032",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["elorrio-library-technician-2026"],
+    "note": "Udalaren enplegu-ataria eta 2026ko liburutegiko teknikariaren deialdi historikoaren oinarriak eta bi zuzenketak egiaztatuta. Konektoreak plaza hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.833Z",
@@ -20929,15 +20929,23 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
-      "url": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-elorrio-arquitecto-tecnico-o-arquitecta-tecnica/webivap00-a3lanesk/es/",
-      "outcome": "official-historical-call-found-bases-not-reliably-machine-accessible",
+      "reviewedAt": "2026-12-16",
+      "url": "https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Empleo_publico/Paginas/default.aspx",
+      "outcome": "verified-single-historical-municipal-call-partial-coverage",
+      "libraryTechnicianUrl": "https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Empleo_publico/Paginas/2025-2026-tecnico-a-biblioteca.aspx",
+      "libraryTechnicianNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-962",
+      "libraryTechnicianBasesUrl": "https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Empleo_publico/20252026tecnicoabiblioteca/20260112-bases-y-convocatoria-pruebas-selectivas-funcionarios-as-2025-2026-cas.pdf",
+      "libraryTechnicianBasesSha256": "24c7ae59ee196e12f0945c3671e018abbd882a336e18d008b10b975b89e760a5",
+      "libraryTechnicianCorrectionUrls": ["https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Empleo_publico/20252026tecnicoabiblioteca/20260119-13-II-124_cas-correcion-de-errores.pdf", "https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Empleo_publico/20252026tecnicoabiblioteca/20260126-segunda-correccion-errores-cas.pdf"],
+      "libraryTechnicianCorrectionSha256": ["abd06f8c62cd1e0c4a62218f11e2070c321321048ef238dcbf4b5e9e7de88fc8", "08f969af237f489cdfaec996b582cb875761758d24b83cd10cad9d7bb6b4d67d"],
       "officialCallNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12572",
       "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/06/04/II-2999_cas.pdf",
       "basesSha256": "923e9a8ef881695dbcb450251f4cbf7fbecf0680b5d5a18e6616ad8f5c00830a",
       "municipalWebsiteUrl": "https://www.elorrio.eus/",
-      "note": "The official IVAP employment record returned HTTP 200 and links the BOB 104/2026 bases. BOE-A-2026-12572 confirms Elorrio's one open-turn technical architect post, published on 10 June 2026, with a relative application period of 20 working days. The BOB II-2999 PDF was retrieved as a PDF (HTTP 200, SHA-256 above) with a browser user agent and its first pages identify the municipal call, decree 335/2026, and the complete bases. IVAP records the historical application period as 11 June to 8 July 2026, now closed. A request using the scraper's undici user agent instead received an HTTP 200 human-verification HTML page at the same BOB PDF URL, so the existing PDF-verifying client cannot reliably ingest the bases. The municipality's directory-listed www.elorrio.eus site failed normal TLS certificate validation in this environment; its homepage was reachable only with certificate verification disabled and did not reveal a current employment listing in the fetched HTML. No scraper or catalogue call was added. The November no-link-found discovery and seven Euskadi catalogue matches are partial evidence, not proof of complete municipal coverage; other calls and current vacancies remain unreviewed."
-    }
+      "note": "Follow-up found the official municipal employment index accessible with the scraper's undici client over verified HTTPS. It lists the historical four-post call of BOE-A-2026-962: library technician, youth/sport technician, library administrator and registry administrator. The library-technician detail page links the complete BOB 6/2026 bases (II-37), BOB 9/2026 correction (II-124) and BOB 16/2026 second correction (II-294). All three municipal PDFs returned HTTP 200 with PDF signatures and extractable text; SHA-256 values above. BOE-A-2026-962 confirms one open-turn library-technician post by concurso-oposición and a relative 20-working-day application period. IVAP records the historic 19 January to 13 February 2026 period, now closed. The new scraper covers only this one post and verifies the municipal listing, detail page and all three PDFs; it does not calculate the deadline or extract requirements or syllabus. The other three posts and the June technical-architect call are not covered. The prior review of that architect call remains relevant: its BOB II-2999 PDF was served as human-verification HTML to the undici client, so no architect scraper was added. November discovery and seven Euskadi matches remain partial snapshots, not proof of complete coverage or a current vacancy."
+    },
+    "officialEmploymentUrl": "https://www.elorrio.eus/es-ES/Ayuntamiento/Secretaria/Empleo_publico/Paginas/default.aspx",
+    "siteCheckedAt": "2026-12-16"
   },
   {
     "id": "municipality-ereno",

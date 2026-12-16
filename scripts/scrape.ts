@@ -66,6 +66,7 @@ import {scrapeErrigoitiOperario2026} from './scrapers/errigoiti-operario-2026';
 import {scrapeTrapagaranAuxiliar2026} from './scrapers/trapagaran-auxiliar-2026';
 import {scrapeOrtuellaInnovation2026} from './scrapers/ortuella-innovation-2026';
 import {scrapeLezamaAparejador2022} from './scrapers/lezama-aparejador-2022';
+import {scrapeElorrioLibraryTechnician2026} from './scrapers/elorrio-library-technician-2026';
 import {scrapeSondikaOficios2025} from './scrapers/sondika-oficios-2025';
 import {scrapeZamudioAdministrativo2022} from './scrapers/zamudio-administrativo-2022';
 import {scrapeLoiuPolice2026} from './scrapers/loiu-police-2026';
@@ -562,6 +563,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           leioa:()=>scrapeLeioa(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           'zierbena-operario-2026':()=>scrapeZierbenaOperario2026(client,now),
+          'elorrio-library-technician-2026':()=>scrapeElorrioLibraryTechnician2026(client,now),
           'arratzu-services-2025':()=>scrapeArratzuServices2025(client,now),
           'ziortza-bolibar-museum-2019':()=>scrapeZiortzaBolibarMuseum2019(client,now),
           'usansolo-services-2026':()=>scrapeUsansoloServices2026(client,now),
