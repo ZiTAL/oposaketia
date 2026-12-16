@@ -16423,7 +16423,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Udalaren enplegu-orriak ez aurkitu mezua ematen du; 2024ko BOEko deialdia egiaztatu da, baina aipatutako oinarriak eta udal-enpleguaren estaldura egiteko daude.",
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Udalaren enplegu-orriak ez aurkitu mezua ematen du; egonkortze ataleko lau prozesu historikoen udal-agiriak eta 2024ko deialdiaren Gipuzkoako atari ofiziala egiaztatu dira. Oinarri osoak eta udal-enpleguaren estaldura egiteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.820Z",
@@ -16441,12 +16441,12 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T08:19:00Z",
+      "reviewedAt": "2026-12-16T21:12:52Z",
       "url": "https://www.ataun.eus/es/pagina/empleo",
-      "outcome": "employment-page-missing-historical-boe-call-verified",
+      "outcome": "employment-page-missing-historical-official-processes-verified",
       "robotsUrl": "https://www.ataun.eus/robots.txt",
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9011",
-      "note": "The official directory lists www.ataun.net, whose HTTPS certificate could not be validated in this review. The Ataun municipal site at www.ataun.eus was directly retrieved: robots.txt returned HTTP 200 with Disallow empty and Crawl-delay: 60; the Empleo page returned HTTP 200 but displayed “Ez dugu aurkitu bilatzen duzuna” (not found), while linking to a separate stabilization section. BOE-A-2024-9011 was retrieved directly (HTTP 200): it verifies one permanent multiple-services operative position, open concurso-oposicion, with a 20-working-day application period after its 4 May 2024 BOE publication. It cites full bases in Gipuzkoa bulletin 80 of 25 April 2024. The bulletin host returned a maintenance HTML page when its robots.txt was requested; those bases were not read. No absolute deadline, eligibility requirement or syllabus was inferred. This historical notice does not establish an open call or complete municipal employment coverage; no scraper or catalogue record was added."
+      "note": "The official directory lists www.ataun.net; its HTTPS certificate failed validation in the 2026-11-28 review. On 2026-12-16 www.ataun.eus/robots.txt returned HTTP 200 with Disallow empty and Crawl-delay: 60; the Empleo page again returned HTTP 200 with “Ez dugu aurkitu bilatzen duzuna” (not found). Its linked stabilization section exposes four historical process pages (multiple-services operative, library administrator, secretarial administrative assistant, cleaner). The municipal pages contain official PDF notices of provisional admitted/excluded lists for 2022 stabilization processes, not full bases or new application windows. A separate municipal menu link leads to the official Gipuzkoa portal entry https://uzt.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6594/0/15/ver for the 2024 multiple-services operative call. That entry identifies Ataungo Udala, cites the full bases in the Gipuzkoa bulletin of 25 April 2024, links BOE-A-2024-9011, and states registration 06/05/2024–31/05/2024. The bulletin PDF link could not be opened by the review tool; its robots.txt now disallows ChatGPT-User. The prior review had verified the BOE notice directly but had not verified the portal entry or inspected the stabilization PDFs. These historical pages do not establish an open call, readable full bases, eligibility requirements, a syllabus, or complete employment coverage. No scraper or catalogue record was added."
     }
   },
   {

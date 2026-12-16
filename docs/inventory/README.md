@@ -3000,10 +3000,28 @@ osoak 2024-04-25eko Gipuzkoako Aldizkari Ofizialaren 80. zenbakian daudela dio.
 [Aldizkariaren robots.txt](https://egoitza.gipuzkoa.eus/robots.txt) eskatu denean,
 mantentze-lanen HTML orria itzuli du; ez dira oinarriak irakurri.
 
-Deialdi historikoak ez du egungo izen-emate irekirik, azken egun absoluturik,
-titulazio-baldintzarik edo gai-zerrendarik egiaztatzen. Ataun `pending`
-mantendu da, scraper eta fitxa berririk gabe; udal-enpleguaren gainerako atalak
-eta deialdiak berrikusteko daude.
+BOEko ohar historikoak berak ez du egungo izen-emate irekirik, azken egun
+absoluturik, titulazio-baldintzarik edo gai-zerrendarik egiaztatzen.
+
+2026-12-16ko jarraipenean, enplegu-orriak «Ez dugu aurkitu bilatzen duzuna»
+mezua erakusten jarraitzen du. [Egonkortze-prozesuen
+atalak](https://www.ataun.eus/es/pagina/proceso-de-estabilizacion) lau prozesu
+historikoren orrietara eramaten du: zerbitzu anitzeko langilea, liburutegiko
+administraria, idazkaritzako administrari laguntzailea eta garbitzailea.
+Udal-orri horietan 2022ko hautaketa-prozesuetako onartuen eta baztertuen
+behin-behineko zerrenden PDF ofizialak daude; ez dira oinarri osoak edo
+izena emateko epe berriak.
+
+Udaleko menuko [zerbitzu anitzetako langilearen EPE
+estekak](https://uzt.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6594/0/15/ver)
+Gipuzkoako atari ofizialera eramaten du. Han Ataungo Udala identifikatuta
+dago, 2024-04-25eko oinarriak eta BOE-A-2024-9011 lotuta daude, eta
+2024-05-06tik 2024-05-31ra arteko izen-ematea ageri da. Aldizkariaren
+PDFa ezin izan da irakurri; oraingo `robots.txt` fitxategiak
+`ChatGPT-User` erabiltzailea debekatzen du. Eguneko deialdi irekirik edo
+oinarri oso eskuragarririk egiaztatu ez denez, Ataun `pending` mantendu da,
+scraper eta fitxa berririk gabe. Udal-webguneko 60 segundoko `Crawl-delay`
+muga ere indarrean dago.
 
 ## Azkoitia: udalaren robots muga eta 2026ko BOEko deialdia
 
