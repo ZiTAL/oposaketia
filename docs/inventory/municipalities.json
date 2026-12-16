@@ -21436,13 +21436,18 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://eudala.getxo.eus/OPE/MenuOPE.aspx?ChangeIdioma=CA&OpcionMNU_Llamado=534",
-      "outcome": "official-ope-listing-found-direct-access-unavailable",
+      "outcome": "official-call-identified-bases-access-blocked",
       "municipalLinkUrl": "https://www.getxo.eus/es/gobierno-abierto/portal-transparencianuevo/corporacion-organizacion-001",
       "currentProcessesUrl": "https://eudala.getxo.eus/ope/plazas.aspx?ChangeIdioma=CA&O=AG",
       "noticeboardUrl": "https://eudala.getxo.eus/webtablon/Menutablon.aspx",
-      "note": "The municipal transparency page links its 'Oferta Pública de Empleo del Ayuntamiento (OPE)' to the eudala.getxo.eus portal. A search-indexed rendering of the official portal shows a current-processes table with 30 entries across three pages and dates in 2026; the separate municipal electronic noticeboard includes an employment-selection section. The listing's 'vigentes' label does not establish an open application period. Direct TLS-verified curl requests from this worker to the OPE menu, current-processes page and robots.txt, and to the main site's robots.txt, all timed out after eight seconds without an HTTP response. The table's 'Más datos' actions did not expose stable document links in the indexed rendering, so no individual call, official bases, requirements, deadline or syllabus could be independently verified for a scraper. The existing 19 Euskadi catalogue matches show partial coverage from a separate official source, not verification of the full municipal OPE. Recheck direct portal access and linked documents before adding a municipal scraper; this review does not establish an absence of calls."
+      "callUrl": "https://eudala.getxo.eus/ope/documentacion.aspx?ChangeIdioma=CA&IdCod=02131&o=AG",
+      "ivapCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/getxo_varias_bob43_26_1/es_def/index.shtml",
+      "boeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15700",
+      "administrativeBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/03/04/II-1003_cas.pdf",
+      "specialistBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/03/04/II-997_cas.pdf",
+      "note": "The municipal transparency page links to the official OPE portal, whose current-processes table still lists 30 entries across three pages; 'vigentes' does not mean applications remain open. The municipal document table for code 02131 identifies 'Bases reguladoras y convocatoria' dated 4 March 2026, but exposes its download through an ASP.NET image-button postback rather than a stable document URL. The official BOE notice BOE-A-2026-15700 verifies a 2026 Getxo call for 25 Operario/a Especialista posts and 34 Administrativo/a posts (29 general and five disability-reserved), referring to BOB 43 of 4 March 2026. IVAP independently lists the same 59 posts with an application period of 20 July to 17 August 2026 and links separate BOB bases PDFs. Those PDFs returned a human-verification challenge rather than PDF bytes in this worktree; a municipal document postback redirected to an error page. TLS-verified requests to the municipal portal failed certificate-chain verification in this environment, while an exploratory request with verification disabled returned the document table. The bases, individual requirements and syllabus could not be independently checked, so no municipal scraper was added. The existing 19 Euskadi catalogue matches show partial presence only and do not establish full OPE coverage. Recheck the bases and document download before adding a source."
     },
     "recordEvidence": {
       "auditedAt": "2026-12-08T08:48:36.801Z",
