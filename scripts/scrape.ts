@@ -253,6 +253,7 @@ import {scrapeDerioTag2024} from './scrapers/derio-tag-2024';
 import {scrapeErandioSocialWorker2023} from './scrapers/erandio-social-worker-2023';
 import {scrapeZaldibarAdmin2024} from './scrapers/zaldibar-admin-2024';
 import {scrapeZeberioLibrary2022} from './scrapers/zeberio-library-2022';
+import {scrapeGaldamesArchitect2026} from './scrapers/galdames-architect-2026';
 import {scrapeZaratamoLibrary2022} from './scrapers/zaratamo-library-2022';
 import {scrapeDimaPeon2022} from './scrapers/dima-peon-2022';
 import {scrapeDurangoAdminPool2020} from './scrapers/durango-admin-pool-2020';
@@ -369,6 +370,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'erandio-social-worker-2023':()=>scrapeErandioSocialWorker2023(client,now),
           'zaldibar-admin-2024':()=>scrapeZaldibarAdmin2024(client,now),
           'zeberio-library-2022':()=>scrapeZeberioLibrary2022(client,now),
+          'galdames-architect-2026':()=>scrapeGaldamesArchitect2026(client,now),
           'zaratamo-library-2022':()=>scrapeZaratamoLibrary2022(client,now),
           'dima-peon-2022':()=>scrapeDimaPeon2022(client,now),
           'durango-admin-pool-2020':()=>scrapeDurangoAdminPool2020(client,now),
