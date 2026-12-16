@@ -16533,12 +16533,14 @@
     "name": "Azpeitia",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20018",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "azpeitia-services-coordinator-2026"
+    ],
+    "note": "2026HPLO0003 espedienteko zerbitzuetako koordinatzailearen deialdi historikoa egiaztatu da GAOko oinarriekin eta BOEko laburpenarekin. Konektoreak espediente hori bakarrik hartzen du; udalaren gainerako enplegu-atariaren estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.821Z",
@@ -16562,16 +16564,16 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731451Z",
+      "reviewedAt": "2026-12-16T21:19:23Z",
       "url": "https://www.azpeitia.eus/tramiteak/enplegu-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "one-call-integrated",
+      "note": "The municipal employment page links the Azpeitiko Udala selection list, which names three 2026 processes and links their official Gipuzkoa selection-seat records. For expediente 2026HPLO0003, the seat links BOG 179/2026 notice GAO-I-2026-06027 and BOE-A-2026-20496. Both PDFs were downloaded and checked by SHA-256. The BOG publishes the call, bases and 40-topic syllabus for one C1 Services Coordinator post; the BOE opens a 20-calendar-day application period after publication on 2026-10-02. That period is closed, with no absolute last day inferred. A dedicated scraper covers only 2026HPLO0003. The 2026 teacher and Etorkizun dynamizer processes, older municipal calls, and current vacancies are outside this source's coverage. Existing recordEvidence reflects earlier aggregate matches only and does not establish complete municipal coverage."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.azpeitia.eus/tramiteak/enplegu-publikoa",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "reviewedAt": "2026-12-16T21:19:23Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/018?idioma=eu",
+      "outcome": "supported-seat-link-found",
+      "note": "The Azpeitiko Udala subsection of the municipal employment page links the supported Gipuzkoa selection seat. Its 2026HPLO0003 record links the official BOG bases and BOE extract; only that expediente has been integrated in this increment."
     }
   },
   {
