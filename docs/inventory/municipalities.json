@@ -20007,11 +20007,13 @@
     "name": "Arrigorriaga",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48011",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "arrigorriaga-tag-2026"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -20040,11 +20042,21 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:18.152Z",
+      "reviewedAt": "2026-12-16T13:03:35Z",
       "url": "https://www.arrigorriaga.eus/eu/udala/lan-eskaintza-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
-    }
+      "outcome": "connected-partial",
+      "officialFolderUrl": "https://www.arrigorriaga.eus/api/v1/folder/512/recursive/",
+      "officialFilesUrl": "https://www.arrigorriaga.eus/api/v1/file/?folder=704",
+      "basesUrl": "https://www.arrigorriaga.eus/media/filer_public/22/3e/223ec358-e750-4b49-ae9e-a3e5b622dd92/01-bases-del-proceso-selectivo-eus.pdf",
+      "basesSha256": "9d59a69ef13dc0d77d5b8649ac965e56d1986c8757706bfeb55ac416b3b77200",
+      "boeUrl": "https://www.arrigorriaga.eus/media/filer_public/55/4a/554ac0dd-0178-4c46-abd5-52ca9e7fde3a/03-oposiciones-concursos.pdf",
+      "boeSha256": "63b3eb76e8f2139ca16f82371700702698ae8f23272626553d47762fd46471e2",
+      "resultsUrl": "https://www.arrigorriaga.eus/media/filer_public/20/49/20498915-1dba-42b6-9921-eab072de4f55/11-20261215_beste_1-_1_ariketa-behin_betiko_emaitzak-_tag.pdf",
+      "resultsSha256": "c7fd2ebe30d12f63817d068b26a04bdbccc94bbc40cfef43738c7fc5486c6bc3",
+      "note": "The municipal employment page returned HTTP 200 and embeds a public file-list API (robots.txt permits retrieval). Folder 512 lists active selection processes and its Technical Office TAG/AOT subfolder 704 links the BOB 122/2026 bases, BOE-A-2026-14822 notice and 15/12/2026 final first-exercise results; all three PDFs returned HTTP 200 and were verified by SHA-256. They establish one A1 career post by open concurso-oposición, a university degree or equivalent, mandatory PL4/C2, and the bases' Annex II syllabus. The municipal BOE file description states applications 09/07/2026–07/08/2026; registration is closed, while selection continues. This connector covers only that call; other folders, pools, and current vacancies remain unverified."
+    },
+    "officialEmploymentUrl": "https://www.arrigorriaga.eus/eu/udala/lan-eskaintza-publikoa",
+    "siteCheckedAt": "2026-12-16T13:03:35Z"
   },
   {
     "id": "municipality-bakio",
