@@ -22190,16 +22190,18 @@
       "candidates": []
     },
     "officialEmploymentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-11582",
-    "siteCheckedAt": "2026-12-08",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-16",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-11582",
       "outcome": "historical-call-verified-bases-inaccessible",
       "officialCallPdfUrl": "https://www.boe.es/boe/dias/2023/05/16/pdfs/BOE-A-2023-11582.pdf",
       "officialCallPdfSha256": "4a3b0cac731bfe89167966c5cecf3e741bfe38bd5ec12ff4b8c3d50ba4eb78c1",
       "municipalUrl": "https://www.maruri-jatabe.eus/es-ES/Paginas/default.aspx",
       "bobResultsUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20221230&_IYBIWBCC_bnum=248&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
-      "note": "The municipal home page and the one-page official BOE PDF returned HTTP 200 with TLS verification active. The BOE resolution of 16/05/2023 verifies a historical open merit-competition call for one polyvalent administrative manager, one social worker, one library assistant, two home care assistants, and two specialist laborers. It sets an application period of twenty working days from the day after BOE publication and directs later notices to the municipal website, notice board, and BOB. The complete bases and corrections are cited in BOB 248/2022, 39/2023, 49/2023, and 63/2023, but the BOB results page and a 2026 BOB PDF request returned an HTML human-verification challenge instead of the official documents. The retrieved municipal HTML did not expose a verifiable employment page or those bases. The 2023 application window has passed; no current vacancy, requirements, syllabus, or complete municipal coverage is inferred. No scraper was added because the full official selection documents could not be verified."
+      "official2026OfferPdfUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/05/26/II-2738_cas.pdf",
+      "offerMirrorUrl": "https://oficius.es/leer_boletin_oficial.php?url=https%3A%2F%2Fwww.bizkaia.eus%2Flehendakaritza%2FBao_bob%2F2026%2F05%2F26%2FII-2738_cas.pdf",
+      "note": "The municipal home page and the one-page official BOE PDF returned HTTP 200 with TLS verification active in the 2026-12-08 review. The BOE resolution of 16/05/2023 verifies a historical open merit-competition call for one polyvalent administrative manager, one social worker, one library assistant, two home care assistants, and two specialist laborers. It sets an application period of twenty working days from the day after BOE publication and directs later notices to the municipal website, notice board, and BOB. The complete bases and corrections are cited in BOB 248/2022, 39/2023, 49/2023, and 63/2023, but the BOB results page and a 2026 BOB PDF request returned an HTML human-verification challenge instead of the official documents. The retrieved municipal HTML did not expose a verifiable employment page or those bases. Follow-up on 2026-12-16 found BOB 97/2026, notice II-2738, approving the 2026 public employment offer for one specialist laborer post (Peón especialista, AE-OP-07). The official BOB PDF URL again returned HTTP 200 with an HTML human-verification page rather than a PDF; the official notice text was corroborated only through a third-party mirror. The employment offer announces a planned post, not a selection call, and no selection bases or application window were verified. The 2023 application window has passed; no current vacancy, requirements, syllabus, or complete municipal coverage is inferred. No scraper was added because full official selection documents could not be verified."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
