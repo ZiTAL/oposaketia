@@ -21072,12 +21072,12 @@
     "name": "Galdakao",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48036",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["galdakao-fontanero-2026"],
+    "note": "2026ko iturgintzako ofizialaren deialdi historikoa, BOEko iragarkia eta BOBeko oinarriak egiaztatuta. Konektoreak prozesu hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.834Z",
@@ -21097,14 +21097,22 @@
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
+    "officialEmploymentUrl": "https://www.galdakao.eus/convocatorias-en-tramite",
+    "siteCheckedAt": "2026-12-16",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
-      "url": "https://www.galdakao.eus/convocatorias/",
-      "outcome": "official-employment-page-found-no-verifiable-public-call-in-current-listing",
+      "reviewedAt": "2026-12-16",
+      "url": "https://www.galdakao.eus/convocatorias-en-tramite",
+      "outcome": "official-historical-open-turn-fontanero-call-verified",
+      "priorReviewUrl": "https://www.galdakao.eus/convocatorias/",
       "alternativeLanguageUrl": "https://www.galdakao.eus/deialdiak",
       "internalPromotionBasesUrl": "https://www.galdakao.eus/Documentos/Convocatorias/2000093/20260813_Beste_II-4347_cas.pdf",
       "internalPromotionBasesSha256": "3dec6c8948a6a8ddc9cc89f06ab9ba4cd832b256e27f94899d694511158deea4",
-      "note": "The directory-listed www.galdakao.net redirects to the municipal www.galdakao.eus site. Its official Convocatorias page returned HTTP 200 on 8 December 2026 and listed one pending selection process, Técnico/a Informático/a dated 13 August 2026, plus the 2025 and 2024 public employment plans (OPE). The process is expressly marked promoción interna; its linked BOB 153/2026 PDF (HTTP 200, SHA-256 above) confirms one A2 IT technician place by internal promotion. The OPE entries are staffing plans rather than verified open-turn selection calls, and their displayed application periods are 00/00/00 placeholders. The municipal robots.txt permits the listing but disallows /Documentos/, where the linked PDFs reside, so the existing robots-aware scraper cannot retrieve those documents from the municipal host. The electronic office's robots.txt permits only its information pages, not its notice board. No public call with its original official documents, current application window, requirements or syllabus was verified from this listing, so no scraper or catalogue call was added. The six Euskadi/Lanbide name matches are partial evidence, not proof of municipal portal coverage or current vacancies."
+      "euskadiListingUrl": "https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/galdakao_fontaneria/es_def/index.shtml",
+      "officialCallNoticeUrl": "https://www.boe.es/boe/dias/2026/04/29/pdfs/BOE-A-2026-9331.pdf",
+      "officialCallNoticeSha256": "85e5db0103ccae36e014bd04a730337a1ae4ee4181829db9749f9ece806a13c6",
+      "officialBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/16/II-687_cas.pdf",
+      "officialBasesSha256": "a27c1897f6bab3ad9c593d8a8c0d4ace3cf7f2a7d8abaa9b96c036dec8cf1782",
+      "note": "The 8 December review examined the default pending listing only. On 16 December, the municipality's separate en-trámite section returned HTTP 200 and listed one 2026 Oficial Fontanero/a place with application dates 30 April to 28 May, municipal BOB bases and BOE notice. BOE-A-2026-9331 confirms one permanent labour post by concurso-oposición in turno libre; the original BOB 31/2026 PDF (18 pages, SHA-256 above) confirms C2, ESO/Graduado Escolar/FP grado medio or equivalent, non-preceptive PL1, and an Annex I syllabus. Euskadi's official listing repeats the dates and links the BOB PDF. The BOB host serves a human-verification HTML page to the existing undici client, although a browser user agent retrieved the PDF; the municipal robots.txt bars /Documentos/. The narrowly scoped scraper therefore checks the municipal listing, Euskadi page and BOE PDF at runtime; the BOB PDF hash records this manual verification and is not refreshed by the scraper. The process is historical with applications closed, still shown as in progress. The default pending listing continues to show only internal promotion and OPE plans. Other municipal processes and current vacancies are not covered. The six Euskadi/Lanbide name matches remain partial evidence."
     }
   },
   {
