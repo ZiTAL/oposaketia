@@ -307,6 +307,7 @@ import {scrapeMunitibarLibrary2022} from './scrapers/munitibar-library-2022';
 import {scrapeArtzentalesPeon2021} from './scrapers/artzentales-peon-2021';
 import {scrapeSoraluzeCare2026} from './scrapers/soraluze-care-2026';
 import {scrapeTolosaLibrarian2026} from './scrapers/tolosa-librarian-2026';
+import {scrapeOnatiEuskaltegi2024} from './scrapers/onati-euskaltegi-2024';
 import {scrapeLezoMusicDirector2026} from './scrapers/lezo-music-director-2026';
 import {scrapeLegorretaMonitors2026} from './scrapers/legorreta-monitors-2026';
 import {scrapeAzpeitiaServicesCoordinator2026} from './scrapers/azpeitia-services-coordinator-2026';
@@ -457,6 +458,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'artzentales-peon-2021':()=>scrapeArtzentalesPeon2021(client,now),
           'soraluze-care-2026':()=>scrapeSoraluzeCare2026(client,now),
           'tolosa-librarian-2026':()=>scrapeTolosaLibrarian2026(client,now),
+          'onati-euskaltegi-2024':()=>scrapeOnatiEuskaltegi2024(client,now),
           'lezo-music-director-2026':()=>scrapeLezoMusicDirector2026(client,now),
           'legorreta-monitors-2026':()=>scrapeLegorretaMonitors2026(client,now),
           'azpeitia-services-coordinator-2026':()=>scrapeAzpeitiaServicesCoordinator2026(client,now),

@@ -18413,16 +18413,17 @@
     "name": "Oñati",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20059",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["onati-euskaltegi-2024"],
+    "note": "Udalaren enplegu-orria, Gipuzkoako hautaketa-egoitza eta 2024AOPE0002 espedienteko oinarri ofizialak egiaztatu dira; konektoreak bi euskaltegiko irakasle plazak bakarrik estaltzen ditu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.825Z",
     "websiteFromDirectory": "www.oñati.eus",
+    "officialEmploymentUrl": "https://www.xn--oati-gqa.eus/eu/tramiteak/lan-eskaintza-publikoa",
     "employmentDiscovery": {
       "status": "candidates-found",
       "checkedAt": "2026-11-18T08:18:43.156Z",
@@ -18434,25 +18435,26 @@
       ]
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 2,
+      "auditedAt": "2026-12-17",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "onati-euskaltegi-2024"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "A single-source inventory audit matched the verified 2024AOPE0002 call. A prior aggregate audit separately observed two Euskadi-source matches using normalized organization name; neither observation establishes complete municipal coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731520Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.xn--oati-gqa.eus/eu/tramiteak/lan-eskaintza-publikoa",
-      "outcome": "unavailable",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage.",
-      "error": "The operation was aborted due to timeout"
+      "outcome": "single-call-verified",
+      "officialSourceUrl": "https://ssl7.gipuzkoa.net/convocatorias/seleccion/apuntes/CE006885-20251003111524.pdf",
+      "officialSourceSha256": "06c5336b3b6b0810eaafc8238c60114659da472979553eb198941bbb894f4d5c",
+      "note": "The municipal employment index, previously unavailable by timeout, returned HTTP 200 and listed one internal-promotion process open for registration, several processes in progress, and completed calls. Its 2024AOPE0002 detail page links the official Gipuzkoa selection record (https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6885/0/59/ver). That record links BOG 185/2025 specific bases (SHA-256 06c5336b3b6b0810eaafc8238c60114659da472979553eb198941bbb894f4d5c) and BOG 76/2025 general bases (SHA-256 7fb500f91d825b6816e2ad20395f80ac3e8ed18ca7d58aa56ec3baa9e5879ddf), both retrieved as PDFs. The specific bases identify two open-competition A2 Euskaltegi teacher posts, a university degree or equivalent, preceptive Basque PL4, and general and specific syllabi. The selection record gives applications from 2025-10-27 to 2025-11-21; registration is closed although selection remains in progress. This scraper covers only 2024AOPE0002, not the other municipal calls or current vacancies. HTTPS certificate verification failed in the local proxy for the municipal and PDF hosts; the retrieved content was cross-checked against the official selection record and fixed by PDF hashes."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.xn--oati-gqa.eus/eu/tramiteak/lan-eskaintza-publikoa",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "reviewedAt": "2026-12-17",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6885/0/59/ver",
+      "outcome": "supported-seat-link-verified",
+      "note": "The 2024AOPE0002 municipal detail page links this official Gipuzkoa seat. The older index-only review missed process-detail links; this finding establishes a seat for this process only."
     }
   },
   {
