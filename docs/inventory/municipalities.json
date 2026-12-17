@@ -17950,10 +17950,13 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731501Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.larraul.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "no-municipal-call-verified",
+      "pageSha256": "66de9cc6da458a8baec5cf8e0a4bd0088eb93ca7b57228085070ab25778d6b13",
+      "noticeUrl": "https://www.larraul.eus/documents/160016/45609364/04_Oinarriak_bi.pdf/a57e4e4d-1416-6424-b62f-faf3d3b76775?t=1793802168777",
+      "noticeSha256": "772f9050008b3de635c857c298bde1794dabdf4dd70239ec99c0821f7bb36d48",
+      "note": "The municipal employment page and linked six-page official selection bases returned HTTP 200 over certificate-validated HTTPS. The page advertises a temporary social-worker call, but the bases dated 2026-10-29 explicitly identify Aiztondo Mankomunitatea as the employer, not Larraul municipality. A second linked official PDF (2026-11-27 provisional results and interview notice) confirms the same employer and shows that selection was already under way. Larraul's municipal notice board at https://www.larraul.eus/eu/iragarki-taula returned HTTP 200 and showed only a 2025 urban-planning notice. No Larraul municipal staff call with official selection documents was verified; direct municipal coverage remains pending and absence of other vacancies is not inferred."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
