@@ -19548,12 +19548,14 @@
     "name": "Lasarte-Oria",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20902",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "lasarte-oria-itop-pool-2025"
+    ],
+    "note": "2025IP440050 espedienteko A2 lan-poltsa bakarra udalaren oinarri ofizialekin egiaztatuta; ez da udal-enpleguaren estaldura osoa.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19573,10 +19575,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731563Z",
+      "reviewedAt": "2026-12-17T19:22:05Z",
       "url": "https://www.lasarte-oria.eus/eu/enplegu-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "official-call-integrated-partial",
+      "note": "The municipal employment landing page returned HTTP 200 on 2026-12-17 and links the current-calls list (https://www.lasarte-oria.eus/eu/indarrean-dauden-deialdiak). That list linked five entries, including the 2025-10-20 Ingenieros/as Técnicos/as de Obras Públicas A2 work-pool process (https://www.lasarte-oria.eus/eu/-/299323-98). The detail page links the municipal decree and bases PDF (https://www.lasarte-oria.eus/documents/298010/43251701/DecretoBasesITOP.pdf/1a723f3f-a47b-7c81-15de-04ffe50e7a97?t=1760945144146; SHA-256 8399fb2bfdc9106d0ebee05964672a83abfaacebbdd9c505e57dff755be73be6). It verifies expediente 2025IP440050, the qualifying engineering title or Civil Engineering degree, PL3/C1 Basque, and Lanbide registration from 2025-10-20 through 2025-10-24 23:59. The bases contain test and practical-exercise subject matter; no topics are extracted from the bilingual two-column PDF. The page also links a 2026-10-06 notice, but this does not reopen the 2025 application window. The completed-calls list (https://www.lasarte-oria.eus/eu/bukatutako-deialdiak) shows 24 results. The connector covers only this one historical process; the other current-list entries, completed-list entries, pool validity, and current vacancies remain unverified. The earlier selection-seat review describes a missing recognized seat link, not an absence of municipal calls."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
