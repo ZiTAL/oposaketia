@@ -18377,7 +18377,7 @@
     "officialCode": "20058",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["olaberria-multitask-2024"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -18389,18 +18389,23 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T16:06:59Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.olaberria.eus/eu/",
-      "outcome": "official-offer-no-verifiable-call",
-      "note": "The municipal homepage and its Udala, Berriak, Gardentasuna and Tramiteak pages were reachable, but their navigation showed no dedicated public-employment page. The official Gipuzkoa bulletin published Olaberria's 2025 employment offer on 10 March 2026 for a shared architect post (70% Lazkao, 30% Olaberria). That notice approves an offer, not a selection call: it gives no application period or call bases. No current Olaberria selection call and its official documents were verified, so no scraper or vacancy record is added. The missing municipal navigation link and zero matched catalogue records do not establish that no vacancies exist.",
+      "outcome": "single-historical-call-verified",
+      "note": "The municipal homepage and its Udala, Berriak, Gardentasuna and Tramiteak pages were reachable on the previous review, but their navigation showed no dedicated public-employment page. A missed historical Olaberria call is verified in BOG 15/2024: one C2 career-officer post of Oficial de Cometidos Múltiples by open concurso-oposición. The official BOG bases include requirements and two syllabus annexes (4 general and 16 specific topics); BOE-A-2024-1739 opened twenty working days from the day after 30 January 2024. The period is closed; its exact last day is not inferred. The official municipal electronic seat links an OPE listing, but its rendered listing yielded no call rows, so portal completeness is unverified. The BOG notice of 10 March 2026 remains only an employment offer for a shared architect post (70% Lazkao, 30% Olaberria), not verified selection bases or an application period. This scraper covers only the 2024 call, not current vacancies or other calls.",
       "officialNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/03/10/c2601198.pdf",
-      "officialNoticeSha256": "8f5c2672e05e8653fe79d974c2267ce7aafd8595584c33da539294488b9c45a8"
+      "officialNoticeSha256": "8f5c2672e05e8653fe79d974c2267ce7aafd8595584c33da539294488b9c45a8",
+      "officialSourceUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA058",
+      "officialBasesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/01/22/c2400270.pdf",
+      "officialBasesSha256": "ed2680d7efd917b6bd4cb5bfc4e3e1a77f58ec32425206fd1efdcd5ddd2669d4",
+      "officialBoeUrl": "https://www.boe.es/boe/dias/2024/01/30/pdfs/BOE-A-2024-1739.pdf",
+      "officialBoeSha256": "6e8914aa4c8784b8fc123d5cd7a52d7c76837729e482b0432947dba1ee48496a"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["olaberria-multitask-2024"],
+      "matching": "One verified historical municipal call; this does not imply complete portal coverage or a current vacancy."
     }
   },
   {
