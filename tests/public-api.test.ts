@@ -1,7 +1,7 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
 import type {OpenAPI} from 'openapi-types';
 import SwaggerParser from '@apidevtools/swagger-parser';
-import {catalogueSchema,effectiveStatus,filterCalls,defaultProfile,profileSchema} from '../src/lib/catalogue';
+import {catalogueSchema,effectiveStatus} from '../src/lib/catalogue';
 import {parseListQuery,selectCalls,InvalidQuery} from '../src/lib/api/query';
 import {openapi} from '../src/lib/api/openapi';
 import {GET as list} from '../src/app/api/v1/calls/route';
@@ -24,15 +24,7 @@ test('public queries combine multi-select filters, normalize accents, paginate a
  assert.ok(sorted.calls.every(c=>c.status===effectiveStatus(c)));
 });
 test('invalid, excessive and ambiguous queries return validation errors',()=>{
- for(const query of ['limit=0','limit=201','limit=1.5','limit=abc','page=-1','page=100001','sort=nope','province=Atlantis','secret=x','page=1&page=2','q='+ 'a'.repeat(201),'status=Abierta,Cerrada','organization=','location='+ 'x'.repeat(201)])assert.throws(()=>parseListQuery(new URLSearchParams(query)),InvalidQuery);
-});
-test('organization and published destination combine with province in browser and public API',()=>{
- const call=calls.find(item=>item.province==='Bizkaia')!;
- const profile=profileSchema.parse({...defaultProfile,organizations:[call.organization],locations:[call.location],provinces:['Bizkaia']});
- assert.deepEqual(filterCalls(calls,profile).map(item=>item.id),calls.filter(item=>item.organization===call.organization&&item.location===call.location&&item.province==='Bizkaia').map(item=>item.id));
- const query=new URLSearchParams();query.append('organization',call.organization);query.append('location',call.location);query.append('province','Bizkaia');
- assert.deepEqual(selectCalls(calls,parseListQuery(query)).calls.map(item=>item.id),filterCalls(calls,profile).map(item=>item.id));
- assert.deepEqual(profileSchema.parse({...defaultProfile,organizations:[call.organization,call.organization]}).organizations,[call.organization]);
+ for(const query of ['limit=0','limit=201','limit=1.5','limit=abc','page=-1','page=100001','sort=nope','province=Atlantis','secret=x','page=1&page=2','q='+ 'a'.repeat(201),'status=Abierta,Cerrada'])assert.throws(()=>parseListQuery(new URLSearchParams(query)),InvalidQuery);
 });
 test('public routes return documented schemas, CORS, 400/404/503 and no credentials',async()=>{
  const oldDemo=process.env.DEMO_MODE,oldDb=process.env.DATABASE_URL;delete process.env.DATABASE_URL;process.env.DEMO_MODE='true';

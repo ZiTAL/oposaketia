@@ -186,11 +186,9 @@ export const profileSchema = z.preprocess(input => {
   categories: z.array(z.enum(categoryChoices)).max(categoryChoices.length).default([]).transform(values => [...new Set(values)]),
   favorites: z.array(z.string()).max(1000), recent: z.array(z.string().max(200)).max(8),
   statuses: z.array(z.enum(statusChoices)).max(statusChoices.length).default([]).transform(values => [...new Set(values)]),
-  organizations: z.array(z.string().trim().min(1).max(200)).max(100).default([]).transform(values => [...new Set(values)]),
-  locations: z.array(z.string().trim().min(1).max(200)).max(100).default([]).transform(values => [...new Set(values)]),
 }));
 export type Profile = z.infer<typeof profileSchema>;
-export const defaultProfile: Profile = { provinces: [], search: '', categories: [], favorites: [], recent: [], statuses: [], organizations: [], locations: [] };
+export const defaultProfile: Profile = { provinces: [], search: '', categories: [], favorites: [], recent: [], statuses: [] };
 export function assess(call: Call, profile: {qualifications:Call['acceptedQualifications'];euskera?:typeof languageLevels[number];francés?:typeof languageLevels[number]}) {
   const parsed=universityRequirements(call.educationText);
   const required = requiredQualifications(call,parsed);
@@ -209,8 +207,6 @@ export function filterCalls(calls: Call[], profile: Profile, saved = false, loca
     (!profile.provinces.length || profile.provinces.some(province => province === 'Sin concretar' ? call.province === null : call.province === province)) &&
     (!profile.categories.length || profile.categories.includes(call.category)) &&
     (!profile.statuses.length || profile.statuses.some(status => effectiveStatus(call) === status)) &&
-    (!profile.organizations.length || profile.organizations.includes(call.organization)) &&
-    (!profile.locations.length || profile.locations.includes(call.location)) &&
     (!query || normalize(`${call.title} ${call.organization} ${call.location} ${call.province ?? ''} ${call.category} ${localize(call.province ?? '')} ${localize(call.category)} ${localize(call.territory)}`).includes(query)) &&
     (!saved || profile.favorites.includes(call.id))
   );

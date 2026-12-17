@@ -62,14 +62,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .filter-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr) minmax(0, 1fr); gap: 0; margin-top: 32px; border-top: 1px solid var(--green); border-bottom: 1px solid var(--green); }
 .filter-group { min-width: 0; padding: 20px 20px 23px 0; }
 .filter-group + .filter-group { padding-left: 20px; border-left: 1px solid var(--line); }
-.filter-group:nth-child(n+4) { border-top: 1px solid var(--line); }
-.filter-group:nth-child(4) { padding-left: 0; border-left: 0; }
 .province-filter { margin-top: 0; }
 .province-filter legend { margin-bottom: 13px; font-size: 11px; font-weight: 800; letter-spacing: .085em; text-transform: uppercase; }
-.filter-search-label { display: block; margin-bottom: 10px; font-size: 11px; font-weight: 600; }
-.filter-search { display: block; width: 100%; min-height: 39px; margin-top: 5px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 0; background: #fff; color: var(--ink); font: inherit; }
-.filter-search:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
-.filter-more { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
 .province-options { gap: 7px; }
 .province-choice, .province-all { min-height: 39px; padding: 8px 11px; border: 1px solid var(--line); border-radius: 0; background: #fff; font-size: 11px; font-weight: 600; }
 .province-choice:hover, .province-all:hover { border-color: var(--green); background: #f0f6f1; }
@@ -136,11 +130,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .source-search-label { display: block; margin: 25px 0 7px; font-size: 12px; font-weight: 700; }
 .source-search { width: 100%; min-height: 44px; margin-bottom: 20px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 0; background: #fff; color: var(--ink); }
 .source-search:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
-.source-group h2 { margin-bottom: 8px; }
+.source-directory-section { margin: 34px 0; }
+.source-directory-section > h2 { border-bottom: 1px solid var(--green); padding-bottom: 9px; }
+.source-province { margin-top: 26px; }
+.source-province > h3 { margin-bottom: 12px; color: var(--green); font-size: 18px; }
+.source-group h3, .source-group h4 { margin-bottom: 8px; font-family: Georgia, serif; font-size: 23px; font-weight: 500; }
 .source-group summary { display: inline-block; cursor: pointer; color: var(--green); font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .source-group summary:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
 .source-detail { margin-top: 20px; padding: 18px 20px; border-left: 3px solid var(--green); background: #f0f6f1; }
-.source-detail h3 { margin: 0 0 8px; font-size: 16px; }
+.source-detail-title { font-size: 16px; }
 .detail-note { border: 1px solid var(--line); border-radius: 0; background: #f0f6f1; color: var(--ink); }
 .detail-actions > a { border-radius: 0; background: var(--green); }
 .detail-actions > a.secondary-link { background: var(--mint); color: var(--ink); }
@@ -163,7 +161,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .search-bar .search-submit { min-height: 48px; padding: 0 12px; }
   .filter-grid { display: block; margin-top: 24px; }
   .filter-group, .filter-group + .filter-group { padding: 18px 0; border-left: 0; border-bottom: 1px solid var(--line); }
-  .filter-group:nth-child(n+4) { border-top: 0; }
   .filter-group:last-child { border-bottom: 0; }
   .province-choice, .province-all { min-height: 44px; }
   .opposition-card { display: block; padding: 19px 0; }

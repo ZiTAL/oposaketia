@@ -5,26 +5,54 @@ import { Header } from './header';
 import { LocaleLink as Link, useLocale } from './i18n';
 import { sourceListSchema, type PublicSource } from '@/lib/api/contracts';
 import { normalize } from '@/lib/catalogue';
+import { directoryProvinceOrder, sourceInstitution, sourceMunicipality } from '@/lib/source-directory';
 import { useApi } from '@/lib/use-api';
 import { ApiState } from './api-state';
 
 function groupSources(sources: PublicSource[]) {
   const groups = new Map<string, PublicSource[]>();
   for (const source of sources) {
-    const institution = source.name.split(' · ')[0];
+    const institution = sourceInstitution(source.name);
     groups.set(institution, [...(groups.get(institution) ?? []), source]);
   }
   return [...groups];
 }
 
+function SourceGroup({ institution, sources, municipal = false }: { institution: string; sources: PublicSource[]; municipal?: boolean }) {
+  const { t, date } = useLocale();
+  const Heading = municipal ? 'h4' : 'h3';
+  return <section className="detail-section source-group">
+    <Heading>{t(institution)}</Heading>
+    <details>
+      <summary>{t('Ver cobertura y enlaces verificados')} · {sources.length}</summary>
+      {sources.map(source => {
+        const report = source.report;
+        const stale = report?.last_success ? Date.now() - Date.parse(report.last_success) > 48 * 3600000 : true;
+        return <div key={source.id} className="source-detail">
+          <strong className="source-detail-title">{t(source.name)}</strong>
+          <p>{t(source.coverage)}</p>
+          <p><strong>{t('Última importación con datos:')}</strong> {report?.last_success ? date(report.last_success, { dateStyle: 'medium', timeStyle: 'short' }) : t('Todavía no registrada')}{stale ? ' · ' + t('Pendiente de actualizar') : ''}<br />
+            <strong>{t('Último intento:')}</strong> {report ? date(report.attemptedAt, { dateStyle: 'medium', timeStyle: 'short' }) : t('No registrado')}<br />
+            <strong>{t('Resultado:')}</strong> {t(!report ? 'Sin consultar' : report.status === 'ok' ? 'Correcto' : report.status === 'partial' ? 'Parcial · {count} incidencias' : 'No se pudo actualizar; se conservan las fichas anteriores', { count: report?.warningCount ?? 0 })}
+            {report && <><br /><strong>{t('Fichas en el último intento:')}</strong> {report.count}</>}
+          </p>
+          <a className="back-link" href={source.url} target="_blank" rel="noopener noreferrer">{t('Consultar fuente oficial')} <ArrowUpRight size={14}/></a>
+        </div>;
+      })}
+    </details>
+  </section>;
+}
+
 export function SourcesView() {
   const { data, loading, error, retry } = useApi('/sources', sourceListSchema);
-  const { t, date, locale } = useLocale();
+  const { t, locale } = useLocale();
   const [search, setSearch] = useState('');
-  const groups = useMemo(() => groupSources(data?.sources ?? [])
+  const grouped = useMemo(() => groupSources(data?.sources ?? [])
     .filter(([institution, sources]) => normalize(`${t(institution)} ${sources.map(source => t(source.name)).join(' ')}`).includes(normalize(search.trim())))
     .sort(([first], [second]) => t(first).localeCompare(t(second), locale)), [data?.sources, search, t, locale]);
-  const format = (value: string) => date(value, { dateStyle: 'medium', timeStyle: 'short' });
+  const institutions = grouped.filter(([name]) => !sourceMunicipality(name));
+  const municipalities = grouped.filter(([name]) => sourceMunicipality(name));
+  const showBilbao = !search.trim() || normalize('Ayuntamiento de Bilbao avisos 116371').includes(normalize(search.trim()));
 
   return <>
     <Header />
@@ -32,38 +60,38 @@ export function SourcesView() {
       <Link href="/" className="back-link"><ArrowLeft size={15}/>{t('Volver al buscador')}</Link>
       <h1>{t('Fuentes y cobertura')}</h1>
       <p className="detail-note">{t('El catálogo se actualiza automáticamente cada seis horas. La cobertura es parcial: no reúne todavía todas las oposiciones de los tres territorios. Una consulta automática no equivale a una revisión de las bases.')}</p>
-      <section className="detail-section">
-        <h2>{t('Portales de consulta manual')}</h2>
-        <p>{t('El portal OPE del Ayuntamiento de Bilbao no permite la importación automática. Consulta allí sus avisos y comprueba las bases de cada proceso.')}</p>
-        <p><a className="back-link" href="https://ope.bilbao.eus/open/es/avisos/listado" target="_blank" rel="noopener noreferrer">{t('Avisos del Ayuntamiento de Bilbao')} <ArrowUpRight size={14}/></a></p>
-        <p><a className="back-link" href="https://ope.bilbao.eus/open/es/avisos/listado/116371" target="_blank" rel="noopener noreferrer">{t('Aviso 116371')} <ArrowUpRight size={14}/></a></p>
-      </section>
       <ApiState loading={loading} error={error} retry={retry} />
       {data && <>
         <label className="source-search-label" htmlFor="source-search">{t('Buscar organismo o fuente')}</label>
         <input id="source-search" className="source-search" type="search" value={search} onChange={event => setSearch(event.target.value)} placeholder={t('Escribe para buscar…')} />
         <p className="detail-note">{t('Los nombres agrupan entidades. Abre cada una para ver qué procesos concretos cubre cada conector; una ficha específica no implica cobertura completa de la entidad.')}</p>
-        {groups.map(([institution, sources]) => <section key={institution} className="detail-section source-group">
-          <h2>{t(institution)}</h2>
-          <details>
-            <summary>{t('Ver cobertura y enlaces verificados')} · {sources.length}</summary>
-            {sources.map(source => {
-              const report = source.report;
-              const stale = report?.last_success ? Date.now() - Date.parse(report.last_success) > 48 * 3600000 : true;
-              return <div key={source.id} className="source-detail">
-                <h3>{t(source.name)}</h3>
-                <p>{t(source.coverage)}</p>
-                <p><strong>{t('Última importación con datos:')}</strong> {report?.last_success ? format(report.last_success) : t('Todavía no registrada')}{stale ? ' · ' + t('Pendiente de actualizar') : ''}<br />
-                  <strong>{t('Último intento:')}</strong> {report ? format(report.attemptedAt) : t('No registrado')}<br />
-                  <strong>{t('Resultado:')}</strong> {t(!report ? 'Sin consultar' : report.status === 'ok' ? 'Correcto' : report.status === 'partial' ? 'Parcial · {count} incidencias' : 'No se pudo actualizar; se conservan las fichas anteriores', { count: report?.warningCount ?? 0 })}
-                  {report && <><br /><strong>{t('Fichas en el último intento:')}</strong> {report.count}</>}
-                </p>
-                <a className="back-link" href={source.url} target="_blank" rel="noopener noreferrer">{t('Consultar fuente oficial')} <ArrowUpRight size={14}/></a>
-              </div>;
-            })}
-          </details>
-        </section>)}
-        {!groups.length && <p>{t('No hay fuentes con ese nombre.')}</p>}
+        {institutions.length > 0 && <section className="source-directory-section">
+          <h2>{t('Instituciones públicas')}</h2>
+          {institutions.map(([institution, sources]) => <SourceGroup key={institution} institution={institution} sources={sources} />)}
+        </section>}
+        {(municipalities.length > 0 || showBilbao) && <section className="source-directory-section">
+          <h2>{t('Ayuntamientos y pueblos por provincia')}</h2>
+          {directoryProvinceOrder.map(province => {
+            const entries = municipalities.filter(([name]) => sourceMunicipality(name)?.province === province);
+            if (!entries.length && !(province === 'Bizkaia' && showBilbao)) return null;
+            return <section className="source-province" key={province}>
+              <h3>{t(province)}</h3>
+              {entries.map(([institution, sources]) => <SourceGroup key={institution} institution={institution} sources={sources} municipal />)}
+              {province === 'Bizkaia' && showBilbao && <section className="detail-section source-group">
+                <h4>{t('Ayuntamiento de Bilbao')}</h4>
+                <details>
+                  <summary>{t('Ver cobertura y enlaces verificados')} · {t('Consulta manual')}</summary>
+                  <div className="source-detail">
+                    <p>{t('El portal OPE del Ayuntamiento de Bilbao no permite la importación automática. Consulta allí sus avisos y comprueba las bases de cada proceso.')}</p>
+                    <p><a className="back-link" href="https://ope.bilbao.eus/open/es/avisos/listado" target="_blank" rel="noopener noreferrer">{t('Avisos del Ayuntamiento de Bilbao')} <ArrowUpRight size={14}/></a></p>
+                    <p><a className="back-link" href="https://ope.bilbao.eus/open/es/avisos/listado/116371" target="_blank" rel="noopener noreferrer">{t('Aviso 116371')} <ArrowUpRight size={14}/></a></p>
+                  </div>
+                </details>
+              </section>}
+            </section>;
+          })}
+        </section>}
+        {!institutions.length && !municipalities.length && !showBilbao && <p>{t('No hay fuentes con ese nombre.')}</p>}
       </>}
       <section className="detail-section"><h2>{t('Cómo interpretar las fichas')}</h2>{['Los temarios se enlazan al documento oficial. Cuando se reconoce su estructura, mostramos también los temas extraídos; comprueba el original para consultar todos los apartados y las posibles correcciones. Un enlace a una guía general no sustituye al programa de una convocatoria concreta.', 'Si no podemos extraer una titulación, un idioma o una fecha con suficiente claridad, lo indicamos como pendiente de comprobar. No calculamos plazos relativos contando días hábiles ni convertimos automáticamente perfiles lingüísticos en niveles europeos.', 'Las fichas antiguas se conservan si una fuente deja de responder. La fecha de consulta permite identificar información que puede necesitar actualización.'].map(key => <p key={key}>{t(key)}</p>)}</section>
     </main>
