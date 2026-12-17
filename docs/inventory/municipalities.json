@@ -17232,12 +17232,12 @@
     "name": "Elgeta",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20033",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["elgeta-cleaners-pool-2024"],
+    "note": "Udalaren enplegu-orrian lotutako GAO 42/2024ko garbitzaileen lan-poltsaren handitze historikoa eta oinarriak egiaztatu dira. Konektoreak deialdi hori bakarrik estaltzen du; ez du egungo hutsunerik edo poltsaren indarraldirik frogatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.822Z",
@@ -17257,16 +17257,20 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731476Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.elgeta.eus/eu/tramiteak/lan-eskaintza-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "621c90751c41ea47c675507987ba0d0fb31e74034a0e7fa64c8e8e3dd9fb5d3a",
+      "officialSourceUrl": "https://www.elgeta.eus/eu/tramiteak/lan-eskaintza-publikoa/1-bog-deialdia.pdf",
+      "officialSourceSha256": "cbc8843253de29e2922b15cd80747f4b76e9ea45c672d28ee60400ae91e68e98",
+      "note": "The municipal employment page links the BOG 42/2024 notice and bases for expanding the cleaners' temporary work pool by open merits competition. The PDF requires a Schooling Certificate or legal equivalent and Basque profile 1; applications ran for twenty working days from the day after BOG publication. The older 2017 pool has priority. The page also lists other recruitment processes, which this scraper does not cover. No current vacancy or present pool validity is established."
     },
+    "officialEmploymentUrl": "https://www.elgeta.eus/eu/tramiteak/lan-eskaintza-publikoa",
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://www.elgeta.eus/eu/tramiteak/lan-eskaintza-publikoa",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. A separate municipal-page scraper now covers only the 2024 cleaners' work-pool expansion; other processes on the page remain outside its scope."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
