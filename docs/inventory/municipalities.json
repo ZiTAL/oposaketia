@@ -18063,12 +18063,12 @@
     "name": "Legazpi",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "20051",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["legazpi-peons-2026"],
+    "note": "2026ko eginkizun anitzeko hiru peoien deialdia udal-orrian, GAOko oinarrietan eta BOEn egiaztatu da; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.825Z",
@@ -18088,26 +18088,22 @@
       ]
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 10,
-      "sourceIds": [
-        "euskadi",
-        "ivap",
-        "lanbide"
-      ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["legazpi-peons-2026"],
+      "matching": "Isolated audit of the verified three-peon municipal call; prior aggregate matching found 10 records across Euskadi, IVAP and Lanbide but did not establish complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731506Z",
-      "url": "https://www.legazpi.eus/lanbide-uggasa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-17",
+      "url": "https://www.legazpi.eus/es/oferta-de-empleo-municipal",
+      "outcome": "scraper-added",
+      "note": "The earlier review followed the general Lanbide-Uggasa employment link and missed the municipal offer page. On 2026-12-17 the official municipal offer list linked the three-peon 2026 call; its detail page linked the complete BOG 219/2026 bases and BOE-A-2026-24642. Both PDFs were fetched over HTTPS; the BOG bases SHA-256 is c4cf117e922076cd87714076471a83cd7198b2835a7bdf0fb121fbb154a9bbec. The BOE confirms three posts and a twenty-working-day application period, while the municipality states 2026-12-23 as the last day. A dedicated scraper covers only this call. The same offer list shows other 2025 and 2026 processes, including an IT technician and an interim comptroller; they remain outside this source. This does not establish complete municipal coverage."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://www.legazpi.eus/lanbide-uggasa",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "The 2026-11 review of the general employment link found no recognized Gipuzkoa selection-seat link. The dedicated municipal offer page now has a fixed connector for one verified 2026 call; this does not establish complete coverage."
     }
   },
   {
