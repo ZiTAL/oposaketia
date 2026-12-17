@@ -18599,12 +18599,12 @@
     "name": "Oiartzun",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20063",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["oiartzun-police-2026"],
+    "note": "Udalaren hautaketa-prozesuen orrian argitaratutako 2026ko Udaltzaingoko deialdia eta GAOko oinarriak egiaztatu dira. 2026ko urriko zuzenketak bost plaza bi plazara murrizten ditu eta gai-zerrenda ordezkatzen du. Konektoreak prozesu historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
@@ -18660,10 +18660,16 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731529Z",
-      "url": "https://www.oiartzun.eus/eu/Barne_antolaketa/Enplegu_publikoaren_eskaintza",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-17T13:39:10Z",
+      "url": "https://www.oiartzun.eus/eu/Lan_eskaintza/Hautaketa_prozesuak",
+      "outcome": "single-historical-call-verified",
+      "callUrl": "https://www.oiartzun.eus/eu/Lan_eskaintza/Hautaketa_prozesuak/20260424/UDALTZAINGOAREN_OINARRIZKO_ESKALAKO_AGENTEAREN_5_PLAZA",
+      "basesUrl": "https://www.oiartzun.eus/fitxategiak/erab_2/1777010882-1_GAO_oinarriak.pdf",
+      "basesSha256": "e58afcd83dcac34fb7941a4a92b3f1849546439c0b63816621ab47dbb0e43d71",
+      "amendmentPageUrl": "https://www.oiartzun.eus/eu/Iragarki_Taula/Iragarki_eta_oharrak/20261013/Oiartzungo_Udaleko_Udaltzaingoko_Oinarrizko_Eskalako_agente_plazak_txanda_irekian_eta_oposizio-lehiaketaren_bidez_betetzeko_hautaketa-prozesuaren_oinarriak_aldaketa",
+      "amendmentUrl": "https://www.oiartzun.eus/fitxategiak/erab_2/1792999088-Udaltzaingoko%20hautaketa_prozesuaren%20oinarriak%20aldaketa.pdf",
+      "amendmentSha256": "a1e4887ff0bc4ab9950b5e39be5db62684659de615ce25d8f8d92d11c679ee40",
+      "note": "The municipal selection-process index lists a 2026 Police Local competition and links its call page. The call page links BOG 75/2026 bases and says five places with application closing 2026-06-01. A separate municipal notice links BOG 204/2026, which amends that same call to two C1 places from the 2025 offer and replaces the syllabus annex with 40 topics. Both PDFs returned HTTP 200 and their SHA-256 digests are recorded. The bases require Bachiller or equivalent, driving permit B and preceptive Basque PL3. Registration is historical and closed; the original call page's five-place title is stale. Robots.txt permits crawling. Only this process is connected; the other municipal calls, current vacancies and complete municipal coverage are not established. The prior employment-offer-page review and aggregate Euskadi matches were partial observations."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
