@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Zerain: 2020ko idazkaritza partekatua (2026-12-17)
+
+[IVAPen deialdi-fitxak](https://www.ivap.euskadi.eus/webivap00-a2enpleg/eu/contenidos/empleo_publico/agrupa_segu_zera_muti_secre/eu_def/index.shtml)
+[GAO 118/2020ko oinarriak eta gai-zerrenda](https://www.ivap.euskadi.eus/contenidos/empleo_publico/agrupa_segu_zera_muti_secre/eu_def/adjuntos/Oinarriak_Segura_Zerain_Idazkaritza.pdf)
+lotzen ditu. PDFak 16 orrialde ditu, HTTP 200 erantzun zuen HTTPS egiaztatuarekin,
+eta SHA-256a `aa2c2dd2208cd8b3bd8ec3dec454d348b7a903ee991cce2aaff1c264ceddf4c2`
+da. IVAPen `robots.txt`-ek bi bideak baimentzen ditu.
+
+Oinarriek Zeraingo Udalaren 2020-06-05eko onespena jasotzen dute. Segura,
+Zerain eta Mutiloako udal elkarteak A1eko idazkari-kontuhartzaile bitarteko
+plaza bat deitu zuen, oposizio-lehiaketaz; lanaldiaren % 20 Zerainen zen.
+Lizentziatura edo gradua eskatzen zen. Lanpostuak derrigorrezko PL4 zuen,
+baina PL3 dutenek parte har zezaketen eta PL3 aplikatuko zen inork PL4
+egiaztatzen ez bazuen. IVAPek 2020-06-25etik 2020-07-22ra arteko epea ematen
+du; itxita dago.
+
+`zerain-shared-secretary-2020` konektoreak deialdi historiko hori bakarrik
+jasotzen du, fitxaren esteka eta PDFaren hasha egiaztatuz. Inbentario-auditoriak
+Zerain, Segura eta Mutiloa parekatu ditu elkartearen izenarekin; horrek ez du
+Zerainen bakarreko izendapena adierazten. Aurretik aztertutako [udalaren
+ordenantza eta deien orriak](https://www.zerain.eus/udala/ordenantzak-deiak-eta-arau-subsidiarioa/)
+ez du bestelako udal-enplegu deialdirik erakusten; [Zerain Dezagun Fundazioaren
+poltsak](https://www.zerain.eus/zerain-ezagutu/herria/zerain-dezagun-fundazioa/)
+beste erakunde batenak dira. Ez dira beste deialdiak, poltsaren egungo
+indarraldia edo gaurko lanpostu hutsak egiaztatu.
+
 ## Macaye: 2026ko errolda-langilearen udal-iragarkia (2026-12-15)
 
 [Udalaren albiste-artxiboak](https://macaye.fr/blog/) [2025-09-30eko

@@ -16910,12 +16910,12 @@
     "name": "Zerain",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20026",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["zerain-shared-secretary-2020"],
+    "note": "2020ko Segura, Zerain eta Mutiloako udal elkarteko idazkari-kontuhartzaile bitarteko plaza historikoa eta oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.822Z",
@@ -16930,13 +16930,21 @@
       "reviewedAt": "2026-12-07T14:06:46Z",
       "url": "https://www.zerain.eus/udala/ordenantzak-deiak-eta-arau-subsidiarioa/",
       "outcome": "no-verifiable-call",
-      "note": "The local-entities directory lists the older www.zerain.com address, which returned HTTP 404; the live Zeraingo Udala site is https://www.zerain.eus/ (HTTP 200). Its municipal Ordenantzak, deiak eta arau subsidiarioa page says it publishes municipal ordinances and calls, but the reviewed page lists ordinances and planning documents without an identifiable public-employment call or recruitment bases. The same official site has a separate Zerain Dezagun Fundazioa page (https://www.zerain.eus/zerain-ezagutu/herria/zerain-dezagun-fundazioa/) with three temporary job-pool notices and linked bases; its heading names the foundation, and the tourism-technician bases (https://www.zerain.eus/Deskargatu/3975/, HTTP 200 PDF) assign the work schedule to that foundation. These are not verified as calls by Zeraingo Udala. No municipal call or suitable municipal scraper was verified in this review; this does not establish absence of vacancies or complete coverage."
+      "note": "The local-entities directory lists the older www.zerain.com address, which returned HTTP 404; the live Zeraingo Udala site is https://www.zerain.eus/ (HTTP 200). Its municipal Ordenantzak, deiak eta arau subsidiarioa page says it publishes municipal ordinances and calls, but the reviewed page lists ordinances and planning documents without an identifiable public-employment call or recruitment bases. The same official site has a separate Zerain Dezagun Fundazioa page (https://www.zerain.eus/zerain-ezagutu/herria/zerain-dezagun-fundazioa/) with three temporary job-pool notices and linked bases; its heading names the foundation, and the tourism-technician bases (https://www.zerain.eus/Deskargatu/3975/, HTTP 200 PDF) assign the work schedule to that foundation. These are not verified as calls by Zeraingo Udala. No call was verified on the reviewed municipal page; this does not establish absence of vacancies or complete coverage."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/eu/contenidos/empleo_publico/agrupa_segu_zera_muti_secre/eu_def/index.shtml",
+      "outcome": "single-historical-shared-call-verified",
+      "officialSourceUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/agrupa_segu_zera_muti_secre/eu_def/adjuntos/Oinarriak_Segura_Zerain_Idazkaritza.pdf",
+      "officialSourceSha256": "aa2c2dd2208cd8b3bd8ec3dec454d348b7a903ee991cce2aaff1c264ceddf4c2",
+      "note": "The official IVAP listing links the 16-page BOG 118/2020 PDF (HTTP 200, readable text, normal HTTPS verification); IVAP robots.txt permits both paths. The bases record Zerain's 5 June 2020 plenary approval and a joint Segura-Zerain-Mutiloa A1 interim secretary-intervention recruitment by concurso-oposición, with 20% of the work in Zerain. They contain a syllabus and a relative 20-working-day application period; IVAP lists 25 June to 22 July 2020. PL4 is assigned to the post, with conditional PL3 participation and application if no candidate proves PL4. The joint body, not Zerain alone, convened the call. The period is closed; no current vacancy, pool validity, other municipal calls, or full portal coverage is inferred. The separate foundation notices remain outside this scraper."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["zerain-shared-secretary-2020"],
+      "matching": "Focused audit of one exported historical joint call against all 895 inventory entities matched Zerain, Segura and Mutiloa by the named municipal association. This is partial shared-post coverage, not a Zerain-only appointment or complete municipal coverage."
     }
   },
   {
