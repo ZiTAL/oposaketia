@@ -40,7 +40,8 @@ test('Zarautz seat index keeps only its public processes',()=>{
   const index='https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/079?idioma=eu';
   const publicCall='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6944/0/79/ver">ARRUNTA. ARKITEKTOA (OP01/2025)</a>';
   const internal='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6700/0/79/ver">BARNE SUSTAPENA. Ofizialordea</a>';
-  const calls=parseMunicipalGipuzkoa(publicCall+internal,'zarautz',now,index);
+  const careerCivilServants='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/7205/0/79/ver">LEHIAKETA - Hirigintza eta Ingurumen Arduraduna (OP10/2026)</a>';
+  const calls=parseMunicipalGipuzkoa(publicCall+internal+careerCivilServants,'zarautz',now,index);
   assert.equal(calls.length,1);
   assert.equal(calls[0].sourceUrl,'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6944/0/79/ver');
   assert.equal(calls[0].organization,'Ayuntamiento de Zarautz');

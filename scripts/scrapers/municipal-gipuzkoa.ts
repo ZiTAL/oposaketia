@@ -23,6 +23,8 @@ export function parseMunicipalGipuzkoa(html:string,id:MunicipalPortal,now:string
     if(url.protocol!=='https:'||url.username||url.password||url.port||!seatHosts.includes(url.hostname))return;
     const match=url.pathname.match(/^\/WAS\/CORP\/LLEHautaketaProzesuakWEB\/concursosAytos\/(\d+)\/[01]\/(\d+)\/ver$/);
     if(!match||match[2]!==portal.code)return;
+    // OP10/2026 fills an existing post by competition among career civil servants.
+    if(id==='zarautz'&&match[1]==='7205')return;
     url.search='';url.hash='';
     const call=baseCall(id,url.href,now,'Euskadi');
     // Both published municipal seat hostnames identify the same process.
