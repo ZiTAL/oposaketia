@@ -297,6 +297,7 @@ import {scrapeUsurbilAdmin2025} from './scrapers/usurbil-admin-2025';
 import {scrapeElgetaCleanersPool2024} from './scrapers/elgeta-cleaners-pool-2024';
 import {scrapeEskoriatzaEconomicTechnician2026} from './scrapers/eskoriatza-economic-technician-2026';
 import {scrapeGetariaPolice2025} from './scrapers/getaria-police-2025';
+import {scrapeZumaiaAot2026} from './scrapers/zumaia-aot-2026';
 import {scrapeElduainStabilization2022} from './scrapers/elduain-stabilization-2022';
 import {scrapeZaldibiaCare2024} from './scrapers/zaldibia-care-2024';
 import {scrapeZegamaPeon2023} from './scrapers/zegama-peon-2023';
@@ -455,6 +456,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'elgeta-cleaners-pool-2024':()=>scrapeElgetaCleanersPool2024(client,now),
           'eskoriatza-economic-technician-2026':()=>scrapeEskoriatzaEconomicTechnician2026(client,now),
           'getaria-police-2025':()=>scrapeGetariaPolice2025(client,now),
+          'zumaia-aot-2026':()=>scrapeZumaiaAot2026(client,now),
           'elduain-stabilization-2022':()=>scrapeElduainStabilization2022(client,now),
           'zaldibia-care-2024':()=>scrapeZaldibiaCare2024(client,now),
           'zegama-peon-2023':()=>scrapeZegamaPeon2023(client,now),

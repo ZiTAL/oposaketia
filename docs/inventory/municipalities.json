@@ -19456,12 +19456,14 @@
     "name": "Zumaia",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20081",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zumaia-aot-2026"
+    ],
+    "note": "2026ILAB0004 espedienteko aldi baterako AOT lanpostu bakarra oinarri ofizialekin egiaztatuta; ez da udal-enpleguaren estaldura osoa.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19485,10 +19487,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731559Z",
+      "reviewedAt": "2026-12-17T19:05:59Z",
       "url": "https://zumaia.eus/eu/iragarki-taula/lan-eskaintza-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "official-call-integrated-partial",
+      "note": "The municipal employment index returned HTTP 200 on 2026-12-17 and linked process 2026ILAB0004, published 2026-11-19, with an application deadline of 2026-11-27 23:55. Its official detail page (https://zumaia.eus/eu/iragarki-taula/lan-eskaintza-publikoa/lan-eskaintza-zumaiako-udalerako-administrazio-orokorreko-teknikari-giza-baliabideak-eta-antolaketa-baten-kontratazioa) links the 15-page municipal bases PDF (https://zumaia.eus/eu/iragarki-taula/lan-eskaintza-publikoa/lan-eskaintza-zumaiako-udalerako-administrazio-orokorreko-teknikari-giza-baliabideak-eta-antolaketa-baten-kontratazioa/lanbideoinarriakaotgizabaliabideak-antolaketa.pdf; SHA-256 c146ec4a03fe4f8dfdb70a36ebb2d4d6e54899f4a5139d1032c862ede9ef458c). The PDF verifies one temporary A1 General Administration Technician role in Human Resources and Organisation, specified degrees or equivalent qualifications, PL4/C2 Basque with a conditional C1 fallback, and registration through Lanbide plus submission of supporting documents to the municipality. It contains no enumerated syllabus. The application period is closed despite the page's Prozesuan label. The bases envisage a future pool but do not establish its current validity. The connector covers only this process; the remaining three in-progress and 54 completed entries, any future definitive appointment, and current vacancies are not covered. The separate selection-seat review remains a finding about recognized seat links, not a finding of no calls. Existing Euskadi catalogue matches are partial and predate this connector."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
