@@ -17099,12 +17099,12 @@
     "name": "Eibar",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20030",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["eibar-contracts-admin-2026"],
+    "note": "GAO 140/2026ko kontratazio eta dirulaguntzetako administrari plaza historiko bakarra eta oinarriak egiaztatu dira. Konektorea deialdi horretara mugatzen da; udal enplegu-ataria bot-egiaztapenak blokeatzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.822Z",
@@ -17116,19 +17116,22 @@
       "error": "HTTP 403 en www.eibar.eus/"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T14:10:20Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal",
-      "outcome": "official-source-inaccessible",
-      "note": "The municipal Employment - Staff Selection section is the official source; its navigation includes permanent posts and temporary posts/work pools. An archived municipal page for the sports-facilities caretaker work pool (https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal/temporales-y-bolsas-de-trabajo/bolsa-de-trabajo-del-puesto-de-conserje-de-instalaciones-deportivas) identifies a 2025-03-19 to 2025-04-01 application period and links official bases (https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal/temporales-y-bolsas-de-trabajo/bolsa-de-trabajo-del-puesto-de-conserje-de-instalaciones-deportivas/lanpoltsa-atezainak-onartuta-argitaratzeko.pdf); the PDF was fetched directly (HTTP 200) and names Eibar council as employer. Direct requests to the section, its category listings, and that call page returned HTTP 403, so live listings cannot be enumerated or monitored reliably. The archived call is closed; no current call or complete archive is inferred. Keep direct scraper coverage pending until the HTML source is accessible."
+      "outcome": "single-historical-call-verified-municipal-site-inaccessible",
+      "officialSourceUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/07/27/c2604938.pdf",
+      "officialSourceSha256": "7179d79f00f34c9f8296fc88a682175ea1c743e9f041d5b6e85b7dfe7355f91a",
+      "boeUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-19379",
+      "note": "The municipal Employment - Staff Selection section is the official source; its navigation includes permanent posts and temporary posts/work pools. The previously reviewed sports-facilities caretaker work pool had a closed 2025-03-19 to 2025-04-01 application period and linked official bases. On this follow-up, direct requests to the employment section and both category listings returned a bot challenge, so live listings still cannot be enumerated or monitored reliably. A previously missed public call was verified independently: BOG 140/2026, GAO-I-2026-04938 returned a certificate-validated HTTP 200 PDF with full bases and 40 topics for one C1 Administrative Officer for Contracts and Subsidies by open concurso-oposición, requiring Bachiller or technical qualification and mandatory C1-C1 Basque, with a work pool contemplated. BOE-A-2026-19379 published the extract on 2026-09-17 and set twenty working days from the next day; the historical application period is closed and no absolute last date is inferred. The scraper pins only this BOG PDF by SHA-256. It does not cover the municipal portal, the 2025 caretaker pool, other calls, work-pool validity, or current vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 11,
-      "sourceIds": [
-        "euskadi"
-      ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["eibar-contracts-admin-2026"],
+      "matching": "Focused inventory audit against the single-call Eibar scrape export. The earlier 11 aggregate Euskadi matches were partial observations; this audit proves only this one historical call, not full municipal coverage."
+    },
+    "officialEmploymentUrl": "https://www.eibar.eus/es/tramites/empleo-seleccion-de-personal",
+    "siteCheckedAt": "2026-12-17"
   },
   {
     "id": "municipality-elduain",
