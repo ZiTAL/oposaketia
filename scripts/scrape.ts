@@ -289,6 +289,7 @@ import {scrapeMutrikuPeonPool2025} from './scrapers/mutriku-peon-pool-2025';
 import {scrapeIzurtzaAlguacilPool2018} from './scrapers/izurtza-alguacil-pool-2018';
 import {scrapeLanestosaWorkerPool2022} from './scrapers/lanestosa-worker-pool-2022';
 import {scrapeSeguraMultitask2022} from './scrapers/segura-multitask-2022';
+import {scrapeIdiazabalArchitect2025} from './scrapers/idiazabal-architect-2025';
 import {scrapeElgetaCleanersPool2024} from './scrapers/elgeta-cleaners-pool-2024';
 import {scrapeEskoriatzaEconomicTechnician2026} from './scrapers/eskoriatza-economic-technician-2026';
 import {scrapeGetariaPolice2025} from './scrapers/getaria-police-2025';
@@ -431,6 +432,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'izurtza-alguacil-pool-2018':()=>scrapeIzurtzaAlguacilPool2018(client,now),
           'lanestosa-worker-pool-2022':()=>scrapeLanestosaWorkerPool2022(client,now),
           'segura-multitask-2022':()=>scrapeSeguraMultitask2022(client,now),
+          'idiazabal-architect-2025':()=>scrapeIdiazabalArchitect2025(client,now),
           'elgeta-cleaners-pool-2024':()=>scrapeElgetaCleanersPool2024(client,now),
           'eskoriatza-economic-technician-2026':()=>scrapeEskoriatzaEconomicTechnician2026(client,now),
           'getaria-police-2025':()=>scrapeGetariaPolice2025(client,now),

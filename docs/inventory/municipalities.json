@@ -17695,12 +17695,14 @@
     "name": "Idiazabal",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20043",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "idiazabal-architect-2025"
+    ],
+    "note": "Udalaren lan-eskaintzen orrian Idiazabal eta Ormaiztegiko arkitekto A1 plaza partekatuaren 2025eko deialdia, GAOko oinarriak eta gai-zerrendak egiaztatu dira. Konektoreak deialdi historiko hori soilik estaltzen du; beste prozesuak ez.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.824Z",
@@ -17716,10 +17718,12 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731491Z",
+      "reviewedAt": "2026-12-17T07:08:17Z",
       "url": "https://www.idiazabal.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "municipal-call-and-bases-verified",
+      "note": "The municipal employment listing and architect process page were retrieved directly (HTTP 200). The latter links the BOG 41/2025 official PDF with bases and general and specific syllabuses for one A1 architect post shared with Ormaiztegi (80% Idiazabal, 20% Ormaiztegi). The PDF was downloaded and SHA-256 verified. It requires a higher architecture degree or equivalent qualifying title and mandatory Euskara profile 4. The bases set twenty working days from the BOE extract; a later municipal correction extended the period, so no absolute deadline is inferred. The process page includes selection documents through 2026. The listing also contains a 2024 three-cleaner call and older processes; these are not covered by this narrowly scoped connector, and this review does not establish complete municipal coverage or current vacancies.",
+      "callUrl": "https://www.idiazabal.eus/eu/-/3431453-2-1",
+      "basesUrl": "https://www.idiazabal.eus/documents/3430230/0/GAOArkitekto.pdf/bb2f4978-c976-3329-63d0-ce0def11ae7e?t=1742193989951"
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
