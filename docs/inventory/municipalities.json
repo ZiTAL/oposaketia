@@ -18768,12 +18768,12 @@
     "name": "Errezil",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20066",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["errezil-services-2022"],
+    "note": "GAO 247/2022ko oinarriak eta BOE-A-2023-12557ko deialdia egiaztatuta: zerbitzu operarioaren plaza historiko bakarra. Udaleko enplegu-orriaren edukia hutsik dago; ez du egungo hutsunerik frogatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
@@ -18789,22 +18789,26 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731535Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.errezil.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "connected-historical-municipal-call-partial-coverage",
+      "officialCallUrl": "https://www.boe.es/boe/dias/2023/05/29/pdfs/BOE-A-2023-12557.pdf",
+      "officialBasesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2022/12/30/c2208344.pdf",
+      "basesSha256": "b9b85122f2c39b6ab8c4c727729166f6530ed84d9d4cd94861181d98046c996d",
+      "boeSha256": "f68cfd5c02cfd5cf9c2a376122a3c9b05e9a2df4c50fd742796433f58b7401f4",
+      "note": "Municipal Lan eskaintzak page returned HTTP 200 but its main content column is empty. Official BOG 247/2022 supplies 28-page general and specific bases for one labour services-worker post, School Certificate or equivalent, driving permit B1 and PL2; BOE-A-2023-12557 opened a relative 20-working-day application window on 2023-05-29. Both official PDFs returned HTTP 200 and were hashed. This is a closed historical merit competition with no opposition syllabus; no absolute deadline is inferred. The municipal page is not a usable call feed. Only this call is connected; other calls and current vacancies are unverified."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.errezil.eus/eu/lan-eskaintzak",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "The municipal employment page has no recognized link to the supported Gipuzkoa selection seat and its main content column is empty. The historical services-worker call is connected from BOG and BOE documents; current vacancies remain unverified."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["errezil-services-2022"],
+      "matching": "Single-source audit of the verified historical BOG/BOE call. Partial presence only, not complete municipal coverage."
     }
   },
   {

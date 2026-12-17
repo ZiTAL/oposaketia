@@ -306,6 +306,7 @@ import {scrapeBelauntzaLibrary2005} from './scrapers/belauntza-library-2005';
 import {scrapeMunitibarLibrary2022} from './scrapers/munitibar-library-2022';
 import {scrapeArtzentalesPeon2021} from './scrapers/artzentales-peon-2021';
 import {scrapeSoraluzeCare2026} from './scrapers/soraluze-care-2026';
+import {scrapeErrezilServices2022} from './scrapers/errezil-services-2022';
 import {scrapeOiartzunPolice2026} from './scrapers/oiartzun-police-2026';
 import {scrapeTolosaLibrarian2026} from './scrapers/tolosa-librarian-2026';
 import {scrapeOnatiEuskaltegi2024} from './scrapers/onati-euskaltegi-2024';
@@ -458,6 +459,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'munitibar-library-2022':()=>scrapeMunitibarLibrary2022(client,now),
           'artzentales-peon-2021':()=>scrapeArtzentalesPeon2021(client,now),
           'soraluze-care-2026':()=>scrapeSoraluzeCare2026(client,now),
+          'errezil-services-2022':()=>scrapeErrezilServices2022(client,now),
           'oiartzun-police-2026':()=>scrapeOiartzunPolice2026(client,now),
           'tolosa-librarian-2026':()=>scrapeTolosaLibrarian2026(client,now),
           'onati-euskaltegi-2024':()=>scrapeOnatiEuskaltegi2024(client,now),
