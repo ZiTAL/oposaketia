@@ -19702,7 +19702,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2023ko lau lanpostuen BOEko deialdia egiaztatua; oinarri osoak eta udaleko enplegu-estaldura egiaztatzeko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19718,10 +19718,12 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731570Z",
+      "reviewedAt": "2026-12-17T19:54:18Z",
       "url": "https://www.orendain.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "robots-restricted-bulletin-history-only",
+      "municipalRobotsUrl": "https://www.orendain.eus/robots.txt",
+      "officialBoeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-4735",
+      "note": "The municipal robots.txt returned HTTP 200 and explicitly disallows all paths for ChatGPT-User, so the employment page and linked bases were not inspected. The official BOE notice of 22 February 2023 (BOE-A-2023-4735) verifies one auxiliary administrative, one social assistant and two multipurpose services posts, each by open merit competition. It cites full bases in Gipuzkoa bulletin no. 248 of 30 December 2022 and sets a historical application period of twenty working days from the day after BOE publication. The bulletin host also disallows ChatGPT-User in robots.txt; the full bases and later process state were not verified. The shared class-three interim Secretary selection for Abaltzisketa, Baliarrain and Orendain is separately documented by official Gipuzkoa bulletin notices in the Abaltzisketa inventory review; its 3 September 2026 notice says that process concluded. No requirements, detailed criteria or syllabus are inferred. No scraper or catalogue call was added; these historical notices do not establish current vacancies or complete Orendain employment coverage."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
