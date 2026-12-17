@@ -19653,7 +19653,7 @@
     "aliases": [],
     "type": "municipality",
     "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2023ko hiru lanpostuen BOEko deialdia eta 2026ko Idazkaritza partekatuko GAOko iragarkiak egiaztatuak; oinarri osoak eta udaleko enplegu-estaldura egiaztatzeko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19669,10 +19669,15 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731568Z",
+      "reviewedAt": "2026-12-17T19:52:39Z",
       "url": "https://www.baliarrain.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "robots-restricted-bulletin-history-only",
+      "municipalRobotsUrl": "https://www.baliarrain.eus/robots.txt",
+      "officialBoeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-4559",
+      "officialSharedSecretaryNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/01/07/c2508650.pdf",
+      "officialSharedSecretaryCorrectionUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/02/06/c2600351.pdf",
+      "officialSharedSecretaryAppointmentUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/09/03/c2605753.pdf",
+      "note": "The municipal employment URL responds HTTP 200, but its robots.txt disallows all paths for ChatGPT-User, so its listings and linked bases were not inspected. The official BOE notice of 21 February 2023 (BOE-A-2023-4559) verifies one auxiliary administrative, one social worker and one multipurpose services post, each by open merit competition. It cites full bases in Gipuzkoa bulletin no. 247 of 30 December 2022 and sets a historical application period of twenty working days from the day after BOE publication; the full bases and later process state were not verified. Separately, the official Gipuzkoa bulletin PDFs linked above document the shared class-three interim Secretary selection for Abaltzisketa, Baliarrain and Orendain: the 7 January 2026 announcement, 6 February correction and application extension, and 3 September appointment after the process concluded. These PDFs were previously verified in the Abaltzisketa inventory review; the first also returned HTTP 200 during this follow-up. The corrected municipal bases remain unverified, and the bulletin host also disallows ChatGPT-User in robots.txt. No requirements, detailed criteria or syllabus are inferred. No scraper or catalogue call was added; this bulletin history does not establish current vacancies or complete Baliarrain employment coverage."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
