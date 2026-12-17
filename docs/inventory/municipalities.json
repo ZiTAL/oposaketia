@@ -19334,12 +19334,14 @@
     "name": "Zaldibia",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20078",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zaldibia-care-2024"
+    ],
+    "note": "2024ko etxez etxeko langilearen udal-deialdi historikoa eta oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.827Z",
@@ -19355,11 +19357,15 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731555Z",
-      "url": "https://zaldibia.eus/eu/atala/lan-eskaintzak",
-      "outcome": "unavailable",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage.",
-      "error": "URL fuera de las fuentes oficiales permitidas"
+      "reviewedAt": "2026-12-17",
+      "url": "https://www.zaldibia.eus/eu/edukia/lan-eskaintzak",
+      "outcome": "single-historical-call-verified",
+      "focusedAudit": "2026-12-17: one closed historical call, zero live scrape warnings; the focused inventory audit matched municipality-zaldibia once among 895 entities. This does not audit the complete catalogue.",
+      "previousUrl": "https://zaldibia.eus/eu/atala/lan-eskaintzak",
+      "callUrl": "https://www.zaldibia.eus/eu/zaldibiako-udala/edukia/etxez-etxeko-langile-bat-kontratatzeko-deialdia",
+      "basesUrl": "https://www.zaldibia.eus/eztabaida/dokumentua/535",
+      "basesSha256": "c848e6745a4255846d6d615ca70e49a1b9317ef0c39d6c7195187a696c4578cc",
+      "note": "The old /eu/atala/lan-eskaintzak link now redirects to www.zaldibia.eus and returns HTTP 404. The live municipal navigation links the replacement /eu/edukia/lan-eskaintzak page (HTTP 200); its public posts API lists historical posts, latest observed there dated 2024-09-24. That post concerns one home-care worker and links the municipal bases PDF (HTTP 200, SHA-256 recorded). The PDF confirms one selection, a planned 12-month contract, professional qualification/certificates, B2 Basque, and driving licence plus vehicle. No exact application deadline or examination syllabus was verified. The historical process is closed; the current validity of its reserve list, later calls, and complete current employment coverage are unverified. The earlier zero-call aggregate was partial evidence only."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
@@ -19368,10 +19374,12 @@
       "note": "TypeError: fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": [
+        "zaldibia-care-2024"
+      ],
+      "matching": "One verified historical home-care call; partial municipal coverage, not an inventory of current vacancies."
     }
   },
   {
