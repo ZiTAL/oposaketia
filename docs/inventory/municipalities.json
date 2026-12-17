@@ -18012,14 +18012,14 @@
     "name": "Leaburu",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20050",
     "aliases": [
       "Leaburu-Txarama"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["leaburu-admin-2022"],
+    "note": "2022ko administrariaren egonkortze-deialdi historikoa eta oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.824Z",
@@ -18035,22 +18035,27 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731504Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.leaburutxarama.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-historical-call-verified",
+      "pageSha256": "02441e025ece8161547f3365fdc982c70b602ec8aabad7d2bf5e52ff7ba0005c",
+      "officialCallUrl": "https://www.leaburutxarama.eus/documents/135204/31724326/Oinarriak.pdf/d0afd7d1-7c05-f754-c49b-cc2a456078bc?t=1685701245000",
+      "officialCallSha256": "5abdd254dfa04c9989932e2d7c20c65d9ed1e7e1cac4b7dd0f2b4bedea4cbaec",
+      "correctionSha256": "978f325c758a2aef64d5a70a6e8e309c23b79df4979f8d2f1f12cb6cc6a2f069",
+      "boeSha256": "f6ce187d5a4d1ee4bea1cc055955b0623717c532e22201f0d9b6ced8a29d4628",
+      "note": "The municipal employment index returned HTTP 200 over certificate-validated HTTPS and displayed one Administraria item dated 2022-12-22. Its detail page links the official BOG 241/2022 bases, BOG 27/2023 correction, BOE-A-2023-12703 extract, and later selection notices. The three call PDFs returned HTTP 200 and verify one C1 career-administrative post by open-turn merits competition; Bachiller, Técnico or equivalent and preceptive Basque PL3 are required. The BOE opened twenty working days from the day after 2023-05-30; the expired absolute last day is not calculated. December 2024 final results confirm a historical process. The municipal robots.txt permits the index and PDF paths for the scraper's undici user agent, but disallows the asset_publisher detail path. The connector fetches only the fixed official PDFs and does not cover other municipal calls or current vacancies."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://www.leaburutxarama.eus/eu/lan-eskaintzak",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "The 2026-11 review found no recognized link to the supported Gipuzkoa selection seat. A fixed municipal PDF connector now covers one historical administrative call; the seat review does not establish complete coverage or current vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["leaburu-admin-2022"],
+      "matching": "Single-source audit of the verified historical administrative call; no complete municipal coverage is implied."
     }
   },
   {

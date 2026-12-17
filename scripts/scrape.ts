@@ -314,6 +314,7 @@ import {scrapeElciegoMonitors2025} from './scrapers/elciego-monitors-2025';
 import {scrapeZigoitiaPeons2026} from './scrapers/zigoitia-peons-2026';
 import {scrapeIrunPolice2026} from './scrapers/irun-police-2026';
 import {scrapeLazkaoAdmin2026} from './scrapers/lazkao-admin-2026';
+import {scrapeLeaburuAdmin2022} from './scrapers/leaburu-admin-2022';
 import {scrapeBanosDeEbroLifeguards2026} from './scrapers/banos-de-ebro-lifeguards-2026';
 import {scrapeChambreAgriculturePaOvins2026} from './scrapers/chambre-agriculture-pa-ovins-2026';
 import {scrapeIfbsRiskPrevention2026} from './scrapers/ifbs-risk-prevention-2026';
@@ -458,6 +459,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'zigoitia-peons-2026':()=>scrapeZigoitiaPeons2026(client,now),
           'irun-police-2026':()=>scrapeIrunPolice2026(client,now),
           'lazkao-admin-2026':()=>scrapeLazkaoAdmin2026(client,now),
+          'leaburu-admin-2022':()=>scrapeLeaburuAdmin2022(client,now),
           'banos-de-ebro-lifeguards-2026':()=>scrapeBanosDeEbroLifeguards2026(client,now),
           'chambre-agriculture-pa-ovins-2026':()=>scrapeChambreAgriculturePaOvins2026(client,now),
           'ifbs-risk-prevention-2026':()=>scrapeIfbsRiskPrevention2026(client,now),
