@@ -18111,12 +18111,12 @@
     "name": "Legorreta",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20052",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["legorreta-monitors-2026"],
+    "note": "GAO-I-2026-01730ko 2026ko udalekuetako begiraleen deialdia eta oinarriak egiaztatu dira. Konektorea deialdi historiko horretara mugatzen da; ez du udaleko enplegu osoa estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.825Z",
@@ -18140,10 +18140,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731508Z",
+      "reviewedAt": "2026-12-17T08:09:33Z",
       "url": "https://www.legorreta.eus/udala/lan-eskaintza?view=frontlist&catid[0]=29",
       "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "note": "The municipal employment page currently lists only a 2023 temporary-worker results PDF. A separate municipal news article dated 2026-11-30 announces a temporary worker and links to Lanbide, but attaches no selection bases: https://www.legorreta.eus/albiste-guztiak/lan-eskaintza-aldi-baterako-peoi-bat-kontratatzeko-deialdia-4. The official BOG 63/2026 PDF at https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/04/08/c2601730.pdf verifies one historical summer-monitor call and its complete bases. Direct municipal HTTPS validation failed with an incomplete certificate chain; the bulletin PDF was reachable. This fixed connector does not establish full municipal coverage or current vacancies."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
