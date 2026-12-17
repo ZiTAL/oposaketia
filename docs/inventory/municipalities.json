@@ -16581,12 +16581,14 @@
     "name": "Beasain",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20019",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "beasain-euskaltegi-2026"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Udaleko 2026ko Euskaltegiko OP01 deialdia konektatuta; enplegu-atariaren estaldura partziala da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.821Z",
@@ -16610,16 +16612,22 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731453Z",
+      "reviewedAt": "2026-12-17T01:01:16Z",
       "url": "https://www.beasain.eus/udala-eu/intereseko-informazioa/lan-eskaintza-beasain",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "supported-call-found",
+      "note": "The municipal employment index links the verified 2026 OP01 competition for two Euskaltegi teacher posts and also lists earlier calls and a 2025 architect pool. Only OP01 is integrated."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
+      "reviewedAt": "2026-12-17T01:01:16Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/7202/0/19/ver",
+      "outcome": "supported-seat-link-found",
+      "note": "The 2026 municipal OP01 page links this Gipuzkoa selection seat, which confirms the bases, BOE notice and application window. Only this process is integrated."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17T01:01:16Z",
       "url": "https://www.beasain.eus/udala-eu/intereseko-informazioa/lan-eskaintza-beasain",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "outcome": "connected-partial",
+      "note": "The municipal employment index now lists a 2026 open competition for two permanent Euskaltegi teacher posts. Its call page links BOG 227/2026 bases (GAO-I-2026-07648), BOE-A-2026-25609 and the Gipuzkoa selection seat OP01 (https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/7202/0/19/ver). The BOG bases and BOE notice were downloaded, text-checked and SHA-256 verified. Bases specify two A2 posts, a university degree or listed equivalent, required C2/C2 Euskera and general plus specific syllabus. The BOE opens 20 working days after 2026-12-05; the municipal page and seat both state applications 2026-12-09 through 2027-01-08 inclusive. The dedicated scraper covers only this OP01 process. The municipal index also lists 2025 and older calls and a 2025 architect pool, none integrated here. Existing recordEvidence is an earlier aggregate match, not complete municipal coverage."
     }
   },
   {
