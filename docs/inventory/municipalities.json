@@ -16635,12 +16635,12 @@
     "name": "Beizama",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20020",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["beizama-secretary-2018"],
+    "note": "Udalaren enplegu-orrian 2018ko Albiztur-Beizama Idazkaritza deialdi historikoa eta GAOko oinarriak egiaztatuta. Estaldura partziala; ez du egungo lanpostu hutsik baieztatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.821Z",
@@ -16656,10 +16656,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731456Z",
+      "reviewedAt": "2026-12-17T01:06:00Z",
       "url": "https://www.beizama.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "supported-call-found",
+      "note": "The municipal employment page lists a 2018 joint Albiztur-Beizama secretary call and links its BOG bases. It also lists a 2017 administrative competition and process notices; these are outside this source's scope. No newer call appears on this page as reviewed."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
@@ -16672,6 +16672,12 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17T01:06:00Z",
+      "url": "https://www.beizama.eus/eu/lan-eskaintzak",
+      "outcome": "connected-partial",
+      "note": "The official municipal page links the BOG 61/2018 bases and syllabus for one interim A1 Secretary-Intervention post shared by Albiztur and Beizama (GAO-I-2018-02111). The PDF was downloaded, text-checked and SHA-256 verified (e0793e1ca84b2d5bc167b6ef708415bf6f64e639835475557a01f055db7e8d57). The bases require a licenciatura or grado and preceptive PL4, with a conditional PL3 exception if no applicant proves PL4. Applications were due ten working days after publication; no absolute deadline is inferred. The dedicated scraper covers only this historical call. The page also lists a 2017 administrative call and notices, which are not integrated. No newer call appears on the page at review time. Earlier recordEvidence is an aggregate name match and not complete municipal coverage."
     }
   },
   {
