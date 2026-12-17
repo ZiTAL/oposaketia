@@ -291,6 +291,7 @@ import {scrapeLanestosaWorkerPool2022} from './scrapers/lanestosa-worker-pool-20
 import {scrapeSeguraMultitask2022} from './scrapers/segura-multitask-2022';
 import {scrapeElgetaCleanersPool2024} from './scrapers/elgeta-cleaners-pool-2024';
 import {scrapeEskoriatzaEconomicTechnician2026} from './scrapers/eskoriatza-economic-technician-2026';
+import {scrapeGetariaPolice2025} from './scrapers/getaria-police-2025';
 import {scrapeElduainStabilization2022} from './scrapers/elduain-stabilization-2022';
 import {scrapeZegamaPeon2023} from './scrapers/zegama-peon-2023';
 import {scrapeZerainSharedSecretary2020} from './scrapers/zerain-shared-secretary-2020';
@@ -432,6 +433,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'segura-multitask-2022':()=>scrapeSeguraMultitask2022(client,now),
           'elgeta-cleaners-pool-2024':()=>scrapeElgetaCleanersPool2024(client,now),
           'eskoriatza-economic-technician-2026':()=>scrapeEskoriatzaEconomicTechnician2026(client,now),
+          'getaria-police-2025':()=>scrapeGetariaPolice2025(client,now),
           'elduain-stabilization-2022':()=>scrapeElduainStabilization2022(client,now),
           'zegama-peon-2023':()=>scrapeZegamaPeon2023(client,now),
           'zerain-shared-secretary-2020':()=>scrapeZerainSharedSecretary2020(client,now),

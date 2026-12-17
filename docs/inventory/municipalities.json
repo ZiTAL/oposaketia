@@ -17518,12 +17518,14 @@
     "name": "Getaria",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20039",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "getaria-police-2025"
+    ],
+    "note": "Zumaiak kudeatutako 2025eko deialdi bateratuko Getariako udaltzain-plaza historiko bakarra egiaztatuta; ez da udal-enpleguaren estaldura osoa.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.823Z",
@@ -17538,6 +17540,12 @@
       "url": "https://getaria.eus/lan-eskaintzak/",
       "outcome": "no-verifiable-call-documents",
       "note": "The official municipal employment page was retrieved directly (HTTP 200; SHA-256 13438c99345bc31522d8277f7f2e7ac92a34cc1586507a98c83c158cebd331ec). It states that no offers are currently open and lists an older two-post multi-purpose worker consolidation process, but links only two 2024 outcome PDFs, not its original call or selection bases. The municipality's 2026-11-30 notice (https://getaria.eus/getariako-udalak-aldi-baterako-bi-lanpostu-eskainiko-ditu-udal-brigadan-aritzeko/; HTTP 200; SHA-256 c55c133646b8afdc7730e77100b9795acac8ccf26ad7daa9ca10af8b03eebffc) describes two temporary brigade posts and directs applications to Lanbide offer 162026013505; the linked Lanbide URL resolves to a JavaScript shell, with no official call or selection-bases document verifiable from its retrieved HTML. The employment page's two outcome PDFs were retrievable (HTTP 200), but outcome records alone do not establish the original terms. No scraper or call record was added. This review is a snapshot, not evidence that no other municipal vacancies exist or that the archive is complete."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17T07:05:05Z",
+      "url": "https://zumaia.eus/eu/iragarki-taula/lan-eskaintza-publikoa/zumaiako-udaleko-udaltzain-kategoriako-hiru-plaza-azpeitiko-udaleko-udaltzain-kategoriako-plaza-bat-eta-getariako-udaleko-udaltzaingoko-zerbitzuko-agente-plaza-bat",
+      "outcome": "historical-call-integrated",
+      "note": "Getaria's 2025-05-23 municipal announcement (https://getaria.eus/gaur-zabaldu-da-getaria-zumaia-eta-azpeitiko-udaltzaingoaren-epe-bateratuan-izena-emateko-epea/) links the joint police selection process managed by Zumaia. Zumaia's official process page identifies one Getaria Agente de Servicio place in process 2025ILAK0001 and links the Gipuzkoa selection record (https://uzt.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6705/0/81/ver?idioma=eu), which links BOG 87/2025 bases (https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/05/12/c2503274.pdf; SHA-256 6b2ef01347078e5a772b71ec197ab0573a3ef63234eb5fb22dd3957cafdc8efc) and BOE-A-2025-10144 (https://www.boe.es/boe/dias/2025/05/22/pdfs/BOE-A-2025-10144.pdf; SHA-256 c16805b4c352a031294ac7d7b6152cb3de77ecaf03e858316b75af4b4637dfb2). Both official PDFs were retrieved directly. The selection record gives registration dates 2025-05-23 to 2025-06-19, now closed; the manager's page marks the process complete as of 2026-12-04. Only the Getaria place is imported; the other municipalities' places and current status of the planned pool are not inferred. The earlier municipal employment-page review remains valid for that page: it omits this historical joint process and does not establish full coverage. A separately found January 2025 municipal police auxiliary pool call was explicitly cancelled by Getaria on 2025-01-16 (https://getaria.eus/getariako-udaleko-udaltzain-laguntzaileen-lan-poltsa-eratzeko-prozedura-bertan-behera-utziko-da/) and is not imported. The October 2026 four youth posts article (https://getaria.eus/getariako-udalak-lau-lanpostu-eskainiko-ditu-gazteentzat/) links Lanbide offers but no selection-bases documents were verified."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
