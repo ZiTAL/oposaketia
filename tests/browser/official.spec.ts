@@ -27,6 +27,8 @@ test('source coverage, open-entry filter and mobile layout are usable',async({pa
  await page.getByRole('link',{name:'Ver fuentes y actualización ↗'}).click();
  await expect(page.getByRole('heading',{name:'Fuentes y cobertura',exact:true})).toBeVisible();
  await expect(page.getByRole('heading',{name:'Gobierno de Navarra / BON'})).toBeVisible();
+ const cdg=page.locator('.source-group').filter({has:page.getByRole('heading',{name:'CDG 64'})});
+ await cdg.locator('summary').click();
  await expect(page.getByText('No confirma destinos en Iparralde',{exact:false})).toBeVisible();
 });
 test('multiple provinces filter actual calls and persist without a territory control',async({page,request})=>{
