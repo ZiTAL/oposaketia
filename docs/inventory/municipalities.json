@@ -15888,7 +15888,7 @@
       "robotsUrl": "https://www.aduna.eus/robots.txt"
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
+      "reviewedAt": "2026-12-17T10:04:13Z",
       "url": "https://www.aduna.eus/eu/lan-eskaintzak1",
       "outcome": "no-supported-seat-link",
       "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. The two historical calls on the municipal page now have a separate direct connector; the seat review does not establish coverage of other municipal calls."
@@ -16017,7 +16017,7 @@
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://www.alegia.eus/eu/lan-eskaintzak",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. A separate municipal scraper now covers expediente 2026PHPA0003 only; this does not imply complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-12-16T20:42:26Z",
@@ -18239,13 +18239,15 @@
     "name": "Mondragón",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20055",
     "aliases": [
       "Arrasate/Mondragón"
     ],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "arrasate-aot-pool-2026"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -18270,10 +18272,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731514Z",
+      "reviewedAt": "2026-12-17T10:04:13Z",
       "url": "https://www.arrasate.eus/eu/baz-tramiteak/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "connected-partial",
+      "note": "2026PHPA0003 espedienteko AOT-Kirola lan-poltsa egiaztatu da udal-zerrendan eta fitxan; fitxak udal-oinarriak eta GAO 225/2026ko iragarkia lotzen ditu. Bi PDFak eskuragarri daude eta SHA-256 bidez finkatu dira (oinarriak: 290929acbbede7c5dc808f559b1250de7f2046eb12779fb1075a5b096f9ce91b; iragarkia: 653fdec27cb72952240f605fa475bb7d0aa5668422d638aa5ee0b1545b3d6085). Udal-fitxak 2026-12-10eko eskaera-amaiera ematen du; prozesua historikoa eta itxia da. Konektoreak espediente hori bakarrik estaltzen du; zerrendako beste deialdiak, poltsaren gaurko indarraldia eta egungo lanpostu hutsak ez dira egiaztatu."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
