@@ -19598,12 +19598,12 @@
     "name": "Astigarraga",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20903",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["astigarraga-social-worker-2026"],
+    "note": "Udalaren indarreko hautaketa-prozesuen ataria eta 2026ko haur eta nerabeentzako gizarte-langilearen deialdiaren GAO eta BOE dokumentuak egiaztatu dira. Konektoreak deialdi bakarra estaltzen du; gainerako prozesuak estalduratik kanpo daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19629,16 +19629,18 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731566Z",
-      "url": "https://www.astigarraga.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-17T19:38:47Z",
+      "url": "https://www.astigarraga.eus/eu/indarreko-hautaketa-prozesuak",
+      "outcome": "one-call-integrated",
+      "officialSourceUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/12/03/c2607742.pdf",
+      "officialSourceSha256": "eef57e341e1e64c67e5d9c752ea4bca2fe51b77c4326df02c0be15a820f37917",
+      "note": "The municipal employment landing page links current and completed selection processes. On 2026-12-17 the current-process index returned HTTP 200 and listed eight entries, including the 2026-12-16 social worker posting. Its detail page links BOG 231/2026 (GAO-I-2026-07742) and BOE-A-2026-26197 and states applications close on 2027-01-14 inclusive. Both official PDFs were downloaded and verified by SHA-256. The BOG bases publish one open-competition A2 Social Work post, Social Work degree or equivalent, preceptive C1 Basque, and general and specific syllabi; the BOE opens a twenty-working-day application period after publication on 2026-12-14. The dedicated scraper covers only this call. Other current-process entries, including a local-police vacancy and an equality technician, are outside this connector. Existing recordEvidence reflects earlier aggregate matches only and does not establish complete municipal coverage."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://www.astigarraga.eus/eu/lan-eskaintzak",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. This dated seat-link review does not cover the municipal selection-process pages; see the newer employmentPageReview for the partially integrated call."
     }
   },
   {
