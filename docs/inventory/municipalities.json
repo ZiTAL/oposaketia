@@ -19423,12 +19423,12 @@
     "name": "Zumarraga",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20080",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["zumarraga", "zumarraga-urbanism-2024"],
+    "note": "Gipuzkoako udal-hautaketa indizeko 15 prozesu historikoak eta 2024ko hirigintzako bi deialdi egiaztatu dira. Estaldura partziala da; udal-webgunea eta beste deialdi batzuk ez daude guztiz estalita.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19445,10 +19445,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T20:39:17Z",
+      "reviewedAt": "2026-12-17T19:03:22Z",
       "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/080?idioma=es",
       "outcome": "official-selection-seat-integrated",
-      "note": "The Gipuzkoa municipal selection index identifies ZUMARRAGA and lists 15 public processes for municipality code 80 (5849, 5850, 5863, 5869, 5870, 5871, 5872, 5873, 5875, 5879, 5880, 5886, 5887, 5888, 6444). On 2026-12-07 each official process page returned HTTP 200, identified Zumarragako Udala, and linked an official Gipuzkoa bulletin PDF; both linked bulletin PDFs returned HTTP 206 with application/pdf on range requests. The listings are historical 2022 calls and do not establish an open application period. The connector imports listing titles and official process links only; it does not extract requirements, deadlines, syllabi or attached documents. The municipal homepage failed TLS certificate validation during this review, so other municipal employment pages or pools are not covered. The earlier discovery found no employment link, and the previous catalogue audit found no matching records; neither proves absence of vacancies."
+      "note": "The Gipuzkoa municipal selection index still listed the same 15 public processes for municipality code 80 on 2026-12-17 (5849, 5850, 5863, 5869, 5870, 5871, 5872, 5873, 5875, 5879, 5880, 5886, 5887, 5888, 6444). A separate official Gipuzkoa bulletin, BOG 228/2024 notice GAO-I-2024-08442 (https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/11/26/c2408442.pdf), and BOE-A-2024-25280 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-25280) verify two additional open-competition calls from the 2022 ordinary offer: one General Administration Technician for Urbanism and one Architect. Their official PDFs returned HTTP 200 and application/pdf; SHA-256 values are pinned in the narrowly scoped connector. The BOE opened a relative twenty-working-day application period on 2024-12-04, now closed; no absolute closing date is inferred. A different General Administration Technician post from the 2023 ordinary offer appears in BOG 228/2024 notice GAO-I-2024-08443 (https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/11/26/c2408443.pdf) and BOE-A-2025-6055 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-6055), which cites a later correction in BOG 51/2025; this third post is outside the new connector pending review of that correction. The original index connector imports titles and official process links only. Neither source establishes current vacancies or complete coverage. The municipal homepage still failed TLS certificate validation; its employment pages and pools remain unverified. The previous catalogue audit predates these connector changes and its zero matches do not prove absence of calls."
     }
   },
   {
