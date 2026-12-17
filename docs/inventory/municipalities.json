@@ -19084,12 +19084,12 @@
     "name": "Usurbil",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20073",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["usurbil-admin-2025"],
+    "note": "Udalaren lan-eskaintza orriko 2025eko administrari fitxa eta GAO 67/2025eko oinarriak egiaztatu dira. Konektoreak C1 plaza historiko bakarra estaltzen du; udalaren beste deialdiak eta gaurko lanpostu hutsak ez.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.827Z",
@@ -19113,6 +19113,13 @@
       "url": "https://www.usurbil.eus/eu/enplegu-sustapena-eta-garapen-ekonomikoa",
       "outcome": "requires-format-review",
       "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17T14:30:33Z",
+      "url": "https://www.usurbil.eus/eu/-/administraria",
+      "outcome": "municipal-call-and-bases-verified",
+      "note": "The municipal Lan-eskaintza listing and Administraria detail page were reachable. The detail page links official BOG 67/2025 bases and gives applications from 22 April through 20 May 2025. The 10-page BOG PDF was downloaded (SHA-256 62a170561d1b395a3ebdd31d84485c3feed796522a64448e44c8a3619653f438) and verifies one C1 administrative post, Bachiller/Técnico or equivalent, Euskara PL3/C1, and general and specific syllabuses. Registration is closed even though the municipality lists the process as ongoing. Only this historical call is connected; the other municipal processes and current vacancies are outside coverage. The earlier economic-development page is a department description, not the recruitment listing.",
+      "basesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/04/08/c2502406.pdf"
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
