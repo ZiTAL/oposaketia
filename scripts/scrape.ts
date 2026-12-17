@@ -316,6 +316,7 @@ import {scrapeOnatiEuskaltegi2024} from './scrapers/onati-euskaltegi-2024';
 import {scrapeLezoMusicDirector2026} from './scrapers/lezo-music-director-2026';
 import {scrapeLegorretaMonitors2026} from './scrapers/legorreta-monitors-2026';
 import {scrapeAzpeitiaServicesCoordinator2026} from './scrapers/azpeitia-services-coordinator-2026';
+import {scrapeOrdiziaElectrician2026} from './scrapers/ordizia-electrician-2026';
 import {scrapeBeasainEuskaltegi2026} from './scrapers/beasain-euskaltegi-2026';
 import {scrapeZestoaSummerPools2025} from './scrapers/zestoa-summer-pools-2025';
 import {scrapeArraiaMaeztuPools2026} from './scrapers/arraia-maeztu-pools-2026';
@@ -472,6 +473,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'lezo-music-director-2026':()=>scrapeLezoMusicDirector2026(client,now),
           'legorreta-monitors-2026':()=>scrapeLegorretaMonitors2026(client,now),
           'azpeitia-services-coordinator-2026':()=>scrapeAzpeitiaServicesCoordinator2026(client,now),
+          'ordizia-electrician-2026':()=>scrapeOrdiziaElectrician2026(client,now),
           'beasain-euskaltegi-2026':()=>scrapeBeasainEuskaltegi2026(client,now),
           'arraia-maeztu-pools-2026':()=>scrapeArraiaMaeztuPools2026(client,now),
           'iruraiz-gauna-services-2025':()=>scrapeIruraizGaunaServices2025(client,now),
