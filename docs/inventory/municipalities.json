@@ -17286,12 +17286,12 @@
     "name": "Eskoriatza",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20034",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["eskoriatza-economic-technician-2026"],
+    "note": "2026ko zerbitzu ekonomikoetako A2 teknikari plaza historiko bakarra egiaztatu da udal-orrian eta GAO/BOE dokumentuetan. Beste udal-deialdiak eta gaurko lanpostu hutsak ez dira estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.823Z",
@@ -17307,24 +17307,32 @@
       ]
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-17",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "eskoriatza-economic-technician-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Focused inventory audit of the single exported 2026 economic-services technician call matched Eskoriatza among 895 entities. Earlier broad-catalogue evidence of one Euskadi-sourced record was not re-audited here. This proves partial presence only, not complete portal coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731479Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://eskoriatza.eus/udala/enplegua/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-call-verified",
+      "note": "The live municipal employment archive (HTTP 200) showed zero open applications, four processes in progress and 44 closed entries at review time. Its separate 2026 economic-services technician page links the official BOG bases, BOG correction and BOE notice. This scraper covers only that one historical process; other municipal archive entries remain outside its scope. The archive's in-progress label does not mean applications are open."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17",
+      "url": "https://eskoriatza.eus/udala/enplegua/zerbitzu-ekonomikoetako-erdi-mailako-teknikaria-2026/",
+      "outcome": "single-historical-call-verified",
+      "officialSourceUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/04/14/c2601948.pdf",
+      "officialSourceSha256": "823e335106e497658ddb4418aa67ef71ad605b17450b44ee1d83b27771f541d2",
+      "note": "The municipal call page and the linked BOG 67/2026 bases, BOG 89/2026 correction and BOE-A-2026-8836 all returned HTTP 200 and readable PDFs. The correction and BOE SHA-256 values are 4fa7a2b5695e92c14135b4bdd62a0c2014ade3c15628ca5a427429c898789cce and 4aa17d7d08c8e159a9c80609e39ea0ad5618fd09a1012b81fb54878bf43e8603. The BOE confirms one A2 technical place by open concurso-oposición and twenty working days from 22 April 2026; the municipal page states applications ran 23 April–21 May 2026. The bases require Diplomatura en Económicas or equivalent degree and C1C1 Basque, with a language test route, and contain a syllabus. The correction changes examination rules, so both versions are linked. The application period is closed; no current vacancy or complete municipal coverage is inferred."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://eskoriatza.eus/udala/enplegua/",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. A separate municipal-page scraper covers only the 2026 economic-services technician call; it does not cover the other municipal processes."
     }
   },
   {
