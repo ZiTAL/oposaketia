@@ -18472,6 +18472,7 @@
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
     "websiteFromDirectory": "www.orexa.eus",
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/060?idioma=eu",
     "employmentDiscovery": {
       "status": "candidates-found",
       "checkedAt": "2026-11-18T08:18:44.376Z",
@@ -18498,10 +18499,16 @@
       "error": "robots.txt no permite www.orexa.eus/eu/hasiera/-/asset_publisher/WMXailqhWeCM/content/uli-mankomunitateko-gizarte-langile-plaza-bat-merezimendu-lehiaketaren-bidez-betetzeko-hautaketa-prozesua-2"
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.orexa.eus/eu/hasiera/-/asset_publisher/WMXailqhWeCM/content/uli-mankomunitateko-gizarte-langile-plaza-bat-merezimendu-lehiaketaren-bidez-betetzeko-hautaketa-prozesua-2?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WMXailqhWeCM_assetEntryId=41622768&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WMXailqhWeCM_redirect=https%3A%2F%2Fwww.orexa.eus%2Feu%2Fhasiera%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WMXailqhWeCM%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WMXailqhWeCM_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_WMXailqhWeCM_assetEntryId%3D41622768",
-      "outcome": "unavailable",
-      "note": "Error: robots.txt no permite www.orexa.eus/eu/hasiera/-/asset_publisher/WMXailqhWeCM/content/uli-mankomunitateko-gizarte-langile-plaza-bat-merezimendu-lehiaketaren-bidez-betetzeko-hautaketa-prozesua-2"
+      "reviewedAt": "2026-12-17",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/060?idioma=eu",
+      "outcome": "official-seat-empty",
+      "note": "Orexa's official electronic office (https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=60) links this Gipuzkoa employment index for municipal code 060. Both pages returned HTTP 200 on 2026-12-17; the index identifies OREXA and its employment section contains no listed calls. This is a snapshot, not proof that no calls exist elsewhere or historically."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/060?idioma=eu",
+      "outcome": "no-municipal-call-verified",
+      "note": "The dedicated official selection index linked by Orexa's electronic office is currently empty. The municipal asset-publisher employment link remains disallowed by its robots.txt (/*asset_publisher), so its current contents could not be reviewed. A 2023 official bases PDF hosted on orexa.eus (https://www.orexa.eus/documents/145967/31485969/ALDI%2BBATERAKO%2BENPLEGUA%2BEGONKORTZEKO%2BHAUTAKETA%2BPROZESUAK%2BARAUTZEN%2BDITUZTEN%2BOINARRI%2BOROKORRAK%2BETA%2BESPEZIFIKOAK.pdf/ae6cb45b-bd3e-e7f9-ec62-e5af02f33652) names Uli Mankomunitatea as the body filling its own vacancies, matching the previously discovered Uli announcements; it does not establish an Orexa municipal staff call. No Orexa scraper or call record is supported by this evidence."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
