@@ -17786,12 +17786,14 @@
     "name": "Irun",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20045",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "irun-police-2026"
+    ],
+    "note": "2026ko deialdi bateratuko Irungo Udaltzaingoko zazpi plazak egiaztatu dira udal-fitxan eta BOPVko oinarrietan. Konektoreak deialdi historiko hori bakarrik estaltzen du; udalaren beste prozesuak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.824Z",
@@ -17815,22 +17817,29 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731495Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.irun.org/eu/egoitza/iragarkiak-enplegua-oposizioak/langileen-aukeraketa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-call-verified",
+      "pageSha256": "2583a1c841f1d2d44b08382c4ba73f920b2eae242654d9f9a884eb012a4fdf3d",
+      "detailUrl": "https://www.irun.org/eu/enplegua/13-convocatoria-de-cuerpos-de-policia-del-pais-vasco-7-agentes-de-policia-local-en-irun?ide=5889",
+      "detailSha256": "8076b93d142280667693d2f5471c9d361261b054e54484c73e079fcc6efe75af",
+      "basesUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/10/2604557a.pdf",
+      "basesSha256": "6b7ef7b3492b29fdc98f0e123802a758cbaff21bf598cf06d9c58d18eb92c67a",
+      "robotsSha256": "77f02cba3469a98d353e7fbf3cdb3dced985312cb0b10344fae3205a25a26140",
+      "bopvRobotsSha256": "39f77aba7127e8d8e26fb9cc9b46cf9966b0ff3aef3d94d9bd8cc3d52f034d3b",
+      "note": "The municipal employment list and its closed police-call detail returned HTTP 200 over certificate-validated HTTPS during manual review. The detail links BOPV 207/2026, notice 4557; its official PDF verifies seven Irun C1 police places, four with expired mandatory Basque PL2 dates and three without expired dates, and a 54-topic program in annex 2. The municipal detail gives 2026-11-26 as the application end. The connector checks the permitted municipal list and BOPV HTML notice. The municipal robots.txt disallows the ?ide= detail, and Euskadi's robots.txt disallows /bopv2/datos/*.pdf, so the connector cannot recheck either document; their manual-review hashes above preserve the evidence. This covers only the historical police call. The other municipal processes, including later-stage notices, remain outside coverage."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
       "url": "https://www.irun.org/eu/egoitza/iragarkiak-enplegua-oposizioak/langileen-aukeraketa",
       "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. One municipal-format police call is now integrated separately; other recruitment processes still require review."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-17",
       "calls": 0,
       "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The catalogue audit has no imported Irun record yet; the new scraper was verified directly. Zero imported records do not imply no vacancies or full coverage."
     }
   },
   {
