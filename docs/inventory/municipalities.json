@@ -17052,36 +17052,47 @@
     "name": "Deba",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20029",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "deba-secretary-2025"
+    ],
+    "note": "Udal enplegu-ataria eta 2025eko Idazkaritzako bitarteko deialdi historikoa, GAOko oinarri eta gai-zerrendarekin egiaztatu dira. Konektoreak prozesu hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.822Z",
     "websiteFromDirectory": "www.deba.eus",
     "employmentDiscovery": {
-      "status": "unavailable",
-      "checkedAt": "2026-11-18T15:00:49.359Z",
-      "candidates": [],
-      "error": "HTTP 403 en www.deba.eus/"
+      "status": "candidates-found",
+      "checkedAt": "2026-12-17",
+      "candidates": [
+        {
+          "title": "Empleo municipal",
+          "url": "https://www.deba.eus/es/tramites/empleo-municipal"
+        }
+      ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-07T14:07:47Z",
-      "url": "https://www.deba.eus/eu/tramiteak/lan-eskaintza-publikoa",
-      "outcome": "source-inaccessible",
-      "note": "The official Deba municipal homepage links to its Lan eskaintza publikoa page, and the indexed page shows open, in-progress and completed categories with recruitment entries. Direct requests to the official employment page, its Spanish employment path and an individual call page returned HTTP 403 (Anubis challenge). The indexed listing is not sufficient to verify a current call or its official documents, and the blocked pages cannot support a reliable scraper. No call was imported from this municipal page. This does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-17",
+      "url": "https://www.deba.eus/es/tramites/empleo-municipal",
+      "outcome": "verified-single-historical-municipal-call-and-bases-partial-coverage",
+      "detailUrl": "https://www.deba.eus/es/tramites/empleo-municipal/secretario-a-clase-segunda-concurso-oposicion-interinidad",
+      "basesUrl": "https://www.deba.eus/es/tramites/empleo-municipal/secretario-a-clase-segunda-concurso-oposicion-interinidad/c2506590.pdf/@@download/file",
+      "basesSha256": "a78acad7d6f4108355e553702b8814b366674be75bf80ff37dc1e4a0374239ea",
+      "note": "Udaleko enplegu-indizea, Idazkaritza deialdiaren orria eta bertan lotutako GAO 233/2025eko oinarri eta gai-zerrendaren PDFa HTTP 200 bidez egiaztatu dira; aurreko 403ko sarbide-muga ez da gaur errepikatu. PDFak A1eko bitarteko Idazkaritza lanpostu bakarra, oposizio-lehiaketa, lizentziatura edo gradua, Espainiako nazionalitatea, derrigorrezko C2C2 euskara (inork egiaztatzen ez badu C1C1eko salbuespena) eta 18 gai jasotzen ditu. Hamar egun balioduneko epea 2025-12-04ko argitalpenaren biharamunetik zen; ez da azken egun absoluturik kalkulatu. Udal-orriak 2026-10-22ko azken kalifikazio eta izendapen-proposamena lotzen ditu. Izen-emate historikoa itxita dago; ez da gaurko lanpostu hutsik ondorioztatzen. Konektoreak prozesu hau bakarrik estaltzen du, ez indizeko beste deialdiak."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-17",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "deba-secretary-2025"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "matching": "Focused inventory audit against the single-call Deba scrape export; observed record proves partial presence only, not whole-catalogue or municipal coverage."
+    },
+    "officialEmploymentUrl": "https://www.deba.eus/es/tramites/empleo-municipal",
+    "siteCheckedAt": "2026-12-17"
   },
   {
     "id": "municipality-eibar",

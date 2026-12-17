@@ -1141,10 +1141,15 @@
       "id": "municipality-deba",
       "name": "Deba",
       "homepage": "https://www.deba.eus/",
-      "status": "unavailable",
-      "candidates": [],
-      "checkedAt": "2026-11-18T15:00:49.359Z",
-      "error": "HTTP 403 en www.deba.eus/"
+      "status": "candidates-found",
+      "candidates": [
+        {
+          "title": "Empleo municipal",
+          "url": "https://www.deba.eus/es/tramites/empleo-municipal"
+        }
+      ],
+      "checkedAt": "2026-12-17",
+      "note": "Índice municipal y convocatoria histórica de Secretaría con bases oficiales accesibles (HTTP 200); cobertura parcial."
     },
     {
       "id": "municipality-derio",
