@@ -61,3 +61,15 @@ test('Zumarraga seat index stays scoped to municipality code 80',()=>{
   assert.match(calls[0].description,/índice de selección/);
   assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/80/ver','/79/ver'),'zumarraga',now,index),[]);
 });
+test('Ezkio-Itsaso seat index recognizes only municipality code 35',()=>{
+  const index='https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/035?idioma=eu';
+  const publicCall='<a href="/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6830/0/35/ver">Administrazio Orokorreko Administraria (OP01/2023)</a>';
+  const calls=parseMunicipalGipuzkoa(publicCall,'ezkio-itsaso',now,index);
+  assert.equal(calls.length,1);
+  assert.equal(calls[0].organization,'Ayuntamiento de Ezkio-Itsaso');
+  assert.equal(calls[0].sourceUrl,'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6830/0/35/ver');
+  assert.match(calls[0].description,/índice de selección/);
+  assert.equal(calls[0].deadline,null);
+  assert.deepEqual(calls[0].documents,[]);
+  assert.deepEqual(parseMunicipalGipuzkoa(publicCall.replace('/35/ver','/36/ver'),'ezkio-itsaso',now,index),[]);
+});

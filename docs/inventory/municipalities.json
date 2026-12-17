@@ -17340,12 +17340,12 @@
     "name": "Ezkio-Itsaso",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20035",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ezkio-itsaso"],
+    "note": "Gipuzkoako hautaketa-egoitzako 35 udal-kodearen indizea konektatuta; 2025eko administrari-deialdi historikoa egiaztatuta. Estaldura partziala: udalaren enplegu-orri bereizia eta beste deialdi batzuk ez dira konektore honetan sartzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.823Z",
@@ -17360,23 +17360,24 @@
         }
       ]
     },
+    "officialEmploymentUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/035?idioma=eu",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731481Z",
+      "reviewedAt": "2026-12-17T03:41:06Z",
       "url": "https://www.ezkio.eus/eu/lan-eskaintzak",
       "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "note": "The municipal page is accessible and lists one older social worker process (2023-12-28) with municipal PDF documents. It does not list the separate 2025 administrative call found in the Gipuzkoa selection seat; this page is outside the connected scraper."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.ezkio.eus/eu/lan-eskaintzak",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "reviewedAt": "2026-12-17T03:41:06Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/035?idioma=eu",
+      "outcome": "connected-partial",
+      "note": "The official Gipuzkoa selection index identifies Ezkio-Itsaso and links process 6830/0/35 (Administrazio Orokorreko Administraria, OP01/2023). Its detail shows 2025 registration dates. The official Euskadi fiche (https://www.euskadi.eus/web01-sedeopec/es/contenidos/empleo_publico/copia_ezkio_adm_bog145/es_def/index.shtml) links GAO 145/2025 bases (https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/08/01/c2505569.pdf; GAO-I-2025-05569; PDF SHA-256 8e96190ad957250e6bebba8d92201f744a7c470e142ca464314d1838412e4582). BOE-A-2025-16847 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-16847) confirms the open-turn call. The connector imports only seat index links and does not extract the bases, requirements, syllabus, or deadlines. The municipal page does not link to this seat."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17T03:42:01.780Z",
+      "calls": 1,
+      "sourceIds": ["ezkio-itsaso"],
+      "matching": "Focused live scrape of the Ezkio-Itsaso selection-seat source; normalized organization name. One observed process proves partial presence only, not complete coverage."
     }
   },
   {
