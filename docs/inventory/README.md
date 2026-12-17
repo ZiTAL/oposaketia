@@ -344,6 +344,32 @@ erakusten dituen iragarki-taula TLS egiaztapena desgaituta bakarrik irakurri
 dira. Ez dira scraper-aren iturri. Udaleko gainerako deialdiak eta gaurko
 lanpostu hutsak ez dira egiaztatu.
 
+## Bergara: 2026ko Hirigintzako administraria (2026-12-17)
+
+[Udaleko prozesuan dauden lan-eskaintzen orriak](https://www.bergara.eus/eu/node/4209)
+(HTTP 200; SHA-256 `66ecf25fd6757f63912773f9e969e9a01650c6550f2c86bf84d1b92da6f25001`)
+[2026LAAU0023 espedientearen fitxa](https://www.bergara.eus/eu/node/22501)
+lotzen du (HTTP 200; SHA-256 `553a6f787d254d4e39e36cf3d20ee2c30fbdacd099a1ccc2313db14cab3e182d`).
+Fitxak [oinarri elebidunen PDFa](https://www.bergara.eus/sites/default/files/lan-eskaintza-oinarriak/lanbide_administrari_0.pdf)
+argitaratzen du (HTTP 200; SHA-256 `42195bba1957b9be56c19b20958108d27f5c89182afb83cc137339eba2457712`).
+Oinarriek Hirigintzako aldi baterako administrari bat, Batxilergoa edo goi-mailako
+Lanbide Heziketa (edo goragoko titulua), derrigorrezko C1 euskara, Debagoieneko
+errolda eta bizilekua, Lanbideko izen-ematea eta Excel ezagutza zehazten dituzte.
+Udal-fitxak eta oinarriek 2026-12-10eko eskaera-amaiera bera ematen dute; epea
+itxita dago. Ez da gai-zerrenda zenbakiturik argitaratu.
+
+`bergara-admin-2026` konektoreak espediente hori bakarrik jasotzen du, PDFaren
+hasha eta edukia egiaztatuz. Zuzeneko kontsultak fitxa bat eman du,
+gorabeherarik gabe; fitxa horrekin bakarrik egindako inbentario-auditoriak
+895 sarreretatik Bergara bakarra parekatu du, ez produkzioko katalogo osoa.
+[Udaleko `robots.txt`](https://www.bergara.eus/robots.txt)
+(HTTP 200; SHA-256 `278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762`)
+fitxategiak bide horiek baimentzen ditu eta 10 segundoko `Crawl-delay` ezartzen du.
+Aurkibideko beste deialdiak ez dira estaltzen. 2026LAAU0024 espedientearen
+udal-fitxak 2026-12-21eko azken eguna ematen du, baina oinarrien gaztelaniazko
+atalak 2026-12-17 dio; kontraesana argitu gabe dago. Gaurko hutsuneak eta
+udalaren estaldura osoa ez daude egiaztatuta.
+
 ## Tolosa: 2026ko liburuzain plaza (2026-12-07)
 
 [Udalaren lan-eskaintzaren aurkibideak](https://udala.tolosa.eus/eu/udal-administrazioa/lan-eskaintza)

@@ -311,6 +311,7 @@ import {scrapeSoraluzeCare2026} from './scrapers/soraluze-care-2026';
 import {scrapeErrezilServices2022} from './scrapers/errezil-services-2022';
 import {scrapeOiartzunPolice2026} from './scrapers/oiartzun-police-2026';
 import {scrapeTolosaLibrarian2026} from './scrapers/tolosa-librarian-2026';
+import {scrapeBergaraAdmin2026} from './scrapers/bergara-admin-2026';
 import {scrapeOnatiEuskaltegi2024} from './scrapers/onati-euskaltegi-2024';
 import {scrapeLezoMusicDirector2026} from './scrapers/lezo-music-director-2026';
 import {scrapeLegorretaMonitors2026} from './scrapers/legorreta-monitors-2026';
@@ -466,6 +467,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'errezil-services-2022':()=>scrapeErrezilServices2022(client,now),
           'oiartzun-police-2026':()=>scrapeOiartzunPolice2026(client,now),
           'tolosa-librarian-2026':()=>scrapeTolosaLibrarian2026(client,now),
+          'bergara-admin-2026':()=>scrapeBergaraAdmin2026(client,now),
           'onati-euskaltegi-2024':()=>scrapeOnatiEuskaltegi2024(client,now),
           'lezo-music-director-2026':()=>scrapeLezoMusicDirector2026(client,now),
           'legorreta-monitors-2026':()=>scrapeLegorretaMonitors2026(client,now),

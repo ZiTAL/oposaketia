@@ -19139,12 +19139,12 @@
     "name": "Bergara",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20074",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["bergara-admin-2026"],
+    "note": "Udalaren enplegu-orria eta 2026LAAU0023 administrari deialdiko oinarri ofizialak egiaztatu dira; konektoreak deialdi historiko hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.827Z",
@@ -19159,19 +19159,26 @@
         }
       ]
     },
+    "officialEmploymentUrl": "https://www.bergara.eus/eu/udal-lan-eskaintza",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 10,
+      "auditedAt": "2026-12-17",
+      "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "bergara-admin-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Single-source audit confirms the verified administrative call. A prior aggregate audit separately observed 10 Euskadi-source matches using normalized organization name; neither observation establishes complete municipal coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731545Z",
-      "url": "https://www.bergara.eus/eu/udal-lan-eskaintza",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-17",
+      "url": "https://www.bergara.eus/eu/node/22501",
+      "outcome": "single-call-verified",
+      "indexUrl": "https://www.bergara.eus/eu/node/4209",
+      "indexSha256": "66ecf25fd6757f63912773f9e969e9a01650c6550f2c86bf84d1b92da6f25001",
+      "pageSha256": "553a6f787d254d4e39e36cf3d20ee2c30fbdacd099a1ccc2313db14cab3e182d",
+      "officialSourceUrl": "https://www.bergara.eus/sites/default/files/lan-eskaintza-oinarriak/lanbide_administrari_0.pdf",
+      "officialSourceSha256": "42195bba1957b9be56c19b20958108d27f5c89182afb83cc137339eba2457712",
+      "robotsSha256": "278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762",
+      "note": "The municipal employment index links expediente 2026LAAU0023. Its detail page and official bilingual bases PDF were retrieved (HTTP 200). They agree on one temporary Urbanism administrative post, the Lanbide application route, and the 2026-12-10 closing date. The bases specify Bachillerato or higher vocational training (or higher qualification), C1 Basque, residence and registration in Alto Deba, and Excel knowledge. The deadline is past. No numbered syllabus was found. Municipal robots.txt permits these paths with a 10-second crawl delay. The index lists other calls, which this connector does not cover. In particular, the page for expediente 2026LAAU0024 gives a 2026-12-21 deadline but its Spanish bases say 2026-12-17; that conflict remains unresolved. Current vacancies and complete municipal coverage are not established."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
