@@ -298,6 +298,7 @@ import {scrapeTolosaLibrarian2026} from './scrapers/tolosa-librarian-2026';
 import {scrapeLezoMusicDirector2026} from './scrapers/lezo-music-director-2026';
 import {scrapeAzpeitiaServicesCoordinator2026} from './scrapers/azpeitia-services-coordinator-2026';
 import {scrapeBeasainEuskaltegi2026} from './scrapers/beasain-euskaltegi-2026';
+import {scrapeZestoaSummerPools2025} from './scrapers/zestoa-summer-pools-2025';
 import {scrapeArraiaMaeztuPools2026} from './scrapers/arraia-maeztu-pools-2026';
 import {scrapeIruraizGaunaServices2025} from './scrapers/iruraiz-gauna-services-2025';
 import {scrapeAenaVitoria2026} from './scrapers/aena-vitoria-2026';
@@ -423,6 +424,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'segura-multitask-2022':()=>scrapeSeguraMultitask2022(client,now),
           'zegama-peon-2023':()=>scrapeZegamaPeon2023(client,now),
           'zerain-shared-secretary-2020':()=>scrapeZerainSharedSecretary2020(client,now),
+          'zestoa-summer-pools-2025':()=>scrapeZestoaSummerPools2025(client,now),
           'beizama-secretary-2018':()=>scrapeBeizamaSecretary2018(client,now),
           'belauntza-library-2005':()=>scrapeBelauntzaLibrary2005(client,now),
           'munitibar-library-2022':()=>scrapeMunitibarLibrary2022(client,now),
