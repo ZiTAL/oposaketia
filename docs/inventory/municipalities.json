@@ -19031,12 +19031,14 @@
     "name": "Urnieta",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20072",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "urnieta-aot-2025"
+    ],
+    "note": "Gipuzkoako hautaketa-egoitzako 2024IOPE0001 fitxa eta GAO 50/2025eko oinarriak egiaztatu dira. Konektoreak Urnietako AOT plaza historiko bakarra estaltzen du; udalaren beste deialdiak eta gaurko lanpostu hutsak ez.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.827Z",
@@ -19056,6 +19058,13 @@
       "url": "https://www.urnieta.eus/iragarki-taula",
       "outcome": "requires-format-review",
       "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-17T14:17:09Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6797/0/72/ver",
+      "outcome": "municipal-call-and-bases-verified",
+      "note": "The official Gipuzkoa selection seat identifies Urnieta's 2024IOPE0001 AOT call, links BOG 50/2025 bases and gives registration from 16 May to 12 June 2025. The official BOG PDF was downloaded (SHA-256 045484cfd3c403edebe457bbdf9edd36ccc5f9d7c31584737fc6477c8dacc706) and verifies one A1 post, specified degrees, C2 Euskara and general and specific syllabuses. The seat shows selection updates through December 2026; these do not reopen registration. Only this historical call is connected. The previously reviewed municipal notice board and other seat processes remain outside this scraper; neither complete coverage nor current vacancies are established.",
+      "basesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/03/14/c2501670.pdf"
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",

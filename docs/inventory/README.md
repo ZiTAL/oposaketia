@@ -10278,3 +10278,26 @@ birbideratzen da, ez udaleko hautaketa-agiri batera.
 Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin egiaztatu, eta ez
 da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending` jarraitzen
 du; berrikuspenak ez du lanpostu hutsik eza frogatzen.
+
+## Urnieta: AOT deialdi historikoa eta egoitzako prozesua (2026-12-17)
+
+[Gipuzkoako hautaketa-egoitza ofizialeko 2024IOPE0001 fitxak](https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6797/0/72/ver)
+Urnietako Udalaren Administrazio Orokorreko Teknikariaren (AOT) deialdia
+erakusten du. Fitxak [GAO 50/2025eko deialdia eta oinarriak](https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/03/14/c2501670.pdf)
+lotzen ditu; PDFa zuzenean deskargatu da (SHA-256:
+`045484cfd3c403edebe457bbdf9edd36ccc5f9d7c31584737fc6477c8dacc706`).
+Oinarriek txanda libreko lehiaketa-oposiziozko A1 plaza bakarra, Zuzenbideko,
+Politika, Ekonomia edo Enpresa Zientzietako lizentziatura, Merkataritza
+Intendentearen edo Aktuarioaren titulua edo gradu baliokidea, C2 euskara eta
+gai-zerrenda orokor eta espezifikoa jasotzen dituzte. Egoitzak 2025-05-16tik
+2025-06-12ra arteko izen-ematea ematen du; epea itxita dago. 2026ko abendura
+arteko hautaketa-jarduerak ageri dira, baina ez dira deialdi berri gisa hartzen.
+Bi zutabeko PDFko gaiak ez dira katalogora transkribatzen.
+
+`urnieta-aot-2025` konektoreak prozesu historiko hori soilik estaltzen du.
+Aurreko berrikuspeneko [udal-iragarki taula](https://www.urnieta.eus/iragarki-taula)
+eta egoitzako beste deialdiak ez dira estaltzen; estaldura `connected-partial`
+da, eta ez du egungo lanpostu hutsik egiaztatzen. IVAPen beste fitxa batean
+Gazte informatzailearen deialdia Urnietari egozten zaio, baina bere oinarri
+ofizialek Kulturnieta S.A. izendatzen dute enplegatzaile; ez da udalaren
+plaza gisa inportatu.
