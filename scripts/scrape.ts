@@ -294,6 +294,7 @@ import {scrapeEskoriatzaEconomicTechnician2026} from './scrapers/eskoriatza-econ
 import {scrapeElduainStabilization2022} from './scrapers/elduain-stabilization-2022';
 import {scrapeZegamaPeon2023} from './scrapers/zegama-peon-2023';
 import {scrapeZerainSharedSecretary2020} from './scrapers/zerain-shared-secretary-2020';
+import {scrapeGaintzaPeaceJudge2026} from './scrapers/gaintza-peace-judge-2026';
 import {scrapeBeizamaSecretary2018} from './scrapers/beizama-secretary-2018';
 import {scrapeBelauntzaLibrary2005} from './scrapers/belauntza-library-2005';
 import {scrapeMunitibarLibrary2022} from './scrapers/munitibar-library-2022';
@@ -434,6 +435,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'elduain-stabilization-2022':()=>scrapeElduainStabilization2022(client,now),
           'zegama-peon-2023':()=>scrapeZegamaPeon2023(client,now),
           'zerain-shared-secretary-2020':()=>scrapeZerainSharedSecretary2020(client,now),
+          'gaintza-peace-judge-2026':()=>scrapeGaintzaPeaceJudge2026(client,now),
           'zestoa-summer-pools-2025':()=>scrapeZestoaSummerPools2025(client,now),
           'beizama-secretary-2018':()=>scrapeBeizamaSecretary2018(client,now),
           'belauntza-library-2005':()=>scrapeBelauntzaLibrary2005(client,now),
