@@ -16863,12 +16863,12 @@
     "name": "Zegama",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20025",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["zegama-peon-2023"],
+    "note": "2023ko balio anitzeko peoi-plaza historikoa BOEn eta Euskadi.eus-en gordetako jatorrizko oinarrietan egiaztatu da; konektoreak plaza hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.822Z",
@@ -16884,10 +16884,13 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731464Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.zegama.eus/eu/enplegua",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-historical-call-verified",
+      "officialSourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13256",
+      "originalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/zegama_peoia/eu_def/adjuntos/zegama_peon.pdf",
+      "originalBasesSha256": "3b5c48cac9b64d69da1d1455dc8c1e1cab7fdd868bd1ea39231411113d3a4907",
+      "note": "The published municipal employment link failed TLS certificate validation; with certificate checks disabled for review, it returned HTTP 200 but its main-content columns were empty. Euskadi.eus retains an official public-employment record for Zegama's peón/a polivalente and serves the original BOG 247/2022 specific-bases PDF (HTTP 200, SHA-256 recorded). BOE-A-2023-13256 confirms one labour post by open-turn merits competition and twenty working days from the day after its 2023-06-03 publication. It cites corrections in BOG 29/2023 and 96/2023; their contents were not verified, so the scraper does not claim original-base requirements, group, syllabus or an absolute deadline. This is a closed historical application period. The single-call scraper does not establish current vacancies or complete municipal coverage; the previous zero-call aggregate was only partial evidence."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
@@ -16896,10 +16899,10 @@
       "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["zegama-peon-2023"],
+      "matching": "Single-source review of the verified historical peón/a polivalente post; this is partial coverage, not an inventory of current vacancies."
     }
   },
   {
