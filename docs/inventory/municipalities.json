@@ -18326,12 +18326,12 @@
     "name": "Mutiloa",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20057",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["mutiloa-services-2025"],
+    "note": "2025eko zerbitzu anitzetako langilearen udal-plaza historikoa eta oinarri ofizialak egiaztatu dira; konektoreak deialdi hori bakarrik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.825Z",
@@ -18347,10 +18347,13 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731517Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.mutiloa.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-historical-call-verified",
+      "officialSourceUrl": "https://www.ivap.euskadi.eus/enplegu_publiko/zerbitzuanitzetako-peoia/webivap00-a3lanesk/eu/",
+      "officialBasesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/02/03/c2500365.pdf",
+      "officialBasesSha256": "5d9d390e3f5af8f0278185fa293a8d6ded5226958e678a421a8fce61287d2486",
+      "note": "The municipal employment URL failed certificate-validated HTTPS with an untrusted issuer, so its live contents and completeness were not verified. The official IVAP listing returned HTTP 200 and links the BOG 21/2025 bases PDF; the PDF returned HTTP 200 over certificate-validated HTTPS and has readable text. The bases establish one labour services worker place by open concurso-oposición, with school certificate, driving permit class B1 as worded, mandatory Basque PL1 and 15 syllabus topics in annex I. IVAP dates applications from 18 February to 17 March 2025 and calls the role a civil servant, conflicting with the bases' explicit labour status; the scraper uses the bases for that detail. The historical application period is closed. This source covers only this one call, not the municipal portal, other calls, present validity of the possible temporary list, or current vacancies."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
@@ -18359,10 +18362,10 @@
       "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-17",
+      "calls": 1,
+      "sourceIds": ["mutiloa-services-2025"],
+      "matching": "One verified historical municipal call; this does not imply complete portal coverage."
     }
   },
   {
