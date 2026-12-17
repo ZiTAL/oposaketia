@@ -17138,12 +17138,12 @@
     "name": "Elduain",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20031",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["elduain-stabilization-2022"],
+    "note": "Elduaingo udalaren 2022ko hiru egonkortze-plaza historikoak GAOko oinarri eta zuzenketa ofizialekin eta BOEko laburpenarekin egiaztatuta. Estaldura partziala; ez dira 2026ko Lanbide programako hautaketa-aktak edo gaurko lanpostu hutsak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.822Z",
@@ -17159,10 +17159,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T07:43:27.731472Z",
+      "reviewedAt": "2026-12-17",
       "url": "https://www.elduain.eus/eu/lan-eskaintzak",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "connected-partial",
+      "note": "2026-12-17 follow-up: the municipal employment page returned HTTP 200 only with TLS certificate verification disabled. It listed the 2026 Lanbide youth hiring programme and linked provisional selection minutes for an administrative and a labourer role, but no bases or application notice; these are not scraped. Separately, BOE-A-2023-12689, BOG 247/2022 (GAO-I-2022-08213) and correction BOG 84/2023 (GAO-I-2023-03000) verify three historical stabilization calls. This page review does not establish complete or current vacancy coverage."
     },
     "selectionSeatReview": {
       "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
@@ -17171,11 +17171,13 @@
       "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+      "auditedAt": "2026-12-17",
+      "calls": 3,
+      "sourceIds": ["elduain-stabilization-2022"],
+      "matching": "Focused inventory audit against the Elduain three-call scrape export. All three are historical municipal stabilization posts; the social-work post is grouped with Berastegi. This proves only those calls, not full municipal coverage."
+    },
+    "officialEmploymentUrl": "https://www.elduain.eus/eu/lan-eskaintzak",
+    "siteCheckedAt": "2026-12-17"
   },
   {
     "id": "municipality-elgoibar",
