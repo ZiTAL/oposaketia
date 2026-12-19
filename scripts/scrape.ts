@@ -112,6 +112,7 @@ import {scrapeBoucauCcas} from './scrapers/boucau-ccas';
 import {scrapeDgtTraffic2025} from './scrapers/dgt-traffic-2025';
 import {scrapeJusticeEuskadi2025} from './scrapers/justice-euskadi-2025';
 import {scrapeAmurrioSports2025} from './scrapers/amurrio-sports-2025';
+import {scrapeAlegriaDulantziYouthSports2026} from './scrapers/alegria-dulantzi-youth-sports-2026';
 import {scrapeVillatuertaServices2026} from './scrapers/villatuerta-services-2026';
 import {scrapeBonLocal} from './scrapers/bon-local';
 import {scrapeValdizarbe} from './scrapers/valdizarbe';
@@ -530,6 +531,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'dgt-traffic-2025':()=>scrapeDgtTraffic2025(client,now),
           'justice-euskadi-2025':()=>scrapeJusticeEuskadi2025(client,now),
           'amurrio-sports-2025':()=>scrapeAmurrioSports2025(client,now),
+          'alegria-dulantzi-youth-sports-2026':()=>scrapeAlegriaDulantziYouthSports2026(client,now),
           'villatuerta-services-2026':()=>scrapeVillatuertaServices2026(client,now),
           'bon-local':()=>scrapeBonLocal(client,now,warn),
           valdizarbe:()=>scrapeValdizarbe(client,now,warn),

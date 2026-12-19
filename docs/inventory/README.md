@@ -9756,11 +9756,13 @@ lekualdatze-lehiaketa](https://bon.navarra.es/es/anuncio/-/texto/2026/236/15)
 eta udal-artxiboko beste deialdiak ez ditu estaltzen. Estaldura partzialak ez
 du beste hutsunerik ez dagoela frogatzen.
 
-## Alegría-Dulantzi: udal-webgunearen TLS muga eta Arabako iragarkia (2026-12-03)
+## Alegría-Dulantzi: udaleko enplegu-artxiboa eta Gazteria eta Kirol lan-poltsa (2026-12-19)
 
-Udal-direktorio ofizialak `alegria-dulantzi.eus` webgunea ematen du, baina
-hasierako orriaren eta `robots.txt` fitxategiaren HTTPS ziurtagiria ezin izan da
-baliozkotu kontsulta-ingurune honetan. Ez da balidazioa saihestu. [Arabako
+Udal-direktorio ofizialak `alegria-dulantzi.eus` webgunea ematen du. Abenduaren
+3an TLS ziurtagiria ezin izan zen baliozkotu; abenduaren 19an [udalaren enplegu
+publikoko artxiboa](https://www.alegria-dulantzi.eus/es/subfamilia-146-Empleo_p%C3%BAblico.html)
+HTTPS egiaztatuarekin eskuratu da. `robots.txt` fitxategiak HTTP 404 eman du.
+[Arabako
 enplegu-atari ofizialak](https://enplegupublikoa.araba.eus/es/-/ayuntamiento-de-alegria-dulantzi-creacion-de-una-bolsa-de-trabajo-de-peones-de-limpieza-y-mantenimiento)
 udalaren 2026ko garbiketa eta mantentze-lanetako peoien iragarkia eta
 [BOTHA 75/2026ko oinarriak](https://www.araba.eus/botha/Boletines/2026/075/2026_075_01918_C.pdf)
@@ -9770,9 +9772,21 @@ PDFak aldi baterako kontrataziorako bi lan-poltsa eta argitalpenaren biharamunet
 eta ez da azken egun absoluturik ondorioztatu. Hashak eta sarbide-muga
 `municipalities.json` fitxako `employmentPageReview` eremuan daude. 2026-12-03ko
 auditoriak `araba` iturri agregatuko fitxa bat aurkitu zuen; udalaren zuzeneko
-estaldurak `pending` jarraitzen du. Ez da scraper edo katalogo-fitxa berririk
-gehitu, eta berrikuspenak ez du gainerako deialdien edo egungo eskaintzen egoera
-frogatzen.
+estaldurak orduan `pending` jarraitzen zuen.
+
+Udal-artxiboan [Gazteria eta Kirol teknikariaren aldi baterako
+lan-poltsaren oinarri zuzenduak](https://www.alegria-dulantzi.eus/es/ficha-5998-Se_modifican_las_bases_por_las_que_se_ha_de_regir_el_proceso_para_la_creaci%C3%B3n_de_una_bolsa_de_trabajo_para_la_cobertura_con_car%C3%A1cter_interino_de_tecnico_de_deportes_y_juventud.html)
+lotzen dira. Udalak argitaratutako PDFa [BOTHA 80/2026/2049ko agiriaren](https://www.araba.eus/botha/Boletines/2026/080/2026_080_02049_C.pdf)
+berdina da SHA-256 bidez; [BOTHA 40/2026/948ko hasierako oinarriak](https://www.araba.eus/botha/Boletines/2026/040/2026_040_00948_C.pdf)
+aldatzen ditu. Oinarri zuzenduak A2ko bitarteko lan-poltsa, unibertsitateko
+gradua edo baliokidea, derrigorrezko PL3, 20 egun balioduneko epe erlatiboa
+eta 57 gaiko temarioa jasotzen dituzte. Udalaren urriko epaimahai-iragarkiak
+behin-behineko puntuazioak ematen ditu; izen-ematea amaituta dago. Ez da azken
+egun absoluturik, plaza finko kopururik edo poltsaren egungo indarraldirik
+ondorioztatu. `alegria-dulantzi-youth-sports-2026` konektoreak prozesu hori
+bakarrik estaltzen du; udal-artxiboak beste deialdi batzuk ere baditu, eta
+estaldura `connected-partial` da. `recordEvidence` eremua abenduaren 3ko
+katalogo-argazkia da oraindik, ez auditoriaren eguneratzea.
 
 ## Vidángoz / Bidankoze: udal-webgunea eta 2026ko plantilla (2026-12-03)
 
