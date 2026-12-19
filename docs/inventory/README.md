@@ -587,12 +587,17 @@ horretarako gai-zerrenda zenbakiturik egiaztatu. Exekuzio isolatuak fitxa bat
 eta zero gorabehera eman ditu; fitxa horrekin egindako inbentario-auditoriak
 895 sarrera eta Aenaren erregistro bat eman ditu, katalogo osoa hedatu gabe.
 
-## Iruraiz-Gauna: 2025eko zerbitzu anitzeko operarioa (2026-12-04)
+## Iruraiz-Gauna: 2025eko zerbitzu anitzeko operarioa (2026-12-20)
 
 [BOTHA 77/2025eko 2025-02040 iragarkiak](https://www.araba.eus/BOTHA/Boletines/2025/077/2025_077_02040_C.pdf)
 (HTTP 200, 5 orrialde; SHA-256 `d1dcfb09434edd0588a50e7f3f0da153eab34688d3891f412f0d5ab9bb21ee98`)
 pertsona bat aldi baterako kontratatzeko deialdia eta hautaketa-oinarriak jasotzen
-ditu. [BOTHA 22/2026ko 2026-00450 zuzenketak](https://www.araba.eus/botha/Boletines/2026/022/2026_022_00450_C.pdf)
+ditu. [BOTHA 80/2025eko 2025-02149 zuzenketak](https://www.araba.eus/BOTHA/Boletines/2025/080/2025_080_02149_C.pdf)
+(HTTP 200, 2 orrialde; SHA-256 `23a32b99135bff2401fde5e2023a546f0620280ce8d79c80b8368ac7cd84dd2c`)
+hasierako ekainaren 30eko epe okerra irailaren 12ko 14:00etara aldatzen du,
+eta falta zen I. eranskineko eskaera-orria argitaratzen du. Urtea 2025eko
+uztailaren 16ko zuzenketaren testuingurutik hartu da. [BOTHA 22/2026ko
+2026-00450 zuzenketak](https://www.araba.eus/botha/Boletines/2026/022/2026_022_00450_C.pdf)
 (HTTP 200, orrialde bat; SHA-256 `026382b0a12861acdaadbdd91bafbee9955d3e59747c7ff7a6a1a2e6cbc9012a`)
 «alguacil/a» izena «operario/a de servicios múltiples» izenera aldatzen du.
 Oinarriek eskolatze-ziurtagiria edo baliokidea, B gidabaimena eta PL2 eskatzen
@@ -600,10 +605,9 @@ dituzte. Lehiaketa-oposizioak bi ariketa baztertzaile ditu eta esperientzia
 baloratzen du; ez du gai-zerrenda zenbakiturik argitaratzen. Lan-poltsa ere
 eratuko da aldi baterako beharretarako.
 
-2025-07-09an argitaratutako oinarriek eskabideak ekainaren 30eko 14:00ak arte
-aurkezteko diote, urterik zehaztu gabe. Epea argitalpena baino lehen agertzen
-denez, `iruraiz-gauna-services-2025` konektoreak itxita markatzen du baina ez
-du azken egun absoluturik finkatzen. Bi PDFak HTTPS ziurtagiria egiaztatuta
+2025-07-09an argitaratutako oinarriek ekainaren 30eko epe okerra zuten;
+2025-07-16ko zuzenketaren ondoren `iruraiz-gauna-services-2025` konektoreak
+2025-09-12ko epea gordetzen du, itxita. Hiru PDFak HTTPS ziurtagiria egiaztatuta
 irakurri dira; [BOTHAko `robots.txt`](https://www.araba.eus/robots.txt)
 (HTTP 200; SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
 fitxategiak haien bideak baimentzen ditu. Konektoreak deialdi historiko hori
