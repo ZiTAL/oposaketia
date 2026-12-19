@@ -1,5 +1,27 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Bernedo: 2024ko administrari laguntzaileen lan-poltsa (2026-12-20)
+
+[BOTHA 103/2024ko 2024-02790 iragarkiak](https://www.araba.eus/BOTHA/Boletines/2024/103/2024_103_02790_C.pdf)
+Bernedoko Udalaren C2 administrari laguntzaileen aldi baterako lan-poltsa
+handitzeko deialdia eta oinarriak jasotzen ditu. Zortzi orrialdeko PDFak HTTP
+200 erantzun zuen HTTPS ziurtagiria egiaztatuta; SHA-256a
+`5e0376a09d370d9671480c505716fdf3a0b3146aa40c5d7fe96bc6413a6de23d`
+da. BOTHAko `robots.txt`-ek bide hori baimentzen du.
+
+Oinarriek DBH, eskola graduatua, lehen mailako LH edo baliokidea eta
+egiaztatutako PL2 eskatzen dituzte. Hautaketa merezimendu-lehiaketaz egiten
+da, eta ez dago azterketako gai-zerrendarik edo plaza finko kopururik.
+Lehen deialdian eskabideak aurkezteko zazpi egun baliodun daude BOTHAko
+argitalpenetik; epea historikoa eta itxia da, baina ez da azken egun
+absoluturik kalkulatu.
+
+`bernedo-aux-pool-2024` konektoreak deialdi hori bakarrik egiaztatzen du.
+Ez da lan-poltsaren egungo indarraldia, udaleko beste prozesuak edo gaurko
+lanpostu hutsak egiaztatu. Aurreko
+[aterpetxeko garbiketa-albisteak](https://www.bernedo.org/oferta-de-empleo-%c2%b7-personal-de-limpieza-%c2%b7-albergue-juvenil-de-bernedo/)
+ez du udal-enplegu publikoaren estaldura osoa frogatzen.
+
 ## Zerain: 2020ko idazkaritza partekatua (2026-12-17)
 
 [IVAPen deialdi-fitxak](https://www.ivap.euskadi.eus/webivap00-a2enpleg/eu/contenidos/empleo_publico/agrupa_segu_zera_muti_secre/eu_def/index.shtml)

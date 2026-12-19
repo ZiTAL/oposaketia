@@ -284,6 +284,7 @@ import {scrapeAyalaSecretary2024} from './scrapers/ayala-secretary-2024';
 import {scrapeArminonStabilization2022} from './scrapers/arminon-stabilization-2022';
 import {scrapeBarrundiaMaintenance2022} from './scrapers/barrundia-maintenance-2022';
 import {scrapeCampezoOperario2026} from './scrapers/campezo-operario-2026';
+import {scrapeBernedoAuxPool2024} from './scrapers/bernedo-aux-pool-2024';
 import {scrapeElburgoCompostador2025} from './scrapers/elburgo-compostador-2025';
 import {scrapeRiberaAltaPeon2025} from './scrapers/ribera-alta-peon-2025';
 import {scrapeRiberaBajaAdminPool2025} from './scrapers/ribera-baja-admin-pool-2025';
@@ -449,6 +450,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'arminon-stabilization-2022':()=>scrapeArminonStabilization2022(client,now),
           'barrundia-maintenance-2022':()=>scrapeBarrundiaMaintenance2022(client,now),
           'campezo-operario-2026':()=>scrapeCampezoOperario2026(client,now),
+          'bernedo-aux-pool-2024':()=>scrapeBernedoAuxPool2024(client,now),
           'elburgo-compostador-2025':()=>scrapeElburgoCompostador2025(client,now),
           'ribera-alta-peon-2025':()=>scrapeRiberaAltaPeon2025(client,now),
           'ribera-baja-admin-pool-2025':()=>scrapeRiberaBajaAdminPool2025(client,now),

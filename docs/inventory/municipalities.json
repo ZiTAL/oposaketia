@@ -14213,12 +14213,14 @@
     "name": "Bernedo",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01016",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "bernedo-aux-pool-2024"
+    ],
+    "note": "BOTHA 103/2024ko administrari laguntzaileen aldi baterako lan-poltsaren oinarriak egiaztatu dira; estaldura partziala. Beste udal-prozesuak eta egungo lanpostu hutsak ez dira estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.813Z",
@@ -14246,6 +14248,13 @@
       "url": "https://www.bernedo.org/oferta-de-empleo-%c2%b7-personal-de-limpieza-%c2%b7-albergue-juvenil-de-bernedo/",
       "outcome": "requires-format-review",
       "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+    },
+    "directReview": {
+      "checkedAt": "2026-12-20",
+      "status": "historical-pool-verified",
+      "officialCallAndBasesUrl": "https://www.araba.eus/BOTHA/Boletines/2024/103/2024_103_02790_C.pdf",
+      "officialCallAndBasesSha256": "5e0376a09d370d9671480c505716fdf3a0b3146aa40c5d7fe96bc6413a6de23d",
+      "note": "Aurreko 2026ko aterpetxeko garbiketa-albistea berrikusi zen; ez zuen udalaren enplegu publiko osoa estaltzen. BOTHA 103/2024ko 2024-02790 PDF ofiziala zuzenean deskargatu da HTTPS egiaztatuta (HTTP 200, 8 orrialde); robots.txt-ek PDFaren bidea baimentzen du. Bernedoko Udalaren C2 administrari laguntzaileen aldi baterako lan-poltsa handitzeko deialdia eta oinarriak jasotzen ditu. DBH, eskola graduatua, lehen mailako LH edo baliokidea eta egiaztatutako PL2 eskatzen ditu; merezimendu-lehiaketa da eta ez du azterketako gai-zerrendarik edo plaza finko kopururik. Lehen deialdian BOTHAko argitalpenetik zazpi egun balioduneko epea ematen du; epea historikoa da, azken egun absoluturik kalkulatu gabe. Konektoreak deialdi hau bakarrik estaltzen du. Ez da lan-poltsaren egungo indarraldia, aterpetxeko iragarkiaren udal-enplegatzaile izaera, beste udal-prozesuak edo gaurko hutsuneak egiaztatu. 2026-11-23ko katalogo-auditoriako deialdi bakarra aurreko estaldura partziala da."
     }
   },
   {
