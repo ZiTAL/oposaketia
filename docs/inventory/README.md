@@ -10315,7 +10315,7 @@ nahitaez izendapenik. `ayala-secretary-2024` konektoreak prozesu historiko hori
 bakarrik estaltzen du, ez udalaren gainerako hautaketak edo gaurko hutsuneak.
 Zuzeneko udal-enplegu atari osoaren estaldura ez dago egiaztatuta.
 
-## Armiñón: udal-iragarki taularen sarbide-muga (2026-12-04)
+## Armiñón: iragarki-taularen sarbide-muga eta 2022ko egonkortzea (2026-12-19)
 
 [Udalaren hasierako orria](https://arminon.eus/es/) (HTTP 200; SHA-256:
 `1ae5106985c32cded00d33099d54983fec490a924480db59d8aaa85d2e6b2623`)
@@ -10332,9 +10332,23 @@ agiriak ez dira irakurri. Erregistro ofizialean agertzen den
 `www.cuadrilladeanana.es/arminon` erreferentzia Cuadrilla de Añanaren hasierara
 birbideratzen da, ez udaleko hautaketa-agiri batera.
 
-Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin egiaztatu, eta ez
-da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak `pending` jarraitzen
-du; berrikuspenak ez du lanpostu hutsik eza frogatzen.
+2026-12-19ko jarraipenean [BOTHA 145/2022ko 2022-03428 iragarki ofiziala](https://www.araba.eus/botha/Boletines/2022/145/2022_145_03428_C.pdf)
+zuzenean deskargatu da (HTTP 200, 29 orrialde; SHA-256:
+`f572257afe42b24602348b297a84f9b9f90ea68de0781e6ef803d2fb93409743`).
+Agiriak deialdia eta oinarri orokor eta bereziak ditu: C1 administrariaren
+plaza funtzionario bat eta AP menpekoaren lan-plaza bat, biak txanda libreko
+merezimendu-lehiaketaz. Administrariari Batxilergoa, teknikaria edo baliokidea
+eta 2022-12-31tik derrigorrezko PL1 eskatzen zaizkio. Menpekoari eskola-
+ziurtagiria edo baliokidea; PL1ek ez du derrigortasun-datarik, eta lanaldia
+% 30ekoa da. [BOE-A-2023-7986 laburpenak](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7986)
+2023-03-29an hogei egun balioduneko eskabide-epea ireki zuen. Epea itxita dago;
+ez da azken egun absoluturik kalkulatzen eta ez dago azterketako gai-zerrendarik.
+
+`arminon-stabilization-2022` konektoreak bi plaza historiko horiek soilik
+estaltzen ditu. Egoitza elektronikoko taularen aurreko sarbide-muga ez da
+jarraipen honetan berriro egiaztatu; ez dago udalaren gainerako deialdien edo gaurko
+lanpostu hutsen estaldura egiaztatuta. Inbentarioaren egoera
+`connected-partial` da.
 
 ## Urnieta: AOT deialdi historikoa eta egoitzako prozesua (2026-12-17)
 

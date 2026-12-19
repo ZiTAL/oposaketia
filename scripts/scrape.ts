@@ -281,6 +281,7 @@ import {scrapeEibarContractsAdmin2026} from './scrapers/eibar-contracts-admin-20
 import {scrapeDurangoAdminPool2020} from './scrapers/durango-admin-pool-2020';
 import {scrapeEtxebarriaServices2025} from './scrapers/etxebarria-services-2025';
 import {scrapeAyalaSecretary2024} from './scrapers/ayala-secretary-2024';
+import {scrapeArminonStabilization2022} from './scrapers/arminon-stabilization-2022';
 import {scrapeBarrundiaMaintenance2022} from './scrapers/barrundia-maintenance-2022';
 import {scrapeCampezoOperario2026} from './scrapers/campezo-operario-2026';
 import {scrapeElburgoCompostador2025} from './scrapers/elburgo-compostador-2025';
@@ -444,6 +445,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'durango-admin-pool-2020':()=>scrapeDurangoAdminPool2020(client,now),
           'etxebarria-services-2025':()=>scrapeEtxebarriaServices2025(client,now),
           'ayala-secretary-2024':()=>scrapeAyalaSecretary2024(client,now),
+          'arminon-stabilization-2022':()=>scrapeArminonStabilization2022(client,now),
           'barrundia-maintenance-2022':()=>scrapeBarrundiaMaintenance2022(client,now),
           'campezo-operario-2026':()=>scrapeCampezoOperario2026(client,now),
           'elburgo-compostador-2025':()=>scrapeElburgoCompostador2025(client,now),

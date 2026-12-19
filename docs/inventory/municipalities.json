@@ -13913,11 +13913,13 @@
     "name": "Armiñón",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01006",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "arminon-stabilization-2022"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -13929,13 +13931,16 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04",
+      "reviewedAt": "2026-12-19",
       "url": "https://arminon.eus/es/ayuntamiento/tablon-anuncios",
-      "outcome": "municipal-notice-board-access-blocked",
-      "note": "Udalaren arminon.eus hasierako orria (HTTP 200; SHA-256 1ae5106985c32cded00d33099d54983fec490a924480db59d8aaa85d2e6b2623) eta iragarki-taularen orria (HTTP 200; SHA-256 e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e) zuzenean irakurri dira HTTPS ziurtagiria egiaztatuta. Orriko 'Tablón de edictos en Sede Electrónica' estekak https://udalenegoitza.araba.eus/experta/web/tablon/ARMINON/es helbidera darama. Egoitzako robots.txt kontsultak ziurtagiriaren egiaztapenean huts egin du (self-signed certificate in certificate chain); ez dira egoitzako taula edo dokumentuak irakurri. Erregistro ofizialeko www.cuadrilladeanana.es/arminon erreferentzia Cuadrilla de Añanaren hasierara birbideratzen da (HTTP 200 azken orrian), ez udaleko hautaketa-agiri batera. Ez da udal-langileen deialdirik hautaketa-agiri ofizialekin egiaztatu. Zuzeneko estaldurak pending jarraitzen du; berrikuspenak ez du lanpostu hutsik eza frogatzen.",
+      "outcome": "historical-municipal-calls-verified-notice-board-access-blocked",
+      "note": "2026-12-04ko berrikuspenean udalaren arminon.eus hasierako orria (HTTP 200; SHA-256 1ae5106985c32cded00d33099d54983fec490a924480db59d8aaa85d2e6b2623) eta iragarki-taularen orria (HTTP 200; SHA-256 e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e) zuzenean irakurri ziren. Orriko 'Tablón de edictos en Sede Electrónica' estekak https://udalenegoitza.araba.eus/experta/web/tablon/ARMINON/es helbidera darama. Egoitzako robots.txt kontsultak ziurtagiriaren egiaztapenean huts egin zuen (self-signed certificate in certificate chain); ez ziren egoitzako taula edo dokumentuak irakurri. Erregistro ofizialeko www.cuadrilladeanana.es/arminon erreferentzia Cuadrilla de Añanaren hasierara birbideratzen da. 2026-12-19ko jarraipenean BOTHA 145/2022ko 2022-03428 PDF ofiziala (29 orrialde; HTTP 200; SHA-256 f572257afe42b24602348b297a84f9b9f90ea68de0781e6ef803d2fb93409743) eta BOE-A-2023-7986 laburpena egiaztatu dira: administrari eta menpeko plaza historiko bana, merezimendu-lehiaketaz. Ez dago gaurko hutsunerik edo udaleko enplegu-atari osoaren estaldurarik egiaztatuta.",
       "municipalRobotsUrl": "https://arminon.eus/robots.txt",
       "municipalRobotsSha256": "1ba9bf71d54e520572aec939a7700052f6ce19769ba5353e1bf880c3bd0801dc",
-      "noticePageSha256": "e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e"
+      "noticePageSha256": "e159b84c56a79b646b41a75ceaa543bd00c96ce9ce55dd57b46bde8771a5636e",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2022/145/2022_145_03428_C.pdf",
+      "basesSha256": "f572257afe42b24602348b297a84f9b9f90ea68de0781e6ef803d2fb93409743",
+      "boeUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-7986"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
