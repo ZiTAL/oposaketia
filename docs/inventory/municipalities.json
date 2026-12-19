@@ -15347,12 +15347,12 @@
     "name": "Urkabustaiz",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01054",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["urkabustaiz-stabilization-2022"],
+    "note": "BOTHA 147/2022ko bi egonkortze-plazen oinarriak eta BOE-A-2023-13252 deialdia egiaztatuta; estaldura partzial eta historikoa. Udalaren beste deialdiak eta gaurko enplegu-atariaren estaldura ez dira egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.817Z",
@@ -15372,6 +15372,15 @@
       "basesUrl": "https://www.urkabustaiz.eus/wp-content/uploads/2023/11/BASES-BOLSA-DE-TRABAJO-TEMPORAL-AYUNTAMIENTO-DE-URKABUSTAIZ-1.pdf",
       "basesSha256": "c69f2bdff3d8bf1526785aa90d24a2ada106c74dbf801b76de737bb80e54517f",
       "sedeUrl": "https://urkabustaiz.egoitzaelektronikoa.eus/info.0"
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-19T22:27:50Z",
+      "outcome": "verified-historical-stabilization-call-partial-coverage",
+      "note": "A previously unrecorded two-place stabilization call was verified in BOTHA 147/2022, announcement 2022-03517, with its official bases, and BOE-A-2023-13252, which published the call on 2023-06-03. The posts are one C2 administrative assistant and one C1 librarian, both by open merit competition with mandatory PL2. The BOE set twenty working days from the day after publication; that period is closed and no absolute final day is inferred. The bases create no employment pool. The source covers only these two historical posts, separately from the municipal replacement pool documented in the earlier review. The municipal news API had posts through 2026-12-16. Its 2026-05-05 swimming-pool vigilante notice and 2026-01-19 work-group supervisor notice link no official call bases; the noticeboard API still ended at 2025-03-28. No current complete municipal employment feed or open call with official documents was verified.",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2022/147/2022_147_03517_C.pdf",
+      "basesSha256": "9cb1295abd96029bec46c875753312019726f3c280bdeae209ae3c1b49cb6e5d",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13252",
+      "poolVigilanteNoticeUrl": "https://www.urkabustaiz.eus/el-ayuntamiento-contratara-a-un-a-vigilante-para-la-piscina/"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
