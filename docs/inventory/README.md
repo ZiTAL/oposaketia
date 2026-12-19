@@ -757,8 +757,27 @@ direktorioko `www.elvillar.es` helbideak 502 proxy-errorea eman du. [BOTHAko
 SHA-256 `5494a2026a5d3f3051ee3acf56c9b0f69e0fda7d15951437eca4cfff206049fc`)
 PDFaren bidea baimentzen du; PDFa HTTPS ziurtagiria egiaztatuta irakurri da.
 Oinarririk gabe ezin dira titulazioa, hautaketa-irizpideak edo gai-zerrenda
-egiaztatu. Ez da scraper gehitu; zuzeneko estaldura `pending` da. Horrek ez du
+egiaztatu. Ez da 2026ko deialdirako scraper gehitu. Horrek ez du
 gaurko lanpostu hutsik eza edo udalaren deialdi guztien estaldura frogatzen.
+
+## Elvillar/Bilar: 2022ko egonkortze-plazen jarraipena (2026-12-20)
+
+Udalaren [gardentasun-atariak](https://www.elvillar-bilar.eus/index.php/es/ayuntamiento/portal-de-transparencia)
+2022ko [BOTHA 144ko 2022-03403 oinarri ofizialak](https://www.araba.eus/botha/Boletines/2022/144/2022_144_03403_C.pdf)
+estekatzen ditu (HTTP 200, 46 orrialde; SHA-256
+`c27e6fce4c2153743e7b0d7c3f3168bf0643d76b3561b65e9468ac3b21def80f`).
+[BOE-A-2023-7994](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7994)
+deialdiak (HTTP 200) bi plaza berresten ditu: udal-aguazila / zerbitzu anitzeko
+langilea eta udal-garbitzailea. Biak E taldeko lan-kontratu finkoko plazak dira,
+txanda libreko merezimendu-lehiaketaz. Oinarriek DBHko graduatua edo baliokidea
+eskatzen dute. Lehenak lanaldi osoa eta PL2 du; bigarrenak % 88,6ko lanaldia eta
+PL1. Hizkuntza-eskakizunek ez dute derrigortasun-datarik. BOEk 2023-03-29ko
+argitalpenaren biharamunetik hogei egun baliodun ezarri zituen; epea itxita dago,
+azken egun absoluturik kalkulatu gabe. Ez dago azterketako gai-zerrendarik.
+
+`elvillar-stabilization-2022` konektoreak bi plaza historiko horiek soilik
+estaltzen ditu. 2026ko sorosleen oinarriak ez dira aurkitu; udalaren beste
+deialdiak eta gaurko lanpostu hutsak ez dira egiaztatu.
 
 ## Correos: enplegu-atari ofizialen berrikuspena (2026-12-04)
 
