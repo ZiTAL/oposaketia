@@ -2949,8 +2949,25 @@ prozesuaren kudeaketa Itsasondoko Udalari dagokio. Atariak 2025-01-28tik
 2025-02-10era arteko izen-ematea erakusten du; epea amaituta dago.
 
 Elkarteko deialdi historiko horrek ez du Altzagaren berezko enplegu-
-iragarkien estaldura egiaztatzen. Altzaga `pending` mantendu da, scraper eta
-fitxa berririk gabe. Ez da egungo lanpostu hutsik eza ondorioztatzen.
+iragarkien estaldura egiaztatzen. Ez da egungo lanpostu hutsik eza
+ondorioztatzen.
+
+2026-12-19ko jarraipenean [Gipuzkoako hautaketa-egoitzako OP01/2026
+fitxak](https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6986/0/47/ver)
+Itsasondo eta Altzagako Gazteria-Kultura teknikariaren deialdi partekatua
+egiaztatu du (HTTP 200). Fitxak [GAOko oinarriak](https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/03/02/c2600990.pdf)
+eta [zuzenketa](https://ssl7.gipuzkoa.net/convocatorias/seleccion/apuntes/CE006986-20260429121022.pdf)
+estekatzen ditu; bi PDFak eskuratu dira (HTTP 200; SHA-256
+`47383650d1ab407e874f95f6ec2c3b76fd22d3b2689b3727a59eb8ae76278e3a`
+eta `36bb0863515c5ac64f29f3dfdacfde7e0a4c578c1a02b66e47410a46f018465f`).
+Oinarriek Altzagaren A2 mailako % 10eko plaza berariaz jasotzen dute;
+Itsasondok kudeatzen du hautaketa. Zuzenketak izena emateko epea 20 egun
+baliodunekoa dela argitzen du. Egoitzako epea 2026-05-08tik 2026-06-04ra
+izan zen, amaituta. `altzaga-culture-2026` iturriak prozesu hori bakarrik
+jasotzen du. [Altzagaren robots.txt](https://www.altzaga.eus/robots.txt)
+fitxategiak oraindik `ChatGPT-User` agentearentzat `/` baztertzen du;
+udalaren gainerako enplegu-deialdien estaldura ez dago egiaztatuta.
+Altzaga `connected-partial` da.
 
 ## Altzo: BOEko deialdi historikoa eta robots mugak
 

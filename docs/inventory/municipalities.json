@@ -19743,12 +19743,12 @@
     "name": "Altzaga",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20906",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Direktorioko altzaga.net webgunea ezin izan da eskuratu; EUDELek altzaga.eus argitaratzen du, baina haren robots arauek edukia baztertzen dute. Itsasondok kudeatutako elkarteko deialdi historiko baten oinarriak egiaztatu dira; Altzagaren zuzeneko enplegu-estaldura egiteke dago.",
+    "sourceIds": ["altzaga-culture-2026"],
+    "note": "2026ko Gazteria-Kultura teknikariaren deialdi partekatua Gipuzkoako hautaketa-egoitzan egiaztatu da; Altzagaren % 10eko plaza jasotzen du, Itsasondok kudeatuta. Udal-webgunea robots arauek baztertzen dute; gainerako enplegu-deialdien estaldura egiteke dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
@@ -19766,10 +19766,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T03:18:00Z",
-      "url": "https://www.altzaga.eus/",
-      "outcome": "shared-call-verified-direct-site-blocked",
-      "note": "The Euskadi directory lists www.altzaga.net, which returned HTTP 503 and failed TLS validation. EUDEL lists www.altzaga.eus; its robots.txt returns HTTP 200 and disallows / for ChatGPT-User, so its pages were not crawled. Gipuzkoa's public selection page OPO01/2025 and its 16-page official bases PDF were fetched directly (HTTP 200): an interim secretary position for the Itsasondo-Arama-Altzaga municipal association, with applications 2025-01-28 through 2025-02-10. The bases assign process administration to Itsasondo. This historical shared call does not verify coverage of Altzaga's own employment notices or an open vacancy."
+      "reviewedAt": "2026-12-19T22:03:06Z",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6986/0/47/ver",
+      "outcome": "connected-partial",
+      "note": "The previous review verified the historical OPO01/2025 shared secretary call and found www.altzaga.eus blocked by robots for ChatGPT-User; robots.txt still disallows / on 2026-12-19. New official Gipuzkoa selection record 6986/0/47 (HTTP 200) identifies OP01/2026, a free competition-examination for a Youth and Culture Technician shared by Itsasondo and Altzaga. Its official BOG bases PDF (2026-03-02, HTTP 200, SHA-256 47383650d1ab407e874f95f6ec2c3b76fd22d3b2689b3727a59eb8ae76278e3a) explicitly includes an Altzaga A2 post with 10% dedication; Itsasondo administers selection. The official correction PDF (2026-04-28, HTTP 200, SHA-256 36bb0863515c5ac64f29f3dfdacfde7e0a4c578c1a02b66e47410a46f018465f) corrects the application period and republishes the syllabus. The portal gives 2026-05-08 through 2026-06-04 for applications, now closed. The source covers only this one shared process, not all Altzaga employment notices or a current vacancy."
     }
   },
   {
