@@ -247,6 +247,7 @@ import {scrapeOkondoYouth2026} from './scrapers/okondo-youth-2026';
 import {scrapeOyonAdminPool2025} from './scrapers/oyon-admin-pool-2025';
 import {scrapeHernialdeServices2022} from './scrapers/hernialde-services-2022';
 import {scrapeArtziniegaSecretary2024} from './scrapers/artziniega-secretary-2024';
+import {scrapeAramaioStabilization2023} from './scrapers/aramaio-stabilization-2023';
 import {scrapeGaraiStabilization2022} from './scrapers/garai-stabilization-2022';
 import {scrapeLemoaPeon2022} from './scrapers/lemoa-peon-2022';
 import {scrapeMungiaModernization2023} from './scrapers/mungia-modernization-2023';
@@ -406,6 +407,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'oyon-admin-pool-2025':()=>scrapeOyonAdminPool2025(client,now),
           'hernialde-services-2022':()=>scrapeHernialdeServices2022(client,now),
           'artziniega-secretary-2024':()=>scrapeArtziniegaSecretary2024(client,now),
+          'aramaio-stabilization-2023':()=>scrapeAramaioStabilization2023(client,now),
           'garai-stabilization-2022':()=>scrapeGaraiStabilization2022(client,now),
           'lemoa-peon-2022':()=>scrapeLemoaPeon2022(client,now),
           'mungia-modernization-2023':()=>scrapeMungiaModernization2023(client,now),
