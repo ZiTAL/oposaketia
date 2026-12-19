@@ -13954,12 +13954,12 @@
     "name": "Arratzua-Ubarrundia",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01008",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["arratzua-ubarrundia-peons-2025"],
+    "note": "2025eko bi peoien udal-bando ofiziala egiaztatu da; konektoreak deialdi historiko hori soilik estaltzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.812Z",
@@ -13983,10 +13983,13 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:19.475Z",
-      "url": "https://arratzua-ubarrundia.eus/eu/udala/enplegu-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-20",
+      "url": "https://arratzua-ubarrundia.eus/es/ayuntamiento/empleo-publico",
+      "outcome": "single-call-verified",
+      "pageSha256": "57d39eddd617b3ac339c5b9c23d337e8a789539f223b1c4eb8e790430d6279dc",
+      "noticeUrl": "https://arratzua-ubarrundia.eus/documents/2773221/16ac9942-cc21-2523-808f-04a97ca6911a",
+      "noticeSha256": "79d66e1325c2efd659f155fe6154566eed5d6307d5619b8f663e4996960a9449",
+      "note": "The official municipal employment page and signed 24/09/2025 PDF returned HTTP 200 over HTTPS; robots.txt permits both paths. The bando documents two half-time gardening and masonry contracts for October-December 2025, selected through Lanbide offer 162025009845. It specifies unemployment and Lanbide registration, six months of residency in the municipality or Gorbea foothills district, and a B driving licence with transport availability. Basque B1 is a merit. No application deadline, education requirement or examination syllabus is published. This connector covers only that historical call. The page also lists older archivist-administrator and assistant-administrator stabilization processes; the Álava employment portal separately lists a 16/09/2026 Secretaría-Intervención provision notice. Neither is covered by this connector, and no current vacancy is inferred."
     }
   },
   {

@@ -334,6 +334,7 @@ import {scrapeIruraizGaunaServices2025} from './scrapers/iruraiz-gauna-services-
 import {scrapeAenaVitoria2026} from './scrapers/aena-vitoria-2026';
 import {scrapeElciegoMonitors2025} from './scrapers/elciego-monitors-2025';
 import {scrapeZigoitiaPeons2026} from './scrapers/zigoitia-peons-2026';
+import {scrapeArratzuaUbarrundiaPeons2025} from './scrapers/arratzua-ubarrundia-peons-2025';
 import {scrapeIrunPolice2026} from './scrapers/irun-police-2026';
 import {scrapeLazkaoAdmin2026} from './scrapers/lazkao-admin-2026';
 import {scrapeLeaburuAdmin2022} from './scrapers/leaburu-admin-2022';
@@ -498,6 +499,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'aena-vitoria-2026':()=>scrapeAenaVitoria2026(client,now),
           'elciego-monitors-2025':()=>scrapeElciegoMonitors2025(client,now),
           'zigoitia-peons-2026':()=>scrapeZigoitiaPeons2026(client,now),
+          'arratzua-ubarrundia-peons-2025':()=>scrapeArratzuaUbarrundiaPeons2025(client,now),
           'irun-police-2026':()=>scrapeIrunPolice2026(client,now),
           'lazkao-admin-2026':()=>scrapeLazkaoAdmin2026(client,now),
           'leaburu-admin-2022':()=>scrapeLeaburuAdmin2022(client,now),
