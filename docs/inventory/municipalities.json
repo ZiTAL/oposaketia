@@ -5933,16 +5933,17 @@
     "name": "GENEVILLA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31116",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "genevilla-cleaning-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren HTTP webguneko enplegua egonkortzeko orria hutsik dago; HTTPS ez da eskuratu eta egoitza elektronikoaren iragarki-taula robots.txt arauek baztertzen dute. Deialdi eta agiri ofizialik ez da egiaztatu; zuzeneko estaldura pending da.",
+    "note": "BON 2022/253/38ko Genevillako garbiketako egonkortze-deialdi historiko bakarra eta BON 2024/252/46ko deialdia hutsik geratu zelako ebazpena egiaztatu dira. Udalaren enplegu-orria hutsik dago eta egoitzako iragarki-taula robots.txt-ek baztertzen du; zuzeneko estaldura partziala da.",
     "aliases": [
       "Genevilla"
     ],
@@ -5968,6 +5969,13 @@
       "outcome": "employment-page-empty-and-board-disallowed",
       "note": "The Navarra official directory lists www.Genevilla.es for municipality 31116. Its HTTP homepage and robots.txt returned 200; robots.txt has no disallow rule. The municipal HTTP post sitemap lists four posts, none an employment call. The site's extraordinary employment stabilization page returned HTTP 200 but has only a heading, with no call, bases or application documents (page SHA-256: 2a3bc1998ea5007b7820c159f1542a3269804752878b9d8b7ed5ee60b89e2da0). Direct HTTPS requests to the directory-listed municipal host reset the connection, and the bare HTTPS host returned a proxy error. The linked Genevilla electronic-office homepage returned HTTP 200 and identifies Genevilla (SHA-256: 91048282f4d931941583ff0de2ae99906491036b542c33292ecd97d53cca9dcb), but its robots.txt (HTTP 200; SHA-256: d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only home and info pages and disallows its /board path. No municipal call and official selection documents were verified. No scraper was added; direct coverage remains pending. Zero catalogue matches and limited BON monitoring do not establish absence of vacancies.",
       "error": "The municipal employment page has no call documents; the electronic-office notice board is disallowed by robots.txt, and the municipal HTTPS host is inaccessible."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20T23:30:06Z",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/253/38",
+      "outcome": "verified-closed-call-connected",
+      "note": "The official BON extraordinary issue 253/2022, notice 38, publishes Genevilla's concurso-oposición stabilization bases for one part-time (7 hours/week) cleaning post, level E, with Certificado de Escolaridad or equivalent and a seven-topic syllabus in annex IV. Applications were due within 15 calendar days after publication; no absolute last date is inferred. Official BON 252/2024, notice 46, states that the only admitted applicant did not attend the test and declares the call vacant. Both official HTML notices returned HTTP 200 and were readable. This scraper covers only the closed historical call. The municipal HTTP employment page remains empty, municipal HTTPS remains inaccessible, and the electronic-office /board path is disallowed by robots.txt; current direct coverage is still incomplete. The previous review's no-call finding was limited to the municipal pages checked then. Bases HTML SHA-256: 11f12531b807ec35f7c6b550638118dbd7d7b0ccc83c59def6173c6095f2bd3f; outcome HTML SHA-256: 68dbce49b65b1f6ed0d6aad9dfedbdabdfa915cff16939c5915769e4e70ae3b0.",
+      "outcomeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/252/46"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

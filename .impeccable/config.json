@@ -26,6 +26,24 @@
         "value": "arial",
         "createdAt": "2026-12-14T08:04:24.007Z",
         "reason": "Agent review: incumbent Arial body font is an intentional conventional interface choice"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "tests/fixtures/genevilla-cleaning-outcome-2024.html"
+        ],
+        "createdAt": "2026-12-20T23:31:12.475Z",
+        "reason": "Agent: this is a captured official BON HTML test fixture, not an application UI; the publisher controls its padding."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "tests/fixtures/genevilla-cleaning-outcome-2024.html"
+        ],
+        "createdAt": "2026-12-20T23:31:12.479Z",
+        "reason": "Agent: this is a captured official BON HTML test fixture, not an application UI; the publisher controls its typography."
       }
     ]
   }

@@ -5606,7 +5606,7 @@ deitzailea, eta haren deialdia ez da Garralda udalerriari bakarrik esleitu.
 Udalaren gainerako deialdien zuzeneko estaldura `pending` da; katalogoko
 zero bat-etortzeak eta BONeko 90 eguneko jarraipenak ez dute haien eza frogatzen.
 
-## Genevilla: enplegu-orria hutsik eta egoitzako iragarki-taula mugatuta
+## Genevilla: 2022ko garbiketa-deialdi historikoa BONen
 
 2026-12-01ean Nafarroako [udal-direktorio ofizialak](https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra)
 Genevilla `31116` udalerrirako `www.Genevilla.es` webgunea adierazten du.
@@ -5628,10 +5628,23 @@ Bere [`robots.txt`](https://genevilla.sedelectronica.es/robots.txt) fitxategiak
 (HTTP 200; SHA-256:
 `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`)
 hasierako eta informazio-orriak baino ez ditu baimentzen; `/board` iragarki-taula
-ez da arakatu. Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik
-egiaztatu, eta ez da scraper berririk gehitu. Zuzeneko estaldura `pending`
-mantendu da; katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez
-dute egungo lanposturik eza frogatzen.
+ez da arakatu. 2026-12-01eko azterketan udalaren webgunean ez zen deialdirik
+aurkitu.
+
+2026-12-21eko jarraipenean [BON 253/2022ko 38. iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2022/253/38)
+Genevillako garbiketako lanaldi partzialeko (astean 7 ordu) plaza bakarraren
+lehiaketa-oposizioko oinarriak eman ditu (HTTP 200; SHA-256:
+`11f12531b807ec35f7c6b550638118dbd7d7b0ccc83c59def6173c6095f2bd3f`).
+E maila, Eskola Ziurtagiria edo baliokidea eta IV. eranskineko zazpi gaiak
+egiaztatu dira. Eskabideetarako epea BONen argitaratu eta hurrengo egunetik
+15 egun naturalekoa zen; ez da azken egun absoluturik kalkulatu.
+[BON 252/2024ko 46. iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/252/46)
+(HTTP 200; SHA-256:
+`68dbce49b65b1f6ed0d6aad9dfedbdabdfa915cff16939c5915769e4e70ae3b0`)
+hautagai onartu bakarra probara agertu ez zela eta deialdia hutsik geratu zela
+jasotzen du. Scraper berriak prozesu historiko hori bakarrik estaltzen du;
+udalaren enplegu-orria hutsik, HTTPS webgunea eskuratu ezinik eta egoitzako
+iragarki-taula baztertuta daudenez, zuzeneko estaldura `connected-partial` da.
 
 ## Auritz / Burguete: amaitutako 2022ko merezimendu-lehiaketa
 
