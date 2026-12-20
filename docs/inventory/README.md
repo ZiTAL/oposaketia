@@ -4199,23 +4199,24 @@ taularen artxibo osorik egiaztatu. Zuzeneko estaldura `pending` mantendu da,
 scraper eta katalogoko fitxa berririk gabe; ezin da bestelako lanpostu hutsik
 ez dagoela ondorioztatu.
 
-## Belascoáin: iragarki-taula identifikatuta, zuzeneko TLS sarbidea mugatuta
+## Belascoáin: iragarki-taula zuzenean eskuragarri, enplegu-deialdirik egiaztatu gabe
 
-2026-11-30ean [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0520000)
-`www.belascoain.net` udal-webgune gisa argitaratzen duela egiaztatu da
-web-indizean. [Udalaren egoitza elektronikoak](https://sedeelectronica.belascoain.net/)
-BELASCOÁIN eta P3105200D IFKa adierazten ditu, eta
-[iragarki-taula publikoa](https://sedeelectronica.belascoain.net/tablondeanuncios/)
-lotzen du. Berrikuspen-egunean arakatutako taularen indize-kopiak ez zuen
-argitaratutako iragarkirik erakusten; ez da zuzeneko taularen edo artxibo
-osoaren egiaztapena.
+2026-12-20an [udalaren iragarki-taula publikoa](https://sedeelectronica.belascoain.net/tablondeanuncios/)
+HTTPS bidez eta ziurtagiria egiaztatuta eskuratu da. Uneko iragarkien
+zerrendak eta [RSS jarioak](https://sedeelectronica.belascoain.net/tablondeanuncios/tablon_rss.aspx)
+ez dute iragarkirik erakusten. [Kendutako iragarkien zerrendan](https://sedeelectronica.belascoain.net/tablondeanuncios/default.aspx?pub=false)
+bi ageri dira: indarkeria sexistaren aurkako udal-protokoloa
+(2023-09-11–2025-12-31) eta balorazio-ponentzia (2023-08-17–2023-10-31).
+Bi horiek ez dira enplegu-deialdiak. Taulak «Empleo público» kategoria du,
+baina ikusitako zerrendetan ez da udalaren hautaketa-deialdirik edo haren
+dokumentu ofizialik egiaztatu.
 
-Scraper-aren ingurunetik `www.belascoain.net` eta `belascoain.net`
-helbideetako HTTPS konexioak berrezarri egin dira; egoitzaren eta taularen
-ziurtagiri-katea ezin izan da egiaztatu. Horregatik, ezin izan dira udalaren
-hautaketa-deialdirik eta haien dokumentu ofizialik zuzenean egiaztatu.
-Belascoáingo zuzeneko estaldura `pending` mantendu da, scraper edo katalogoko
-fitxa berririk gabe. Ez da lanpostu hutsik ez dagoela ondorioztatu.
+[Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0520000)
+`www.belascoain.net` udal-webgune gisa ematen jarraitzen du; helbide horretako
+HTTPS konexioa berrezarri egin da berrikuspen honetan. Zuzeneko estaldura
+`pending` mantendu da, scraper edo katalogoko fitxa berririk gabe. Ikusitako
+taula-zerrendek ez dute frogatzen beste nonbait lanpostu hutsik ez dagoenik,
+ezta artxibo historikoa osoa denik ere.
 
 ## Berbinzana: egoitzako iragarkiak ikusgai, taula robots bidez itxita
 
