@@ -3036,6 +3036,13 @@
       "appointmentResolutionUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2024/10/RESOLUCION-nombramiento-157-2024.pdf",
       "electronicOfficeUrl": "https://burguete.tecsoluciones.es/"
     },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/55/29",
+      "outcome": "joint-hiring-list-delegation-verified-no-selection-call-documents",
+      "note": "Coverage follow-up retrieved the official BON 55/2026 notice directly (HTTP 200). It publishes the Auritz / Burguete council's 16 February 2026 agreement to delegate the calling of selection tests and management of a temporary Basque-language technician hiring list to Burlada, for possible hiring by the signatory entities when needs arise. This agreement is material new evidence about where to look for a future joint call, but it contains no selection bases, application window or currently open municipal vacancy. Targeted searches did not verify a corresponding Burlada call with official selection documents, so no scraper or catalogue record was added. The municipal post sitemap was retrieved directly over HTTP (200; last modified 14 December 2026); its newer posts concern council sessions and municipal buildings, not a staff-selection call. Direct HTTPS to the municipal site still resets the connection. The prior completed 2022 merits-competition review remains valid, and direct coverage remains pending; neither the targeted searches nor the sitemap establish absence of other vacancies.",
+      "municipalPostSitemapUrl": "http://www.burguete.es/post-sitemap.xml"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
