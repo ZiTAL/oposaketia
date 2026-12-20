@@ -2047,12 +2047,13 @@
     "name": "ATETZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31040",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "atetz-admin-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -2070,10 +2071,15 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T13:19:50Z",
-      "url": "https://sedeelectronica.atez.es/",
-      "outcome": "municipal-site-inaccessible-office-board-robots-excluded-documents-unverified",
-      "note": "The Navarra local-entity directory identifies www.atez.es as Atetz's website. Direct HTTPS requests to www.atez.es reset the connection and atez.es timed out; the web reader could not retrieve either home page. The official electronic office identifies ATETZ / ATEZ and P3104000I and links to its notice board. Its robots.txt was retrieved with TLS verification disabled because this environment rejected the proxy certificate; it explicitly disallows /tablondeanuncios, which was not crawled. The official BON 2022/247 index lists an administrative-officer stabilization call; the 2023/155 index lists a later multiple-services appointment proposal, not a new call. Their complete selection documents could not be authenticated in this review. No call or requirements were imported. Keep direct coverage pending; this does not establish an absence of vacancies or complete archive coverage."
+      "reviewedAt": "2026-12-20T12:25:18Z",
+      "url": "http://www.atez.es/noticias/deialdia-administrari-ofizialaren-plaza-bat-oposizio-lehiaketa-bidez-betetzeko/",
+      "outcome": "connected-partial",
+      "officialSourceUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/171/13",
+      "sourceIds": [
+        "atetz-admin-2025"
+      ],
+      "count": 1,
+      "note": "The directory-listed municipal site now responds over HTTP (200); its robots.txt allows public pages and its 28 August 2025 news item links to BON 2025/171/13. The official BON article was read (HTTP 200 using the environment proxy with TLS verification disabled): it publishes one Atetz official-administrative officer vacancy, selection bases, C1 Basque, a relative 20-calendar-day application period, and 14 syllabus topics. The historical process is closed. Direct HTTPS to www.atez.es and the electronic office still fails local proxy certificate validation. The office robots.txt excludes /tablondeanuncios, which was not crawled. The earlier 2022 stabilization notice and other municipal processes remain outside this single-call scraper. This is partial coverage, not evidence that no other calls exist."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -2083,9 +2089,11 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
+      "auditedAt": "2026-12-20T12:25:18Z",
+      "calls": 1,
+      "sourceIds": [
+        "atetz-admin-2025"
+      ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     }
   },

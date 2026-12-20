@@ -3994,6 +3994,17 @@ eta haren agiri autentifikatuak batera egiaztatu, eta ez da scraper edo
 katalogoko fitxa berririk gehitu. Atetz `pending` mantendu da; sarbide-mugek
 ez dute lanpostu hutsik eza edo artxibo osoaren estaldura frogatzen.
 
+2026-12-20ko jarraipenean [udalaren 2025-08-28ko albistea](http://www.atez.es/noticias/deialdia-administrari-ofizialaren-plaza-bat-oposizio-lehiaketa-bidez-betetzeko/)
+HTTP bidez eskuratu da (200), eta [BON 2025/171/13ko deialdi ofizialera](https://bon.navarra.es/es/anuncio/-/texto/2025/171/13)
+lotzen du. BONeko testuak administrari-ofizialaren plaza funtzionario bakarra,
+hautaketa-oinarriak, C1 euskara-eskakizuna, 20 egun naturaleko epe erlatiboa
+eta 14 gai jasotzen ditu. BON eskuratzeko inguruneko proxyaren TLS egiaztapena
+desgaitu behar izan da; udaleko HTTPS ziurtagiriak ere ez du baliozkotu.
+Deialdi historiko hori `atetz-admin-2025` scraper zehatzarekin gehitu da eta
+Atetz `connected-partial` da. Egoitzako iragarki-taula robots.txt-ek baztertzen
+du; 2022ko egonkortze-deialdia eta beste udal-prozesuak ez dira scraper honen
+estalduraren parte.
+
 ## Azagra: BONeko administrari ofizialaren deialdi historikoa
 
 2026-11-29an [udalaren hasiera-orria](https://www.azagra.es/) eta
