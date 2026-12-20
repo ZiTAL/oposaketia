@@ -5070,7 +5070,7 @@ fitxarik gehitu; zuzeneko estaldura `pending` dago. Aurreko auditorian izenareki
 bat datorren BONeko fitxa bakarrak ez du udal-deialdi guztien estaldura edo
 une honetako lanposturik frogatzen.
 
-## Ergoiena: 2025eko lan-eskaintza egiaztatuta, deialdiaren oinarriak baieztatu gabe
+## Ergoiena: 2022ko egonkortze-deialdi historikoa BONeko oinarriekin
 
 2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2008)
 Ergoienako Udala eta `www.ergoiena.com` webgunea identifikatu ditu (HTTP 200;
@@ -5093,10 +5093,29 @@ fitxategiak (HTTP 200; SHA-256:
 2025eko lan-eskaintza publikoa onartzen du, zerbitzu anitzetako langilearen
 plaza baterako. Eskaintza ez da hautaketa-deialdia: ez ditu eskabideak aurkezteko
 epea, hautaketa-oinarri osoak edo gai-zerrenda argitaratzen. Ez da plaza hori
-irekita dagoela ondorioztatu. Ez da udalaren deialdirik agiri ofizial
-eskuragarriekin egiaztatu, eta ez da scraper edo katalogoko fitxarik gehitu.
-Zuzeneko estaldura `pending` dago; aurreko auditorian zero bat-etortzeak eta
-BONeko azken iragarkien jarraipenak ez dute lanposturik eza frogatzen.
+irekita dagoela ondorioztatu. 2026-11-30eko lehen berrikuspenean ez zen
+udal-deialdirik agiri ofizial eskuragarriekin egiaztatu.
+
+2026-12-20ko jarraipenean [BON 225/2022ko jatorrizko deialdia](https://bon.navarra.es/es/anuncio/-/texto/2022/225/6)
+aurkitu eta zuzenean irakurri da. Oinarriak eta I. eranskina argitaratzen ditu:
+lan-kontratudun zerbitzu anitzeko E mailako plaza bat, lanaldi osoan,
+merezimendu-lehiaketa irekiaren bidez. EGB/DBH/lehen mailako LH eta nahitaezko
+euskara B2 ageri dira. Eskabideetarako 15 egun naturaleko epea 2024an udal-fitxan
+argitaratzekoa zen; fitxaren argitalpen-eguna ez da egiaztatu, eta ez da azken
+egun absoluturik ematen. Ez dago oposizio-gairik.
+
+[BON 201/2024k](https://bon.navarra.es/es/anuncio/-/texto/2024/201/36)
+deialdia hutsik geratu zela adierazi zuen. Ondoren,
+[2025eko izendapenak](https://bon.navarra.es/es/anuncio/-/texto/2025/228/46)
+errekurtsoaren ondoriozko prozedura berritua jaso zuen;
+[tituluaren zuzenketak](https://bon.navarra.es/es/anuncio/-/texto/2025/234/43)
+haur-eskolaren aipamen okerra ezabatu zuen, eta
+[mailaren zuzenketak](https://bon.navarra.es/es/anuncio/-/texto/2025/241/19)
+izendapenaren D maila E mailara zuzendu zuen. Scraper berriak jatorrizko
+I. eranskineko plaza historiko bakarra jasotzen du. 2025eko lan-eskaintzaren
+hautaketa-deialdia ez da egiaztatu; udal-webgunearen eta iragarki-taularen
+aurreko sarbide-mugak indarrean daude. Aurreko zero bat-etortzeak eta BONeko
+azken jarraipenak ez dute lanposturik eza frogatzen.
 
 ## Erro: 2026ko bi deialdi historiko, oinarri osoekin
 

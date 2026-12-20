@@ -4673,16 +4673,17 @@
     "name": "ERGOIENA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31091",
     "type": "municipality",
     "sourceIds": [
+      "ergoiena-stabilization-2022",
       "navarra",
       "lanbide"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2022ko udal-egonkortze deialdiko plaza bakarra BONeko oinarriekin egiaztatu da; prozesua itxita dago. 2025eko lan-eskaintzaren geroko deialdia eta gaurko hutsuneak ez dira estaltzen.",
     "aliases": [
       "Ergoiena"
     ],
@@ -4709,17 +4710,30 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T18:53:21Z",
+      "reviewedAt": "2026-12-20",
       "url": "https://egoitzaelektronikoa.ergoiena.net/",
-      "outcome": "municipal-website-inaccessible-seat-notice-board-robots-excluded-only-employment-offer-verified",
-      "note": "The Navarra local-entity register identifies Ergoiena council and lists www.ergoiena.com. Verified-TLS requests to the listed website and robots.txt were reset by the network proxy; the bare ergoiena.com host returned CONNECT 502. The Ergoiena electronic office identifies the council and links to its notice board, but robots.txt excludes /tablondeanuncios and its children, so the board and any selection documents there were not crawled. Official BON 2024/257/21 approves one 2025 public employment offer for a multiple-services employee; an employment offer is not an application call and does not provide complete selection bases, an application deadline, or a syllabus. No municipal call with accessible official selection documents was verified. No scraper or catalogue record was added; direct coverage remains pending. The existing zero-record audit and recent BON monitoring do not establish absence of vacancies.",
+      "outcome": "historical-2022-bon-selection-bases-verified-2025-ope-only",
+      "note": "Coverage follow-up on 2026-12-20 found original Ergoiena call BON 2022/225/6 through the official BON search. The directly retrieved article contains selection bases and annex I for one full-time, level E, fixed-labor multiple-services post by open merit competition, requiring EGB/ESO/first-level vocational education and Basque B2. It sets an application period of 15 calendar days from publication on the municipal page in 2024; that page and its exact opening date were not verified, so no absolute deadline is claimed. BON 2024/201/36 declared the call deserted, but the 2025/228/46 appointment records an appeal and renewed proceedings; 2025/234/43 removes an erroneous nursery-school title, and 2025/241/19 corrects the appointment level from D to E. The process is historical and closed. The new scraper covers only the original annex-I post. The prior review's municipal website and notice-board access limits still apply. BON 2024/257/21 is only a 2025 public employment offer; no subsequent selection bases or application call for that offer were verified. Recent BON monitoring and earlier zero-record audit do not prove absence of vacancies.",
       "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2008",
       "directorySha256": "2595fa04fe09c0e4e789460ac81bde5b32179e2f30a6feee3e69cde8d0f51f72",
       "seatSha256": "8c8c26e8a3a23a67bbbe3b3987bdedd776e3cd256d2b736f093392cf5a863f9f",
       "robotsUrl": "https://egoitzaelektronikoa.ergoiena.net/robots.txt",
       "robotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
       "employmentOfferUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/257/21",
-      "employmentOfferSha256": "2ca70c92c513b42c26b7a63edf325d34145a750b4702e343f9f3072825eadde1"
+      "employmentOfferSha256": "2ca70c92c513b42c26b7a63edf325d34145a750b4702e343f9f3072825eadde1",
+      "directBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/6",
+      "desertedNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/201/36",
+      "appointmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/228/46",
+      "appointmentTitleCorrectionUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/234/43",
+      "appointmentLevelCorrectionUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/241/19"
+    },
+    "directSourceEvidence": {
+      "auditedAt": "2026-12-20",
+      "calls": 1,
+      "sourceIds": [
+        "ergoiena-stabilization-2022"
+      ],
+      "matching": "Focused inventory audit against the single Ergoiena 2022 official-BON call export; this proves partial presence only and is not a whole-catalogue total."
     }
   },
   {

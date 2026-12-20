@@ -156,6 +156,7 @@ import {scrapeBarillasServices2024} from './scrapers/barillas-services-2024';
 import {scrapeBerbinzanaAdmin2023} from './scrapers/berbinzana-admin-2023';
 import {scrapeCarcarAdmin2022} from './scrapers/carcar-admin-2022';
 import {scrapeBertizaranaStabilization2022} from './scrapers/bertizarana-stabilization-2022';
+import {scrapeErgoienaStabilization2022} from './scrapers/ergoiena-stabilization-2022';
 import {scrapeBasaburuaEducators2026} from './scrapers/basaburua-educators-2026';
 import {scrapeAraitzJointServices2026} from './scrapers/araitz-joint-services-2026';
 import {scrapeAgurain} from './scrapers/agurain';
@@ -637,6 +638,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'berbinzana-admin-2023':()=>scrapeBerbinzanaAdmin2023(client,now),
           'carcar-admin-2022':()=>scrapeCarcarAdmin2022(client,now),
           'bertizarana-stabilization-2022':()=>scrapeBertizaranaStabilization2022(client,now),
+          'ergoiena-stabilization-2022':()=>scrapeErgoienaStabilization2022(client,now),
           'basaburua-educators-2026':()=>scrapeBasaburuaEducators2026(client,now),
           'araitz-joint-services-2026':()=>scrapeAraitzJointServices2026(client,now),
           agurain:()=>scrapeAgurain(client,now),
