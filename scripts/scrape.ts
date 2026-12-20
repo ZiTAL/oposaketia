@@ -153,6 +153,7 @@ import {scrapeAraitzJointServices2026} from './scrapers/araitz-joint-services-20
 import {scrapeAgurain} from './scrapers/agurain';
 import {scrapeSmbam} from './scrapers/smbam';
 import {scrapeArbizu} from './scrapers/arbizu';
+import {scrapeArasServices2022} from './scrapers/aras-services-2022';
 import {scrapeAreso} from './scrapers/areso';
 import {scrapeGoizuetaAux2026} from './scrapers/goizueta-aux-2026';
 import {scrapeHuarteConserje2026} from './scrapers/huarte-conserje-2026';
@@ -611,6 +612,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           agurain:()=>scrapeAgurain(client,now),
           smbam:()=>scrapeSmbam(client,now),
           arbizu:()=>scrapeArbizu(client,now),
+          'aras-services-2022':()=>scrapeArasServices2022(client,now),
           areso:()=>scrapeAreso(client,now),
           'goizueta-aux-2026':()=>scrapeGoizuetaAux2026(client,now),
           'huarte-conserje-2026':()=>scrapeHuarteConserje2026(client,now),
