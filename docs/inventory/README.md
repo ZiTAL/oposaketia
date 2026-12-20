@@ -3736,6 +3736,21 @@ Arruazu `pending` mantendu da, scraper edo katalogoko fitxa berririk gabe.
 Berrikuspen mugatuak ez du lanpostu hutsik eza edo BONen eta udalaren
 artxiboen estaldura osoa frogatzen.
 
+2026-12-20ko jarraipenean, [BON 74/2025eko L2504832 iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2025/74/10)
+Arruazuko Bake Epaile ordearen hautaketa historikoa egiaztatu du. 2025eko
+apirilaren 14ko argitalpenetik hamabost egun balioduneko epe erlatiboa ematen
+du; ez du oinarri bereizirik, titulazio zehatzik edo gai-zerrendarik ematen.
+Kargu judiziala da, ez udaleko langile-plaza edo oposizioa. Deialdi honetarako
+soilik scraper mugatu bat gehitu da. [BON 81/2024ko L2405734 iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2024/81/10)
+aurreko Bake Epaile titular eta ordearen hutsuneak iragartzen ditu; ez da
+scraper honen barruan. [BON 228/2026ko L2614278 iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2026/228/17)
+plantilla organikoa aldatzeko hasierako onespenari buruzko alegazio-epea
+irekitzen du, ez langileak hautatzeko deialdia. BON orriak HTTP 200rekin
+eskuratu dira, baina tokiko HTTPS proxyaren ziurtagiria ezin izan da balioztatu;
+iragarkien URLak eta metadatuak boletinaren indize publikoarekin alderatu dira.
+Udal-webguneari buruzko aurreko mugak berdin diraute; ez da egungo hutsunerik
+edo udalaren estaldura osorik egiaztatu.
+
 ## Artazu: enplegu-orria hutsik, egoitzako iragarki-taula arakatzea baztertuta
 
 2026-11-29an [Nafarroako toki-erakundearen fitxa ofiziala](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0390000)

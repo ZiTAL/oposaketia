@@ -320,6 +320,7 @@ import {scrapeMutiloaServices2025} from './scrapers/mutiloa-services-2025';
 import {scrapeOlaberriaMultitask2024} from './scrapers/olaberria-multitask-2024';
 import {scrapeZumarragaUrbanism2024} from './scrapers/zumarraga-urbanism-2024';
 import {scrapeGaintzaPeaceJudge2026} from './scrapers/gaintza-peace-judge-2026';
+import {scrapeArruazuPeaceJudge2025} from './scrapers/arruazu-peace-judge-2025';
 import {scrapeBeizamaSecretary2018} from './scrapers/beizama-secretary-2018';
 import {scrapeBelauntzaLibrary2005} from './scrapers/belauntza-library-2005';
 import {scrapeMunitibarLibrary2022} from './scrapers/munitibar-library-2022';
@@ -492,6 +493,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'olaberria-multitask-2024':()=>scrapeOlaberriaMultitask2024(client,now),
           'zumarraga-urbanism-2024':()=>scrapeZumarragaUrbanism2024(client,now),
           'gaintza-peace-judge-2026':()=>scrapeGaintzaPeaceJudge2026(client,now),
+          'arruazu-peace-judge-2025':()=>scrapeArruazuPeaceJudge2025(client,now),
           'zestoa-summer-pools-2025':()=>scrapeZestoaSummerPools2025(client,now),
           'beizama-secretary-2018':()=>scrapeBeizamaSecretary2018(client,now),
           'belauntza-library-2005':()=>scrapeBelauntzaLibrary2005(client,now),
