@@ -893,13 +893,14 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T21:19:17Z",
-      "url": "https://www.anorbe.es/",
-      "outcome": "historical-call-verified-direct-source-inaccessible",
+      "reviewedAt": "2026-12-20T00:57:12Z",
+      "url": "http://www.anorbe.es/category/empleo/",
+      "officialEmploymentSourceUrl": "http://www.anorbe.es/category/empleo/",
+      "outcome": "historical-call-verified-direct-source-stale",
       "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/257/17",
       "officialFollowupUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/25/47",
       "electronicOfficeUrl": "https://anorbe.sedelectronica.es/info.0",
-      "note": "The directory-listed municipal website reset direct HTTPS connections; the bare domain returned a proxy 502. The official electronic-office home page and robots.txt returned HTTP 200, but robots.txt disallows the notice board. The BON's 2024-12-19 notice and full bases were retrieved directly (HTTP 200): a council civil-service, full-time, level-D multiple-services post by concurso-oposición. The BON's 2025-02-06 provisional admissions notice was also retrieved directly (HTTP 200), confirming the application period had ended. This is a historical call, not evidence of current registration. Current direct municipal calls and their documents cannot be checked through the inaccessible website or excluded notice board. Keep coverage pending; no absence of vacancies or complete archive coverage is inferred."
+      "note": "The directory-listed municipal site remains inaccessible over HTTPS, but its HTTP www host and /category/empleo/ archive returned HTTP 200 on 2026-12-20; its robots.txt allows crawling. The archive has four posts, all dated 2024. The council's temporary two-helper multiple-services post has no linked selection document. The other posts advertise an Apyma Odaiza caregiver role, an Asociación Txapartea summer-camp role with a PDF, and a cleaning-services contract with a PDF; these are not verified council public-employment calls with official selection documents. The BON's 2024-12-19 council call and full bases and 2025-02-06 provisional admissions notice remain the previously verified historical call. The electronic-office notice board remains excluded by its robots.txt. No new council call with official documents was verified; keep coverage pending and do not infer an absence of current vacancies or complete archive coverage."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

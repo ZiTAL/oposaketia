@@ -3440,6 +3440,18 @@ egiaztatu. Ez da scraper-rik edo katalogoko fitxarik gehitu; Añorbe `pending`
 mantendu da. Aldizkariko deialdi historikoak ez du udal-enpleguaren estaldura
 osoa edo gaurko lanpostu hutsik eza frogatzen.
 
+2026-12-20ko jarraipenean [udalaren HTTP bidezko enplegu-artxiboa](http://www.anorbe.es/category/empleo/)
+eskuratu da (HTTP 200); HTTPS bidezko webguneak konexioa eteten jarraitzen du.
+Artxiboan 2024ko lau sarrera daude, berriagorik ez. Udalak argitaratutako
+[zerbitzu anitzetako bi laguntzaile kontratatzeko iragarkiak](http://www.anorbe.es/nueva-oferta-de-empleo-en-anorbe-servicios-multiples/)
+ez du hautaketa-agiririk lotzen. Beste sarrerak guraso-elkartearen zaintzaile
+lana, Txapartea elkartearen udako kanpalekuko lana eta udal-lokalen garbiketa
+zerbitzua kontratatzeko plegua dira; azken biek PDFak dituzte, baina ez dute
+udal-enplegu publikoko hautaketa-deialdia egiaztatzen. Udalaren `robots.txt`-k
+HTTP artxiboa arakatzea baimentzen du; egoitza elektronikoaren iragarki-taula
+baztertuta dago oraindik. Ez da beste udal-deialdirik eta haren agiri ofizialik
+egiaztatu; estaldura `pending` mantendu da, scraper-rik gehitu gabe.
+
 ## Aranarache/Aranaratxe: beste erakunde baten deialdia eta udalaren plantilla
 
 2026-11-28an [udalaren webgunea](https://www.aranarache.es/), albisteen
