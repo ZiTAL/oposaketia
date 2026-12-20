@@ -11302,12 +11302,12 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
+      "reviewedAt": "2026-12-20",
       "url": "https://www.tiebas-muruarte.es/actualidad/tablon/",
       "outcome": "municipal-employment-source-tls-unverified",
       "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/219/7",
       "electronicOfficeRobotsUrl": "https://tiebas-muruarte.sedelectronica.es/robots.txt",
-      "note": "The official registry and historical BON selection bases were fetched with the configured CA. The municipal website's current notice board and robots.txt returned HTTP 200 only with TLS validation disabled (SHA-256 849ea52adda8812dbec39d185a7f593a34d5f9789cb4482e4d6579902c23b2c2 and e692e2e4e7ac03cc570ac4a3587401c623de72f994e0c0fb81bd0bebecee7c18). The board did not expose a directly verifiable current employment call. The electronic office disallows crawling outside its landing and info pages. The 2017 BON call is historical; direct municipal employment coverage remains pending."
+      "note": "The official registry and historical BON selection bases were fetched with the configured CA. The municipal website's current notice board and robots.txt returned HTTP 200 only with TLS validation disabled (SHA-256 849ea52adda8812dbec39d185a7f593a34d5f9789cb4482e4d6579902c23b2c2 and e692e2e4e7ac03cc570ac4a3587401c623de72f994e0c0fb81bd0bebecee7c18); the TLS chain still failed verification on 2026-12-20. The board did not expose a directly verifiable current employment call. The electronic office disallows crawling outside its landing and info pages. BON 2026/73/17 (https://bon.navarra.es/es/anuncio/-/texto/2026/73/17) publishes selection bases for a services-multiple post, but expressly names the Concejo de Tiebas as employer; this is a separate entity, not a call of the Ayuntamiento de Tiebas-Muruarte de Reta. The 2017 municipal BON call is historical; direct municipal employment coverage remains pending."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
