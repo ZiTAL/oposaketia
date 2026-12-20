@@ -6272,16 +6272,17 @@
     "name": "UHARTE ARAKIL",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31123",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "uharte-arakil-forest-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko baso-lanetarako aldi baterako udal-deialdi historiko bakarra egiaztatua; udalaren gainerako enplegu-deialdien estaldura ez dago egiaztatuta.",
     "aliases": [
       "Uharte Arakil"
     ],
@@ -6302,16 +6303,16 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-20T23:49:41Z",
+      "calls": 1,
+      "sourceIds": ["uharte-arakil-forest-2026"],
+      "matching": "One verified historical municipal call from the linked signed bando and bases. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T19:08:26Z",
-      "url": "https://www.uhartearakil.eus/index.asp?idi=ES&p1=bolsa-de-empleo",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra directory website www.uhartearakil.com redirects to www.uhartearakil.eus (HTTP 200). Its legal notice identifies the Ayuntamiento de Uharte Arakil. The linked municipal Bolsa de empleo / Lan poltsa pages both say the section is under construction and describe future offers and requests from interested people; neither publishes a municipal staff call or selection documents. The municipal home page links to uhartearakil.egoitzaelektronikoa.eus/info.0 (HTTP 200), but that site’s robots.txt disallows the notice board, which was not crawled. Searches of the public BON and municipal pages did not verify a Uharte Arakil staff call paired with official selection documents. Search results for Ayuntamiento de Huarte concern a different municipality. Direct coverage remains pending; this review does not prove that no vacancies exist. HTTPS certificate verification failed in this environment for the municipal site, so its pages were retrieved with certificate verification disabled; municipal identity was checked against its legal notice and the official directory."
+      "reviewedAt": "2026-12-20T23:49:41Z",
+      "url": "https://www.uhartearakil.eus/index.asp?idi=ES&p1=noticias&p2=3&p3=contratacion-de-una-persona-desempleada-para-trabajos-forestales",
+      "outcome": "municipal-call-verified",
+      "note": "Coverage follow-up found an April 2026 municipal news post missed by the prior review: one temporary forestry worker. The post links a mayor-signed bando and six-page digitally signed selection bases, both retrieved as PDFs and pinned by SHA-256. The bando requires registration at the Alsasua employment office before noon on 2026-04-24; the bases set the same deadline for presenting documents. The contract ran 2026-05-04 to 2026-10-15, so this is a closed historical call. The prior finding that the Bolsa de empleo page is under construction remains valid. The electronic notice board remains outside coverage because robots.txt disallows it. No current vacancies or complete municipal coverage are inferred. The municipal page and both PDFs were retrieved with certificate verification enabled; municipal identity was checked against its legal notice and the official directory."
     }
   },
   {

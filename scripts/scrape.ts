@@ -166,6 +166,7 @@ import {scrapeArasServices2022} from './scrapers/aras-services-2022';
 import {scrapeAreso} from './scrapers/areso';
 import {scrapeGoizuetaAux2026} from './scrapers/goizueta-aux-2026';
 import {scrapeHuarteConserje2026} from './scrapers/huarte-conserje-2026';
+import {scrapeUharteArakilForest2026} from './scrapers/uharte-arakil-forest-2026';
 import {scrapeBeriainCoordinator2026} from './scrapers/beriain-coordinator-2026';
 import {scrapeIgantziServices2025} from './scrapers/igantzi-services-2025';
 import {scrapeImotzGardeners2026} from './scrapers/imotz-gardeners-2026';
@@ -651,6 +652,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           areso:()=>scrapeAreso(client,now),
           'goizueta-aux-2026':()=>scrapeGoizuetaAux2026(client,now),
           'huarte-conserje-2026':()=>scrapeHuarteConserje2026(client,now),
+          'uharte-arakil-forest-2026':()=>scrapeUharteArakilForest2026(client,now),
           'beriain-coordinator-2026':()=>scrapeBeriainCoordinator2026(client,now),
           'igantzi-services-2025':()=>scrapeIgantziServices2025(client,now),
           'imotz-gardeners-2026':()=>scrapeImotzGardeners2026(client,now),

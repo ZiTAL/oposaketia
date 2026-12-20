@@ -22,6 +22,7 @@ const aliases: Record<string,string[]> = {
 function words(text:string) { return normalize(text).replace(/[^a-z0-9]+/g,' ').trim(); }
 function matches(entity:z.infer<typeof entitySchema>,call:Call) {
   if (entity.territory !== call.territory) return false;
+  if (call.sourceId === 'uharte-arakil-forest-2026') return entity.id === 'municipality-navarra-123';
   // Abanto Zierbena and the separate municipality of Zierbena share a name fragment.
   if (call.sourceId === 'abanto-zierbena') return entity.id === 'municipality-abanto-y-ciervana-abanto-zierbena';
   // BON 2026/197/7 explicitly assigns this public call to Euskarabidea,
