@@ -204,6 +204,7 @@ import {scrapeLezaLifeguards2026} from './scrapers/leza-lifeguards-2026';
 import {scrapeLaudioPoliceChief2026} from './scrapers/laudio-police-chief-2026';
 import {scrapeZiordiaStabilization2022} from './scrapers/ziordia-stabilization-2022';
 import {scrapeArangurenStabilization2022} from './scrapers/aranguren-stabilization-2022';
+import {scrapeAranoStabilization2022} from './scrapers/arano-stabilization-2022';
 import {scrapeArguedasStabilization2022} from './scrapers/arguedas-stabilization-2022';
 import {scrapeUrdazubiStabilization2022} from './scrapers/urdazubi-stabilization-2022';
 import {scrapeUrdiainStabilization2022} from './scrapers/urdiain-stabilization-2022';
@@ -661,6 +662,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'laudio-police-chief-2026':()=>scrapeLaudioPoliceChief2026(client,now),
           'ziordia-stabilization-2022':()=>scrapeZiordiaStabilization2022(client,now),
           'aranguren-stabilization-2022':()=>scrapeArangurenStabilization2022(client,now),
+          'arano-stabilization-2022':()=>scrapeAranoStabilization2022(client,now),
           'arguedas-stabilization-2022':()=>scrapeArguedasStabilization2022(client,now),
           'urdazubi-stabilization-2022':()=>scrapeUrdazubiStabilization2022(client,now),
           'urdiain-stabilization-2022':()=>scrapeUrdiainStabilization2022(client,now),

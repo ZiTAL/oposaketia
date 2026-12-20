@@ -1,5 +1,31 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Arano: 2022ko administrari laguntzailearen egonkortzea (2026-12-20)
+
+[Udalaren enplegu-orriak](https://arano.eus/enplegua/)
+[egonkortze-prozesuaren fitxa](https://arano.eus/enplegua-egonkortzeko-eta-finkatzeko-prozesuak/)
+lotzen du. Fitxak [BON 2022/247/9ko deialdia, oinarriak eta I.
+eranskina](https://bon.navarra.es/es/anuncio/-/texto/2022/247/9) lotzen ditu.
+BONeko HTMLa zuzenean eskuratu da (HTTP 200; SHA-256:
+`28c748b1610acbba905619c86123f217e88114024508cbb279b3a2f9d9d9daf8`),
+eta `robots.txt`-ek bide hori baimentzen du. Udalak argitaratutako
+[alkatearen ebazpen eta oinarrien PDFak](https://arano.eus/wp-content/uploads/2022/12/Resolucion-de-alcaldia.pdf)
+ere HTTP 200 eman du (SHA-256:
+`9911637f934aa1fe9d83f363c6588913f7809e446aef5bf7591d8ed06695c469`),
+eta [I. eranskineko PDFak](https://arano.eus/wp-content/uploads/2022/12/ANEXO-I-erdaraz.pdf)
+lanpostuaren ezaugarriak berresten ditu.
+
+Deialdiak D mailako administrari laguntzailearen lan-plaza bakarra jasotzen du,
+% 41eko lanaldian, txanda irekiko merezimendu-lehiaketaz. DBHko edo Eskola
+Graduatuko titulua, lehen mailako LH edo baliokidea eta derrigorrezko C1-EGA
+euskara eskatzen ditu. I. eranskinak Espainiako nazionalitatea eta sexu-
+askatasunaren kontrako edo gizakien salerosketako delituengatiko epai irmorik
+ez izatea ere eskatzen ditu. BONek argitalpenaren biharamunetik 15 egun naturaleko
+epea ematen du; epe historikoa itxita dago eta ez da azken egun absoluturik
+kalkulatu. Ez dago azterketako gai-zerrendarik. `arano-stabilization-2022`
+konektoreak deialdi hori bakarrik jasotzen du. Ez da udalaren beste prozesuen,
+gizarte-zerbitzuetako egonkortzearen edo egungo hutsuneen estaldura egiaztatu.
+
 ## Bernedo: 2024ko administrari laguntzaileen lan-poltsa (2026-12-20)
 
 [BOTHA 103/2024ko 2024-02790 iragarkiak](https://www.araba.eus/BOTHA/Boletines/2024/103/2024_103_02790_C.pdf)

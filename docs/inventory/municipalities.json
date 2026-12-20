@@ -1209,16 +1209,17 @@
     "name": "ARANO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31024",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "arano-stabilization-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 2022/247/9ko administrari laguntzailearen plaza historikoa lotuta dago; udalaren beste deialdiak eta gaurko hutsuneak ez daude estalita.",
     "aliases": [
       "Arano"
     ],
@@ -1236,10 +1237,12 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:26.399Z",
+      "reviewedAt": "2026-12-20T10:32:42Z",
       "url": "https://arano.eus/enplegua/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "historical-stabilization-call-verified-partial-coverage",
+      "selectionPageUrl": "https://arano.eus/enplegua-egonkortzeko-eta-finkatzeko-prozesuak/",
+      "selectionBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/9",
+      "note": "Coverage follow-up: the municipal employment page links a 2022 stabilization selection page with official municipal resolution and annex PDFs. BON 2022/247/9 was retrieved directly (HTTP 200) and includes the call, bases and annex I for one D-level auxiliary administrative labour post at 41% time, selected by open merit competition. It requires ESO/Graduado Escolar/FP1 or equivalent and Euskera C1-EGA; annex I also specifies Spanish nationality and no final conviction for sexual offences or human trafficking. The BON sets 15 calendar days from the day after publication; this historical application window is closed without calculating an absolute deadline. There is no exam syllabus. The narrowly scoped arano-stabilization-2022 scraper verifies this notice and emits one record. Other municipal processes, the separate social-services stabilization link, and current vacancies are not covered."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
