@@ -163,6 +163,7 @@ import {scrapeAntzuola} from './scrapers/antzuola';
 import {scrapeAnoetaAot2026} from './scrapers/anoeta-aot-2026';
 import {scrapeAretxabaleta} from './scrapers/aretxabaleta';
 import {scrapeAblitas} from './scrapers/ablitas';
+import {scrapeAndosillaCleaner2026} from './scrapers/andosilla-cleaner-2026';
 import {scrapeAgoitz} from './scrapers/agoitz';
 import {scrapeArtajonaFamiliar} from './scrapers/artajona-familiar';
 import {scrapeCaseda} from './scrapers/caseda';
@@ -617,6 +618,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'anoeta-aot-2026':()=>scrapeAnoetaAot2026(client,now),
           aretxabaleta:()=>scrapeAretxabaleta(client,now),
           ablitas:()=>scrapeAblitas(client,now),
+          'andosilla-cleaner-2026':()=>scrapeAndosillaCleaner2026(client,now),
           agoitz:()=>scrapeAgoitz(client,now),
           'artajona-familiar':()=>scrapeArtajonaFamiliar(client,now),
           caseda:()=>scrapeCaseda(client,now),

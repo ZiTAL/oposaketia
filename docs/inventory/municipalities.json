@@ -741,16 +741,17 @@
     "name": "ANDOSILLA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31015",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "andosilla-cleaner-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko garbitzailearen udal-deialdi historiko bat eta haren PDF ofiziala egiaztatu dira; gainerako udal-deialdien estaldura ez dago egiaztatuta.",
     "aliases": [
       "Andosilla"
     ],
@@ -768,10 +769,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.andosilla.net/ofertas-de-empleo/",
-      "outcome": "general-private-employment-board",
-      "note": "Reviewed page is a general board of private jobs, courses and business transfers. It does not establish this municipality’s public recruitment catalogue or absence of public vacancies."
+      "reviewedAt": "2026-12-20T10:06:20Z",
+      "url": "https://andosilla.net/oposicion-de-una-plaza-de-limpiador-de-edificios-en-andosilla/",
+      "outcome": "municipal-call-verified",
+      "note": "Coverage follow-up found the municipality's 17 July 2026 cleaner recruitment post and its linked, accessible scanned BON PDF (SHA-256 10abda4df23cc9319bb8ed38b9fd735d924b281765c7821e790d53d377f08440). This verifies one historical municipal call only. The original BON 139/2026 HTML confirms the school certificate or equivalent, a relative 30-working-day application period, and eight Annex II topics; no absolute deadline was calculated. The municipal PDF is scanned, so its text is not extracted. The previously reviewed /ofertas-de-empleo/ page remains a general board of private jobs, courses and business transfers, not a public recruitment catalogue. Other municipal calls and current vacancies are not covered."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -781,12 +782,13 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 1,
+      "auditedAt": "2026-12-20T10:06:20Z",
+      "calls": 2,
       "sourceIds": [
-        "euskadi"
+        "euskadi",
+        "andosilla-cleaner-2026"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "The Euskadi aggregate and municipal source report the same 2026 cleaner call; do not sum them as distinct vacancies. Partial presence only, not complete coverage."
     }
   },
   {
