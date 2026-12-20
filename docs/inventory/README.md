@@ -3877,6 +3877,17 @@ Ez da udalaren langile-deialdi bat eta haren hautaketa-agiri ofizialak batera
 egiaztatu. Armañanzas `pending` mantendu da, scraper eta katalogoko fitxa
 berririk gabe; ez da lanpostu hutsik eza edo enplegu-estaldura osoa ondorioztatu.
 
+2026-12-20ko jarraipenean sitemap berberek eta egoitzako `robots.txt` fitxategiak
+HTTP 200 eman dute HTTPS egiaztatuarekin; ageriko edukia eta arakatze-muga
+berdinak dira. [BON 2022/247/53ko iragarki ofizialak](https://bon.navarra.es/es/anuncio/-/texto/2022/247/53)
+Torres del Ríok deitutako administrari laguntzailearen egonkortze-deialdi
+historikoaren oinarriak eta 15 gaiko programa jasotzen ditu. Lanpostuaren destinoa
+Torres del Río, Armañanzas eta Lazagurría da. `torres-del-rio-admin-2022`
+scraper-ak eta haren probek iragarki hori estaltzen dute; ez da Armañanzasko
+udalak bere kabuz argitaratutako deialdia edo gaurko lanpostu irekia. Ez da
+Armañanzasko beste deialdi dokumentaturik egiaztatu, eta egoitzako iragarki-taula
+arakatze automatikotik kanpo dago oraindik. Ez da scraper edo katalogoko fitxa bikoiztu.
+
 ## Arróniz: udal-iragarkiak eta agirien sarbide-muga
 
 2026-11-29an [udalaren iragarki-taula](https://www.arroniz.org/es/ayuntamiento/tablon-de-anuncios.html)
