@@ -4749,6 +4749,23 @@ gehitu, hautaketa-agiriak ezin izan baitira egiaztatu. Zuzeneko udal-estaldura
 `pending` mantendu da; aurrez ikusitako lau fitxa agregatuek ez dute udaleko
 deialdi guztien estaldura frogatzen.
 
+2026-12-20ko jarraipenean, aurreko berrikuspenean jaso gabeko bi deialdi
+historiko egiaztatu dira: [San Jose Egoitzako erizainaren aldi baterako
+zerrenda](https://www.corella.es/convocatoria-empleo-enfermeroa-en-la-residencia-hogar-san-jose/)
+eta [gerokultorearen aldi baterako
+zerrenda](https://www.corella.es/convocatoria-empleo-gerocultora-en-la-residencia-hogar-san-jose/).
+2026-08-05eko udal-iragarki bakoitzak egoitzak sinatutako 13 orrialdeko
+oinarriak lotzen ditu: [erizainaren agiria](https://sedeelectronica.corella.es/firma/documento.aspx?csv=9CAAAAMLHAD2TELXHEW2&modo=abrir)
+(CSV `9CAA AAML HAD2 TELX HEW2`) eta
+[gerokultorearena](https://sedeelectronica.corella.es/firma/documento.aspx?csv=9CAAAAMK9D4DMLRUW9U7&modo=abrir)
+(CSV `9CAA AAMK 9D4D MLRU W9U7`). Bi oinarriek 2026-08-14ko 14:00etako
+eskabide-epea jasotzen dute; epea itxita dago. Aldi baterako hautagaien
+zerrendak dira, ez plaza finko egiaztatuak. PDFak web-ikusgailu publikoan
+irakurri dira, baina egoitzaren `robots.txt`-ek `/firma` ere baztertzen du;
+`OfficialClient` bezeroak ezin ditu agiri horiek etengabe egiaztatu. Horregatik
+ez da scraper edo katalogoko fitxa berririk gehitu, eta zuzeneko estaldura
+`pending` mantentzen da.
+
 ## Cortes: barne-sustapeneko deialdia eta beste erakundearen iragarkiak
 
 2026-11-30ean [BON 222/2026ko Cortesko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/222/18)
