@@ -3677,7 +3677,7 @@ zuzeneko kontsultan. Antzeko administrari-zerrenda baterako
 Horregatik Arce `pending` mantendu da, scraper edo katalogoko fitxa berririk
 gabe. Berrikuspen honek ez du beste deialdien estaldura osoa frogatzen.
 
-## Aranguren: 2026ko lan-eskaintza, hautaketa-oinarririk gabe
+## Aranguren: 2022ko egonkortzea eta 2026ko lan-eskaintza
 
 2026-11-29an [udalaren enplegu-zerbitzuaren orria](https://www.aranguren.es/bolsa-de-empleo-del-ayuntamiento-del-valle-de-aranguren/)
 eta [2025eko bi aldi baterako lan-zerrenden albistea](https://www.aranguren.es/noticias/el-ayuntamiento-del-valle-de-aranguren-abre-las-convocatorias-para-la-contratacion-temporal-de-oficial-administrativos-as-y-empleados-as-de-limpieza/)
@@ -3698,6 +3698,19 @@ ez du hautaketa-oinarririk edo eskabide-eperik irekitzen. Deialdi bat eta haren
 agiri ofizial eskuragarriak ezin izan dira batera egiaztatu. Aranguren `pending`
 mantendu da, scraper eta katalogoko fitxa berririk gabe. Berrikuspenak ez du
 udal-enpleguaren estaldura osoa edo lanpostu hutsik eza frogatzen.
+
+2026-12-20ko jarraipenean [udalaren egonkortze-orria](https://www.aranguren.es/estabilizacion-personal-temporal/)
+eta bertan estekatutako [BON 2022/247/8](https://bon.navarra.es/es/anuncio/-/texto/2022/247/8)
+zuzenean eskuratu dira (HTTP 200). BONek deialdia, oinarriak, I. eranskineko
+lanpostuak eta gai-zerrendak argitaratzen ditu: kultura-koordinatzaile bat
+(B maila), zerbitzu anitzetako bi ofizial (C) eta garbitzaile bat (E),
+lehiaketa-oposizioz eta lanaldi osoan. Kultura-koordinatzailearen C1 euskara
+merezimendua da. 15 egun naturaleko eskabide-epe erlatiboa historikoki itxita
+dago; ez da azken egun absoluturik kalkulatzen. `aranguren-stabilization-2022`
+konektoreak BON hori egiaztatu eta lau plaza horientzako hiru fitxa ematen ditu.
+2025eko zerrenden egoitzako agiriak robotentzako arauek baztertuta daude
+oraindik; 2026ko lan-eskaintza ez da hautaketa-deialdia. Beste udal-deialdiak
+eta gaurko hutsuneak ez dira estaltzen. Estaldura `connected-partial` da.
 
 ## Areso: 2023ko idazkari-kontuhartzaileen zerrenda historikoa
 
