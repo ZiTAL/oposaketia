@@ -4192,10 +4192,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T16:56:31Z",
+      "reviewedAt": "2026-12-20T22:24:10Z",
       "url": "https://sedeelectronica.donamaria.eus/",
-      "outcome": "official-office-verified-notice-board-disallowed-main-site-unavailable",
-      "note": "The Navarra directory lists www.donamaria.eus, but a verified HTTPS request to that host was reset by the network proxy; the bare donamaria.eus host returned a proxy CONNECT 502. The municipal electronic-office home page returned HTTP 200 over verified HTTPS, identifies DONAMARIA with code 31081, and links to /tablondeanuncios/. Its ten visible recent notice titles did not identify a staff selection call. The electronic-office robots.txt returned HTTP 200 and disallows /tablondeanuncios and its child paths; the board and selection documents were not crawled. Its unrelated absolute-URL Disallow line is interpreted by the current OfficialClient as a root disallow, so the client also rejected the home page. No municipal staff call with accessible official selection documents was verified for ingestion. No scraper or catalogue record was added. Direct coverage remains pending; zero matching catalogue calls and recent BON monitoring do not prove absence of vacancies."
+      "outcome": "historical-bon-call-verified-bases-on-disallowed-board",
+      "note": "Coverage follow-up verified a previously missed Donamaria announcement in the official BON 106 of 23 May 2024 (https://bon.navarra.es/es/anuncio/-/texto/2024/106/19, SHA-256 0b08c973890663d67f843f09645d17c83e6fdc2109ad2dd08919282b69a296e2). It announces an official-administrative recruitment process; its heading describes a temporary hiring list, while the body also describes one fixed-labour level C post at 50% hours, with C1 Basque, planned for 2025-2026. The notice links its full bases only at https://sedeelectronica.donamaria.eus/tablondeanuncios/anuncio.aspx?id=5421. The electronic-office robots.txt was previously verified to disallow /tablondeanuncios and child paths, so the bases, detailed eligibility, application period and syllabus were not verified and no scraper or catalogue record was added. The main www.donamaria.eus host still resets HTTPS requests; the bare host still returns proxy CONNECT 502. The municipal electronic-office home page and its recent visible notices were verified in the prior review, but its notice board was not crawled. Direct coverage remains pending; this historical BON notice does not establish a current vacancy or complete municipal coverage."
     }
   },
   {

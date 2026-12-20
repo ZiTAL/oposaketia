@@ -4874,6 +4874,20 @@ egiaztatu, eta ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
 `pending` dago; aurreko auditorian bat-etortzerik ez egoteak eta BONeko azken
 iragarkien jarraipenak ez dute lanposturik eza frogatzen.
 
+2026-12-20ko estaldura-jarraipenean, lehen berrikuspenean aurkitu gabeko
+[BON 106/2024ko Donamariaren iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2024/106/19)
+egiaztatu da (2024-05-23; HTMLaren SHA-256:
+`0b08c973890663d67f843f09645d17c83e6fdc2109ad2dd08919282b69a296e2`).
+Administrazio-ofizialerako hautaketa-deialdia da: izenburuak aldi baterako
+kontrataziorako izangaien zerrenda aipatzen du, eta testuak, halaber, C mailako
+lan-kontratudun plaza finko bat, % 50eko lanaldia eta nahitaezko C1 euskara
+jasotzen ditu, 2025-2026rako aurreikusita. Iragarkiak
+[oinarriak udalaren iragarki-taulan](https://sedeelectronica.donamaria.eus/tablondeanuncios/anuncio.aspx?id=5421)
+daudela dio. Taula `robots.txt` bidez baztertuta dagoenez, ez dira oinarriak,
+hautagai-baldintza zehatzak, eskaera-epea edo gai-zerrenda egiaztatu. Ez da
+scraperrik edo katalogoko fitxarik gehitu; iragarki historiko honek ez du
+egungo lanpostu hutsik edo udalaren estaldura osoa frogatzen.
+
 ## Doneztebe / Santesteban: BONeko oinarriak egiaztatuta, udal-webgunea eskuratu ezinik
 
 2026-11-30ean Nafarroako direktorioan agertzen den `www.doneztebe.eus`
