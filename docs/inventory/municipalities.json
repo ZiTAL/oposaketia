@@ -362,12 +362,13 @@
     "name": "AGUILAR DE CODÉS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31008",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "aguilar-de-codes-services-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -398,14 +399,16 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T20:18:23Z",
+      "reviewedAt": "2026-12-20",
       "url": "https://www.aguilardecodes.es/",
-      "outcome": "official-source-inaccessible",
-      "note": "The Navarra Local Entities Register directly identifies Aguilar de Codés as municipality 0080000 and lists www.aguilardecodes.es. Direct HTTPS requests to the listed municipal site and its robots.txt failed with connection resets; the home page could not be reviewed. The electronic office robots.txt was retrieved (HTTP 200) and permits only /, /info and /info.0 for general crawlers. Direct requests to those permitted entry paths returned successive HTTP 302 redirects ending in a self-redirect at /info.0; no notice-board contents or selection documents could be read. The disallowed notice-board paths were not requested. A reviewed BON 2026/64 index places the municipality under local non-employment announcements for tax rates, not a staff selection call. No municipal staff call together with official selection documents was verified. Keep direct coverage pending; this access-limited review does not establish that no vacancies exist or cover the bulletin archive.",
+      "outcome": "verified-historical-call-connected-partial",
+      "note": "The 2026-11-27 review identified the municipality's registered site but could not read it or the electronic office notice board; those direct-portal limits remain. A follow-up retrieved BON 2022/253/0 (HTTP 200, SHA-256 afb2e8e2a8c7137dd7f5bf6078c3fd9a52033f14ee342966fa4fe08660e186e4), which publishes the municipal call, bases and annex for one level D services employee, 18 hours weekly, by concurso de méritos, with Graduado Escolar, first-degree vocational training or equivalent. The application period was 15 calendar days from publication and is closed; no absolute last date or exam syllabus is inferred. BON 2024/252/37 (HTTP 200, SHA-256 fcd9607856714c6c43c1657575fdb576c802105b8a3c434e80702642c90ad99e) publishes an appointment for that post. Its heading says concurso-oposición, while the original bases say concurso de méritos; the scraper follows the original bases. The BON robots.txt allows both consulted /es/anuncio paths. This one historical call is connected; the municipal site, notice board, other calls and current vacancies remain unverified.",
       "officialRegisterUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1557",
       "electronicOfficeUrl": "https://aguilardecodes.sedelectronica.es/",
       "robotsUrl": "https://aguilardecodes.sedelectronica.es/robots.txt",
-      "bulletinSampleUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/64"
+      "bulletinSampleUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/64",
+      "officialBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/253/0",
+      "officialAppointmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/252/37"
     }
   },
   {

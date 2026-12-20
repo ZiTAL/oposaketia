@@ -2842,7 +2842,7 @@ Udalaren deialdi gisa hartu. Udalaren hautaketa-agiri ofizialak dituen
 deialdirik ez da egiaztatu; aurreko sarbide-muga eta `pending` egoera
 mantentzen dira.
 
-## Aguilar de Codés: udal-iturriaren sarbide-muga
+## Aguilar de Codés: 2022ko zerbitzu anitzeko lanpostuaren egonkortzea
 
 2026-11-27an [Nafarroako toki-erakundeen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1557)
 Aguilar de Codés `0080000` kodeko udalerri gisa identifikatzen du eta
@@ -2859,10 +2859,26 @@ hautaketa-agiriak egiaztatu. [2026ko 64. NAOren
 sumarioan](https://bon.navarra.es/es/inicio/-/sumario/2026/64), udalaren
 sarrera zerga-tasei buruzkoa da, ez langileen hautaketa-deialdia.
 
-Ez da udal-langileen deialdi bat bere hautaketa-agiri ofizialekin batera
-egiaztatu. Aguilar de Codés `pending` mantendu da, scraper eta fitxa berririk
-gabe. Berrikuspen mugatu honek ez du lanpostu hutsik eza frogatzen, ezta
-aldizkariaren artxibo osoa estaltzen ere.
+2026-12-20ko jarraipenean [2022ko 253. NAOren deialdia eta
+oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2022/253/0) eskuratu dira
+(HTTP 200; SHA-256:
+`afb2e8e2a8c7137dd7f5bf6078c3fd9a52033f14ee342966fa4fe08660e186e4`).
+Aguilar de Codéseko Udalak zerbitzu anitzeko langilearen D mailako lanpostu
+bat deitu zuen, astean 18 ordukoa, merezimendu-lehiaketaz. Eskola-graduatua,
+lehen mailako LH edo baliokidea eskatzen zuen. Eskabideetarako 15 egun
+naturaleko epe erlatiboa ageri da; prozesua historikoa eta itxia da, baina
+ez da azken egun absoluturik kalkulatzen. Ez dago azterketako gai-zerrendarik.
+
+[2024ko 252. NAOren izendapenak](https://bon.navarra.es/es/anuncio/-/texto/2024/252/37)
+(HTTP 200; SHA-256:
+`fcd9607856714c6c43c1657575fdb576c802105b8a3c434e80702642c90ad99e`)
+lanpostuaren hautaketa amaitu zela baieztatzen du. Izendapenaren izenburuak
+«concurso-oposición» dio; jatorrizko oinarriek «concurso de méritos» diote.
+`aguilar-de-codes-services-2022` konektoreak jatorrizko oinarriei jarraitzen
+die eta deialdi historiko hori soilik jasotzen du. NAOren `robots.txt`-ek
+kontsultatutako bi `/es/anuncio` bideak baimentzen ditu. Udal-webguneko eta
+egoitzako aurreko sarbide-mugak indarrean dira; beste deialdien eta egungo
+lanpostu hutsen estaldura ez dago egiaztatuta. Egoera `connected-partial` da.
 
 ## Aibar/Oibar: administrari ofizialen 2024ko lan-poltsa
 
