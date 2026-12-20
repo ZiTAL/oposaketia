@@ -1762,10 +1762,12 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T08:18:40Z",
-      "url": "https://www.aribe.es/",
-      "outcome": "official-municipal-site-inaccessible-no-call-verified",
-      "note": "Navarra's official local-entity accounting record was retrieved directly (HTTP 200) and identifies Aribe as a municipality, NIF P3103400B, with www.aribe.es as its website. Direct HTTPS requests to www.aribe.es/ and /robots.txt, and to aribe.es/, reset the connection; the web fetch of the home page timed out. The municipal employment section and notice board could not be reviewed. The BON's official search guidance identifies the local public-employment section, but this bounded review did not verify an Aribe council staff call together with its selection documents. The Junta General del Valle de Aezkoa is a separate body headquartered in Aribe; its notices must not be attributed to the council. Keep direct coverage pending, with no inference that there are no vacancies or that the bulletin archive is fully covered.",
+      "reviewedAt": "2026-12-20T12:03:47Z",
+      "url": "http://www.aribe.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "outcome": "official-municipal-employment-page-empty-no-call-verified",
+      "note": "Coverage follow-up: the directory-listed Aribe municipal website, robots.txt, published page and post sitemaps, and its employment-stabilization page were retrieved directly over HTTP (200); HTTPS still reset the connection. The published page is titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (dated 2022-11-10 in its sitemap), but its entry body is empty and supplies no call, bases or attachments. The public news archive contains no later staff-selection post in its published post sitemap. The municipal home page links an electronic office at aribe.tecsoluciones.es, but direct access was blocked by Cloudflare (403), so its notice board could not be reviewed. Searches of official bulletin material did not verify an Aribe council staff call with selection documents. The Junta General del Valle de Aezkoa is a separate body headquartered in Aribe; its calls are not council calls. Keep direct coverage pending; this does not establish that there are no vacancies or that all bulletin notices have been reviewed.",
+      "homepageUrl": "http://www.aribe.es/",
+      "electronicOfficeUrl": "https://aribe.tecsoluciones.es/sede-portal/home",
       "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0340000",
       "bonSearchGuidanceUrl": "https://bon.navarra.es/es/ayuda/preguntas-frecuentes",
       "separateBodyEvidenceUrl": "https://camaradecomptos.navarra.es/imgx/informes/InformeComptos1416_firmado.pdf"
