@@ -14873,14 +14873,14 @@
     "name": "Llodio",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01036",
     "aliases": [
       "Laudio/Llodio"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["laudio-police-chief-2026"],
+    "note": "2026ko 1011 poliziaburu lanpostuaren oinarriak, zuzenketa eta BOPVko iragarkia aldizkari ofizialetan egiaztatuta. Udalaren enplegu-ataria robotek debekatzen dute; beste deialdien estaldura egiaztatu gabe dago.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.815Z",
@@ -14892,19 +14892,24 @@
       "error": "robots.txt no permite www.laudio.eus/"
     },
     "employmentPageReview": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-20",
       "status": "official-employment-pages-disallowed-by-robots",
       "officialEmploymentPageUrl": "https://www.laudio.eus/es/oferta-publica-de-empleo",
       "otherOfficialEmploymentPageUrl": "https://www.laudio.eus/es/ayuntamiento/ofertas-empleo",
       "robotsUrl": "https://www.laudio.eus/robots.txt",
       "robotsSha256": "4054601403da390ff959325768c179a73ec8618a6e820e859b2506b0b1832fcc",
-      "note": "The verified Basque local-entity directory lists www.laudio.eus for Laudio/Llodio. Search-index results identify the municipality's Oferta Pública de Empleo and Ofertas de empleo pages at the URLs above, but their contents and linked selection documents were not used as call evidence. The municipal robots.txt was retrieved directly over certificate-validated HTTPS (HTTP 200); its User-agent: * group has Disallow: / and Crawl-delay: 300. Consequently the employment pages and document paths were not crawled. No municipal call together with its official selection documents was verified, so no scraper or catalogue record was added. Direct employment coverage remains pending; this access-limited review does not establish an absence of vacancies or full coverage of municipal or bulletin calls."
+      "verifiedBasesUrl": "https://e-s.araba.eus/BOTHA/Boletines/2026/021/2026_021_00415_C.pdf",
+      "verifiedBasesSha256": "46b4cb040771fadc81e5d6fc42034fdeae700e7427b0f6e6ec409d924a117533",
+      "verifiedCorrectionUrl": "https://www.araba.eus/botha/Boletines/2026/028/2026_028_00571_C.pdf",
+      "verifiedCorrectionSha256": "f4abe74920d4436bc1aa64ebeba085726361edb0169f1e60fa9d27fc276768a0",
+      "verifiedAnnouncementUrl": "https://www.euskadi.eus/bopv2/datos/2026/04/2601462a.shtml",
+      "note": "The verified local-entity directory lists www.laudio.eus. Its robots.txt was rechecked over certificate-validated HTTPS on 20 December 2026: User-agent: * still has Disallow: / and Crawl-delay: 300, so the municipal employment pages and linked documents were not crawled. Search-index results now identify several 2026 municipal selection processes, but they are discovery evidence only. Independent official bulletins verify one historical call: BOTHA 2026-00415 publishes the complete bases for police chief post 1011, BOTHA 2026-00571 corrects the Basque version, and BOPV 1462/2026 publishes the extract and relative application period. The narrow scraper covers that call via the allowed bulletin hosts; the exact last application day and current status of other municipal processes are not inferred. Direct municipal employment coverage and current vacancies remain unverified."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-20",
+      "calls": 1,
+      "sourceIds": ["laudio-police-chief-2026"],
+      "matching": "Single-source inventory audit of the verified 2026 police chief call. The bulletin publication proves partial presence only, not full municipal employment coverage."
     }
   },
   {
