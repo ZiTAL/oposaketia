@@ -335,12 +335,13 @@
       "error": "Demasiadas redirecciones"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T19:18:19Z",
+      "reviewedAt": "2026-12-20",
       "url": "https://adios.sedelectronica.es/info.0",
       "outcome": "official-electronic-office-inaccessible",
-      "note": "The Navarra local-entity registry was retrieved directly (HTTP 200) and identifies the Adiós electronic office as the municipal website. Its robots.txt was retrieved directly (HTTP 200) and allows only the landing-page paths /, /info and /info.0; other paths, including notice-board and document paths, are disallowed and were not requested. Direct GET requests to /info and /info.0 returned HTTP 302 redirects to /info.0, including a self-redirect from /info.0; a followed request timed out without page content. A search of official Navarra sources did not verify an Adiós municipal staff call together with its selection documents. Keep direct employment coverage pending, with no scraper or call added. This review cannot inspect the notice-board archive and does not establish that no vacancies exist.",
+      "note": "The Navarra local-entity registry was retrieved directly (HTTP 200) and identifies the Adiós electronic office as the municipal website. Its robots.txt was retrieved directly (HTTP 200) and allows only the landing-page paths /, /info and /info.0; other paths, including notice-board and document paths, are disallowed and were not requested. Direct GET requests to /info and /info.0 returned HTTP 302 redirects to /info.0, including a self-redirect from /info.0; a followed request timed out without page content. Coverage follow-up on 2026-12-20: official BON 248/2026, notice 10, was retrieved directly (HTTP 200). Its 2027 staffing notice says Adiós's secretary, intervention and two administrative officer positions are performed by personnel of the Mancomunidad de Servicios Administrativos de Valdizarbe. This staffing notice is not a public selection call or selection rules. Searches found calls by the separate association and its public company, but no verified Adiós municipal staff call with official selection documents. Keep direct employment coverage pending, with no scraper or call added. This review cannot inspect the municipal notice-board archive and does not establish that no vacancies exist.",
       "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1554",
-      "robotsUrl": "https://adios.sedelectronica.es/robots.txt"
+      "robotsUrl": "https://adios.sedelectronica.es/robots.txt",
+      "municipalStaffingPlanUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/248/10"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

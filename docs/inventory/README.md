@@ -2832,6 +2832,16 @@ batera egiaztatu. Iragarki-taularen artxiboa ezin izan da berrikusi; udalerria
 `pending` mantendu da, scraper edo fitxa berririk gabe. Horrek ez du
 lanpostu hutsik eza frogatzen.
 
+2026-12-20ko jarraipenean, [BON 248/2026ko 10. iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/248/10)
+zuzenean eskuratu da (HTTP 200). 2027ko plantilla organikoaren iragarkiak
+dio idazkaritza, kontu-hartzailetza eta bi administrazio-ofizialen lanpostuak
+Izarbeibarko Zerbitzu Administratiboen Mankomunitateko langileek betetzen
+dituztela. Plantilla-iragarkia ez da hautaketa-deialdia edo haren oinarriak.
+Mankomunitatearen eta haren enpresa publikoaren deialdiak ez dira Adiosko
+Udalaren deialdi gisa hartu. Udalaren hautaketa-agiri ofizialak dituen
+deialdirik ez da egiaztatu; aurreko sarbide-muga eta `pending` egoera
+mantentzen dira.
+
 ## Aguilar de Codés: udal-iturriaren sarbide-muga
 
 2026-11-27an [Nafarroako toki-erakundeen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1557)
