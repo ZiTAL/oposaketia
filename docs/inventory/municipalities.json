@@ -1535,16 +1535,17 @@
     "name": "ARELLANO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31030",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "arellano-peons-2025-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-webguneak HTTP 403 itzuli du eta zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2025eko hiru peoien eta 2026ko mantentze-peoi bakarraren udal-bando historikoak egiaztatu dira; izen-emate datak igarota. Gainerako udal-deialdiak eta gaurko lanpostu hutsak ez dira estaltzen.",
     "aliases": [
       "Arellano"
     ],
@@ -1557,10 +1558,10 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T04:18:28Z",
-      "url": "https://www.villadearellano.org/",
-      "outcome": "official-source-inaccessible-no-call-verified",
-      "note": "Navarra's official local-entity directory identifies www.villadearellano.org as Arellano council's website; the site's indexed contact page names the same council. Direct requests to the HTTPS home page, contact page and robots.txt returned HTTP 403; the bare host and HTTP variants also returned 403. Search results for the council site and official BON notices did not establish an Arellano council staff call with its selection bases. A separate social-services mancomunidad must not be attributed to this council. Direct employment coverage remains pending; this review does not establish that vacancies are absent."
+      "reviewedAt": "2026-12-20T11:46:11Z",
+      "url": "https://www.villadearellano.org/archives/category/noticias",
+      "outcome": "municipal-call-verified",
+      "note": "Coverage follow-up found two council news posts and their accessible mayor-signed image notices: https://www.villadearellano.org/archives/3609 (three temporary services peons in 2025; signed JPEG) and https://www.villadearellano.org/archives/3636 (one temporary buildings/public-spaces maintenance peon in 2026; signed PNG). Both request candidate lists from the Servicio Navarro de Empleo and specify past registration dates, but neither publishes selection bases, an application deadline, academic qualifications or a syllabus. The previously missed stabilization page, https://www.villadearellano.org/procesos-de-estabilizacion, links a 2022 call issued by the Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin and is not an Arellano council call. Earlier HTTP 403 access was transient; direct requests to the council pages, notices and robots.txt succeeded on this review. Only these two historical council notices are covered; this does not establish the absence of other or current vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -1570,10 +1571,10 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-20T11:47:10.902Z",
+      "calls": 2,
+      "sourceIds": ["arellano-peons-2025-2026"],
+      "matching": "Two verified historical municipal notices issued by Arellano council; the separate mancomunidad call is excluded. Partial presence only, not complete coverage."
     }
   },
   {
