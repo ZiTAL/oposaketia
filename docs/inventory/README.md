@@ -5446,6 +5446,19 @@ zuzenean egiaztatu. Ez da scraper edo katalogoko fitxa berririk gehitu;
 zuzeneko estaldura `pending` mantendu da. BONeko azken iragarkien jarraipenak
 eta katalogoko zero bat-etortzek ez dute lanpostu hutsik ez dagoela frogatzen.
 
+2026-12-21eko jarraipenean [Cásedako udalaren 2025-04-23ko deialdia](https://www.caseda.es/convocatoria-para-la-provision-temporal-a-traves-de-concurso-oposicion-del-puesto-de-secretaria-intervencion-para-los-ayuntamientos-de-caseda-y-gallipienzo/)
+eta hark lotutako [oinarri eta gai-zerrenda PDFa](https://www.caseda.es/wp-content/uploads/sites/62/2025/04/Bases-Convocatoria-Secretaria.pdf)
+egiaztatu dira (HTTPS bidez HTTP 200; PDFaren SHA-256:
+`00d3a0900fa437085f0df2b7cb285ddaeb1277748fc920fc98b142c80ac2e024`).
+Cáseda eta Gallipienzoko administrazio-zerbitzuen elkartearen aldi baterako
+idazkaritza-kontuhartzailetzaren plaza partekatua da, A mailakoa eta
+lehiaketa-oposizio bidezkoa. Eskaerak 2025-05-02ko 14:00etan amaitu ziren;
+udalak 2025-05-09an behin betiko onartuen zerrenda argitaratu zuen.
+`gallipienzo-joint-secretary-2025` scraper-ak deialdi historiko hori soilik
+estaltzen du. Gallipienzoko egoitzako iragarki-taula baztertuta dago oraindik;
+udalaren enplegu-estaldura `connected-partial` da, eta ez da gaur egungo
+lanpostu hutsik ondorioztatzen.
+
 ## Gallués / Galoze: udalaren eta bailarako batzordearen iturriak bereizita
 
 2026-11-30ean [Nafarroako tokiko entitateen erregistroko fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2137)

@@ -177,6 +177,7 @@ import {scrapeAndosillaCleaner2026} from './scrapers/andosilla-cleaner-2026';
 import {scrapeAgoitz} from './scrapers/agoitz';
 import {scrapeArtajonaFamiliar} from './scrapers/artajona-familiar';
 import {scrapeCaseda} from './scrapers/caseda';
+import {scrapeGallipienzoJointSecretary2025} from './scrapers/gallipienzo-joint-secretary-2025';
 import {scrapeCastejonArchitect2026} from './scrapers/castejon-architect-2026';
 import {scrapeCadreita} from './scrapers/cadreita';
 import {scrapeAyegui} from './scrapers/ayegui';
@@ -659,6 +660,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           agoitz:()=>scrapeAgoitz(client,now),
           'artajona-familiar':()=>scrapeArtajonaFamiliar(client,now),
           caseda:()=>scrapeCaseda(client,now),
+          'gallipienzo-joint-secretary-2025':()=>scrapeGallipienzoJointSecretary2025(client,now),
           'castejon-architect-2026':()=>scrapeCastejonArchitect2026(client,now),
           cadreita:()=>scrapeCadreita(client,now),
           ayegui:()=>scrapeAyegui(client,now),

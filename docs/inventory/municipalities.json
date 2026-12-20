@@ -5635,16 +5635,17 @@
     "name": "GALLIPIENZO / GALIPENTZU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31110",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "gallipienzo-joint-secretary-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneak konexioa eten du; egoitza elektronikoa eskuragarri dago baina robots.txt fitxategiak iragarki-taula baztertzen du. Zuzeneko enplegu-deialdiak eta agiriak egiaztatzeko daude; iturri agregatuek ez dute estaldura osoa frogatzen.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Cásedako udal-atariak 2025eko Cáseda-Gallipienzoko elkartearen idazkaritza-kontuhartzailetzaren aldi baterako deialdia eta oinarriak argitaratu ditu; deialdi historiko hori konektatuta dago. Gallipienzoko egoitzako iragarki-taula robots.txt arauek baztertzen dute, eta udalaren gainerako deialdiak egiaztatzeko daude.",
     "aliases": [
       "Gallipienzo / Galipentzu"
     ],
@@ -5676,6 +5677,16 @@
       "outcome": "access-blocked",
       "note": "The electronic office homepage returns HTTP 200, identifies GALLIPIENZO / GALIPENTZU (P3110900B), and links to /tablondeanuncios/. Its robots.txt returns HTTP 200 and disallows /tablondeanuncios and descendants. The directory-listed www.gallipienzo.es homepage and robots.txt both reset the connection. No municipal call or official selection documents could be directly verified. BON local monitoring and zero matching catalogue records do not establish absence of vacancies.",
       "error": "Electronic notice board disallowed by robots.txt; directory-listed municipal website connection reset."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-21",
+      "url": "https://www.caseda.es/convocatoria-para-la-provision-temporal-a-traves-de-concurso-oposicion-del-puesto-de-secretaria-intervencion-para-los-ayuntamientos-de-caseda-y-gallipienzo/",
+      "outcome": "verified-historical-joint-call-connected-partial",
+      "sourceIds": ["gallipienzo-joint-secretary-2025"],
+      "count": 1,
+      "officialBasesUrl": "https://www.caseda.es/wp-content/uploads/sites/62/2025/04/Bases-Convocatoria-Secretaria.pdf",
+      "officialBasesSha256": "00d3a0900fa437085f0df2b7cb285ddaeb1277748fc920fc98b142c80ac2e024",
+      "note": "Coverage follow-up: Cáseda Town Council published the 23 April 2025 public call for the Cáseda-Gallipienzo administrative grouping. Its linked bases PDF returned HTTP 200 over HTTPS and identifies one shared temporary Secretaría/Intervención post, level A, concurso-oposición, an application deadline of 2 May 2025 at 14:00, and a syllabus. A 9 May 2025 municipal notice published the definitive admitted list; the application phase is closed. The dedicated scraper covers only this historical joint call, not a Gallipienzo-only vacancy. Gallipienzo's own notice board remains excluded by robots.txt as recorded in employmentPageReview; no complete municipal coverage or current vacancy is inferred."
     }
   },
   {
