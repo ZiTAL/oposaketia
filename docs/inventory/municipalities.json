@@ -2673,10 +2673,10 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T00:18:49Z",
+      "reviewedAt": "2026-12-20T16:36:12Z",
       "url": "https://beire.sedipualba.es/tablondeanuncios/",
-      "outcome": "official-board-identified-access-limited-no-call-verified",
-      "note": "The municipality's current Trámites page links to its Sedipualba electronic office. The office identifies AYUNTAMIENTO DE BEIRE - BEIREKO UDALA (P3105100F) and links to a public notice board. The indexed board snapshot, crawled six days before this review, listed eleven notices, with no identifiable staff selection call; it is not a live or complete archive check. Direct HTTPS requests to both www.beire.es and beire.sedipualba.es failed certificate-chain verification in the scraper environment, so the board and official selection documents could not be retrieved and verified there. Keep direct employment coverage pending; do not infer that vacancies are absent."
+      "outcome": "official-board-robots-excluded-restricted-call-only",
+      "note": "The municipality's official Sedipualba notice board and website now respond over HTTPS, but https://beire.sedipualba.es/robots.txt disallows /tablondeanuncios and its children; the board was not crawled. Official BON 61 of 2026-03-26 lists Beire's employment offer (https://bon.navarra.es/es/anuncio/-/texto/2026/61/12) and the full bases and annexes for one level-D services-multiple post (https://bon.navarra.es/es/anuncio/-/texto/2026/61/13). Bases 1.1 and 2.1(a) restrict this concurso-oposición to existing Beire staff in level E, with at least five years' public-service seniority; it is internal promotion, excluded from public-access scraper coverage. No unrestricted municipal call or board archive was verified. Keep direct public employment coverage pending; no absence of other vacancies is inferred."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

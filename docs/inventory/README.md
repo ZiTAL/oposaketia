@@ -4174,7 +4174,7 @@ Beintza-Labaiengo Udalaren deialdi propioa frogatzen. Zuzeneko iturria
 `pending` mantendu da, scraper edo katalogoko fitxa berririk gabe; ezin da
 bestelako lanpostu hutsik ez dagoela ondorioztatu.
 
-## Beire: egoitza ofizialeko iragarki-taula identifikatuta, zuzeneko sarbidea mugatuta
+## Beire: barne-sustapeneko deialdia egiaztatuta, iragarki-taula robots bidez mugatuta
 
 2026-11-30ean [Beireko Udalaren izapideen orriak](https://beire.es/tramites.php)
 [udalaren egoitza elektronikoa](https://beire.sedipualba.es/) lotzen duela
@@ -4185,12 +4185,19 @@ zerrendatzen zituen; izenburuetan ez zegoen langileak hautatzeko deialdi
 identifikagarririk. Kopia horrek ez du zuzeneko taularen edo artxibo osoaren
 egoera egiaztatzen.
 
-Scraper-aren ingurunean `www.beire.es` eta `beire.sedipualba.es` helbideetako
-HTTPS kontsultek ziurtagiri-katearen egiaztapenean huts egin dute. Horregatik,
-ezin izan dira iragarki-taula eta hautaketaren dokumentu ofizialak zuzenean
-egiaztatu. Beireren zuzeneko enplegu-estaldura `pending` mantendu da, scraper
-edo katalogoko fitxa berririk gabe; ez da lanpostu hutsik ez dagoenik
-ondorioztatu.
+2026-12-20ko jarraipenean bi helbideek HTTPS bidez erantzun dute. Hala ere,
+[egoitzaren robots.txt fitxategiak](https://beire.sedipualba.es/robots.txt)
+`/tablondeanuncios` eta haren azpiorriak baztertzen ditu; taula ez da arakatu.
+[2026ko martxoaren 26ko BON 61eko lan-eskaintzak](https://bon.navarra.es/es/anuncio/-/texto/2026/61/12)
+eta [deialdiaren oinarriek eta eranskinek](https://bon.navarra.es/es/anuncio/-/texto/2026/61/13)
+D mailako zerbitzu anitzeko lanpostu bat frogatzen dute. Oinarrien 1.1 eta
+2.1(a) atalek Beireko plantillako E mailako langileentzat soilik mugatzen
+dute lehiaketa-oposizioa; gutxienez bost urteko antzinatasuna eskatzen dute
+administrazio publikoetan. Barne-sustapena da, eta sarbide publikoko
+scraperretik kanpo geratzen da. Ez da sarbide irekiko udal-deialdirik edo
+taularen artxibo osorik egiaztatu. Zuzeneko estaldura `pending` mantendu da,
+scraper eta katalogoko fitxa berririk gabe; ezin da bestelako lanpostu hutsik
+ez dagoela ondorioztatu.
 
 ## Belascoáin: iragarki-taula identifikatuta, zuzeneko TLS sarbidea mugatuta
 
