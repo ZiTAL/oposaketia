@@ -1,5 +1,26 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Buñuel: 2019ko zerbitzu anitzeko udal-langilearen deialdia (2026-12-20)
+
+[Udalaren 16/2019 ebazpen sinatuak eta oinarriek](https://www.bunuel.es/wp-content/uploads/2019/03/BASES-CONVOCATORIA-AYUNTAMIENTO.pdf)
+zerbitzu anitzeko C mailako funtzionario-plaza bat, lanaldi osoan eta
+lehiaketa-oposizioz, deitzen dute. PDFak HTTP 200 erantzun zuen HTTPS
+egiaztatuarekin; SHA-256a
+`60bfc7b99c62679b6faa808b37094aab2284cd4e4a9644d8ca42b91e835c089a`
+da. [Udalaren robots.txt fitxategiak](https://www.bunuel.es/robots.txt)
+bidea baimentzen du.
+
+Oinarriek Batxilergoa, bigarren mailako LH edo baliokidea eta B gidabaimena
+eskatzen dituzte. III. eranskinak 26 gai ditu. Eskabideetarako epea BONeko
+argitalpenaren biharamunetik 30 egun naturalekoa zen; epe historikoa itxita
+dago eta ez da azken egun absoluturik kalkulatu. `bunuel-services-2019`
+konektoreak deialdi hori bakarrik egiaztatzen du PDFaren hasharen bidez.
+San Gregorio zaharren egoitza udal-erakunde autonomoa da, eta haren 2026ko
+gerokultore-prozesua ez da udalaren plantilla propioko plaza honen barruan
+sartzen. Egoitzako iragarki-taulak robots bidez itxita jarraitzen du. Ez dira
+udaleko beste deialdiak edo egungo lanpostu hutsak egiaztatu; zuzeneko
+estaldura partziala da.
+
 ## Los Arcos: 2025eko administrari-ofizialen aldi baterako zerrenda (2026-12-20)
 
 [Udalaren deialdi-orriak](https://www.losarcos.es/noticias/convocatoria-para-la-constitucion-a-traves-de-pruebas-selectivas-de-una-relacion-de-aspirantes-al-desempeno-mediante-contratacion-temporal-del-puesto-de-trabajo-de-oficial-administrativo-para-el/)

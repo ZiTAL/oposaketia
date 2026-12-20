@@ -2947,12 +2947,13 @@
     "name": "BUÑUEL",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31057",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "bunuel-services-2019"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -2976,18 +2977,25 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-12-07T08:59:59Z",
+      "auditedAt": "2026-12-20T17:16:39.512Z",
       "calls": 1,
       "sourceIds": [
-        "anana-cleaner-2022"
+        "bunuel-services-2019"
       ],
-      "matching": "Single-source inventory audit of the verified historical Añana cleaner call: 1 of 895 entries matched. The prior Euskadi name match established partial aggregate presence only and was not checked against this call. This audit does not establish full municipal employment coverage."
+      "matching": "Single-source inventory audit of the verified historical Buñuel municipal services call: 1 of 895 entries matched. This audit does not establish full municipal employment coverage."
     },
     "employmentPageReview": {
       "reviewedAt": "2026-11-30T07:18:42Z",
       "url": "https://sedeelectronica.bunuel.es/default.aspx",
       "outcome": "official-homepage-verified-board-robots-disallowed-no-municipal-call-documents-verified",
       "note": "The official municipal website and electronic-office homepage were retrieved directly with verified TLS (HTTP 200); the municipal site links to the office. Both robots.txt files were retrieved (HTTP 200). The office identifies BUÑUEL and its public notice preview shows gerocultor merit-assessment acts dated 2026-11-18 and 2026-11-27. The municipal autonomous-bodies page identifies the San Gregorio elderly residence as an autonomous municipal body. A 2026-09-09 municipal news item attributes protected social employment to the regional social-services mancomunidad, not Buñuel municipal staff. Office robots.txt disallows /tablondeanuncios and subpaths, so notice details and official selection bases were not crawled. The preview does not establish the call issuer for municipal staff, application deadline, requirements or syllabus. No municipal staff selection call with its official documents was verified. Keep direct coverage pending; do not infer absence of other vacancies."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20",
+      "url": "https://www.bunuel.es/wp-content/uploads/2019/03/BASES-CONVOCATORIA-AYUNTAMIENTO.pdf",
+      "outcome": "verified-call",
+      "sourceId": "bunuel-services-2019",
+      "note": "Coverage follow-up found the signed municipal Resolution 16/2019 of 22 February 2019 on the official Buñuel website. Its PDF was retrieved directly with verified TLS (HTTP 200; SHA-256 60bfc7b99c62679b6faa808b37094aab2284cd4e4a9644d8ca42b91e835c089a); the municipal robots.txt permits it. The resolution and bases call one full-time, level C municipal employee of multiple services by concurso-oposición, require Bachillerato/second-degree vocational training or equivalent and a category B driving licence, and include 26 syllabus topics. The bases set 30 calendar days from the day after BON publication; this historical period is closed without calculating an absolute deadline. The narrowly scoped scraper covers only this municipal call. The residence San Gregorio is a separate autonomous body and its 2026 gerocultor process remains outside this connector. Other municipal calls, current vacancies and the residence notice-board details are not covered; the prior employmentPageReview remains valid."
     }
   },
   {
