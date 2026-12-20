@@ -4248,7 +4248,19 @@ enplegu-estaldura partziala da: 2026ko iragarkien xehetasunak eta dokumentuak
 ez dira egiaztatu, eta geroko udal-deialdiak ez dira estaltzen. Berrikuspenak
 ez du gaurko lanpostu hutsik dagoen edo ez dagoen frogatzen.
 
-## Bertizarana: 2026ko lan-eskaintza, hautaketa-deialdirik gabe
+## Bertizarana: 2022ko hautaketa-oinarri historikoak eta 2026ko lan-eskaintza
+
+2026-12-20an [BONeko 2022/247/18 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2022/247/18)
+zuzenean egiaztatu da (ale berezia, abenduaren 12a; HTTP 200). Bertizaranako
+Udalaren ebazpenak, oinarriek eta I. eranskinak merezimendu-lehiaketazko bi
+egonkortze-plaza bereizten dituzte: E mailako zerbitzu anitzeko arduraduna,
+garbiketan eta % 23,83ko lanaldian, eta D mailakoa, zerbitzu anitzetan eta
+lanaldi osoan. Lehenak eskola-ziurtagiria edo baliokidea eskatzen du, euskararik
+nahitaezkoa izan gabe; bigarrenak Eskola Graduatua, DBH, lehen mailako LH edo
+baliokidea, ahozko B2 eta idatzizko B1 euskara eta B gidabaimena eskatzen ditu.
+Jatorrizko eskaera-epea hamabost egun naturalekoa zen eta amaituta dago; ez da
+azken egun absoluturik kalkulatu. Merezimendu-lehiaketa denez, ez dago
+oposizio-gairik. Scraper berriak bi plaza historiko horiek soilik estaltzen ditu.
 
 2026-11-30ean [Bertizaranako Udalaren webgunea](https://www.bertizarana.eus/),
 [enplegu-eskaintzaren orria](https://www.bertizarana.eus/portal/seccion.aspx?N=627)
@@ -4271,9 +4283,11 @@ lotzen ditu. Bi PDFak zuzenean eskuratu dira (HTTP 200; SHA-256 aztarnak
 `f15104c67571484b1343a23824ee39887340e98e342d0fb6a38ce5ca4b22a36a`
 eta `cbd76a504c81956b23d6dc6a90ff4f1cc102237b691c547e03b2facaec17d733`).
 Azken ebazpenak hautaketa amaitu eta kontratazioa onetsi zela egiaztatzen du.
-Ez da egungo eskabide-aldia duen hautaketa-deialdi egiaztaturik aurkitu.
-Zuzeneko estaldura `pending` mantendu da, scraper edo katalogoko fitxa berririk
-gabe; horrek ez du beste lanpostu hutsik ez dagoenik frogatzen.
+2026-12-20ko jarraipenean enplegu-eskaintzaren orriak ez du hautaketa-oinarririk
+edo eskabide-eperik gehitu. Ez da egungo eskabide-aldia duen udal-deialdi
+egiaztaturik aurkitu. Zuzeneko estaldura `connected-partial` da, 2022ko bi
+plazak bakarrik katalogatuta; horrek ez du geroko deialdirik edo gaurko
+lanpostu hutsik ez dagoenik frogatzen.
 
 ## Betelu: egoitza ofiziala ikusgai, iragarki-taula robots bidez itxita
 
