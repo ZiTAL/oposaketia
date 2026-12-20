@@ -3381,7 +3381,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BONeko 2026/236/18 deialdiko plaza eta 11 gaiak bon-local iturrian jaso dira; udalaren iragarki-taula robots bidez itxita eta udal-webgunea ezin eskuratu. Zuzeneko estaldura berrikusteko dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BONeko 2026/236/18 eta 2026/246/18 deialdietako plazak eta 11 eta 17 gaiak bon-local iturrian jaso dira; udalaren iragarki-taula robots bidez itxita eta udal-webgunea ezin eskuratu. Zuzeneko estaldura berrikusteko dago.",
     "aliases": [
       "Caparroso"
     ],
@@ -3411,13 +3411,14 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T13:54:06Z",
+      "reviewedAt": "2026-12-20T17:37:47Z",
       "outcome": "official-bulletin-call-verified-direct-municipal-coverage-blocked",
       "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/236/18",
+      "followupBulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/246/18",
       "municipalWebsiteUrl": "https://www.caparroso.es/",
       "municipalSedeUrl": "https://sedeelectronica.caparroso.es/default.aspx",
       "municipalSedeRobotsUrl": "https://sedeelectronica.caparroso.es/robots.txt",
-      "note": "The official BON 2026/236/18 notice was fetched directly with verified TLS (HTTP 200). It publishes the 2026-11-26 municipal opposition bases for one multi-service post, a school certificate or equivalent, class B driving permit and 11 annex-II topics. The existing bon-local scraper already handles this exact notice, so no duplicate direct scraper or catalogue call was added. The municipal e-office homepage and robots.txt returned HTTP 200; the homepage identifies CAPARROSO and previews the same notice. Its robots.txt disallows /tablondeanuncios, so notice details and subsequent documents were not crawled. HTTPS requests to the directory-published www.caparroso.es reset the connection; the apex host was also unavailable. Direct municipal coverage remains unverified; no absence of other calls is inferred."
+      "note": "The official BON 2026/236/18 notice was fetched directly with verified TLS (HTTP 200) on 2026-11-30; bon-local already covers its one multi-service post and 11 annex-II topics. On 2026-12-20, official BON 2026/246/18 was fetched through the workspace proxy (HTTP 200; proxy TLS certificate could not be verified). Its 2026-12-10 bases confirm one open-turn permanent brigade supervisor post, level D, ESO/graduado escolar/FP básica/FP1 or equivalent, class B driving permit, 20 calendar days to apply, and 17 annex-II topics. The existing bon-local scraper selects this notice and now verifies and enriches it; no duplicate municipal scraper was added. The municipal e-office homepage previews the new notice and its robots.txt still disallows /tablondeanuncios; those detail pages and subsequent documents were not crawled. HTTPS requests to www.caparroso.es still reset the connection. Direct municipal coverage remains unverified; no absence of other calls is inferred."
     }
   },
   {

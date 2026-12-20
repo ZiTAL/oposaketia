@@ -82,6 +82,22 @@ export function parseBonLocalArticle(html:string,item:Listing,now:string):Call|n
   call.languageStatus='known';call.requirements=[call.educationText,'Permiso de conducir B.'];
   call.description='Plaza laboral fija de servicios múltiples mediante oposición en turno libre y contrato de relevo. Plazo de 20 días naturales desde el BON del 26/11/2026: cierre calculado el 16/12/2026. Pruebas teórica y práctica; Anexo II con 11 temas. Quienes aprueben sin plaza integrarán una lista temporal.';
  }
+ if(item.url==='https://bon.navarra.es/es/anuncio/-/texto/2026/246/18'){
+  const heading=paragraphs.findIndex(p=>/^ANEXO II[.\-–]+TEMARIO ENCARGADO DE BRIGADA$/i.test(p));
+  const topics=heading<0?[]:paragraphs.slice(heading+1).filter(p=>/^\d{1,2}[.\-–]/.test(p));
+  if(item.bulletin.publishedAt!=='2026-12-10'||normalize(issuer)!=='caparroso'
+   ||!text.includes('una plaza, en turno libre, de encargado de brigada, nivel D, en régimen laboral fijo')
+   ||!text.includes('título de graduado en ESO, graduado escolar, formación profesional básica, o formación profesional de primer grado o título equivalente')
+   ||!text.includes('permiso de conducir vehículos de la clase B')
+   ||!text.includes('El plazo de presentación de solicitudes será de 20 días naturales')
+   ||topics.length!==17||!topics[0].startsWith('1.–Reglas básicas de aritmética')
+   ||!topics[16].startsWith('17.–Prevención de Riesgos Laborales'))throw new Error('Las bases o los 17 temas de Caparroso 2026/246/18 han cambiado');
+  call.location='Caparroso';call.places=1;call.group='D';call.topics=topics;call.syllabusUrl=item.url;
+  call.educationText='Graduado en ESO, graduado escolar, formación profesional básica, formación profesional de primer grado o título equivalente.';
+  call.deadline='2026-12-30';call.status=now.slice(0,10)<=call.deadline?'Abierta':'Cerrada';
+  call.requirements=[call.educationText,'Permiso de conducir B.'];
+  call.description='Una plaza de encargado de brigada, laboral fijo, nivel D, por concurso-oposición en turno libre. Plazo de 20 días naturales desde el BON del 10/12/2026: cierre calculado el 30/12/2026. Anexo II con 17 temas; pruebas teórica y práctica. Las personas aprobadas sin plaza integrarán una lista temporal.';
+ }
  call.documents=[{title:'Publicación y bases en el Boletín Oficial de Navarra',url:item.url,kind:'bases',checkedAt:now,sha256:hash(html)}];call.sourceHash=hash(JSON.stringify({title,issuer,paragraphs}));return callSchema.parse(call);
 }
 export async function scrapeBonLocal(client:OfficialClient,now:string,warn:(message:string)=>void):Promise<Call[]>{

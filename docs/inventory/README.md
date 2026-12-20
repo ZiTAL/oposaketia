@@ -4459,6 +4459,20 @@ ez da ondorioztatzen.
 
 ## Caparroso: BONeko deialdia egiaztatuta, udalaren xehetasunak ezin arakatu
 
+2026-12-20ko jarraipenean [BONeko 2026/246/18 oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/246/18)
+zuzenean eskuratu dira (HTTP 200, lan-inguruneko proxyaren TLS ziurtagiria ezin
+egiaztatu). 2026-12-10eko argitalpenak brigadako arduradunaren lan-kontratu
+finkoko plaza bat, txanda irekia, D maila, DBHko graduatua edo baliokideak,
+B gidabaimena, 20 egun naturaleko eskaera-epea eta II. eranskineko 17 gaiak
+jasotzen ditu. Epea 2026-12-30ean amaitzen dela kalkulatu da. Lehendik dagoen
+`bon-local` scraperra deialdia hautatzeko gai zen; haren fitxari datu
+egiaztatuak gehitu zaizkio, aparteko udal-scraperrik edo deialdi bikoizturik
+sortu gabe. [Udalaren egoitzako hasiera-orriak](https://sedeelectronica.caparroso.es/default.aspx)
+deialdia iragarki-taulan erakusten du, baina taulako xehetasunetarako robots
+debekuak bere horretan dirau. `www.caparroso.es` webguneak konexioa
+berrezartzen jarraitzen du; ondorengo udal-agirien zuzeneko estaldura ezin da
+egiaztatu.
+
 2026-11-30ean [BONeko 2026/236/18 iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/236/18)
 zuzenean eskuratu da TLS egiaztatuarekin (HTTP 200). 2026-11-26an
 argitaratutako oinarriek Caparrosoko Udalaren zerbitzu anitzetako plaza bat,
