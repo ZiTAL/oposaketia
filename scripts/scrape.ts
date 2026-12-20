@@ -233,6 +233,7 @@ import {scrapeLabastidaAuxiliar2019} from './scrapers/labastida-auxiliar-2019';
 import {scrapeLantaronSecretary2025} from './scrapers/lantaron-secretary-2025';
 import {scrapeHaranaAdmin2024} from './scrapers/harana-admin-2024';
 import {scrapeVillabuenaAdmin2025} from './scrapers/villabuena-admin-2025';
+import {scrapeLegutioCulture2025} from './scrapers/legutio-culture-2025';
 import {scrapeYecoraLifeguards2026} from './scrapers/yecora-lifeguards-2026';
 import {scrapeZalduondoStabilization2022} from './scrapers/zalduondo-stabilization-2022';
 import {scrapeZambranaServices2025} from './scrapers/zambrana-services-2025';
@@ -398,6 +399,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'lantaron-secretary-2025':()=>scrapeLantaronSecretary2025(client,now),
           'harana-admin-2024':()=>scrapeHaranaAdmin2024(client,now),
           'villabuena-admin-2025':()=>scrapeVillabuenaAdmin2025(client,now),
+          'legutio-culture-2025':()=>scrapeLegutioCulture2025(client,now),
           'yecora-lifeguards-2026':()=>scrapeYecoraLifeguards2026(client,now),
           'zalduondo-stabilization-2022':()=>scrapeZalduondoStabilization2022(client,now),
           'zambrana-services-2025':()=>scrapeZambranaServices2025(client,now),

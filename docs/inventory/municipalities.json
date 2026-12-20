@@ -15576,11 +15576,11 @@
     "name": "Legutio",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01058",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["legutio-culture-2025"],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -15605,10 +15605,21 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:20.951Z",
+      "reviewedAt": "2026-12-20T00:30:00.000Z",
       "url": "https://www.legutio.eus/eu/udala/enplegu-publikoa",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "verified-partial",
+      "note": "The municipal employment page lists the technician call and other historical processes. This follow-up verifies only the culture and Euskera technician call; the page and its PDFs are readable through the browser/curl, while Python requests fails certificate verification on legutio.eus. The scraper uses the independently available BOTHA bases and BOE notice. Other listed processes and present vacancies are not covered."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20T00:30:00.000Z",
+      "url": "https://www.legutio.eus/eu/udala/enplegu-publikoa",
+      "outcome": "connected-partial",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2025/093/2025_093_02361_C.pdf",
+      "basesSha256": "7960097e7cb5fabd94d990bd964d885426f8008c3625d5e14339813ee0c691c5",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24884",
+      "extensionUrl": "https://www.legutio.eus/sites/default/files/Resolucion%20ampliaci%C3%B3n%20plazo.pdf",
+      "admittedUrl": "https://www.legutio.eus/sites/default/files/Kultur%20teknikaria%20E.pdf",
+      "note": "BOTHA 93/2025 announcement 2025-02361 (HTTP 200, 15 pages, SHA-256 above) establishes one A1 career civil-service culture and Euskera technician post by open competition/examination, degree or equivalent, compulsory PL4 and 92 topics in Annex I. BOE-A-2025-24884, published 6 December 2025, confirms the call and a twenty-working-day application window. The municipal extension sets 29 January 2026 at 23:59 as the revised end; BOTHA 122/2026 announcement 2026-02975 on the municipal page publishes a provisional admissions list, confirming the application period has ended. The scraper covers only this historical call. The other processes on the municipal page and current vacancies are unreviewed; existing Euskadi aggregate records are partial coverage."
     }
   },
   {
