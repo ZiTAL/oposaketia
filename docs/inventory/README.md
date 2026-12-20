@@ -5541,26 +5541,36 @@ scraper berririk ez da gehitu eta zuzeneko estaldura `pending` mantendu da.
 Katalogoko zero bat-etortzeak eta BONeko jarraipen mugatuak ez dute egungo
 lanposturik eza frogatzen.
 
-## Garínoain: 2022ko udal-deialdia egiaztatuta, egungo ataria eskuratu ezinik
+## Garínoain: udaleko HTTP albisteak eta BON deialdiak, oinarri berriak egiaztatu gabe
 
-2026-12-01ean [Nafarroako tokiko entitateen erregistroko fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2146)
-Garínoain `1140000` kodeko udalerri soil gisa identifikatu du, `P3111300D`
-IFZarekin, eta `www.garinoain.es` webgunea adierazi du. Webgune horren
-hasiera-orriak eta `robots.txt` fitxategiak konexioa eten dute zuzeneko
-kontsultan; `garinoain.es` aldaerak proxy-errorea eman du. Bilaketa-indizeak
-Garínoaingo egoitza elektronikoa erakusten du, baina haren hasiera-orriaren
-kontsulta zuzena TLS errorean eta webeko kontsulta birbideratze-begiztan
-amaitu dira. Ez da haren iragarki-taula arakatu.
+2026-12-21ean [udalaren HTTP albiste-ataria](http://www.garinoain.es/noticias/)
+eta [`robots.txt`](http://www.garinoain.es/robots.txt) eskuragarri zeuden (HTTP
+200); azkenak `/wp-admin/` soilik baztertzen du. HTTPS webguneak konexioa
+eten du. [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2146)
+Garínoain `1140000` kodeko udalerri eta `P3111300D` IFZko entitate gisa
+identifikatzen du.
 
-[Udalaren 2022ko oinarri sinatuak](https://www.navarra.es/NR/rdonlyres/00075c9e/slkbnxdpkzmctvamjbtaoljwargayeej/20221003_Otros_ConvocatoriaListas_Garinoain_Guitarra_ConvocatoriaDILIGENCIADA.pdf)
-Nafarroako Gobernuaren domeinuan irakur daitezke: Garínoaingo Udalaren
-2022-2023 ikasturteko gitarra-irakaslearen aldi baterako zerrenda osatzeko
-deialdia dira, eta eskabide-epea 2022-10-13ko 14:00etan amaitu zen. Agiri
-historiko horrek ez du egungo deialdi irekirik edo udalaren enplegu-iturri
-jarraituaren estaldurarik frogatzen. Ez da egungo udal-deialdirik eta haren
-agiri ofizialik egiaztatu; scraper berririk ez da gehitu eta zuzeneko
-estaldura `pending` mantendu da. Katalogoko zero bat-etortzeak eta BONeko
-azken 90 eguneko jarraipenak ez dute lanposturik eza frogatzen.
+Udalaren [2023-11-11ko albisteak](http://www.garinoain.es/noticias/bases-y-convocatoria-para-la-contratacion-con-caracter-temporal-de-un-profesor-de-trompeta-para-la-escuela-de-musica-valdorba/)
+[tronpeta-irakaslearen aldi baterako zerrendaren oinarri sinatuak](http://www.garinoain.es/wp-content/uploads/2023/11/Convocatoria-Listas_Garinoain-Trompeta-Bases.pdf)
+lotzen ditu. PDFa HTTP 200 erantzunez irakurri da: Garínoaingo Udalaren
+2023-137 Alkatetza Ebazpenak onartu zuen, eta eskabideak 2023-11-13ko
+14:00ak arte aurkez zitezkeen. Aurretik egiaztatutako
+[2022ko gitarra-irakaslearen oinarriak](https://www.navarra.es/NR/rdonlyres/00075c9e/slkbnxdpkzmctvamjbtaoljwargayeej/20221003_Otros_ConvocatoriaListas_Garinoain_Guitarra_ConvocatoriaDILIGENCIADA.pdf)
+ere historikoak dira.
+
+BONek [2025eko klarinete](https://bon.navarra.es/es/anuncio/-/texto/2025/181/8)
+eta [flauta](https://bon.navarra.es/es/anuncio/-/texto/2025/198/19)
+irakasleen zerrendak eta [2026ko zerbitzu anitzeko langileen aldi baterako
+zerrenda](https://bon.navarra.es/es/anuncio/-/texto/2026/79/18) iragarri
+zituen. Azken iragarkiak 2026-04-23tik hasitako 15 egun naturaleko
+aurkezpen-epea ezartzen du. Hiru BON iragarkiek benetako hautaketa-oinarriak
+[udal egoitzako iragarki-taulara](https://garinoain.sedelectronica.es/board)
+bideratzen dituzte; gaur ageri den taulan ez dira oinarri horiek egiaztatu.
+Egoitza TLS ziurtagiria egiaztatu gabe soilik irakurri ahal izan da ingurune
+honetan. Udaleko 2023ko PDFa HTTP bidez soilik dago eskuragarri, eta
+scraperren `OfficialClient`-ek HTTPS eskatzen du. Horregatik ez da scraper
+berririk gehitu; zuzeneko estaldura `pending` da. Iragarki historikoek ez
+dute egungo lanpostuen estaldura osoa frogatzen.
 
 ## Garralda: 2026ko Garralda–Aria deialdia egiaztatuta, HTTPS eskuratu ezinik
 
