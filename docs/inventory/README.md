@@ -5481,23 +5481,35 @@ langile-deialdirik eta hautaketa-agiri ofizialik egiaztatu; scraper berririk
 ez da gehitu eta zuzeneko estaldura `pending` mantendu da. Katalogoko zero
 bat-etortzeak ez du egungo lanposturik eza frogatzen.
 
-## Garaioa: udal-webgunea eskuratu ezinik, enplegu-deialdirik egiaztatu gabe
+## Garaioa: enplegu-orria eskuragarri, baina deialdi-agiririk gabe
 
-2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2142)
-Garaioa `1120000` kodeko udalerri soil gisa identifikatu du, `P3111100H`
-IFZarekin, eta `www.garaioa.es` webgunea adierazi du. Webgune horren
-hasiera-orriak eta `robots.txt` fitxategiak konexioa eten dute zuzeneko
-kontsultan; ezin izan da enplegu-atala edo hautaketa-agiririk egiaztatu.
+2026-12-21ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2142)
+Garaioa `1120000` kodeko udalerri soil gisa identifikatzen du, `P3111100H`
+IFZarekin, eta `www.garaioa.es` webgunea adierazten du. HTTPS helbide horrek
+konexioa eten du berriro. [Aezkoako Batzar Nagusiaren zerbitzu administratiboen
+orriak](https://aezkoa.org/valle-de-aezkoa/servicios-administrativos/?lang=eu)
+`http://garaioa.animsa.es/` udal-webgune gisa lotzen du. HTTP bidez 200 erantzun
+du, «Ayuntamiento de Garaioa» izena erakusten du, eta `robots.txt`-ek ez du
+arakatzea debekatzen.
 
-Probaturiko `garaioa.sedelectronica.es` helbideak HTTP 200 erantzun arren,
-«Sede Electrónica Indeterminada» orri orokorra eman du, udal-nortasunik gabe
-(SHA-256: `d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f`).
-Ez da udalaren egoitza gisa onartu. [BON 233/2024ko 38949. orrialdeak](https://bon.navarra.es/es/boletines?_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_anyo=2024&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_idioma=es_ES&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_mes=11&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_numero=233&p_p_cacheability=cacheLevelPage&p_p_id=es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=descargarArchivo&p_p_state=normal#page=83)
-2024ko bake-epaile titular eta ordezkoaren izendapen-iragarkia jasotzen du;
-ez da udal-langileen hautaketa-deialdia. Ez da udal-langileen benetako
-deialdirik eta haren agiri ofizialik egiaztatu. Scraper berririk ez da gehitu,
-eta zuzeneko estaldura `pending` mantendu da. Azken BONeko jarraipen mugatuak
-eta katalogoko zero bat-etortzeak ez dute lanpostu hutsik ez dagoela frogatzen.
+[«Proceso extraordinario de estabilización y consolidación de empleo temporal»
+orriak](http://garaioa.animsa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+200 erantzun du; 2022-11-10ean argitaratu zen, baina artikuluaren gorputza hutsik
+dago eta ez du deialdirik edo hautaketa-agiririk lotzen. Webguneko orri eta
+albisteen sitemapak eta WordPresseko bilaketa publikoa aztertu dira; ez da beste
+udal-langileen deialdirik aurkitu. `bases`, `estabilizacion`, `plantilla`,
+`empleo` eta `convocatoria` terminoekin egindako media-bilaketek ere ez dute
+emaitzarik eman. Webguneak lotzen duen `garaioa.tecsoluciones.es` egoitza
+elektronikoa ezin izan da irakurri (HTTPS konexio-errorea; HTTP 403).
+
+Lehenago probaturiko `garaioa.sedelectronica.es` helbideak «Sede Electrónica
+Indeterminada» orri orokorra eman zuen, udal-nortasunik gabe (SHA-256:
+`d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f`).
+[BON 233/2024ko 38949. orrialdeak](https://bon.navarra.es/es/boletines?_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_anyo=2024&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_idioma=es_ES&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_mes=11&_es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet_numero=233&p_p_cacheability=cacheLevelPage&p_p_id=es_navarra_bon_boletin_mes_portlet_BoletinMesPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=descargarArchivo&p_p_state=normal#page=83)
+bake-epaileen izendapena jasotzen du, ez udal-langileen hautaketa-deialdia.
+Ez da udal-langileen deialdirik eta haren agiri ofizialik egiaztatu; zuzeneko
+estaldura `pending` mantendu da eta ez da scraper berririk gehitu. Azterketa
+mugatu honek ez du lanpostu hutsik ez dagoela frogatzen.
 
 ## Garde: udal-webgunean beste erakunde baten deialdia
 
