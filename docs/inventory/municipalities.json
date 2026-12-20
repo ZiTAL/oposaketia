@@ -717,10 +717,10 @@
       "error": "HTTP 500 en www.ancin-antzin.com/index.php/es/"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T17:19:10Z",
+      "reviewedAt": "2026-12-20T06:49:46Z",
       "url": "https://www.ancin-antzin.com/index.php/es/",
       "outcome": "municipal-site-unavailable-and-board-robots-blocked",
-      "note": "The directory-listed municipal HTTPS page and its bare-domain variant failed through the available proxy (remote end closed the connection); direct connections timed out. The official electronic-seat /info.0 page returned HTTP 200 and identifies Ayuntamiento de Ancín-Antzin, but its robots.txt permits /info.0 and disallows /board and other paths. Only the landing-page notice preview was read; no employment notice or selection documents were verified. A BON search result for a 2025 Ancín-Améscoa social-services mancomunidad appointment concerns a different employer. Keep direct municipal coverage pending; do not infer absence of vacancies."
+      "note": "On 2026-12-20 the directory-listed municipal HTTPS page and its bare-domain variant returned HTTP 500 through the available proxy. The HTTP variant redirected via https://ancin-antzin.org/index.php/es/ to the unrelated https://callejero.club/ancin/; it cannot be used as a municipal employment source. A live request to the official electronic-seat /info.0 timed out; its robots.txt remained accessible and still disallowed /board while allowing /info.0. The previously verified landing page identified Ayuntamiento de Ancín-Antzin, but its notice preview is not current evidence. Targeted BON searches found no verifiable direct municipal selection call with official documents; the 2025 Ancín-Améscoa social-services mancomunidad appointment concerns a different employer. Keep direct municipal coverage pending; this does not establish that there are no vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

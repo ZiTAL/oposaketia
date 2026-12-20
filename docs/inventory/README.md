@@ -3447,6 +3447,20 @@ batera egiaztatu. `pending` mantendu da, scraper edo fitxa berririk gabe.
 Berrikuspen honek ez du udal-enpleguaren artxibo osoa estaltzen edo lanpostu
 hutsik ez dagoela frogatzen.
 
+2026-12-20ko jarraipenean, direktorioko HTTPS helbideak eta `www` gabeko
+aldaerak HTTP 500 eman dute erabilgarri dagoen proxyaren bidez. HTTP helbideak
+`https://ancin-antzin.org/index.php/es/` helbidetik
+[udalarekin zerikusirik ez duen kale-izendegi batera](https://callejero.club/ancin/)
+birbideratu du; ezin da udal-enpleguaren iturritzat hartu. Egoitzako
+[harrera-orriaren](https://ancin-antzin.sedelectronica.es/info.0) zuzeneko
+eskaerak denbora-muga gainditu du; aldiz,
+[`robots.txt`](https://ancin-antzin.sedelectronica.es/robots.txt) eskuragarri
+egon da eta `/board` baztertzen jarraitzen du. Aurreko berrikuspenean
+ikusitako iragarkien aurrebista ez da egungo egoeraren froga. BONen bilaketa zuzenduan
+ere ez da udalaren deialdi zuzenik eta agiri ofizialik batera egiaztatu;
+2025eko mankomunitatearen izendapena beste enplegatzaile batena da. Estaldura
+`pending` mantentzen da; berrikuspenak ez du lanpostu hutsik eza frogatzen.
+
 ## Araitz: 2025eko zerbitzu anitzetako deialdi historikoa
 
 2026-11-28an [udalaren bandoen zerrenda](https://araitz.eus/bandoak-eta-jakinarazpenak/)
