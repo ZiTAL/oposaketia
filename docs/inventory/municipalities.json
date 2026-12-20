@@ -882,6 +882,13 @@
       "note": "The directory-listed anue.es and www.anue.es could not be verified over HTTPS: certificate verification failed, the proxy presented a Bad Server Certificate and its diagnostic response was HTTP 403; a direct connection timed out. The site's robots.txt and selection documents could not be reviewed. The indexed official BON 63/2026 summary lists Anue's 2026 staffing plan and budget approval under local notices (2.2), while its local selection section (2.1) lists Etxarri Aranatz, not Anue. The BON page itself also could not be retrieved directly. A staffing plan is not a recruitment call, and this single indexed issue is not a full archive search. No Anue call together with official selection documents was verified; keep direct coverage pending without inferring absence of vacancies.",
       "bulletinSummaryUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/63"
     },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20T10:11:19Z",
+      "outcome": "related-mancomunidad-call-verified-no-direct-municipal-call",
+      "note": "Official BON 61/2026 (HTTP 200) publishes the bases and syllabus for a permanent level-C official administrativo/a post at the Mancomunidad de Servicios Sociales de Base de Ultzama. Its base 9 expressly allows the member municipalities, including Anue, to use the resulting list for temporary hiring. Official BON 224/2026 (HTTP 200) records an appointment to the mancomunidad post, so that selection process is complete. The employer and publisher are the mancomunidad, not Anue municipality; this related call does not support an Anue-only scraper or establish direct municipal coverage. On this follow-up, anue.es and www.anue.es still failed HTTPS certificate validation and returned HTTP 403 with certificate validation disabled. No direct Anue selection call and its official documents were verified; direct coverage remains pending.",
+      "relatedBonBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/61/32",
+      "relatedBonAppointmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/224/23"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
