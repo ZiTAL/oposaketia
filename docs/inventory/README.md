@@ -4493,6 +4493,21 @@ BONeko fitxak estaldura partziala bakarrik frogatzen du.
 
 ## Cárcar: udal-iragarkiak egiaztatuta, oinarrien sarbidea mugatuta
 
+2026-12-20ko jarraipenean [udalaren gardentasun-orriak](https://www.carcar.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/)
+2022ko administrari ofizialaren [oinarri sinatuak](https://www.carcar.es/wp-content/uploads/2022/11/CONVOCATORIA-CONCURSO-OPOSICION-1.pdf)
+eta [I. eranskina](https://www.carcar.es/wp-content/uploads/2022/11/ANEXO-I-CUADRO-CARACTERISTICAS-CONCURSO-OPOSICION-1.pdf)
+lotzen dituela egiaztatu da (HTTPS 200; SHA-256, hurrenez hurren,
+`b9f0bbfafa3fe0f07b8e0f76e0eca617326443597777ca6b66b0e945e50065d8`
+eta `1824074ae364e35d6e5dd4702e974a16837067a7de904e2a4172da3a19a21fb8`).
+[BON 225/2022ko 4. iragarkiak](https://bon.navarra.es/es/anuncio/-/texto/2022/225/4)
+oinarri eta eranskin osoak ere argitaratzen ditu: C mailako funtzionarioen
+administrari ofizialaren plaza bat, txanda irekiko lehiaketa-oposizioz;
+Batxilergoa, bigarren mailako LH edo baliokidea; 15 egun naturaleko eskaera-
+epea eta 18 gai. Prozesu historiko hau itxita dago eta `carcar-admin-2022`
+iturri mugatuak soilik deialdi hau estaltzen du. 2025eko bi deialdien oinarriak
+egoitzako iragarki-taulan daude oraindik, robots.txt arauek baztertuta;
+udalaren zuzeneko estaldura `pending` mantentzen da.
+
 2026-11-30ean [udalaren 2025eko azaroaren 9ko albistea](https://www.carcar.es/noticias/convocatoria-seleccion-personal/)
 eta bertatik lotutako [sinatutako agiria](https://www.carcar.es/wp-content/uploads/2025/11/CONVOCATORIAS_SELECCION_PERSONAL_-_SEFYCU_236284.pdf)
 zuzenean eskuratu dira HTTPS bidez (HTTP 200). 2025-11-04an sinatutako

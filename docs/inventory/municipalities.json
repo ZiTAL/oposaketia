@@ -3431,11 +3431,12 @@
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "carcar-admin-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2025eko udal-iragarkiak bi hautaketa-prozesu baieztatzen ditu, baina oinarriak egoitza elektronikoko robots arauek baztertutako iragarki-taulan daude. Zuzeneko estaldura pending mantentzen da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 225/2022ko administrari ofizialaren deialdi historikoa eta 18 gaiak egiaztatu dira; 2025eko bi hautaketa-prozesuen oinarriak egoitza elektronikoko robots arauek baztertutako iragarki-taulan daude. Zuzeneko estaldura pending mantentzen da.",
     "aliases": [
       "Cárcar"
     ],
@@ -3463,13 +3464,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T13:57:55Z",
-      "outcome": "municipal-calls-verified-bases-robots-disallowed",
+      "reviewedAt": "2026-12-20T17:50:04Z",
+      "outcome": "historic-call-bases-verified-2025-bases-robots-disallowed",
       "municipalNoticeUrl": "https://www.carcar.es/noticias/convocatoria-seleccion-personal/",
       "municipalDocumentUrl": "https://www.carcar.es/wp-content/uploads/2025/11/CONVOCATORIAS_SELECCION_PERSONAL_-_SEFYCU_236284.pdf",
+      "historicBonUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/4",
+      "historicMunicipalIndexUrl": "https://www.carcar.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/",
+      "historicMunicipalBasesUrl": "https://www.carcar.es/wp-content/uploads/2022/11/CONVOCATORIA-CONCURSO-OPOSICION-1.pdf",
+      "historicMunicipalBasesSha256": "b9f0bbfafa3fe0f07b8e0f76e0eca617326443597777ca6b66b0e945e50065d8",
+      "historicMunicipalAnnexUrl": "https://www.carcar.es/wp-content/uploads/2022/11/ANEXO-I-CUADRO-CARACTERISTICAS-CONCURSO-OPOSICION-1.pdf",
+      "historicMunicipalAnnexSha256": "1824074ae364e35d6e5dd4702e974a16837067a7de904e2a4172da3a19a21fb8",
       "municipalSedeUrl": "https://sedeelectronica.carcar.es/",
       "municipalSedeRobotsUrl": "https://sedeelectronica.carcar.es/robots.txt",
-      "note": "The municipal news page and signed PDF were fetched directly over verified HTTPS (HTTP 200). The PDF, signed 2025-11-04, announces one fixed labor librarian-cultural coordinator post by opposition and one civil-service finance-accounting administrative officer post by competition-opposition. It points to the official e-office notice board for their bases (IDs 18258 and 18257) and states only a relative application period of 20 calendar days after BON publication; no absolute deadline was inferred. The e-office homepage returned HTTP 200 and shows later selection-stage notices, but robots.txt disallows /tablondeanuncios, so the bases and subsequent documents were not crawled or imported. The municipal Empleo service page links to a regional employment office, while the Ofertas de Empleo category also carries third-party posts; neither establishes complete municipal call coverage. No direct scraper or catalogue call was added; direct coverage remains pending and no absence of other calls is inferred."
+      "note": "On 2026-12-20 the municipal transparency page and its signed 2022 bases and annex PDFs returned HTTP 200 over HTTPS. BON 225/2022 article 4 independently publishes the complete bases and annex: one open-turn civil-service level C administrative officer post by competition-opposition, Bachillerato/second-degree vocational training or equivalent, 15 calendar days from publication, and 18 syllabus topics. This closed historical call has a dedicated BON scraper; it does not cover later calls. The earlier 2025 municipal news page and signed PDF announce a librarian-cultural coordinator and a finance-accounting administrative officer, but their bases remain on the e-office notice board (IDs 18258 and 18257), disallowed by robots.txt. No absolute 2025 deadline was inferred and neither 2025 call was imported. The municipal Empleo service page links to a regional employment office, while the Ofertas de Empleo category also carries third-party posts. Direct municipal coverage remains pending; no absence of other calls is inferred."
     }
   },
   {
