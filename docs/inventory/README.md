@@ -4331,6 +4331,20 @@ hautaketa-deialdiak edo haien dokumentu ofizialak zuzenean egiaztatu.
 Zuzeneko enplegu-estaldura `pending` mantendu da, scraper eta katalogoko fitxa
 berririk gabe; ez da lanpostu hutsik ez dagoela ondorioztatu.
 
+2026-12-20ko jarraipenean [2026ko enplegu-eskaintza publikoaren BONeko
+iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2026/44/20) zuzenean
+eskuratu da. Administrazio ofizial/diruzaintzako C mailako plaza bat aurreikusten
+du, barneko lehiaketa-oposizio mugatuaren bidez, eta hautaketa-deialdia
+argitaratzeko hiru urteko epea ezartzen du. Eskaintza hori ez da hautaketa-
+deialdia: ez ditu oinarriak edo eskabideak aurkezteko epea ematen.
+[Udalaren Bandomovil kanaleko garbiketa-eskaintzak](https://www.bandomovil.com/biurrunolcoz/1515225/0)
+garbiketa-plana eta eskaera-orri sinplea ditu, baina 2026-03-05ean argitaratu
+zen eta testuak 2026-02-23ko amaiera-data ematen du. Eranskinek ez dute
+hautaketa-oinarririk, baldintzarik edo gai-zerrendarik; ezin da langile publikoen
+hautaketa-prozesu gisa egiaztatu. Ez da dagokion hautaketa-deialdi ofizialik
+eta haren oinarririk egiaztatu. Estaldura `pending` mantendu da, scraper eta
+katalogoko fitxa berririk gabe.
+
 ## Buñuel: egoitzako hautaketa-aurrerapena, iragarki-taula robots bidez itxita
 
 2026-11-30ean [Buñuelgo Udalaren webgunea](https://www.bunuel.es/),

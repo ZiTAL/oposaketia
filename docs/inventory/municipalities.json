@@ -2936,10 +2936,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T05:18:40Z",
+      "reviewedAt": "2026-12-20T17:12:01Z",
       "url": "https://biurrun-olcoz.sedelectronica.es/",
-      "outcome": "notice-board-robots-disallowed",
-      "note": "The official Navarra local-entity directory was fetched directly (HTTP 200) and lists Biurrun-Olcoz, NIF P3105600E, with a blank website field. An indexed copy of the municipal electronic seat shows a notice-board section, but is not a live board review. The seat robots.txt was fetched directly (HTTP 200) and allows only /, /info and /info.0; the notice board is disallowed. The allowed pages redirect / -> /info -> /info.0, then /info.0 redirects to itself. No municipal selection call or official selection documents could be verified directly. Keep direct coverage pending; do not infer absence of vacancies."
+      "outcome": "official-employment-plan-found-no-verifiable-selection-call-board-robots-disallowed",
+      "note": "The earlier direct review established that the official Navarra local-entity directory lists Biurrun-Olcoz, NIF P3105600E, with no website, and that the municipal electronic seat notice board is disallowed by robots.txt. Follow-up found the official BON notice of 2026-03-02 (https://bon.navarra.es/es/anuncio/-/texto/2026/44/20): the 2026 public employment offer provides one official administrativo/tesorería post, level C, by restricted concurso-oposición, and explicitly orders a later call within three years. This OPE is not itself a selection call and supplies no selection bases or application period. The municipality's Bandomovil channel published a cleaning work offer on 2026-03-05 (https://www.bandomovil.com/biurrunolcoz/1515225/0), with an official-headed cleaning plan and a simple application form; its text says applications end 23 February, before the posting date. Neither attachment supplies selection bases, requirements or a syllabus, and the notice does not establish a public-employment selection process. No corresponding selection call and official bases were verified. Keep direct coverage pending; do not infer absence of other vacancies."
     }
   },
   {
