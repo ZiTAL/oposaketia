@@ -350,6 +350,7 @@ import {scrapeChambreAgriculturePaOvins2026} from './scrapers/chambre-agricultur
 import {scrapeIfbsRiskPrevention2026} from './scrapers/ifbs-risk-prevention-2026';
 import {scrapeTorresDelRioAdmin2022} from './scrapers/torres-del-rio-admin-2022';
 import {scrapeSorladaSharedAdmin2025} from './scrapers/sorlada-shared-admin-2025';
+import {scrapeSesmaAuxAdmin2024} from './scrapers/sesma-aux-admin-2024';
 import {scrapeTudelaServices2026} from './scrapers/tudela-services-2026';
 import {scrapeTulebrasServices2024} from './scrapers/tulebras-services-2024';
 import {scrapeUjueServices2024} from './scrapers/ujue-services-2024';
@@ -519,6 +520,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'ifbs-risk-prevention-2026':()=>scrapeIfbsRiskPrevention2026(client,now),
           'torres-del-rio-admin-2022':()=>scrapeTorresDelRioAdmin2022(client,now),
           'sorlada-shared-admin-2025':()=>scrapeSorladaSharedAdmin2025(client,now),
+          'sesma-aux-admin-2024':()=>scrapeSesmaAuxAdmin2024(client,now),
           'tudela-services-2026':()=>scrapeTudelaServices2026(client,now),
           'tulebras-services-2024':()=>scrapeTulebrasServices2024(client,now),
           'ujue-services-2024':()=>scrapeUjueServices2024(client,now),
