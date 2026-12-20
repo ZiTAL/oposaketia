@@ -150,6 +150,7 @@ import {scrapeAllinAdmin2023} from './scrapers/allin-admin-2023';
 import {scrapeAibar} from './scrapers/aibar';
 import {scrapeAduna} from './scrapers/aduna';
 import {scrapeBarasoain} from './scrapers/barasoain';
+import {scrapeBarbarin2021} from './scrapers/barbarin-2021';
 import {scrapeBasaburuaEducators2026} from './scrapers/basaburua-educators-2026';
 import {scrapeAraitzJointServices2026} from './scrapers/araitz-joint-services-2026';
 import {scrapeAgurain} from './scrapers/agurain';
@@ -618,6 +619,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           aibar:()=>scrapeAibar(client,now),
           aduna:()=>scrapeAduna(client,now),
           barasoain:()=>scrapeBarasoain(client,now),
+          'barbarin-2021':()=>scrapeBarbarin2021(client,now),
           'basaburua-educators-2026':()=>scrapeBasaburuaEducators2026(client,now),
           'araitz-joint-services-2026':()=>scrapeAraitzJointServices2026(client,now),
           agurain:()=>scrapeAgurain(client,now),

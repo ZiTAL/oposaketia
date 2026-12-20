@@ -4081,10 +4081,23 @@ Barbarin, Luquin eta Villamayor de Monjardíngo udalentzako C mailako
 administrari-ofizialen aldi baterako hautagai-zerrenda bateratua egiaztatzen
 dute. PDF ofizialak 14 orrialde ditu, 2021-09-02ko sinadura eta
 `a992f17248002353f8541fa46a0f10ca259de88d72d9fd96e7b3eb17fc13129b`
-SHA-256 aztarna. Deialdi historiko horrek ez du Barbarinen gaur egun
-izen-ematerik zabalik dagoela frogatzen, ezta udalaren enplegu-artxibo osoa
-estaltzen ere. Zuzeneko iturria `pending` mantendu da; ez da scraper edo
-katalogoko fitxa berririk gehitu.
+SHA-256 aztarna. 2026-12-20ko jarraipenean, [udalaren 2021eko administrari-ebazpenaren orria](https://barbarin.es/resolucion-2021-0016-20210830-barbarin-bases-convocatoria-oficial-administrativo-barbarin-luquin-y-villamayor-de-monjardin/)
+eta bertako [Barbarinek sinatutako oinarriak eta 13 gaiko programa](https://barbarin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0016-20210830-BARBARIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf)
+zuzenean egiaztatu dira (HTTP 200, SHA-256 `d878f74da5e1597edcf7ccedb47b300b70524db4e7a972a45ed17e1115faa3a3`).
+C mailako aldi baterako zerrendaren eskaera-epea 2021-09-08an amaitu zen.
+
+[Udalaren beste iragarki batek](https://barbarin.es/bando-contratacion-temporal-1-empleado-a-de-servicios-multiples-y-un-encargado-a-del-centro-civico-del-ayuntamiento-de-barbarin/)
+[2021-12-28ko bando ofiziala](https://barbarin.es/wp-content/uploads/2021/12/Bando-28-diciembre.pdf)
+lotzen du (HTTP 200, SHA-256 `442c8445d90c83a71ed0b8e7fa0841b125c34128d9a60b53164af42270cfbfb8`):
+zerbitzu anitzeko langile bat eta zentro zibikoko arduradun bat, biak 12 hilabetez
+aldi baterako eta lanaldi erdiz. Estellako enplegu-bulegoan 2022-01-07 baino lehen
+izena emanda egotea eta 2022-01-14 baino lehen curriculuma bidaltzea eskatzen
+ditu; ez du titulazio akademikorik, talderik edo gai-zerrendarik zehazten.
+`barbarin-2021` konektoreak hiru fitxa historiko horiek soilik jasotzen ditu;
+benetako bilketak hiru fitxa eta zero gorabehera eman ditu, eta fitxa horien
+aurkako inbentario-auditoriak Barbarinen hiru erregistro aurkitu ditu. Ez da
+gaur egungo hutsunerik, zerrendaren indarraldirik edo udalaren enplegu-artxibo
+osoaren estaldurarik ondorioztatzen; egoitzako iragarki-taula baztertuta dago.
 
 ## Bargota: egonkortze-prozesu historikoa, enplegu-orria blokeatuta
 

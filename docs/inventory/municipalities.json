@@ -2371,16 +2371,17 @@
     "name": "BARBARIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31046",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "barbarin-2021"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren iragarki-taula robots.txt arauek baztertzen dute; Luquingo udal-webgunean 2021eko hiru udalen aldi baterako administrari-deialdi historikoaren oinarriak egiaztatuta. Zuzeneko enplegu-estaldura pending dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalak argitaratutako 2021eko administrari-zerrenda bateratuaren oinarriak eta aldi baterako bi lanposturen bandoa egiaztatuta; zuzeneko estaldura partziala. Egoitzako iragarki-taula robots.txt bidez baztertuta dago.",
     "aliases": [
       "Barbarin"
     ],
@@ -2393,10 +2394,13 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T18:18:51Z",
-      "url": "https://barbarin.sedelectronica.es/board",
-      "outcome": "official-board-robots-excluded-historical-joint-bases-verified",
-      "note": "The municipal homepage (HTTP 200) links to the official electronic notice board. The board's robots.txt (HTTP 200) disallows /* except /, /info and /info.0, so it cannot be used as an automated employment source. A 14-page PDF hosted by Luquin municipality, signed 2 September 2021 (SHA-256 a992f17248002353f8541fa46a0f10ca259de88d72d9fd96e7b3eb17fc13129b), contains the resolution and bases for a joint temporary level-C administrative-officer candidate list for Barbarin, Luquin and Villamayor de Monjardín. This verifies a historical joint call, not a current Barbarin vacancy or complete coverage of its notice board. No scraper or catalogue call was added; direct employment coverage remains pending."
+      "reviewedAt": "2026-12-20T16:05:29Z",
+      "url": "https://barbarin.es/resolucion-2021-0016-20210830-barbarin-bases-convocatoria-oficial-administrativo-barbarin-luquin-y-villamayor-de-monjardin/",
+      "outcome": "municipal-historical-bases-and-bando-verified-board-robots-excluded",
+      "note": "The municipal WordPress post sitemap (HTTP 200) revealed a previously missed 2021 Barbarin mayoral resolution with signed selection bases and a 13-topic syllabus for the joint temporary level-C administrative-officer candidate list; the municipal PDF is 14 pages, signed 2 September 2021, SHA-256 d878f74da5e1597edcf7ccedb47b300b70524db4e7a972a45ed17e1115faa3a3, and fixes 8 September 2021 as the application deadline. A separate municipal post links a one-page notice dated 28 December 2021, SHA-256 442c8445d90c83a71ed0b8e7fa0841b125c34128d9a60b53164af42270cfbfb8, for one temporary half-time services worker and one civic-centre manager for 12 months. That notice requires Estella employment-office registration before 7 January 2022 and CV submission before 14 January 2022; it does not specify education, group or syllabus. Both post pages and PDFs returned HTTP 200 over verified HTTPS on 20 December 2026. A narrowly scoped scraper covers only these three historical records, not current vacancies or the full municipal archive. The electronic notice board remains excluded by its robots.txt (all paths except /, /info and /info.0).",
+      "basesUrl": "https://barbarin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0016-20210830-BARBARIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf",
+      "bandoUrl": "https://barbarin.es/wp-content/uploads/2021/12/Bando-28-diciembre.pdf",
+      "robotsUrl": "https://barbarin.sedelectronica.es/robots.txt"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -2410,6 +2414,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directSourceEvidence": {
+      "auditedAt": "2026-12-20T16:05:29Z",
+      "calls": 3,
+      "sourceIds": [
+        "barbarin-2021"
+      ],
+      "matching": "Focused inventory audit against the three-call Barbarin scrape export; this proves partial presence only and is not a whole-catalogue total."
     }
   },
   {
