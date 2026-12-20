@@ -3403,6 +3403,18 @@ gai-zerrendak edo egungo inskripzio-egoera egiaztatu. Ansoáin `pending`
 mantendu da, scraper eta fitxa berririk gabe; ez da gaurko lanpostu hutsik
 eza edo udal-enpleguaren estaldura osoa ondorioztatzen.
 
+2026-12-20ko jarraipenean [udalaren egoitzako hasierako orriak](https://sedeelectronica.ansoain.es/)
+2026-12-18ko «Convocatoria técnico/a organización administrativa, nivel B con
+euskera C1» iragarkia erakutsi du, [29558 zenbakiko egoitza-oharra](https://sedeelectronica.ansoain.es/tablondeanuncios/anuncio.aspx?id=29558)
+lotuta. [2026/190/11 BONeko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/190/11)
+eta [190. zenbakiaren sumarioa](https://bon.navarra.es/es/boletin/-/sumario/2026/190)
+zuzenean egiaztatu dira (HTTP 200): 2026-09-24an argitaratutako plaza
+bakarraren deialdia da, `bon-local` iturriak jada zaintzen duen 2.1 atalekoa.
+Egoitzako `robots.txt`-k `/tablondeanuncios` eta `/firma` baztertzen jarraitzen
+duenez, abenduko oharraren edukia eta agiriak ez dira irakurri. Ez da hortik
+epe berririk, baldintzarik, gai-zerrendarik edo eskaerak berriro irekitzeko
+egoerarik ondorioztatu; ez da scraper edo deialdi bikoizturik gehitu.
+
 ## Anue: udal-webgunerako sarbidea blokeatuta
 
 2026-11-28an Nafarroako tokiko entitateen direktorioan jasotako

@@ -834,15 +834,17 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T15:19:00Z",
+      "reviewedAt": "2026-12-20T10:08:00Z",
       "url": "https://www.ansoain.es/noticias/convocatorias-de-empleo/",
       "outcome": "official-selection-documents-robots-excluded",
-      "note": "The directory-listed municipal site, its 2024-03-22 employment news, a 2024-02-20 human-resources selection notice, the sitemap and both hosts' robots.txt were retrieved directly (HTTP 200). The March news identifies historical urban-planning and nursery-cook selections and links to four official seat documents; the February notice links to seat notice 3770. The seat robots.txt disallows /firma and /tablondeanuncios, so those selection documents were not fetched or parsed. The news gives relative application periods only; no absolute deadline, requirements or syllabus were verified. Current openings and full municipal coverage remain unverified; no scraper or call was added.",
+      "note": "The directory-listed municipal site, its 2024-03-22 employment news, a 2024-02-20 human-resources selection notice, the sitemap and both hosts' robots.txt were retrieved directly (HTTP 200). The March news identifies historical urban-planning and nursery-cook selections and links to four official seat documents; the February notice links to seat notice 3770. On 2026-12-20 the official seat homepage (HTTP 200) listed a 2026-12-18 notice titled 'Convocatoria técnico/a organización administrativa, nivel B con euskera C1' linking to seat notice 29558. The BON 2026/190/11 article and bulletin summary (both HTTP 200) publish the corresponding one-place call and full bases from 2026-09-24; this BON section is already monitored by bon-local. The seat robots.txt still disallows /firma and /tablondeanuncios, so the December seat notice and its documents were not fetched or parsed. No new deadline, requirements, syllabus, reopening or current application status was inferred from the December title. Full municipal coverage remains unverified; no separate scraper or call was added.",
       "municipalNewsUrls": [
         "https://www.ansoain.es/noticias/convocatorias-de-empleo/",
         "https://www.ansoain.es/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-direccion-de-recursos-humanos/"
       ],
       "selectionSeatUrl": "https://sedeelectronica.ansoain.es/tablondeanuncios/anuncio.aspx?id=3770",
+      "latestSeatNoticeUrl": "https://sedeelectronica.ansoain.es/tablondeanuncios/anuncio.aspx?id=29558",
+      "verifiedBonBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/190/11",
       "selectionSeatRobotsUrl": "https://sedeelectronica.ansoain.es/robots.txt"
     }
   },
