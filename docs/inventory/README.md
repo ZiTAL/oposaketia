@@ -4641,7 +4641,23 @@ fitxarik gehitu. `bon-local` iturriak BONeko 2.1 ataleko azken iragarkiak
 monitorizatzen ditu, baina zuzeneko udal-estaldura `pending` dago. Katalogoko
 zero bat-etortzek ez dute lanposturik ez dagoela frogatzen.
 
-## Cintruénigo: udaleko enplegu-kategoria eta 2025eko oinarriak egiaztatuta
+## Cintruénigo: 2026ko Bibliopiscinako deialdia lotuta, estaldura partziala
+
+2026-12-20an udalaren [Actualidad orriak](https://www.cintruenigo.com/actualidad/)
+lotutako [2026ko Bibliopiscinako deialdia eta oinarriak](https://www.cintruenigo.com/wp-content/uploads/2026/06/CONVOCATORIA-BIBLIOPISCINA-26.pdf)
+zuzenean eskuratu dira (HTTP 200; PDFaren SHA-256:
+`e00ecde0d700f3cf7ae490153fa34fd721123fa3047b3efabdbaed461fb9375a`).
+Bi orrialdeko agiriak uztailaren 13tik abuztuaren 14ra bitarteko aldi
+baterako lana eta 2026ko uztailaren 3ko eskabide-epea jasotzen ditu.
+Batxilergoa edo erdi-mailako LH, aurretiko errolda, 1996–2007ko jaiotza
+urteak eta langabezia dira argitaratutako baldintzak. Merezimenduak
+baloratzen dira; ez dago gai-zerrendarik edo plaza kopuru espliziturik.
+Deialdi historiko itxi honetarako scraper mugatua gehitu da. Udalak
+`Cultura` kategorian sailkatu du iragarkia; `Empleo` kategoria bakarrik
+jarraitzea ez da nahikoa. Gainerako udal-deialdiak eta egoitzako taula
+kanpoan daude.
+
+### Aurreko berrikuspena: 2025eko Bibliopiscina eta enplegu-kategoria
 
 2026-11-30ean [udalaren enplegu-kategoria](https://www.cintruenigo.com/category/empleo/)
 eta bertatik lotutako [2025eko Bibliopiscinako deialdiaren PDFa](https://www.cintruenigo.com/wp-content/uploads/2025/05/CONVOCATORIA-BIBLIOPISCINA-2025.pdf)
@@ -4661,8 +4677,8 @@ ez dira arakatu. Kategoriako beste ebazpen bat Cintruénigo eta Fiteroko
 Gizarte Zerbitzuen Mankomunitatearena da, eta ez da udalaren deialdi gisa
 esleitu. [Udalaren «Bolsa de empleo» ataria](https://empleo.cintruenigo.com/)
 lan-eskaintzen eta ikastaroen atari orokorra da; ez da udaleko langile-
-hautaketaren iturri oso gisa egiaztatu. Horregatik, zuzeneko udal-estaldura
-`pending` mantendu da, scraper edo katalogoko fitxa berririk gabe.
+hautaketaren iturri oso gisa egiaztatu. Horregatik, berrikuspen hartan
+zuzeneko udal-estaldura `pending` mantendu zen, scraper edo katalogoko fitxa berririk gabe.
 Lehendik dauden iturri agregatuetako bat-etortzeek ez dute udalaren deialdi
 guztien estaldura frogatzen.
 
