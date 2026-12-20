@@ -5515,6 +5515,24 @@ berririk gehitu.
 Udal-atariaren estaldura `pending` mantendu da; horrek ez du deialdirik ez
 dagoela esan nahi.
 
+**2026-12-20ko jarraipena.** [Udalaren `robots.txt`](https://www.irurtzun.eus/robots.txt)
+fitxategiak ez du bide-bazterketarik, eta udal-webgunea TLS egiaztatuz irakurri
+ahal izan da. 2026ko irailaren 17ko udal-oharrek bi hautaketa-prozesu erakusten
+dituzte: [zeharkako txirularen irakaslea](https://www.irurtzun.eus/flauta-travesera-convocatoria/)
+eta [musika-hizkuntzaren irakaslea](https://www.irurtzun.eus/convocatoria-profesor-a-lenguaje-musical/).
+Lehenengoaren [udal-ebazpen sinatua](https://www.irurtzun.eus/wp-content/uploads/sites/28/2026/09/Resolucion-No-420-de-15_09_2026-_EBAZPENA_-RESOLUCION_-SEGRA-143604.pdf)
+eta bigarrenaren [udal-ebazpen sinatua](https://www.irurtzun.eus/wp-content/uploads/sites/28/2026/09/Propuesta-de-resolucion-_EBAZPENA_-RESOLUCION_-SEGRA-143810.pdf)
+PDF gisa egiaztatu dira (hurrenez hurren SHA-256:
+`60c8115df2439316988b8db65ff4a0941ebdc8aae502ef5d18f419b7db42143b` eta
+`5dfc02f233f409a47380f72fb0329cfb19a819a83677e8ee16c19d56bc393c31`).
+Biak udaleko musika-eskolako aldi baterako lan-kontratazioak dira,
+Nafarroako Enplegu Zerbitzuan edo estatuko zerbitzuan izena emandakoentzat,
+lehiaketa-oposizio bidez eta C1 euskara eskakizunarekin. `irurtzun-music-2026`
+scraper mugatuak bi prozesu historiko horiek soilik jasotzen ditu eta agiriak
+hash bidez egiaztatzen ditu. Ez da amaiera-data absoluturik edo gairik asmatu.
+Egoitzako `/tablondeanuncios` bideak roboten debekupean jarraitzen du;
+gainerako udal-deialdien estaldura partziala da.
+
 ## Beriáin: kultura eta kirol koordinatzailearen aldi baterako zerrenda
 
 2026-12-01ean [Beriáingo egoitza elektronikoaren hasiera](https://sedeelectronica.beriain.es/default.aspx)

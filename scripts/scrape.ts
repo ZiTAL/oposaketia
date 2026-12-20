@@ -361,6 +361,7 @@ import {scrapeYesaServices2026} from './scrapers/yesa-services-2026';
 import {scrapeZugarramurdiServices2026} from './scrapers/zugarramurdi-services-2026';
 import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
 import {scrapePamplonaEmad2026} from './scrapers/pamplona-emad-2026';
+import {scrapeIrurtzunMusic2026} from './scrapers/irurtzun-music-2026';
 import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
 import {scrapePetillaStabilization2022} from './scrapers/petilla-stabilization-2022';
 import {scrapeRoncalServices2025} from './scrapers/roncal-services-2025';
@@ -532,6 +533,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'zugarramurdi-services-2026':()=>scrapeZugarramurdiServices2026(client,now),
           'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
           'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
+          'irurtzun-music-2026':()=>scrapeIrurtzunMusic2026(client,now),
           'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),
           'petilla-stabilization-2022':()=>scrapePetillaStabilization2022(client,now),
           'roncal-services-2025':()=>scrapeRoncalServices2025(client,now),

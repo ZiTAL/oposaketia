@@ -13483,16 +13483,17 @@
     "name": "IRURTZUN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31904",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "irurtzun-music-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udaleko 2026ko bi musika-irakasle deialdi historikoak zuzenean egiaztatuta; beste udal-deialdien estaldura partziala da.",
     "aliases": [
       "Irurtzun"
     ],
@@ -13522,13 +13523,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T04:21:01Z",
-      "url": "https://sedeelectronica.irurtzun.eus/",
-      "outcome": "municipal-call-verified-direct-source-inaccessible",
-      "note": "The electronic seat homepage returned HTTP 200 and lists the municipal cleaning competition, but its robots.txt disallows /tablondeanuncios and descendants; the board was not crawled. The council website at https://www.irurtzun.eus/ failed TLS certificate validation through this environment's proxy (Bad Server Certificate issuer), so it is not a verified machine-readable direct source here. Official BON 2026/180/43 returned HTTP 200 and contains the Irurtzun council call and bases for one fixed-discontinuous municipal cleaning post with mandatory A2 Basque; the BON 180 index confirms the issuing entity. The 2026/224 cleaning call belongs to the separately constituted social-services mancomunidad. Existing aggregate monitoring is partial, direct coverage remains pending, and no absence of other vacancies is inferred.",
+      "reviewedAt": "2026-12-20T04:58:42Z",
+      "url": "https://www.irurtzun.eus/flauta-travesera-convocatoria/",
+      "outcome": "municipal-music-calls-verified-direct-source-partial",
+      "note": "Follow-up: the municipal website and its robots.txt were fetched with verified TLS using curl; robots.txt has no disallow rule. The official council posts of 17 September 2026 link signed resolutions for two temporary Music School teacher selections (transverse flute and musical language); both PDF documents returned HTTP 200 and were verified by SHA-256. The repository OfficialClient also fetched and parsed both live pages and PDFs. The previous BON cleaning call remains verified. The seat board still disallows /tablondeanuncios in robots.txt and was not crawled. This connector covers only the two music processes, not the council website or seat comprehensively; aggregate monitoring remains partial.",
       "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/180/43",
-      "officialCallSha256": "8d877b25419f7e01ef3a141895362a1267a4ab0c486a6e369b8cc464c0dc6b6c"
-    }
+      "officialCallSha256": "8d877b25419f7e01ef3a141895362a1267a4ab0c486a6e369b8cc464c0dc6b6c",
+      "fluteResolutionUrl": "https://www.irurtzun.eus/wp-content/uploads/sites/28/2026/09/Resolucion-No-420-de-15_09_2026-_EBAZPENA_-RESOLUCION_-SEGRA-143604.pdf",
+      "fluteResolutionSha256": "60c8115df2439316988b8db65ff4a0941ebdc8aae502ef5d18f419b7db42143b",
+      "musicLanguageResolutionUrl": "https://www.irurtzun.eus/wp-content/uploads/sites/28/2026/09/Propuesta-de-resolucion-_EBAZPENA_-RESOLUCION_-SEGRA-143810.pdf",
+      "musicLanguageResolutionSha256": "5dfc02f233f409a47380f72fb0329cfb19a819a83677e8ee16c19d56bc393c31"
+    },
+    "officialEmploymentUrl": "https://www.irurtzun.eus/flauta-travesera-convocatoria/",
+    "siteCheckedAt": "2026-12-20T04:58:42Z"
   },
   {
     "id": "municipality-navarra-905",
