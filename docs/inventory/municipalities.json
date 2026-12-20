@@ -2429,16 +2429,17 @@
     "name": "BARGOTA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31047",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "bargota-peon-2023"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2023ko zerbitzu anitzeko peoiaren udal-bandoa eta PDFa egiaztatuta; zuzeneko estaldura partziala. 2022ko egonkortze-prozesua ere egiaztatuta dago, baina ez dago konektorean sartuta; beste deialdiak eta gaurko hutsuneak ez dira estaltzen.",
     "aliases": [
       "Bargota"
     ],
@@ -2452,10 +2453,13 @@
     },
     "officialEmploymentUrl": "https://bargota.es/procesos-de-estabilizacion/",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29",
-      "url": "https://bargota.es/procesos-de-estabilizacion/",
-      "outcome": "official-page-http-403-historical-bases-verified",
-      "note": "The Navarra local-entity directory identifies www.bargota.es as Bargota's municipal website. Its robots.txt and sitemap were directly retrieved (HTTP 200), but direct requests to the stabilization page returned HTTP 403. The indexed municipal page links to the resolution and subsequent selection results. Its municipal copy of BON 2022/231/4 was directly retrieved as a 12-page PDF (HTTP 200, SHA-256 357447f4a73899508280e717974e3a15c8b7c909f3255fcf6575544f9f9a7545): it names Bargota as the calling body and sets out one level-E, part-time, multiple-services labour post selected by merits, with Graduado Escolar, first-degree vocational training or equivalent and a 15-calendar-day application period following BON publication. A 2023 vacancy-selection resolution PDF was also directly retrieved (HTTP 200). This is a historical process, not an open call. The employment listing cannot be reliably fetched by the scraper from this environment; direct source coverage remains pending. No scraper or catalogue record was added, and no absence of other vacancies is inferred."
+      "reviewedAt": "2026-12-20T16:09:43Z",
+      "url": "https://bargota.es/bando-contratacion-de-peon-2/",
+      "outcome": "previously-missed-historical-municipal-bando-and-pdf-verified",
+      "note": "The directory-listed municipal site now returns HTTP 200 through the scraper client for its robots.txt, 2023 hiring post and linked one-page PDF. The municipal post sitemap also lists the post. The PDF, dated 10 March 2023 (SHA-256 46aee18d2442cbb92c3617b1caefcf4b8fe1d3a775a28b3c41c057d4f1c929c0), names Ayuntamiento de Bargota as the hiring body for one six-month, 20-hour/week temporary services worker. It requires Estella employment-office registration as a peón by 31 March 2023 and CV submission to the municipal secretariat by 14 April 2023 at 14:00; it gives no academic qualification or syllabus. The previously reviewed 2022 stabilization page also now returns HTTP 200, but that historical process remains outside this narrowly scoped scraper. Other 2021-22 peón posts appear in the municipal sitemap and are likewise not covered. No current vacancy or complete archive coverage is inferred.",
+      "bandoUrl": "https://bargota.es/wp-content/uploads/2023/03/BANDO-CONTRATACION-PEON.pdf",
+      "stabilizationUrl": "https://bargota.es/procesos-de-estabilizacion/",
+      "robotsUrl": "https://bargota.es/robots.txt"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -2469,6 +2473,14 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+    },
+    "directSourceEvidence": {
+      "auditedAt": "2026-12-20T16:09:43Z",
+      "calls": 1,
+      "sourceIds": [
+        "bargota-peon-2023"
+      ],
+      "matching": "Focused inventory audit against the one-call Bargota scrape export; this proves partial presence only and is not a whole-catalogue total."
     }
   },
   {
