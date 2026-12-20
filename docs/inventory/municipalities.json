@@ -965,16 +965,17 @@
     "name": "ARAITZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31020",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "araitz-joint-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026ko Araitz, Atetz, Basaburua eta Imotzko zerbitzu anitzeko ordezkapen-zerrenda bateratua Imotzko udal-orrian eta oinarri PDF ofizialean egiaztatua. Araizko udal-atariaren eta egoitza elektronikoko iragarki-taularen estaldura osatu gabe dago.",
     "aliases": [
       "Araitz"
     ],
@@ -1000,11 +1001,18 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T18:18:45Z",
+      "reviewedAt": "2026-12-20",
       "url": "https://araitz.eus/bandoak-eta-jakinarazpenak/",
-      "outcome": "historical-call-verified",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "araitz-joint-services-2026"
+      ],
+      "count": 1,
       "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/104/18",
-      "note": "The municipal home page and four-page Bandoak eta jakinarazpenak listing were retrieved directly (HTTP 200). The listing contains stages of the 2025 services-multiple selection, including the 2025-08-28 definitive admitted list and 2025-11-26 practical-test results. The official BON 2025/104/18 call and full rules were retrieved directly (HTTP 200); they verify one full-time municipal civil-service post through concurso-oposición. The municipal electronic office is linked from the home page, but its robots.txt disallows /tablondeanuncios, so the complete notice board was not reviewed. The listed stages do not verify a currently open application period or complete municipal employment coverage. Keep direct coverage pending; no scraper or catalog call was added."
+      "jointCallUrl": "https://www.imotz.eus/convocatoria-para-la-elaboracion-de-una-lista-para-la-contratacion-de-personal-de-servicios-multiples-en-caso-de-permisos-y-otras-situaciones-al-servicio-de-los-ayuntamientos-de-araitz-atetz-basabur/",
+      "jointBasesUrl": "https://www.imotz.eus/wp-content/uploads/2026/04/Convocatoria-lista-empleado-servicios-multiples-2026-1.pdf",
+      "jointBasesSha256": "e91022db99f08b924533782e08e4eb5163f4967e8a74816afaa1253d290ca91d",
+      "note": "Coverage follow-up: Araitz's municipal notices listing still ends with the 2025-11-26 practical-test result and has no newer call. Imotz Town Council's official page and linked 14-page bases PDF were retrieved directly (HTTP 200). The PDF, dated 2026-03-06, expressly includes Araitz in a joint replacement list with Atetz, Basaburua and Imotz, with level C or D education and Basque requirements dependent on each council's staffing plan, a class B driving licence, and 12 syllabus topics. It gives 20 calendar days after BON publication, but that publication date was not verified; no absolute deadline or current open status is inferred. The scraper covers only this joint call. The previous review verified BON 2025/104/18 for a separate, historical Araitz services post. Araitz's electronic notice board remains outside coverage because robots.txt disallows /tablondeanuncios; direct municipal coverage is incomplete."
     }
   },
   {
