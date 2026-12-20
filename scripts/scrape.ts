@@ -241,6 +241,7 @@ import {scrapeMurilloFrutoDining2025} from './scrapers/murillo-fruto-dining-2025
 import {scrapeAparkabisaWorks2026} from './scrapers/aparkabisa-works-2026';
 import {scrapeAmescoaBaja} from './scrapers/amescoa-baja';
 import {scrapeAbarzuzaPools2026} from './scrapers/abarzuza-pools-2026';
+import {scrapeDicastilloPools2026} from './scrapers/dicastillo-pools-2026';
 import {scrapeOchagaviaServices2025} from './scrapers/ochagavia-services-2025';
 import {scrapeOlazti} from './scrapers/olazti';
 import {scrapeOliteMusic2023} from './scrapers/olite-music-2023';
@@ -626,6 +627,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'allin-admin-2023':()=>scrapeAllinAdmin2023(client,now),
           'amescoa-baja':()=>scrapeAmescoaBaja(client,now),
           'abarzuza-pools-2026':()=>scrapeAbarzuzaPools2026(client,now),
+          'dicastillo-pools-2026':()=>scrapeDicastilloPools2026(client,now),
           aibar:()=>scrapeAibar(client,now),
           aduna:()=>scrapeAduna(client,now),
           barasoain:()=>scrapeBarasoain(client,now),

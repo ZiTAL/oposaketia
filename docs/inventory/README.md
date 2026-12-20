@@ -4811,6 +4811,25 @@ eta katalogoko zero bat-etortzek ez dute deialdirik ez dagoela frogatzen.
 
 ## Dicastillo: enplegu-panela hutsik, egoitzako iragarki-taula baztertuta
 
+2026-12-20ko jarraipenean aurreko berrikuspenak galdu zuen [udalaren 2026ko
+igerilekuetako argitalpena](https://www.dicastillo.es/contratacion-de-limpieza-para-piscinas-2026/)
+egiaztatu da. Udalak alkateak sinatutako hiru bando eskaneatu lotzen ditu:
+[garbiketako postu bat](https://www.dicastillo.es/wp-content/uploads/sites/93/2026/03/BANDO-LIMPIEZA-PISCINAS.pdf)
+(`28e61024b7baaee636981cbcaed0cbc8c167330d0c9177ec958cd79301cc98de`),
+[bi atezain](https://www.dicastillo.es/wp-content/uploads/sites/93/2026/03/BANDO-CONSERJES-PISCINAS.pdf)
+(`b29b04ae9a8ac678900e744e7d5d17c307f2205055da53954e7e058dd52fa304`)
+eta [bi sorosle](https://www.dicastillo.es/wp-content/uploads/sites/93/2026/04/bando.pdf)
+(`a1c06c64925914822bb9389df60df58c0314716fdaaf2a54bc382a9f298e8b2c`).
+SHA-256 balioak deskargatutako PDF ofizialenak dira. 2026-06-05etik
+2026-09-06ra arteko aldi baterako kontratuak dira. Bandoek Nafarroako
+Enplegu Zerbitzuan lanbide-kategorian aurrez izena ematea eskatzen dute:
+garbiketa 2026-04-30 baino lehen, atezainak 2026-05-07 baino lehen eta
+sorosleak 2026-05-05 baino lehen. Ez dute Udalari eskaera aurkezteko azken
+egunik, titulazio akademikorik edo azterketa-gairik argitaratzen. Hiru
+deialdi historiko horietarako scraper mugatua gehitu da. 2026ko
+Zainzuriaren Azokako egun bateko langileen bandoa, udaleko beste prozesuak
+eta gaurko hutsuneak ez ditu estaltzen.
+
 2026-11-30ean Nafarroako direktorioan agertzen den [udal-webgunea](https://www.dicastillo.es/)
 eta [gardentasuneko erakunde-informazioaren orria](https://www.dicastillo.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/)
 zuzenean eskuratu dira HTTPS bidez (HTTP 200). Orrialde horrek enplegu
