@@ -2751,7 +2751,7 @@ bere hautaketa-agiri ofizialekin batera egiaztatu. Abaurrepea `pending` mantendu
 da, scraper edo fitxa berririk gabe. Berrikuspen honek ez du aldizkariaren
 artxibo osoa estaltzen, ezta lanpostu hutsik eza frogatzen ere.
 
-## Aberin: 2026ko sorosleen iragarkia eta 2021eko oinarriak
+## Aberin: 2020ko igeltseroaren oinarriak eta 2026ko sorosleen iragarkia
 
 2026-11-27an direktorioan ageri den [udal-webgunea](https://www.aberin-muniain.org/),
 [robots.txt](https://www.aberin-muniain.org/robots.txt),
@@ -2777,6 +2777,21 @@ bertako baldintzak eta maiatzaren 21etik 28ra bitarteko epea ezin zaizkio
 2026ko iragarkiari esleitu. Ez da hautaketa-agiri osoen udal-zerrenda egonkorrik
 egiaztatu. Aberin `pending` mantendu da, scraper edo fitxa berririk gabe;
 berrikuspenak ez du beste deialdirik ez dagoela frogatzen.
+
+2026-12-20ko jarraipenean [2020-03-30eko igeltseroa kontratatzeko udal-albistea](https://www.aberin-muniain.org/archives/729)
+eta bertan estekatutako [hautaketa-oinarri osoak](https://www.aberin-muniain.org/wp-content/uploads/2020/03/Bases-Contrataci%C3%B3n-oficial-alba%C3%B1il-1.pdf)
+zuzenean eskuratu dira (HTTP 200). PDFaren SHA-256a
+`3c2dc5801abf5fc5e11a627a16fd3b7bc8d9efeeb886f92488b9685d138700c4`
+da. 2020-03-27an sinatutako oinarriek lehen mailako igeltsero baten hilabeteko
+aldi baterako kontratazioa eta sei hilabeteko lan-poltsa iragartzen dituzte.
+Bost urtetik gorako eraikuntza-esperientzia eta Nafarroako Enplegu Zerbitzuan
+izena emanda egotea eskatzen dute; eskaerak 2020-03-30etik 2020-04-06ra
+arte onartzen zituzten. Ez dute titulazio akademikorik edo gai-zerrendarik
+zehazten. Deialdi historiko itxi honetarako scraper mugatua gehitu da.
+2026ko sorosleen iragarkiak oinarririk gabe jarraitzen du, eta egoitza
+elektronikoak Cloudflareren HTTP 403 erantzuna eman du berriro. Aberinen
+`connected-partial` egoerak ez du beste udal-deialdirik edo gaurko hutsunerik
+estaltzen.
 
 ## BRTA: aliantzako enplegu-orria eta partzuergoaren deialdiak
 

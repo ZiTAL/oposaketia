@@ -205,16 +205,17 @@
     "name": "ABERIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31005",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "aberin-bricklayer-2020"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2020ko igeltseroaren udal-deialdi historikoa eta oinarriak egiaztatu dira; gainerako prozesuen estaldura partziala da.",
     "aliases": [
       "Aberin"
     ],
@@ -227,10 +228,12 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T17:18:42Z",
-      "url": "https://www.aberin-muniain.org/archives/1301",
-      "outcome": "historical-call-verified-current-selection-documents-unavailable",
-      "note": "The directory-listed municipal website, robots.txt, news archive, transparency page and 2026 lifeguard post were retrieved directly (HTTP 200). The post's municipal notice image, dated 19 May 2026, announces temporary lifeguard hiring for 13 June to 13 September 2026 through the Navarra Employment Service; it asks applicants to have registered there by 22 May. It does not provide selection bases or an application route on the municipal site. The linked electronic office returned Cloudflare HTTP 403, so its notices could not be checked. A separate municipal PDF (HTTP 200) contains the full bases for a 2021 temporary lifeguard call, explicitly dated to that year; its requirements and 21–28 May application period must not be applied to the 2026 notice. The 2021 document is historical and no stable municipal listing of complete selection documents was verified. Keep direct coverage pending; this review does not establish that no other calls exist.",
+      "reviewedAt": "2026-12-20T05:48:49Z",
+      "url": "https://www.aberin-muniain.org/archives/729",
+      "outcome": "historical-bricklayer-bases-verified-partial-coverage",
+      "note": "The municipal news archive and 2020 bricklayer post were retrieved directly (HTTP 200). The post dated 30 March 2020 links full official bases for one temporary first-class bricklayer hire and a six-month pool; the PDF was retrieved (HTTP 200, SHA-256 3c2dc5801abf5fc5e11a627a16fd3b7bc8d9efeeb886f92488b9685d138700c4). The bases are signed 27 March 2020, require over five years' construction experience and Navarra Employment Service registration, and give a 30 March–6 April 2020 application period. The narrow scraper covers only this closed historical call. The 2026 lifeguard post still links only a notice image, with no selection bases; 2021 lifeguard bases cannot be applied to it. The linked electronic office remains inaccessible to direct review (Cloudflare HTTP 403). Other calls and present vacancies are not covered.",
+      "historicalBricklayerPostUrl": "https://www.aberin-muniain.org/archives/729",
+      "historicalBricklayerBasesUrl": "https://www.aberin-muniain.org/wp-content/uploads/2020/03/Bases-Contrataci%C3%B3n-oficial-alba%C3%B1il-1.pdf",
       "noticeImageUrl": "https://www.aberin-muniain.org/wp-content/uploads/2026/05/BANDO-SOCORRISTAS.png",
       "historicalBasesUrl": "https://www.aberin-muniain.org/wp-content/uploads/2021/05/Bases-Contrat.-Socorrista.pdf",
       "electronicOfficeUrl": "https://aberin.tecsoluciones.es/sede-portal/home",

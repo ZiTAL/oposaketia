@@ -6,6 +6,7 @@ import { saveCalls } from './import';
 import { OfficialClient } from './scrapers/http';
 import { scrapeEuskadi } from './scrapers/euskadi';
 import { scrapeNavarra } from './scrapers/navarra';
+import {scrapeAberinBricklayer2020} from './scrapers/aberin-bricklayer-2020';
 import { scrapeCdg64 } from './scrapers/cdg64';
 import { scrapeEitb } from './scrapers/eitb';
 import { scrapeAraba } from './scrapers/araba';
@@ -394,6 +395,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
       console.log(`[${source.id}] Consultando fuente oficial…`);
       try{
         const extractors:Record<string,()=>Promise<Call[]>>={
+          'aberin-bricklayer-2020':()=>scrapeAberinBricklayer2020(client,now),
           olazti:()=>scrapeOlazti(client,now),
           'olite-music-2023':()=>scrapeOliteMusic2023(client,now),
           'valtierra-gaita-2025':()=>scrapeValtierraGaita2025(client,now),
