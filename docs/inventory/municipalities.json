@@ -31,6 +31,15 @@
       "outcome": "no-municipal-call-verified",
       "note": "The municipal home page and Ayuntamiento pages were retrieved directly (HTTP 200). Their visible navigation has no employment or selection section. The home page links to abaigar.sedelectronica.es, but direct requests to /info and /info.0 returned reciprocal HTTP 302 redirects, preventing notice-board verification in this review. A BON search did not verify an Abáigar staff call with official selection documents. Keep direct employment coverage pending; no absence of vacancies is inferred."
     },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/262/9",
+      "outcome": "historical-shared-secretary-call-verified-direct-coverage-pending",
+      "note": "Official BON 262/2022 Resolution 680/2022 (HTTP 200) publishes the Navarra-wide selection call and bases, including a full-time Secretaría vacancy for the Agrupación de Ayuntamientos de Ancín, Abaigar y Murieta. The Government of Navarra's selection page links the bases and an official vacancy annex that names this grouping. BON 118/2025 Resolution 184/2025 (HTTP 200) records an appointment to that grouped post, so this historical process is complete. It was administered by the regional government for a shared employer, not published as a direct Abáigar municipal recruitment call. No municipality-only scraper or catalogue record was added; the municipal site and notice-board access limits in employmentPageReview remain unresolved. This does not establish current vacancies or complete coverage. Direct HTTPS verification failed against the local proxy certificate; the official pages were retrieved with certificate validation disabled and corroborated against the government selection page and BON notices.",
+      "selectionPageUrl": "https://www.navarra.es/es/tramites/on/-/line/secretaria-de-las-entidades-locales-concurso-oposicion-turno-libre-2022",
+      "vacancyAnnexUrl": "https://www.navarra.es/documents/48192/21014787/ANEXO+IIA-PLAZAS+LIBRE.pdf/4dbc5c78-3fe5-19e1-76b7-faa464a9636e?t=1729249842571",
+      "appointmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/118/15"
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",

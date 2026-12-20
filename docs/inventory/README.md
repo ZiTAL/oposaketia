@@ -2614,6 +2614,23 @@ batera egiaztatu. Udalerria `pending` mantendu da, scraper edo fitxa berririk
 gabe. Berrikuspenak ez du lanpostu hutsik eza edo egoitzaren artxibo osoaren
 estaldura frogatzen.
 
+2026-12-20ko jarraipenean, [BON 262/2022ko 680/2022 Ebazpenak](https://bon.navarra.es/es/anuncio/-/texto/2022/262/9)
+Nafarroako toki-erakundeetako idazkaritza-plazen deialdia eta oinarriak
+argitaratzen dituela egiaztatu da (HTTP 200). Eranskinean Ancín, Abaigar eta
+Murietako udalen **agrupazioaren** lanaldi osoko idazkaritza-plaza ageri da;
+[Nafarroako Gobernuaren hautaketa-orriak](https://www.navarra.es/es/tramites/on/-/line/secretaria-de-las-entidades-locales-concurso-oposicion-turno-libre-2022)
+[plazen eranskin ofiziala](https://www.navarra.es/documents/48192/21014787/ANEXO+IIA-PLAZAS+LIBRE.pdf/4dbc5c78-3fe5-19e1-76b7-faa464a9636e?t=1729249842571)
+lotzen du. [BON 118/2025eko 184/2025 Ebazpenak](https://bon.navarra.es/es/anuncio/-/texto/2025/118/15)
+agrupazioaren plazarako izendapena jasotzen du; prozesua historikoa eta
+amaitua da. Nafarroako Gobernuak kudeatutako deialdi partekatua da, ez
+Abáigarko Udalak zuzenean argitaratutako langile-deialdia. Horregatik,
+udalerriarentzako scraper edo fitxa bereizirik ez da gehitu eta zuzeneko
+estaldura `pending` mantendu da. Tokiko HTTPS proxyaren ziurtagiria ezin izan
+da balioztatu; orri ofizialak ziurtagiri-egiaztapenik gabe eskuratu dira eta
+Gobernuaren hautaketa-orriaren eta BONeko iragarkien artean alderatu dira.
+Udalaren iragarki-taularen aurreko sarbide-muga ez da konpondu, eta ez da
+egungo hutsunerik edo udal-deialdien estaldura osoa ondorioztatzen.
+
 ## Abárzuza / Abartzuza: udalaren iragarki-taularen berrikuspena
 
 2026-11-27an [udal-webgunea](https://www.abarzuza.es/),
