@@ -14612,14 +14612,16 @@
     "name": "Labastida",
     "territory": "Euskadi",
     "province": "Araba / Álava",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "01028",
     "aliases": [
       "Labastida/Bastida"
     ],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "labastida-auxiliar-2019"
+    ],
+    "note": "2019ko administrari laguntzaile C2aren plaza historikoaren oinarriak, zuzenketa eta BOEko deialdia egiaztatu dira. Konektoreak deialdi hori bakarrik estaltzen du; 2025eko udal lan-poltsaren oinarriak ez dira zuzenean eskuragarri eta gainerako prozesuak berrikusteko daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.814Z",
@@ -14636,13 +14638,21 @@
       "outcome": "source-access-limited",
       "note": "The municipal site identifies its electronic notice board at https://labastida.egoitzaelektronikoa.eus/board. The current site navigation has no dedicated employment section; its Impresos page lists forms but no selection bases. BOTHA 130/2025, notice 2025-03302 (https://www.araba.eus/BOTHA/Boletines/2025/130/2025_130_03302_C.pdf), verifies a historical auxiliary-administrative temporary employment pool and directs readers to the municipal website for the full bases. A search-indexed copy of those signed bases exists at https://www.labastida.eus/index.php/es/tramites/impresos?download=65%3Abases-bolsa-de-trabajo-auxiliar-administrativo, but a direct request now returns an Acceso Usuarios HTML page instead of the PDF; the current Impresos listing does not link it. The notice board showed only an irrigation-community meeting announcement on 2026-12-04, and its robots.txt disallows /board. No live public call with accessible municipal selection documents or crawlable municipal listing was verified, so no direct scraper was added. This snapshot does not establish an absence of vacancies or full archive coverage."
     },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20",
+      "outcome": "historical-call-verified-partial",
+      "basesUrl": "https://www.araba.eus/botha/Boletines/2019/059/2019_059_01472_C.pdf",
+      "correctionUrl": "https://www.araba.eus/botha/Boletines/2019/100/2019_100_02776_C.pdf",
+      "boeUrl": "https://boe.es/boe/dias/2019/09/10/pdfs/BOE-A-2019-12938.pdf",
+      "note": "BOTHA 59/2019 (2019-01472) publishes the full bases and 20-topic syllabus for one C2 auxiliary administrative post in Labastida, free opposition. BOTHA 100/2019 (2019-02776) corrects the post-selection document period, topic 19 and an application-submission clause. BOE-A-2019-12938 confirms the call and a 20-working-day application window from 2019-09-10. All three official PDFs were downloaded and SHA-256 checked. This is a closed historical call, not evidence of a current vacancy. The separate 2025 pool still lacks directly accessible municipal bases; the municipal board remains disallowed by robots.txt. No 2026 municipal hiring call with accessible bases was verified in this review, and coverage remains partial."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
+      "auditedAt": "2026-12-20",
       "calls": 1,
       "sourceIds": [
-        "euskadi"
+        "labastida-auxiliar-2019"
       ],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "matching": "Focused inventory audit of the verified 2019 Labastida auxiliary administrative call. Partial presence only, not complete municipal employment coverage."
     }
   },
   {
