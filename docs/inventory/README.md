@@ -5180,6 +5180,21 @@ ez da egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu; zuzeneko
 estaldura `pending` da. Aurreko zero bat-etortzeak eta BONen azken 90 eguneko
 jarraipenak ez dute lanposturik eza frogatzen.
 
+2026-12-20ko jarraipenean [udalaren webgunea](http://www.ezcaroz.es/)
+HTTP bidez eskuratu da (200; SHA-256:
+`8f3c9e7ba70e9cdbfc4ac853a5abdd7d265d17bab1f465fec09cd2c32cebee88`).
+Webguneak Ezcározko Udala identifikatzen du. [Argitalpenen mapa](http://www.ezcaroz.es/post-sitemap.xml)
+(HTTP 200; SHA-256:
+`3871a7c316d3645614f129146f01b553f51365db0fc9c12642f3b8b7cda13bc4`)
+aztertuta, enpleguarekin lotutako argitalpenek 2022ko **udalen elkargoaren**
+prozesua eta haren emaitzak aipatzen dituzte, ez udalaren deialdi bereizi bat.
+Webguneak [udalaren egoitza eta iragarki-taula](https://ezcaroz.sedipualba.es/tablondeanuncios/)
+estekatzen ditu, baina egoitzaren HTTPS ziurtagiriaren baliozkotzeak huts egin
+du; ez da saihestu, eta taulako edukia ezin izan da egiaztatu. Webgunearen
+HTTPS bertsioak ere ziurtagiri-errorea ematen du. Ez da udalaren deialdi
+bereizirik edo haren hautaketa-agiri ofizialik egiaztatu; estaldura `pending`
+da oraindik. Argitalpenen mapa berrikusteak ez du deialdirik eza frogatzen.
+
 ## Ezkurra: udal-elkargoaren iragarkia, oinarriak ezin eskuratu
 
 2026-11-30ean [Nafarroako tokiko entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2104)
