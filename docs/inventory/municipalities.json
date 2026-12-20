@@ -1711,12 +1711,14 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T07:18:52Z",
-      "url": "https://sedeelectronica.aria.es/",
-      "outcome": "official-office-board-robots-excluded-main-site-unavailable",
+      "reviewedAt": "2026-12-20T12:00:44Z",
+      "url": "http://www.aria.es/",
+      "outcome": "verified-closed-joint-call-http-only-board-robots-excluded",
       "boardUrl": "https://sedeelectronica.aria.es/tablondeanuncios/",
       "robotsUrl": "https://sedeelectronica.aria.es/robots.txt",
-      "note": "The official ARIA electronic-office homepage was accessible and identifies ARIA (P3103300D), with a public notice-board link. Its robots.txt was retrieved (HTTP 200) and explicitly disallows /tablondeanuncios, so no board documents were crawled or used as call evidence. The directory-listed www.aria.es homepage timed out in the web fetch and reset the direct connection; no municipal employment archive could be verified there. A search-indexed 2024 Garralda-Aria joint secretary-intervention candidate-list PDF is historical and its selection bases could not be retrieved directly, so it is not treated as an open Aria call. No call with accessible official selection documents was verified; no scraper or catalogue record was added. Pending does not mean no vacancies and this is not complete coverage."
+      "callUrl": "http://www.garralda.es/noticias/condicionado-para-cubrir-temporalmente-y-en-regimen-administrativo-la-plaza-de-secretaria/",
+      "basesUrl": "http://www.garralda.es/wp-content/uploads/2026/03/BASES-CONVOCATORIA-SECRETARIA-INTERVENCION-IDAZKARITZA-KONTU-HARTZAILETZA-DEIALDIAREN-OINARRIAK-.pdf",
+      "note": "The directory-listed www.aria.es municipal homepage and robots.txt now return HTTP 200; robots.txt excludes only /wp-admin/. Its WordPress sitemap lists two posts, 24 pages and one news item, with no dedicated employment archive or selection notice found. The site still resets direct HTTPS connections. Garralda's official municipal site hosts a 2026-03-17 notice and readable approving resolution and selection bases for the Garralda-Aria joint body's temporary Secretaría/Intervención post; both PDFs returned HTTP 200, with SHA-256 values 36012b1446fab6ec49bd0ece88e8629678013fbff631db2ac9db4eb16084d1da and 937d5f35e65d284d79d98be422de8cc21faedd87b675bda2ae7b7eda178c7bda respectively. The application window closed at 14:00 on 2026-03-26. This joint-body call was already reviewed under Garralda and is not attributed solely to Aria. The verified Garralda documents are served over HTTP only, while OfficialClient accepts HTTPS URLs; no reliable scraper or catalogue record was added. Aria's electronic-office homepage identifies ARIA (P3103300D), but robots.txt explicitly excludes /tablondeanuncios; no board documents were crawled. The search-indexed 2024 Garralda-Aria candidate list remains a distinct historical process with unverified bases. Direct municipal coverage remains pending; this review does not prove absence of other calls."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

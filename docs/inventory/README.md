@@ -3806,25 +3806,34 @@ deialdi indardunik eta haren agiri ofizialik batera egiaztatu. Arguedas
 `pending` mantendu da, scraper eta katalogoko fitxa berririk gabe; horrek
 ez du udalaren artxibo osoa edo lanpostu hutsik eza frogatzen.
 
-## Aria: egoitza ofizialaren iragarki-taula arakatzea baztertuta
+## Aria: 2026ko Garralda–Aria deialdia egiaztatuta, udal-webguneak HTTPz soilik
 
-2026-11-29an [Ariako egoitza elektronikoaren hasiera-orria](https://sedeelectronica.aria.es/)
-eskuratu da. ARIA eta P3103300D identifikatzen ditu, eta
-[iragarki-taulara](https://sedeelectronica.aria.es/tablondeanuncios/) esteka
-argitaratzen du. Hala ere, egoitzako
-[`robots.txt`](https://sedeelectronica.aria.es/robots.txt) fitxategia zuzenean
-eskuratu da (HTTP 200), eta `/tablondeanuncios` bidea esplizituki baztertzen du.
-Ez da taulako agiririk arakatu edo deialdiaren froga gisa erabili.
+2026-12-20an direktorio ofizialak aipatutako [Ariako udal-webgunearen HTTP
+hasiera-orria](http://www.aria.es/) eta [`robots.txt`](http://www.aria.es/robots.txt)
+eskuratu dira (HTTP 200). Azkenak `/wp-admin/` soilik baztertzen du. WordPress
+sitemapak bi sarrera, 24 orri eta albiste bakarra zerrendatzen ditu; ez da
+enplegu-artxibo berezirik edo hautaketa-iragarkirik aurkitu bertan. HTTPS
+konexioak oraindik berrezartzen dira.
 
-Direktorio ofizialak aipatutako `www.aria.es` webgunearen hasiera-orriak
-denbora-muga gainditu du web kontsultan, eta zuzeneko konexioa berrezarri du;
-ezin izan da bertako enplegu-artxiborik egiaztatu. Garralda–Aria elkarteko
-idazkari-kontuhartzailearen 2024ko hautagai-zerrendaren PDF ofiziala
-bilaketa-indizean ageri da, baina agiria eta hautaketa-oinarriak ezin izan dira
-zuzenean eskuratu. Ez da egungo deialditzat hartu. Deialdi bat eta haren
-hautaketa-agiri ofizial eskuragarriak ezin izan dira batera egiaztatu; Aria
-`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe. Horrek ez du
-lanpostu hutsik eza edo udal-enpleguaren estaldura osoa frogatzen.
+[Garraldako udalaren 2026-03-17ko iragarkiak](http://www.garralda.es/noticias/condicionado-para-cubrir-temporalmente-y-en-regimen-administrativo-la-plaza-de-secretaria/)
+Garralda–Aria elkartearen idazkaritza-kontuhartzailetzako aldi baterako
+deialdia, [oinarrien onespen-ebazpena](http://www.garralda.es/wp-content/uploads/2026/03/RESOLUCION-APROBACION-BASES-OINARRIAK-ONARTZEKO-EBAZPENA.pdf)
+eta [hautaketa-oinarriak](http://www.garralda.es/wp-content/uploads/2026/03/BASES-CONVOCATORIA-SECRETARIA-INTERVENCION-IDAZKARITZA-KONTU-HARTZAILETZA-DEIALDIAREN-OINARRIAK-.pdf)
+lotzen ditu. Bi PDFak zuzenean irakurri dira (HTTP 200), hurrenez hurren
+`36012b1446fab6ec49bd0ece88e8629678013fbff631db2ac9db4eb16084d1da`
+eta `937d5f35e65d284d79d98be422de8cc21faedd87b675bda2ae7b7eda178c7bda`
+SHA-256 balioekin. Eskabide-epea 2026-03-26ko 14:00etan amaitu zen. Deialdi
+bateratu hori Garraldaren berrikuspenean jasota zegoen; ez zaio Ariari soilik
+esleitu. Udal-iturriek agiriak HTTPz soilik ematen dituzte eta `OfficialClient`-ek
+HTTPS eskatzen duenez, ez da scraper edo katalogoko fitxa berririk gehitu.
+
+[Ariako egoitza elektronikoak](https://sedeelectronica.aria.es/) ARIA eta
+P3103300D identifikatzen ditu, baina egoitzako
+[`robots.txt`](https://sedeelectronica.aria.es/robots.txt) fitxategiak
+`/tablondeanuncios` baztertzen du; ez da taulako agiririk arakatu. Bilaketa-indizeko
+2024ko Garralda–Aria hautagai-zerrenda beste prozesu historiko bat da, eta haren
+oinarriak ez dira egiaztatu. Aria `pending` mantendu da: berrikuspenak ez du
+beste deialdirik edo lanpostu hutsik eza frogatzen.
 
 ## Aribe: udalaren webgunea ezin eskuratu
 
