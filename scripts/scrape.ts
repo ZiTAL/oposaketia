@@ -246,6 +246,7 @@ import {scrapeOlazti} from './scrapers/olazti';
 import {scrapeOliteMusic2023} from './scrapers/olite-music-2023';
 import {scrapeValtierraGaita2025} from './scrapers/valtierra-gaita-2025';
 import {scrapeOlzaGardening2025} from './scrapers/olza-gardening-2025';
+import {scrapeCortesAdmin2025} from './scrapers/cortes-admin-2025';
 import {scrapeTorralbaSecretary2024} from './scrapers/torralba-secretary-2024';
 import {scrapeAsparrenaSecretary2024} from './scrapers/asparrena-secretary-2024';
 import {scrapeAsparrenaSecretary2026} from './scrapers/asparrena-secretary-2026';
@@ -424,6 +425,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'olite-music-2023':()=>scrapeOliteMusic2023(client,now),
           'valtierra-gaita-2025':()=>scrapeValtierraGaita2025(client,now),
           'olza-gardening-2025':()=>scrapeOlzaGardening2025(client,now),
+          'cortes-admin-2025':()=>scrapeCortesAdmin2025(client,now),
           'torralba-secretary-2024':()=>scrapeTorralbaSecretary2024(client,now),
           'asparrena-secretary-2024':()=>scrapeAsparrenaSecretary2024(client,now),
           'asparrena-secretary-2026':()=>scrapeAsparrenaSecretary2026(client,now),
