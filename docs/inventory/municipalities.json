@@ -5798,7 +5798,7 @@
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-itxurako webgunean agertzen diren 2025eko deialdia eta oinarriak Esca-Salazarko Mankomunitatearenak dira, ez Gardeko Udalarenak. Udalaren berezko deialdiak eta agiriak egiaztatzeko daude; zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-itxurako webgunean agertzen diren 2025eko deialdia eta oinarriak Esca-Salazarko Mankomunitatearenak dira, ez Gardeko Udalarenak. Pirinioetako enplegu atariak Gardeko Udalaren 2026ko zerbitzu anitzeko langilearen eskaintza historikoa jasotzen du, baina udalaren hautaketa-agiri ofizialak ezin izan dira egiaztatu. Zuzeneko estaldura pending da.",
     "aliases": [
       "Garde"
     ],
@@ -5819,11 +5819,11 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T23:06:10Z",
+      "reviewedAt": "2026-12-20T23:18:32Z",
       "url": "https://ayuntamientodegarde.es/",
-      "outcome": "other-employer-call-only",
-      "note": "The Navarra local-entity registry identifies Garde as municipality 1130000 (NIF P3111200F) and lists www.garde.es. That directory host returned proxy HTTP 502; the municipality-branded ayuntamientodegarde.es page was readable through search indexing but direct requests to it and its robots.txt were closed by the proxy. Its linked garde.sedelectronica.es home page returned HTTP 200 and identified Garde (SHA-256 2ef525a566831be2e3328f12dd7a9171ada24e6d20a34f67d4dcd388191300c9); its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and disallows paths beyond the home and info pages. The municipality-branded page links a June 2025 public announcement and 14-page selection bases, both explicitly for Mancomunidad de R.S. Esca-Salazar, not the Garde council. The bases' application date was 2025-07-05; this historical call must not be assigned to Garde or represented as open. No Garde municipal staff call with official selection documents was verified. Keep direct coverage pending; zero catalogue matches and limited bulletin monitoring do not establish absence of vacancies.",
-      "error": "The directory-listed host and the alternative municipality-branded host could not be fetched directly; the identified electronic seat restricts crawling of its notice paths."
+      "outcome": "historical-municipal-listing-without-official-documents",
+      "note": "The Navarra local-entity registry identifies Garde as municipality 1130000 (NIF P3111200F) and lists www.garde.es; that directory host still returned proxy HTTP 502 on follow-up. The municipality-branded https://ayuntamientodegarde.es/ home page now returned HTTP 200 directly, but its current content did not link a Garde council staff call or selection documents. The previously indexed June 2025 announcement and bases on that site explicitly concern Mancomunidad de R.S. Esca-Salazar, not Garde council. A newly found Portal de Empleo del Pirineo listing, https://empleo.gupirinioa.eus/es/ofertas-de-empleo/view/397, states it was published by Ayuntamiento de Garde for one six-month empleado/a de servicios múltiples role, with applications due 2026-05-20. The listing is past its deadline, supplies no linked official selection document, and returned HTTP 403 to direct requests here; it was readable through search indexing. The linked municipal electronic seat returned HTTP 404 for /Info.0, while its robots.txt disallows notice paths beyond the home and info pages. No official Garde selection document for the 2026 listing was verified, so it cannot support a scraper or be represented as open. Keep direct coverage pending; zero catalogue matches and limited bulletin monitoring do not establish absence of vacancies.",
+      "error": "The directory-listed host returned proxy HTTP 502, the employment portal returned HTTP 403 directly, and the municipal electronic seat restricts crawling of its notice paths; no official selection document for the Garde listing was verified."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
