@@ -2657,6 +2657,23 @@ batera egiaztatu. Abárzuza `pending` mantendu da, scraper edo fitxa berririk
 gabe. Taularen uneko ikuspegiak eta berrikusitako orriek ez dute artxibo osoa
 estaltzen, eta ez dute lanpostu hutsik eza frogatzen.
 
+2026-12-20ko jarraipenean aurreko berrikuspenak oharkabean utzitako bi
+udal-deialdi aurkitu dira [euskarazko udal-artxiboan](https://www.abarzuza.es/eu/inicio/):
+[bi peoiren albistea](https://www.abarzuza.es/eu/contratacion-2-peones-2/) eta
+[bi soroslerena](https://www.abarzuza.es/eu/contratacion-socorristas-temporada-2026/).
+Lehenak [alkateak sinatutako bandoa](https://www.abarzuza.es/wp-content/uploads/sites/90/2026/05/BANDO-peones.pdf)
+lotzen du; bertan udalak 2026ko udarako bi peoi kontratatzeko deialdia egiten
+du, eta eskaerak maiatzaren 26ko 12:00ak baino lehen aurkezteko dio. Bigarren
+[bandoak](https://www.abarzuza.es/wp-content/uploads/sites/90/2026/05/BANDO-socorristas-26-1.pdf)
+bi sorosleren zerbitzua deitzen du, eta gaztelaniazko testuan maiatzaren 15eko
+12:00etako epea ematen du. Euskarazko zutabeak 2025eko data kontraesankorrak
+ditu; gaztelaniazko testuak eta sinadura digitalak 2026ko deialdia berresten
+dute. Bi PDFak zuzenean eskuratu eta SHA-256 bidez lotu dira scraperrean.
+Bi epeak itxita daude, eta bandoek ez dute gai-zerrendarik edo titulazio
+akademiko zehatzik ematen. Estaldura bi deialdi historikoetara mugatzen da;
+ez du gaurko lanpostu hutsik edo udal-artxibo osoa egiaztatzen. Abárzuza
+`connected-partial` da orain.
+
 ## Abaurregaina / Abaurrea Alta: udal-webgunearen eta haraneko iturriaren berrikuspena
 
 2026-11-27an [udalaren webgunea](https://abaurreagaina.com/),
