@@ -473,12 +473,13 @@
     "name": "ALTSASU / ALSASUA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31010",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "altsasu-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -513,10 +514,16 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-23T13:24:22.000Z",
+      "reviewedAt": "2026-12-20T00:00:00.000Z",
       "url": "https://www.altsasu.net/actualidad/ofertas-de-empleo-publico/",
-      "outcome": "robots-blocked",
-      "note": "The municipal jobs page currently links to sedeelectronica.alsasua.net/carpetaciudadana/tramite.aspx?idtramite=11221, which disallows the scraper in robots.txt. The municipality's 2026-11-12 news article verifies the educator/a infantil deadline of 2026-11-25 and links to BON 2026/221; that legal notice is already represented by bon-local, so no duplicate municipal call is created. Direct municipal portal coverage remains pending."
+      "outcome": "accessible-partial-duplicate-call",
+      "note": "The municipal jobs page and current sede link to trámite 11250 return HTTP 200; the sede robots.txt does not disallow /carpetaciudadana. That page concerns the same educator/a infantil call published in BON 221/2026, already represented by bon-local. Its generic 'plazo de instancia' field extends into 2027, but the page text expressly says applications ended on 2026-11-25; no duplicate or reopened call is inferred. The earlier linked trámite 11221 is no longer on the jobs page. Direct portal coverage remains partial."
+    },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20T00:00:00.000Z",
+      "url": "https://www.altsasu.net/wp-content/uploads/2026/03/Condicionado-contratacion-personas-desempleadas-SEFYCU-289709.pdf",
+      "outcome": "connected-partial",
+      "note": "A previously missed municipal call is verified from the official five-page PDF (HTTP 200; SHA-256 39e954392101daee517cebcb770ac2a52c63450fc00c8e172adfa656b879dbca), expediente 279822R: four temporary officials and four temporary labourers for six months, with registration through the Altsasu employment office ending 2026-03-31. The PDF states EGB or equivalent for officials and a B driving licence for one official post; it refers other particular requirements to the employment-office offers. The municipality's June 2026 results news page is indexed but now returns HTTP 404. The narrow PDF scraper records two closed role records, no syllabus or current vacancy. It does not cover other municipal calls or prove complete portal coverage."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

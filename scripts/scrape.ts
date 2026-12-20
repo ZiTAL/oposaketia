@@ -204,6 +204,7 @@ import {scrapeZiordiaStabilization2022} from './scrapers/ziordia-stabilization-2
 import {scrapeArguedasStabilization2022} from './scrapers/arguedas-stabilization-2022';
 import {scrapeUrdazubiStabilization2022} from './scrapers/urdazubi-stabilization-2022';
 import {scrapeUrdiainStabilization2022} from './scrapers/urdiain-stabilization-2022';
+import {scrapeAltsasuServices2026} from './scrapers/altsasu-services-2026';
 import {scrapeLuzaideCleaner2022} from './scrapers/luzaide-cleaner-2022';
 import {scrapeBeraCleaning2026} from './scrapers/bera-cleaning-2026';
 import {scrapeUrraulAltoStabilization2022} from './scrapers/urraul-alto-stabilization-2022';
@@ -657,6 +658,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'arguedas-stabilization-2022':()=>scrapeArguedasStabilization2022(client,now),
           'urdazubi-stabilization-2022':()=>scrapeUrdazubiStabilization2022(client,now),
           'urdiain-stabilization-2022':()=>scrapeUrdiainStabilization2022(client,now),
+          'altsasu-services-2026':()=>scrapeAltsasuServices2026(client,now),
           'luzaide-cleaner-2022':()=>scrapeLuzaideCleaner2022(client,now),
           'boucau-ccas':()=>scrapeBoucauCcas(client,now),
           'bera-cleaning-2026':()=>scrapeBeraCleaning2026(client,now),
