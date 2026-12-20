@@ -1425,16 +1425,17 @@
     "name": "ARCE / ARTZI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31028",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "arce-admin-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Arce-Artzibarko udalaren 2026ko administrari ofizialaren deialdia eta bi PDF ofizial egiaztatu dira. Scraper-ak prozesu historiko hori bakarrik estaltzen du; beste udal-deialdien estaldura partziala da.",
     "aliases": [
       "Arce / Artzi"
     ],
@@ -1447,10 +1448,12 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T02:18:20Z",
-      "url": "https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/20152",
-      "outcome": "official-selection-documents-robots-excluded",
-      "note": "Navarra's official employment portal returned HTTP 200 for offer 15/2026/005714, Oficial Administrativo/a, displaying 2026-11-27 to 2026-12-11 for shared work in Arce, Longuida and Oroz-Betelu. It names AYUNTAMIENTO DEL VALLE DE ARCE as employer and gives an application deadline of 2026-12-11 at 14:30, with instructions to apply under the call's bases rather than the portal's CV button. Its bases short link https://bit.ly/4jGrgT6 redirects to an official arce.sedelectronica.es/preview-document/ page, but that host's robots.txt excludes the document path; the bases and their requirements were not read or verified. The municipal website redirected to valledearce.com, which returned HTTP 503 during direct review. A separately indexed official PDF for a similar shared administrative list is dated 2019 and has a 2019 deadline, so it cannot be used as the 2026 bases. No scraper or catalogue call is added without verification of the current official selection document. Direct municipal coverage remains pending; this review does not establish complete coverage or absence of other calls."
+      "reviewedAt": "2026-12-20T11:16:34Z",
+      "url": "https://valledearce.com/convocatoria-para-lista-de-administrativo-mediante-concurso-oposicion/",
+      "outcome": "official-municipal-call-and-documents-verified",
+      "documentUrl": "https://valledearce.com/wp-content/uploads/2026/12/CONVOCATORIA-PARA-LA-CONSTITUCION-DE-UNA-LISTA-DE-ASPIRANTES-Y-LA-CONTRATACION-TEMPORAL_OFICIAL-ADMINISTRATIVO-A_2026.pdf",
+      "documentSha256": "ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d",
+      "note": "The municipal notice, published 2026-12-01, and its linked 16-page bases and one-page application form returned HTTP 200. The bases verify one temporary C-level Oficial Administrativo/a vacancy and a substitution list, Arce-Artzibar as employer for shared work with Longuida and Oroz-Betelu, Bachiller or second-degree vocational training or equivalent, mandatory B2 Basque, and 14 syllabus topics in Annex II. The application form SHA-256 is 7b528bb45d3b50548bad43f64b23a6b43636c66682ec5183161e6fcbde969b42. A municipal provisional-admissions notice dated 2026-12-14 confirms the application phase has ended. The bases say fourteen calendar days after municipal publication, while Navarra employment offer 15/2026/005714 gave 2026-12-11 at 14:30; no absolute deadline is asserted because these conflict. The electronic-office preview remains robots-excluded, but the municipal PDFs are directly available and its robots.txt allows their paths. The scraper covers only this call and its municipal PDFs, not the full notice board, other calls, or future validity of the list."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
