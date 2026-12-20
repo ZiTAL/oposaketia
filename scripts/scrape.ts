@@ -8,6 +8,7 @@ import { scrapeEuskadi } from './scrapers/euskadi';
 import { scrapeNavarra } from './scrapers/navarra';
 import {scrapeAberinBricklayer2020} from './scrapers/aberin-bricklayer-2020';
 import {scrapeArellanoPeons2025_2026} from './scrapers/arellano-peons-2025-2026';
+import {scrapeArronizMusic2025} from './scrapers/arroniz-music-2025';
 import { scrapeCdg64 } from './scrapers/cdg64';
 import { scrapeEitb } from './scrapers/eitb';
 import { scrapeAraba } from './scrapers/araba';
@@ -408,6 +409,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
         const extractors:Record<string,()=>Promise<Call[]>>={
           'aberin-bricklayer-2020':()=>scrapeAberinBricklayer2020(client,now),
           'arellano-peons-2025-2026':()=>scrapeArellanoPeons2025_2026(client,now),
+          'arroniz-music-2025':()=>scrapeArronizMusic2025(client,now),
           olazti:()=>scrapeOlazti(client,now),
           'olite-music-2023':()=>scrapeOliteMusic2023(client,now),
           'valtierra-gaita-2025':()=>scrapeValtierraGaita2025(client,now),

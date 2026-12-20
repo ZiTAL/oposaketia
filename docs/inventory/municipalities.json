@@ -1839,16 +1839,17 @@
     "name": "ARRÓNIZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31036",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "arroniz-music-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2025eko musika-irakasleen aldi baterako zerrenden udal-deialdi historikoa BONen eta udal-oinarrietan egiaztatua; egungo lanpostu hutsak eta gainerako deialdiak ez daude egiaztatuta.",
     "aliases": [
       "Arróniz"
     ],
@@ -1868,18 +1869,20 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-20T12:10:10.499Z",
+      "calls": 1,
+      "sourceIds": [
+        "arroniz-music-2025"
+      ],
+      "matching": "Focused live scraper and inventory audit of this one verified historical municipal call. Partial presence only; the full catalogue and municipal notices were not re-audited."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T10:19:29Z",
+      "reviewedAt": "2026-12-20T12:10:30Z",
       "url": "https://www.arroniz.org/es/ayuntamiento/tablon-de-anuncios.html",
-      "outcome": "municipal-board-reviewed-selection-document-tls-unverified",
+      "outcome": "municipal-music-call-bases-verified-partial-coverage",
       "officeUrl": "https://arroniz.sedipualba.es/",
       "robotsUrl": "https://arroniz.sedipualba.es/robots.txt",
-      "note": "The directory-listed municipal notice board is public and paginated. Page 5 lists a 2025-02-14 municipal temporary music-teacher selection notice; the official BON 2025/40 index also identifies that call (https://bon.navarra.es/es/anuncio/-/texto/2025/40/20). Its linked municipal bases PDF (https://www.arroniz.org/documents/271_PUBLICACION+WEB+CONVOCATORIA.pdf) returned a PDF only when local TLS verification was disabled; the web fetch followed the link but received the site's error page. The PDF is therefore not treated as an authenticated selection document for a scraper. The 2026 auxiliary-administrator and accounting PDFs on page 1 point to LASEME private employment offers in the Estella area, not municipal vacancies. The electronic office identifies ARRÓNIZ and P3103600G, but its robots.txt disallows /tablondeanuncios, which was not crawled. No municipal call was added to the catalogue. Pending does not establish that no vacancies exist or that the board and BON archive are fully covered."
+      "note": "The official municipal board is public and paginated. On 2026-12-20, pages 1–5 were reviewed; page 5 links the 2025-02-14 municipal temporary music-teacher call. BON 40/2025 (https://bon.navarra.es/es/anuncio/-/texto/2025/40/20) confirms the Arróniz call for saxophone, percussion, guitar and singing and links the municipal bases. The linked PDF (https://www.arroniz.org/documents/271_PUBLICACION+WEB+CONVOCATORIA.pdf) returned HTTP 200 as a PDF over verified HTTPS, SHA-256 f7cbca5533d110d5dceb28503365391b4017a5176c4d09d7c2ea23a0f3066518. It contains signed municipal bases for temporary part-time teaching lists, level B, and a relative 15-calendar-day application period. The text refers to an annexed qualifications table, but the published annex I is an application form and no such table is present; no qualification or absolute deadline is extracted. No exam syllabus is published. The 2026 board employment advertisements in this reviewed range concern other employers, including LASEME private offers and Mancomunidad de Montejurra, and are not Arróniz municipal calls. The electronic-office robots.txt previously disallowed /tablondeanuncios, which was not crawled. The arroniz-music-2025 scraper covers only this closed historical call; the current validity of its lists, vacancies, and complete municipal coverage remain unverified."
     }
   },
   {
