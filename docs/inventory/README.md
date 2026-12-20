@@ -4032,6 +4032,12 @@ izena emateko aukerak berrikusteko daude. Aurreko katalogo-auditoriako
 lau `euskadi` fitxak bere horretan mantentzen dira; konektore berria ez da
 tokiko katalogora inportatutzat aurkezten.
 
+## Azuelo: 2022ko udaleko zerbitzu anitzeko peoia
+
+2026-12-20an Azueloko [egonkortze-orria](https://ayuntamientodeazuelo.com/proceso-de-estabilizacion/) udalaren WordPress API ofizialaren bidez irakurri da (HTTP 200; artikuluaren URL zuzenak HTTP 403 eman du). Orriak [BON 2022/237/3ko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2022/237/3) lotzen ditu. BON zuzenean eskuratu da TLS egiaztatuta (HTTP 200; SHA-256 `a38aabbd142e276256a9b11085b3472b6f4c3236f16087c019ae6f9fc593f2f6`). I. eranskinak Azueloko Udalaren zerbitzu anitzeko peoi lan-kontratudun finkoaren plaza bakarra zehazten du, % 33ko lanaldian, Eskola Graduatua edo lehen mailako LH eta B gidabaimena eskatuz. Euskara ez da derrigorrezkoa ezta merezimendua ere. Merezimendu-lehiaketa da, oposizio-gairik gabe; 15 egun naturaleko eskaera-epe historikoa itxita dago, azken egun absolutua kalkulatu gabe.
+
+`azuelo-services-2022` konektoreak BONeko deialdi hau bakarrik egiaztatzen du. [2026ko familia-langileen oharra](https://ayuntamientodeazuelo.com/la-mancomunidad-de-servicios-sociales-de-base-de-la-zona-de-los-arcos-convoca-2-plazas-de-trabajador-a-familiar-mediante-oposicion/) Los Arcos inguruko gizarte-zerbitzuen mankomunitateak deitu zuen, ez Azueloko Udalak. [2026ko igerilekuetako peoien](https://ayuntamientodeazuelo.com/wp-content/uploads/2026/04/BANDO-OFERTA-DE-EMPLEO-PEONES-PISCINAS-2026.pdf) eta [sorosleen](https://ayuntamientodeazuelo.com/wp-content/uploads/2026/04/Bando-oferta-empleo-Socorristas-2026.pdf) bandoak Esproncedako alkateak sinatu zituen eta eskaerak bertara bidaltzen zituzten. 2024ko hiru udalen idazkaritza-deialdia `torralba-secretary-2024` konektoreak jasota dauka. Beste udal-deialdiak eta gaurko lanpostu hutsak ez dira estaltzen.
+
 ## Bakaiku: 2023ko zerbitzu anitzetako deialdi historikoa
 
 2026-11-29an [udalaren albistea](https://www.bakaiku.eus/noticias/deialdia-zerbitzu-anitzetako-enplegatu-bat-kontratatzeko-aldi-baterako-lan-kontratudunen-araubidean-izangaien-zerrenda-bat-eratzea-balizko-ordezkapen-baja-edo-errefortzu-beharretarako/) eta hark lotutako

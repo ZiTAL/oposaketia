@@ -175,6 +175,7 @@ import {scrapeCadreita} from './scrapers/cadreita';
 import {scrapeAyegui} from './scrapers/ayegui';
 import {scrapeAzagraAdmin2026} from './scrapers/azagra-admin-2026';
 import {scrapeBakaikuServices2023} from './scrapers/bakaiku-services-2023';
+import {scrapeAzueloServices2022} from './scrapers/azuelo-services-2022';
 import {scrapeEtxarriAux} from './scrapers/etxarri-aux';
 import {scrapeEtxalarCleaner} from './scrapers/etxalar-cleaner-2025';
 import {scrapeEtxauri2026} from './scrapers/etxauri-2026';
@@ -642,6 +643,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           ayegui:()=>scrapeAyegui(client,now),
           'azagra-admin-2026':()=>scrapeAzagraAdmin2026(client,now),
           'bakaiku-services-2023':()=>scrapeBakaikuServices2023(client,now),
+          'azuelo-services-2022':()=>scrapeAzueloServices2022(client,now),
           'etxarri-aux':()=>scrapeEtxarriAux(client,now),
           'etxalar-cleaner-2025':()=>scrapeEtxalarCleaner(client,now),
           'etxauri-2026':()=>scrapeEtxauri2026(client,now),
