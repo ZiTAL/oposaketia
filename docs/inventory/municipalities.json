@@ -3506,14 +3506,18 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T14:15:00Z",
+      "reviewedAt": "2026-12-20T18:05:00Z",
       "url": "https://www.carcastillo.es/category/oferta-de-empleo/",
-      "outcome": "historical-municipal-call-verified-document-host-robots-unavailable",
+      "outcome": "historical-municipal-calls-verified-document-host-robots-unavailable",
       "municipalCallUrl": "https://www.carcastillo.es/convocatoria-oficial-administrativo-2-3/",
       "municipalBasesUrl": "https://st1.carcastillo.es/media/2024/12/Bases-oficial-administrativo-baja-maternal.pdf",
       "municipalBasesSha256": "23885abdca27e6ca3eb8864e1858e8b7465b13d33bc45d2c09b3b8ffd06358f9",
+      "additionalMunicipalCallUrl": "https://www.carcastillo.es/convocatoria-servicios-multiples/",
+      "additionalMunicipalBasesUrl": "https://st1.carcastillo.es/media/2024/06/Convocatoria-servicios-multiples.pdf",
+      "additionalMunicipalBasesSha256": "1e71d90bb1dc3b1ef652e8b403de91eddb49108873ec77d6dac59c22fda1cf8d",
+      "lifeguardNoticeUrl": "https://www.carcastillo.es/socorristas-piscinas-2026/",
       "documentHostRobotsUrl": "https://st1.carcastillo.es/robots.txt",
-      "note": "The municipal call page and its linked, signed seven-page bases were fetched directly over verified HTTPS (HTTP 200). They establish one temporary administrative officer substitution for the Ayuntamiento de Carcastillo, second-degree vocational training or equivalent, an Annex I syllabus, and an application deadline of 2025-01-08 at 14:00; the period is closed. The municipal employment category also publishes 2026 calls and results explicitly attributed to the separate Mancomunidad de Servicios Sociales de Base del Area de Carcastillo; they are not municipal staff calls. The document host's robots.txt returned HTTP 400, which the repository OfficialClient treats as a collection error, so the official PDF cannot be collected by a scraper under the current client policy. No scraper or new catalogue call was added. Direct coverage stays pending; the category and existing aggregate matches do not prove full coverage or absence of other vacancies."
+      "note": "The 2024-12 municipal call page and its linked, signed seven-page bases were fetched directly over verified HTTPS (HTTP 200). They establish one temporary administrative officer substitution for the Ayuntamiento de Carcastillo, second-degree vocational training or equivalent, an Annex I syllabus, and an application deadline of 2025-01-08 at 14:00; the period is closed. Follow-up on 2026-12-20 also verified the municipal 2024-06-06 services-multiple call page and linked 12-page bases (HTTP 200; SHA-256 recorded above): one full-time, level D, permanent civil-service post by concurso-oposición, with school graduate/first-degree vocational training or equivalent, class B driving licence, and an Annex II syllabus. Its application period was 30 calendar days after BON publication and is historical; no absolute closing date was inferred. The 2026-03-23 municipal pool lifeguard notice was also fetched (HTTP 200), with applications due 2026-04-17 at 13:00, but its only linked document lists accepted lifeguard qualifications, not selection bases. The municipal employment category also publishes 2026 calls and results explicitly attributed to the separate Mancomunidad de Servicios Sociales de Base del Area de Carcastillo; they are not municipal staff calls. The document host's robots.txt still returns HTTP 400, which OfficialClient treats as a collection error, so the municipal bases PDFs cannot be collected by a scraper under the current client policy. No scraper or new catalogue call was added. Direct coverage stays pending; these pages and existing aggregate matches do not prove full coverage or absence of other vacancies."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

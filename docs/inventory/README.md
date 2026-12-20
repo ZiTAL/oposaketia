@@ -4529,7 +4529,7 @@ batzuen iragarkiak ere baditu. Horregatik, ez da udal-konektorerik edo fitxa
 berririk gehitu. Zuzeneko estaldura `pending` dago eta ez da beste deialdirik
 ez dagoela ondorioztatzen.
 
-## Carcastillo: udalaren deialdi historikoa egiaztatuta, bilketa automatikoaren muga
+## Carcastillo: udalaren deialdi historikoak egiaztatuta, bilketa automatikoaren muga
 
 2026-11-30ean [udalaren enplegu-kategoria](https://www.carcastillo.es/category/oferta-de-empleo/)
 eta [2024-12-27ko administrari-ofizialaren deialdi-orria](https://www.carcastillo.es/convocatoria-oficial-administrativo-2-3/)
@@ -4552,6 +4552,22 @@ gisa tratatzen du, eta oinarri PDFaren bilketa automatikoa gelditzen da.
 Horregatik, ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko
 estaldura `pending` dago; hiru fitxako aurreko bat-etortze agregatuak ere ez
 du udal-deialdien estaldura osoa frogatzen.
+
+2026-12-20ko jarraipenean [2024-06-06ko zerbitzu anitzeko langilearen udal-deialdia](https://www.carcastillo.es/convocatoria-servicios-multiples/)
+eta hark lotutako [12 orrialdeko oinarriak](https://st1.carcastillo.es/media/2024/06/Convocatoria-servicios-multiples.pdf)
+zuzenean egiaztatu dira (HTTP 200; SHA-256:
+`1e71d90bb1dc3b1ef652e8b403de91eddb49108873ec77d6dac59c22fda1cf8d`).
+Oinarriek udalaren lanaldi osoko D mailako funtzionario-plaza bat, eskola-graduatua
+edo lehen mailako Lanbide Heziketa edo baliokidea, B gidabaimena eta II.
+eranskineko gai-zerrenda jasotzen dituzte. Eskaera-epea BONen argitaratu eta
+hurrengo egunetik 30 egun naturalekoa zen; deialdia historikoa da, eta ez da
+azken egun zehatzik ondorioztatu. [2026ko igerilekuetako sorosleen udal-iragarkia](https://www.carcastillo.es/socorristas-piscinas-2026/)
+ere egiaztatu da (HTTP 200; eskaera-epea 2026-04-17ko 13:00etan bukatu zen),
+baina lotutako agiri bakarra onartutako sorosle-titulazioen zerrenda da, ez
+hautaketa-oinarriak. Dokumentuen ostalariaren `robots.txt` fitxategiak berriz
+HTTP 400 itzuli du; beraz, udal PDFak ezin dira bildu egungo `OfficialClient`
+bezeroarekin. Ez da scraper edo katalogoko fitxa berririk gehitu, eta zuzeneko
+estaldurak `pending` jarraitzen du.
 
 ## Cascante: 2026ko bi oposizio-oinarri egiaztatuta, egoitzako taula ezin arakatu
 
