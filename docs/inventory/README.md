@@ -1,5 +1,30 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Los Arcos: 2025eko administrari-ofizialen aldi baterako zerrenda (2026-12-20)
+
+[Udalaren deialdi-orriak](https://www.losarcos.es/noticias/convocatoria-para-la-constitucion-a-traves-de-pruebas-selectivas-de-una-relacion-de-aspirantes-al-desempeno-mediante-contratacion-temporal-del-puesto-de-trabajo-de-oficial-administrativo-para-el/)
+[2025-01-21eko sinatutako oinarriak eta 14 gaiko programa](https://www.losarcos.es/wp-content/uploads/2025/01/Bases_Lista_Sustitucion_Oficial_Administrativo_-_SEFYCU_134383.pdf)
+lotzen ditu (HTTP 200; SHA-256:
+`c74c7545854e5360f30d366043d8ca48b52af13a6352cc7937e6ff1c3f734699`).
+[37/2025 ebazpen sinatuak](https://www.losarcos.es/wp-content/uploads/2025/01/Resolucion_N_37_de_24012025_Resolucion_aclaracion_correccion_bases_tema_10_convocatoria_temporal_ofi.pdf)
+(HTTP 200; SHA-256:
+`1708f4438a9fc373ec55fd41e7bfc746eede56b3b2fd245794608ec4508a52a9`)
+10. gaiko «Capítulo I» muga ezabatzen du. Udalaren `robots.txt`-ek bideak
+baimentzen ditu.
+
+Deialdiak udalaren C mailako administrari-ofizialen aldi baterako hautagaien
+zerrenda eratzen du, hautaketa-proben bidez. Batxilergoa, bigarren mailako
+Lanbide Heziketa edo baliokidea eta enplegu-eskatzaile edo enplegu-hobekuntzako
+egoera eskatzen ditu. Eskabideak 2025-01-31ko 13:00 arte onartzen ziren;
+epea amaituta dago. Ez da plaza finko kopururik ondorioztatu. Ez da zerrendaren
+gaur egungo indarraldia egiaztatu.
+
+`los-arcos-admin-pool-2025` konektoreak deialdi historiko hori soilik jasotzen
+du, udal-orrian bi agiriak lotuta daudela eta PDFen hashak egiaztatuz. Aurreko
+aurkikuntza Mancomunidad de Servicios Sociales de Base erakundearen deialdia da,
+ez udal honen plaza. Ez dira beste udal-deialdiak edo egungo lanpostu hutsak
+egiaztatu; zuzeneko estaldura partziala da.
+
 ## Arano: 2022ko administrari laguntzailearen egonkortzea (2026-12-20)
 
 [Udalaren enplegu-orriak](https://arano.eus/enplegua/)

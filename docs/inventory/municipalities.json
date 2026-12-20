@@ -1515,6 +1515,13 @@
       "outcome": "requires-format-review",
       "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
     },
+    "employmentReview": {
+      "reviewedAt": "2026-12-20",
+      "url": "https://www.losarcos.es/noticias/convocatoria-para-la-constitucion-a-traves-de-pruebas-selectivas-de-una-relacion-de-aspirantes-al-desempeno-mediante-contratacion-temporal-del-puesto-de-trabajo-de-oficial-administrativo-para-el/",
+      "outcome": "verified-call",
+      "sourceId": "los-arcos-admin-pool-2025",
+      "note": "The municipal page links signed bases for a 2025 temporary official administrative staff list and Resolution 37/2025 correcting syllabus topic 10. Both PDFs were directly accessible (HTTP 200) and checked by SHA-256. Applications closed at 13:00 on 31 January 2025; no fixed posts or current list validity are inferred. The earlier discovery candidate concerns the separate Mancomunidad de Servicios Sociales de Base, so its employmentPageReview remains distinct. This single historical call does not establish complete municipal coverage or current vacancies."
+    },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
