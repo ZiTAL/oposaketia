@@ -2744,16 +2744,17 @@
     "name": "BERBINZANA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31053",
     "type": "municipality",
     "sourceIds": [
+      "berbinzana-admin-2023",
       "navarra",
       "lanbide"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2023ko administrari laguntzailearen udal-deialdi historikoa BONeko oinarriekin eta titulazio-zuzenketarekin egiaztatua. Prozesua itxita dago; egoitzako taularen eta geroko udal-deialdien estaldura falta da.",
     "aliases": [
       "Berbinzana"
     ],
@@ -2780,10 +2781,21 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T02:17:37Z",
+      "reviewedAt": "2026-12-20",
       "url": "https://sedeelectronica.berbinzana.es/default.aspx",
-      "outcome": "official-homepage-verified-board-robots-disallowed-no-municipal-call-verified",
-      "note": "The Navarra local-entity directory directly lists www.berbinzana.info as the municipal website, but its HTTPS connection reset. The electronic office home page was retrieved with verified TLS (HTTP 200) and identifies BERBINZANA (P3105300B). Its notice preview includes a 2026-11-18 technical-office job explicitly naming the separate public company Servicios Arga Valdizarbe Arga, plus a subsidiary employment-pool notice whose title does not identify the employer or position. The office robots.txt disallows /tablondeanuncios and all subpaths, so the notice details and official selection documents were not crawled. No Berbinzana municipal selection call, deadline, requirements or syllabus was verified. Keep direct employment coverage pending; do not infer absence of vacancies."
+      "outcome": "historical-municipal-bon-bases-and-correction-verified-board-robots-disallowed",
+      "note": "On 2026-12-20 the official BON bulletin 233/2023 and its article 10 verified an Ayuntamiento de Berbinzana call for one fixed-labour level-D auxiliary-administrative post, a temporary hiring list, thirty calendar days for applications and a 16-topic syllabus. BON 259/2023 article 93 corrected the original academic requirement to Graduado en ESO, Graduado Escolar, first-level vocational education or equivalent. This is a closed historical process; the new scraper covers only these two official notices. The Navarra local-entity directory lists www.berbinzana.info as the municipal website, but its HTTPS connection still resets. The electronic-office home page identifies BERBINZANA (P3105300B) and still previews two 2026-11-18 employment-looking notices: one expressly belongs to the separate company Servicios Arga Valdizarbe Arga; the other does not identify employer or position. The office robots.txt still disallows /tablondeanuncios and all subpaths, so those notice details and documents were not crawled. No newer Berbinzana municipal selection call was verified; present vacancies and later calls remain unconfirmed.",
+      "directBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/233/10",
+      "correctionUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/259/93",
+      "robotsUrl": "https://sedeelectronica.berbinzana.es/robots.txt"
+    },
+    "directSourceEvidence": {
+      "auditedAt": "2026-12-20",
+      "calls": 1,
+      "sourceIds": [
+        "berbinzana-admin-2023"
+      ],
+      "matching": "Focused inventory audit against the single Berbinzana 2023 official-BON call export; this proves partial presence only and is not a whole-catalogue total."
     }
   },
   {

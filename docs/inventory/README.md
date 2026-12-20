@@ -4218,9 +4218,19 @@ HTTPS konexioa berrezarri egin da berrikuspen honetan. Zuzeneko estaldura
 taula-zerrendek ez dute frogatzen beste nonbait lanpostu hutsik ez dagoenik,
 ezta artxibo historikoa osoa denik ere.
 
-## Berbinzana: egoitzako iragarkiak ikusgai, taula robots bidez itxita
+## Berbinzana: 2023ko udal-deialdi historikoa BONen egiaztatua
 
-2026-11-30ean [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0530000)
+2026-12-20an [BONeko 2023ko deialdiaren oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2023/233/10)
+eta [titulazioaren zuzenketa](https://bon.navarra.es/es/anuncio/-/texto/2023/259/93)
+egiaztatu dira. Berbinzanako Udalak D mailako administrari laguntzaile
+lan-kontratudun finko baten oposizioa eta aldi baterako kontratazio-zerrenda
+deitu zituen. Oinarriek 30 egun naturaleko eskaera-epea eta 16 gaiko II.
+eranskina dituzte. Geroko zuzenketak titulazioa DBHko graduatura, Eskola
+Graduatura, lehen mailako LHra edo baliokidera aldatu zuen. Prozesu historiko
+hori itxita dago. Scraper berriak bi BON iragarki ofizial horiek bakarrik
+estaltzen ditu.
+
+Lehenago [Nafarroako toki-erakundeen direktorioak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0530000)
 `www.berbinzana.info` udal-webgune gisa argitaratzen duela zuzenean egiaztatu da.
 Webgune horrek HTTPS konexioa berrezarri du. [Udalaren egoitza elektronikoa](https://sedeelectronica.berbinzana.es/default.aspx)
 TLS egiaztatuarekin eskuratu da (HTTP 200), eta BERBINZANA eta P3105300B IFKa
@@ -4234,8 +4244,9 @@ bat osatzeko deialdiarena, baina izenburuak ez du deitzailea edo lanpostua zehaz
 iragarkien xehetasunak edo hautaketaren dokumentu ofizialak arakatu. Hasierako
 izenburuetatik ezin da bigarren deialdia Berbinzanako Udalari egotzi, ezta
 epea, baldintzak edo gai-zerrenda baieztatu ere. Berbinzanaren zuzeneko
-enplegu-estaldura `pending` mantendu da, scraper edo katalogoko fitxa berririk
-gabe; berrikuspenak ez du bestelako lanpostu hutsik ez dagoela frogatzen.
+enplegu-estaldura partziala da: 2026ko iragarkien xehetasunak eta dokumentuak
+ez dira egiaztatu, eta geroko udal-deialdiak ez dira estaltzen. Berrikuspenak
+ez du gaurko lanpostu hutsik dagoen edo ez dagoen frogatzen.
 
 ## Bertizarana: 2026ko lan-eskaintza, hautaketa-deialdirik gabe
 
