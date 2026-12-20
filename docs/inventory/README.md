@@ -4682,7 +4682,7 @@ zuzeneko udal-estaldura `pending` mantendu zen, scraper edo katalogoko fitxa ber
 Lehendik dauden iturri agregatuetako bat-etortzeek ez dute udalaren deialdi
 guztien estaldura frogatzen.
 
-## Cizur / Zizur Zendea: BONeko 2024ko deialdia, udaleko zuzeneko estaldura egiaztatu gabe
+## Cizur / Zizur Zendea: BONeko 2022ko eta 2024ko deialdiak, udaleko zuzeneko estaldura egiaztatu gabe
 
 2026-11-30ean [udalaren webgunea](https://cendeadecizur.es/) eta
 [gardentasun-orria](https://cendeadecizur.es/ayuntamiento/transparencia/)
@@ -4709,6 +4709,20 @@ egiaztatu da, baina udaleko deialdien eta ondorengo dokumentuen iturri osoa
 ez. `bon-local` iturriak BONeko 2.1 ataleko azken iragarkiak soilik
 monitorizatzen ditu. Zuzeneko udal-estaldura `pending` mantendu da;
 katalogoko zero bat-etortzek ez dute lanposturik ez dagoela frogatzen.
+
+2026-12-20ko jarraipenean, aurreko berrikuspenean jaso gabeko
+[BON 2022/247/24ko deialdia](https://bon.navarra.es/es/anuncio/-/texto/2022/247/24)
+egiaztatu da (HTTP 200; HTMLaren SHA-256:
+`71f8009e20d27706808deff212458b79e3d9b4d49507403fdbfbce2f2cb6b8a8`).
+Oinarriek eta I. eranskinak bi plaza jasotzen dituzte merezimendu-lehiaketa
+bidezko egonkortze-prozesuan: koordinatzaile soziokultural bat (B maila,
+Diplomatura) eta peoi bat (D maila, eskola-graduatua edo baliokidea den lehen
+mailako Lanbide Heziketa). Bi deialdien eskabide-epeak historikoak eta itxiak
+dira. Udaleko `robots.txt` eskuragarri egon arren, gardentasun-orriak eta
+`sitemap_index.xml` fitxategiak HTTP 406 itzuli dute jarraipen honetan;
+egoitzako iragarki-taula arakatzea galarazita dago oraindik. Ez da uneko
+deialdirik edo udaleko hautaketa-iturri jarraiturik egiaztatu; zuzeneko estaldura
+`pending` mantendu da, scraper eta katalogoko fitxa berririk gabe.
 
 ## Corella: udal-iragarkiak eskuragarri, hautaketa-agiriak ezin arakatu
 
