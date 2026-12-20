@@ -538,16 +538,17 @@
     "name": "ALLÍN / ALLIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31011",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "allin-admin-2023"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2023ko administrari ofizialaren funtzionario-plaza BON 2023/54/27ko oinarri eta 14 gaiekin egiaztatua; deialdi historiko itxia da. Beste udal-deialdiak eta gaurko lanpostu hutsak ez daude estalita.",
     "aliases": [
       "Allín / Allin"
     ],
@@ -560,10 +561,10 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T10:18:00Z",
-      "url": "https://allin.es/",
-      "outcome": "historical-municipal-calls-only-current-coverage-unverified",
-      "note": "The official municipal home page, its 2023 employment post and a 2023 administrative hiring post were retrieved directly (HTTP 200). The employment post sets a 2023-07-12 CV deadline; the administrative post sets a 2023-04-12 employment-service registration deadline. These are expired historical notices, not evidence of a current opening or a complete employment index. The home page links to the municipal electronic office, whose robots.txt disallows /tablondeanuncios; its notices and selection documents were not crawled. No current Allín call with official selection documents was verified in this review. Direct coverage remains pending; no absence of vacancies is inferred."
+      "reviewedAt": "2026-12-20T06:37:30Z",
+      "url": "https://allin.es/convocatoria-para-la-provision-de-una-plaza-de-oficial-administrativo-2023/",
+      "outcome": "verified-historical-call-current-coverage-unverified",
+      "note": "The municipal post links BON 2023/54/27, retrieved directly (HTTP 200), which publishes the call, selection bases and 14 syllabus topics for one official administrativo civil-service post. The 30-natural-day application period after publication has expired; no absolute closing date is inferred. The earlier review also verified two expired 2023 hiring notices. The municipal post sitemap showed no later municipal selection call, but it is not a complete employment index. The electronic office robots.txt still disallows /tablondeanuncios, which was not crawled. Only the one BON call is connected; no current opening or complete municipal coverage is inferred."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -573,10 +574,12 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-20T06:37:30Z",
+      "calls": 1,
+      "sourceIds": [
+        "allin-admin-2023"
+      ],
+      "matching": "Inventory audit of the single Allín scraper export matched one historical call by normalized organization name. This is partial presence only, not complete municipal coverage."
     }
   },
   {

@@ -3242,7 +3242,7 @@ ez dago egiaztatuta; Azkoitia `pending` mantendu da, scraper eta katalogoko
 fitxa berririk gabe. Aurreko auditorian ageri diren sei fitxa agregatuek
 presentzia partziala bakarrik frogatzen dute.
 
-## Allín / Allin: 2023ko udal-iragarkiak eta iragarki-taularen sarbide-muga
+## Allín / Allin: 2023ko administrari ofizialaren oinarriak eta sarbide-muga
 
 2026-11-28an [udalaren robots.txt](https://allin.es/robots.txt),
 [hasierako orria](https://allin.es/), [2023ko lan-eskaintza](https://allin.es/oferta-de-empleo/)
@@ -3252,13 +3252,24 @@ epea dakar; administrariaren iragarkiak 2023-04-12ko Nafarroako Enplegu
 Zerbitzuan izena emateko epea. Biak historikoak eta amaituak dira. Hasierako
 orriko «BANDO» esteka ez da hautaketa-oinarrien PDF gisa hartu.
 
+2026-12-20ko jarraipenean [udalaren 2023ko beste albiste bat](https://allin.es/convocatoria-para-la-provision-de-una-plaza-de-oficial-administrativo-2023/)
+aurkitu da. Albisteak [BON 2023/54/27ko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2023/54/27)
+lotzen ditu. BONeko orria zuzenean eskuratu da (HTTP 200; SHA-256
+`22beebb29dc16f500be7fb5e8014adde6ea3e98cab91bc515c36a72fa466010d`):
+oposizio bidezko administrari ofizialaren funtzionario-plaza bakarra, C maila,
+Batxilergoa edo bigarren mailako FP eta II. eranskineko 14 gai jasotzen ditu.
+Eskaerak BONen argitalpenaren biharamunetik 30 egun naturaleko epean aurkeztu
+behar ziren; epea itxita dago eta ez da azken egun absoluturik kalkulatu.
+`allin-admin-2023` konektoreak deialdi historiko hori bakarrik erauzten du.
+
 Udalak [egoitza elektronikoa](https://sedeelectronica.allin.es/) estekatzen du,
 baina haren [robots.txt](https://sedeelectronica.allin.es/robots.txt) fitxategiak
 `/tablondeanuncios` baztertzen du. Ez dira bertako iragarkiak edo oinarriak
-arakatatu. Berrikuspen honetan ez da egungo udal-deialdirik haren hautaketa-
-dokumentu ofizialekin egiaztatu, eta ez dago udal-deialdien zerrenda osoa
-egiaztatuta. Allín `pending` mantendu da, scraper eta fitxa berririk gabe;
-horrek ez du esan nahi lanposturik ez dagoenik.
+arakatu. [Udalaren post-en sitemapak](https://allin.es/wp-sitemap-posts-post-1.xml)
+ez du ondorengo udal-hautaketa deialdi argirik erakutsi, baina ez da enplegu-
+indize osoa. Ez da egungo udal-deialdirik egiaztatu. Allín `connected-partial`
+da: 2023ko fitxa bakarrak ez ditu beste deialdiak edo gaurko lanpostu hutsak
+estaltzen.
 
 ## Améscoa Baja: 2026ko eraikuntzako peoiaren deialdia
 

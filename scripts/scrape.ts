@@ -144,6 +144,7 @@ import {scrapeBeaz} from './scrapers/beaz';
 import {scrapeFundapa} from './scrapers/fundapa';
 import {scrapeMoncayo} from './scrapers/moncayo';
 import {scrapeAllo} from './scrapers/allo';
+import {scrapeAllinAdmin2023} from './scrapers/allin-admin-2023';
 import {scrapeAibar} from './scrapers/aibar';
 import {scrapeAduna} from './scrapers/aduna';
 import {scrapeBarasoain} from './scrapers/barasoain';
@@ -595,6 +596,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           fundapa:()=>scrapeFundapa(client,now),
           moncayo:()=>scrapeMoncayo(client,now),
           allo:()=>scrapeAllo(client,now),
+          'allin-admin-2023':()=>scrapeAllinAdmin2023(client,now),
           'amescoa-baja':()=>scrapeAmescoaBaja(client,now),
           'abarzuza-pools-2026':()=>scrapeAbarzuzaPools2026(client,now),
           aibar:()=>scrapeAibar(client,now),
