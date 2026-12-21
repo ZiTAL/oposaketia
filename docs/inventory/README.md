@@ -8574,6 +8574,16 @@ parekatutako hiru fitxa ditu, baina izenaren bat-etortzeak ez du eguneko zentroa
 eta udalaren enplegu-estaldura osoa frogatzen. Ez da scraper berririk gehitu;
 zuzeneko udal-estaldurak `pending` jarraitzen du.
 
+2026-12-21eko jarraipenean, lehenago oharkabean geratutako [2025-02-18ko udal-bandoa](https://sartaguda.net/bando-municipal-oferta-publica-de-empleo/)
+eta haren [sinatutako JPEG agiria](https://sartaguda.s3.eu-west-3.amazonaws.com/wp-content/uploads/2025/02/19130726/20250218_Otros_BANDO-2_page-0001.jpg)
+egiaztatu dira HTTPS ziurtagiria balioztatuta (HTTP 200; agiriaren SHA-256
+`132299204d547c6910a0f357c3cc107677c5d50baa389cf440345ebfc469d55c`).
+Bandoak zerbitzu anitzeko peoi bat iragartzen du, lanaldi osoan 12 hilabeterako;
+Lodosako enplegu-bulegoan izena emateko epea 2025-02-26ko 14:00etan amaitu zen.
+Deialdi historiko horretarako soilik scraper bat gehitu da. Aurreko paragrafoan
+adierazitako ziurtagiri-arazoa 2026-12-02ko egiaztapenari dagokio; udalaren
+gainerako enplegu-estaldura partziala da oraindik.
+
 2026-12-02ko inbentario-auditoriak 2.519 katalogo-fitxa eta 895 sarrera
 aztertu ditu; Sartagudarekin bat datozen hiru fitxak `euskadi` iturrikoak dira.
 
