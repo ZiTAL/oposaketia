@@ -156,6 +156,7 @@ import {scrapeLuquinSecretary2022} from './scrapers/luquin-secretary-2022';
 import {scrapeBargotaPeon2023} from './scrapers/bargota-peon-2023';
 import {scrapeBarillasServices2024} from './scrapers/barillas-services-2024';
 import {scrapeObanosServices2024} from './scrapers/obanos-services-2024';
+import {scrapeSantacaraServices2025} from './scrapers/santacara-services-2025';
 import {scrapeMelidaCulture2024} from './scrapers/melida-culture-2024';
 import {scrapeBerbinzanaAdmin2023} from './scrapers/berbinzana-admin-2023';
 import {scrapeMarcillaEconomic2026} from './scrapers/marcilla-economic-2026';
@@ -655,6 +656,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'bargota-peon-2023':()=>scrapeBargotaPeon2023(client,now),
           'barillas-services-2024':()=>scrapeBarillasServices2024(client,now),
           'obanos-services-2024':()=>scrapeObanosServices2024(client,now),
+          'santacara-services-2025':()=>scrapeSantacaraServices2025(client,now),
           'melida-culture-2024':()=>scrapeMelidaCulture2024(client,now),
           'berbinzana-admin-2023':()=>scrapeBerbinzanaAdmin2023(client,now),
           'marcilla-economic-2026':()=>scrapeMarcillaEconomic2026(client,now),
