@@ -27677,10 +27677,13 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:21.543Z",
+      "reviewedAt": "2026-12-21T00:00:00Z",
       "url": "https://www.labastideclairence.com/recrutement-agents-recenseurs/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "official-call-verified-listing-inaccessible",
+      "note": "The municipal homepage publishes the official 'Recrutement – Agents recenseurs' notice, dated 16 September 2026. The notice identifies the mairie as employer, describes the 4 January–20 February 2027 contract and application by CV and letter to the mayor, with a 30 October 2026 deadline (already closed). The notice itself is the official call; no separate attachment is linked. The homepage links to a general Bastid'infos archive, but that archive and the site's feed were inaccessible to this review, so a reusable employment discovery scraper could not be verified. The Petites annonces page invites third-party advertisements and includes offers from other municipalities; it does not establish coverage of this municipality's own calls. A 2025 municipal bulletin also points to Emploi Territorial for a separate historical vacancy. No dedicated scraper was added. These observations do not establish complete coverage or absence of other calls.",
+      "newsListingUrl": "https://www.labastideclairence.com/bastid-infos",
+      "classifiedsUrl": "https://www.labastideclairence.com/vie-pratique/petites-annonces/",
+      "historicalBulletinUrl": "https://www.labastideclairence.com/wp-content/uploads/2025/11/6-BastidInfos-Nov-Dec-2025-Vol5-N%C2%B06-7.pdf"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
