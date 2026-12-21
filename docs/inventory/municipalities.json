@@ -9243,10 +9243,10 @@
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T01:57:53Z",
-      "url": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2518",
-      "outcome": "official-directory-has-no-website",
-      "note": "The Navarra local-entity register identifies Navascués / Nabaskoze as composite municipality 1810000 and publishes no municipal website (HTTP 200; SHA-256 32fe97431880f85394e6e71c8b9ba32198ff0b4e222770d82b08617bfcf66344). Its IDECAL entry likewise leaves Página web blank (HTTP 200; SHA-256 4fa3d6e062cd85867728d7aca423ebc846873aff976bee48f920fa4355f06a5c). HTTPS requests to ayuntamientodenavascues.net, the domain in the official contact email, with and without www, reset the connection, so no municipal employment page was read. No municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending. The 90-day BON local-employment monitor is only partial and no match would not prove absence of vacancies. HTTPS requests used the configured CA certificate."
+      "reviewedAt": "2026-12-21T09:13:21Z",
+      "url": "http://www.ayuntamientodenavascues.net/",
+      "outcome": "official-site-no-verified-call",
+      "note": "Follow-up: Pamplona municipal directory lists http://www.ayuntamientodenavascues.net as the Navascués council website (https://www.pamplona.es/eu/entitateak/nabaskozeko-udala-nabaskoze). HTTP requests to the www and apex hosts returned 200; homepage SHA-256 b6911c772eb95130a4541de70571cf9a1442102e8f5f82762113a5508f5eab9c. Its four homepage sections are Almiradio, tourism, nature and heritage; the Almiradio navigation script lists local information pages and no employment or notice-board page. HTTPS on both hosts still resets the connection. The Navarra entity register and IDECAL omit a website, as documented in the prior review. Targeted searches found no municipal staff call with official selection documents; regional firefighter posts located at Navascués are not municipal employment. No scraper or catalogue record was added. Direct coverage remains pending; BON monitoring is partial and absence of a match does not prove absence of vacancies."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
