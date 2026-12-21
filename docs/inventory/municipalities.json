@@ -11530,12 +11530,13 @@
     "name": "SUNBILLA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "31226",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sunbilla-services-2024"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -11565,12 +11566,11 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2260000",
-      "outcome": "municipal-employment-source-inaccessible",
-      "note": "The official Navarra local-entity registry identifies Sunbilla as a simple municipality and lists www.sunbilla.com (HTTP 200; SHA-256 9e4b788854bc8d15aebd198c1ff801c8bcfea37e11e21a2c209182a3e98f28dd). Direct HTTPS requests to the municipal home page, its robots.txt, and the indexed /pdf/convocatoria_servicios_multiples.pdf all failed because the configured proxy closed the connection. The indexed PDF is only a candidate, not a directly verified call or source of requirements. The candidate electronic office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows all paths except /, /info and /info.0, so its notice board was not crawled. No municipal call and its official selection documents were verified together. No scraper or catalogue record was added; direct coverage remains pending, and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate.",
-      "candidateDocumentUrl": "https://www.sunbilla.com/pdf/convocatoria_servicios_multiples.pdf",
-      "electronicOfficeRobotsUrl": "https://sunbilla.sedelectronica.es/robots.txt"
+      "reviewedAt": "2026-12-21",
+      "url": "https://www.sunbilla.com/index.php/en/saludo-de-la-alcaldesa/convocatorias",
+      "outcome": "historical-municipal-call-and-official-bases-verified",
+      "note": "The municipal Convocatorias page and its linked Spanish bases PDF were directly fetched over HTTPS. The PDF (HTTP 200; SHA-256 0560f4505190dd437cfad5b8eaea72ba658b4738ac3d4719aeebd7ab2fde0415) publishes Resolution 11 of 24 October 2024 for a temporary services-multiples candidate list, the Bachillerato/second-degree vocational qualification, B2 oral and B1 written Euskera, class B driving licence, and annex III syllabus. The application period is ten calendar days after BON publication and is historical and closed; no absolute closing date is inferred. The PDF has irregular topic numbering, so the scraper links the syllabus without transcribing topic entries. The page also contains later results for this process, but no newer distinct call was verified. The scraper covers this one historical process only; direct coverage remains partial and absence of current vacancies is not inferred.",
+      "documentUrl": "https://www.sunbilla.com/pdf/convocatoria_servicios_multiples.pdf"
     }
   },
   {
