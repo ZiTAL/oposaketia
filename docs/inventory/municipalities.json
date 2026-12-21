@@ -28924,10 +28924,12 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:42.970Z",
+      "reviewedAt": "2026-12-21T15:25:03Z",
       "url": "https://www.urcuit.fr/vie-quotidienne/economie/offres-demploi/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-municipal-offer-verified-no-recurring-source",
+      "note": "The municipal employment hub links to a mairie offers page and a separate CCAS of Saint-Pierre-d'Irube page. The mairie page returned HTTP 200 and currently presents one agent technique polyvalent offer, with an official DOCX job sheet returned HTTP 200 (SHA-256 f2d812d562336e8bd7884c34cd1e7d982a65f2bab3e98bdc9beafb715251b52a). The document identifies a temporary full-time municipal replacement post and says applications are due 'Dès que possible'; it gives no fixed closing date. Its metadata dates to 31 March 2025, so current vacancy status cannot be established from the page. The mairie page is a single mutable offer slot, not a browsable archive or listing of independent calls; no recurring scraper is justified by this one offer. The CCAS offer is for a different employer. Other municipal calls and complete coverage remain unverified.",
+      "municipalOfferUrl": "https://www.urcuit.fr/vie-quotidienne/economie/offres-demploi/offres-emplois-mairie-urcuit/",
+      "officialDocumentUrl": "https://www.urcuit.fr/wp-content/uploads/2025/03/Avis-de-recrutement-Agent-technique-polyvalent.docx"
     }
   },
   {
