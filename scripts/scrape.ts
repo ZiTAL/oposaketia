@@ -113,6 +113,7 @@ import {scrapeMendiondeCook2026} from './scrapers/mendionde-cook-2026';
 import {scrapeIdauxMendySecretary2024} from './scrapers/idaux-mendy-secretary-2024';
 import {scrapeLarressoreTechnical2025} from './scrapers/larressore-technical-2025';
 import {scrapeCiboureEmployment} from './scrapers/ciboure-employment-2026-2027';
+import {scrapeBidart} from './scrapers/bidart';
 import {scrapeUrtRecruitment} from './scrapers/urt-recruitment-2024';
 import {scrapeMacayeCensus2026} from './scrapers/macaye-census-2026';
 import {scrapeBoucauCcas} from './scrapers/boucau-ccas';
@@ -618,6 +619,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'saint-pee-census-2027':()=>scrapeSaintPeeCensus2027(client,now),
           'urrugne-animators-2027':()=>scrapeUrrugneAnimators2027(client,now),
           guethary:()=>scrapeGuethary(client,now),
+          bidart:()=>scrapeBidart(client,now),
           espelette:()=>scrapeEspelette(client,now),
           'saint-just-ibarre-secretary-2020':()=>scrapeSaintJustIbarreSecretary2020(client,now),
           'mendionde-cook-2026':()=>scrapeMendiondeCook2026(client,now),
