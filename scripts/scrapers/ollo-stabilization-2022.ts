@@ -19,8 +19,8 @@ export function parseOlloStabilization2022(html:string,now:string):Call[]{
     throw new Error('Ollarango 2022ko BON deialdia edo oinarriak aldatu dira');
 
   const positions=[
-    {key:'administrativa',title:'Administrativa',category:'Administración',group:'C',education:'Título de Bachillerato, Formación Profesional de segundo grado o equivalente.',requirements:['Título de Bachillerato, Formación Profesional de segundo grado o equivalente.','Nacionalidad española.','No haber sido condenado/a por delito contra la libertad e indemnidad sexual o trata de seres humanos.']},
-    {key:'asistente-domiciliaria',title:'Asistente domiciliaria',category:'Servicios',group:'D',education:'Grado Medio en Atención a la Dependencia.',requirements:['Grado Medio en Atención a la Dependencia.']},
+    {key:'administrativa',title:'Administrativa',category:'Administración' as const,group:'C',education:'Título de Bachillerato, Formación Profesional de segundo grado o equivalente.',requirements:['Título de Bachillerato, Formación Profesional de segundo grado o equivalente.','Nacionalidad española.','No haber sido condenado/a por delito contra la libertad e indemnidad sexual o trata de seres humanos.']},
+    {key:'asistente-domiciliaria',title:'Asistente domiciliaria',category:'Servicios' as const,group:'D',education:'Grado Medio en Atención a la Dependencia.',requirements:['Grado Medio en Atención a la Dependencia.']},
   ];
   return positions.map(position=>{
     const call=baseCall('ollo-stabilization-2022',OLLO_BASES,now,'Navarra');

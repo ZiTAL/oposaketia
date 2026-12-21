@@ -33,8 +33,13 @@ PROMPT = """Continue the Oposaketia official public-employment source inventory.
 
 This is an unattended, bounded run. Work on exactly the ONE institution or
 municipality identified at the end of this prompt. Find its official
-employment source, add a scraper only if real public calls and their official
-documents can be verified, and record the evidence and limits in the inventory.
+employment source. Add a recurring scraper only when it starts from an official
+listing, feed, or search and can discover future calls without changing code.
+Verify real public calls and their official documents from that listing, and
+record the evidence and limits in the inventory. Never add a scraper pinned to
+one notice, one PDF, one job title, one year, or a fixed set of current calls.
+If the official listing is inaccessible or no reusable listing exists, record
+a useful review in the inventory instead of adding a one-call scraper.
 Never invent a call, requirement, deadline, or syllabus. If the official source
 is inaccessible, record a useful verified review in its inventory entry instead.
 Follow existing
@@ -334,9 +339,11 @@ def continue_inventory():
                   f"({candidate.get('province', candidate.get('territory', ''))}).\n"
                   "Review this entry only. On a coverage follow-up, first read "
                   "its existing employment review. Look for a new or previously "
-                  "missed public call with official documents, and add a narrowly "
-                  "scoped scraper and focused tests only when the evidence supports "
-                  "it. Update the inventory only for material new evidence. If "
+                  "missed reusable official listing and add a discovery scraper "
+                  "with focused tests only when it can find future calls. "
+                  "A single verified call is inventory evidence, not a reason "
+                  "to add a recurring scraper. Update the inventory only for "
+                  "material new evidence. If "
                   "nothing material has changed, make no edits or commit. On a "
                   "first review, record the official source and access limits in "
                   "employmentPageReview or employmentReview if no call is "

@@ -1,0 +1,21 @@
+import {accordionMunicipalities} from './accordion-municipalities';
+import {municipalPortals} from './municipal-portals';
+
+// Only connectors that discover calls from a reusable official listing belong here.
+// Historical, single-call connectors remain available for explicit verification.
+export const recurringSourceIds = [
+  ...Object.keys(municipalPortals),
+  ...Object.keys(accordionMunicipalities),
+  'beaz', 'bos', 'tvcp', 'ura', 'unibasq', 'orkestra', 'hazi',
+  'defensor-navarra', 'ribera', 'mairaga', 'villava', 'baranain',
+  'tafalla', 'bon-local', 'valdizarbe', 'comptos', 'mcp', 'egues',
+  'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa',
+  'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute',
+  'osatek', 'navarra-parliament', 'miguel-indurain', 'baluarte',
+  'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
+  'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas',
+  'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'ejie',
+  'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
+  'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi',
+  'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64',
+] as const;

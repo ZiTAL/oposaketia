@@ -4,6 +4,7 @@ import { Pool } from 'pg';
 import { catalogueSchema, type Call } from '../src/lib/catalogue';
 import { saveCalls } from './import';
 import { OfficialClient } from './scrapers/http';
+import { recurringSourceIds } from './recurring-sources';
 import { scrapeEuskadi } from './scrapers/euskadi';
 import { scrapeNavarra } from './scrapers/navarra';
 import {scrapeAberinBricklayer2020} from './scrapers/aberin-bricklayer-2020';
@@ -426,8 +427,8 @@ export async function recordReport(report:SourceReport) {
       ON CONFLICT(id) DO UPDATE SET last_success=COALESCE(EXCLUDED.last_success,scrape_sources.last_success), report=EXCLUDED.report`,[report.id,report.succeededAt,JSON.stringify(report)]);
   }finally{await pool.end();}
 }
-export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || sources.map(source=>source.id).join(',')) {
-  const selectedIds=selected==='all'?sources.map(source=>source.id):selected.split(',').map(x=>x.trim());
+export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || 'all') {
+  const selectedIds=selected==='all'?[...recurringSourceIds]:selected.split(',').map(x=>x.trim());
   if(selectedIds.some(id=>!sources.some(s=>s.id===id)))throw new Error('SCRAPE_SOURCES contiene un identificador desconocido');
   const now=new Date().toISOString();const since=new Date(Date.now()-90*86400000).toISOString().slice(0,10);
   const dir=resolve(process.env.SCRAPE_OUTPUT_DIR??'data/imports');await mkdir(dir,{recursive:true});

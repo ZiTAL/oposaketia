@@ -185,7 +185,7 @@ Komandoak ez du PostgreSQL abiarazten.
 
 Konfigurazioa:
 
-- `SCRAPE_SOURCES`: komaz bereizitako konektore-IDak. Hutsik edo definitu gabe, erregistroko konektore guztiak erabiltzen dira; zerrenda osoa `scripts/sources.ts` fitxategian dago.
+- `SCRAPE_SOURCES`: komaz bereizitako konektore-IDak. Hutsik edo `all` denean, zerrenda ofizialetatik deialdi berriak aurkitzen dituzten konektoreak bakarrik exekutatzen dira (`scripts/recurring-sources.ts`). Deialdi historiko bakarreko konektoreak ez dira aldizka kontsultatzen; lehendik gordetako fitxak katalogoan mantentzen dira. ID zehatz bat eskuz eman daiteke egiaztapen puntualerako.
 - `SCRAPE_INTERVAL_SECONDS=21600`: zerbitzuaren tartea, gutxienez 3600 segundo.
 - `SCRAPE_OUTPUT_DIR=data/imports`: esportazio-direktorioa.
 - `SCRAPE_CACHE_DIR=data/scrape-cache`: erantzunen cachea.
