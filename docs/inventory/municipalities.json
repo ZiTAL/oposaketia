@@ -12794,16 +12794,17 @@
     "name": "VIANA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31251",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "viana-protection-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "Vianako udaleko enplegu publikoaren ataria egiaztatuta. BON 2026/206/26ko babes zibileko laguntzaileen deialdi historiko bakarra konektatuta; beste udal-deialdiak ez daude estalita.",
     "aliases": [
       "Viana"
     ],
@@ -12833,11 +12834,17 @@
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
+    "officialEmploymentUrl": "https://www.viana.es/oferta-publica-de-empleo/",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:37.147Z",
-      "url": "https://www.viana.es/noticias/nueva-oferta-de-empleo-16/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21T00:00:00Z",
+      "url": "https://www.viana.es/oferta-publica-de-empleo/",
+      "outcome": "verified-historical-municipal-call-connected-partial",
+      "listingSha256": "357e1c411698e46aaca62909ff91e3e6656da92d231c2ba3ea3bd5509a2019a2",
+      "detailUrl": "https://www.viana.es/concurso-oposicion-de-dos-plazas-de-auxiliar-de-proteccion-ciudadana/",
+      "detailSha256": "bb44cc189b65883b10243498a40ce91ac9e57706d39c58d71368f681af0979cb",
+      "basesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/206/26",
+      "basesSha256": "7ef91fd1a32bc18aa0a8da01646e9b6bdbd55214c2d937f15ee9782fb0ace1f2",
+      "note": "Municipal public-employment listing, selected detail and linked BON notice returned HTTP 200 over verified HTTPS. robots.txt permits these paths. BON 206/2026 publishes the bases and ten syllabus topics for two level D auxiliary civil protection posts, one open and one promotion; it requires Graduado Escolar/ESO/FP1 or equivalent and a category B driving licence. The municipal detail explicitly sets 2026-11-04 as the application deadline. The scraper verifies this single historical BON notice. The listing contains other processes, including a December 2026 internal promotion process; neither those nor current vacancies are covered. The prior reviewed municipal news post is a general employment item, not this public-employment registry."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

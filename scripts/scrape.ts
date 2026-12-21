@@ -401,6 +401,7 @@ import {scrapeUltzamaForest2026} from './scrapers/ultzama-forest-2026';
 import {scrapeUztarrozServices2026} from './scrapers/uztarroz-services-2026';
 import {scrapeYerriAnimador2026} from './scrapers/yerri-animador-2026';
 import {scrapeYesaServices2026} from './scrapers/yesa-services-2026';
+import {scrapeVianaProtection2026} from './scrapers/viana-protection-2026';
 import {scrapeAtetzAdmin2025} from './scrapers/atetz-admin-2025';
 import {scrapeZugarramurdiServices2026} from './scrapers/zugarramurdi-services-2026';
 import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
@@ -590,6 +591,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'uztarroz-services-2026':()=>scrapeUztarrozServices2026(client,now),
           'yerri-animador-2026':()=>scrapeYerriAnimador2026(client,now),
           'yesa-services-2026':()=>scrapeYesaServices2026(client,now),
+          'viana-protection-2026':()=>scrapeVianaProtection2026(client,now),
           'atetz-admin-2025':()=>scrapeAtetzAdmin2025(client,now),
           'zugarramurdi-services-2026':()=>scrapeZugarramurdiServices2026(client,now),
           'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
