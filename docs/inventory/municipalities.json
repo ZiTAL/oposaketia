@@ -25240,12 +25240,13 @@
       "candidates": []
     },
     "employmentReview": {
-      "checkedAt": "2026-11-27",
-      "status": "historical-call-no-current-selection-documents",
+      "checkedAt": "2026-12-21",
+      "status": "official-feed-empty-historical-call-only",
       "officialSourceUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39376",
+      "officialFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39376",
       "historicalCallUrl": "https://www.emploi-territorial.fr/offre/o064250922001084-mediathecaire",
       "municipalDocumentUrl": "https://www.bidache.fr/wp-content/uploads/2026/01/CR1_2026-1.pdf",
-      "note": "Emploi Territorialeko COMMUNE DE BIDACHE enplegatzailearen bilaketa publikoak 0 emaitza erakutsi du. 2025eko mediatekariaren O064250922001084 iragarkia ofiziala da, baina 2025-11-02ko hautagaitza-epea amaitu da. Udalaren 2026-01-19ko 07/2026 eta 08/2026 erabakiek lanpostuak sortzen dituzte; ez dira hautaketa-deialdi irekiak edo hautaketa-oinarriak. PDF esportazioaren bidea robots.txt fitxategiak baztertzen du. Lan-ingurune honetako HTTPS ziurtagiri-egiaztapenak huts egin du; web bilatzailearen irakurketa eta diagnostikoko eskaerak erabili dira. Ez da egungo deialdi bat eta haren hautaketa-agiri ofizialak egiaztatu; ez da fitxarik inportatu, eta zuzeneko udal-estaldura berrikusteko dago."
+      "note": "2026-12-21ean Emploi Territorialeko COMMUNE DE BIDACHE enplegatzailearen bilaketa publikoak 0 emaitza erakutsi du. Bilaketari lotutako RSS jario ofiziala HTTP 200 bidez irakurri da, baina ez du itemik; beraz ezin izan da jariotik deialdi bat eta haren agiri ofizialak egiaztatu, eta ez da scraper erregistratu. 2025eko mediatekariaren O064250922001084 iragarkia ofiziala da, baina 2025-11-02ko hautagaitza-epea amaitu da. Udalaren 2026-01-19ko 07/2026 eta 08/2026 erabakiek lanpostuak sortzen dituzte; ez dira hautaketa-deialdi irekiak edo hautaketa-oinarriak. PDF esportazioaren bidea robots.txt fitxategiak baztertzen du. Lan-ingurune honetako HTTPS ziurtagiri-egiaztapenak huts egin du; RSSa diagnostikorako ziurtagiri-egiaztapena desgaituta kontsultatu da. Ez da fitxarik inportatu, eta zuzeneko udal-estaldura berrikusteko dago."
     },
     "provinceNameInSource": "Bidache",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",

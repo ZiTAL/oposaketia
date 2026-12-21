@@ -2642,6 +2642,14 @@ orri publikoak web bilatzailearen bidez irakurri eta sarbidea diagnostikatu da.
 Ez da egungo udal-deialdi bat eta haren hautaketa-agiri ofizialak batera
 egiaztatu. Bidache `pending` mantendu da, scraper edo fitxa berririk gabe.
 
+2026-12-21eko jarraipenean enplegatzailearen bilaketak 0 emaitza erakusten
+jarraitzen du. Bilaketak [RSS jario ofiziala](https://www.emploi-territorial.fr/rss?search-col=39376)
+eskaintzen du (HTTP 200), baina jarioak ez du `item`-ik. Hortaz, oraindik ezin
+izan da jariotik udal-deialdi bat eta haren agiri ofizialak egiaztatu. Ez da
+scraperrik erregistratu; jarioaren estaldura deialdi bat agertzen denean
+egiaztatu beharko da. RSSa lan-ingurune honetan `curl -k` bidez irakurri da,
+HTTPS ziurtagiriaren egiaztapenak huts egiten duelako.
+
 ## Salinas de Navarra: CV orokorra eta eskaintza partekatuak
 
 2026-11-30ean [Nafarroako sozietate publikoen direktorioan](https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas)
