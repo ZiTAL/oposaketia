@@ -6977,12 +6977,21 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29",
+      "reviewedAt": "2026-12-21",
       "url": "https://www.labaien.eus/",
-      "outcome": "access-blocked-no-municipal-call-verified",
+      "outcome": "municipal-calls-verified-board-robots-blocked",
       "electronicOfficeUrl": "https://sedeelectronica.labaien.org/default.aspx",
+      "noticeBoardUrl": "https://sedeelectronica.labaien.org/tablondeanuncios/",
+      "verifiedCallUrls": [
+        "https://sedeelectronica.labaien.org/tablondeanuncios/anuncio.aspx?id=23887",
+        "https://sedeelectronica.labaien.org/tablondeanuncios/anuncio.aspx?id=24120"
+      ],
+      "verifiedBasesUrls": [
+        "https://sedeelectronica.labaien.org/tablondeanuncios/documento.aspx?id=57167&modo=abrir",
+        "https://sedeelectronica.labaien.org/tablondeanuncios/documento.aspx?id=57872&modo=abrir"
+      ],
       "relatedDocumentUrl": "https://leurtza.es/wp-content/uploads/2025/05/Contratacion.pdf",
-      "note": "The Navarra local-entity directory identifies www.labaien.eus as the municipal website and the indexed electronic office identifies BEINTZA-LABAIEN (P3113600E). On direct checked-TLS requests, www.labaien.eus reset the connection, labaien.eus failed at the proxy, and the electronic office and Leurtza PDF failed certificate-chain verification; no live municipal notice board was verified. The official Leurtza Naturgunea S.L. PDF, readable in the web index, describes a temporary reservoir guard-vigilante selection with an application deadline of 20 May 2025. It names Beintza-Labaien's mayor on the selection panel and the municipality in a test topic, but names Leurtza Naturgunea S.L. as the personal-data controller and directs applications to Urroz. This historical related selection is not established as a Beintza-Labaien municipal call. Direct employment coverage stays pending; no scraper or catalogue record was added, and no absence of other vacancies is inferred."
+      "note": "Coverage follow-up: the municipal electronic office and published-announcements listing were reachable with checked TLS (HTTP 200). The board lists a 29 May 2026 six-month and a 5 June 2026 two-month temporary peón de servicios múltiples call. Each notice links an official signed bases PDF, retrieved directly (HTTP 200), naming Ayuntamiento de Beintza-Labaien (P3113600E) as employer and one peón post; the stated contract periods are 1 July–31 December and 1 July–31 August 2026 respectively. The board also lists June admission and provisional-result notices, so these are historical processes, not current openings. The electronic office's robots.txt disallows /tablondeanuncios and /firma, including the notices and signed PDFs; the repository HTTP client cannot monitor them, so no scraper or catalogue record was added. The earlier Leurtza Naturgunea S.L. selection remains a different employer. Board listings expire and the municipal website was not verified; direct employment coverage remains pending and no absence of other calls is inferred."
     }
   },
   {
