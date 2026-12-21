@@ -398,6 +398,7 @@ import {scrapeYesaServices2026} from './scrapers/yesa-services-2026';
 import {scrapeAtetzAdmin2025} from './scrapers/atetz-admin-2025';
 import {scrapeZugarramurdiServices2026} from './scrapers/zugarramurdi-services-2026';
 import {scrapeOrbaizetaServices2025} from './scrapers/orbaizeta-services-2025';
+import {scrapeOlloStabilization2022} from './scrapers/ollo-stabilization-2022';
 import {scrapePamplonaEmad2026} from './scrapers/pamplona-emad-2026';
 import {scrapeIrurtzunMusic2026} from './scrapers/irurtzun-music-2026';
 import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
@@ -583,6 +584,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'atetz-admin-2025':()=>scrapeAtetzAdmin2025(client,now),
           'zugarramurdi-services-2026':()=>scrapeZugarramurdiServices2026(client,now),
           'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
+          'ollo-stabilization-2022':()=>scrapeOlloStabilization2022(client,now),
           'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
           'irurtzun-music-2026':()=>scrapeIrurtzunMusic2026(client,now),
           'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),

@@ -9936,12 +9936,13 @@
     "name": "VALLE DE OLLO / OLLARAN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31194",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ollo-stabilization-2022"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -9981,6 +9982,16 @@
       "electronicOfficeSha256": "dcd23bca307708e9e79e36480c91f81c21602949b7c6b1506a602c5abc91c549",
       "robotsUrl": "https://sedeelectronica.ollo.es/robots.txt",
       "robotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600"
+    },
+    "directReview": {
+      "checkedAt": "2026-12-21",
+      "status": "connected-partial",
+      "officialSource": "https://bon.navarra.es/es/anuncio/-/texto/2022/215/28",
+      "robotsUrl": "https://bon.navarra.es/robots.txt",
+      "scraperId": "ollo-stabilization-2022",
+      "verifiedCalls": 2,
+      "sha256": "2b0741491761027c0051083b17461971385880fc182aa7c4121e69be095432b7",
+      "note": "BON 2022/215/28 returned HTTP 200 and publishes the original bases and annex I for two distinct permanent labor posts: administrative (C, full time) and home care assistant (D, 20 hours weekly), selected by merit competition. The notice gives qualifications per post and a relative 15-calendar-day application period, now closed; it publishes no syllabus. BON robots.txt disallows /texto/ but permits /es/anuncio/-/texto/. The directory-listed municipal website was still inaccessible; the electronic-office notice board remains excluded by robots.txt as recorded in employmentPageReview. This source covers only the historical 2022 process and does not establish complete municipal coverage."
     }
   },
   {
