@@ -4888,28 +4888,30 @@ hautagai-baldintza zehatzak, eskaera-epea edo gai-zerrenda egiaztatu. Ez da
 scraperrik edo katalogoko fitxarik gehitu; iragarki historiko honek ez du
 egungo lanpostu hutsik edo udalaren estaldura osoa frogatzen.
 
-## Doneztebe / Santesteban: BONeko oinarriak egiaztatuta, udal-webgunea eskuratu ezinik
-
-2026-11-30ean Nafarroako direktorioan agertzen den `www.doneztebe.eus`
-webgunearen hasiera eta `robots.txt` HTTPS eskaerak sare-proxyak eten ditu;
-`doneztebe.eus` host hutsaren CONNECT eskaerak 502 itzuli du. Balizko
-[`doneztebe.sedelectronica.es`](https://doneztebe.sedelectronica.es/) helbideak
-«Sede Electrónica Indeterminada» orria erakutsi du, ez Doneztebeko egoitza
-egiaztatua. Haren [`robots.txt`](https://doneztebe.sedelectronica.es/robots.txt)
-fitxategiak hasiera eta `/info` bideak soilik baimentzen ditu (HTTP 200;
-SHA-256: `d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a`).
-Ez da iragarki-taularik arakatu.
+## Doneztebe / Santesteban: BONeko deialdi historikoaren estaldura mugatua
 
 [BON 52/2026ko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2026/52/22)
-zuzenean eskuratu dira (HTTP 200; HTMLaren SHA-256:
-`a5547b9c22841502ad265a0ed6549fc7198648dce03e543d22a2412a54eda0d6`).
-2026-03-12an argitaratutako agiriak Doneztebeko Udalaren Askin haur-eskolako
-hezitzailearen plaza bat, C1 euskera derrigorrezkoa eta gai-zerrenda jasotzen
-ditu. BONeko agiria 90 eguneko `bon-local` jarraipen-leihotik kanpo dago;
-aurreko auditorian udal-izenarekin bat datorren fitxa bakarrak ez du zuzeneko
-udal-estaldura frogatzen. Ez da udal-enpleguaren zerrenda egonkor eskuragarririk
-egiaztatu, eta ez da scraper edo katalogoko fitxa berririk gehitu. Zuzeneko
-estaldura `pending` dago; beste deialdirik ez dagoela ez da ondorioztatzen.
+eta [ale bereko aurkibidea](https://bon.navarra.es/es/inicio/-/sumario/2026/52)
+2026-12-21ean HTTPS egiaztatuaren bidez eskuratu dira (HTTP 200; HTMLaren
+SHA-256: `cc768b4a1d6a5acd9e19eb64605c6d3c3a0c4212ab66d2b43a825f455195aaf8`
+eta `12d74ab3803d8959ff2038d281be285022dd239f722dbda5fefd1e0f0caed4ae`).
+Oinarriek Askin Udal Haur Eskolako haur-hezitzailearen plaza finko bat,
+lanaldi erdikoa, egiaztatzen dute. Haur Hezkuntzako irakasle izateko gaitzen
+duen unibertsitate-titulua, Haur Hezkuntzako goi-mailako teknikari-titulua
+edo baliokidea eskatzen dute, baita C1 euskera ere. II. eranskineko
+bi ataletan 43 gai daude. Eskabideetarako 20 egun naturaleko epe erlatiboa
+argitaratu zen; deialdi historikoa itxita dago. `doneztebe-educator-2026`
+scraperrak deialdi hau bakarrik jasotzen du.
+
+[Doneztebeko egoitza elektronikoak](https://sedeelectronica.doneztebe.es/)
+udala identifikatzen du (HTTP 200), baina haren
+[`robots.txt`](https://sedeelectronica.doneztebe.es/robots.txt) fitxategiak
+`/tablondeanuncios` bidea debekatzen du. Ez da iragarki-taula arakatu.
+Direktorioan agertzen den `www.doneztebe.eus` webguneak konexioa
+berrezartzen jarraitzen du. Udal-atariaren gainerako deialdien eta egungo
+lanpostuen estaldura falta da. Lehen aztertutako
+`doneztebe.sedelectronica.es` helbideak egoitza zehaztugabea erakutsi zuen;
+hemen egiaztatutako egoitzaren helbidea desberdina da.
 
 ## Etxalar: 2025eko garbitzailearen deialdi historikoa
 
