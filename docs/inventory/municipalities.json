@@ -8260,16 +8260,17 @@
     "name": "MARCILLA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31163",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "marcilla-economic-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 226/2026ko udaleko ekonomia arloko teknikariaren plaza eta 35 gaiko oinarriak egiaztatuta; prozesua itxita dago. Konektoreak deialdi hori bakarrik estaltzen du; udalaren beste deialdiak eta hutsuneak egiaztatu gabe daude.",
     "aliases": [
       "Marcilla"
     ],
@@ -8312,10 +8313,21 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:31.974Z",
+      "reviewedAt": "2026-12-21",
       "url": "https://www.marcilla.es/noticias/?categories=23",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "official-bon-call-and-bases-verified-partial",
+      "note": "The first review covered the municipal Ofertas de empleo news category only. A coverage follow-up verified the official BON 226/2026 summary and article 27 directly over HTTPS (HTTP 200). They identify the Ayuntamiento de Marcilla's opposition for one permanent civil-service level-B economic-area technician post (01-06), a temporary hiring list, an ADE diploma/degree or equivalent with higher qualifications accepted, a relative thirty-calendar-day application period, and 35 syllabus topics in Annex II. The period is closed as of this review; no absolute deadline is asserted because the bases extend a non-working final day. The narrowly scoped scraper checks this bulletin and article only. The municipal transparency page links public employment and a notice board, but these were not established as a complete machine-readable source; weekly job news can include non-municipal offers. The 90-day bon-local monitor overlaps this BON article but does not prove complete municipal coverage. Other Marcilla calls and current vacancies remain unverified.",
+      "directBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/226/27",
+      "directBasesSha256": "4a2fbc414f4a40d2b2407f74bf2663ba5d763864bfd5558dacd4d3bf3d355c69",
+      "bulletinUrl": "https://bon.navarra.es/es/boletin/-/sumario/2026/226"
+    },
+    "directSourceEvidence": {
+      "auditedAt": "2026-12-21",
+      "calls": 1,
+      "sourceIds": [
+        "marcilla-economic-2026"
+      ],
+      "matching": "Focused inventory audit against the single Marcilla BON call export. This proves partial presence only, not whole-catalogue or municipal-source coverage."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
