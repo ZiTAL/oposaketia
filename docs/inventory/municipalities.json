@@ -12980,16 +12980,17 @@
     "name": "VILLAFRANCA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31254",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "villafranca-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026ko zerbitzu anitzeko peoien aldi baterako zerrenda udal-deialdian eta sinatutako oinarrietan egiaztatua; eskaera-epea amaituta. Beste udal-deialdien eta zerrendaren egungo indarraldiaren estaldura ez dago egiaztatuta.",
     "aliases": [
       "Villafranca"
     ],
@@ -13023,10 +13024,10 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:40.021Z",
-      "url": "https://www.villafranca.es/noticias/ofertas-de-empleo-semana-del-16-de-noviembre/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21T13:46:14Z",
+      "url": "https://www.villafranca.es/convocatorias/",
+      "outcome": "municipal-call-verified",
+      "note": "Coverage follow-up found the municipal public-call index, distinct from weekly private job posts. Its February 2026 peón de servicios múltiples temporary-list entry links official mayor-signed four-page bases (PDF SHA-256 03b6afe695bbdf903a9403f7d10161775daae5bbbf359654b9b2a610fe1e7d64). Applications closed 2026-02-16. The narrow scraper covers this call only; current list validity, other calls and full employment coverage remain unverified."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
