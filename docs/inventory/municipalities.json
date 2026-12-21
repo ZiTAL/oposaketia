@@ -31260,7 +31260,7 @@
       "Saint-Pierre-d’Irube"
     ],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["saint-pierre-dirube", "emploi-territorial"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -31292,10 +31292,10 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:41.594Z",
+      "reviewedAt": "2026-12-21T19:11:23Z",
       "url": "https://www.saintpierredirube.fr/fr/category/offres-demploi/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "reusable-listing-verified",
+      "note": "The official Offres d’emploi category returned HTTP 200 on 21 December 2026 and exposes separate offer posts. It listed a municipal animateur·rice périscolaire notice (https://www.saintpierredirube.fr/fr/offre-demploi-animateur-periscolaire/) and two CCAS offers. The municipal notice identifies the Commune de Saint-Pierre d’Irube as employer, describes duties and applications by email, and gives a September 2026 contract start but no application deadline or separate selection bases or syllabus; current vacancy status is unverified. The CCAS is a distinct employer and its posts are excluded. The new recurring scraper starts at the official category, follows pagination and future offer links, and verifies the employer on each post. Offers linking to Emploi Territorial are left to that existing connector. The category may omit other municipal calls or later documents, so coverage is partial."
     }
   },
   {
