@@ -31853,14 +31853,17 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-21",
       "url": "https://www.biriatou.fr/",
-      "outcome": "official-site-verified-no-documented-municipal-call",
+      "outcome": "official-call-verified-on-cdg64-no-municipal-listing",
       "siteMapUrl": "https://www.biriatou.fr/plan-du-site",
       "municipalPublicationsUrl": "https://www.biriatou.fr/publications",
       "councilDecisionUrl": "https://www.biriatou.fr/media/biriatou/publications/deliberations-du-conseil-municipal-du-03-novembre-2025.pdf",
       "robotsUrl": "https://www.biriatou.fr/robots.txt",
-      "note": "The CAPB commune directory identifies www.biriatou.fr as Biriatou's municipal website. On 15 December 2026 its homepage, site map, municipal publications page, council decision PDF and robots.txt returned HTTP 200; robots.txt allows crawling. The site map lists municipal services, deliberations and administrative acts but no employment or recruitment section. The 3 November 2025 council decision creates a temporary administrative post for 19 November–31 December 2025; it is an authorization to staff a post, not a public application notice with a candidate deadline or supporting recruitment documents. Searches of the municipal site and public employment portals did not verify a Biriatou municipal call. The site's sitemap.xml returns HTTP 404, so discovery is limited to the visible site navigation, publications and indexed pages; this does not prove that no vacancies exist. No dedicated scraper was added. Existing recordEvidence indicates only partial aggregate presence."
+      "cdg64CallUrl": "https://www.cdg-64.fr/recrutement/pdfOffre/1807_AVIS%20BIRIATOU.pdf",
+      "cdg64ListingUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "territorialListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "note": "The CAPB commune directory identifies www.biriatou.fr as Biriatou's municipal website. On 15 December 2026 its homepage, site map, municipal publications page, council decision PDF and robots.txt returned HTTP 200; robots.txt allows crawling. The site map lists municipal services, deliberations and administrative acts but no employment or recruitment section. The 3 November 2025 council decision creates a temporary administrative post for 19 November–31 December 2025; it is an authorization to staff a post, not a public application notice. Coverage follow-up on 21 December 2026 found a verified historical Biriatou recruitment notice hosted by the official CDG64: gestionnaire administratif et financier, with a 7 October 2024 application deadline. The CDG64 recruitment listing is reusable for future calls managed by CDG64 but currently shows no Biriatou row; it covers only recruitments followed by CDG64 and does not establish complete municipal coverage. CDG64 directs candidates to the Emploi Territorial listing for the full departmental offer set; the repository already runs a recurring scraper for that listing, but its workplace filter and current-offer scope do not establish complete historical Biriatou coverage. The municipal site's sitemap.xml returned HTTP 404 in the earlier review. No Biriatou-specific scraper was added for the expired PDF. Existing recordEvidence indicates only partial aggregate presence."
     },
     "provinceNameInSource": "Biriatou",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
