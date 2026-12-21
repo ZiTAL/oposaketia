@@ -11003,10 +11003,10 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T14:54:04Z",
-      "url": "http://www.salinasdeoro.es/convocatoria-para-constituir-una-relacion-de-aspirantes-a-desempenar-puesto-de-auxiliar-administrativo-agrupacion-guesalaz-y-salinas-de-oro/",
-      "outcome": "historical-joint-call-official-pdf-http-only",
-      "note": "Follow-up found a previously missed municipal post dated 02/05/2024 for a temporary auxiliary-administrative candidate list of the Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro. The post and its linked official announcement/bases PDF (http://www.salinasdeoro.es/wp-content/uploads/sites/94/2024/05/Anuncio-Boletin-Oficial-de-Navarra.pdf) were directly retrieved over HTTP (200); PDF SHA-256 97ea3be068ba3faadc820b36c32fb7fdb692cd419b11880ad818fb0512c9501e. This is a historical joint call, not evidence of a current vacancy. The separate stabilization page has a title but no call documents. HTTPS www.salinasdeoro.es still resets the connection, and the scraper client permits HTTPS only, so no operational scraper or catalogue record was added. The electronic notice board remains disallowed by robots.txt per the prior review. Direct current-employment coverage remains pending; these findings do not establish that no other calls exist."
+      "reviewedAt": "2026-12-21T15:05:36Z",
+      "url": "http://www.salinasdeoro.es/sitemap_index.xml",
+      "outcome": "reusable-official-post-sitemap-http-only",
+      "note": "Follow-up verified the official WordPress sitemap index and its post-sitemap.xml over HTTP (200). The post sitemap is a reusable index of municipal posts and includes the previously verified 02/05/2024 temporary auxiliary-administrative candidate-list call of the Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro. Its linked official announcement/bases PDF (http://www.salinasdeoro.es/wp-content/uploads/sites/94/2024/05/Anuncio-Boletin-Oficial-de-Navarra.pdf) was previously retrieved over HTTP (200; SHA-256 97ea3be068ba3faadc820b36c32fb7fdb692cd419b11880ad818fb0512c9501e). The category sitemap has no employment category; the post sitemap covers general municipal posts. This is a historical joint call, not evidence of a current vacancy. The separate stabilization page has a title but no call documents. HTTPS www.salinasdeoro.es still resets the connection, and the scraper client permits HTTPS only, so the reusable sitemap cannot be polled by a recurring scraper. The electronic notice board remains disallowed by robots.txt per the prior review. Direct current-employment coverage remains pending; these findings do not establish that no other calls exist."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
