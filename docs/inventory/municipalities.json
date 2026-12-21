@@ -13540,8 +13540,16 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-03",
-      "outcome": "official-notice-board-robots-blocked-no-call-verified",
+      "reviewedAt": "2026-12-21",
+      "outcome": "municipal-http-news-archive-joint-call-verified-https-unavailable",
+      "municipalNewsUrl": "http://www.zubieta.eus/category/noticias/",
+      "municipalNewsSha256": "496a4c51624cb7ef3e4a6201171c8177229a847d79346b48b701a50fcf2ef9c1",
+      "municipalSearchUrl": "http://www.zubieta.eus/?s=lanpostu",
+      "municipalSearchSha256": "930296f6ad7382ebc5c50ad61cfe7e7488bcc72c3742385f3e899ecdc614c9cd",
+      "jointCallUrl": "http://www.zubieta.eus/administrari-laguntzailearen-lanpostua-egonkortzeko-deialdia/",
+      "jointCallSha256": "a8097618364bb6cad84a22f166d9d5e71e0640c2edcc542483d232275e5dea0e",
+      "jointCallBasesUrl": "http://www.zubieta.eus/wp-content/uploads/sites/86/2022/12/MEREZIMENDU-LEHIAKETAREN-BIDEZ-BETETZEKO-DEIALDIA.docx",
+      "jointCallBasesSha256": "ec8c605a7f05ec8e0db13899b86278415539cba62fafa60265a02d106d2b97fa",
       "municipalWebsiteUrl": "https://www.zubieta.eus/",
       "electronicOfficeUrl": "https://sedeelectronica.zubieta.eus/default.aspx",
       "electronicOfficeSha256": "7da0da816cc04a32872612e410cf116d5dad19dac836bac63ae503bad6383c53",
@@ -13552,7 +13560,7 @@
       "bonStaffingPlanSha256": "cb3b509a19c0566c3799cd83736def3037efde190a0d18622be32791b506c440",
       "bonRobotsUrl": "https://bon.navarra.es/robots.txt",
       "bonRobotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
-      "note": "The municipal website connection reset or timed out. The electronic office and BON notice returned HTTP 200 with verified HTTPS using the configured CA. The office links to its notice board, but robots.txt disallows /tablondeanuncios, so the board and its documents were not fetched. BON 2026/54/67 is the definitive 2026 staffing plan: it lists vacant secretary and comptroller posts shared with other municipalities, not an application call or selection bases. BON robots.txt permits the consulted /es/anuncio path. No Zubieta municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review does not prove absence of vacancies or exhaust the BON archive."
+      "note": "Follow-up: the municipal WordPress news archive and open-ended lanpostu search returned HTTP 200 over plain HTTP, and robots.txt has an empty Disallow rule. The search exposed a 2022 administrative assistant stabilization call published by the joint Zubieta–Ituren municipality association. Its municipal post and linked DOCX bases returned HTTP 200; the DOCX identifies association resolution 2/2022 and approves a merit-based call for vacant posts. This is a verified historical joint call, not evidence of a current application period. The news archive is reusable for future discovery, but HTTPS on www.zubieta.eus still resets and the scraper client accepts HTTPS only; no recurring scraper was added. Earlier review: the electronic office and BON staffing-plan notice returned HTTP 200 with verified HTTPS using the configured CA. The office links to its notice board, but robots.txt disallows /tablondeanuncios, so the board and its documents were not fetched. BON 2026/54/67 is a staffing plan, not an application call. Direct recurring coverage remains pending; this review does not prove absence of vacancies or exhaust the BON archive."
     }
   },
   {

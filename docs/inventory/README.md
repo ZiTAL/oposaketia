@@ -10808,6 +10808,18 @@ egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldurak
 `pending` jarraitzen du; berrikuspen honek ez du lanpostu hutsik eza edo
 BONeko artxibo osoaren estaldura frogatzen.
 
+**2026-12-21eko jarraipena.** Udalaren [albiste-artxiboa](http://www.zubieta.eus/category/noticias/)
+eta [lanpostu bilaketa](http://www.zubieta.eus/?s=lanpostu) HTTP bidez ireki dira;
+`robots.txt`-ek ez du biderik baztertzen. Bilaketak [2022ko administrari
+laguntzailearen egonkortze-deialdia](http://www.zubieta.eus/administrari-laguntzailearen-lanpostua-egonkortzeko-deialdia/)
+aurkitu du. Bertako [oinarrien DOCX agiriak](http://www.zubieta.eus/wp-content/uploads/sites/86/2022/12/MEREZIMENDU-LEHIAKETAREN-BIDEZ-BETETZEKO-DEIALDIA.docx)
+Zubieta eta Iturengo Udalen Batasunaren 2/2022 ebazpena eta merezimendu-lehiaketa
+egiaztatzen ditu. Dei historiko partekatua da; ez da gaur egungo eskabide-eperik
+ondorioztatu. Artxiboak etorkizuneko albisteak aurki ditzake, baina HTTPS
+konexioak huts egiten jarraitzen du eta scraper bezeroak HTTPS soilik onartzen
+du. Ez da aldizkako scraperik gehitu. Edukien SHA-256 balioak
+`municipalities.json` fitxan daude.
+
 ## Hiriberri / Villanueva de Aezkoa: udal-webgunearen sarbide-muga (2026-12-03)
 
 [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2560000)
