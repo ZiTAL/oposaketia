@@ -28965,10 +28965,10 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:18.957Z",
-      "url": "https://www.arcangues.fr/agents-recenseurs/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21T15:26:36Z",
+      "url": "https://www.arcangues.fr/emplois-et-stages/",
+      "outcome": "official-listing-inaccessible",
+      "note": "The municipal Emplois et stages page says employment and internship offers are updated in the site's Actualités (https://www.arcangues.fr/actualites/). Search-indexed copies of that official news listing and its linked notice show an 'Offre d'emploi : agents recenseurs' for the 2027 census (https://www.arcangues.fr/agents-recenseurs/); the notice itself is the only official call document identified. Its stated application deadline is 14 December 2026, already past at review. Direct requests to the employment page, news listing, notice, /feed/, and /wp-json/wp/v2/posts?search=emploi returned HTTP 403, so listing structure, future discovery, and document access could not be verified for a scheduled scraper. This is partial historical evidence, not continuous coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
