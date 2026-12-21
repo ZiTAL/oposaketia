@@ -10930,6 +10930,22 @@ BONeko artxibo osoaren estaldura frogatzen. 2026-12-04ko inbentario-auditoriak
 datorren fitxarik ez du aurkitu. Izen-parekatzearen zero emaitzak ez du
 deialdirik eza frogatzen.
 
+2026-12-21eko jarraipenean, [udalaren hasierako orria](http://www.zuniga.es/)
+(HTTP 200; SHA-256: `a4b91155da452f6dbc2c437dec8066993b43699c870a5f9b95874537d5ff80da`)
+HTTP bidez irakurri ahal izan da; HTTPS konexioak oraindik berrezartzen dira.
+[2022-03-09ko udal-iragarkiak](http://www.zuniga.es/contratacion-desempleados/)
+(HTTP 200; SHA-256: `83e8eedac3fb25567651f693172d60f17124517271e4ac103c5d5975dda114ea`)
+[2022-03-08ko udal-bando sinatua](http://www.zuniga.es/wp-content/uploads/sites/77/2022/03/bando-zuniga-2022.pdf)
+lotzen du (HTTP 200; SHA-256: `3511a075ae1519eceb3dfa2c79bc351b3377697b3bd9b0f50777a75e54b44d98`).
+Sei hilabeterako zerbitzu anitzeko langile langabeak kontratatzeko deia da,
+eguneko lau orduz; Nafar Lansaren 2022-03-15eko 14:00ak baino lehen izena
+emanda egotea eta CVa 2022-03-25era arte aurkeztea eskatzen ditu. Epeak
+amaitu dira. Udalaren WordPress bilaketak iragarki historiko hori aurkitzen du,
+baina ez da enplegu-deialdien zerrenda edo kategoria berezirik aurkitu;
+iragarki bakar horrek ez du etorkizuneko deialdiak aurkitzeko scraper
+errepikakorra justifikatzen. Egoitzako iragarki-taulak roboten debekupean
+jarraitzen du; zuzeneko estaldura `pending` da.
+
 ## Zizur Mayor / Zizur Nagusia: udal-enpleguaren iragarki-taulako muga (2026-12-04)
 
 [Nafarroako toki-entitateen erregistroko fitxak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=9070000)

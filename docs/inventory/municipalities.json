@@ -13675,6 +13675,17 @@
       "bulletinNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/54/70",
       "bulletinNoticeSha256": "55746eced69185c96bda1a82e2d9707d28149cc85d87bb8e3de90f450809be20",
       "note": "The Navarra Local Entities Register directly identifies Zúñiga as a municipality and lists www.zuniga.es (HTTP 200). Direct HTTPS requests to the listed municipal site's home page and robots.txt failed with connection resets; requests to the non-www host failed at the proxy CONNECT stage (502). The official electronic office home page and robots.txt returned HTTP 200. Its home page links a notice board, but robots.txt disallows /tablondeanuncios, so the board and its documents were not requested. BON 2026/54/70 was retrieved directly (HTTP 200) and announces initial approval of the 2026 staffing establishment; it is not a staff selection call or selection bases. No Zúñiga municipal call with official selection documents was verified. Keep direct employment coverage pending; this access-limited review does not prove that no vacancies exist or cover the full bulletin archive. HTTPS certificate verification remained enabled."
+    },
+    "employmentReviewFollowup": {
+      "reviewedAt": "2026-12-21T14:04:59Z",
+      "outcome": "historical-call-verified-no-dedicated-employment-listing",
+      "municipalHomeUrl": "http://www.zuniga.es/",
+      "municipalHomeSha256": "a4b91155da452f6dbc2c437dec8066993b43699c870a5f9b95874537d5ff80da",
+      "historicalCallUrl": "http://www.zuniga.es/contratacion-desempleados/",
+      "historicalCallSha256": "83e8eedac3fb25567651f693172d60f17124517271e4ac103c5d5975dda114ea",
+      "historicalDocumentUrl": "http://www.zuniga.es/wp-content/uploads/sites/77/2022/03/bando-zuniga-2022.pdf",
+      "historicalDocumentSha256": "3511a075ae1519eceb3dfa2c79bc351b3377697b3bd9b0f50777a75e54b44d98",
+      "note": "The official municipal home, WordPress search and 9 March 2022 hiring post now return HTTP 200 over HTTP; direct HTTPS still resets. The post links the municipality's signed 8 March 2022 bando (HTTP 200), which seeks unemployed people for six months of part-time multiple-services work. It requires registration with Servicio Navarro de Empleo by 15 March 2022 at 14:00 and CV submission by 25 March 2022. These dates are closed. WordPress has general posts and search but no dedicated employment category or listing was found; one archived hiring post does not establish a reliable recurring discovery source. The electronic notice board remains robots-disallowed. No scraper was added, and direct employment coverage remains pending."
     }
   },
   {
