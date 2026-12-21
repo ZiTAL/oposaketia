@@ -26263,7 +26263,7 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T00:00:00Z",
+      "reviewedAt": "2026-12-21T20:52:03Z",
       "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39032",
       "outcome": "verified-historical-offers-covered-by-existing-source",
       "note": "The municipal Offres d'emploi page links only to a general Pôle Emploi search around Saint-Jean-Pied-de-Port, not a municipal recruitment listing. The official Emploi Territorial employer search is a reusable listing for COMMUNE DE SAINT-JEAN-PIED-DE-PORT; its live HTML returned HTTP 200 on 21 December 2026 but displayed no offer links. Official employer offers O064260807000479 (manager de commerce, deadline 7 September 2026) and O064250701402715 (médiateur culturel, deadline 29 August 2025) verify historical municipal recruitment. The CDG 64 recruitment PDF for the 2025 mediator offer returned HTTP 200 and agrees on the employer, position and deadline. It is an offer notice, not separate selection rules or a syllabus. The already registered emploi-territorial departmental scraper discovers future offers from its official search, including this municipality when its workplace is in Saint-Jean-Pied-de-Port; no dedicated scraper is needed. The employer search showing no offers does not establish complete archive coverage or future vacancy absence.",
@@ -26673,10 +26673,12 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14T18:59:50Z",
+      "reviewedAt": "2026-12-21T00:00:00Z",
       "url": "https://www.emploi-territorial.fr/emploi-mobilite/",
       "outcome": "official-general-source-no-verifiable-municipal-call",
-      "note": "The CAPB's live Etchebar commune profile identifies the mairie and provides its contact details, but no municipal website or recruitment page. The national Service Public directory likewise lists the mairie without a recruitment link. CDG 64 identifies Emploi Territorial as the reference portal where territorial authorities publish offers. Searches of the official territorial employment portal, CDG 64 and other indexed public sources for Etchebar and its mairie did not verify an attributable public call with accessible official selection documents. General job listings for work in or near Etchebar are not municipal recruitment evidence; CDG 64 committee records mentioning Etchebar are not public calls. No dedicated scraper or call record is justified. The review does not establish that the commune has never recruited or will have no future vacancies.",
+      "note": "The CAPB commune profile and national Service Public directory identify the mairie but provide no municipal recruitment page. CDG 64's official publicity-of-acts listing publishes recurring vacancy declarations. Its 20 March 2026 decree includes a declaration transmitted 19 March for COMMUNE D'ETCHEBAR: Secrétaire général de mairie (h/f), grade Rédacteur, 7h00, post to fill 19 April 2026, following an internal promotion. This verifies a historical vacancy declaration, not an accessible public offer with application instructions, deadline or selection documents. Searches of Emploi Territorial and official indexed sources did not verify such an offer. The departmental decree listing can discover future declarations, but those declarations alone do not establish recruitable public calls for Etchebar; a dedicated recurring call scraper or call record is not justified. No evidence establishes that the commune has never recruited or will have no future vacancies.",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13373&t=f&token=5e346b6b19cb7a8c84781b0d2cadf6b446160a61",
+      "vacancyDeclarationsListingUrl": "https://www.cdg-64.fr/le-cdg-64/recueil/",
       "territorialEmploymentSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
       "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/10021d33-10d3-4636-8ab0-8575ab99abc1"
     },
