@@ -7929,16 +7929,17 @@
     "name": "LODOSA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31157",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lodosa-services-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026ko zerbitzu anitzeko langileen aldi baterako zerrenda historiko bakarra udalaren iragarkitik eta PDF oinarri ofizialetatik biltzen da. Beste udal-deialdiak eta gaurko lanpostu hutsak ez dira estaltzen.",
     "aliases": [
       "Lodosa"
     ],
@@ -7965,10 +7966,13 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:29.997Z",
+      "reviewedAt": "2026-12-21T04:48:12Z",
       "url": "https://www.lodosa.es/categoria/empleo-publico/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "connected-partial",
+      "note": "The municipal Empleo Público category returned HTTP 200 and links a Lodosa-issued 2026 temporary services-worker list, alongside other municipal processes and a separate mancomunidad call. The services-worker notice, its 13-page official bases PDF (HTTP 200) and later results were checked directly; the PDF SHA-256 is f908435773387717b96617e2b40b21f47040e36fd6010edbe8e47ee226dd6783. The notice states seven calendar days ending 7 September, while the bases state seven business days from BON publication; the scraper leaves the deadline null. The notice marks the process finished. Only this historical list is imported; no specific vacancy count, current list validity, other municipal calls or full coverage is inferred.",
+      "servicesNoticeUrl": "https://www.lodosa.es/empleo-publico/coconvocatoria-peon-servicios-multiples-nivel-d/",
+      "servicesBasesUrl": "https://www.lodosa.es/wp-content/uploads/2026/08/Bases-empleado-servicios-multiples-nivel-D.pdf",
+      "servicesBasesSha256": "f908435773387717b96617e2b40b21f47040e36fd6010edbe8e47ee226dd6783"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
