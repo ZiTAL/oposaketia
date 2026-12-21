@@ -27153,10 +27153,13 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-21",
       "url": "https://www.mairie-ascain.fr/offre-d-emploi",
-      "outcome": "historical-municipal-offer-no-current-selection-documents",
-      "note": "The municipal website is accessible at its root (HTTP 200), while the /fr/ address in the CAPB directory returns HTTP 404. The municipality's official Offre d'Emploi page is accessible (HTTP 200) and advertises an agent des espaces verts polyvalent post, but its application deadline was 15 November 2024 and the page has no linked selection notice or syllabus. The municipality also republishes a 2026 seasonal recruitment notice and downloadable PDF (both HTTP 200), but they explicitly name the Communauté d'Agglomération Pays Basque as employer and give a 25 February 2026 deadline; they are not Ascain municipal calls. A scoped review found no verifiable current Ascain call with official selection documents. No scraper or call was added; this does not establish complete coverage or absence of other vacancies.",
+      "outcome": "historical-municipal-offers-no-current-call",
+      "note": "The municipal root and /actualites news page return HTTP 200; the /fr/ address in the CAPB directory returns HTTP 404. The news page displays five recent articles without archive pagination, so it does not expose older calls. The official site search at /recherche/candidature returns a previously missed municipal 'Poste à pouvoir' article and its linked two-page recruitment PDF, both accessible: Ascain recruited a Basque-language technician, with applications due 31 March 2025. The PDF identifies the commune as employer and states the duties and profile; it publishes no examination syllabus. The earlier /offre-d-emploi municipal grounds-maintenance offer closed 15 November 2024 and has no linked selection document. Site searches are reusable but keyword-dependent and mix municipal, CAPB and unrelated results; they do not establish comprehensive municipal employment coverage. The 2026 seasonal notice and PDF name CAPB as employer. No current Ascain call was verified and no recurring scraper was added from the limited search results.",
+      "searchUrl": "https://www.mairie-ascain.fr/recherche/candidature",
+      "municipalNoticeUrl": "https://www.mairie-ascain.fr/poste",
+      "municipalNoticePdfUrl": "https://www.mairie-ascain.fr/media/ascain/actualites/technicien-langue-basque-animation-culture.pdf",
       "obsoleteDirectoryUrl": "https://www.mairie-ascain.fr/fr/",
       "agglomerationNoticeUrl": "https://www.mairie-ascain.fr/emplois-saisonniers",
       "agglomerationPdfUrl": "https://www.mairie-ascain.fr/media/ascain/actualites/017-2026-pcvd-saisonniers.pdf"
