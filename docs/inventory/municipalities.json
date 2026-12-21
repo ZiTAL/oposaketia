@@ -27113,14 +27113,15 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentReview": {
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-21",
       "status": "historical-offer-no-current-selection-documents",
       "officialSourceUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39421",
+      "officialFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39421",
       "historicalOfferUrl": "https://www.emploi-territorial.fr/offre/o064261109001197-directeur-general-services",
       "historicalOfferPdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261109001197-directeur-general-services",
       "assistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
       "municipalSiteUrl": "https://arbonne.fr/",
-      "note": "The official Emploi Territorial employer search for COMMUNE D'ARBONNE returned 0 current results on 15 December 2026. Its DGS offer O064261109001197 and PDF export were accessible (HTTP 200); the offer states a 9 December 2026 application deadline and says applications have expired. The CDG 64 assisted-recruitment list no longer includes Arbonne. The municipal home page and its WordPress searches for recrutement and emploi showed no recruitment page or notice; this limited check does not establish complete municipal coverage. Normal HTTPS certificate verification failed in this environment for the municipal and employment sites, so diagnostic reads used verification disabled. The Choisir le service public PDF link for the same offer returned HTTP 403, although its HTML offer was accessible. The verified historical vacancy and exported offer do not supply current selection bases or a syllabus. No new scraper or call was added."
+      "note": "The official Emploi Territorial employer search for COMMUNE D'ARBONNE returned 0 current results on 15 and 21 December 2026. Its employer-filtered RSS feed, linked from the search, returned HTTP 200 on 21 December and contained no items; it is a reusable feed for future offers. The existing recurring emploi-territorial scraper starts from the official department-wide listing and already covers Arbonne offers, so no duplicate employer scraper was added. The DGS offer O064261109001197 and PDF export were accessible (HTTP 200); the offer states a 9 December 2026 application deadline and says applications have expired. The CDG 64 assisted-recruitment list no longer includes Arbonne and states that all departmental local-government offers are on Emploi Territorial. The municipal home page and its WordPress searches for recrutement and emploi showed no recruitment page or notice; this limited check does not establish complete municipal coverage. Normal HTTPS certificate verification failed in this environment for the municipal and employment sites, so diagnostic reads used verification disabled. The Choisir le service public PDF link for the same offer returned HTTP 403, although its HTML offer was accessible. The verified historical vacancy and exported offer do not supply current selection bases or a syllabus. No new call was added."
     }
   },
   {
