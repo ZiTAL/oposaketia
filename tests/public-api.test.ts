@@ -33,7 +33,12 @@ test('public routes return documented schemas, CORS, 400/404/503 and no credenti
   const invalid=await list(new Request('http://localhost/api/v1/calls?limit=999'));assert.equal(invalid.status,400);assert.equal((await invalid.json()).error.message,'limit must be an integer between 1 and 200');
   const call=calls[0];const item=await detail(new Request('http://localhost'),{params:Promise.resolve({id:call.id})});callDetailSchema.parse(await item.json());
   assert.equal((await detail(new Request('http://localhost'),{params:Promise.resolve({id:'does-not-exist'})})).status,404);
-  sourceListSchema.parse(await(await sourceList()).json());optionsSchema.parse(await options().json());assert.equal((await health()).status,200);assert.equal(OPTIONS().status,204);
+  const publicSources=sourceListSchema.parse(await(await sourceList()).json()).sources;
+  assert.equal(publicSources.find(source=>source.id==='navarra')?.refreshMode,'recurring');
+  assert.equal(publicSources.find(source=>source.id==='bos')?.refreshMode,'recurring');
+  assert.equal(publicSources.find(source=>source.id==='tvcp')?.refreshMode,'archive');
+  assert.equal(publicSources.find(source=>source.id==='beaz')?.refreshMode,'manual');
+  optionsSchema.parse(await options().json());assert.equal((await health()).status,200);assert.equal(OPTIONS().status,204);
   assert.equal((await specification().json()).openapi,'3.1.0');
   process.env.DEMO_MODE='false';const unavailable=await list(new Request('http://localhost/api/v1/calls'));assert.equal(unavailable.status,503);assert.equal((await unavailable.json()).error.code,'UNAVAILABLE');
  }finally{if(oldDemo===undefined)delete process.env.DEMO_MODE;else process.env.DEMO_MODE=oldDemo;if(oldDb===undefined)delete process.env.DATABASE_URL;else process.env.DATABASE_URL=oldDb;}

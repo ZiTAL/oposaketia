@@ -16,3 +16,5 @@ or fixed set of current calls is evidence for an inventory review, not a recurri
 scraper. Keep verified historical calls in the catalogue, but do not poll a
 single-call source after its application period closes. Document any missing or
 blocked listing without claiming continuous coverage.
+Register every reusable scraper in `scripts/recurring-sources.ts` so the
+scheduled worker actually runs it.

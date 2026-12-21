@@ -1,41 +1,49 @@
 import {load} from 'cheerio';
 import {callSchema,type Call} from '../../src/lib/catalogue';
 import {OfficialClient} from './http';
-import {baseCall,canonical,clean,pdfText,stableId} from './shared';
+import {baseCall,canonical,clean,parseDate,pdfText,stableId} from './shared';
 
 export const BOS_AUDITIONS='https://www.bilbaorkestra.eus/la-orquesta/audiciones/';
-const profiles={
- ENT202604:{title:'Ayuda de solista de contrabajo',places:1,deadline:'2026-10-07',dateCheck:/Izena emateko epea 2026eko urriaren 7an amaituko/i},
- ENT202603:{title:'Solista de contrabajo',places:1,deadline:'2026-10-07',dateCheck:/Izena emateko epea 2026eko urriaren 7an amaituko/i},
- ENT202602:{title:'Violonchelo tutti',places:2,deadline:'2026-09-30',dateCheck:/Izena emateko epea 2026eko irailaren 30ean/i},
-} as const;
-type Code=keyof typeof profiles;
-type Listing={code:Code;pdfUrl:string};
+type Listing={code:string;title:string;pdfUrl:string};
+const months=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 
 export function parseBosAuditions(html:string):Listing[]{
  const $=load(html);
  if(!clean($('h1').first().text()).includes('Personal Músico')||!clean($('h2').first().text()).includes('Procesos selectivos en curso'))throw new Error('No se reconoce el portal de audiciones de la BOS');
- return (Object.keys(profiles) as Code[]).map(code=>{
-  const rows=$('.row.audiciones').filter((_,node)=>new RegExp(`\\(${code}\\)`).test(clean($(node).find('h3').text())));
-  if(rows.length!==1)throw new Error(`Audición ${code} ausente o duplicada`);
-  const href=rows.first().find('a.btn').filter((_,node)=>/Convocatoria en PDF/i.test(clean($(node).text()))).first().attr('href');
+ const rows=$('h2').filter((_,node)=>/^Procesos selectivos en curso$/i.test(clean($(node).text()))).first().nextUntil('h2').filter('.row.audiciones');
+ const listings=rows.toArray().map(node=>{
+  const heading=clean($(node).find('h3').first().text());
+  const match=heading.match(/^(.+?)\s*\((ENT\d{6})\)$/i);
+  if(!match)throw new Error(`Audición BOS sin código reconocible: ${heading}`);
+  const title=clean(match[1]).replace(/[.\s]+$/,'');const code=match[2].toUpperCase();
+  const href=$(node).find('a.btn').filter((_,link)=>/Convocatoria en PDF/i.test(clean($(link).text()))).first().attr('href');
   const pdfUrl=href?canonical(href,BOS_AUDITIONS):null;
   if(!pdfUrl||!/^https:\/\/(?:www\.)?bilbaorkestra\.eus\/wp-content\/uploads\/20\d\d\/\d\d\/[^?#]+\.pdf$/i.test(pdfUrl)||!pdfUrl.includes(code))throw new Error(`Bases PDF de ${code} no reconocidas`);
-  return {code,pdfUrl};
+  return {code,title,pdfUrl};
  });
+ if(new Set(listings.map(item=>item.code)).size!==listings.length)throw new Error('Audiciones BOS duplicadas');
+ return listings;
 }
 
 export function parseBosBases(listing:Listing,text:string,sha256:string,now:string):Call{
- const profile=profiles[listing.code],normalized=clean(text);
- if(!normalized.includes(listing.code)||!normalized.includes(profile.title)||!/Fundación Juan Crisóstomo de Arriaga-Orquesta/i.test(normalized)||!/Sinfónica de Bilbao/i.test(normalized))throw new Error('Las bases de la BOS no corresponden al puesto');
- if(!new RegExp(`Número de vacantes\\s*:\\s*${profile.places}\\b`,'i').test(normalized)||!/Título exigido: Título de grado medio de música/i.test(normalized))throw new Error('Las plazas o la titulación de la BOS no se reconocen');
- if(!profile.dateCheck.test(normalized)||!/II\. Eranskina\s+Anexo II/i.test(normalized))throw new Error('El cierre o el repertorio de la BOS no se reconoce');
+ const normalized=clean(text);
+ if(!normalized.includes(listing.code)||!/Fundación Juan Crisóstomo de Arriaga-Orquesta/i.test(normalized)||!/Sinfónica de Bilbao/i.test(normalized))throw new Error('Las bases de la BOS no corresponden al proceso');
+ const places=normalized.match(/Número de vacantes\s*:\s*(\d+)/i);
+ if(!places||Number(places[1])<1)throw new Error('Las plazas de la BOS no se reconocen');
+ const degree=normalized.match(/Título exigido\s*:\s*([^.]*)\./i)?.[1];
+ const spanishDeadline=normalized.match(/El plazo de inscripci[oó]n,?\s*finalizar[aá] el d[ií]a\s+(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(20\d{2})/i);
+ const basqueDeadline=normalized.match(/Izena emateko epea\s+(20\d{2})eko\s+(\w+)\s+(\d{1,2})(?:e)?an\b/i);
+ const basqueMonths:Record<string,number>={urtarrilaren:1,otsailaren:2,martxoaren:3,apirilaren:4,maiatzaren:5,ekainaren:6,uztailaren:7,abuztuaren:8,irailaren:9,urriaren:10,azaroaren:11,abenduaren:12};
+ const month=spanishDeadline?months.indexOf(spanishDeadline[2].toLowerCase())+1:basqueDeadline?basqueMonths[basqueDeadline[2].toLowerCase()]:0;
+ const deadline=spanishDeadline&&month?parseDate(`${spanishDeadline[1]}/${month}/${spanishDeadline[3]}`):basqueDeadline&&month?parseDate(`${basqueDeadline[3]}/${month}/${basqueDeadline[1]}`):null;
+ if(!/II\. Eranskina\s+Anexo II|Anexo II\s+Annex II/i.test(normalized))throw new Error('El repertorio de la BOS no se reconoce');
  const call=baseCall('bos',BOS_AUDITIONS,now,'Euskadi');
- call.id=stableId('bos',listing.code);call.title=profile.title;call.organization='Bilbao Orkestra Sinfonikoa';
- call.location='Bilbao';call.province='Bizkaia';call.category='Servicios';call.places=profile.places;
- call.educationText='Título de grado medio de música.';call.requirements=['Título de grado medio de música.','Consulta las condiciones de admisión y el repertorio de los anexos oficiales.'];
- call.deadline=profile.deadline;call.status='En curso';
- call.description='Audición de personal músico con plazo de inscripción cerrado. El portal oficial mantiene el proceso en curso; el anexo II de las bases contiene el repertorio.';
+ call.id=stableId('bos',listing.code);call.title=listing.title;call.organization='Bilbao Orkestra Sinfonikoa';
+ call.location='Bilbao';call.province='Bizkaia';call.category='Servicios';call.places=Number(places[1]);
+ if(degree)call.educationText=clean(degree)+'.';
+ call.requirements=[...(degree?[call.educationText]:[]),'Consulta las condiciones de admisión y el repertorio de los anexos oficiales.'];
+ call.deadline=deadline;call.status=deadline?deadline>=now.slice(0,10)?'Abierta':'En curso':'Pendiente de confirmar';
+ call.description='Audición de personal músico publicada por la BOS. El anexo II de las bases contiene el repertorio; consulta el documento para confirmar las condiciones.';
  call.syllabusUrl=listing.pdfUrl;call.sourceHash=sha256;
  call.documents=[{title:`Convocatoria ${listing.code}, bases y repertorio`,url:listing.pdfUrl,kind:'bases',checkedAt:now,sha256}];
  return callSchema.parse(call);
@@ -47,6 +55,5 @@ export async function scrapeBos(client:OfficialClient,now:string,warn:(message:s
   try{const pdf=await pdfText(client,listing.pdfUrl);calls.push(parseBosBases(listing,pdf.text,pdf.sha256,now));}
   catch(error){warn(`${listing.pdfUrl}: ${error instanceof Error?error.message:'Bases no disponibles'}`);}
  }
- if(!calls.length)throw new Error('No hay audiciones verificadas de la BOS');
  return calls;
 }

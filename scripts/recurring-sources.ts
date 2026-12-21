@@ -6,7 +6,7 @@ import {municipalPortals} from './municipal-portals';
 export const recurringSourceIds = [
   ...Object.keys(municipalPortals),
   ...Object.keys(accordionMunicipalities),
-  'beaz', 'bos', 'tvcp', 'ura', 'unibasq', 'orkestra', 'hazi',
+  'bos', 'boucau-ccas', 'ura', 'unibasq', 'orkestra', 'hazi',
   'defensor-navarra', 'ribera', 'mairaga', 'lekunberri', 'villava', 'baranain',
   'tafalla', 'bon-local', 'valdizarbe', 'comptos', 'mcp', 'egues',
   'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa',

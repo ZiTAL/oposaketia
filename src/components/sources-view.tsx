@@ -30,12 +30,13 @@ function SourceGroup({ institution, sources, municipal = false }: { institution:
         const stale = report?.last_success ? Date.now() - Date.parse(report.last_success) > 48 * 3600000 : true;
         return <div key={source.id} className="source-detail">
           <strong className="source-detail-title">{t(source.name)}</strong>
+          <p><strong>{t(source.refreshMode === 'recurring' ? 'Actualización automática' : source.refreshMode === 'manual' ? 'Consulta manual' : 'Ficha histórica')}</strong></p>
           <p>{t(source.coverage)}</p>
-          <p><strong>{t('Última importación con datos:')}</strong> {report?.last_success ? date(report.last_success, { dateStyle: 'medium', timeStyle: 'short' }) : t('Todavía no registrada')}{stale ? ' · ' + t('Pendiente de actualizar') : ''}<br />
+          {source.refreshMode === 'recurring' ? <p><strong>{t('Última importación con datos:')}</strong> {report?.last_success ? date(report.last_success, { dateStyle: 'medium', timeStyle: 'short' }) : t('Todavía no registrada')}{stale ? ' · ' + t('Pendiente de actualizar') : ''}<br />
             <strong>{t('Último intento:')}</strong> {report ? date(report.attemptedAt, { dateStyle: 'medium', timeStyle: 'short' }) : t('No registrado')}<br />
             <strong>{t('Resultado:')}</strong> {t(!report ? 'Sin consultar' : report.status === 'ok' ? 'Correcto' : report.status === 'partial' ? 'Parcial · {count} incidencias' : 'No se pudo actualizar; se conservan las fichas anteriores', { count: report?.warningCount ?? 0 })}
             {report && <><br /><strong>{t('Fichas en el último intento:')}</strong> {report.count}</>}
-          </p>
+          </p> : <p>{t(source.refreshMode === 'manual' ? 'Consulta el portal oficial para conocer sus nuevas convocatorias.' : 'Esta fuente documenta convocatorias anteriores y no se consulta periódicamente.')}</p>}
           <a className="back-link" href={source.url} target="_blank" rel="noopener noreferrer">{t('Consultar fuente oficial')} <ArrowUpRight size={14}/></a>
         </div>;
       })}
@@ -59,7 +60,7 @@ export function SourcesView() {
     <main className="shell detail" id="contenido">
       <Link href="/" className="back-link"><ArrowLeft size={15}/>{t('Volver al buscador')}</Link>
       <h1>{t('Fuentes y cobertura')}</h1>
-      <p className="detail-note">{t('El catálogo se actualiza automáticamente cada seis horas. La cobertura es parcial: no reúne todavía todas las oposiciones de los tres territorios. Una consulta automática no equivale a una revisión de las bases.')}</p>
+      <p className="detail-note">{t('Las fuentes con actualización automática se consultan cada seis horas. Las fichas históricas se conservan sin volver a consultar su convocatoria concreta. La cobertura sigue siendo parcial.')}</p>
       <ApiState loading={loading} error={error} retry={retry} />
       {data && <>
         <label className="source-search-label" htmlFor="source-search">{t('Buscar organismo o fuente')}</label>

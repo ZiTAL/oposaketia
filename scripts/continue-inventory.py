@@ -38,6 +38,8 @@ listing, feed, or search and can discover future calls without changing code.
 Verify real public calls and their official documents from that listing, and
 record the evidence and limits in the inventory. Never add a scraper pinned to
 one notice, one PDF, one job title, one year, or a fixed set of current calls.
+Register each new reusable scraper in scripts/recurring-sources.ts so the
+scheduled worker runs it; a scraper without this registration is unfinished.
 If the official listing is inaccessible or no reusable listing exists, record
 a useful review in the inventory instead of adding a one-call scraper.
 Never invent a call, requirement, deadline, or syllabus. If the official source
