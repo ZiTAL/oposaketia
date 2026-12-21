@@ -30073,11 +30073,11 @@
     "name": "Saint-Palais",
     "territory": "País Vasco francés",
     "province": "Baja Navarra",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "64493",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["saint-palais"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -30096,14 +30096,16 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "checkedAt": "2026-12-15",
-      "status": "official-offers-verified-automation-limited",
+      "checkedAt": "2026-12-21",
+      "status": "official-feed-verified",
       "url": "https://www.saint-palais.fr/commune-de-saint-palais-recrute-agents-recenseurs/",
       "territorialOfferUrl": "https://www.emploi-territorial.fr/offre/o064260114000740-agent-entretien-batiments-publics",
       "territorialPdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260114000740-agent-entretien-batiments-publics",
       "territorialPdfSha256": "bec118d885ba91e9f6fd037440ca0445d507230d9702a41c90912c3464194d8e",
       "territorialRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
-      "note": "The municipal website's indexed recruitment notice names Saint-Palais as the employer of part-time census agents for 21 January to 20 February 2027, with applications due 12 October 2026. Its page links no selection PDF; direct requests to the municipal site returned HTTP 403, so the live page and any attachments could not be independently fetched. The official Emploi Territorial offer O064260114000740 names COMMUNE DE SAINT-PALAIS as the employer of a 10h29-per-week building-cleaning agent and currently marks applications expired. Its PDF export was retrieved and checked, but robots.txt disallows /exportoffres/, so the repository's official HTTP client cannot scrape that document. Neither offer supplies an exam syllabus; no unverified requirement, vacancy count or application deadline is inferred from the cleaning offer. The existing Emploi Territorial department scraper may cover public current listings but is not a historical archive. No dedicated municipal scraper or catalogue call was added. This review does not establish complete vacancy coverage."
+      "note": "The municipal RSS feed returned HTTP 200 on 21 December 2026 and includes the Saint-Palais census-agent recruitment notice among its ten most recent news items. The notice page is directly accessible, names the commune as employer, gives a 12 October 2026 application deadline and 21 January to 20 February 2027 mission dates, and links no selection PDF. robots.txt permits the feed and notice. A recurring scraper now discovers recruitment headlines from this official feed and verifies their notices. The feed has only ten recent items, so busy publication periods can create gaps; it is not complete historical coverage. The previously verified Emploi Territorial offer O064260114000740 names the commune as employer of a 10h29-per-week building-cleaning agent and is expired; its PDF export is blocked by robots.txt, while the separate department scraper may cover public current listings. No exam syllabus or unverified requirement is inferred.",
+      "feedUrl": "https://www.saint-palais.fr/feed/",
+      "robotsUrl": "https://www.saint-palais.fr/robots.txt"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

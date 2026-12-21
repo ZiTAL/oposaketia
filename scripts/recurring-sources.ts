@@ -15,7 +15,7 @@ export const recurringSourceIds = [
   'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
   'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas',
   'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'ejie',
-  'bassussarry', 'guethary', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
+  'bassussarry', 'guethary', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'saint-palais', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
   'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi',
   'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64',
 ] as const;

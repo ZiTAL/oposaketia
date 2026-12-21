@@ -28,6 +28,7 @@ import { scrapeGobiernoVasco } from './scrapers/gobierno-vasco';
 import {scrapeBiarritz} from './scrapers/biarritz';
 import { scrapeEmploiTerritorial } from './scrapers/emploi-territorial';
 import {scrapeEspelette} from './scrapers/espelette';
+import {scrapeSaintPalais} from './scrapers/saint-palais';
 import {scrapeGuethary} from './scrapers/guethary';
 import {scrapeVillefranque} from './scrapers/villefranque';
 import {scrapeBassussarry} from './scrapers/bassussarry';
@@ -627,6 +628,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'saint-pierre-dirube':()=>scrapeSaintPierreDirube(client,now),
           bidart:()=>scrapeBidart(client,now),
           espelette:()=>scrapeEspelette(client,now),
+          'saint-palais':()=>scrapeSaintPalais(client,now),
           'saint-just-ibarre-secretary-2020':()=>scrapeSaintJustIbarreSecretary2020(client,now),
           'mendionde-cook-2026':()=>scrapeMendiondeCook2026(client,now),
           'idaux-mendy-secretary-2024':()=>scrapeIdauxMendySecretary2024(client,now),
