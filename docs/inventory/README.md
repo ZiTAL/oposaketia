@@ -6992,6 +6992,22 @@ gabe. HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira.
 aztertu ditu; ez du Mélidako Udalarekin bat datorren fitxarik aurkitu.
 Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
 
+2026-12-21eko estaldura-berrikuspenean, aurretik jaso gabeko **Mélidako
+Udalaren** [2024ko kultur kudeatzailearen deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2024/22/13)
+aurkitu dira [BON 22/2024ko aurkibide ofizialean](https://bon.navarra.es/es/boletin/-/sumario/2024/22).
+Bi orriak HTTPS egiaztatuarekin eskuratu dira; oinarrien HTMLaren SHA-256a
+`bece1bf30fb2a4307ab08698bb860a886a243971eb3b244c579ab9435e932e4c`
+da. Aldi baterako B mailako plaza bakarra da, % 57,4ko lanaldiarekin eta
+kirol-koordinazioko eginkizunekin. Diplomatura, unibertsitateko gradua,
+ingeniaritza teknikoa, arkitektura teknikoa edo baliokidea eskatzen du;
+hogei egun naturaleko jatorrizko eskaera-epea amaituta dago. II. eranskinak
+1–7 eta 11–16 zenbakiko gaiak erakusten ditu, baina **8–10 ez**; scraper-ak
+argitaratutako 13 gaiak soilik gordetzen ditu. Scraper estuak deialdi
+historiko hori bakarrik jasotzen du, eta inbentario-auditoria fokalizatuak
+Mélidarekin bat datorren fitxa bakarra egiaztatu du. Udalaren estaldura
+`connected-partial` da; aurreko 2026ko mankomunitate-iragarkien enplegatzailea
+ez da aldatu, eta ez dira gaurko lanpostu hutsak edo artxibo osoa ondorioztatzen.
+
 ## Mendigorria: udal-deialdi historikoa eta agirietarako sarbide-muga
 
 2026-12-01eko berrikuspenean, Nafarroako direktorioan agertzen den
