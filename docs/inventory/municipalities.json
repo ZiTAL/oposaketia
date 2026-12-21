@@ -14116,16 +14116,17 @@
     "name": "LEKUNBERRI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31908",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lekunberri"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udaleko enplegu publikoaren artxibo orrikatua eta 2026ko deialdi baten jatorrizko oinarriak egiaztatu dira; estaldura partziala da.",
     "aliases": [
       "Lekunberri"
     ],
@@ -14143,10 +14144,10 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:40.174Z",
-      "url": "https://www.lekunberri.eus/lekulanberri/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21T14:11:00Z",
+      "url": "https://www.lekunberri.eus/es/category/empleo-publico/",
+      "outcome": "connected-partial",
+      "note": "The municipal Empleo público category has four paginated archive pages and can discover later posts. Verified the 16 April 2026 municipal temporary Secretaría/Intervención call and its original municipal bases PDF. The category also contains private, other-employer, and result notices; the recurring source retains only municipal recruitment posts with directly linked bases. One verified call is partial evidence, not proof that all municipal calls appear here. Application status, requirements, and syllabus are not inferred from news text."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

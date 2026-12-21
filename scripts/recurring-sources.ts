@@ -7,7 +7,7 @@ export const recurringSourceIds = [
   ...Object.keys(municipalPortals),
   ...Object.keys(accordionMunicipalities),
   'beaz', 'bos', 'tvcp', 'ura', 'unibasq', 'orkestra', 'hazi',
-  'defensor-navarra', 'ribera', 'mairaga', 'villava', 'baranain',
+  'defensor-navarra', 'ribera', 'mairaga', 'lekunberri', 'villava', 'baranain',
   'tafalla', 'bon-local', 'valdizarbe', 'comptos', 'mcp', 'egues',
   'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa',
   'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute',

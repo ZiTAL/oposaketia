@@ -128,6 +128,7 @@ import {scrapeArkaute} from './scrapers/arkaute';
 import {scrapeTafalla} from './scrapers/tafalla';
 import {scrapeBaranain} from './scrapers/baranain';
 import {scrapeVillava} from './scrapers/villava';
+import {scrapeLekunberri} from './scrapers/lekunberri';
 import {scrapeOrkestra} from './scrapers/orkestra';
 import {scrapeUnibasq} from './scrapers/unibasq';
 import {scrapeUra} from './scrapers/ura';
@@ -635,6 +636,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           tafalla:()=>scrapeTafalla(client,now,warn),
           baranain:()=>scrapeBaranain(client,now,warn),
           villava:()=>scrapeVillava(client,now,warn),
+          lekunberri:()=>scrapeLekunberri(client,now,warn),
           orkestra:()=>scrapeOrkestra(client,now,warn),
           unibasq:()=>scrapeUnibasq(client,now,warn),
           ura:()=>scrapeUra(client,now,warn),
