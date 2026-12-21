@@ -10122,10 +10122,10 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T06:35:38Z",
-      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1970000",
-      "outcome": "unavailable",
-      "note": "The Navarra local-entity register confirms Orísoain (code 1970000) and publishes www.agrupacionvaldorba.es (HTTP 200). HTTPS requests to that shared website and its robots.txt were reset, so its employment pages could not be inspected. The Orísoain electronic office landing page was accessible (HTTP 200) and links to a notice board and Human Resources, but its robots.txt only allows the root, /info and /info.0 for general crawlers; those sections were not fetched. No municipal staff call with official selection documents was verified. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
+      "reviewedAt": "2026-12-21T09:53:18Z",
+      "url": "http://www.agrupacionvaldorba.es/orisoain",
+      "outcome": "no-municipal-call-verified",
+      "note": "Follow-up: the Navarra local-entity register identifies the shared Valdorba site for Orísoain. Its HTTP robots.txt (HTTP 200) allows general crawling, and the HTTP home page and Orísoain page both returned HTTP 200. The site's search for empleo found a page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal', but that page's entry-content is empty and it has no linked selection documents; no Orísoain municipal staff call was verified there. HTTPS requests to the shared site still reset. The Orísoain electronic office notice board and Human Resources sections remain outside this review because its robots.txt only allows the root, /info and /info.0 for general crawlers. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

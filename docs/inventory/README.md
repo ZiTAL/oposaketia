@@ -7967,7 +7967,7 @@ dagoela frogatzen, ezta BONeko artxibo osoa estaltzen ere. Inbentario-auditoriak
 2.506 katalogo-fitxa eta 895 sarrera aztertu ditu; Orbararekin bat datorren
 fitxarik ez du aurkitu.
 
-## Orísoain: Valdorbako webgune partekatua eskuratu ezina
+## Orísoain: Valdorbako webgune partekatua HTTP bidez eskuragarri
 
 2026-12-02an [Nafarroako toki-entitateen erregistro ofizialak](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1970000)
 (HTTP 200; SHA-256 `e3b2f63a751b269dd520b64387454cfeba92d52135e8757cebc90f45ee13a98b`)
@@ -7991,6 +7991,18 @@ egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; zuzeneko estaldura
 estaldura osoa frogatzen. Sarbide-mugek ez dute lanpostu hutsik eza frogatzen,
 eta BONeko artxibo osoa ez da berrikusi. HTTPS eskaeretan konfiguratutako CA
 ziurtagiria egiaztatu da.
+
+2026-12-21eko jarraipenean webgune partekatuaren [HTTP `robots.txt`](http://www.agrupacionvaldorba.es/robots.txt)
+fitxategia (HTTP 200; SHA-256 `95e2760966b23ca5138507bc65bfaf964f9e8c9b04e212497a86bc8f9f1595bc`)
+eskuratu da, eta arakatzaile orokorrentzat ez du debekurik. [Hasierako orria](http://www.agrupacionvaldorba.es/)
+eta [Orísoaingo orria](http://www.agrupacionvaldorba.es/orisoain) ere HTTP 200
+izan dira. Webguneko `empleo` bilaketak [aldi baterako enplegua egonkortzeko
+orria](http://www.agrupacionvaldorba.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/)
+aurkitu du (HTTP 200; SHA-256 `95b366f5152a775bcfafb4375d4034e66ae71cd82a9dcf1df0f7a56c9c7d054f`),
+baina haren edukia hutsik dago eta ez du hautaketa-agiri estekaturik.
+HTTPS konexioak eteten jarraitzen du. Ez da Orísoaingo udal-langileen deialdi
+eta agiri ofizialik egiaztatu; egoitzako robots-muga eta BON artxibo osoaren
+berrikuspen eza indarrean daude. Ez da scraper gehitu.
 
 ## Oronz / Orontze: udal-webgunea eta elkargoaren deialdia
 
