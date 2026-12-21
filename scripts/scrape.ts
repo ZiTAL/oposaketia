@@ -399,6 +399,7 @@ import {scrapeIrurtzunMusic2026} from './scrapers/irurtzun-music-2026';
 import {scrapeGaresArchitect2026} from './scrapers/gares-architect-2026';
 import {scrapePetillaStabilization2022} from './scrapers/petilla-stabilization-2022';
 import {scrapeRoncalServices2025} from './scrapers/roncal-services-2025';
+import {scrapeLumbierServices2023} from './scrapers/lumbier-services-2023';
 import {scrapeGorlizGardeners2025} from './scrapers/gorliz-gardeners-2025';
 import {scrapeGuenesAdmin2026} from './scrapers/guenes-admin-2026';
 import {scrapeGernikaAuxAdmin2023} from './scrapers/gernika-aux-admin-2023';
@@ -583,6 +584,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),
           'petilla-stabilization-2022':()=>scrapePetillaStabilization2022(client,now),
           'roncal-services-2025':()=>scrapeRoncalServices2025(client,now),
+          'lumbier-services-2023':()=>scrapeLumbierServices2023(client,now),
           ...Object.fromEntries(Object.keys(accordionMunicipalities).map(id=>[id,()=>scrapeMunicipalAccordions(client,id as AccordionMunicipality,now,warn)])),
           ribera:()=>scrapeRibera(client,now,warn),
           mairaga:()=>scrapeMairaga(client,now,warn),

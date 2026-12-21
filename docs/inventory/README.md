@@ -11006,3 +11006,28 @@ da, eta ez du egungo lanpostu hutsik egiaztatzen. IVAPen beste fitxa batean
 Gazte informatzailearen deialdia Urnietari egozten zaio, baina bere oinarri
 ofizialek Kulturnieta S.A. izendatzen dute enplegatzaile; ez da udalaren
 plaza gisa inportatu.
+
+## Lumbier: zerbitzu anitzeko aldi baterako zerrenda (2026-12-21)
+
+[Udalaren post-orriaren mapak](https://lumbier.com/wp-sitemap-posts-post-1.xml)
+2023ko [zerbitzu anitzeko hautaketa-iragarkia](https://lumbier.com/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-empleado-a-de-servicios-multiples/)
+erakutsi du. Udal-iragarkia zuzenean eskuratu da (HTTP 200; SHA-256:
+`4dbbf6fa76223e980abbdf04b59789c8e18617d4274a83a475f21fdd537538dd`),
+eta [15 orriko oinarri ofizialen PDFa](https://lumbier.com/wp-content/uploads/2023/08/Convocatoria-contratacion-temporal-servicios-multiples.pdf)
+lotzen du (HTTP 200; SHA-256:
+`7c80460c7184701b90fbf15e1b45444b5e1cfb265b6dfadf2db42dd5c205f178`).
+Oinarriek Lumbierko Udala izendatzen dute enplegatzaile: C mailako zerbitzu
+anitzeko aldi baterako kontratazio-zerrenda eratzeko lehiaketa-oposizioa da.
+Batxilergoa, bigarren graduko LH edo baliokidea eta B gidabaimena eskatzen
+dira; II. eranskinean 15 gai daude. Eskabide-epea 2023-08-29ko 14:00etan
+amaitu zen. Iragarkiaren izenburuak plaza bat aipatzen du, baina oinarriek
+aldi baterako zerrenda arautzen dute; katalogoan ez da plaza finko bat zenbatu.
+
+`lumbier-services-2023` konektoreak deialdi historiko hori soilik jasotzen du.
+Zerrendaren egungo indarraldia ez da egiaztatu. Lehen berrikusitako
+2022ko `concurso-oposicion` orria, udalaren beste prozesuak eta egoitza
+elektronikoko iragarki-taula ez dira konektore honen estaldura. Udalaren
+webgunean agertzen diren 2026ko psikologo, fisioterapeuta eta terapeuta
+okupazionalaren prozesuak gizarte-zerbitzuetako mankomunitatearenak dira,
+ez Lumbierko Udalarenak. Zuzeneko udal-estaldura `connected-partial` da;
+ez da gaurko lanpostu hutsik egiaztatu.

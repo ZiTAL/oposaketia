@@ -8041,16 +8041,17 @@
     "name": "LUMBIER",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31159",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lumbier-services-2023"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren 2023ko zerbitzu anitzeko aldi baterako zerrendaren deialdi historikoa lotuta; gainerako udal-estaldura partziala da.",
     "aliases": [
       "Lumbier"
     ],
@@ -8068,10 +8069,14 @@
       ]
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:34.073Z",
-      "url": "https://lumbier.com/concurso-oposicion/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21T06:03:44Z",
+      "url": "https://lumbier.com/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-empleado-a-de-servicios-multiples/",
+      "outcome": "connected-partial",
+      "note": "The municipal post sitemap revealed a previously missed 2023 selection notice. The live municipal notice (HTTP 200) links a 15-page official bases PDF (HTTP 200; SHA-256 7c80460c7184701b90fbf15e1b45444b5e1cfb265b6dfadf2db42dd5c205f178). The bases name Ayuntamiento de Lumbier as employer and establish a temporary level-C services candidate list, with Bachillerato/second-degree vocational qualification, B driving licence, 15 syllabus topics and an application deadline of 29 August 2023 at 14:00. The notice title mentions one place, but the bases define a temporary list, so no fixed place count was imported. This historical application is closed; the list's current validity is unverified. The earlier concurso-oposicion page concerns 2022 stabilization and remains outside this narrow scraper. The 2026 psychology, physiotherapy and occupational-therapy posts on the same website name a separate social-services mancomunidad and are not Lumbier municipality calls. The municipal robots.txt permits public pages; the electronic notice board was not reviewed. This does not establish complete municipal coverage or current vacancies.",
+      "postSitemapUrl": "https://lumbier.com/wp-sitemap-posts-post-1.xml",
+      "noticeSha256": "4dbbf6fa76223e980abbdf04b59789c8e18617d4274a83a475f21fdd537538dd",
+      "basesUrl": "https://lumbier.com/wp-content/uploads/2023/08/Convocatoria-contratacion-temporal-servicios-multiples.pdf",
+      "basesSha256": "7c80460c7184701b90fbf15e1b45444b5e1cfb265b6dfadf2db42dd5c205f178"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
