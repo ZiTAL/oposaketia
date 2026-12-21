@@ -6533,6 +6533,22 @@ gaurko lanposturik eza frogatzen.
 Leache / Leatxerekin bat datorrenik aurkitu; zero emaitzak ez du
 udal-deialdirik eza frogatzen.
 
+2026-12-21eko jarraipenean [BON 262/2022ko 679/2022
+ebazpena](https://bon.navarra.es/es/anuncio/-/texto/2022/262/8) zuzenean irakurri
+da (HTTP 200; HTTPS egiaztatua; SHA-256:
+`fd5df48ddd82f5d8dd0216754d85c42b61d053f867e0483bcb3eab05fb2a15ab`).
+III. eranskinak Aibar/Oibar–Leache/Leatxe udal-elkarteko idazkaritza-plaza
+bat jasotzen du, lanaldi osoan eta merezimenduen salbuespenezko lehiaketaz.
+IV. eranskineko titulazioak Zuzenbideko, Politika eta Administrazio Zientzietako
+edo Soziologiako graduak edo lizentziaturak dira, eta oinarriek 15 egun
+naturaleko eskaera-epea ezartzen dute BONen argitalpenaren biharamunetik.
+Prozesu historikoa itxita dago; ez dago oposizio-gairik. `leache-secretary-2022`
+konektoreak plaza hori bakarrik egiaztatzen du. 2024ko aldi baterako
+idazkaritza-hautaketaren jatorrizko oinarriak oraindik ez dira egiaztatu.
+Udalaren webguneak konexioa berrezartzen jarraitzen du eta egoitzako
+`robots.txt`-ek iragarki-taula baztertzen du; udalaren zuzeneko estaldura
+`pending` da eta ez da gaur egungo hutsunerik ondorioztatzen.
+
 ## Legaria: udal-webgunean ez da langileen deialdirik egiaztatu
 
 2026-12-01ean [Nafarroako toki-entitateen erregistroko udal-fitxak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2346)
