@@ -8886,16 +8886,17 @@
     "name": "MUES",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31175",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sorlada-shared-admin-2025"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Nafarroako toki-entitateen erregistroak ez du udal-webgunerik argitaratzen. BONeko 2025eko bake-epailearen iragarkia ez da udal-langileen deialdia. Zuzeneko enplegu-estaldura pending da.",
+    "note": "The official Navarra local-entity registry lists no Mues municipal website. BON 2025/26/35 publishes complete bases and a 14-topic syllabus for one level-D auxiliary administrative civil-service post shared with Mues, Piedramillera and Sorlada. The Valle de Lana council convenes the selection and holds the appointee on its payroll and staffing plan. An existing focused scraper covers this closed historical call; its relative application period is not converted into an absolute deadline. Direct municipal employment coverage remains partial; the BON monitoring window does not prove absence of newer calls.",
     "aliases": [
       "Mues"
     ],
@@ -8910,16 +8911,19 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-21",
+      "calls": 1,
+      "sourceIds": [
+        "sorlada-shared-admin-2025"
+      ],
+      "matching": "Focused audit of the one exported historical shared-post call matched Mues by its explicit name in the joint organization. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1750000",
-      "outcome": "no-municipal-website-or-staff-selection-call-verified",
-      "note": "The official Navarra local-entity registry identifies Mues as a simple municipality and leaves its website field blank (HTTP 200; SHA-256 370b72fb4abe7fee592f14f1a06e41e0f1e000e51d924c4606cfba5bbf177c30). The Spanish public administration directory identifies Ayuntamiento de Mues (DIR3 L01311751) but lists no municipal website or employment portal. The official BON announcement of 29 September 2025 (section 2.2, locality notices; HTTP 200; SHA-256 30abfc72e943e8f7fac2de29f9c3b15a4f957b2f9e5ac9638a69b284e68dfb7a) advertises vacancies for titular and substitute justice of the peace for four years, not a municipal staff selection call. Existing BON section 2.1 monitoring covers only a recent 90-day window. No municipal staff selection call with official selection documents or direct employment source was verified. No scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate.",
+      "reviewedAt": "2026-12-21",
+      "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/26/35",
+      "outcome": "historical-shared-call-and-official-bases-verified",
+      "note": "The earlier review missed BON 2025/26/35 (HTTP 200 on 2026-12-21; HTML SHA-256 667e58aa93d681ce3a8adce659edd9252aba57de47024bf42416fd2eb09ed779). The official article publishes complete selection bases for one full-time level-D auxiliary administrative civil-service post shared with Mues, Sorlada and Piedramillera. Valle de Lana convenes the call and retains the appointee on its payroll and staffing plan. The published education requirement is Graduado Escolar, first-degree vocational training or an officially equivalent qualification; Annex II has 14 syllabus topics. The bases set 30 calendar days from the day after BON publication, extending a Saturday or non-working last day to the next working day. This historical period is closed; no absolute deadline is inferred. The existing sorlada-shared-admin-2025 scraper covers this exact call. The registry still lists no Mues municipal website; the 2025 justice-of-the-peace announcement remains outside municipal staff selection. This single shared call does not establish a Mues employment portal or rule out newer vacancies.",
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1750000",
       "bonNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/194/29",
       "bonNoticeSha256": "30abfc72e943e8f7fac2de29f9c3b15a4f957b2f9e5ac9638a69b284e68dfb7a"
     }
