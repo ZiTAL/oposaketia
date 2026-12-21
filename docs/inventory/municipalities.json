@@ -27062,11 +27062,12 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:20.381Z",
-      "url": "https://www.guiche.fr/wp-content/uploads/2026/11/offre_emploi_secretaire_mairie_Lohitzun.pdf",
-      "outcome": "unavailable",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage.",
-      "error": "Se esperaba HTML, JSON o XML"
+      "reviewedAt": "2026-12-21",
+      "url": "https://www.guiche.fr/",
+      "outcome": "official-employment-listing-verified-no-guiche-call",
+      "note": "The municipal homepage returned HTTP 200 and has a live Offres d’emploi section, missed by the earlier review of a PDF link. Its entries changed since the 18 November discovery, so this is a reusable municipal listing rather than a fixed notice. On 21 December it linked calls for Pagolle, Saint-Pierre-d’Irube, SIVOM du Canton de Tardets and RPI Basabürüa, plus Bil ta Garbi; the Pagolle offer PDF returned HTTP 200 as application/pdf. None of these entries names Guiche as the recruiting employer. A Guiche council minute records creation of a temporary school-meal support post, but it is a deliberation and draft contract, not a public application notice or selection document. No Guiche hiring call with official recruitment documents was verified from the listing, so no dedicated Guiche scraper or catalogue call was added. The listing may carry future Guiche calls, but this review does not establish Guiche-specific coverage or an absence of vacancies.",
+      "verifiedLinkedDocumentUrl": "https://www.guiche.fr/wp-content/uploads/2026/12/offre_emploi_Pagolle.pdf",
+      "municipalDeliberationUrl": "https://www.guiche.fr/wp-content/uploads/2026/08/CM6_230626_PV_seance.pdf"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
