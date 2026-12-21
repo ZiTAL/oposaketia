@@ -214,6 +214,7 @@ import {scrapeLerinServices2025} from './scrapers/lerin-services-2025';
 import {scrapeLergaStabilization} from './scrapers/lerga-stabilization-2022';
 import {scrapeLesakaPeoi2026} from './scrapers/lesaka-peoi-2026';
 import {scrapeLezaunServices2025} from './scrapers/lezaun-services-2025';
+import {scrapeLiedenaStabilization2022} from './scrapers/liedena-stabilization-2022';
 import {scrapeLezaLifeguards2026} from './scrapers/leza-lifeguards-2026';
 import {scrapeLaudioPoliceChief2026} from './scrapers/laudio-police-chief-2026';
 import {scrapeZiordiaStabilization2022} from './scrapers/ziordia-stabilization-2022';
@@ -702,6 +703,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           'lerga-stabilization-2022':()=>scrapeLergaStabilization(client,now),
           'lesaka-peoi-2026':()=>scrapeLesakaPeoi2026(client,now),
           'lezaun-services-2025':()=>scrapeLezaunServices2025(client,now),
+          'liedena-stabilization-2022':()=>scrapeLiedenaStabilization2022(client,now),
           'leza-lifeguards-2026':()=>scrapeLezaLifeguards2026(client,now),
           'laudio-police-chief-2026':()=>scrapeLaudioPoliceChief2026(client,now),
           'ziordia-stabilization-2022':()=>scrapeZiordiaStabilization2022(client,now),

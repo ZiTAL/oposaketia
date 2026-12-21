@@ -6623,7 +6623,7 @@ ez du udal-deialdirik eza frogatzen.
 
 `lezaun-services-2025` konektoreak deialdi historiko hori bakarrik estaltzen du. Ez du udalaren beste deialdirik edo une honetako lanpostu hutsik egiaztatzen. Fitxa bakarreko auditorian Lezaun izen-parekatzea baieztatu da (895 sarreretatik 1). 2026-12-01eko produkzioko katalogo-auditoriak 2.465 fitxa irakurri ditu; Lezaunentzat `euskadi` iturriko fitxa bat aurkitu du, baina konektore berriaren fitxa oraindik ez da inportatu.
 
-## Liédena: udal-aktetan deialdiak aipatuak, oinarriak egiaztatu gabe
+## Liédena: 2022ko egonkortze-deialdi historikoa BONen egiaztatua
 
 2026-12-01ean [Nafarroako toki-entitateen erregistroak](https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2394)
 Liédena `1550000` kodeko udalerri soil gisa identifikatu du (HTTP 200;
@@ -6651,9 +6651,21 @@ iragarki-taula arakatu. Ingurune honetako HTTPS ziurtagiriaren egiaztapenak
 huts egin du; goiko HTTP emaitzak `curl` bidez lortu dira, eta domeinuak
 erregistro ofizialarekin eta egoitzako bilaketa-emaitzarekin alderatu dira.
 
-Ez da oinarri ofizial egiaztatuak dituen deialdirik aurkitu, beraz ez da
-scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` da;
-berrikuspen mugatu honek ez du gaurko edo iraganeko lanposturik eza frogatzen.
+2026-12-21eko jarraipenean [BON 2022/237/18ko deialdia eta oinarriak](https://bon.navarra.es/es/anuncio/-/texto/2022/237/18)
+aurkitu dira (HTTP 200; SHA-256: `6a94544b230b203e17f868e9eb1370782234262cd0ef89bc1f153afbfc6415c6`).
+I. eranskinak Gizarte eta Kultura Zentroko arduradunaren plaza bakarra zehazten du:
+lan-kontratu finkoa, lanaldi osoa, D maila eta Eskola Graduatua edo lehen mailako LH
+edo baliokidea. Nahitaezko hizkuntzarik ez du adierazten. Merezimendu-lehiaketa da;
+ez dago azterketako gai-zerrendarik. Eskabideetarako 15 egun naturaleko epe erlatiboa
+itxita dago, baina ez da azken egun absoluturik kalkulatu.
+
+`liedena-stabilization-2022` konektoreak BONeko oinarrien nortasuna eta I. eranskineko
+plaza egiaztatzen ditu fitxa historiko bakarra emateko. 2023ko aktetan aipatutako
+gainerako kontratazioetarako ez dira oinarriak aurkitu; ez dira konektatu. Egoitzako
+iragarki-taula eta gaurko lanpostu hutsak egiaztatu gabe daude. Estaldura
+`connected-partial` da.
+Fitxa bakarreko inbentario-auditoriak 895 entitatetatik Liédena bakarra parekatu du;
+ez da produkzioko katalogo osoaren auditoria.
 
 ## El Busto: udalaren iragarki-taularako sarbidea mugatuta
 
