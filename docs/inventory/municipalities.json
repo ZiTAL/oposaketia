@@ -29698,13 +29698,14 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "checkedAt": "2026-12-15",
-      "status": "municipal-site-unavailable-historical-recruitment-only",
+      "checkedAt": "2026-12-21",
+      "status": "municipal-site-unavailable-official-channel-no-recruitment",
       "url": "https://www.saintmartindarberoue.fr/",
       "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/df7f1b74-bddf-4d22-988a-5aca9053848c",
+      "municipalChannelUrl": "https://app.panneaupocket.com/ville/1389227300-saint-martin-darberoue-64640",
       "historicalCallDocumentUrl": "https://www.cdg-64.fr/recrutement/pdfOffre/1614_Offre.pdf",
       "withdrawnOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/O064260709001813/",
-      "note": "The national Service Public directory identifies www.saintmartindarberoue.fr as the municipal website, but both its www and bare-domain homepages returned HTTP 404 on 15 December 2026, so a municipal employment page could not be reviewed. The live official CDG 64 PDF documents a joint Saint-Martin-d'Arberoue and Saint-Esteben secretary-of-mairie recruitment (17 and 20 hours respectively), with applications due 30 October 2023 at 08:00; it is a historical call, not a current vacancy. An indexed Choisir le service public entry for technical-agent offer O064260709001813 gave an application deadline of 21 August 2026, but the live official URL now redirects to an offer-withdrawn page, so its original notice and any selection documents cannot be verified there. Neither source establishes a current public selection call with accessible official selection documents or syllabus. No scraper or catalogue record was added. This review does not cover every municipal notice or prove that no vacancy exists."
+      "note": "The national Service Public directory identifies www.saintmartindarberoue.fr as the municipal website; both its www and bare-domain homepages still returned HTTP 404 on 21 December 2026. A live PanneauPocket channel identifies itself as the Saint-Martin-d'Arberoue municipal channel and repeats the mairie's address, telephone, email, and website. Its public listing showed only one practical-information post, last modified 5 September 2026, and no recruitment notice or linked selection documents. Direct HTTPS requests required disabling certificate verification in this environment. The official CDG 64 PDF previously verified a joint Saint-Martin-d'Arberoue and Saint-Esteben secretary-of-mairie recruitment (17 and 20 hours respectively), with applications due 30 October 2023 at 08:00; it is historical. The indexed Choisir le service public technical-agent offer O064260709001813 had an application deadline of 21 August 2026, but its live URL redirects to an offer-withdrawn page, so the original notice and any selection documents remain unavailable there. No recurring scraper or catalogue call was added because the live municipal channel currently provides no verifiable employment call to establish a discovery and document workflow. This limited review does not establish complete vacancy coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
