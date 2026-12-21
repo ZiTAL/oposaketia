@@ -29026,7 +29026,7 @@
     "officialCode": "64213",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["espelette", "emploi-territorial"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -29045,10 +29045,10 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15T06:17:22Z",
+      "reviewedAt": "2026-12-21T15:30:00Z",
       "url": "https://www.mairie-espelette.fr/fr/actualites/",
-      "outcome": "source-access-limited",
-      "note": "The CAPB commune directory identifies mairie-espelette.fr as Espelette's official municipal site. Its indexed Actualités archive contains a municipal seasonal recruitment notice at https://www.mairie-espelette.fr/fr/commune-despelette-postes-a-pourvoir/ for a full-time technical maintenance agent in July/August 2023, requiring a B driving licence and CV plus cover letter. The notice has no linked official recruitment document or application deadline, and the municipal services page at https://www.mairie-espelette.fr/fr/la-mairie/services-municipaux/ only describes seasonal technical staffing generally. Municipal council minutes about creating posts do not themselves establish an open public call. Direct requests to the homepage, notice, services page and robots.txt all timed out during this review; the indexed pages could be read through web search, but live source content and crawl permission could not be verified. No current documented call or stable employment listing was verified, so no scraper is justified. This does not establish absence of vacancies or complete coverage."
+      "outcome": "reusable-listing-verified",
+      "note": "The official municipal Actualités archive is a public paginated listing (/fr/actualites/page/2/ and subsequent pages), accessible to the scheduled client and permitted by robots.txt. Page 6 linked the municipal APPEL A CANDIDATURE notice (https://www.mairie-espelette.fr/fr/commune-despelette-appel-a-candidature/), which points to official Emploi Territorial offer O064250428001377 (https://www.emploi-territorial.fr/offre/o064250428001377-agent-administratif-polyvalent). The latter records Commune d’Espelette as employer, publication 23 May 2025, application deadline 6 June 2025, and offers an export-to-PDF document. This closed call is already within the separate departmental Emploi Territorial scraper; the municipal scraper skips such linked offers. The archive also contains the previously verified July/August 2023 municipal seasonal maintenance recruitment notice, without a separate document or stated deadline. The new recurring scraper reads the ten newest archive pages and verifies municipal recruitment notices, so heavy posting between runs or headlines without recruitment words could escape discovery. No current open municipal call was verified; coverage is partial."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
