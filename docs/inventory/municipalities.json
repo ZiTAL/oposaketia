@@ -11003,10 +11003,10 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T12:03:59Z",
-      "url": "https://sedeelectronica.salinasdeoro.es/",
-      "outcome": "official-sede-notice-board-disallowed-no-selection-bases-verified",
-      "note": "The Navarra local-entity directory directly confirmed official code 2140000 and www.salinasdeoro.es (HTTP 200). HTTPS requests to the listed www site reset the connection; the bare domain returned a proxy HTTP 502. The municipality's electronic office home page and service catalogue were directly retrieved (HTTP 200), identifying SALINAS DE ORO / JAITZ, but neither showed an employment selection call. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so the linked notice board was not crawled. BON 2022/246/36 (HTTP 200; HTML SHA-256 a3e320f0d000cd720d2443f1e5a9a840bfae1875483f1ea0ff74ea97cbd03683) is the municipality's initial 2023 staffing-list notice, not selection rules. No municipal call with complete official selection documents, deadline, requirements or syllabus was verified. No scraper or catalogue record was added. Direct employment coverage remains pending; this review and the existing zero catalogue matches do not prove absence of vacancies."
+      "reviewedAt": "2026-12-21T00:00:00Z",
+      "url": "http://www.salinasdeoro.es/convocatoria-para-constituir-una-relacion-de-aspirantes-a-desempenar-puesto-de-auxiliar-administrativo-agrupacion-guesalaz-y-salinas-de-oro/",
+      "outcome": "historical-joint-call-official-pdf-http-only",
+      "note": "Follow-up found a previously missed municipal post dated 02/05/2024 for a temporary auxiliary-administrative candidate list of the Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro. The post and its linked official announcement/bases PDF (http://www.salinasdeoro.es/wp-content/uploads/sites/94/2024/05/Anuncio-Boletin-Oficial-de-Navarra.pdf) were directly retrieved over HTTP (200); PDF SHA-256 97ea3be068ba3faadc820b36c32fb7fdb692cd419b11880ad818fb0512c9501e. This is a historical joint call, not evidence of a current vacancy. The separate stabilization page has a title but no call documents. HTTPS www.salinasdeoro.es still resets the connection, and the scraper client permits HTTPS only, so no operational scraper or catalogue record was added. The electronic notice board remains disallowed by robots.txt per the prior review. Direct current-employment coverage remains pending; these findings do not establish that no other calls exist."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
