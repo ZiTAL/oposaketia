@@ -30137,7 +30137,7 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-21",
       "status": "historical-offer-verified-automation-limited",
       "municipalUrl": "https://www.arancou.fr/",
       "officialSourceUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39459",
@@ -30146,7 +30146,7 @@
       "historicalOfferPdfSha256": "d2803281766367c652517b288a0e48f8db37a1ea71bef8e404c5beb31e72a524",
       "territorialRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
       "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/",
-      "note": "The official Emploi Territorial employer search for COMMUNE D'ARANCOU returned no current offers on 2026-12-15. Its historical offer O064260907000579 for a secretary-general of mairie post was published on 2026-09-07, names Arancou as employer, describes work shared with Bergouey-Viellenave, and states an application deadline of 2026-10-04; the portal marks applications expired. The official PDF export was fetched and its content checked against the HTML offer, but robots.txt disallows /exportoffres/, so the repository's official HTTP client cannot scrape that document. Neither the offer nor its PDF supplies separate selection bases or an exam syllabus. The CDG 64 assisted-recruitment listing showed no Arancou entry at review time. The municipal website is identified by the Pays Basque agglomeration directory, but direct requests returned HTTP 403 here; indexed municipal pages show no employment page or secretary-general notice. Its separate 2026 bar-restaurant operator call concerns running a business, not municipal public employment. No dedicated scraper or catalogue call was added. The existing departmental Emploi Territorial scraper may cover current listings, but is not a historical archive; this review does not establish complete vacancy coverage."
+      "note": "The official Emploi Territorial employer search for COMMUNE D'ARANCOU still returned no current offers on 2026-12-21. Its historical offer O064260907000579 for a secretary-general of mairie post was published on 2026-09-07, names Arancou as employer, describes work shared with Bergouey-Viellenave, and states an application deadline of 2026-10-04; the portal marks applications expired. The official PDF export was fetched and its content checked against the HTML offer, but robots.txt disallows /exportoffres/, so the repository's official HTTP client cannot scrape that document. Neither the offer nor its PDF supplies separate selection bases or an exam syllabus. The CDG 64 assisted-recruitment listing showed no Arancou entry on 2026-12-21. The municipal website is identified by the Pays Basque agglomeration directory. On 2026-12-21 it responded to direct requests only with TLS certificate verification disabled; its current menu and site searches for recrutement and emploi showed no dedicated public-employment listing or secretary-general notice. Its separate 2026 bar-restaurant operator call concerns running a business, not municipal public employment. No dedicated scraper or catalogue call was added. The existing departmental Emploi Territorial scraper may cover current listings, but is not a historical archive; this review does not establish complete vacancy coverage."
     },
     "provinceNameInSource": "Arancou",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
