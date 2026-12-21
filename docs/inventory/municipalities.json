@@ -6389,10 +6389,10 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T03:36:51Z",
+      "reviewedAt": "2026-12-21T04:02:27Z",
       "url": "https://ayuntamientodeiguzquiza.es/es/ayuntamiento",
-      "outcome": "no-municipal-call-verified",
-      "note": "The municipal home, Ayuntamiento, news and general-services pages returned HTTP 200 over HTTPS. The Ayuntamiento page links its Tablón de anuncios to https://ayuntamientodeiguzquiza.sedelectronica.es/board; that seat's robots.txt returned HTTP 200 and disallows /* except /, /info and /info.0, so the board was not crawled. The reviewed news page lists community events and a 2026 pliego by the Concejo, not a verified municipal staff selection. The general-services page lists the Servicio Navarro de Empleo as a regional service, not an Igúzquiza employment portal. No municipal call and its official selection documents were verified on the accessible pages. Direct coverage remains pending; this does not establish vacancy absence."
+      "outcome": "historical-call-evidenced-direct-coverage-pending",
+      "note": "Follow-up: official BON appointment notices https://bon.navarra.es/es/anuncio/-/texto/2025/11/27 and https://bon.navarra.es/es/anuncio/-/texto/2025/31/36 (both HTTP 200) establish a past municipal merit competition for one full-time auxiliary administrative post in the stabilization process. They cite the original call in BON 253 of 19 December 2022. The process had reached appointment by February 2025; the original bases and any current municipal call were not verified, so no narrowly scoped scraper was added. The municipal Ayuntamiento page links its Tablón de anuncios to https://ayuntamientodeiguzquiza.sedelectronica.es/board; that seat's robots.txt disallows /* except /, /info and /info.0, so the board was not crawled. The accessible municipal news and general-services pages still do not provide a verified current selection call. Direct coverage remains pending; this does not establish vacancy absence."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",

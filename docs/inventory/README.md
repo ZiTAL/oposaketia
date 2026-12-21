@@ -5939,9 +5939,18 @@ fitxategiak (HTTP 200; SHA-256:
 Albisteen orrian komunitate-jarduerak eta kontzejuaren 2026ko baldintza-agiri
 bat ageri dira, ez egiaztatutako udal-langileen hautaketa-deialdia. Zerbitzuen
 orriko Nafarroako Enplegu Zerbitzua eskualdeko zerbitzu gisa ageri da.
-Ez da udalaren deialdirik eta haren hautaketa-agiri ofizialik egiaztatu;
-scraper berririk ez da gehitu. Zuzeneko estaldura `pending` mantendu da;
-berrikusitako orriek ez dute lanpostu hutsik eza frogatzen.
+Egun hartan berrikusitako udal-orrietan ez zen udal-langileen deialdirik
+egiaztatu; scraper berririk ez zen gehitu. Zuzeneko estaldura `pending`
+mantendu zen; orri horiek ez dute lanpostu hutsik eza frogatzen.
+
+2026-12-21eko jarraipenean, BONeko [2025-01-17ko izendapenak](https://bon.navarra.es/es/anuncio/-/texto/2025/11/27)
+eta [2025-02-14ko izendapen osagarriak](https://bon.navarra.es/es/anuncio/-/texto/2025/31/36)
+(biak HTTP 200) 2022ko egonkortze-prozesuko lanaldi osoko administrari
+laguntzailearen plaza baten merezimendu-lehiaketa historikoa berresten dute.
+Bi iragarkiek jatorrizko deialdia 2022-12-19ko 253. BONean kokatzen dute.
+Jatorrizko oinarriak eta uneko udal-deialdi bat ezin izan dira egiaztatu;
+horregatik ez da konektorerik gehitu, eta udal-taularen sarbide-mugak eta
+zuzeneko estalduraren `pending` egoerak indarrean jarraitzen dute.
 
 ## Imotz: 2026ko lorezaintzako hiru peoien udal-bandoa
 
