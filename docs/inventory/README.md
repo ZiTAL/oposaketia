@@ -2390,6 +2390,18 @@ agiri ofizialak egiaztatu. Ahetze `pending` mantendu da, eta ez da scraper-rik
 gehitu. Sarbide-muga honek ez du esan nahi lanpostu hutsik ez dagoenik, eta
 aurreko iragarkiak ez du atariaren estaldura osoa frogatzen.
 
+2026-12-21eko jarraipenean, udalaren `robots.txt` eta «Offres d’emploi» orria
+HTTP 200 bidez eskuratu dira tokiko proxyaren TLS ziurtagiriaren egiaztapena
+desgaituta. Orriak oraindik 2026ko udako zerbitzu teknikoko kontratuen iragarki
+iraungia baino ez du erakusten, agiri-estekarik gabe. [«Actualités» artxibo
+ofizialean](https://www.ahetze.fr/ahetze/actualites/) [2025eko DGS lanpostuaren
+iragarkia](https://www.ahetze.fr/offre-de-poste/) dago; Emploi Territorialeko
+eskaintzara eramaten du eta 2025eko ekainaren 25eko hautagaitza-epea aipatzen
+du. Beraz, artxiboak udalaren beste argitalpen-bide bat frogatzen du, baina ez
+udal-enplegu deialdien estaldura osoa. Oraingo udal-enplegu orriaren deialdi
+bakar iraungiak ez du scraper errepikakor bat justifikatzen; kanpoko atariko
+eskaintza ere ez da udal-scraper berri baten oinarria. `pending` mantendu da.
+
 ## Aïcirits-Camou-Suhast: udal-webgunearen sarbidearen berrikuspena
 
 2026-11-27an [CAPBren udal-fitxa ofizialak](https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/aicirits-camou-suhast)
