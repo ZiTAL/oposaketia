@@ -6943,6 +6943,19 @@ eta 895 erakunde/udalerri aztertu ditu; ez du Marañónekin bat datorren
 fitxarik aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza
 frogatzen.
 
+2026-12-21eko jarraipenean [BONeko 2024/252/52 izendapen-iragarkia](https://bon.navarra.es/es/anuncio/-/texto/2024/252/52)
+zuzenean eskuratu da TLS egiaztatuta (HTTP 200; SHA-256:
+`d21d1bc606150825e323d3238e581d9b6a5f97464de3aa20bc606ca6e06e7852`).
+Iragarkiak 2022ko deialdia berariaz aipatzen du, eta lanaldi partzialeko
+garbiketa-lanposturako izendapena jasotzen du, 2024-12-16rako lanpostuaz
+jabetzea ezarrita. Horrek lehendik ezaguna zen prozesua izendapenera iritsi
+zela egiaztatzen du; ez da deialdi ireki berri bat. `www.maranon.es` gunerako
+HTTPS konexioa berriz berrezarri da, eta `maranon.es` domeinu soilak proxyaren
+HTTP 502 errorea eman du. Egoitzako `/info.0` orriak bere burura
+birbideratzen jarraitzen du. Ez da beste udal-deialdi egiaztaturik edo
+enplegu-iturri jarraigarri erabilgarririk aurkitu; zuzeneko estaldurak
+`pending` jarraitzen du.
+
 ## Mélida: udal-taulan argitaratutako beste enplegatzaile baten hautaketak
 
 2026-12-01ean [Mélidako udaleko iragarki-taula](https://melida.es/category/tablon-de-anuncios/)
