@@ -14089,6 +14089,18 @@
       "electronicOfficeUrl": "https://sedeelectronica.zizurmayor.es/tablondeanuncios/",
       "electronicOfficeRobotsUrl": "https://sedeelectronica.zizurmayor.es/robots.txt",
       "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "archiveFollowup": {
+        "reviewedAt": "2026-12-21T14:06:00Z",
+        "url": "https://www.zizurmayor.es/category/oferta-de-empleo/",
+        "outcome": "historical-call-verified-no-recurring-scraper",
+        "verifiedHistoricalCall": {
+          "title": "Provisión mediante concurso-oposición de cuatro plazas de agente de policía",
+          "municipalUrl": "https://www.zizurmayor.es/convocatoria-para-la-provision-mediante-concurso-oposicion-de-4-de-plazas-de-agente-de-policia/",
+          "officialBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/119/17",
+          "municipalDocumentUrl": "https://www.zizurmayor.es/wp-content/uploads/2022/06/instancia.pdf"
+        },
+        "note": "The municipal Oferta de Empleo category archive is accessible and lists two call links. One leads to the documented 2022 police selection process; its official BON bases and municipal application form were verified. The other redirects to the electronic office notice board, whose robots.txt disallows /tablondeanuncios and its children. The archive offers no verified accessible current selection documents or demonstrated flow of new calls; the 2022 call is historical inventory evidence, not a basis for a recurring scraper."
+      },
       "note": "The Navarra Local Entities Register identifies Zizur Mayor / Zizur Nagusia as a municipality and lists www.zizurmayor.es (HTTP 200). The municipal employment page and municipal robots.txt returned HTTP 200 over verified HTTPS. The page links three selection-related pages and an 'Oferta de Empleo' link which redirects to the electronic office notice board. The electronic office robots.txt disallows /tablondeanuncios and its children; the notice board and selection documents were not used as evidence. The linked municipal page for a temporary urban-services position provides only a title, without selection documents. No direct municipal call with official selection documents was verified for a scraper. Existing euskadi and bon-local matches are partial aggregate presence, not direct municipal coverage. Keep the status pending; this review does not prove no vacancies or cover the full bulletin archive."
     },
     "aggregateMonitoring": {
