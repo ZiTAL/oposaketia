@@ -27321,10 +27321,10 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:20.163Z",
+      "reviewedAt": "2026-12-21T14:38:00Z",
       "url": "https://www.biarritz.fr/mairie-/-herriko-etxea/vie-municipale/emploi-stage",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "reusable-listing-verified",
+      "note": "The municipal Emploi / Stage page returned HTTP 200 on 21 December 2026 and lists vacancy documents with application dates. Two public offers were verified from its own links: Directrice / Directeur des Ressources Humaines (PDF, https://www.biarritz.fr/fileadmin/mediatheque/RH/Offre_d_emploi_DRH.pdf, deadline 14 October 2026) and 10 Agents de Police Municipale (DOCX, https://www.biarritz.fr/fileadmin/mediatheque/RH/Offred_emploi_Agent_de_Police_Municipale.docx, deadline shown on listing 23 October 2026). Both files returned HTTP 200 and identify the Ville de Biarritz. Four other linked DOCX files contain Offre_Interne in their names and are excluded from public discovery. All listed deadlines had passed at review time. The new biarritz scraper starts from this reusable municipal listing and processes future public PDF/DOCX notices with a dated application deadline; it does not poll expired documents. The listing may omit other municipal hiring, and these vacancy notices are not selection bases or syllabi. Existing emploi-territorial and choisir-public source matches give only partial coverage."
     }
   },
   {

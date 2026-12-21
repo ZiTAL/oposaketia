@@ -25,6 +25,7 @@ import { scrapeCapb } from './scrapers/capb';
 import { scrapeCpen } from './scrapers/cpen';
 import { scrapeGipuzkoa } from './scrapers/gipuzkoa';
 import { scrapeGobiernoVasco } from './scrapers/gobierno-vasco';
+import {scrapeBiarritz} from './scrapers/biarritz';
 import { scrapeEmploiTerritorial } from './scrapers/emploi-territorial';
 import { scrapeBizkaia } from './scrapers/bizkaia';
 import { scrapeEjie } from './scrapers/ejie';
@@ -831,7 +832,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           tracasa:()=>scrapeTracasa(client,now,warn),chcb:()=>scrapeChcb(client,now),
           ejie:()=>scrapeEjie(client,now,warn),
           bizkaia:()=>scrapeBizkaia(client,now,warn),
-          'gobierno-vasco':()=>scrapeGobiernoVasco(client,now,warn),'emploi-territorial':()=>scrapeEmploiTerritorial(client,now,warn),
+          'gobierno-vasco':()=>scrapeGobiernoVasco(client,now,warn),'emploi-territorial':()=>scrapeEmploiTerritorial(client,now,warn),'biarritz':()=>scrapeBiarritz(client,now,warn),
           cpen:()=>scrapeCpen(client,now,warn),gipuzkoa:()=>scrapeGipuzkoa(client,now,warn),
           capb:()=>scrapeCapb(client,now,warn),
           lanbide:()=>scrapeLanbide(client,now,warn),vitoria:()=>scrapeVitoria(client,now,warn),euskotren:()=>scrapeEuskotren(client,now),euskadi:()=>scrapeEuskadi(client,now,since,warn),navarra:()=>scrapeNavarra(client,now,warn),cdg64:()=>scrapeCdg64(client,now,warn),
