@@ -151,6 +151,7 @@ import {scrapeAibar} from './scrapers/aibar';
 import {scrapeAduna} from './scrapers/aduna';
 import {scrapeBarasoain} from './scrapers/barasoain';
 import {scrapeBarbarin2021} from './scrapers/barbarin-2021';
+import {scrapeLuquinSecretary2022} from './scrapers/luquin-secretary-2022';
 import {scrapeBargotaPeon2023} from './scrapers/bargota-peon-2023';
 import {scrapeBarillasServices2024} from './scrapers/barillas-services-2024';
 import {scrapeBerbinzanaAdmin2023} from './scrapers/berbinzana-admin-2023';
@@ -643,6 +644,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || s
           aduna:()=>scrapeAduna(client,now),
           barasoain:()=>scrapeBarasoain(client,now),
           'barbarin-2021':()=>scrapeBarbarin2021(client,now),
+          'luquin-secretary-2022':()=>scrapeLuquinSecretary2022(client,now),
           'bargota-peon-2023':()=>scrapeBargotaPeon2023(client,now),
           'barillas-services-2024':()=>scrapeBarillasServices2024(client,now),
           'berbinzana-admin-2023':()=>scrapeBerbinzanaAdmin2023(client,now),

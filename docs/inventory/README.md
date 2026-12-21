@@ -6872,8 +6872,8 @@ zuzenean eskuratu dira. Mapak 2021eko administrari eta 2022ko
 idazkari-kontuhartzaile hautaketa-postak jasotzen ditu, baina [2021eko
 posta](https://lukin.es/2021/09/02/resolucion-2021-0035-20210830-luquin-bases-convocatoria-oficial-administrativo-barbarin-luquin-y-villamayor-de-monjardin/)
 eta [2022koa](https://lukin.es/2022/06/12/convocatoria-para-la-provision-temporal-medinte-concurso-oposicon-de-la-plaza-secretaria-intervencion/)
-zuzenean kontsultatzean HTTP 403 erantzuna jaso da. 2022ko postaren
-hautaketa-agiriak ezin izan dira egiaztatu.
+zuzenean kontsultatzean HTTP 403 erantzuna jaso da. Lehen berrikuspenean
+2022ko postaren hautaketa-agiriak ezin izan ziren egiaztatu.
 
 [Udalak argitaratutako 2021eko ebazpen eta oinarrien PDFa](https://lukin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0035-20210830-LUQUIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf)
 zuzenean eskuratu da (HTTP 200; 14 orrialde; SHA-256:
@@ -6889,10 +6889,23 @@ fitxategiak (HTTP 200; SHA-256:
 [`robots.txt`](https://lukin.es/robots.txt) fitxategiak (HTTP 200; SHA-256:
 `258987f32b50193c4168471b29f196f95d260640505744fb4df4cad79a12bbde`)
 post-orri publikoak baimentzen ditu, baina zerbitzariak 403 itzuli du.
-HTTPS kontsultak konfiguratutako CA ziurtagiriarekin egin dira. Ez da egungo
-Luquingo deialdiaren eta haren hautaketa-agiri ofizialen pare eskuragarririk
-egiaztatu; ez da scraper edo katalogoko fitxarik gehitu. Zuzeneko estaldura
-`pending` da, lanpostu hutsik eza ondorioztatu gabe. 2026-12-01eko
+2026-12-21eko jarraipenean, 2022ko postaren [udalaren WordPress APIko
+bertsioa](https://lukin.es/wp-json/wp/v2/posts/1054) zuzenean eskuratu da
+(HTTP 200; SHA-256: `8997645aee4020c08baf39b4bf53d6f28d772f97e2e95a7d339274c199a64418`).
+Post horrek [2022ko ebazpen sinatua](https://lukin.es/wp-content/uploads/2022/05/RESOLUCION-APROBACION-BASES-doble-firma.pdf)
+(HTTP 200; 2 orrialde; SHA-256: `3ca882682a5510a23653baed273f7193587b74ab66c2f2d841db0a6b2673c01a`)
+eta [hautaketa-oinarri diligenteak](https://lukin.es/wp-content/uploads/2022/05/BASES-DE-LA-CONVOCATORIA-SECRETARIA-AGRUPACION-diligenciadas.pdf)
+(HTTP 200; 10 orrialde; SHA-256: `f614aa0e5614951116147c72dd837f0aef8ddfec645a5026aa044e85cf92b22d`)
+lotzen ditu. Oinarriek Igúzquiza, Barbarin, Luquin eta Villamayor de
+Monjardíngo udal-agrupazioaren Idazkaritza/Kontu-hartzailetzako A mailako
+aldi baterako plaza eta hautagai-zerrenda, oposizio-lehiaketa eta
+2022-05-29ko eskaera-amaiera egiaztatzen dituzte. Ez dute gaikako temariorik
+argitaratzen. Deialdi historiko horretarako scraper mugatua gehitu da;
+2021eko administrari-deialdia Barbarinen iturriak jasotzen du. HTTPS
+kontsultak konfiguratutako CA ziurtagiriarekin egin dira. Ez da egungo
+Luquingo deialdi irekirik egiaztatu. Zuzeneko estaldura `connected-partial`
+da, beste prozesuak, zerrendaren indarraldia eta gaurko lanpostu hutsak
+ondorioztatu gabe. 2026-12-01eko
 inbentario-auditoriak 2.489 katalogo-fitxa eta 895 erakunde/udalerri aztertu
 ditu; ez du Luquinekin bat datorren fitxarik aurkitu. Izen-parekatzearen zero
 emaitzak ere ez du deialdirik eza frogatzen.

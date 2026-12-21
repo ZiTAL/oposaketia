@@ -8097,16 +8097,17 @@
     "name": "LUQUIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31160",
     "type": "municipality",
     "sourceIds": [
+      "luquin-secretary-2022",
       "navarra",
       "lanbide"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren 2021eko hiru udalen administrari-deialdi bateratuaren oinarriak egiaztatu dira, baina udalaren hautaketa-postak HTTP 403 itzuli du eta egoitzako iragarki-taula robots.txt arauek baztertzen dute. Zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren 2021eko administrari-deialdi bateratua eta 2022ko Idazkaritza/Kontu-hartzailetzako deialdi bateratuaren ebazpena eta oinarriak egiaztatu dira. Bigarrena udalaren WordPress APIaren bidez lotu da; post-orriak HTTP 403 itzultzen du eta egoitzako iragarki-taula robots.txt arauek baztertzen dute. Zuzeneko estaldura partziala da.",
     "aliases": [
       "Luquin"
     ],
@@ -8119,16 +8120,22 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T19:25:41Z",
+      "reviewedAt": "2026-12-21T06:39:35Z",
       "url": "https://lukin.es/",
-      "outcome": "historical-joint-bases-verified-posts-inaccessible",
-      "note": "The Navarra local-entity registry identifies Luquin as municipality 1600000 and www.lukin.es as its website. The municipal homepage and official WordPress post sitemap were retrieved directly (HTTP 200). The sitemap lists 2021 and 2022 selection posts, but direct requests to both returned HTTP 403; the 2022 post's documents could not be verified. A directly accessible 14-page PDF hosted by the municipality contains the signed 2021 resolution and selection bases for a joint temporary level-C administrative-officer candidate list for Barbarin, Luquin and Villamayor de Monjardín. This is historical evidence, not a current open application. The homepage links to the electronic notice board, but its robots.txt disallows /board, which was not crawled. No current Luquin call with its official selection documents was verified; no scraper or catalogue call was added. Direct coverage remains pending, without inferring an absence of vacancies. HTTPS requests used the configured CA certificate.",
+      "outcome": "two-historical-joint-calls-verified-partial-coverage",
+      "note": "The Navarra local-entity registry identifies Luquin as municipality 1600000 and www.lukin.es as its website. The municipal homepage and official WordPress post sitemap were retrieved directly (HTTP 200). Direct requests to the 2021 and 2022 selection posts return HTTP 403. The previously verified 14-page municipal PDF contains the signed 2021 resolution and bases for a joint temporary level-C administrative-officer list. On follow-up, the municipality's public WordPress API returned the 2022 secretary/intervention post (HTTP 200), linking a signed two-page resolution and ten-page selection bases PDF (both HTTP 200). The latter covers a temporary level-A secretary/intervention post and list for Igúzquiza, Barbarin, Luquin and Villamayor de Monjardín, with an application deadline of 2022-05-29. Both calls are historical, not current open applications. The electronic notice board remains excluded by its robots.txt /board rule and was not crawled. Only the 2022 joint call is scraped directly through this entry; no current Luquin call was verified. Coverage remains partial without inferring an absence of vacancies. HTTPS requests used the configured CA certificate.",
       "directoryEvidenceUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1600000",
       "homeSha256": "831183e581c6a92e18d4843b527f0d9702cba2fc8bf08bb71020da1ca14914b6",
       "postSitemapUrl": "https://lukin.es/wp-sitemap-posts-post-1.xml",
       "postSitemapSha256": "a021a5fa5b558233be3aa95b37534a3c38c2c1fa7fdbd77217fa9601376fbd43",
       "historicalBasesUrl": "https://lukin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0035-20210830-LUQUIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf",
       "historicalBasesSha256": "a992f17248002353f8541fa46a0f10ca259de88d72d9fd96e7b3eb17fc13129b",
+      "secretaryPostApiUrl": "https://lukin.es/wp-json/wp/v2/posts/1054",
+      "secretaryPostApiSha256": "8997645aee4020c08baf39b4bf53d6f28d772f97e2e95a7d339274c199a64418",
+      "secretaryResolutionUrl": "https://lukin.es/wp-content/uploads/2022/05/RESOLUCION-APROBACION-BASES-doble-firma.pdf",
+      "secretaryResolutionSha256": "3ca882682a5510a23653baed273f7193587b74ab66c2f2d841db0a6b2673c01a",
+      "secretaryBasesUrl": "https://lukin.es/wp-content/uploads/2022/05/BASES-DE-LA-CONVOCATORIA-SECRETARIA-AGRUPACION-diligenciadas.pdf",
+      "secretaryBasesSha256": "f614aa0e5614951116147c72dd837f0aef8ddfec645a5026aa044e85cf92b22d",
       "blockedPostStatus": 403,
       "municipalRobotsSha256": "258987f32b50193c4168471b29f196f95d260640505744fb4df4cad79a12bbde",
       "seatRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a"
