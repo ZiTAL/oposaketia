@@ -29,6 +29,7 @@ import {scrapeBiarritz} from './scrapers/biarritz';
 import { scrapeEmploiTerritorial } from './scrapers/emploi-territorial';
 import {scrapeEspelette} from './scrapers/espelette';
 import {scrapeGuethary} from './scrapers/guethary';
+import {scrapeVillefranque} from './scrapers/villefranque';
 import { scrapeBizkaia } from './scrapers/bizkaia';
 import { scrapeEjie } from './scrapers/ejie';
 import { scrapeTracasa } from './scrapers/tracasa';
@@ -619,6 +620,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'saint-pee-census-2027':()=>scrapeSaintPeeCensus2027(client,now),
           'urrugne-animators-2027':()=>scrapeUrrugneAnimators2027(client,now),
           guethary:()=>scrapeGuethary(client,now),
+          villefranque:()=>scrapeVillefranque(client,now),
           bidart:()=>scrapeBidart(client,now),
           espelette:()=>scrapeEspelette(client,now),
           'saint-just-ibarre-secretary-2020':()=>scrapeSaintJustIbarreSecretary2020(client,now),
