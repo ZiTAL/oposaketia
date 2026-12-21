@@ -12836,7 +12836,7 @@
     },
     "officialEmploymentUrl": "https://www.viana.es/oferta-publica-de-empleo/",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T00:00:00Z",
+      "reviewedAt": "2026-12-21T20:13:20Z",
       "url": "https://www.viana.es/oferta-publica-de-empleo/",
       "outcome": "verified-historical-municipal-call-connected-partial",
       "listingSha256": "357e1c411698e46aaca62909ff91e3e6656da92d231c2ba3ea3bd5509a2019a2",
@@ -26263,10 +26263,17 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:42.579Z",
-      "url": "https://www.st-jean-pied-de-port.fr/vie-economique/offres-demploi/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21T00:00:00Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39032",
+      "outcome": "verified-historical-offers-covered-by-existing-source",
+      "note": "The municipal Offres d'emploi page links only to a general Pôle Emploi search around Saint-Jean-Pied-de-Port, not a municipal recruitment listing. The official Emploi Territorial employer search is a reusable listing for COMMUNE DE SAINT-JEAN-PIED-DE-PORT; its live HTML returned HTTP 200 on 21 December 2026 but displayed no offer links. Official employer offers O064260807000479 (manager de commerce, deadline 7 September 2026) and O064250701402715 (médiateur culturel, deadline 29 August 2025) verify historical municipal recruitment. The CDG 64 recruitment PDF for the 2025 mediator offer returned HTTP 200 and agrees on the employer, position and deadline. It is an offer notice, not separate selection rules or a syllabus. The already registered emploi-territorial departmental scraper discovers future offers from its official search, including this municipality when its workplace is in Saint-Jean-Pied-de-Port; no dedicated scraper is needed. The employer search showing no offers does not establish complete archive coverage or future vacancy absence.",
+      "municipalEmploymentUrl": "https://www.st-jean-pied-de-port.fr/vie-economique/offres-demploi/",
+      "historicalOfferUrls": [
+        "https://www.emploi-territorial.fr/offre/o064260807000479-manager-commerce",
+        "https://www.emploi-territorial.fr/offre/o064250701402715-mediateur-culturel-h-f"
+      ],
+      "documentUrl": "https://www.cdg-64.fr/recrutement/pdfOffre/1960_AVIS.pdf",
+      "documentSha256": "4941f67ab2f18e92c05f0b4db059aa38c3411e467498eda4c7fe4d11b209b137"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
