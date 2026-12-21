@@ -27451,20 +27451,24 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
+      "auditedAt": "2026-12-21T15:09:37Z",
+      "calls": 4,
+      "sourceIds": [
+        "boucau-ccas"
+      ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15T00:18:36Z",
+      "reviewedAt": "2026-12-21T15:09:37Z",
       "url": "https://www.boucau.fr/ma-mairie/la-mairie/boucau-recrute/",
-      "outcome": "verified-ccas-offers-with-official-pdfs",
+      "outcome": "verified-reusable-municipal-listing",
       "documentUrls": [
+        "https://www.boucau.fr/wp-content/uploads/2026/12/offre-agent-accueil-urba.pdf",
+        "https://www.boucau.fr/wp-content/uploads/2026/12/offre-agent-PM.pdf",
         "https://www.boucau.fr/wp-content/uploads/2026/11/Offre-Aide-a-domicile-28H-CDD-1.pdf",
         "https://www.boucau.fr/wp-content/uploads/2026/11/Offre-Aide-a-domicile-et-agent-de-portage-de-repas-28H-CDD-1.pdf"
       ],
-      "note": "The Boucau municipal recruitment page returned HTTP 200 on 15 December 2026 and lists two CCAS de Boucau offers under 'Offres en cours'. Both linked, publicly accessible one-page official PDFs were checked: aide à domicile and aide à domicile with meal delivery. They describe renewable one-month CDDs of 28 hours weekly in Boucau, require a driving licence B and a vehicle, and invite CV applications to the CCAS. An auxiliary care qualification is described as ideal rather than mandatory. Neither PDF states a number of posts, application deadline, selection bases or exam syllabus; none is inferred. The dedicated boucau-ccas scraper covers only these two listed CCAS offers, not all municipal employment or future offers. The November no-link-found discovery and zero-call audit are historical snapshots. A focused audit of the two new scraper records matches both to Boucau, but does not prove complete coverage of municipal vacancies."
+      "note": "On 21 December 2026 the official Boucau recruitment listing showed four current PDF offers: municipal urbanism reception and administration, municipal police, and the two previously verified CCAS social-care offers. Both new municipal PDFs were accessible and identify Ville de Boucau as employer; each states an application deadline of 15 January 2027. The two CCAS PDFs previously verified describe renewable one-month CDDs of 28 hours weekly and require a driving licence B and vehicle, with auxiliary-care qualification described as ideal; neither states a deadline or syllabus. The listing changes over time and can discover future municipal and CCAS PDFs. The discovery scraper now follows all links in Offres en cours and checks the employer within each PDF. It does not claim complete municipal vacancy coverage, infer qualifications or post counts, or treat an offer PDF as exam bases or syllabus. The previous two-offer scraper was pinned to the CCAS PDFs and would fail upon new listings. The November no-link-found audit is historical."
     }
   },
   {
