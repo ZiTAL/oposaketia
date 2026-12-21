@@ -26392,10 +26392,11 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:45.850Z",
+      "reviewedAt": "2026-12-21",
       "url": "https://vallee-aldudes.com/recherche-offre-demploi/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "association-page-no-reusable-official-listing",
+      "municipalInformationUrl": "https://app.panneaupocket.com/ville/1347984283-urepel-64430",
+      "note": "The valley employment page is operated by Association AIBA and mixes municipal and private vacancies. A search-indexed copy contains an undated seasonal heritage animator notice attributed to Commune d'Urepel, with an April 5 application deadline but no stated year or linked official selection document; it cannot establish a current call. Direct requests to the page returned HTTP 403, and HTTPS certificate validation also failed in this environment, so its live contents could not be verified. The municipality's PanneauPocket information page currently shows only a welcome message, not an employment listing. No reusable official municipal employment listing or call with official selection documents was verified. No scraper or catalogue record was added; this review does not establish complete vacancy coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
