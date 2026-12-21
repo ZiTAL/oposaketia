@@ -10338,12 +10338,13 @@
     "name": "PERALTA / AZKOIEN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31202",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "peralta-registro-2026"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
@@ -10395,6 +10396,12 @@
       "outcome": "unavailable",
       "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage.",
       "error": "robots.txt no permite peralta.sedelectronica.es/transparency/4da1d67c-dc7e-41db-9a13-8a7ea3a12ce9/"
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-21",
+      "status": "connected-partial",
+      "sourceUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/224/18",
+      "note": "The municipal news page advertises an auxiliar administrativo/a contest (HTTP 200), but provides no linked bases. BON 2026/224/18 (HTTP 200) publishes the verified one-place permanent civil-service level-D auxiliar de registro y atención al público call, its Graduado Escolar/FP I or equivalent requirement, twenty-natural-day application period, and 16-topic annex II. BON 2026/237/40 corrects prior-services evidence to official or auxiliary administrative work; BON 2026/240/11 corrects topic 12 to Decreto Foral 27/2021. All three official HTML notices were fetched and parsed successfully; the scraper validates them and exports one closed call. This covers this process only. The electronic-office employment listing and subsequent lists remain inaccessible under robots.txt; weekly municipal job roundups are not treated as municipal calls."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
