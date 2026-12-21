@@ -29185,10 +29185,14 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:20.830Z",
-      "url": "https://www.lescommunes.com/commune-halsou-64255.fr.html#",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-21",
+      "url": "https://www.halsou.fr/actualites/actualites/actu-halsou",
+      "outcome": "official-site-found-no-reusable-employment-listing",
+      "note": "The French public-service directory identifies halsou.fr as the mairie website, superseding the third-party lescommunes.com link previously reviewed. The municipal home page and general news archive were retrieved after the site's JavaScript cookie check; visible navigation has no dedicated recruitment listing. Its 'Petites annonces' page says the classified-ad service is forthcoming and describes resale of objects, not public employment. The general news archive has no verified staff call, so its ability to discover future recruitment is unproven. CDG64's official February 2025 vacancy-declaration PDF lists a Secrétaire général de mairie post for COMMUNE D'HALSOU (declaration V064250204000719001), with a 2025-03-01 planned start; this historical declaration is not evidence of an open application notice or current vacancy. No recurring municipality scraper is justified; direct coverage remains pending.",
+      "officialSiteUrl": "https://www.halsou.fr/",
+      "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/1cbe90db-4e31-49af-9802-247e9b2d1967",
+      "classifiedsUrl": "https://www.halsou.fr/actualites/publications/petites-annonces2",
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13173&t=f&token=181ab6aa3ab9076643c03ebf0703ac86ae06dea7"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
