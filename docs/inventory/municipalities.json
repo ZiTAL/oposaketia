@@ -29339,10 +29339,11 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:42.447Z",
+      "reviewedAt": "2026-12-21",
       "url": "https://www.saintjeandeluz.fr/fr/votre-mairie/offres-demploi/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "outcome": "single-current-campaign-no-reusable-listing",
+      "note": "The official municipal employment page currently publishes the 2027 seasonal recruitment campaign for municipal services, with several roles and a 19 March 2027 application deadline. Its linked official application procedure confirms the employer, seasonal scope and deadline. The page displays this campaign and spontaneous-application instructions, not a list, feed or search that exposes distinct future calls. The municipal news/sitemap contains historical recruitment articles, but is a general news index rather than a public-employment listing. No municipality-specific recurring scraper was added. Existing emploi-territorial and choisir-public records provide partial aggregate coverage only; this review does not establish complete coverage of municipal vacancies.",
+      "applicationUrl": "https://demarches.adullact.org/commencer/candidature-emploi-saisonnier-2027-ville-de-saint-de-luz"
     }
   },
   {
