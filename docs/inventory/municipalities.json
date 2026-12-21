@@ -31495,11 +31495,11 @@
     "name": "Bassussarry",
     "territory": "País Vasco francés",
     "province": "Lapurdi",
-    "status": "pending",
+    "status": "partial",
     "officialCode": "64100",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["bassussarry"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -31527,8 +31527,9 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "checkedAt": "2026-12-15",
-      "status": "official-historical-call-verified-transport-limited",
+      "checkedAt": "2026-12-21",
+      "status": "verified-partial-municipal-scraper",
+      "officialListingUrls": ["https://www.bassussarry.fr/category/agenda/", "https://www.bassussarry.fr/category/actualites/"],
       "url": "https://www.bassussarry.fr/avis-dappel-a-candidature/",
       "pageSha256": "3e91af77f727effeff077ba2470a5a69faccc45b6c2df00dc66dc336b8ca5dc5",
       "offerUrl": "https://www.bassussarry.fr/wp-content/uploads/2026/09/Avis-dappel-a-candidature.pdf",
@@ -31537,7 +31538,7 @@
       "robotsSha256": "0a0f1c2d241f72e6b0f5c10d6520318181a2395296440b8898d323a46676a93d",
       "sharedOfferUrl": "https://www.emploi-territorial.fr/offre/o064261116000391-agent-administratif-charge-accueil-affaires-generales",
       "sharedOfferPdfUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-o064261116000391/1795041069/agent-administratif-charge-de-l-accueil-et-des-affaires-generales-commune-de-bassussarry-choisir-le-service-public.pdf",
-      "note": "The municipal page links an official one-page PDF for a single category A BOETH promotion by secondment to the Attachés Territoriaux cadre; applications closed on 24 October 2026. The PDF specifies eligibility and an application-file review followed by an interview, but publishes no exam syllabus. On 15 December 2026 the page, PDF and robots.txt returned HTTP 200 and their hashes were recorded with TLS verification disabled; normal certificate-verified HTTPS failed because the local proxy's Zscaler CA was not trusted. robots.txt allows the page and uploaded PDF. A separate, currently open administrative reception offer (O064261116000391, deadline 16 December 2026) and its official export PDF were verified on Emploi territorial and Choisir le service public; the existing shared scrapers cover those portals. No municipal scraper was added because its HTTPS fetch cannot be verified in this environment. This review does not establish complete municipal recruitment coverage."
+      "note": "The municipal page links an official one-page PDF for a single category A BOETH promotion by secondment to the Attachés Territoriaux cadre; applications closed on 24 October 2026. The PDF specifies eligibility and an application-file review followed by an interview, but publishes no exam syllabus. On 15 December 2026 the page, PDF and robots.txt returned HTTP 200 and their hashes were recorded with TLS verification disabled; normal certificate-verified HTTPS failed because the local proxy's Zscaler CA was not trusted. robots.txt allows the page and uploaded PDF. A separate, currently open administrative reception offer (O064261116000391, deadline 16 December 2026) and its official export PDF were verified on Emploi territorial and Choisir le service public; the existing shared scrapers cover those portals. No municipal scraper was added because its HTTPS fetch cannot be verified in this environment. This review does not establish complete municipal recruitment coverage. Follow-up on 21 December 2026: On 21 December 2026 the official Agenda archive listed the previously verified 2026 BOETH application notice, with its municipal PDF, and the Actualités archive contained an older municipal census recruitment post. These category archives are reusable and allowed by robots.txt; the official site search query is disallowed by robots.txt. The new scraper checks the agenda archive and the ten most recent news pages, verifies candidate notice pages and municipal PDFs, and excludes linked Emploi Territorial offers already covered by the shared source. It can miss recruitment in other categories or with titles lacking employment, recruitment or candidature terms. The earlier 15 December page and PDF hashes remain evidence for the closed BOETH call; the shared Emploi Territorial offer remains separate. The local Zscaler CA is trusted by the scheduled OfficialClient, which fetched the archive through the proxy with certificate verification. No current opening or complete municipal coverage is inferred."
     }
   },
   {
