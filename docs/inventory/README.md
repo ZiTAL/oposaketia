@@ -1,5 +1,45 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Murueta: IVAPeko bilaketa ofiziala eta 2019ko deialdi historikoa (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Murueta,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Murueta iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian (paginazio-kontrolik
+ageri ez da) 2019ko prozesu beraren bi Murueta erregistro zerrendatzen dira:
+Peón polivalente egituratua (aldi baterako lanpostu laboral bat, 2019-11-12tik
+2019-11-21era, IVAPek ostatutako BOB 215/2019 oinarri-PDFari lotuta) eta
+Peón/peona polivalente iragarki orokorra (0 plaza, 2019-11-11tik 2019-11-21era,
+jatorrizko BOB 11/11/2019 II-4232 PDFari HTTPz lotuta). Fitxek HTTP 200
+erantzuten dute, gaztelaniazko eta euskarazko bertsio egituratuetan.
+[BOB 215 (2019-11-11) II-4232 oinarrien PDFa](https://www.ivap.euskadi.eus/contenidos/empleo_publico/murueta_peon/es_def/adjuntos/Bases_Murueta_peon_polivalente.pdf)
+HTTPS bidez egiaztatu da (7 orri; SHA-256
+`d7372fc19c0f6b335d2001826cef074cf97add897e51514fff4b6fcdc85437c1`), eta
+[euskarazko IVAP kopia](https://www.ivap.euskadi.eus/contenidos/empleo_publico/murueta_peon/eu_def/adjuntos/Oinarriak_Murueta_balio_anitzeko_peoia.pdf)
+ere 7 orri dira (SHA-256
+`f340a9636cf5fefd1933196b644aaa415dc517216eca772435ee412c36afde6d`).
+Oinarriek sei hilabeteko lanpostu laboral temporal bat ezartzen dute,
+oposizio-lehiaketa librearen bidez, certificado de escolaridad edo baliokidea
+eta B gidabaimena; oposizio-fasean ariketa praktikoa (albañilería, fontanería,
+electricidad, limpieza, desbrozadora, motosierra edo remolque; 0–60 puntu,
+gutxienez 30) eta concurso-fasean 40 puntu arte (55 urtetik gorakoentzat 5 puntu
+eta euskaraz 5 puntu) aurreikusten dira; ez da PL1 titulua betekizun gisa
+ezartzen, nahiz eta eskaera-inprimakiak PL1 egiaztagiria aipatzen duen.
+Oinarriek 10 egun naturaleko eskaera-epea ezartzen dute BOBen argitaratu eta
+hurrengo egunetik; IVAPek 2019-11-12–2019-11-21 tartea erakusten du eta iragarki
+orokorrak 2019-11-11–2019-11-21, biak aspaldi itxita. Udalaren
+[Empleo Público ataria](https://www.murueta.eus/es-ES/Ayuntamiento/Empleo-Publico/Paginas/default.aspx)
+HTTPS egiaztatu bidez eskuragarri dago orain www.murueta.eus domeinuan
+(`www.murueta.es` oraindik ziurtagiri-katearen baliozkotzeak huts egiten du), eta
+2019ko amaitutako prozesu bakarra erakusten du bost PDF loturekin; ez dago
+berrikuspen-feed errepikakor baten frogarik. `murueta` konektore berriak IVAPeko
+bilaketa iragazia irakurtzen du (lehen orria; paginazioa `robots.txt` bidez
+baztertuta), udal-identitatea egiaztatzen du, IVAPen emaitza-hutsa onartzen du
+eta iragarki orokorra eta egituratua dokumentu ofizial bera partekatzen dutenean
+erregistro egituratua gordetzen du. Estaldura partziala da: udal-oharretan,
+BOBen edo BOEn bakarrik argitaratutako deialdiak ez ditu estaltzen. Aurreko
+employmentDiscovery eta zero-call recordEvidence historikoak dira.
+
 ## Kortezubi: IVAPeko bilaketa ofiziala eta 2026ko deialdiaren oinarriak (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Kortezubi,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
