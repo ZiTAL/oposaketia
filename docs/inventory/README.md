@@ -1,5 +1,41 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Kortezubi: IVAPeko bilaketa ofiziala eta 2026ko deialdiaren oinarriak (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Kortezubi,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Kortezubi iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian (paginazio-kontrolik
+ageri ez da) bi Kortezubi erregistro zerrendatzen dira: 2026ko Operario de
+Servicios Múltiples prozesuaren iragarki orokorra (txartelean 0 plaza,
+2026-03-11tik 2026-04-08ra, BOB oinarri-PDFari eta BOE PDFari lotuta) eta Juez de
+Paz titular eta suplente historikoa (2 plaza, 2016-09-23tik 2016-10-10era, BOB
+PDFari lotuta). Iragarki orokorraren fitxak (HTTP 200) Ayuntamiento de Kortezubi,
+lanpostu finko laboral bat, txanda irekiko lehiaketa-oposizioa, 2026-04-08ko
+epemuga eta certificado de escolaridad, B1 gidabaimena eta PL1 euskara
+errekerimenduak berresten ditu. [BOB 39/2026 (II-972) oinarrien PDFa](https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/26/II-972_cas.pdf)
+orain HTTPS bidez PDF ofizial gisa eskuratu da (13 orri, HTTP 200; SHA-256
+`226e470b11c86c157846d84c9107332eb0552ce25f0e75a0ab50ed81d6146eec`),
+aurreko CAPTCHA oztopoa gaindituz. Oinarriek Oficial de Servicios Múltiples
+lanpostu laboral finkoa, C2, PL1 euskara prezeptiboa, certificado de escolaridad
+eta B1 gidabaimena ezartzen dituzte, eta I. eranskinean 20 gai. 4. oinarriak
+BOBen iragarkitik hamabost laneguneko epea ezartzen du, BOEk hogei lanegunekoa
+2026-03-11ko argitalpenetik; ez da egutegiko epemugarik ondorioztatu, IVAPek
+erakusten duen 2026-03-11–2026-04-08 tartea izan ezik. [BOE-A-2026-5676 PDFa](https://www.boe.es/boe/dias/2026/03/11/pdfs/BOE-A-2026-5676.pdf)
+HTTP 200 erantzunez eskuratu da (SHA-256
+`ec7ad0736589f6d908c82014b560a664896605e1235aae7e37fdb9a962d9097a`).
+Iraganeko Juez de Paz fitxak eta lotutako 2016ko BOB PDFak (10 orri) HTTP 200
+erantzuten dute (oinarrien SHA-256a
+`85215f21ddef3bb7f74ab450197415a619019481aa4fd3ce180af5680bc080c3`).
+`kortezubi` konektore berriak IVAPeko bilaketa iragazia irakurtzen du (lehen
+orria; paginazioa `robots.txt` bidez baztertuta), udal-identitatea egiaztatzen du,
+IVAPen emaitza-hutsa onartzen du, iragarki orokorraren izenburua fitxaren goiburutik
+ateratzen du eta iragarki orokorra eta egituratua dokumentu ofizial berbera
+partekatzen dutenean erregistro egituratua gordetzen du. Estaldura partziala da:
+udal-oharretan, BOBen edo BOEn bakarrik argitaratutako deialdiak ez ditu estaltzen.
+Udalaren hasierako orriak HTTP 200 erantzuten jarraitzen du, enplegu-nabigazio edo
+deialdi-zerrenda erabilgarririk gabe.
+
 ## Forua: IVAPeko bilaketa ofiziala eta 2026ko deialdiaren oinarriak (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Forua,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
