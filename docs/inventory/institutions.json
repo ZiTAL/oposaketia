@@ -5642,7 +5642,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "BANATICen fitxa ofizialak erakundea eta 256404278 SIRENa egiaztatzen ditu. Erakundearen enplegu-orri historikoa 2019ko eskaintzarekin aurrez berrikusita zegoen; 2026-12-03ko zuzeneko kontsultan webguneko enplegu-orria, hasiera eta robots.txt HTTP 403 izan dira. Ezin izan dira egungo deialdiak eta haien hautaketa-agiri ofizialak egiaztatu; zuzeneko enplegu-estaldura pending da.",
+    "note": "BANATICek erakundea eta 256404278 SIRENa egiaztatzen ditu. Erakundearen webguneak 403 ematen jarraitzen du, baina Emploi territorial atariko enplegatzaile-bilaketa ofiziala eskuragarri dago eta 2026ko deialdi historiko bat egiaztatu da. Dagoen emploi-territorial scraper erregistratuak Bayonneko eskaintzak aurki ditzake; estaldura osoa egiaztatu gabe dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5664,6 +5664,19 @@
       "siren": "256404278",
       "previousReview": "2026-11-23 review found a 2019 employment posting with a 20 May 2019 closing date; this historical observation was not reverified from the institution website in the current request.",
       "note": "BANATIC identifies this body as a syndicat mixte fermé, SIREN 256404278 (page updated 8 October 2026). Direct HTTPS GET requests to the institution employment page, homepage and robots.txt each returned the same 199-byte HTTP 403 Forbidden response. The earlier inventory review identified a historical 2019 posting, but the institution page cannot now be inspected for current calls or their official selection documents. No scraper or call was added. This does not establish vacancy absence or complete coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-22",
+      "officialListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39408",
+      "listingHttpStatus": 200,
+      "listingResultCount": 0,
+      "verifiedOfferUrl": "https://www.emploi-territorial.fr/offre/o064260629002253-chef-projet",
+      "verifiedOfferHttpStatus": 200,
+      "offerNumber": "O064260629002253",
+      "offerPublishedAt": "2026-06-29",
+      "offerDeadline": "2026-07-29",
+      "existingRecurringSourceId": "emploi-territorial",
+      "note": "The official Emploi territorial employer link from offer O064260629002253 resolves to a reusable employer-filtered search (search-col=39408). Its live search returned zero results after the offer closed. The official detail verifies a Chef de projet permanent vacancy for this employer in Bayonne, published 29 June 2026 with a 29 July 2026 deadline. It is an employment offer, not an examination announcement; its detail contains duties, profile and application terms, with no separate selection bases or syllabus linked. The PDF export redirects anonymous users to login. The already registered department-64 Emploi territorial scraper can discover future Bayonne offers; no institution-specific scraper was added. The syndicate website still returned HTTP 403 for its homepage, employment page, feed and WordPress search. Neither the empty current employer search nor the inaccessible website establishes complete coverage or absence of other calls."
     }
   },
   {
