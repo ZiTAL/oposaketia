@@ -101,6 +101,7 @@ import {scrapeAulestiPeon2022} from './scrapers/aulesti-peon-2022';
 import {scrapeAulesti} from './scrapers/aulesti';
 import {scrapeOndarroa} from './scrapers/ondarroa';
 import {scrapeOrduna} from './scrapers/orduna';
+import {scrapeForua} from './scrapers/forua';
 import {scrapeSopela} from './scrapers/sopela';
 import {scrapeLaukizCleaner2022} from './scrapers/laukiz-cleaner-2022';
 import {scrapeBakioOperario2026} from './scrapers/bakio-operario-2026';
@@ -803,6 +804,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           aulesti:()=>scrapeAulesti(client,now,warn),
           ondarroa:()=>scrapeOndarroa(client,now,warn),
           orduna:()=>scrapeOrduna(client,now,warn),
+          forua:()=>scrapeForua(client,now,warn),
           sopela:()=>scrapeSopela(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           'zierbena-operario-2026':()=>scrapeZierbenaOperario2026(client,now),

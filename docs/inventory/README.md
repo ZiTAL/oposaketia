@@ -1,5 +1,40 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Forua: IVAPeko bilaketa ofiziala eta 2026ko deialdiaren oinarriak (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Forua,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Forua iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian (paginazio-kontrolik
+ageri ez da) hiru Forua erregistro zerrendatzen dira: Operario de servicios
+múltiples (lanpostu finko bat, 2026-03-08tik 2026-04-09ra), prozesu beraren
+iragarki orokor zaharra (0 plaza, 2026-03-07tik 2026-04-03ra, BOB 38/2026 eta
+BOE PDFari lotuta) eta Operario/a-Alguacil/a historikoa (lanpostu finko bat,
+2023-05-17tik 2023-06-13ra, oinarrien PDFarekin). [BOB 38/2026 (II-872)
+oinarrien PDFa](https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/02/25/II-872_cas.pdf)
+orain PDF ofizial gisa eskuratu da (12 orri, HTTP 200; SHA-256
+`39bda4e34d3cc7e2c2593a454c068fed6aebd66d22b5fc614e20266bc94394fa`),
+aurreko CAPTCHA oztopoa gaindituz. Oinarriek txanda irekiko lehiaketa-oposizioa,
+certificado de escolaridad, PL1 euskara (hautaketa-prozesuko egiaztapen bidez
+ere), B1 gidabaimena eta I. eranskinean 16 gai (orokorrak 1–10, espezifikoak
+11–16) ezartzen dituzte. [BOE-A-2026-5359 PDFak](https://www.boe.es/boe/dias/2026/03/07/pdfs/BOE-A-2026-5359.pdf)
+(HTTP 200; SHA-256
+`388175c03b1bb7ce709a30683df297b0269ac5ec6a5c2081cd43eccf31738449`)
+2026-03-07ko argitalpenetik hogei laneguneko epea ezartzen du; IVAPek
+2026-03-08–2026-04-09 tartea erakusten du, eta iragarki orokorrak 2026-04-03.
+Iraganeko alguacil fitxak eta haren oinarri-PDFak HTTP 200 erantzuten dute, eta
+oinarrien SHA-256a aurreko berrikuspenean bezala
+`e178db9004e68af1c8a7715464774effa861f36cb85fb18906c3416d875f106b` da.
+`forua` konektore berriak IVAPeko bilaketa iragazia irakurtzen du (lehen orria;
+paginazioa `robots.txt` bidez baztertuta), udal-identitatea egiaztatzen du,
+IVAPen emaitza-hutsa onartzen du eta iragarki orokorra eta egituratua
+dokumentu ofizial berbera partekatzen dutenean erregistro egituratua gordetzen
+du. Estaldura partziala da: udal-oharretan, BOBen edo BOEn bakarrik
+argitaratutako deialdiak ez ditu estaltzen. Direktorioaren www.forua.net helbideak
+saio-hasierako orrialdera birbideratzen jarraitzen du (HTTP 401); www.forua.eus
+orriak proxian TLS egiaztapena desgaituta baino ez zuen hasierako orria eman,
+eta ez zen enplegu-zerrenda erabilgarririk aurkitu.
+
 ## Sopela: Convoca API publikoa eta deialdi historikoak (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [udalerriko Empleo Público orriak](https://udala.sopela.eus/empleo-publico/)
