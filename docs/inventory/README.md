@@ -1,5 +1,55 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Amoroto: IVAPeko bilaketa ofiziala, udal-enplegu ataria eta 2025eko Limpiador/a deialdia (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean direktorioak emandako www.amoroto.net
+domeinuak HTTP 401 saio-hasierara birbideratzen du oraindik, baina udalerriaren
+alias ofizialak, www.amoroto.eus, HTTPS ziurtagiria egiaztatuz funtzionatzen du
+(hasiera, robots.txt, sitemap eta [Ofertas de trabajo ataria](https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/Paginas/default.aspx)
+HTTP 200). `robots.txt`-ek enplegu-bidea onartzen du. Udal-atariak "Ofertas
+empleo público" atalean prozesu bakarra zerrendatzen du, [Puesto de limpiador/a](https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/Paginas/puesto-de-limpiador-a.aspx),
+eta 18 dokumentu izendapenera arte.
+
+Lotutako [12 orriko oinarri PDF ofiziala](https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/01-convocatoria-cas.pdf)
+eskuratu eta hash-eztatu da (SHA-256
+`f1b21ae860f71d96b1f07752ccfdc203d1cd5d9804f1919e639782548ca866d9`): BOB
+42/2025 II-1118 (CVE BOB-2025a042-(II-1118)) dokumentua bikoizten du eta plaza
+bakarra, AP(E) mailako Limpiador/a, 22 ordu/asteko, funtzionario karrera,
+konkurso-oposizio libre, eskola-ziurtagiria, euskara PL1 prezeptibitatea
+iraungita, argitalpenetik 15 lanegun eta 9 gai-zerrenda zehazten ditu. Lotutako
+[BOB 74/2025 zuzenketa](https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/03-correccion-zuzenketa-convocatoria-plaza-limpiadora-cas.pdf)
+(SHA-256 `1fbcf4d53c101ea10b4f641b357299515ed1b43489da8cc6090b1826fe57b837`)
+epea BOEko ebazpena argitaratu ondorengo 15 lanegunetara aldatzen du; [udalak
+ostaturiko BOE ebazpena](https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/04-resolucion-boe.pdf)
+(SHA-256 `8f6dcbad0f488964ece97f4f7e968310aeb16705732d9259b758010c6186541c`)
+BOE 95/2025 da, 2025-04-19, BOE-A-2025-7985. [BOB 74/2026ko izendapen-oharrak](https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/18-nombramiento-funcionariagrupo-ap-cas.pdf)
+(SHA-256 `02596ab54f5539fd69f95fd36dfb507ca97dbe60e91825aeaf88ef6f0f690c44`)
+prozesua itxita dagoela baieztatzen du.
+
+[IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Amoroto,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Amorotora iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orriak (paginazio-kontrolik
+ageri ez da) 2025eko prozesu berarekin lotutako hiru erregistro zerrendatzen ditu:
+erregistro egituratua (Limpiador/a, plaza 1, 2025-04-19tik 2025-05-13ra, udal
+oinarri PDFa, `copia_berastegi_limpia` bidea) eta bi iragarki orokor zahar,
+fitxaren goiburuan eta eremuek "1 plaza de limpiador/a en el Ayuntamiento de
+Amoroto" izendatzen dute, 2025-03-24ko epea ematen dute BOB 42/2025etik eta BOB
+II-1118 estekari lotuta daude (esteka honek oraindik HTML WAF erronka itzultzen du
+PDF gisa). `amoroto` konektore berriak IVAPeko bilaketa iragazia irakurtzen du
+(lehen orria; robots.txt-ek paginazio-komandoak baztertzen ditu), udal-identitatea
+egiaztatzen du, IVAPen emaitza-hutsa onartzen du, iragarki orokor zaharretan
+fitxaren goiburua, plaza-kopurua, baldintzak eta Plazo eremua irakurtzen ditu,
+udal-dokumentuen esteketako amoroto.net host 401 login-era birbideratzen duena
+www.amoroto.eus laneko hostera zuzentzen du, onartutako HTTP estekak HTTPSera
+igotzen ditu, eta egituratua gordetzen du iragarki orokorrak dokumentu ofizial
+bera edo izenburu-erro bera eta data hurbila partekatzen duenean. Estaldura
+partziala da: IVAPeko erregistroak baino ez dituzte estaltzen, ez udalerriko
+oharretan, BOBen edo BOEn bakarrik argitaratutako deialdiak; udal-enplegu atari
+eskuragarria eta haren emaitza-dokumentuak automatizatutako estalduratik kanpo
+geratzen dira. 2026-12-16ko aurreko berrikuspena eta azaroko
+`employmentDiscovery` eta `recordEvidence` argazki historikoak dira.
+
 ## Amorebieta-Etxano: IVAPeko bilaketa ofiziala eta 2023-2026 deialdien froga (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Amorebieta-Etxano,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)

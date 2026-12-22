@@ -20563,12 +20563,12 @@
     "name": "Amoroto",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48004",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["amoroto"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Amoroto soilik iragazten du; estaldura partziala da eta 2025eko Limpiador/a deialdia eta haren dokumentazio ofiziala egiaztatuta daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.829Z",
@@ -20585,11 +20585,27 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16T09:08:12Z",
-      "url": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20250303&_IYBIWBCC_bnum=42&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
-      "outcome": "official-call-found-bases-inaccessible",
-      "note": "The directory-listed http://www.amoroto.net/ now redirects to http://www.amoroto.eus/, also listed by EUDEL as the municipal website. Verified HTTPS requests to the .eus homepage, robots.txt and sitemap fail certificate validation; the homepage could be read only with TLS verification disabled, and its inspected links exposed no employment navigation or selection notices. The official BOB issue 42 index lists Amoroto's 3 March 2025 call for one Limpiador/a place. The official BOE notice https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7985 confirms the call, free-turn concurso-oposicion and a 15-working-day application period after its 19 April 2025 publication. The original BOB bases PDF https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/03/03/II-1118_cas.pdf still returns a human-verification challenge, so its requirements, syllabus and full selection documents could not be checked. The BOB issue 74 index of 22 April 2026 records an Amoroto group-AP career-employee appointment; neither that notice nor the historical call is treated as an open application period. No new call or dedicated municipal employment listing with accessible official bases was verified. Direct municipal coverage remains pending; this review does not establish an absence of other vacancies."
-    }
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Amoroto,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": ["amoroto"],
+      "municipalEmploymentUrl": "https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/Paginas/default.aspx",
+      "municipalCallUrl": "https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/Paginas/puesto-de-limpiador-a.aspx",
+      "call2025Url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/copia_berastegi_limpia/es_def/index.shtml",
+      "genericCall2025Url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1742800401016/es_def/index.shtml",
+      "basesUrl": "https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/01-convocatoria-cas.pdf",
+      "basesSha256": "f1b21ae860f71d96b1f07752ccfdc203d1cd5d9804f1919e639782548ca866d9",
+      "correctionUrl": "https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/03-correccion-zuzenketa-convocatoria-plaza-limpiadora-cas.pdf",
+      "correctionSha256": "1fbcf4d53c101ea10b4f641b357299515ed1b43489da8cc6090b1826fe57b837",
+      "boeResolutionUrl": "https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/04-resolucion-boe.pdf",
+      "boeResolutionSha256": "8f6dcbad0f488964ece97f4f7e968310aeb16705732d9259b758010c6186541c",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7985",
+      "appointmentUrl": "https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/18-nombramiento-funcionariagrupo-ap-cas.pdf",
+      "appointmentSha256": "02596ab54f5539fd69f95fd36dfb507ca97dbe60e91825aeaf88ef6f0f690c44",
+      "note": "Coverage follow-up on 2026-12-22. The directory-listed www.amoroto.net now returns HTTP 401 login redirects for its homepage, robots.txt and employment paths, but the official municipal alias www.amoroto.eus is reachable with certificate-verified HTTPS (homepage, robots.txt, sitemap and the dedicated Ofertas de trabajo page all HTTP 200). Its robots.txt allows the employment path. The municipal Ofertas de trabajo listing https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/Paginas/default.aspx lists one process under 'Ofertas empleo público', 'Puesto de limpiador/a' (https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/Paginas/puesto-de-limpiador-a.aspx), with 18 documents through appointment. Its 12-page official bases PDF https://www.amoroto.eus/es-ES/Ayuntamiento/Ofertastrabajo/puestodelimpiadora2025/01-convocatoria-cas.pdf was fetched and hashed (SHA-256 f1b21ae860f71d96b1f07752ccfdc203d1cd5d9804f1919e639782548ca866d9) and reproduces BOB 42/2025 II-1118 (CVE BOB-2025a042-(II-1118)): one career AP(E) Limpiador/a post, 22 hours/week, open concurso-oposición, certificado de escolaridad, Basque PL1 with preceptivity date expired, 15 working days from publication, and a 9-topic syllabus. The linked BOB 74/2025 correction PDF (SHA-256 1fbcf4d53c101ea10b4f641b357299515ed1b43489da8cc6090b1826fe57b837) changes the application period to 15 working days from the day after BOE Resolution publication; the municipal BOE copy (SHA-256 8f6dcbad0f488964ece97f4f7e968310aeb16705732d9259b758010c6186541c) is BOE 95 of 19 April 2025, BOE-A-2025-7985. The appointment notice BOB 74 of 22 April 2026 (SHA-256 02596ab54f5539fd69f95fd36dfb507ca97dbe60e91825aeaf88ef6f0f690c44) confirms the process is closed. The official IVAP public-employment search filtered by sponsor Ayuntamiento de Amoroto returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returns IVAP's explicit no-results message, so no current call is verified as open. Without the end-date filter, the first page (no pagination controls observed) lists three records for the same 2025 process: one structured record (Limpiador/a, 1 post, 19/04/2025-13/05/2025, municipal bases PDF, URL copia_berastegi_limpia) and two legacy generic records whose detail headings and fields name '1 plaza de limpiador/a en el Ayuntamiento de Amoroto', give 24/03/2025 from BOB 42/2025 and link the BOB II-1118 URL (which still returned an HTML WAF challenge rather than a PDF). The new recurring amoroto source reads the filtered IVAP search (first page only; pagination commands are disallowed by robots.txt), validates the Ayuntamiento identity, accepts the explicit empty result, reads legacy detail headings, places, requirements and detail deadlines, normalizes official municipal document links from the 401-login amoroto.net host to the working www.amoroto.eus host and upgrades approved HTTP links to HTTPS, and keeps the structured record when a legacy record shares an official document or matches the same title and a near deadline. It covers only IVAP records, not calls published exclusively on the municipal listing, BOB or BOE; the accessible municipal listing and its result documents remain outside automated coverage. The earlier December 16 review and November no-link-found employmentDiscovery and zero-call recordEvidence are historical partial snapshots."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Amoroto,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22"
   },
   {
     "id": "municipality-arakaldo",
