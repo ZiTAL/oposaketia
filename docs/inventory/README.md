@@ -9948,7 +9948,7 @@ hautaketa-agiri ofizialen parerik egiaztatu; beraz, ez da scraper edo katalogo-
 fitxarik gehitu. `pending` egoerak ez du lanposturik eza frogatzen. Erantzunen
 SHA-256 balioak eta muga `institutions.json` fitxategian daude.
 
-## CAF des Pyrénées-Atlantiques: enplegu-atariaren ziurtagiriaren muga (2026-12-03)
+## CAF des Pyrénées-Atlantiques: erakundearen eskaintza-zerrenda (2026-12-22)
 
 [CAF64ren erakunde-orriak](https://www.caf.fr/professionnels/nous-connaitre/caf-des-pyrenees-atlantiques/qui-sommes-nous)
 erakundearen nortasuna egiaztatzen du. [CAFen enplegu-orri ofizialak](https://www.caf.fr/professionnels/emplois-et-carrieres/nos-offres-d-emploi)
@@ -9957,14 +9957,18 @@ bideratzen ditu. CAFeko bi orriek HTTPS egiaztatuarekin HTTP 200 itzuli dute,
 eta `robots.txt` arauek haien kontsulta baimentzen dute.
 
 [Atariko CAF64ren erakunde-orria](https://www.lasecurecrute.fr/caf-pyrenees-atlantiques)
-bilaketa-indizean agertzen da, eskaintza batekin, baina atarira eta haren
-`robots.txt` fitxategira egindako HTTPS eskaerek ziurtagiriaren balidazioan
-huts egin dute ingurune honetan (`Basic Constraints of CA cert not marked critical`).
-Ez da balidazioa saihestu. Indizeko eskaintza ez da zuzenean egiaztatutako
-deialditzat hartu, eta ez da hautaketa-agiri ofizialik eskuratu. Ez da scraper
-edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
-enplegu-estaldura osoa frogatzen. Orrien SHA-256 balioak eta sarbide-muga
-`institutions.json` fitxategian daude.
+eta bertan lotutako lau eskaintzak HTTPS egiaztatuarekin eskuratu dira (HTTP
+200); atariko `robots.txt` arauek bideak baimentzen dituzte. Zerrendak
+etorkizuneko eskaintzak erakuts ditzake. [Bayonneko eskaintzaren](https://www.lasecurecrute.fr/offre-emploi/expert-metier--service-aux-allocataires/nouvelle-aquitaine/1090258)
+`JobPosting` datuek CAF64 enplegatzailea eta Bayonne lantokia baieztatzen
+dituzte. Beste hiru eskaintzetan Pau eta Bayonne batera agertzen dira; horietako
+bat berariaz mutazio bidezkoa da. Berrikusitako orrietan lotutako PDF bakarra
+abantailen liburuxka orokorra da, ez hautaketa-oinarri edo gai-zerrenda.
+`la-secu-recrute` scraper erregistratuak bilaketa ofizialetik Bayonneko
+lantoki esplizituak aurkitzen ditu; Pau/Bayonne gisako lantoki mistoak ez
+ditu hartzen. Ez da scraper bikoizturik gehitu. `pending` egoerak ez du
+enplegu-estaldura osoa frogatzen. URLak, IDak eta hashak `institutions.json`
+fitxategian daude.
 
 ## MSA Sud Aquitaine: eskaintzen lurralde-muga (2026-12-03)
 
