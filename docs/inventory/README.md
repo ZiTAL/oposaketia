@@ -1,5 +1,41 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Nabarniz: IVAPeko bilaketa ofiziala eta 2016ko Juez de Paz deialdia (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Nabarniz,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Nabarniz iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian (paginazio-kontrolik
+ageri ez da) Nabarnizko erregistro historiko bat zerrendatzen da: Juez de Paz
+titular y suplente (2 plaza, 2016-11-15etik 2016-12-05era), BOB PDFari lotuta.
+Gaztelaniazko eta euskarazko IVAP fitxek HTTP 200 erantzuten dute
+(AYUNTAMIENTO DE NABARNIZ / NABARNIZKO UDALA, 2 plaza, BOBen argitaratu eta
+hurrengo 15 laneguneko eskaera-epea). Lotutako
+[BOB 216 (2016-11-14) II-5062 PDFa](https://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/11/20161114a216.pdf)
+HTTPS egiaztatu bidez eskuratu da (10 orri; SHA-256
+`0b353cfdd9d86574647734e454fdc0ca06137c6e4792a8fde33cd76090a75e35`):
+Nabarnizko Udalbatzak lau urteko eperako Bake Epaile titularra eta ordezkoa
+proposatuko ditu, eta eskariak Nabarnizko Udaletxean aurkeztu behar dira BOBen
+argitalpenetik 15 laneguneko epean. Iragarkiak ez du titulazio edo hizkuntza
+betekizunik ez gairik aipatzen. `nabarniz` konektore berriak IVAPeko bilaketa
+iragazia irakurtzen du (lehen orria; paginazioa `robots.txt` bidez baztertuta),
+udal-identitatea egiaztatzen du, IVAPen emaitza-hutsa onartzen du, BOBeko
+oinarri-esteka zaharra HTTPtik HTTPSera igotzen du eta iragarki orokorra eta
+egituratua dokumentu ofizial bera partekatzen dutenean erregistro egituratua
+gordetzen du. Estaldura partziala da: udal-oharretan, BOBen edo BOEn bakarrik
+argitaratutako deialdiak ez ditu estaltzen. 2026-12-22an www.nabarniz.eus-eko
+HTTPS egiaztatua berriro ere funtzionatu zuen (abenduaren 14ko ziurtagiri-katearen
+hutsa ez zen gertatu); sitemapak (2026-12-22an sortua, 500 URLtara mugatua) ez du
+enplegu-zerrenda edo gaur egungo deialdirik erakusten. 2015-03-27ko peoi-oharra
+HTTPS egiaztatuz irakur daiteke: sei hilabeteko kontratazioa, 2015-04-17ko epea,
+euskara egiaztatua, certificado de escolaridad, B gidabaimena, desbrozadora
+trebetasuna eta langabezia-egoera, Nabarnizko bizilagunen lehentasunarekin;
+lotutako oinarri-PDFa aurreko berrikuspenean irudi huts gisa erregistratu zen.
+2014-05-20ko oharrak bost hilabeteko erdi-ordutegiko peoi-hautaketa aipatzen du,
+eta 2015-09-29koak ludotekako monitorea hautatu zuen hautaketa-dokumenturik
+lotu gabe. Aipatutako 2011ko BOE oharrak aspaldi itxitako deialdi historikoak
+dira. Aurreko employmentDiscovery eta zero-call recordEvidence historikoak dira.
+
 ## Murueta: IVAPeko bilaketa ofiziala eta 2019ko deialdi historikoa (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Murueta,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
