@@ -7003,7 +7003,7 @@
     "status": "pending",
     "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
     "employmentPageReview": {
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-22",
       "status": "official-sources-verified-no-scoped-call-documents",
       "identityUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/52d78f6f-f0f6-406f-b505-e12401f8d484",
       "identitySha256": "c39c2513d4842a90ed4be1e9725f2f6c0981ec0974d56985ecf79d40a547b0c9",
@@ -7019,7 +7019,11 @@
       "exampleAnnexSha256": "357f9eac046fe22ee1b04d25dba113dec7d7ce3f32c3b176a9bf19009257aed4",
       "robotsUrl": "https://www.douane.gouv.fr/robots.txt",
       "robotsSha256": "beecfcb326dbe6983ef71504eafe86c6035d0b186d64c3720459aa81c141c4d2",
-      "note": "The Service Public directory identifies the Bayonne customs office. The DGDDI recruitment page and provisional 2027 competition calendar describe national recruitment and do not assign a position to Bayonne or the French Basque Country. The DGDDI 2026 disability contract call and its official application annex were retrievable; the annex allocates posts to named directions outside Pyrénées-Atlantiques, with no Bayonne allocation. These sources were fetched over certificate-verified HTTPS and the DGDDI robots.txt was accessible. No locally scoped call with its official selection documents was verified, so no scraper or catalogue record was added. This review does not establish that no other local customs vacancy exists or that the checked pages cover every recruitment route."
+      "jobOffersGuideUrl": "https://www.douane.gouv.fr/fiche/offres-demploi-dans-la-fonction-publique",
+      "jobOffersGuideSha256": "2544b6cb79cd9f1abbfb89bf76442b6da1b94e99fd1f5329b303def35f1e979d",
+      "jobOffersListingUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/DGDDI/",
+      "jobOffersListingSha256": "9c752a2cf755f3949cacdc56858259c1db9fa588a83d41e986c15a3501475739",
+      "note": "The Service Public directory identifies the Bayonne customs office. The DGDDI recruitment page and provisional 2027 competition calendar describe national recruitment and do not assign a position to Bayonne or the French Basque Country. The DGDDI 2026 disability contract call and its official application annex were retrievable; the annex allocates posts to named directions outside Pyrénées-Atlantiques, with no Bayonne allocation. A follow-up on 22 December 2026 found that DGDDI's official job-offers guide links to the reusable Choisir le service public DGDDI keyword listing. Both pages returned HTTP 200 over certificate-verified HTTPS; the listing shows current offers and pagination, but the inspected first page provided no verified Bayonne customs call or official selection documents. The 2027 controller competition notice offers local assignments only in Normandie, Bourgogne-Franche-Comté, Centre-Val de Loire, and Grand Est, without a Bayonne assignment. No locally scoped call with its official selection documents was verified, so no scraper or catalogue record was added. The listing search is keyword based and its first page does not establish complete coverage or absence of other local customs vacancies."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
