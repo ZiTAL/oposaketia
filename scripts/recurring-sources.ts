@@ -12,7 +12,7 @@ export const recurringSourceIds = [
   'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa',
   'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute',
   'osatek', 'navarra-parliament', 'miguel-indurain', 'baluarte',
-  'aeat',
+  'aeat', 'ddfip',
   'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
   'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas',
   'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'cma-nouvelle-aquitaine', 'ejie',
