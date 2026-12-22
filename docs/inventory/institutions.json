@@ -3362,6 +3362,12 @@
       "officialWebsiteUrl": "https://zugaztel.bizkaia.eus/",
       "personnelPageUrl": "https://gardentasuna.bizkaia.eus/es/web/zugaztel/ambito?urlTitle=giza-baliabideak",
       "staffPolicyUrl": "https://www.bizkaia.eus/home2/Archivos/Transparencia/Pdf/356039676_08112017105951_Ins%20Contratacion%20Personal%20vc0.pdf?idioma=CA",
+      "followupCheckedAt": "2026-12-22",
+      "additionalListingUrl": "https://gazteak.bizkaia.eus/es/buscador-convocatorias",
+      "additionalIndexedNoticeUrl": "https://gazteak.bizkaia.eus/es/-/zugaztel-grabatzaile",
+      "additionalListingResponseSha256": "217da3d8769da7a5e7d54941678107a00a4cc2c38123af8c1b628a05f1066ab8",
+      "additionalIndexedNoticeResponseSha256": "38120f3697e1a82cc41b1f4420eb8d1b11736e969db919e586d2c5c8188b5693",
+      "followupNote": "Bizkaia Gazteak search results index a Zugaztel employment notice linked from its general calls search, a previously missed potential discovery source. Direct verified-HTTPS requests to the general search, indexed notice and robots.txt returned HTTP 200 human-verification HTML, not the listing, notice or robot rules. The indexed excerpt alone cannot verify the call's official selection documents or whether the search reliably exposes future Zugaztel calls. No scraper or call was added; employment coverage remains unverified.",
       "note": "The Euskadi public-procurement record returned HTTP 200 over verified HTTPS and identifies ZUGAZTEL, M. P., S. A. (A95584835) and its official website. It concerns a legal-advice services tender, not a staff call. The Bizkaia Gardena search index identifies a Zugaztel personnel section, internal staff-hiring instructions and annual selection reports, but direct verified-HTTPS requests to the personnel page, an indexed staff-policy PDF, the Zugaztel homepage and robots.txt returned HTTP 200 human-verification HTML instead of the published content, PDF or robots rules. The challenge was not bypassed; search-index excerpts were not treated as direct verification of a specific call or selection document. No scraper or call was added. This review does not establish vacancy absence or complete employment coverage."
     },
     "recordEvidence": {

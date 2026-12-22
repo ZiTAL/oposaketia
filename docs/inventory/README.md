@@ -9629,6 +9629,16 @@ lanposturik eza. 2026-12-03ko katalogo biziaren auditorian 2.541 fitxetatik
 ez dago Zugaztelen izenarekin parekatutako fitxarik; horrek ere ez du
 deialdirik eza frogatzen.
 
+2026-12-22ko jarraipenean [Bizkaia Gazteaken deialdien bilatzailea](https://gazteak.bizkaia.eus/es/buscador-convocatorias)
+aurkitu da: bilaketa-indizeak [Zugaztelen enplegu-iragarki bat](https://gazteak.bizkaia.eus/es/-/zugaztel-grabatzaile)
+lotzen dio. Bilatzailearen, iragarkiaren eta `robots.txt`-en zuzeneko HTTPS
+kontsultek HTTP 200rekin giza egiaztapeneko HTMLa itzuli dute (bilatzailearen
+SHA-256: `217da3d8769da7a5e7d54941678107a00a4cc2c38123af8c1b628a05f1066ab8`;
+iragarkiaren SHA-256: `38120f3697e1a82cc41b1f4420eb8d1b11736e969db919e586d2c5c8188b5693`).
+Beraz, ezin izan dira deialdiaren agiri ofizialak edo bilatzaileak etorkizuneko
+Zugaztelen deialdiak aurkitzeko balio duen egiaztatu. Ez da scraper edo
+katalogo-fitxarik gehitu.
+
 ## Interbiak: langileen atalaren sarbide-muga (2026-12-03)
 
 [Euskadiko kontratazio-fitxa ofizialak](https://www.euskadi.eus/anuncio_contratacion/servicios-limpieza-locales-oficinas-interbiak-bizkaia-s-m-p/web01-tramite/es/)
