@@ -1,5 +1,80 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Amorebieta-Etxano: IVAPeko bilaketa ofiziala eta 2023-2026 deialdien froga (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Amorebieta-Etxano,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Amorebieta-Etxanora iragazita HTTP 200 erantzuten du. Egun aktibo
+dagoen kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian hamar erregistro
+zerrendatzen dira eta, xehetasunak irakurri eta deduplikatu ondoren, bederatzi
+prozesu bereizten dira:
+
+- 2026ko **Encargado de almacén**, plaza 1, 2026-01-17tik 2026-02-13ra. IVAPeko
+  txartel zaharraren izenburua desegokia da ("2 plazas de oficial de oficios"),
+  baina fitxaren goiburuak eta edukia Encargado de almacén dira. BOE-A-2026-1027
+  PDFa eskuratu eta hash-eztatu da (SHA-256
+  `ceb25d5f5d119af9674402a3a27e088909ee579f828811b55b14882f34f29ce6`): plaza
+  bat, turno librea, BOB 22/2025eko oinarriak BOB 41/2025 eta 91/2025ean
+  zuzenduta, eta 20 lanegun BOEaren 2026-01-17ko argitalpenetik. Lotutako BOB
+  II-2702 esteka HTML WAF erronka bat da, ez PDFa.
+- 2025/2026ko **Oficial de Oficios**, plaza 2, 2025-12-15etik 2026-01-14ra, BOB
+  II-6744 eta BOB II-3478 oinarri orokorrak. Iragarki orokor bikoiztu batek
+  "10 plazas de Administrativos" txartel-izenburua du, baina haren fitxaren
+  goiburuak eta edukia Oficial de Oficios bi plaza berberak dira eta II-6744
+  partekatzen du; beraz, erregistro egituratua gordetzen da. BOB estekak HTML WAF
+  erronka itzuli zuten.
+- 2025eko **10 Administrativo/as**, plaza 10, fitxaren Plazo eremuan 2025-11-27.
+  Txartelaren izenburua ("1 plaza de oficial/oficiala de oficios") eta data-franja
+  (2025-12-12tik 2026-01-14ra) desegokiak dira; konektoreak fitxaren Plazo
+  eremua lehenesten du, eta hori bat dator BOE-A-2025-21855ekin (hash-eztatua,
+  SHA-256 `3f569dcf40e1635377dedf28b287fa46bb08f339e3fc75b25330e9babe5cd373`:
+  2025-10-30eko argitalpena, 20 lanegun).
+- 2023ko **Peón**, plaza 2, 2023-10-26tik 2023-11-23ra. IVAPek ostatutako
+  Amorebieta_Peon.pdf (5 orri; SHA-256
+  `7a466c226d025126ce1c063024d05a44ccbc1838bca03f2988d488ddba4c16ff`) eta
+  Amorebieta_Peon_Generales.pdf (34 orri; SHA-256
+  `aa9a2194837c83334b7a1d0f2e9de1f0223802261b1a0bd3f4face168eff8c6e`) PDF gisa
+  eskuratu eta egiaztatu dira.
+- 2023ko **Oficial albañil/a**, plaza 1, 2023-05-17tik 2023-06-13ra. IVAPek
+  ostatutako oinarri orokorrak (64 orri; SHA-256
+  `de50c9222de79614f91df0fd04e82571a037cf319fdad406971849d5aafdc960`) eta
+  oinarri espezifikoak (5 orri; SHA-256
+  `67eefc62cd7a46355a92e7abfe46fa7f9d957be32ee08107e858211d5489c746`) PDF gisa
+  eskuratu dira.
+- 2023ko **Administrativo/a**, plaza 3, 2023-05-17tik 2023-06-13ra. Oinarri
+  orokor berberak (64 orri; hash bera) eta oinarri espezifikoak (6 orri; SHA-256
+  `72f07ee4c0b8a22b34c3aa93c493b09961c3c5e1efd65aa3663dbb3ae2c92c7f`) PDF
+  gisa eskuratu dira.
+- 2023ko **Técnico/a de vivienda**, plaza 1, 2023-05-17tik 2023-06-13ra. IVAPeko
+  fitxak lotzen dituen bi oinarri-estekek HTTP 404 erantzuten dute, beraz haren
+  baldintzak eta temarioa ez dira egiaztatu.
+- 2023ko **Profesor/a de euskaltegi**, plaza 2, 2023-05-17tik 2023-06-13ra.
+  IVAPek ostatutako oinarri orokor berberak (64 orri; hash bera) eta oinarri
+  espezifikoak (4 orri; SHA-256
+  `b987302863d380410f21e5076332facfd1abf828ea139dbeb1fc5535f01e0273`) PDF gisa
+  eskuratu dira.
+- 2023ko **Proceso especial por concurso**, 2023-04-05etik 2023-05-08ra.
+  Fitxaren plaza-banaketak sei Auxiliar Administrativo/a plaza, laboral finkoko
+  Auxiliar Administrativo/a bat, Técnico Medio Jurídico Contable bat eta Auxiliar
+  Informatiko bat aipatzen ditu, baina IVAPeko erregistroak ez du oinarri-PDFrik
+  lotzen, udalaren lau empleo-orri baizik (HTTP 200).
+
+IVAPen lehen orriak bigarren orrialderako paginazio-kontrolak zituen; ez zen
+jarraitu `robots.txt`-ek `r01kPgCmd` eta `r01kTgtPg` baztertzen dituelako.
+Udalaren [Empleo público orria](https://amorebieta-etxano.eus/es/ayuntamiento/organizacion-municipal/empleo-publico/)
+HTTPS bidez eskuragarri dago, baina `robots.txt`-ek `/wp-` baztertzen du,
+`/wp-content/uploads/` barne. `amorebieta-etxano` konektore berriak IVAPeko
+bilaketa ofizialari baino ez dio segika (lehen orria), udal-identitatea egiaztatzen
+du, IVAPen emaitza-hutsa onartzen du, iragarki orokor zaharretan fitxaren
+goiburua, plaza-kopurua eta baldintzak irakurtzen ditu, fitxaren Plazo eremua
+lehenesten du txartelaren franja desegokia denean, oinarri ofizialak lotzen ditu,
+onartutako BOB esteka HTTPak HTTPSera igotzen ditu, eta egituratua gordetzen du
+iragarki orokorrak oinarri-dokumentu bera edo epemuga eta izenburu-erro bera
+partekatzen dutenean. Estaldura partziala da: udal-oharretan, BOBen edo BOEn
+bakarrik argitaratutako deialdiak, IVAPen lehen orritik haragoko paginazioa eta
+udalaren OPE artxiboko dokumentuak ez ditu estaltzen. Aurreko 2026-12-16ko
+berrikuspena eta sei-deialdiko `recordEvidence` argazki historikoak dira.
+
 ## Abadiño: IVAPeko bilaketa ofiziala eta udal-enplegu artxiboa (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Abadi%C3%B1o,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
