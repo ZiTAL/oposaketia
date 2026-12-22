@@ -9806,6 +9806,15 @@ haren hautaketa-agiri ofizialen parerik egiaztatu; ez da scraper edo katalogo-
 fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estaldura egiaztatzeko
 dagoela adierazten du, ez lanposturik eza.
 
+2026-12-22ko jarraipenean, [sozietatearen webgunea](https://www.gipuzkoazainduz.eus/eu/)
+eta [robots.txt](https://www.gipuzkoazainduz.eus/robots.txt) HTTPS egiaztatuarekin
+eskuratu dira (HTTP 200). Hasierako orriak Gipuzkoa Zainduz identifikatzen du,
+baina robots fitxategiak `ChatGPT-User` agenteari `/` debekatzen dio. Horregatik
+ez da webgunea gehiago arakatu. Bilaketek ez dute enplegu-deialdi berriak
+automatikoki aurkitzeko zerrenda ofizial berrerabilgarririk edo gerentearen
+hautaketarako agiri ofizialik egiaztatu. Ez da scraper edo katalogo-fitxarik
+gehitu; enplegu-estaldurak egiaztatzeko jarraitzen du.
+
 ## Sueskola Gipuzkoa: enplegu-atariko ziurtagiriaren muga (2026-12-03)
 
 [Euskadiko fundazioen erregistro ofizialak](https://www.euskadi.eus/eusko-jaurlaritza/-/fundazioa/fundacion-sueskola-gipuzkoa-fundazioa/)
