@@ -10015,6 +10015,14 @@ katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
 enplegu-iturri guztien estaldura frogatzen. Eskuratutako erantzunen SHA-256
 balioak `institutions.json` fitxategian daude.
 
+2026-12-22ko jarraipenean, [Gipuzkoako 2024ko aurrekontuaren BSTK
+memoriak](https://www7.gipuzkoa.net/presupuestos/2024/Ppre2024/pdfs/3/BSTK/BS1_eu.pdf)
+hiru lanposturako hautaketa-prozesuak amaitu zirela eta Batea Consultores-ek
+kudeatu zituela baieztatu du (2. or.). Memoria ez da deialdien zerrenda edo
+oinarrien argitalpena, eta ez du etorkizuneko deialdiak aurkitzeko biderik
+ematen. Basotikeko robots muga indarrean dago; ez da scraper edo katalogo-fitxarik
+gehitu. PDFaren SHA-256 balioa `institutions.json` fitxategian dago.
+
 ## GOFE / IFBS: laneko arriskuen prebentzioko lan-poltsa (2026-12-03)
 
 [IFBSren enplegu-atari ofiziala](https://www.araba.eus/ifbs/portalempleo/)
