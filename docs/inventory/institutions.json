@@ -2475,7 +2475,7 @@
     "province": "Araba / Álava",
     "reportLine": 31,
     "status": "pending",
-    "note": "Arabako Foru Suhiltzaileak erakunde autonomoaren enplegu-atari ofiziala egiaztatu da. 2026ko sarjentu-prozesuaren oinarriak zirriborro hutsak dira; 2026ko hiru buru gainbegiraleen deialdia karrerako funtzionarioentzako zerbitzu-eginkizuna da. 2022ko suhiltzaile-deialdi bateratu historikoak ez du gaurko izen-emate irekirik frogatzen. Zuzeneko estaldura partzialki berrikusita dago.",
+    "note": "Arabako Foru Suhiltzaileak erakunde autonomoaren enplegu-atari ofiziala egiaztatu da. 2026ko enplegu publikoaren eskaintzak 12 sarjentu-plaza jasotzen ditu, horietatik 3 txanda irekikoak; ez da izena emateko deialdia. Sarjentu-prozesuaren oinarriak zirriborro hutsak dira; hiru buru gainbegiraleen deialdia karrerako funtzionarioentzako zerbitzu-eginkizuna da. 2022ko suhiltzaile-deialdi bateratu historikoak ez du gaurko izen-emate irekirik frogatzen. Zuzeneko estaldura partzialki berrikusita dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -2489,7 +2489,7 @@
       "note": "Published website identity references only, not employment coverage or vacancy absence."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-22",
       "status": "official-portal-verified-no-current-external-call-with-final-bases",
       "officialSourceUrl": "https://suhiltzaileak.araba.eus/es/portal-de-empleo",
       "officialSourceSha256": "07ba50d29c1410c34a969278d9dcef66e8fbadf8ecd713a87848dd9ece066813",
@@ -2498,7 +2498,9 @@
       "internalCallUrl": "https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/rg-convocatoria-puestos-suboficial-2026-evofin_v5",
       "internalCallSha256": "b385213828b93c9135ff1b76c20550d3e10d65d07fceaf47cfe5331a7f9cb0eb",
       "historicalJointCallUrl": "https://suhiltzaileak.araba.eus/documents/2160217/2160426/BOPV%2B%2B143%2B%2Bde%2Bmartes%2B26%2Bde%2Bjulio%2Bde%2B2022.pdf/7962b02b-fa58-ef83-2be2-4da6f25202af?t=1664889282956",
-      "note": "Atari ofiziala eta bi PDFak HTTP 200 bidez kontsultatu dira; robots.txt arauek bideak baimentzen dituzte. Atariak 2026ko sarjentu-prozesurako oinarrien zirriborroak balio juridikorik ez duela espresuki dio; ez da behin betiko deialdi gisa hartu. 2026ko ekainaren 1eko hiru buru gainbegiraleen deialdiko oinarriak zerbitzu-eginkizunetarako dira eta erakundeko karrerako funtzionario aktiboak bakarrik onartzen dituzte. Atariak 2022ko EAEko suhiltzaile-deialdi bateratuaren PDF ofiziala ere lotzen du, baina prozesu historikoa da eta ez du erakunde honen gaurko izen-emate irekia frogatzen. Ez da scraper-rik edo katalogo-fitxarik gehitu; horrek ez du deialdirik eza edo atariaren estaldura osoa frogatzen."
+      "offer2026Url": "https://www.araba.eus/botha/Boletines/2026/133/2026_133_03249_C.pdf",
+      "restrictedListProcedureUrl": "https://www.araba.eus/botha/Boletines/2026/077/2026_077_01983_C.pdf",
+      "note": "Atari ofiziala eta aurretik aipatutako PDFak egiaztatu dira. BOTHA 133/2026ko 703/2026 Erabakiak 12 sarjentu-plazako enplegu publikoaren eskaintza onartu du: 3 txanda irekian eta 9 barne-sustapenean. Eskaintzak ez du izena emateko eperik irekitzen. Atariak sarjentu-prozesurako oinarrien zirriborroak balio juridikorik ez duela espresuki dio; ez da behin betiko deialdi gisa hartu. BOTHA 77/2026ko suhiltzaileen poltsak eratzeko prozedura lehendik dauden kontratazio-zerrendetako kideentzat bakarrik da. 2026ko ekainaren 1eko hiru buru gainbegiraleen deialdiko oinarriak zerbitzu-eginkizunetarako dira eta erakundeko karrerako funtzionario aktiboak bakarrik onartzen dituzte. Atariak 2022ko EAEko suhiltzaile-deialdi bateratuaren PDF ofiziala ere lotzen du, baina prozesu historikoa da. Ez da gaurko kanpoko deialdi irekirik egiaztatu; atariak etorkizunean argitaratuko dituen deialdien estaldura ez dago bermatuta. Ez da scraper-rik edo katalogo-fitxarik gehitu."
     }
   },
   {
