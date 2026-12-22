@@ -10468,6 +10468,17 @@ Gainerako orri ofizialak web-indizean irakurri dira. Egungo deialdiaren eta
 hautaketa-agirien parerik egiaztatu gabe, ez da scraper edo katalogo-fitxarik
 gehitu. Erakundearen enplegu-iturri guztien estaldura egiaztatzeko dago.
 
+2026-12-22ko jarraipenean, [CDG 64ren egintza ofizialen zerrendako](https://www.cdg-64.fr/le-cdg-64/recueil/)
+`Déclarations de vacance d'emploi` atala aurkitu da. Bertako [2024-03-29ko
+aginduak](https://www.cdg-64.fr/index.php?eID=dumpFile&f=12198&t=f&token=3d7c263c9f35a8c43a704d3d631f30282f9f4bf3)
+batzorde honen bi lanpostu hutsen deklarazio jasotzen ditu: V064240322001467001
+(administrazioa, asteko 6 ordu) eta V064240325000381001 (lan teknikoa, asteko
+2 ordu). Agindua ez da hautaketa-oinarri edo programa, eta ez du egungo
+eskaintzarik frogatzen. Web-indizean irakurri dira zerrenda eta agindua; laneko
+inguruneko HTTPS ziurtagiriaren balidazioak huts egin du. Egungo deialdi eta
+hautaketa-agirien pare egiaztaturik gabe, ez da scraper edo katalogo-fitxarik
+gehitu.
+
 ## SIVU Mondarrain Artzamendi: izen berdintsuko beste sindikatu bat (2026-12-03)
 
 [BANATICeko fitxa ofizialak](https://www.banatic.interieur.gouv.fr/intercommunalite/200025328-sivu-pour-la-mise-en-oeuvre-du-programme-natura-2000-sur-le-site-du-massif-du-mondarrain-et-de-l-artzamendi)
