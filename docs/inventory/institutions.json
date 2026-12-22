@@ -3811,7 +3811,7 @@
     "status": "pending",
     "note": "ZIURen webgune ofiziala eta gardentasun-atala egiaztatu dira; ez da langileak hautatzeko deialdirik bere agiriekin egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
     "employmentReview": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-22",
       "status": "official-site-reviewed-no-documented-staff-call",
       "homepageUrl": "https://www.ziur.eus/es/",
       "homepageSha256": "fdae070a82c00addf3acdd2123e43738f3b6f042f6f3765f5c3dd424853bc1cc",
@@ -3825,7 +3825,9 @@
       "siteMapSha256": "9037afb102354b84a836b43f3c99953fbb39bf7260a55e66e35942721eaba459",
       "robotsUrl": "https://www.ziur.eus/robots.txt",
       "robotsSha256": "6b33fb9a46ebebbe44fb371a50f3b5670fac73f15cf1e0f9fdf4e3b0d4b1bfe8",
-      "note": "The official website identifies ZIUR as Gipuzkoa's industrial cybersecurity centre. Its transparency page identifies ZIUR Fundazioa as a public foundation established principally by the Gipuzkoa provincial government and links its Gipuzkoa Irekia transparency catalogue. The reviewed public navigation and site map contain no staff recruitment section. The contractor profile publishes calls for works, supplies and services, not staff selection. All recorded site pages returned HTTP 200 over verified HTTPS; robots.txt permits the reviewed paths at the time checked. No attributable staff call with official selection documents was verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
+      "auditUrl": "https://www.euskadi.eus/bopv2/datos/2026/06/2602815a.shtml",
+      "auditSha256": "0b41334490ddbbe521cac6b720ba154bc539280ae65bc82d9413beba8784accb",
+      "note": "The official website identifies ZIUR as Gipuzkoa's industrial cybersecurity centre. Its transparency page identifies ZIUR Fundazioa as a public foundation established principally by the Gipuzkoa provincial government and links its Gipuzkoa Irekia transparency catalogue. The previously reviewed public navigation and site map contained no staff recruitment section. The contractor profile publishes calls for works, supplies and services, not staff selection. The official 2026 BOPV publication of the 2024 Gipuzkoa audit (HTTP 200, SHA-256 recorded above) confirms a Ziur permanent-worker selection process managed by external firm Batea; Ziur's response says its notice ran in newspapers, Batea's site and Infojobs from 10 to 26 December 2023 for a senior cybersecurity engineer. This retrospective audit is evidence of a past process, not its original call or selection documents, and provides no reusable official employment listing. A 22 December 2026 recheck of Ziur's site map and transparency page failed verified HTTPS certificate validation locally, so their current navigation could not be confirmed. No attributable staff call with original official selection documents was verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
