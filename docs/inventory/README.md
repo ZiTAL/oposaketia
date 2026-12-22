@@ -8505,6 +8505,8 @@ eta ez du aurreko `recordEvidence` eremua ordezkatu.
 
 Direktorioan agertzen den [`shesa.es` webguneak](https://shesa.es/) proxyaren CONNECT 502 errorea eman du; ezin izan da zuzenean berrikusi. Ez da SHESAren lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraperrik edo fitxarik gehitu. `pending` egoerak zuzeneko enplegu-estalduraren muga adierazten du; gardentasun-orriaren uneko langile-adierazpenak ez du etorkizuneko deialdirik eza frogatzen.
 
+2026-12-22ko jarraipenean [Euskadiko enplegu publikoaren indize orokorra](https://www.euskadi.eus/empleo-publico/) eta [SHESAren Zuzendaritzako Laguntzailearen fitxa ofiziala](https://www.euskadi.eus/empleo_publico/asistente-de-direccion/web01-sedeopec/es/) eskuratu dira (HTTP 200; fitxaren SHA-256: `552daeb17f18b2e007bc29671c965f6356aa3d64745f7a0094bef0a9e4c2a62d`). Fitxak SHESA eskaintzaile gisa izendatzen du, plaza bat eta 2024-07-22tik 2024-09-08ra arteko epea erakusten ditu. Hala ere, ez du hautaketa-agiri ofizialik lotzen: «Convocatoria» estekak Campo & Ochandianoren eskaintzen zerrenda orokorrera eramaten du. Indize orokorra berrerabilgarria bada ere, ez da bertatik SHESAren etorkizuneko deialdi eta agiri ofizialak egiaztatzeko biderik frogatu. `shesa.es`-ek CONNECT 502 eman du berriro. Horregatik, deialdi historikoa inbentarioko ebidentzia da, baina ez da aldizkako scraperrik edo deialdi-fitxarik gehitu.
+
 ## San Martín de Unx: udal-webgunea berrikusia, hautaketa-oinarririk egiaztatu gabe
 
 2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2170000)

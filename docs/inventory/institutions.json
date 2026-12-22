@@ -2036,7 +2036,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Euskadiko erakunde-fitxa ofizialak EEEren SHESA gardentasun-orrira lotzen du. Orriak «Langileak: Langilerik gabe» dio 2026-12-02ko kontsultan; ez da langile-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu. shesa.es ezin izan da eskuratu; zuzeneko enplegu-estaldura pending dago.",
+    "note": "Euskadiko enplegu publikoko fitxa ofizialak SHESAren 2024ko Zuzendaritzako Laguntzailearen deialdi historikoa berresten du, baina ez du hautaketa-agiri ofizialik lotzen. EEEren SHESA gardentasun-orriak «Langilerik gabe» dio; shesa.es ezin izan da eskuratu. Zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://shesa.es/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/sociedad-de-hidrocarburos-de-euskadi-s-a-shesa/web01-a2ogafin/es/",
     "websiteDirectoryName": "Sociedad de Hidrocarburos de Euskadi, S.A.U. (SHESA)",
@@ -2049,13 +2049,16 @@
       "error": "fetch failed"
     },
     "employmentReview": {
-      "checkedAt": "2026-12-02T12:23:00Z",
-      "status": "official-transparency-no-staff-listed",
+      "checkedAt": "2026-12-22T02:25:00Z",
+      "status": "historical-official-call-no-selection-document",
       "officialIdentityUrl": "https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/",
       "officialIdentitySha256": "38aa9c7f77ace5a8b10eb766177760feea80f1e72dac1d05ff41dcb45eeed1d2",
       "officialTransparencyUrl": "https://www.eve.eus/eu/gardentasun-ataria/shesa/",
       "officialTransparencySha256": "e7709644e92ea1c9bfd09c2513767364a9b7a95d81b71f48cdd429439ac9af71",
-      "note": "Bi orri ofizialek HTTP 200 itzuli dute. Euskadiko fitxak EEEren SHESA gardentasun-orrira lotzen du; bertako Langileak errenkadak Langilerik gabe dio. shesa.es helbideak proxyaren CONNECT 502 errorea eman du. EEEren orriko kontratuen esteka erosketei dagokie, ez langileen hautaketari. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraper edo fitxarik gehitu. Uneko gardentasun-adierazpena ez da etorkizuneko deialdirik ezaren edo atari guztien estalduraren froga."
+      "officialEmploymentListingUrl": "https://www.euskadi.eus/empleo-publico/",
+      "historicalCallUrl": "https://www.euskadi.eus/empleo_publico/asistente-de-direccion/web01-sedeopec/es/",
+      "historicalCallSha256": "552daeb17f18b2e007bc29671c965f6356aa3d64745f7a0094bef0a9e4c2a62d",
+      "note": "Euskadiko enplegu publikoko fitxa ofizialak SHESA izendatzen du eskaintzaile: Zuzendaritzako Laguntzailea, plaza bat, 2024-07-22tik 2024-09-08ra. Fitxak hautaketa-agiri ofizialik gabe kanpoko Campo & Ochandianoren eskaintzen zerrendara lotzen du. Euskadiko enplegu publikoaren indize orokorra berrerabilgarria da, baina ez da SHESAren etorkizuneko deialdien agiri ofizialak bertatik eskuratzeko biderik egiaztatu. EEEren SHESA gardentasun-orriak Langilerik gabe dio; shesa.es helbideak berriro proxyaren CONNECT 502 errorea eman du. Ez da scraper edo deialdi-fitxarik gehitu. Gardentasun-adierazpenak ez du etorkizuneko deialdirik eza frogatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
