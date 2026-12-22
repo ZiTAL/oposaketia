@@ -1,5 +1,46 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Sopela: Convoca API publikoa eta deialdi historikoak (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [udalerriko Empleo Público orriak](https://udala.sopela.eus/empleo-publico/)
+HTTP 200 erantzuten du, baina 2023ko azaroko prozesu-kartak baino ez ditu
+erakusten. Lotuta dagoen [Convoca portalen](https://sopela.convoca.online/)
+HTMLa JavaScript txantiloi hutsa da oraindik, baina haren API publikoak
+(`api/calls` eta `api/bags`, `origin` iragazkiarekin) Sopelako Udalaren
+erakundea eta 11 deialdi gehi lan-poltsa bat zerrendatzen ditu. Bertatik
+egiaztatutako deialdiak: 7+2 administrari plaza (2025-10-27tik 2025-11-21era),
+Oficial de Policía Local eta Suboficial de Policía Local (2026-07-01etik
+2026-07-28ra, barne-sustapenera mugatuta), Liburutegiko laguntzailea
+(2026-04-29tik 2026-05-28ra), 2 Informatikako teknikari laguntzaile
+(2026-06-26tik 2026-07-24ra), Kultura eta Hezkuntzako teknikari laguntzailea
+(2026-07-22tik 2026-08-25era), Arkitekto/a Teknikoa (2026-08-12tik
+2026-09-08ra), bi Subalterno/a deialdi (biak 2026-09-18tik 2026-10-16ra),
+Administrazio Bereziko goi-mailako teknikaria (2026-10-01etik 2026-10-29ra)
+eta TAG Área de Personal (2026-12-21etik 2027-01-22ra). Gainera, itxitako
+Tesorería lan-poltsa (2026-09-09tik 2026-09-22ra) ere ageri da. APIak
+baimendutako `/api/files/public/` bideko oinarri eta zuzenketa PDFak
+eskaintzen ditu; Subalterno/a BOB 146/2026 II-4173 oinarrien SHA-256a
+`50c3d9d04a671ecc56e4722bfe4347a10ea465a514cb085a3ba8e8b475fba388`,
+TAE BOB 182/2026 II-4865 oinarriena
+`c3908c4f5048630e468c49ca7997cc8365d2220856307806af4feeea351fc413`,
+TAG BOB 217/2026 II-5843 oinarriena
+`5f2b7654cf7f6ed0964a8f61eb8f28eacee2950f793609e34c17278a68abfab4`
+eta Tesorería BOB 171/2026 II-4680 oinarriena
+`e2258fb14c2d45a2b5f8d05acf40d4035526c31b9a5b452e25a6960fdc9a7c70`
+dira. TAG oinarriek plaza A1 mailako karrerako funtzionarioentzat gordetzen
+dute merezimendu-lehiaketa espezifiko bidez; beraz, hornidura-prozesua da eta
+ez sarrera publikoa. [IVAPeko bilaketa iragaziak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Sopela;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+hamar erregistro historiko lehen orrian ematen ditu, baina hainbat fitxa eta
+zerrenda-kartaren deskribapenak nahastuta daude eta Bizkaia.euseko zenbait
+BOB PDF giza egiaztapenaren HTMLa itzultzen dute; epemuga indarrean duten
+kontsultak IVAPen emaitzik ezaren mezua ematen du. `sopela` konektore
+berriak Convoca API publikoko deialdiak eta lan-poltsak irakurtzen ditu,
+udal-erakundea egiaztatzen du, azken 1000 argitalpenetako oinarri eta
+zuzenketak lotzen ditu, barne-sustapen esplizitua kanpo uzten du, TAG
+hornidura-deialdia bere oinarriekin lotuta gordetzen du portalak deialditzat
+sailkatzen duelako, eta portaleko datak erabiltzen ditu. Estaldura partziala da: beste iragarki-tauletan bakarrik
+argitaratutako deialdiak ez ditu estaltzen.
+
 ## Orduña: IVAPeko bilaketa ofiziala eta deialdi historikoak (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [Orduñako udal-enplegu ataria](https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/default.aspx)
