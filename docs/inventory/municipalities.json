@@ -21625,12 +21625,12 @@
     "name": "Ea",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48028",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ea"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Ea soilik iragazten du; estaldura partziala da eta ez da gaur egungo deialdirik egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.833Z",
@@ -21647,18 +21647,27 @@
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ea,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16",
-      "url": "https://www.eakoudala.net/",
-      "outcome": "historical-calls-verified-bases-inaccessible",
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ea,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": ["ea"],
+      "municipalSiteUrl": "https://www.eakoudala.net/",
       "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/enplegu_publiko/adminstrari-laguntzale-lan-poltsa-eako-udalan/webivap00-a2enpleg/eu/",
+      "ivapHistoricalVariosUrl": "https://www.ivap.euskadi.eus/empleo_publico/varios-procesos/webivap00-a3lanesk/es/",
+      "ivapHistoricalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/ea_batzuk/es_def/adjuntos/Ea_varios_cas.pdf",
+      "ivapHistoricalBasesSha256": "b8089884814c6da225ba732617a397b5a6fd3039a3edb4981dce935e38a6f42b",
+      "ivapHistoricalBolsaUrl": "https://www.ivap.euskadi.eus/empleo_publico/bolsa-de-trabajo-de-auxiliar-administrativo-en-el-ayuntamiento-de-ea/webivap00-a3lanesk/es/",
       "linkedBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/08/20160823a160.pdf",
+      "linkedBasesSha256": "551df04ed7d217b5f62ab39d231acf38611a35bf075e51ef98cf4d551f605c42",
       "officialBoeCallUrls": [
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-24588",
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-24589"
       ],
       "officialRecentNoticeUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/13/I-1287_cas.pdf",
-      "note": "Erregistro ofizialak eta IVAPeko 2016ko Eako Udalaren administrari laguntzaileen lan-poltsaren fitxak www.eakoudala.net udal-webgunea identifikatzen dute. IVAPeko fitxa ofiziala irakurgarria da eta 2016/08/24-2016/09/12ko prozesu historikoa eta BOBeko oinarrietarako lotura erakusten ditu; 2016ko oinarrien PDFa ezin izan da zuzenean irakurri. BOE-A-2023-24588 eta BOE-A-2023-24589 iragarki ofizialek 2023/12/01ean txanda irekiko hiru hautaketa-prozesu historiko argitaratu zituzten: garbiketako bi lanpostu lehiaketaz, zerbitzu anitzeko langile bat eta administrari laguntzaileen bi plaza lehiaketa-oposizioz. Biek BOB 23/2023ko oinarrietara bideratzen dute, eta bigarrenak BOB 224/2023ko zuzenketa ere aipatzen du; oinarri horiek ezin izan dira irakurri. BOB 219/2026ko I-1287 iragarki ofiziala web-irakurgailuan irakurgarria da: Eako Idazkaritza-Kontu-hartzailetzako lanpostua hutsik gelditzekoa zela jakinarazi, eta gaikuntza nazionala duten toki-administrazioko funtzionarioei bost egun baliodun eman zizkien interesa agertzeko. Ez da txanda irekiko hautaketa-prozesua edo gai-zerrenda. 2026/12/16an udalaren GET eskaerak HTTP 403 eman du; BOBeko PDFaren zuzeneko GET eskaerak HTTP 200 baina HTML egiaztapen-orria itzuli du. Ez da udalaren enplegu-atari funtzionalik, 2023ko hautaketa-oinarri irakurgarririk edo gaurko eskabide-eperik egiaztatu. Horregatik ez da scraper edo katalogo-fitxarik gehitu. Ez da beste udal-deialdien estaldura osoa edo gaurko hutsuneen absentzia ondorioztatu."
+      "note": "Coverage follow-up on 2026-12-22. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Ea returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned IVAP's explicit no-results message on 22 December 2026, so no current Ea call is verified. Without the end-date filter, the first page (no pagination controls observed) lists two historical records: 'Varios procesos', Nº Plazas: 0, window 04/12/2023-04/01/2024, closed; and 'BOLSA DE TRABAJO DE AUXILIAR ADMINISTRATIVO EN EL AYUNTAMIENTO DE EA', Nº Plazas: Bolsa de trabajo, window 24/08/2016-12/09/2016, closed. The 2023 IVAP detail identifies Ayuntamiento de Ea, distributes Peón de servicios múltiples 1 plaza, Escala administrativo 2 plazas and Limpieza 2 plazas, and links the official 20-page bases PDF hosted by IVAP (SHA-256 b8089884814c6da225ba732617a397b5a6fd3039a3edb4981dce935e38a6f42b). That PDF is BOB 23 of 2 February 2023 and confirms the call for Auxiliar Administrativo, Peón de Servicios Múltiples and Personal de Limpieza posts, the application period of 20 working days from the day after BOE publication, the general bases and the specific bases included for personal de limpieza. The 2016 IVAP detail identifies AYUNTAMIENTO DE EA, Grupo C.2, graduado escolar, PL3 preceptivo and concurso-oposición, states 20 calendar days from the day after publication in the Boletín Oficial de Bizkaia, and includes the temario. Its linked BOB 160 of 23 August 2016 PDF returned an HTML human-verification challenge to the default client; the 58-page official PDF retrieved with a browser user agent (SHA-256 551df04ed7d217b5f62ab39d231acf38611a35bf075e51ef98cf4d551f605c42) confirms the administrative assistant pool, C.2 group, graduado escolar, PL3 preceptivo, concurso-oposición and the 20-calendar-day period. Both processes are historical and closed, and are not current openings. The 2016 bases were previously recorded as unreadable; the IVAP-hosted 2023 bases and browser-retrieved 2016 BOB PDF now verify them. The new recurring ea source reads the filtered IVAP search (first page only; pagination commands are disallowed by robots.txt), validates the Ayuntamiento de Ea identity, accepts the explicit empty active result, parses future listing windows/places, uses an explicit detail places field when present, and upgrades approved HTTP document links to HTTPS. It covers only IVAP records, not calls published exclusively on the municipal site, BOB or BOE. On 22 December 2026 www.eakoudala.net still returned HTTP 403 (its robots.txt allows crawling). The earlier 16 December 2026 review, its BOE-A-2023-24588/24589 notices, the BOB 219/2026 I-1287 provincial Secretary-Auditor vacancy notice (not a selection call), the November employmentDiscovery and the zero-call recordEvidence remain historical partial snapshots."
     }
   },
   {

@@ -109,6 +109,7 @@ import {scrapeArantzazu} from './scrapers/arantzazu';
 import {scrapeArtea} from './scrapers/artea';
 import {scrapeBerriatua} from './scrapers/berriatua';
 import {scrapeBilbao} from './scrapers/bilbao';
+import {scrapeEa} from './scrapers/ea';
 import {scrapeForua} from './scrapers/forua';
 import {scrapeKortezubi} from './scrapers/kortezubi';
 import {scrapeMurueta} from './scrapers/murueta';
@@ -824,6 +825,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           artea:()=>scrapeArtea(client,now,warn),
           berriatua:()=>scrapeBerriatua(client,now,warn),
           bilbao:()=>scrapeBilbao(client,now,warn),
+          ea:()=>scrapeEa(client,now,warn),
           forua:()=>scrapeForua(client,now,warn),
           kortezubi:()=>scrapeKortezubi(client,now,warn),
           murueta:()=>scrapeMurueta(client,now,warn),
