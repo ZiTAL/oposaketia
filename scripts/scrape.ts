@@ -116,6 +116,7 @@ import {scrapeErmua} from './scrapers/ermua';
 import {scrapeEtxebarri} from './scrapers/etxebarri';
 import {scrapeForua} from './scrapers/forua';
 import {scrapeFruiz} from './scrapers/fruiz';
+import {scrapeGamizFika} from './scrapers/gamiz-fika';
 import {scrapeKortezubi} from './scrapers/kortezubi';
 import {scrapeMurueta} from './scrapers/murueta';
 import {scrapeNabarniz} from './scrapers/nabarniz';
@@ -837,6 +838,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           etxebarri:()=>scrapeEtxebarri(client,now,warn),
           forua:()=>scrapeForua(client,now,warn),
           fruiz:()=>scrapeFruiz(client,now,warn),
+          'gamiz-fika':()=>scrapeGamizFika(client,now,warn),
           kortezubi:()=>scrapeKortezubi(client,now,warn),
           murueta:()=>scrapeMurueta(client,now,warn),
           nabarniz:()=>scrapeNabarniz(client,now,warn),
