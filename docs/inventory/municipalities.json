@@ -28521,10 +28521,13 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-22",
       "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39192",
       "outcome": "one-closed-municipal-offer-no-separate-selection-documents-verified",
-      "note": "The official Emploi Territorial offer O064260612001432 identifies COMMUNE D'ORDIARP as employer and Ordiarp as workplace for a full-time secrétaire général de mairie post, published 2026-06-26. The directly accessible offer page says the application period has expired; the employer-specific public search currently displays zero results, so it is not a historical archive. The offer page has no linked selection rules, syllabus, or other separate recruitment documents. Its PDF export is under /exportoffres/, which the portal's robots.txt disallows; it was not fetched. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. Older CDG 64 vacancy-declaration PDFs found for Ordiarp concern 2024 posts and are not selection documents for this offer. No municipality-specific scraper or call record was added. These checks do not establish that the commune has no other or current vacancies.",
+      "note": "The official Emploi Territorial offer O064260612001432 identifies COMMUNE D'ORDIARP as employer and Ordiarp as workplace for a full-time secrétaire général de mairie post, published 2026-06-26. The directly accessible offer page says the application period has expired; the employer-specific public search displayed zero results at the previous review, so it is not a historical archive. The offer page has no linked selection rules, syllabus, or other separate recruitment documents. Its PDF export is under /exportoffres/, which the portal's robots.txt disallows; it was not fetched. CDG 64 identifies Emploi Territorial as the reference portal for territorial job offers. Older CDG 64 vacancy-declaration PDFs found for Ordiarp concern 2024 posts and are not selection documents for this offer. Follow-up found the commune's official IntraMuros site, whose legal notice names Mairie - Ordiarp as publisher. Its municipal news listing displays 'Aucune actualité' and the site exposes no employment listing or verified municipal recruitment notice. No municipality-specific scraper or call record was added. These checks do not establish that the commune has no other or current vacancies.",
+      "municipalSiteUrl": "https://www.intramuros.org/ordiarp",
+      "municipalSiteLegalNoticeUrl": "https://www.intramuros.org/ordiarp/mentions-legales",
+      "municipalNewsUrl": "https://www.intramuros.org/ordiarp/actualites",
       "officialOfferUrl": "https://www.emploi-territorial.fr/offre/o064260612001432-secretaire-general-mairie",
       "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
       "robotsUrl": "https://www.emploi-territorial.fr/robots.txt"
