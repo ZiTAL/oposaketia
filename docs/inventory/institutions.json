@@ -5504,8 +5504,9 @@
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 55,
-    "status": "pending",
-    "note": "Eskualdearen orri ofizialak bere enplegu-atarira lotzen du, baina atariaren robots.txt fitxategiak bide guztiak baztertzen ditu. Baionako 2023ko ikaskuntza-lanpostuaren profil ofiziala historikoa da; ez da egungo deialdiaren eta hautaketa-agirien parerik egiaztatu. Zuzeneko estaldura pending dago.",
+    "status": "aggregate-partial",
+    "note": "Eskualdearen berezko enplegu-atariak bilketa ukatzen du robots.txt bidez. Emploi territorial atariko enplegatzaile-zerrenda berrerabilgarria eta Angeluko egungo eskaintza ofiziala egiaztatu dira; dagoen departamendu-scraper erregistratuak tokiko eskaintzak aurki ditzake. Estaldura partziala da.",
+    "sourceIds": ["emploi-territorial"],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5534,6 +5535,17 @@
       "portalRobotsSha256": "32403248dc764535c87140955fc9451f9ebc9702f3e298d1c24fe84e558a53a9",
       "historicalProfileUrl": "https://www.nouvelle-aquitaine.fr/sites/default/files/2023-04/64_CAP_Cuisine_B0002_LP_PAUL%20BERT_BAYONNE.pdf",
       "note": "Eskualdearen enplegu-orri ofiziala kontsultatu da eta 'Consulter les offres' estekak bere offresdemploi.nouvelle-aquitaine.fr atarira eramaten du. Atariaren robots.txt fitxategiak HTTP 200 eman du eta User-agent: * / Disallow: / araua du; eskaintzen orriak eta agiriak ez dira arakatu. Tokiko HTTPS ziurtagiriaren balidazioak huts egin du, eta robots fitxategiaren erantzuna ziurtagiriaren egiaztapena desgaituta lortu da; hashak erantzunaren aztarna ematen du, ez jatorriaren autentifikazio osoa. Eskualdearen domeinu ofizialeko 2023ko Baionako Paul Bert lizeoko CAP Cuisine ikaskuntza-lanpostuaren PDFa irakurri da: B0002 profilak 2023-05-03ko eskaera-epea du, beraz historikoa da. Ez da atariko egungo deialdirik haren hautaketa-agiriekin batera egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Eskualde osoaren atariak Iparraldetik kanpoko lanpostuak ere izan ditzake; probintzia ezin da eskualdearen izenetik ondorioztatu. Pending egoerak ez du lanposturik eza adierazten."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-22",
+      "status": "official-aggregator-current-local-offer-partial-coverage",
+      "employerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=19666",
+      "employerRssUrl": "https://www.emploi-territorial.fr/rss?search-col=19666",
+      "recurringDepartmentListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "existingRecurringSourceId": "emploi-territorial",
+      "verifiedOfferUrl": "https://www.emploi-territorial.fr/offre/o033261218001702-chef-fe-equipe-pluridisciplinaire-port-bayonne-anglet",
+      "verifiedOfferSha256": "40aefec36d598cd6ba8779c258a00e73e09d3e22e9f10ebcc9fdcafe84c26f76",
+      "note": "2026-12-22an Emploi territorial atariko enplegatzaile-zerrendak Région Nouvelle-Aquitaine-ren 22 eskaintza erakutsi ditu eta enplegatzaile beraren RSS esteka eskaintzen du. Zerrendatik irekitako O033261218001702 fitxa ofiziala 2026-12-18an argitaratu zen: Chef-fe de l'Equipe Pluridisciplinaire - Port de Bayonne (Anglet), lanlekua Anglet, eskaera-epea 2027-01-17. Fitxak lanaren deskribapena eta bilatutako profila jasotzen ditu. PDF esportazio-bidea robots.txt bidez debekatuta dago; ez da kontsultatu, eta ez da aparteko hautaketa-oinarri edo temariorik egiaztatu. Dagoen emploi-territorial iturri errepikakor erregistratuak 64 departamenduko bilaketa orrikatzen du eta Iparraldeko lanleku esplizituak hautatzen ditu; ez da scraper bikoizturik gehitu. Berezko enplegu-atariaren robots debekuak indarrean jarraitzen du. Agregatzailearen uneko emaitzak ez du erakundearen kontratazio guztien estaldura frogatzen."
     }
   },
   {
