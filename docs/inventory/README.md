@@ -2270,6 +2270,19 @@ BOPVko agiri bakarrak ez du Eustaten enplegu-deialdi guztien estaldura
 egiaztatzen. Horregatik, erakundea `pending` dago oraindik eta ez da
 konektorerik edo fitxarik gehitu.
 
+2026-12-22ko jarraipenean, [Jaurlaritzaren enplegu-atari ofiziala](https://sede.euskadi.eus/empleo-publico/)
+Administrazio Orokorraren eta erakunde autonomoen hautaketa-prozesuetarako
+sarrera dela egiaztatu da; ez da Eustaten deialdien zerrenda bereizirik aurkitu.
+Dagoeneko erregistratutako `euskadi` konektoreak [eskaintza publikoen datu-multzo
+ofizial berrerabilgarria](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+irakurtzen du. Egun horretako 9.300 erregistroetan ez zegoen Eustat aipatzen zuenik.
+[BOPV 228/2026ko 5092 ebazpenak](https://www.euskadi.eus/bopv2/datos/2026/11/2605092a.shtml)
+Eustateko elkarrizketatzaile eta ikuskatzaile lanpostuei «a extinguir» izaera
+kentzeko akordioa argitaratu du, behin betiko hornidura ahalbidetzeko. Akordioa
+ez da hautaketa-deialdia eta ez dakar eskabide-eperik edo oinarririk. Eustaten
+webgunearen robots muga eta zuzeneko estaldura-hutsunea indarrean dira; ez da
+konektore edo fitxa berririk gehitu.
+
 ## Emakunde: enplegu-iturrien berrikuspena
 
 2026-11-26an [IVAPen enplegu-atari ofiziala](https://www.ivap.euskadi.eus/empleo-ivap/)

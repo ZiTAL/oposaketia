@@ -150,6 +150,14 @@
       "officialSourceUrl": "https://www.eustat.eus/robots.txt",
       "secondaryOfficialSourceUrl": "https://www.euskadi.eus/bopv2/datos/2025/12/2505185a.shtml",
       "note": "Eustaten robots.txt fitxategiak User-agent: * / Disallow: / adierazten du (HTTP 200). BOPV 235/2025eko 5185 ebazpenak Eustaten Estatistika Ekoizpen eta Azterketako zuzendariordearen 512036-2 lanpostua jasotzen du, izendapen askearen bidez; parte-hartzea karrerako funtzionarioentzako da eta eskabide-epea argitalpenaren biharamunetik 15 egun baliodunekoa zen. Ebazpen historiko horrek ez du sarbide irekiko deialdirik edo Eustaten enplegu-atariaren estaldura osoa frogatzen. Ez da scraper-rik edo fitxarik gehitu."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-22T07:57:38Z",
+      "status": "no-eustat-specific-reusable-listing-verified",
+      "officialEmploymentPortalUrl": "https://sede.euskadi.eus/empleo-publico/",
+      "officialAgreementUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2605092a.shtml",
+      "officialDatasetUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "note": "Gobernuaren enplegu-atariak Administrazio Orokorraren eta erakunde autonomoen hautaketa-prozesuetara eramaten du, baina ez da Eustaten deialdien zerrenda bereizirik egiaztatu. Dagoeneko erregistratutako euskadi scraper-ak eskaintza publikoen datu-multzo ofizial berrerabilgarria kontsultatzen du; 2026-12-22an haren 9300 erregistroetan ez zegoen Eustat aipatzen zuenik. BOPV 228/2026ko 5092 ebazpenak Eustateko elkarrizketatzaile eta ikuskatzaile lanpostuei 'a extinguir' izaera kentzeko akordioa argitaratu du, behin betiko hornidura ahalbidetzeko. Ez da hautaketa-deialdia, ez du eskabide-eperik edo oinarririk, eta ez du estaldura osoa frogatzen. Eustaten webgunearen robots muga indarrean dago; ez da scraper edo fitxa berririk gehitu."
     }
   },
   {
