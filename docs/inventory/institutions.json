@@ -2905,7 +2905,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "BizkaiKOAren webgune eta mapa publikoetan ez da langileen hautaketa-atalik aurkitu; kontratatzailearen profila zerbitzuen lizitazioei buruzkoa da. Gardentasun-atariaren enplegu-orria eta bilaketa-indizeko hautaketa-PDF historikoa giza egiaztapenak blokeatu ditu. Deialdi eta hautaketa-agiri egiaztaturik gabe, zuzeneko enplegu-estaldura berrikusteko dago.",
+    "note": "Bizkaiko gardentasun-atariaren BizkaiKOAren giza baliabideen orriak indarreko eta amaitutako hautaketa-prozesuen zerrenda dauka bilaketa-indizean; zuzeneko sarbideak, ordea, giza egiaztapena eskatzen du. Hautaketa-agiriak ezin izan dira egiaztatu, eta ezin da zerrendatik aldizkako scraper fidagarririk abiarazi. Zuzeneko enplegu-estaldura berrikusteko dago.",
     "employmentPageReview": {
       "checkedAt": "2026-12-03",
       "status": "official-site-reviewed-selection-documents-inaccessible",
@@ -2920,6 +2920,12 @@
       "transparencyEmploymentUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaikoa/ambito?urlTitle=giza-baliabideak",
       "indexedSelectionDocumentUrl": "https://gardentasuna.bizkaia.eus/documents/5632213/0/mfp.bizkaikoa.epef%40bizkaia.eus_20220505_123110.pdf/cd76f8f7-862c-726d-7e8f-c2bdc1a861a4?t=1734507738043",
       "note": "The first-party BizkaiKOA site identifies it as a provincial public business entity. Its homepage and site map expose cultural activities and procurement, with no staff-recruitment section in the reviewed navigation. The procurement page lists tenders and awards, not staff selection. These four pages returned HTTP 200, but bizkaikoa.bizkaia.eus failed TLS certificate validation in this environment; their responses and hashes were obtained with certificate checking disabled, limiting origin assurance. Its robots.txt returned HTTP 404. Direct requests to the provincial transparency employment page and an older selection PDF surfaced by search returned HTTP 200 human-verification HTML, not readable employment content or a PDF. The indexed PDF is only a lead and no call details or documents were verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-22",
+      "status": "official-recurring-listing-inaccessible",
+      "listingUrl": "https://gardentasuna.bizkaia.eus/eu/web/bizkaikoa/eremua?urlTitle=giza-baliabideak",
+      "note": "Search indexing of the official Bizkaia Gardena BizkaiKOA human-resources page exposes a public-employment section with separate current and completed process lists, including a listed El Pobal technical-direction process and multiple completed selections. This is a reusable discovery listing in principle, a material lead missed by the previous navigation review. On direct retrieval on 2026-12-22 it returned HTTP 200 human-verification HTML (JavaScript/image challenge), rather than the listing or document links. The search snapshot cannot establish the live status of any process; no official selection document was readable. No recurring scraper or call was added because the listing cannot currently be fetched by the scheduled worker. Provincial Diputacion employment pages concern the Diputacion and were not assumed to cover BizkaiKOA."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
