@@ -7313,6 +7313,9 @@
       "generalBasesUrl": "https://empleo.correos.com/content/Bases-y-Condiciones-Procesos-Externos/",
       "publicCallsUrl": "https://procesosmasivos.correos.es/",
       "publicCallsResolvedUrl": "https://procesosmasivos.correos.es/es/es/home/detalle",
+      "publicCallsListingUrl": "https://procesosmasivos.correos.es/es/es/home/listado-ofertas-publicas",
+      "followupCheckedAt": "2026-12-22",
+      "followupNote": "Deialdi publikoen atariko metadatuek /es/es/home/listado-ofertas-publicas zerrenda ofiziala erakusten dute; orriak HTTP 200 eta 'Listado de ofertas públicas' izenburua eman ditu, baina eskuratutako HTMLa JavaScript aplikazioaren azal hutsa da, deialdi edo agiri irakurgarririk gabe. Enplegu-atariaren /go/Ofertas-publicadas/4331401/ zerrenda irakurgarriak bi Correos Express eskaintza erakutsi ditu, biak Sede Central/Madrid kokapenekoak. Ez da Euskadi edo Nafarroako deialdirik eta haren hautaketa-agiririk egiaztatu; zerrenda berritik etorkizuneko deialdiak erauzteko bide egiaztaturik gabe, ez da scraper berririk gehitu.",
       "note": "Correosen orri korporatiboak enplegu-ataria eta deialdi publikoen/lekualdatzeen ataria bereizten ditu. Enplegu-atariaren HTML irakurgarriak kategoriak eta zortzi emaitzako kontagailua erakusten ditu, baina ez Euskadi edo Nafarroako lanpostu jakin baten iragarkirik; kanpoko prozesuen oinarri orokorrek diote lanpostu bakoitzaren betekizunak dagokion eskaintzan zehazten direla. Deialdi publikoen ataria /es/es/home/detalle helbidera birbideratzen da, eta eskuratutako orriak JavaScript aktibatzea eskatzen duen mezua baino ez du. Ez da tokiko lanpostu jakin baten deialdia eta hautaketa-agiri ofizialak batera egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. Berrikuspen honek ez du lanpostu hutsik eza edo atarien estaldura osoa frogatzen."
     },
     "recordEvidence": {
