@@ -7162,6 +7162,8 @@ aurkitu. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
 
 SODENAren lan-eskaintzak ezin zaizkio START UPi esleitu erakunde-fitxa horren arabera. Ez da START UPen deialdiaren eta hautaketa-agiri ofizialen bikoterik egiaztatu, eta ez da scraperrik edo katalogoko fitxarik gehitu. Zuzeneko estaldura `pending` mantendu da: egungo berrikuspenak ez du etorkizunean deialdirik ez dela egongo frogatzen. HTTP erantzunak eta edukien hashak `institutions.json` fitxategian erregistratu dira.
 
+2026-12-22ko jarraipenean, START UPen [erakunde-informazioaren gardentasun-atala](https://www.startup.es/index.php/transparencia/informacion-institucional-organizativa-y-de-planificacion) zuzenean eskuratu da (HTTP 200; SHA-256: `d82a000be8dc593edc1dbd498c73d66920cd2a03e563edafcfa8d33d95e750a6`). Atalak berariaz dio ez duela langile propiorik, eta «Procesos de selección» epigrafeak [CPENen sozietate publikoen lan-eskaintzen orri partekatura](https://www.sociedadespublicasdenavarra.es/es/la-voz-de-nsp/unete-a-nuestro-equipo/ofertas-laborales) bidaltzen du. Orri partekatuak ez du berez START UPi egotz dakiokeen deialdirik frogatzen. Ez da START UPen deialdirik eta hautaketa-agiri ofizialik egiaztatu; beraz, ez da erakunde honetarako scraper edo katalogo-fitxa berririk gehitu.
+
 Inbentario-auditoriak 2.490 katalogo-fitxa eta 895 erakunde/udalerri aztertu ditu; 337 sarreratan bat datorren fitxaren bat aurkitu du, baina ez START UPen izenarekin. Izen-parekatzearen zero emaitzak ez du deialdirik eza frogatzen.
 
 ## Milagro: udal-webguneko 403 muga eta atezainen zerrendaren oinarriak

@@ -4923,7 +4923,12 @@
       "transparencySha256": "328bdedbcfdcd7229a8b72842289b6e5291d8130bf0b1dd64d77921f3d270cc4",
       "officialDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas",
       "officialDirectoryHttpStatus": 200,
-      "note": "The Navarra public companies directory identifies START UP, S.L. and links to its transparency site. CPEN's official START UP profile states that the company has no own staff or administrative offices and is managed operationally by SODENA. START UP's transparency page lists disclosure sections, with no identified staff recruitment call or selection documents. SODENA jobs must not be attributed to START UP. No scraper or call was added; this review does not guarantee future employment-source coverage."
+      "institutionalUrl": "https://www.startup.es/index.php/transparencia/informacion-institucional-organizativa-y-de-planificacion",
+      "institutionalCheckedAt": "2026-12-22",
+      "institutionalHttpStatus": 200,
+      "institutionalSha256": "d82a000be8dc593edc1dbd498c73d66920cd2a03e563edafcfa8d33d95e750a6",
+      "sharedEmploymentUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-nsp/unete-a-nuestro-equipo/ofertas-laborales",
+      "note": "The Navarra public companies directory identifies START UP, S.L. and links to its transparency site. CPEN's official START UP profile states that the company has no own staff or administrative offices and is managed operationally by SODENA. START UP's own institutional transparency section explicitly states it has no staff and links under selection processes to CPEN's shared public-company job offers. That shared board is not evidence of a START UP call; none with official selection documents was verified. SODENA jobs must not be attributed to START UP. No START UP-specific scraper or call was added; this review does not guarantee future employment-source coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
