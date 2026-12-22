@@ -6502,6 +6502,17 @@
       "checkedAt": "2026-11-20T16:15:26.427981Z",
       "sha256": "6bd3057265db3acc61472f55d50875b27685720a36e04fbf488327f05612a8da",
       "note": "Six official offer detail pages were reviewed. Two explicitly stated Pau work locations and the winter reinforcement was for Gourette/La Pierre-Saint-Martin. The other notices did not establish a specific Iparralde workplace; none were imported by geographical inference."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-22",
+      "status": "seasonal-iparralde-call-verified-outside-offers-list",
+      "listingUrl": "https://www.sdis64.fr/categorie/offres-demploi/",
+      "listingSha256": "a4ea96c5998d3970ca1fe973e5d891a12162bcf8581e98f57ced75256dccd59c",
+      "seasonalUrl": "https://www.sdis64.fr/nous-rejoindre/emplois-saisonniers-plages-montagne/",
+      "seasonalSha256": "5d97ceb0c5eecaf3b3db852b97b19f950110893bc374133699152a47b3654eca",
+      "reviewedOfferUrl": "https://www.sdis64.fr/officier-expert-3/",
+      "reviewedOfferSha256": "71115c349fe44d2feb115c897c2ff4b532399ceedafb64a78e8d59683d4cd56f",
+      "note": "Verified HTTPS 200 on the official offers category, a sampled detail page, and the standing seasonal-employment page. The category listed eight 2026 offers; its 8 December officer-expert notice explicitly places the post at CIS Pau and gives an 11 January 2027 deadline. The separate seasonal page now invites 2027 summer beach-rescue applications for Bidart, Ciboure, Guéthary, Hendaye and Saint-Pée-sur-Nivelle by 1 March 2027, with BNSSA, current PSE2, SSA training (or SSA and current PSE2), and specified vaccinations. The official HTML page is the verified call document; it links to a government application form, not separate selection bases or syllabus. The seasonal page is a standing page updated for a particular campaign and is absent from the offers category, so it is evidence of this call rather than a reusable discovery listing. The existing offers category can discover future category posts, but no Iparralde workplace was verified from its current posts; it does not cover this beach campaign. No recurring scraper or catalogue call was added; coverage remains incomplete."
     }
   },
   {
