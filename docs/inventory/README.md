@@ -9544,6 +9544,26 @@ Horregatik ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak
 estalduraren egiaztapena falta dela adierazten du; ez da eperik, gai-zerrendarik
 edo deialdirik ez dagoenik ondorioztatu.
 
+### Jarraipen-berrikuspena (2026-12-22)
+
+[Bizkaia Gardenako Azpiegituraken giza baliabideen orriak](https://gardentasuna.bizkaia.eus/es/web/azpiegiturak/ambito?urlTitle=giza-baliabideak)
+2020-2025eko hautaketa-txostenak eta 2022-2025eko enplegu-iragarkiak lotzen
+ditu (HTMLaren SHA-256 `3f530a2c08bed3b14e6ad8d542d4a5ff4e4c678d3ab4523dca5c927ed26e1d94`).
+[2025eko iragarkien PDFak](https://gardentasuna.bizkaia.eus/documents/5627702/5628304/2025_15_14+Anuncios+DEIA+y+El+Correo.pdf/a40e88ce-facd-1c69-442f-509f6524c476?t=1771999209675)
+(SHA-256 `3b5352d9bd6bedba37a589a5873f05618a58b6ff132edb0a779e488983441f54`)
+2025eko abenduaren 14ko hiru lanposturen prentsa-iragarkia jasotzen du:
+ekonomia eta finantzetako teknikaria (7184), arkitektoa (7185) eta
+administraria (7186). Abenduaren 26ko epea igarota dago.
+[2025eko hautaketa-txostenak](https://gardentasuna.bizkaia.eus/documents/5627702/5628304/Procesos+selecci%C3%B3n+de+personal+2025.pdf/11dd5222-a862-0f35-9bf0-a659f4b6f505?t=1782367206520)
+(SHA-256 `a88d32a5323f31c14c9101a57beac0889990117b38ec11b2cce963aa25a4ecc2`)
+urteko prozesuak amaitutzat jasotzen ditu, arkitektoarena barne.
+
+Gardentasun-orria urteko agirien artxiboa da; ez da egiaztatu deialdi berriak
+eskabide-epea amaitu aurretik argitaratzen dituenik. Sozietatearen hasierako
+orriko «Empleo» blokea `display:none` barruan dago eta azken puntuazioaren
+eta hautagaien zerrendaren agiriak baino ez ditu lotzen. Ez da aldizkako
+scraperrik gehitu, eta zuzeneko estaldura `pending` da.
+
 ## Crowdfunding Bizkaia: gardentasun-atariaren sarbide-muga (2026-12-03)
 
 [CNMVren erregistro ofizialak](https://www.cnmv.es/portal/consultas/servicios-financiacion-participativa/proveedor?lang=es&nif=B95895298&nreg=14&vista=7)

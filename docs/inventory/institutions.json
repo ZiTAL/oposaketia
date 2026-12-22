@@ -3027,7 +3027,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Bizkaiko foru-sozietatearen webgune ofizialean enplegu-atala eta arkitektoaren hautaketa aipamena egiaztatu dira. Oinarri-PDF ofiziala aurkitu da, baina ez da egungo zerrendako prozesuarekin duen lotura egiaztatu; robots.txt fitxategiak PDFen /images/ bidea baztertzen du. Zuzeneko estaldura pending da.",
+    "note": "Bizkaia Gardenako Azpiegituraken giza baliabideen orriak 2025eko hiru lanposturen prentsa-iragarkia eta urteko hautaketa-txostena lotzen ditu. Agiri horiek historikoak dira; egungo deialdiak garaiz aurkitzeko zerrenda egiaztatu gabe dago. Sozietatearen hasierako orriko enplegu-blokea ezkutatuta dago. Zuzeneko estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3049,6 +3049,17 @@
       "robotsSha256": "2afe9f3da256beb9fa8a9beb7a7ba7232cb233ee33bd0a311e6d9c2eecb7c347",
       "officialArchitectProcedureUrl": "https://www.azpiegiturak.bizkaia.eus/images/stories/lanekintzak/7185%20-%20PROCEDIMIENTO%20ARQUITECTA-O.pdf",
       "note": "The official homepage returned HTTP 200 over verified HTTPS with a browser user agent and identifies AZPIEGITURAK S.A.M.P. Its Empleo block says 'PROCESO DE SELECCIÓN EN CURSO- Arquitecto/a', but links only to an anonymized final score and an admitted/excluded applicants list. An official-domain architect selection-procedure PDF was independently retrieved and states one post and selection criteria; the homepage does not link that PDF or establish that it belongs to its current architect listing. The same domain also has a financial-technician procedure PDF, likewise without a verified current listing. robots.txt returned HTTP 200 and disallows /images/, including these PDFs, for automated crawling. Direct requests without a browser user agent returned HTTP 403. No scraper or call was added because the live page/document relationship and current status cannot be established within the site's automated-access rules. No deadline, syllabus, vacancy absence or complete employment coverage is inferred."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-22",
+      "status": "official-historical-employment-archive-reviewed-no-current-discovery",
+      "officialSourceUrl": "https://gardentasuna.bizkaia.eus/es/web/azpiegiturak/ambito?urlTitle=giza-baliabideak",
+      "officialSourceSha256": "3f530a2c08bed3b14e6ad8d542d4a5ff4e4c678d3ab4523dca5c927ed26e1d94",
+      "offer2025Url": "https://gardentasuna.bizkaia.eus/documents/5627702/5628304/2025_15_14+Anuncios+DEIA+y+El+Correo.pdf/a40e88ce-facd-1c69-442f-509f6524c476?t=1771999209675",
+      "offer2025Sha256": "3b5352d9bd6bedba37a589a5873f05618a58b6ff132edb0a779e488983441f54",
+      "selection2025Url": "https://gardentasuna.bizkaia.eus/documents/5627702/5628304/Procesos+selecci%C3%B3n+de+personal+2025.pdf/11dd5222-a862-0f35-9bf0-a659f4b6f505?t=1782367206520",
+      "selection2025Sha256": "a88d32a5323f31c14c9101a57beac0889990117b38ec11b2cce963aa25a4ecc2",
+      "note": "Bizkaia Gardena's official Azpiegiturak human-resources page returned HTML over HTTPS with a browser user agent. Its annual archive links selection-process reports for 2020-2025 and public-employment advertisements for 2022-2025. The linked 2025 advertisement PDF (HTTP 200, PDF) reproduces newspaper advertisements dated 14 December 2025 for economic-financial technician (ref. 7184), architect (ref. 7185), and administrative officer (ref. 7186), with a 26 December 2025 application deadline and referral to Campo & Ochandiano. The linked 2025 selection report (HTTP 200, PDF) records completed 2025 selections, including an architect. These are verified historical calls, but the page is an annual document archive; there is no verified timely listing of open calls or linked current bases. The homepage's Empleo block is inside display:none and still contains only final-score and applicant-list links. The homepage robots.txt disallows its /images/ documents. No recurring scraper was added because the verified listing does not establish timely discovery of future calls; no current opening or complete coverage is inferred."
     }
   },
   {
