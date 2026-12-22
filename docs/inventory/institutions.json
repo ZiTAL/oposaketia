@@ -3748,7 +3748,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Euskadiko fundazioen erregistroak Sueskola eta haren webgunea egiaztatzen ditu. Hautaketa-oinarrien bilaketa-indizeak lan-eskaintzen atala aipatzen du, baina webgunearen eta agiriaren HTTPS ziurtagiriak ezin izan dira egiaztatu. Zuzeneko deialdiak eta enplegu-estaldura egiaztatzeko daude.",
+    "note": "Euskadiko fundazioen erregistroak Sueskola eta haren webgunea egiaztatzen ditu. Gipuzkoako Aldizkari Ofizialak 2024ko deialdi amaitu bat baieztatzen du. Fundazioaren lan-eskaintzen atalaren HTTPS ziurtagiriak huts egiten du; etorkizuneko deialdietarako estaldura egiaztatzeko dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3769,7 +3769,14 @@
       "officialIdentitySha256": "8a668e72026ff7eaa1f4eeb0ac0b9ed099e6aa4d1a752fd11957818674e722ef",
       "officialEmploymentUrl": "https://www.sueskola.eus/eu/lan-eskaintzak",
       "indexedSelectionDocumentUrl": "https://lksnextselection.com/wp-content/uploads/2024/10/SUESKOLA-Oinarri-arautzaileak.-Mantentze-lanen-laguntzailea-1.pdf",
-      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundacion Sueskola Gipuzkoa Fundazioa (F-254, G75005306), Ordizia, and sueskola.eus. The search index of a Sueskola selection-rules PDF hosted by LKS Next Selection names a maintenance assistant call and explicitly points to Sueskola's /eu/lan-eskaintzak page for selection notices. This indexed historical PDF was not downloaded or independently verified as a current call. Direct requests to the official employment page with and without www, to the site's robots.txt, and to the selection PDF and its robots.txt failed HTTPS certificate validation in this environment. Validation was not disabled. No live call paired with directly verified official selection documents was established; no scraper or catalogue record was added. This does not establish vacancy absence or complete employment coverage."
+      "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundacion Sueskola Gipuzkoa Fundazioa (F-254, G75005306), Ordizia, and sueskola.eus. The search index of a Sueskola selection-rules PDF hosted by LKS Next Selection names a maintenance assistant call and explicitly points to Sueskola's /eu/lan-eskaintzak page for selection notices. This indexed historical PDF was not downloaded or independently verified as a current call. Direct requests to the official employment page with and without www, to the site's robots.txt, and to the selection PDF and its robots.txt failed HTTPS certificate validation in this environment. Validation was not disabled. No live call paired with directly verified official selection documents was established; no scraper or catalogue record was added. This does not establish vacancy absence or complete employment coverage.",
+      "coverageFollowup": {
+        "checkedAt": "2026-12-22",
+        "status": "historical-call-verified-listing-inaccessible",
+        "officialNoticeUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/10/16/c2407418.pdf",
+        "officialNoticeSha256": "e7384fd135eb080cf422d03f2677cb502cf606036f7dfcde247c31a8069d2259",
+        "note": "Gipuzkoa Official Gazette 200 of 16 October 2024 returned a verified-HTTPS PDF (HTTP 200). Its text confirms Sueskola's fixed-staff maintenance assistant selection call in Ordizia, an application deadline of 31 October 2024, and the foundation's /eu/lan-eskaintzak page as the information source. The Euskadi public-employment call record also returned HTTP 200 and links this gazette notice and a Sueskola-hosted information document. Fresh verified-HTTPS requests to Sueskola's employment page (with and without www) and robots.txt still fail certificate validation. Search access to that page is blocked by robots.txt. The historical notice is evidence of one closed call; no accessible reusable official listing or verified current call was established, so no recurring scraper was added. Employment coverage remains unverified."
+      }
     }
   },
   {

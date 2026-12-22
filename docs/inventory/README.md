@@ -9817,6 +9817,16 @@ gehitu; enplegu-estaldurak egiaztatzeko jarraitzen du.
 
 ## Sueskola Gipuzkoa: enplegu-atariko ziurtagiriaren muga (2026-12-03)
 
+2026-12-22ko jarraipenean, [Gipuzkoako Aldizkari Ofizialeko 2024-10-16ko
+iragarkia](https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/10/16/c2407418.pdf)
+HTTPS egiaztatuarekin deskargatu da (HTTP 200). Sueskolaren Ordiziako
+mantentze-lanetako laguntzailearen hautaketa baieztatzen du, 2024-10-31ko
+eskaera-epearekin, eta fundazioaren lan-eskaintzen atala aipatzen du. Epea
+amaituta dago. Atal horren eta `robots.txt` fitxategiaren HTTPS ziurtagiriak
+oraindik huts egiten du; bilaketa-tresnak ere atalerako sarbidea blokeatzen du
+robots-arauengatik. Ez da etorkizuneko deialdiak aurkitzeko zerrenda ofizial
+eskuragarririk egiaztatu, eta ez da aldizkako scraperik gehitu.
+
 [Euskadiko fundazioen erregistro ofizialak](https://www.euskadi.eus/eusko-jaurlaritza/-/fundazioa/fundacion-sueskola-gipuzkoa-fundazioa/)
 Sueskola Gipuzkoa Fundazioa (F-254, G75005306), Ordizia eta
 `sueskola.eus` webgunea identifikatzen ditu; HTTPS egiaztatuarekin HTTP 200
