@@ -2612,6 +2612,15 @@ ofizialekin batera egiaztatu; EGO `pending` mantendu da, scraper edo fitxa
 berririk gabe. Berrikuspenak ez du lanpostu hutsik ez dagoela edo enplegu-
 iturri guztien estaldura frogatzen.
 
+2026-12-22ko jarraipenean, [Irekia-ren 2019ko albiste ofiziala](https://www.irekia.euskadi.eus/es/news/55532)
+aurkitu da: EGOren zuzendari nagusia hautatzeko prozesua iragarri zuen, baina
+orriak ez du hautaketa-oinarririk erantsita (PDF 0). Eskaerak 2019-07-15ean
+amaitzen ziren. Albiste historiko bakarra ez da etorkizuneko lan-deialdietarako
+zerrenda berrerabilgarria. Fundazioaren egungo hasierako eta gardentasun-orriak
+zuzenean ireki dira (HTTP 200), baina nabigazioan ez da langileentzako enplegu-
+zerrendarik aurkitu. Ez da scraper-rik gehitu; hautaketa-agiri ofizialekin
+batera egiaztatutako langile-deialdirik gabe, EGO `pending` dago oraindik.
+
 ## Basque Team: fundazioaren enplegu-iturriaren berrikuspena
 
 2026-11-27an [Euskadiko erakunde-direktorioak](https://www.euskadi.eus/entidad/fundacion-basque-team/web01-a2ogafin/es/)
