@@ -5625,11 +5625,14 @@
     },
     "employmentPageReview": {
       "url": "https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours",
-      "status": "official-referral-pau-example-direct-https-unverified",
-      "checkedAt": "2026-12-03",
+      "status": "official-local-vacancy-verified-existing-discovery-scraper",
+      "checkedAt": "2026-12-22",
       "refersTo": "https://choisirleservicepublic.gouv.fr/",
       "exampleUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/adjoint-au-directeur-de-cabinet-directeur-des-securites-reference-MINT_064ATK0002-129141/",
-      "note": "The prefecture's official recruitment page refers prefecture and sous-prefecture job seekers to Choisir le service public. Its department-64 search displayed an offer explicitly naming Préfecture des Pyrénées Atlantiques as employer; the detail gives the administrative work address as 2 rue Maréchal Joffre, Pau, so department-wide metadata and a mention of Bayonne in the duties do not establish an Iparralde workplace. The detail also displays a 31 December 2027 application deadline while its prose says one month after publication; neither is imported. A Ministry of the Interior regional recruitment page names a 2026 driver post at the prefecture, but gives only department 64 and a past 30 September 2026 application close. Direct verified-HTTPS requests to the prefecture page, the public jobs portal and both robots.txt endpoints failed certificate validation (unable to get local issuer certificate). No Iparralde call with matching official selection documents or crawl permission was verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
+      "listingUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "localOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-du-bureau-des-securites-reference-MINT_BA064ATA-130078/",
+      "localOfferDocumentUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-mint_ba064ata-130078/1797710760/chef-du-bureau-des-securites-choisir-le-service-public.pdf",
+      "note": "The prefecture's official recruitment page refers prefecture and sous-prefecture vacancies to Choisir le service public. Its reusable department-64 search lists offer MINT_BA064ATA-130078, Chef du bureau des sécurités, with Préfecture des Pyrénées Atlantiques as employer and Sous-préfecture de Bayonne as the workplace. The official detail and its linked four-page offer PDF confirm the Bayonne address and 1 March 2027 application deadline. This is a vacancy open to civil servants and contract workers, not an examination announcement; the PDF repeats the offer and points to a general ministry application form, without separate selection bases or syllabus. The already registered choisir-public scraper discovers geographically explicit Iparralde vacancies from this search. Coverage is partial: the search also includes Béarn and the scraper excludes offers without a named local workplace. The earlier Pau example remains out of scope despite mentioning Bayonne in its duties; its conflicting deadline was not imported. No separate institution scraper or call was added. Pending does not imply absence of other vacancies or complete coverage."
     }
   },
   {
