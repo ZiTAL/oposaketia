@@ -10576,6 +10576,16 @@ katalogo-fitxarik gehitu; kide-erakundeen enplegu-estaldura banaka aztertu
 behar da. Berrikuspenak ez du GHTaren edo kideen deialdi guztien estaldura
 frogatzen, eta `pending` egoerak ez du lanposturik eza adierazten.
 
+2026-12-22ko jarraipenean, orri berak [GHTko adikzioen sareko medikuaren
+lanpostu-fitxa](https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/GHT_Navarre-CoteBasque_Fiche_poste-_medecin_addictologue_VF.pdf)
+estekatzen du (HTTPS 200; SHA-256 `a9927e43084c413eb6cdc5f5b99674f0a323985249af18abd8220442035c1c8c`).
+2026ko azaroan balioztatutako fitxak Baionako eta Saint-Palaiseko zerbitzuak
+aipatzen ditu, baina CHCBren goiburua eta harremanetarako datuak daramatza;
+ez du GHTa kontratatzaile bereizi gisa izendatzen, ezta hautagaitzen azken
+egun absoluturik ematen ere. Zerrendak kideen etorkizuneko eskaintzak
+aurkitzeko balio du; GHTaren zuzeneko deialdirik ez da egiaztatu, eta ez da
+GHTaren scraper berririk gehitu.
+
 ## CMA Nouvelle-Aquitaine: Baionako egoitza eta eskualdeko enplegu-ataria (2026-12-03)
 
 [CMAren Baionako orri ofizialak](https://cma-nouvelleaquitaine.fr/a-cote-de-chez-vous/nous-trouver/cma-pyrenees-atlantiques-bayonne)

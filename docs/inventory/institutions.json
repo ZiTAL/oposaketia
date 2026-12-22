@@ -6275,14 +6275,19 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-22",
       "status": "official-member-recruitment-source-verified",
       "officialSourceUrl": "https://www.ght-navarrecotebasque.fr/nous-rejoindre/",
-      "officialSourceSha256": "d21f7eb21184062d4a7c4bf174d87e20adabc648f2106e5241374975428caaa9",
+      "officialSourceSha256": "fd55e1c12b786b4cf616e313ddcac5f31bc374e0ce09f914ec0b6044167100d2",
       "identityUrl": "https://www.ght-navarrecotebasque.fr/",
       "robotsUrl": "https://www.ght-navarrecotebasque.fr/robots.txt",
       "robotsSha256": "fb05532d43177a72adf4f8f33b9444c04e266d0b9e3cf9e445956190c49e08ba",
       "reviewedDocuments": [
+        {
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/GHT_Navarre-CoteBasque_Fiche_poste-_medecin_addictologue_VF.pdf",
+          "sha256": "a9927e43084c413eb6cdc5f5b99674f0a323985249af18abd8220442035c1c8c",
+          "employer": "Not explicitly named; CHCB letterhead and medical-affairs contacts (GHT-wide role)"
+        },
         {
           "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux-2.pdf",
           "sha256": "90ff1ffceb81cd96337f79af68c4e4819f3d87078ced5a50670be6ceb1e8c6e3",
@@ -6294,7 +6299,7 @@
           "employer": "Centre Hospitalier de Saint-Palais"
         }
       ],
-      "note": "The GHT official site identifies three public hospitals and two autonomous EHPADs, with CHCB as support establishment. The recruitment page groups posts by member. Direct verified-HTTPS requests returned HTTP 200 for the page, robots.txt and two linked vacancy PDFs; robots.txt permits these paths. The CHCB human-resources vacancy specifies a 2026-11-24 application deadline, now past. The Saint-Palais six-month RH assistant notice gives no absolute deadline. Both notices name their respective hospitals as recruiting employers, so they are not attributed to the GHT as a separate employer. No GHT-specific scraper or catalogue call was added. Member recruitment coverage needs separate review; neither complete coverage nor absence of vacancies is inferred."
+      "note": "The GHT official site identifies three public hospitals and two autonomous EHPADs, with CHCB as support establishment. The recruitment page groups posts by member. Direct verified-HTTPS requests returned HTTP 200 for the page and three linked vacancy PDFs; robots.txt was verified in the prior review and permits these paths. A newly linked December 2026 addictologist position spans the GHT addiction service in Bayonne and Saint-Palais, but its document gives CHCB letterhead and CHCB medical-affairs contacts, without naming the GHT as a separate recruiting employer or giving an absolute application deadline. The older CHCB human-resources vacancy specifies a 2026-11-24 application deadline, now past. The Saint-Palais six-month RH assistant notice gives no absolute deadline. The listing can discover future member vacancies, but no independently recruiting GHT listing or call was verified. No GHT-specific scraper or catalogue call was added. Member recruitment coverage needs separate review; neither complete coverage nor absence of vacancies is inferred."
     }
   },
   {
