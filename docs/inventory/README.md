@@ -10244,6 +10244,21 @@ ofizialen parerik egiaztatu.
 Ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du
 lanposturik eza edo enplegu-iturri guztien estaldura frogatzen.
 
+**2026-12-22ko jarraipena:** [gune ofiziala](https://www.destination-biarritz.fr/),
+[robots.txt](https://www.destination-biarritz.fr/robots.txt) eta
+[gune-mapa](https://www.destination-biarritz.fr/plan-du-site/) `curl` bidez
+eskuratu dira balidazio-errore gabe. `robots.txt` fitxategiak
+`sitemap_index.xml` adierazten du eta `crawl-delay: 5` ezartzen du.
+Gune-mapan ez da enplegu-atala aurkitu. Guneko
+[recrutement bilaketak](https://www.destination-biarritz.fr/?s=recrutement)
+eta `recrute` bilaketak Agence Uliss hirugarrenaren orria erakutsi dute;
+`emploi` bilaketak turismo-eduki orokorra erakutsi du. Ez da
+Destination Biarritzen deialdi ofizialik edo etorkizuneko deialdiak
+aurkitzeko enplegu-zerrenda berrerabilgarririk aurkitu. Horregatik,
+ez da scraper edo katalogo-fitxarik gehitu. Ingurune honetako Python
+`requests` liburutegiak oraindik ziurtagiri-errorea ematen du; sarbidea
+bezeroaren arabera aldatzen da.
+
 ## Bidarteko Turismo Bulegoa: udal-enplegu iturria eta HTTPS muga (2026-12-03)
 
 [Bidarteko udalaren zerbitzu-direktorioak](https://www.bidart.fr/annuaires/annuaire-des-services-municipaux/service/office-de-tourisme-de-bidart)
