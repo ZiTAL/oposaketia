@@ -1,5 +1,26 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Orduña: IVAPeko bilaketa ofiziala eta deialdi historikoak (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [Orduñako udal-enplegu ataria](https://www.urduna.com/es-ES/Ayuntamiento/Empleopublico/Paginas/default.aspx)
+HTTP 200 erantzuten du eta Vigentes/Anteriores orrietara lotzen du. Vigentes →
+Ayuntamiento atalean 2026ko Administrativo/a prozesua bakarrik dago lotuta,
+bere merezimendu- eta elkarrizketa-agiriekin (03–06), eta ez da izendapenik
+edo deialdi berririk ageri. [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ordu%C3%B1a,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Orduña iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzarik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian hamar deialdi
+historiko zerrendatzen dira, besteak beste lehenago aurkitu gabeko Auxiliar
+administrativo/a (3 plaza, 2023-08-01etik 2023-08-29ra; lotutako BOB
+248/2022ko 33 orrialdeko oinarrien PDFa SHA-256 bidez egiaztatuta), Operario
+de Servicios Múltiples eta Encargado/a brigada de obras (2023-05-15etik
+2023-06-09ra), Técnico/a de Normalización Lingüística (2024-03-26tik
+2024-04-25era) eta 2024ko egonkortze-prozesu bat. `orduna` konektore
+berriak IVAPeko bilaketa iragazia irakurtzen du (lehen orria; paginazioa
+`robots.txt` bidez baztertuta), udal-identitatea egiaztatzen du eta IVAPen
+emaitza-hutsa onartzen du. Estaldura partziala da: udal-oharretan, BOBen edo
+BOEn bakarrik argitaratutako deialdiak ez ditu estaltzen.
+
 ## Ondarroa: IVAPeko bilaketa ofiziala eta deialdi historikoak (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [Ondarroako udal-enplegu orria](https://www.ondarroa.eus/eu-ES/Udala/Lan-Eskaintza-Publikoa/Orriak/default.aspx)
