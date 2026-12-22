@@ -22331,12 +22331,14 @@
     "name": "Gordexola",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48042",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gordexola"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Gordexola soilik iragazten du; estaldura partziala da, IVAPen ez da Gordexolako gaur egungo deialdirik egiaztatu, eta 2015-2022 bitarteko hiru prozesu historiko itxi baino ez dira ageri (IVAPen lau erregistro, 2022koak bikoiztuta).",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -22346,15 +22348,25 @@
       "checkedAt": "2026-11-18T08:21:21.688Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gordexola,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
-      "url": "https://www.gordexola.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/empleo.aspx",
-      "outcome": "municipal-employment-board-no-call-verified",
-      "municipalPageSha256": "b8afab1ab678810e2c880f0cc5397f5f68503db07d5b3c59cefe02ff8b8e77a6",
-      "sitemapUrl": "https://www.gordexola.eus/sitemap0.xml",
-      "historicalCallUrl": "https://www.euskadi.eus/web01-sedeep/es/contenidos/empleo_publico/empleo_publico_1656497904844/es_def/index.shtml",
-      "historicalBasesUrl": "https://www.euskadi.eus/contenidos/empleo_publico/gordexola_aux_admn/es_def/adjuntos/Bases_Gordezola_Auxiliar_Administrativa.pdf",
-      "note": "The municipal /robots.txt, sitemap and Spanish employment notice-board page returned HTTP 200 via curl with TLS verification; robots.txt does not disallow the reviewed paths. The returned employment page identifies the official Empleo section but contains no call entries or document links in its HTML, so it cannot establish a current selection call or complete archive coverage. The nine 2026 municipal notice pages listed in sitemap0.xml concern council meetings, grants, sanitation works or notifications, not a staff selection call. The Euskadi public-employment portal independently preserves a Gordexola auxiliary-administrative call with linked official Bizkaia bases and BOE notice from 2022; its stated application deadline was 22 July 2022 and is closed. The Euskadi-hosted copy of the bases returned HTTP 200 and a PDF; direct Bizkaia links presented a human-verification challenge during this review. No current Gordexola call with official documents or stable populated municipal listing was verified, so no scraper or call record is added. This review does not establish an absence of vacancies."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gordexola,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "gordexola"
+      ],
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gordexola;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "municipalEmploymentUrl": "https://www.gordexola.eus/es-ES/Tramites/tablonanuncios/ayuntamiento/Paginas/empleo.aspx",
+      "municipalPageSha256": "206362115a411c585ee977537630806ba7615e960e078aa261d89f1ec8a71956",
+      "municipalSitemapUrl": "https://www.gordexola.eus/sitemap0.xml",
+      "municipalSitemapSha256": "102288945edf8fe16ca761e0c7cd25a619d3c33d6c515d76d089326e469333ba",
+      "historicalCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1656497904844/es_def/index.shtml",
+      "historicalBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2022/04/22/II-1596_cas.pdf?hash=1a1680cce3dc0b92416774ec7f8d8d3f",
+      "historicalBoletinUrl": "https://www.boe.es/boe/dias/2022/06/24/pdfs/BOE-A-2022-10468.pdf",
+      "coverageFollowupAt": "2026-12-23",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Gordexola returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned IVAP's explicit no-results message, so no current Gordexola call is verified. The all-time query without the end-date filter returned four historical records with no pagination control on the first page (robots.txt disallows pagination commands): the legacy 2022 record 'Una plaza de auxiliar administrativo y creación de bolsa de trabajo en Gordexola' (places 0 on the card, 29/06/2022-22/07/2022, detail heading and requirements, BOE notice, Bizkaia bases and bases modification) and its structured duplicate 'Auxiliar de Administración General' (places 1, 27/06/2022-22/07/2022, C2, ESO or equivalent, PL3, IVAP-hosted bases and modification), 'Juez de Paz titular y suplente en Gordexola' (places 2, 12/01/2017-01/02/2017, 15 business days from the day after BOB publication), and 'Plaza/puesto de Técnico Medio Diplomado en Administración Financiera.' (places 1, 03/10/2015-22/10/2015, A2, PL3 preceptive, interim official and work pool). All are closed and none is a current call. The new recurring gordexola source reads the filtered active IVAP search (first page only), validates the Ayuntamiento de Gordexola identity, accepts the explicit empty result, will parse future listing windows, places and detail pages, reads legacy generic headings and requirements, upgrades approved HTTP official document links to HTTPS, skips generic duplicate 'Funciones' links, and deduplicates matching legacy/structured records while keeping distinct posts separate. It covers only IVAP records, not calls published exclusively on the municipal site, notice board, BOB or BOE. Official documents were verified with HTTP 200 on 23 December 2026: BOE-A-2022-10468 PDF (1 page; SHA-256 115dd0e608c37c86f78388ff4804108a2e14e6ef8813264ca890012384b8a8a5) states one Auxiliar Administrativo post, free concurso-oposición and 20 business days from the day after BOE publication; Bizkaia II-1596 bases (14 pages; SHA-256 8033eebdacf1bf754bbca5ff5c2571bd823855415f111df686ff418a2e851c4e) and II-2550 modification (2 pages; SHA-256 c4673b061a38b45caf487e4487c8aeed4b96cca12a42dc6d91fadbe6e71771b3) verify the 2022 process; IVAP-hosted copies return SHA-256 8033eebdacf1bf754bbca5ff5c2571bd823855415f111df686ff418a2e851c4e and 575a6e27f6dcdffe544599090682bd1e325c3b70f7be07b0a295a23c7a91edd2; the BOB 7/2017 PDF (62 pages; SHA-256 29c44467be75fed73836e46e55350cba257a311e0d2f68604feaf8771207646d) contains the Juez de Paz notice; the BOB 190/2015 PDF (54 pages; SHA-256 b176fc4a7d7f6d18091d59059182cb8b7c8cd5d594a62d9dcfced0db189b9e45) contains the finance technician call and bases. The municipal www.gordexola.eus employment notice-board page returned HTTP 200 on 23 December 2026 (SHA-256 206362115a411c585ee977537630806ba7615e960e078aa261d89f1ec8a71956) and still has no call entries or document links in its HTML; robots.txt allows the reviewed public paths and sitemap0.xml has 500 URLs (SHA-256 102288945edf8fe16ca761e0c7cd25a619d3c33d6c515d76d089326e469333ba). Its 2026 notices checked (20260617 and 20260717) concern a local government meeting and sanitation works, and the 20260618 news item is a charity event, not employment; the site still has no stable populated municipal employment listing. The previous 8 December 2026 review, its municipal page hash, the historical Euskadi-hosted copy, the November employmentDiscovery timeout and the zero-call recordEvidence remain historical partial snapshots. This review does not establish that the municipality has no current vacancies."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
