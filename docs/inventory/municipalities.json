@@ -21182,12 +21182,12 @@
     "name": "Berriatua",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48018",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["berriatua"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Berriatua soilik iragazten du; estaldura partziala da eta ez da gaur egungo deialdirik egiaztatu.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.831Z",
@@ -21204,13 +21204,20 @@
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Berriatua,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16T13:42:10Z",
-      "url": "https://www.berriatua.eus/es-ES/Ayuntamiento/Paginas/default.aspx",
-      "outcome": "municipal-employment-list-unverified",
-      "historicalCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7788",
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Berriatua,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": ["berriatua"],
+      "municipalSiteUrl": "https://www.berriatua.eus/es-ES/Ayuntamiento/Paginas/default.aspx",
+      "ivapHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/provision-de-juez-de-paz-titular-y-sustituto/webivap00-a3lanesk/es/",
+      "ivapHistoricalBasesUrl": "https://www.bizkaia.net/lehendakaritza/Bao_bob/2013/12/20131202a230.pdf",
+      "ivapHistoricalBasesSha256": "30828b38f09e22a9ff79a98b37ebe3f832aee53c5807f90a15dacc152c5c7422",
+      "historicalBoe2023Url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7788",
       "laterNoticeUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/04/I-1377_cas.pdf",
-      "note": "The directory's www.berriatua.org redirects to www.berriatua.eus. The municipal homepage and Ayuntamiento page returned HTTP 200 when TLS verification was disabled because certificate validation failed in this environment. Their fetched links and the municipal sitemap did not reveal an employment listing; a possible Empleo procedures-category URL returned HTTP 403 and its existence as the municipality's employment page could not be established. The official BOE resolution BOE-A-2023-7788 verifies a historical Berriatua selection call for one administrative post, one music-teacher post and one labourer post, and cites the bases in BOB 245/2022; it is not evidence of a current opening. No dependable municipal call index or linked municipal selection documents were verified, so no direct scraper is connected and no current deadline, requirements or syllabus is inferred. The earlier discovery fetch failure is superseded by this targeted review. Follow-up: the municipal sitemap generated 15 December 2026 still contains no employment listing. A secondary BOB index identifies a 4 December 2026 provincial notice concerning the Secretary-Intervention vacancy and links the official PDF above. The Bizkaia PDF and bulletin index returned an HTML human-verification challenge when fetched, so the official notice text, any selection bases and eligibility/deadline cannot be verified here. This provincial vacancy notice is not treated as a municipal public selection call; no scraper or active opening is added."
+      "note": "Coverage follow-up on 2026-12-22. The official IVAP public-employment search filtered by sponsor Ayuntamiento de Berriatua returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returns IVAP's explicit no-results message, so no current Berriatua call is verified. Without the end-date filter, the first page (no pagination controls observed) lists one historical record: Provisión de Juez de Paz titular y sustituto., with Nº Plazas: 0 (no places value confirmed in the detail), window 03/12/2013-20/12/2013, and a BASES link to the BOB 2 December 2013 PDF. The IVAP detail identifies AYUNTAMIENTO DE BERRIATUA, states that interested persons may submit a request with a CV at the municipal Secretaría from 08:30 to 14:30 during 15 working days following publication in the Boletín Oficial de Bizkaia, and links the same official PDF. The linked www.bizkaia.net URL redirects to HTTPS and returned an HTML human-verification challenge to a default HTTP client; retrieval with a browser user agent returned the 126-page official BOB PDF (SHA-256 30828b38f09e22a9ff79a98b37ebe3f832aee53c5807f90a15dacc152c5c7422), whose pages 26566-26567 (II-8172) confirm the call for Juez de Paz titular and sustituto for four years with that application place and relative 15-working-day period. This 2013 process is closed and is not a current opening. The new recurring berriatua source reads the filtered IVAP search (first page only; pagination commands are disallowed by robots.txt), validates the Ayuntamiento identity, accepts the explicit empty result, parses future listing windows/places, uses an explicit detail places field when present, and upgrades approved HTTP document links to HTTPS. It covers only IVAP records, not calls published exclusively on the municipal site, BOB or BOE. The previous municipal review remains historical evidence: the directory's www.berriatua.org redirects to www.berriatua.eus, the municipal homepage/Ayuntamiento pages and 15 December 2026 sitemap revealed no employment listing, a possible Empleo procedures-category URL returned HTTP 403, and BOE-A-2023-7788 verified a historical 2023 selection call for administrative, music-teacher and labourer posts whose bases were in BOB 245/2022; a secondary BOB index also identified a 4 December 2026 provincial Secretary-Intervention vacancy notice whose Bizkaia PDF was behind an HTML human-verification challenge and which is not treated as a municipal public selection call. The earlier November discovery fetch failure and zero-call recordEvidence remain historical partial snapshots."
     }
   },
   {

@@ -9,7 +9,7 @@ export const recurringSourceIds = [
   'bos', 'tvcp', 'boucau-ccas', 'ura', 'unibasq', 'orkestra', 'hazi',
   'defensor-navarra', 'ribera', 'mairaga', 'lekunberri', 'villava', 'baranain',
   'tafalla', 'bon-local', 'oana-bon', 'valdizarbe', 'comptos', 'mcp', 'egues',
-  'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa', 'getxo', 'aulesti', 'ondarroa', 'orduna', 'abadino', 'amorebieta-etxano', 'amoroto', 'arakaldo', 'arantzazu', 'forua', 'kortezubi', 'murueta', 'nabarniz', 'iurreta', 'sopela',
+  'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa', 'getxo', 'aulesti', 'ondarroa', 'orduna', 'abadino', 'amorebieta-etxano', 'amoroto', 'arakaldo', 'arantzazu', 'berriatua', 'forua', 'kortezubi', 'murueta', 'nabarniz', 'iurreta', 'sopela',
   'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute',
   'osatek', 'navarra-parliament', 'miguel-indurain', 'baluarte',
   'aeat', 'ddfip',
