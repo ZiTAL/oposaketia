@@ -14,7 +14,7 @@ export const recurringSourceIds = [
   'osatek', 'navarra-parliament', 'miguel-indurain', 'baluarte',
   'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
   'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas',
-  'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'ejie',
+  'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'cma-nouvelle-aquitaine', 'ejie',
   'bassussarry', 'guethary', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'saint-palais', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
   'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi',
   'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64',

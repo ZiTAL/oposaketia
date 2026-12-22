@@ -37,6 +37,7 @@ import { scrapeBizkaia } from './scrapers/bizkaia';
 import { scrapeEjie } from './scrapers/ejie';
 import { scrapeTracasa } from './scrapers/tracasa';
 import { scrapeChcb } from './scrapers/chcb';
+import { scrapeCmaNouvelleAquitaine } from './scrapers/cma-nouvelle-aquitaine';
 import { scrapeUppa } from './scrapers/uppa';
 import { scrapeUliazpi } from './scrapers/uliazpi';
 import { scrapeLantik } from './scrapers/lantik';
@@ -846,6 +847,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           uliazpi:()=>scrapeUliazpi(client,now),lantik:()=>scrapeLantik(client,now,warn),
           uppa:()=>scrapeUppa(client,now),
           tracasa:()=>scrapeTracasa(client,now,warn),chcb:()=>scrapeChcb(client,now),
+          'cma-nouvelle-aquitaine':()=>scrapeCmaNouvelleAquitaine(client,now),
           ejie:()=>scrapeEjie(client,now,warn),
           bizkaia:()=>scrapeBizkaia(client,now,warn),
           'gobierno-vasco':()=>scrapeGobiernoVasco(client,now,warn),'emploi-territorial':()=>scrapeEmploiTerritorial(client,now,warn),'biarritz':()=>scrapeBiarritz(client,now,warn),
