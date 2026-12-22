@@ -20869,7 +20869,7 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16T13:08:22Z",
+      "reviewedAt": "2026-12-22T16:05:27Z",
       "url": "https://barakaldo.eus/OficinaVirtualBarakaldo/procesosSelectivos.do",
       "outcome": "robots-disallowed",
       "robotsUrl": "https://barakaldo.eus/robots.txt",
@@ -20877,10 +20877,11 @@
       "boeUrl": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25316.pdf",
       "boeSha256": "d647503a6d37dee3af02982d84cee5128808f76ad285362ba606a5e80313535c",
       "basesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/11/26/II-6221_cas.pdf",
-      "note": "Follow-up found a new municipal Traductor/a de Euskera call (2026/00000009-FC): the Euskadi public-employment record identifies Ayuntamiento de Barakaldo, one place, and an application window of 03/12/2026-04/01/2027. The official BOE-A-2026-25316 PDF returned HTTP 200, was text-verified and SHA-256 hashed; it confirms one open-turn concurso-oposición place and a relative twenty-working-day application period after its 02/12/2026 publication. Euskadi links the bases to BOB 228/2026, but that PDF URL presented a human-verification challenge, so the bases, detailed requirements and syllabus could not be verified. The municipal Procesos Selectivos portal remains disallowed by User-agent: * / Disallow: / on both barakaldo.eus and www.barakaldo.eus; it mixes municipal, company and other process types. No direct scraper is connected. Euskadi and Lanbide catalogue records remain partial evidence only."
+      "basesSha256": "b27494efef14f7aa32a74e3e28098c2cf8ae22f651d6da3a83d3f463cba4ae6e",
+      "note": "Coverage follow-up on 2026-12-22: the municipal Procesos Selectivos portal remains disallowed by User-agent: * / Disallow: / on both barakaldo.eus and www.barakaldo.eus, and no accessible new reusable official listing was found; the barakaldo.sedelectronica.es candidate shows 'Sede Electrónica Indeterminada'. The municipal Traductor/a de Euskera call (2026/00000009-FC) is verified from the Euskadi/IVAP record as one open-turn A2 funcionario/a de carrera place by concurso-oposición, with an application window of 03/12/2026-04/01/2027. The official BOE-A-2026-25316 PDF confirms the single place and relative twenty-working-day application period after its 02/12/2026 publication. The linked official BOB 228/2026 bases PDF was retrieved and text-verified (25 pages, BOB-2026a228-(II-6221)): it requires Diplomatura, Grado Universitario or equivalent and C2C2 euskera preceptivo (accreditable during the opposition phase), sets a 15 euro fee, and includes a 92-topic syllabus in Annex I. BOB endpoints present the repository's non-browser client with a human-verification challenge, so BOB is not connected as an automated listing. Gazteaukera exposes another row titled '1 plaza de Médico/a' with the same 02/12/2026-04/01/2027 dates and the same BOB 228/2026 and BOE-A-2026-25316 documents, whose detail text describes the Traductor/a de Euskera call; it is treated as a mislabelled duplicate, not a second call. No direct scraper is connected. Euskadi and Lanbide catalogue records remain partial evidence only."
     },
     "officialEmploymentUrl": "https://barakaldo.eus/OficinaVirtualBarakaldo/procesosSelectivos.do",
-    "siteCheckedAt": "2026-12-16T13:08:22Z"
+    "siteCheckedAt": "2026-12-22T16:05:27Z"
   },
   {
     "id": "municipality-barrika",
