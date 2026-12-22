@@ -1,45 +1,78 @@
 import {load} from 'cheerio';
 import {callSchema,type Call} from '../../src/lib/catalogue';
 import {OfficialClient} from './http';
-import {baseCall,canonical,clean,pdfText,stableId} from './shared';
+import {baseCall,canonical,categoryFor,clean,educationIds,parseDate,pdfText,stableId} from './shared';
 
 export const TVCP_JOBS='https://hkee-tvcp.eus/portal-de-transparencia/informacion-sobre-procesos-selectivos/';
-const codes={
- '0053':{title:'Bolsa de Técnico/a de Administración General',requirement:'Grado en Administración y Dirección de Empresas, Economía o Derecho, o titulación oficial equivalente.',check:/Grado en Administraci[oó]n y Direcci[oó]n de Empresas, Grado en Econom[ií]a o Grado en Derecho, o titulaci[oó]n oficial equivalente/i},
- '0054':{title:'Bolsa de Técnico/a Informático/a',requirement:'Licenciatura o grado en Ingeniería Informática, Ingeniería de Telecomunicaciones u otra titulación universitaria oficial equivalente que habilite para las funciones de sistemas y tecnologías de la información.',check:/Licenciatura o Grado en Ingenier[ií]a Inform[aá]tica, Ingenier[ií]a de Telecomunicaciones, o cualquier otra titulaci[oó]n universitaria oficial de Grado o equivalente/i},
- '0055':{title:'Bolsa de Administrativo/a',requirement:'Título de Bachiller, Técnico/a o titulación equivalente.',check:/t[ií]tulo de Bachiller, T[eé]cnico\/a o titulaci[oó]n equivalente/i},
-} as const;
-type Code=keyof typeof codes;
-type Listing={code:Code;url:string};
+export type TvcpListing={code:string;title:string;url:string};
+const months:Record<string,number>={enero:1,febrero:2,marzo:3,abril:4,mayo:5,junio:6,julio:7,agosto:8,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12};
+function titleFromListing(text:string,code:string){
+ const role=text.match(/bolsas?\s+de\s+trabajo\s+de\s+(.+?)(?:\s*[.,;]|$)/i)?.[1];
+ if(role)return `Bolsa de trabajo de ${clean(role).replace(/[.,;]+$/,'')}`;
+ const purpose=text.match(/por la que se convoca\s+(.+?)(?:\.\s*$|$)/i)?.[1]??text.replace(new RegExp(`^.*?${code}\\s*`,'i'),'');
+ const title=clean(purpose).replace(/[.,;]+$/,'');
+ return title?title.charAt(0).toUpperCase()+title.slice(1):`Resolución ${code}`;
+}
+function requirementFromBases(normalized:string){
+ const start=normalized.search(/Tercera\.\s*Requisitos/i),end=normalized.indexOf('Cuarta.',start);
+ const section=start>=0?normalized.slice(start,end>start?end:undefined):normalized;
+ const match=section.match(/\be\)\s*(?:Titulaci[oó]n\s*:\s*)?(.+?)(?=\s+[f-z]\)\s)/i);
+ if(!match)return null;
+ const requirement=clean(match[1]).replace(/^[:\s]+/,'').replace(/[.;]+$/,'');
+ if(!requirement)return null;
+ return requirement.charAt(0).toUpperCase()+requirement.slice(1)+'.';
+}
+function deadlineFromBases(normalized:string){
+ const match=normalized.match(/El plazo para presentar solicitudes ser[aá] de\s+\d+\s+d[ií]as?,?\s+desde el\s+(?:d[ií]a\s+)?\d{1,2}\s+de\s+([a-záéíóú]+)(?:\s+de\s+(\d{4}))?\s+hasta el\s+(?:d[ií]a\s+)?(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(20\d{2})\s+incluid[oa]s?/i);
+ if(!match)return null;
+ const month=months[match[4].toLowerCase()];
+ if(!month)return null;
+ return parseDate(`${match[3]}/${month}/${match[5]}`);
+}
+function groupFromBases(normalized:string){
+ const match=normalized.match(/Grupo\s+([ABC]),?\s*subgrupo\s+([A-C][12](?:\s*\/\s*[A-C][12])?)/i);
+ return match?clean(match[2]).replace(/\s+/g,''):null;
+}
 
-export function parseTvcpList(html:string):Listing[]{
+export function parseTvcpList(html:string):TvcpListing[]{
  const $=load(html);
  if(clean($('h1').first().text())!=='Información sobre procesos selectivos')throw new Error('No se reconoce el portal de procesos selectivos del TVCP');
- const listings:Listing[]=[];
- for(const code of Object.keys(codes) as Code[]){
-  const rows=$('.linea_descarga').filter((_,node)=>new RegExp(`RESOLUCI[ÓO]N 2026-${code}\\b`,'i').test(clean($(node).find('.texto_descarga').text())));
-  if(rows.length!==1)throw new Error(`Resolución 2026-${code} ausente o duplicada en el TVCP`);
-  const raw=rows.find('a[href]').first().attr('href'),url=raw?canonical(raw,TVCP_JOBS):null;
-  if(!url||url!==`https://hkee-tvcp.eus/wp-content/uploads/20260720_Ebazpena_EBAZPENA-RESOLUCION-2026-${code}.pdf`)throw new Error(`Bases PDF 2026-${code} no identificadas`);
-  listings.push({code,url});
- }
+ const listings:TvcpListing[]=[];
+ $('.linea_descarga').each((_,node)=>{
+  const row=$(node);
+  const text=clean(row.find('.texto_descarga').text());
+  const match=text.match(/^RESOLUCI[ÓO]N\s+(\d{4}-\d{1,4})\b/i);
+  if(!match||!/por la que se convoca\b/i.test(text)||!/proceso selectivo|bolsas?\s+de\s+trabajo/i.test(text))return;
+  if(/por la que se designa|lista definitiva|admitidas|excluidas|calificaciones|resultados/i.test(text))return;
+  const code=match[1];
+  const raw=row.find('.link_descarga a[href]').first().attr('href')??row.find('a[href]').first().attr('href');
+  const url=raw?canonical(raw,TVCP_JOBS):null;
+  if(!url)throw new Error(`Bases PDF de la resolución ${code} no identificadas`);
+  const parsed=new URL(url);
+  if(parsed.protocol!=='https:'||parsed.hostname!=='hkee-tvcp.eus'||!/\.pdf$/i.test(parsed.pathname)||!parsed.pathname.toLowerCase().includes(code.toLowerCase()))throw new Error(`Bases PDF de la resolución ${code} fuera del dominio oficial`);
+  listings.push({code,title:titleFromListing(text,code),url});
+ });
+ if(new Set(listings.map(item=>item.code)).size!==listings.length)throw new Error('Resoluciones del TVCP duplicadas');
  return listings;
 }
 
-export function parseTvcpBases(listing:Listing,text:string,sha256:string,now:string):Call{
- const profile=codes[listing.code],normalized=clean(text);
- if(!normalized.includes(`2026-${listing.code}`)||!normalized.includes('Tribunal Vasco de Cuentas Públicas'))throw new Error('Las bases del TVCP no corresponden a la resolución');
- if(!profile.check.test(normalized))throw new Error('La titulación exigida por el TVCP no se reconoce');
- if(!/El plazo para presentar solicitudes ser[aá] de 10 d[ií]as, desde el 28 de julio hasta el 11 de agosto de 2026 incluidos?\b/i.test(normalized))throw new Error('El cierre de inscripción del TVCP no se reconoce');
- if(!/El desempe[nñ]o temporal del puesto se desarrollar[aá] en la sede del Tribunal Vasco de Cuentas P[uú]blicas en Vitoria-Gasteiz/i.test(normalized))throw new Error('El destino del TVCP no se reconoce');
- if(!/BAREMO DE M[ÉE]RITOS CONCURSO/i.test(normalized))throw new Error('No se reconoce el sistema de concurso de méritos');
+export function parseTvcpBases(listing:TvcpListing,text:string,sha256:string,now:string):Call{
+ const normalized=clean(text);
+ if(!normalized.includes(listing.code)||!/Tribunal Vasco de Cuentas P[uú]blicas/i.test(normalized))throw new Error('Las bases del TVCP no corresponden a la resolución');
+ const requirement=requirementFromBases(normalized);
+ const deadline=deadlineFromBases(normalized);
  const call=baseCall('tvcp',TVCP_JOBS,now,'Euskadi');
- call.id=stableId('tvcp',listing.url);call.title=profile.title;call.organization='Tribunal Vasco de Cuentas Públicas';
- call.location='Vitoria-Gasteiz';call.province='Araba / Álava';call.category=listing.code==='0054'?'Servicios':'Administración';
- call.deadline='2026-08-11';call.status='Cerrada';call.educationText=profile.requirement;
- call.requirements=[profile.requirement,'Se convocan bolsas con y sin perfil lingüístico preceptivo de euskera; comprueba las condiciones de cada una en las bases.'];
- call.description='Proceso de creación de bolsas de trabajo por concurso de méritos, con plazo cerrado. Las bases oficiales contienen el baremo; no se publica un temario de examen para estas bolsas.';
- call.sourceHash=sha256;call.documents=[{title:`Resolución 2026-${listing.code} y bases oficiales`,url:listing.url,kind:'bases',checkedAt:now,sha256}];
+ call.id=stableId('tvcp',listing.url);call.title=listing.title;call.organization='Tribunal Vasco de Cuentas Públicas';
+ call.location='Vitoria-Gasteiz';call.province='Araba / Álava';call.category=categoryFor(listing.title);
+ const group=groupFromBases(normalized);if(group)call.group=group;
+ call.deadline=deadline;call.status=deadline?(deadline>=now.slice(0,10)?'Abierta':'Cerrada'):'Pendiente de confirmar';
+ if(requirement){call.educationText=requirement;call.acceptedQualifications=educationIds(requirement);}
+ const meritOnly=/BAREMO DE M[ÉE]RITOS CONCURSO/i.test(normalized);
+ call.requirements=[...(requirement?[requirement]:['Consulta los requisitos de participación en las bases oficiales.']),...(meritOnly?['Proceso de concurso de méritos; las bases contienen el baremo y no publican un temario de examen.']:['Consulta las bases oficiales para confirmar pruebas, turnos y condiciones de acceso.'])];
+ call.description=meritOnly?'Proceso de creación de bolsa(s) de trabajo por concurso de méritos. Las bases oficiales contienen el baremo y no se publica un temario de examen.':'Proceso selectivo del Tribunal Vasco de Cuentas Públicas. Consulta las bases oficiales para confirmar pruebas y condiciones.';
+ call.languageStatus=/perfil ling[uü][ií]stico/i.test(normalized)?'unknown':'known';
+ if(/perfil ling[uü][ií]stico/i.test(normalized))call.requirements=[...call.requirements,'Las bases distinguen bolsas con y sin perfil lingüístico preceptivo; comprueba la acreditación exigida en cada una.'];
+ call.sourceHash=sha256;call.documents=[{title:`Resolución ${listing.code} y bases oficiales`,url:listing.url,kind:'bases',checkedAt:now,sha256}];
  return callSchema.parse(call);
 }
 
@@ -49,6 +82,5 @@ export async function scrapeTvcp(client:OfficialClient,now:string,warn:(message:
   try{const pdf=await pdfText(client,listing.url);calls.push(parseTvcpBases(listing,pdf.text,pdf.sha256,now));}
   catch(error){warn(`${listing.url}: ${error instanceof Error?error.message:'Bases no disponibles'}`);}
  }
- if(!calls.length)throw new Error('No hay bolsas verificadas del TVCP');
  return calls;
 }

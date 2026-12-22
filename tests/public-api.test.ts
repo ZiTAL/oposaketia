@@ -36,7 +36,7 @@ test('public routes return documented schemas, CORS, 400/404/503 and no credenti
   const publicSources=sourceListSchema.parse(await(await sourceList()).json()).sources;
   assert.equal(publicSources.find(source=>source.id==='navarra')?.refreshMode,'recurring');
   assert.equal(publicSources.find(source=>source.id==='bos')?.refreshMode,'recurring');
-  assert.equal(publicSources.find(source=>source.id==='tvcp')?.refreshMode,'archive');
+  assert.equal(publicSources.find(source=>source.id==='tvcp')?.refreshMode,'recurring');
   assert.equal(publicSources.find(source=>source.id==='beaz')?.refreshMode,'manual');
   optionsSchema.parse(await options().json());assert.equal((await health()).status,200);assert.equal(OPTIONS().status,204);
   assert.equal((await specification().json()).openapi,'3.1.0');

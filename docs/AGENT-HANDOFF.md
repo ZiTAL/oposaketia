@@ -51,7 +51,7 @@ ezabatzen. `src/app/api/v1/sources/route.ts`-k `refreshMode` argitaratzen du.
 | Inbentarioko entitateak | 895 | 682 udalerri eta 213 erakunde |
 | `pending` egoeran | 430 | 330 udalerri eta 100 erakunde; denek dute lehen berrikuspena |
 | Erregistratutako iturriak | 447 | `scripts/sources.ts` |
-| Aldizkako iturriak | 101 | `scripts/recurring-sources.ts` |
+| Aldizkako iturriak | 102 | `scripts/recurring-sources.ts` |
 | Katalogoko fitxak | 3113 | APIko uneko zenbaketa; alda daiteke |
 
 `pending` egoerak ez du esan nahi deialdirik ez dagoenik. Lehen berrikuspena
@@ -98,9 +98,10 @@ hori ez dago Git-en: beste makinan ez da egoera hori automatikoki heredatuko.
    BOS konektorea horrela konpondu zen: 2026ko abenduan agertutako
    `ENT202605` audizio berria aurkitu eta 2027-01-24ko epea inportatu zuen.
 2. **Artxiboko konektoreak zerrenda orokorrekin ordezkatu, probintzien
-   hurrenkerari jarraituz.** `tvcp`-k 2026ko hiru ebazpen finko soilik irakurtzen
-   ditu; `ehu`, `osakidetza` eta `vitoria` ere OPE-urte jakinei lotuta daude.
-   Ez sartu zerrenda zurian etorkizuneko deialdien aurkikuntza frogatu arte.
+   hurrenkerari jarraituz.** `tvcp` dagoeneko zerrenda orokorretik aurkisten
+   ditu ebazpen berriak eta aldizkako zerrendan dago. `ehu`, `osakidetza` eta
+   `vitoria` OPE-urte jakinei lotuta daude oraindik. Ez sartu zerrenda zurian
+   etorkizuneko deialdien aurkikuntza frogatu arte.
 3. **430 `pending` entitateen estaldura hobetu:** dagoen berrikuspena irakurri
    lehenik, eta atari orokor erabilgarria edo beste bide ofizial egonkor bat
    bilatu. Eskuzko/robots/blokeatutako atariak hala adierazi. Iturri agregatuek

@@ -17,7 +17,7 @@ test('scheduled sources are registered once and exclude single-call archives', (
   assert.ok(!recurringSourceIds.includes('ehu'));
   assert.ok(!recurringSourceIds.includes('osakidetza'));
   assert.ok(recurringSourceIds.includes('bos'));
-  assert.ok(!recurringSourceIds.includes('tvcp'));
+  assert.ok(recurringSourceIds.includes('tvcp'));
   assert.ok(!recurringSourceIds.includes('beaz'));
   assert.ok(!recurringSourceIds.includes('vitoria'));
 });
