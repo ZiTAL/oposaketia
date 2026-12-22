@@ -2243,6 +2243,16 @@ konektorerik gehitu. Atari orokorra ez da erakunde honen estaldura osoaren
 froga; HABEren lanpostu zehatz baten atxikipena eta oinarriak egiaztatu
 beharko dira inportatu aurretik.
 
+2026-12-22ko jarraipenean [HABEren 2022-2024ko berdintasun-planaren
+24. orriak](https://www.habe.euskadi.eus/contenidos/informacion/habe_organigrama/eu_def/adjuntos/HABEren-emakumeen-eta-gizonen-berdintasunerako-II-Plana-2022-2024.pdf#page=24)
+argitzen du enplegu publikora sartzeko hautaketa-prozesuen eskumena
+Gobernantza Publiko eta Autogobernu Sailarena zela, eta HABEren ardura
+barne-sustapenera, zerbitzu-eginkizunetara eta izendapen askeko postuetara
+mugatzen zela. Agiri historiko horrek ez du deialdien zerrenda bat ematen.
+Ez da HABEren etorkizuneko lan-deialdiak aurkitzeko zerrenda ofizial
+berrerabilgarririk edo HABEri atxikitako lanpostu eta oinarrien parerik
+egiaztatu; aurreko estaldura-mugak indarrean dira.
+
 ## Eustat: enplegu-iturrien berrikuspena
 
 2026-11-26an [Eustaten robots.txt fitxategiak](https://www.eustat.eus/robots.txt)
