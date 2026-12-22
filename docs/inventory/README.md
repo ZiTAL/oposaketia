@@ -8199,6 +8199,20 @@ hautagai-baldintzak, epea edo prozesuaren egungo egoera egiaztatu. Ez da fitxari
 edo konektorerik gehitu. OANAren enplegu-estaldurak `pending` jarraitzen du;
 atariko mantentze-orriak ez du deialdirik eza frogatzen.
 
+2026-12-22ko jarraipenean, [BONeko indize orokorra](https://bon.navarra.es/es/indice-boletines)
+eta aldizkarien sumarioak eskuragarri egon dira. [2026ko 167. aldizkariko
+58/2026](https://bon.navarra.es/es/anuncio/-/texto/2026/167/2),
+[59/2026](https://bon.navarra.es/es/anuncio/-/texto/2026/167/3) eta
+[60/2026](https://bon.navarra.es/es/anuncio/-/texto/2026/167/4) ebazpenek
+OANAren lau lanposturen hiru deialdi eta erantsitako oinarriak jasotzen dituzte:
+bi inspektore juridiko eta bi zerbitzu-zuzendari, guztiak zerbitzu-eginkizunetan
+aldi baterako betetzeko. [20/2026 ebazpena](https://bon.navarra.es/es/anuncio/-/texto/2026/85/3)
+ere zuzenean eskuragarri dago. OANAren ebazpenen orriak mantentze-edukia ematen
+jarraitzen du. BONeko bilatzailearen `?` bidezko URLak `robots.txt`-ek
+debekatzen ditu; beraz, `oana-bon` konektoreak sumarioen indize publikotik
+azken 90 eguneko aldizkariak aztertzen ditu. Ez du eperik edo gaurko egoerarik
+ondorioztatzen, eta ez du OANAren egoitzan soilik argitaratutakoa estaltzen.
+
 ## Piedramillera: udal-webgunerik ez direktorio ofizialean
 
 2026-12-02an [Nafarroako toki-entitateen erregistro ofizialeko

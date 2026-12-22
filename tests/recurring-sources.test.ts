@@ -8,6 +8,7 @@ test('scheduled sources are registered once and exclude single-call archives', (
   assert.equal(new Set(recurringSourceIds).size, recurringSourceIds.length);
   assert.ok(recurringSourceIds.every(id => known.has(id)));
   assert.ok(recurringSourceIds.includes('bon-local'));
+  assert.ok(recurringSourceIds.includes('oana-bon'));
   assert.ok(recurringSourceIds.includes('boucau-ccas'));
   assert.ok(recurringSourceIds.includes('navarra'));
   assert.ok(recurringSourceIds.includes('bizkaia'));
