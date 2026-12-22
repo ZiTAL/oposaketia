@@ -22563,12 +22563,14 @@
     "name": "Gizaburuaga",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48047",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gizaburuaga"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Gizaburuaga soilik iragazten du; estaldura partziala da, IVAPen ez da Gizaburuagako gaur egungo deialdirik egiaztatu, eta 2015eko eta 2013ko Bake Epailearen bi deialdi historiko itxi baino ez dira ageri.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -22578,25 +22580,36 @@
       "checkedAt": "2026-11-18T08:21:27.252Z",
       "candidates": []
     },
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gizaburuaga,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "gizaburuaga"
+      ],
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gizaburuaga;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "municipalEmploymentUrl": "https://www.gizaburuaga.eu/es-ES/Servicios/Trabajo/Paginas/default.aspx",
+      "municipalEmploymentSha256": "8954ed30b9e85b22f1db08cd23140d444acd3371b9a9429c61f1fc783df8044d",
+      "municipalRobotsUrl": "https://www.gizaburuaga.eu/robots.txt",
+      "municipalRobotsSha256": "eca17406342febf4e90dffd659348512bbad1a7c8f741a73e815b86a6c55b0f0",
+      "municipalSitemapUrl": "https://www.gizaburuaga.eu/sitemap0.xml",
+      "municipalSitemapSha256": "7bdf017e60c1ddc85cef8b6b8fc70843726b7ab989134e0b6b0a498aec997ecf",
+      "ivapJuez2015CallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-suplente-de-gizaburuaga/webivap00-a3lanesk/es/",
+      "ivapJuez2015BasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2015/06/20150611a110.pdf",
+      "ivapJuez2015BasesSha256": "252caecc7e87a5be5d75681c99af725da671e008727114c8cd2c944cd384215e",
+      "ivapJuez2013CallUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-para-el-nombramiento-de-juez-de-paz-titular-y-suplente-gizaburuaga/webivap00-a3lanesk/es/",
+      "ivapJuez2013BasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2013/12/20131202a230.pdf",
+      "ivapJuez2013BasesSha256": "30828b38f09e22a9ff79a98b37ebe3f832aee53c5807f90a15dacc152c5c7422",
+      "coverageFollowupAt": "2026-12-23",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Gizaburuaga returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned IVAP's explicit no-results message, so no current Gizaburuaga call is verified. The all-time query without the end-date filter returned two historical records on the first page with no pagination controls (robots.txt disallows pagination commands): (1) 'Juez de Paz suplente de Gizaburuaga.', 1 plaza, window 12/06/2015-26/06/2015, closed. Its detail identifies AYUNTAMIENTO DE GIZABURUAGA, Puesto Juez de Paz, states that applications may be submitted to the municipal secretariat within 15 natural days from the day after publication in the Boletín Oficial de Bizkaia, and points to the Reglamento sobre Jueces de Paz and the Ley Orgánica del Poder Judicial for functions, conditions and rights. It links BOB 110/2015 over HTTP; the equivalent HTTPS Bizkaia PDF (88 pages, SHA-256 252caecc7e87a5be5d75681c99af725da671e008727114c8cd2c944cd384215e) contains the notice calling for a substitute Juez de Paz and the same 15-natural-day period. (2) 'Convocatoria para el nombramiento de Juez de Paz titular y suplente Gizaburuaga.', card Nº Plazas: 0 with no place-count field in the detail, window 03/12/2013-17/12/2013, closed. Its detail identifies AYUNTAMIENTO DE GIZABURUAGA, Puesto Juez de Paz titular y suplente, gives the same secretariat address and 15-natural-day period from the day after BOB publication, and points to the Reglamento and Ley Orgánica. It links BOB 230/2013 over HTTP; the equivalent HTTPS Bizkaia PDF (126 pages, SHA-256 30828b38f09e22a9ff79a98b37ebe3f832aee53c5807f90a15dacc152c5c7422) contains the notice for titular and substitute Juez de Paz vacancies and the same period. Both notices direct readers to the cited legislation for bases; neither notice itself lists separate requirements or a syllabus, and both calls are closed rather than current. The new recurring gizaburuaga source reads the filtered active IVAP search (first page only; robots.txt disallows pagination commands), validates the Ayuntamiento de Gizaburuaga identity, accepts the explicit empty result, will parse future listing windows, places and detail pages, reads legacy generic headings and requirements where present, upgrades approved HTTP official document links to HTTPS, and deduplicates matching legacy/structured records while keeping the two distinct historical calls separate. It covers only IVAP records, not calls published exclusively on the municipal site, notice board, BOB or BOE. On 23 December 2026 the municipal www.gizaburuaga.eu site still failed standard HTTPS certificate verification; its robots.txt, sitemap0.xml (475 URLs) and Trabajo page were inspected with certificate verification disabled for research only. The Trabajo page is an empty shell and the accessible 2025-2026 sitemap news entries contain no new employment call; the same four employment-related municipal news pages from 23 November 2023 through 11 October 2024 remain, linking to Lanbide or Lea-Artibai regional offers rather than original municipal bases. The robots.txt still concatenates Disallow directives and the domain TLS failure blocks a reliable unattended municipal scraper. The previous 16 December 2026 review, its municipal work page, the four employment-related news pages, the Lanbide-only 25 January 2024 notice, the Ispaster-Gizaburuaga shared secretariat bulletin findings, the November no-link-found employmentDiscovery and the zero-call recordEvidence remain historical partial snapshots. This review does not establish that the municipality has no current vacancies."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gizaburuaga,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    },
-    "employmentPageReview": {
-      "reviewedAt": "2026-12-16",
-      "url": "https://www.gizaburuaga.eu/es-ES/Servicios/Trabajo/Paginas/default.aspx",
-      "outcome": "official-work-page-found-original-call-and-bases-not-verified",
-      "exampleNoticeUrl": "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20240125-gizaburuagako-udalean-administrari-postua-betetzeko-lan-eskaintza.aspx",
-      "externalOfferUrl": "https://apps.lanbide.euskadi.net/apps/OF_RES_BUSQUEDA_OFERTAS?LG=C&ML=OFEMEN1&MS=Eaa&PM8=162024001124",
-      "otherNoticeUrls": [
-        "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20231123-oferta-de-empleo-para-desempleados.aspx",
-        "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20240917-oferta-empleo-tecnico-vivero-empresarial-agricola.aspx",
-        "https://www.gizaburuaga.eu/es-ES/Noticias/Paginas/20241011-ofertas-de-empleo-lea-artibai.aspx"
-      ],
-      "relatedBulletinIndexUrl": "https://www.bizkaia.eus/eu/bao/emaitzak?_IYBIWBCC_bdate=20260713&_IYBIWBCC_bnum=131&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
-      "note": "The directory-listed municipal site has a Trabajo service page and a municipal sitemap (sitemap0.xml). On 16 December 2026 the sitemap and four employment-related municipal news pages returned HTTP 200 with certificate verification disabled; standard TLS verification still failed. The 25 January 2024 municipal Administrativo notice links only to a Lanbide offer, which remains inaccessible from this environment. Three previously unrecorded news pages dated 23 November 2023, 17 September 2024 and 11 October 2024 link to downloadable PDF job posters for Lanbide or Lea-Artibai regional offers, not original Gizaburuaga public calls or bases. The official Bizkaia bulletin index for 13 July 2026 lists a provincial announcement about provision of the shared Ispaster-Gizaburuaga Secretaría-Intervención post; the official BOPV resolution of 23 May 2024 (https://www.euskadi.eus/bopv2/datos/2024/05/2402476a.pdf) confirms the post belongs to a grouping headed in Ispaster. The Bizkaia bulletin page and linked PDF presented a human-verification challenge during this review, so the complete 2026 notice, terms and documents could not be checked. These findings do not establish an independently verifiable municipal public call with official documents, application window, requirements or syllabus, so no scraper or catalogue record was added. The earlier catalogue audit found no matching records; that is partial-presence evidence only."
     }
   },
   {
