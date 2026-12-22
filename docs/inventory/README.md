@@ -2308,6 +2308,16 @@ deialdi gisa inportatu. Osalan `pending` dago oraindik: berrikuspenak ez du
 erakundearen deialdi guztien estaldura edo eskaintzarik eza frogatzen, eta ez da
 scraper-rik gehitu.
 
+2026-12-22ko jarraipenean [Osalanen 2022–2024 berdintasun-plan ofizialak](https://www.osalan.euskadi.eus/contenidos/informacion/ge_documentacion/es_def/adjuntos/plan_igualdad_osalan_2022_2024.pdf#page=18)
+argitzen du sarbideko hautaketa-prozesuak Eusko Jaurlaritzako Funtzio
+Publikoaren eskumenekoak direla; Osalanek barne-sustapena, zerbitzu-eginkizunak
+eta izendapen askeko lanpostuak kudeatzen ditu. [Euskadiko hautagaien atari
+ofizialak](https://www.euskadi.eus/ac27aaUdaWar/convocatorias) deialdien
+bilatzailea dauka, baina orri publikoan ez da Osalani atxikitako deialdi eta
+oinarrien pare egiaztaturik ageri. Horregatik, iturri orokorrak ez du oraindik
+Osalanentzako scraper bereizi eta egiaztagarria sostengatzen; `pending` egoerak
+bere horretan dirau.
+
 ## Kontsumobide: enplegu-iturrien berrikuspena
 
 2026-11-26an [Kontsumobideren webgune ofiziala](https://www.kontsumobide.euskadi.eus/inicio/)
