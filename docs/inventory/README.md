@@ -10321,6 +10321,17 @@ certificate`), `robots.txt` barne. Ez da balidazioa saihestu, scraper edo
 katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza edo
 enplegu-estaldura osoa frogatzen.
 
+2026-12-22ko jarraipenean, [Hendaye Commerce-ren lege-oharrek](https://www.hendaye-commerces.com/article/mentions-legales)
+webgunea EPICaren jabetzakoa dela baieztatu dute. Hango [2026ko udako
+enplegu-orriak](https://www.hendaye-commerces.com/article/jobs-d-ete-offres-d-emploi-2026)
+tokiko saltoki eta jatetxeen eskaintzak biltzen ditu, ez EPICaren berezko
+deialdiak. Urte jakin bateko orri horrek ez du EPICaren etorkizuneko deialdiak
+aurkitzeko iturri berrerabilgarririk ematen. Turismo- eta merkataritza-guneen
+zuzeneko HTTPS kontsultek ziurtagiri-katearen balidazioan huts egiten jarraitzen
+dute (`unable to get local issuer certificate`), turismo-guneko `robots.txt`
+eta `wp-sitemap.xml` barne. Ez da balidazioa saihestu, ezta scraper edo
+katalogo-fitxarik gehitu ere.
+
 ## ARS Nouvelle-Aquitaine: Baionako egoitza eta enplegu-atariaren muga (2026-12-03)
 
 [Service-Public-en direktorioak](https://lannuaire.service-public.gouv.fr/gouvernement/00404640-c3f6-4e68-ba40-6cc88f865eff)
