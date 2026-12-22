@@ -4826,7 +4826,13 @@
       "sha256": "564594f1c777fdbe33ca98b9d465c656a473d10c5c898f4c101ae8832ba2256c",
       "linkedEmploymentUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-nsp/unete-a-nuestro-equipo",
       "linkedEmploymentHttpStatus": 404,
-      "note": "Official institutional page says POSUSA has no own staff and directs selection-process readers to a shared Navarra public-companies employment page. That exact linked URL returned HTTP 404. No POSUSA recruitment call with official selection documents was verified. The page and link do not establish complete future vacancy coverage."
+      "note": "Official institutional page says POSUSA has no own staff and directs selection-process readers to a shared Navarra public-companies employment page. That exact linked URL returned HTTP 404. No POSUSA recruitment call with official selection documents was verified. The page and link do not establish complete future vacancy coverage.",
+      "followupCheckedAt": "2026-12-22T01:59:52Z",
+      "workingSharedEmploymentUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo",
+      "workingSharedEmploymentHttpStatus": 200,
+      "sharedJobsListingUrl": "https://empleo.sociedadespublicasdenavarra.es/jobs/",
+      "sharedJobsListingHttpStatus": 200,
+      "followupNote": "The CPEN path for the shared employment page is reachable, and the existing CPEN jobs portal is a reusable shared listing. Its two current results pages showed 14 offers, none identifying POSUSA. This does not verify a POSUSA call or establish complete future coverage for POSUSA; the POSUSA site still links to the broken older path."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

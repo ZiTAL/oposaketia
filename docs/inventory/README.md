@@ -2696,6 +2696,14 @@ berririk gehitu. Langile propiorik ez duela dioen orria uneko adierazpena da;
 ez du etorkizuneko deialdiak ezinezkoak direnik edo beste iturri batek guztiak
 estaltzen dituenik frogatzen.
 
+2026-12-22ko jarraipenean, CPENen [enplegu-orriaren egungo bidea](https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo)
+HTTP 200 erantzunarekin egiaztatu da. [CPENen lan-eskaintzen zerrenda partekatuak](https://empleo.sociedadespublicasdenavarra.es/jobs/)
+ere HTTP 200 erantzun du; une hartako bi emaitza-orrietan 14 eskaintza ageri ziren,
+eta bat ere ez zegoen POSUSA gisa identifikatuta. POSUSAren orriak oraindik
+404 ematen duen bide zaharrera lotzen du. Ez da POSUSAren deialdirik edo
+agiri ofizialik egiaztatu, eta zerrenda partekatuak ez du haren etorkizuneko
+deialdien estaldura osoa frogatzen.
+
 ## Abáigar: udal-enplegu iturriaren berrikuspena
 
 2026-11-27an [udalaren hasierako orria](https://www.abaigar.es/),
