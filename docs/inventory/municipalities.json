@@ -21393,12 +21393,12 @@
     "name": "Artea",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48023",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["artea"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Artea soilik iragazten du; estaldura partziala da eta 2021eko peoi espezialistaren lan-poltsa deialdia eta haren BOB oinarriak egiaztatuta daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.832Z",
@@ -21416,14 +21416,20 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08T02:41:10Z",
-      "url": "https://www.artea.eus/es-ES/Servicios/Trabajo/Paginas/Lanbide.aspx",
-      "outcome": "official-municipal-site-verified-no-call-index-or-current-documents-verified",
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Artea,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": ["artea"],
       "siteUrl": "https://www.artea.eus/es-ES/Paginas/default.aspx",
       "sitemapUrl": "https://www.artea.eus/sitemap0.xml",
-      "historicalNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-12281",
-      "note": "The municipal homepage identifies itself as Ayuntamiento de Artea and returned HTTP 200 at artea.eus through the local HTTPS proxy. Its published sitemap (HTTP 200) lists four Servicios/Trabajo pages, for Lanbide, Gorbeialde, Fundación Errota and sindicatos, but no municipal employment-call index. The checked Lanbide page (HTTP 200) provides general job-seeker guidance and contact details, not a municipal vacancy or selection notice. The registry-listed artea-udala.org homepage still redirects to a SharePoint login that returns HTTP 401; its HTTP version redirects to artea.eus. The official BOE notice BOE-A-2008-12281 verifies a historical Artea alguacil call and references bases in BOB 96 and 126 of 2008, but those original bases and any current municipal call documents were not verified in this review. The BOE notice is closed historical evidence, not an open vacancy or a recurring municipal feed. No scraper or source ID was added. The older recordEvidence is a catalogue snapshot and does not establish absence of vacancies."
-    }
+      "ivapHistoricalCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1609832125237/es_def/index.shtml",
+      "bobBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2021/01/05/II-4413_cas.pdf",
+      "bobBasesSha256": "ee1d8c21462e1e56d41b6392d37b34469b251d6d2f25ff5d0bec27f72b4814a7",
+      "historicalBoeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-12281",
+      "note": "Coverage follow-up on 2026-12-22. A previously missed official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Artea returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned IVAP's explicit no-results message on 22 December 2026, so no current Artea call is verified. Without the end-date filter, the first page (no pagination controls observed) lists one historical record: 'Bolsa de empleo: peón/peona: Ayuntamiento de Artea', Nº Plazas: 0, window 05/01/2021-03/02/2021, closed. Its legacy generic IVAP detail URL identifies the Ayuntamiento de Artea and the heading 'Bolsa de empleo: peón/peona especialista: Ayuntamiento de Artea', lists certificado de escolaridad, Euskera PL1 and B driving licence, gives deadline 03/02/2021, cites BOB 2 of 5 January 2021, and links the official BOB PDF https://www.bizkaia.eus/lehendakaritza/Bao_bob/2021/01/05/II-4413_cas.pdf. That URL returned an HTML human-verification challenge to the default client but the 7-page PDF retrieved with a browser user agent (SHA-256 ee1d8c21462e1e56d41b6392d37b34469b251d6d2f25ff5d0bec27f72b4814a7) confirms BOB issue 2 of 5 January 2021, II-4413 (BOB-2021a002-(II-4413)): an 18 December 2020 plenary resolution creates a temporary labour Bolsa de Trabajo for peón/peona especialista, grupo AP, nivel retributivo 8 de Udalhitz, full-time, selected by concurso-oposición with certificado de escolaridad, B licence and Basque PL1 among the requirements, and applications within 20 working days from the day after BOB publication until 14:00 on the last day. The call is historical and closed. The new recurring artea source reads the filtered IVAP search (first page only; pagination commands are disallowed by robots.txt), validates the Ayuntamiento de Artea identity without matching the separate municipality of Gautegiz Arteaga, accepts the explicit empty active result, reads legacy detail headings, places, requirements and deadlines, upgrades approved HTTP official document links to HTTPS, and deduplicates structured/legacy records sharing an official document or matching title stem and deadline. It covers only IVAP records, not calls published exclusively on the municipal site, BOB or BOE. On 22 December 2026 the municipal site www.artea.eus still returned HTTP 200 and its sitemap still listed only four Servicios/Trabajo pages (Lanbide, Gorbeialde, Fundación Errota and sindicatos) with no municipal employment-call index; www.artea-udala.org still redirected to a SharePoint login returning HTTP 401. The earlier 8 December 2026 review, the historical BOE-A-2008-12281 alguacil notice, the November employmentDiscovery and the zero-call recordEvidence are historical partial snapshots."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Artea,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22"
   },
   {
     "id": "municipality-zeanuri",

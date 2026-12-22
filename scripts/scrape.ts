@@ -106,6 +106,7 @@ import {scrapeAmorebietaEtxano} from './scrapers/amorebieta-etxano';
 import {scrapeAmoroto} from './scrapers/amoroto';
 import {scrapeArakaldo} from './scrapers/arakaldo';
 import {scrapeArantzazu} from './scrapers/arantzazu';
+import {scrapeArtea} from './scrapers/artea';
 import {scrapeBerriatua} from './scrapers/berriatua';
 import {scrapeBilbao} from './scrapers/bilbao';
 import {scrapeForua} from './scrapers/forua';
@@ -820,6 +821,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           amoroto:()=>scrapeAmoroto(client,now,warn),
           arakaldo:()=>scrapeArakaldo(client,now,warn),
           arantzazu:()=>scrapeArantzazu(client,now,warn),
+          artea:()=>scrapeArtea(client,now,warn),
           berriatua:()=>scrapeBerriatua(client,now,warn),
           bilbao:()=>scrapeBilbao(client,now,warn),
           forua:()=>scrapeForua(client,now,warn),
