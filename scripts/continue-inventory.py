@@ -21,9 +21,7 @@ import yaml
 REPO = Path(__file__).resolve().parent.parent
 STATE = Path.home() / ".local" / "state" / "oposaketia"
 PENDING_DEPLOY = STATE / "pending-deploy"
-NO_CHANGE_CANDIDATES = STATE / "no-change-candidates.json"
-SECOND_PASS_CANDIDATES = STATE / "second-pass-candidates.json"
-SECOND_PASS_RECHECK_SECONDS = 30 * 24 * 3600
+PENDING_CYCLE = STATE / "pending-cycle.json"
 DEFAULT_OPENCODE_MODEL = "opencode-go/deepseek-v4.1-flash"
 MUNICIPALITY_PROVINCE_ORDER = (
     "Bizkaia", "Gipuzkoa", "Araba / Álava", "Navarra", "Lapurdi",
@@ -46,7 +44,7 @@ Never invent a call, requirement, deadline, or syllabus. If the official source
 is inaccessible, record a useful verified review in its inventory entry instead.
 Follow existing
 scraper patterns and repository instructions. Run focused tests and the inventory
-audit where appropriate. Do not modify the untracked codex.sh in the main checkout.
+audit where appropriate. Do not modify untracked helper scripts in the main checkout.
 
 Commit the completed increment as zital
 <2283548+ZiTAL@users.noreply.github.com>. Make exactly ONE commit. Do not push;
@@ -71,7 +69,9 @@ def opencode_available():
 
 def services_for_changes(paths):
     """Select only containers whose running code can change in this increment."""
-    runtime = [path for path in paths if not path.startswith("docs/")]
+    runtime = [path for path in paths
+               if not path.startswith(("docs/", "tests/"))
+               and path != "scripts/continue-inventory.py"]
     if not runtime:
         return ()
     app_prefixes = ("src/", "public/", "docker/")
@@ -89,10 +89,19 @@ def inventory_entries():
     return entries
 
 
-def review_fingerprint(entry):
-    review = entry.get("employmentPageReview") or entry.get("employmentReview") or {}
-    payload = json.dumps(review, sort_keys=True, ensure_ascii=False)
-    return hashlib.sha256(payload.encode()).hexdigest()
+def pending_entry_fingerprint(entry):
+    payload = {
+        "id": entry.get("id"),
+        "name": entry.get("name"),
+        "province": entry.get("province"),
+        "territory": entry.get("territory"),
+        "type": entry.get("type"),
+        "status": entry.get("status"),
+        "review": entry.get("employmentPageReview") or entry.get("employmentReview") or {},
+    }
+    return hashlib.sha256(
+        json.dumps(payload, sort_keys=True, ensure_ascii=False).encode()
+    ).hexdigest()
 
 
 def review_priority(entry):
@@ -121,47 +130,124 @@ def candidate_priority(selection):
             0 if phase == "first-review" else 1, -review_priority(entry))
 
 
-def select_inventory_candidate(entries, skipped, revisited, now):
-    """Prioritize municipalities by province, then other pending institutions."""
+def reconcile_pending_cycle(entries, cycle, now):
+    """Track one review attempt per pending entity until evidence changes."""
+    if cycle is None:
+        cycle = {"cycle": 1, "startedAt": now, "pendingIds": [],
+                 "completed": {}, "complete": False}
+    if (not isinstance(cycle, dict) or not isinstance(cycle.get("cycle"), int)
+            or not isinstance(cycle.get("pendingIds"), list)
+            or not isinstance(cycle.get("completed"), dict)
+            or not isinstance(cycle.get("complete", False), bool)):
+        raise ValueError("Invalid pending coverage cycle state")
+
+    was_complete = cycle.get("complete", False)
     pending = [entry for entry in entries if entry.get("status") == "pending"]
+    pending_ids = list(dict.fromkeys(cycle["pendingIds"]))
+    known_ids = set(pending_ids)
+    for entry in pending:
+        if entry["id"] not in known_ids:
+            pending_ids.append(entry["id"])
+            known_ids.add(entry["id"])
+
+    completed = cycle["completed"]
+    pending_by_id = {entry["id"]: entry for entry in pending}
+    for candidate_id in list(completed):
+        entry = pending_by_id.get(candidate_id)
+        if entry and completed[candidate_id].get("fingerprint") != pending_entry_fingerprint(entry):
+            del completed[candidate_id]
+
+    cycle["pendingIds"] = pending_ids
+    done, total = pending_cycle_progress(entries, cycle)
+    if was_complete and done < total:
+        cycle["cycle"] += 1
+        cycle["startedAt"] = now
+        cycle["complete"] = False
+    return cycle
+
+
+def pending_cycle_progress(entries, cycle):
+    """Return completed and total counts for the current pending population."""
+    pending_by_id = {
+        entry["id"]: entry for entry in entries if entry.get("status") == "pending"
+    }
+    completed = 0
+    for candidate_id in cycle["pendingIds"]:
+        entry = pending_by_id.get(candidate_id)
+        if entry is None:
+            completed += 1
+            continue
+        record = cycle["completed"].get(candidate_id, {})
+        if record.get("fingerprint") == pending_entry_fingerprint(entry):
+            completed += 1
+    return completed, len(cycle["pendingIds"])
+
+
+def select_inventory_candidate(entries, cycle):
+    """Select the next unreviewed entity in the active pending coverage cycle."""
+    pending_by_id = {
+        entry["id"]: entry for entry in entries if entry.get("status") == "pending"
+    }
     eligible = []
-    for entry in pending:
-        if entry.get("employmentPageReview") or entry.get("employmentReview"):
+    for candidate_id in cycle["pendingIds"]:
+        entry = pending_by_id.get(candidate_id)
+        if entry is None:
             continue
-        last_skip = skipped.get(entry["id"])
-        if last_skip is None or now - last_skip >= 24 * 3600:
-            eligible.append((entry, "first-review"))
-    for entry in pending:
-        if not (entry.get("employmentPageReview") or entry.get("employmentReview")):
+        record = cycle["completed"].get(candidate_id, {})
+        if record.get("fingerprint") == pending_entry_fingerprint(entry):
             continue
-        previous = revisited.get(entry["id"], {})
-        if (previous.get("fingerprint") == review_fingerprint(entry)
-                and now - previous.get("checkedAt", 0) < SECOND_PASS_RECHECK_SECONDS):
-            continue
-        eligible.append((entry, "coverage-followup"))
+        phase = ("coverage-followup" if
+                 (entry.get("employmentPageReview") or entry.get("employmentReview"))
+                 else "first-review")
+        eligible.append((entry, phase))
     return min(eligible, key=candidate_priority) if eligible else None
 
 
 def next_inventory_candidate():
-    skipped = json.loads(NO_CHANGE_CANDIDATES.read_text()) if NO_CHANGE_CANDIDATES.exists() else {}
-    revisited = json.loads(SECOND_PASS_CANDIDATES.read_text()) if SECOND_PASS_CANDIDATES.exists() else {}
-    return select_inventory_candidate(inventory_entries(), skipped, revisited, time.time())
+    entries = inventory_entries()
+    cycle = load_pending_cycle(entries)
+    done, total = pending_cycle_progress(entries, cycle)
+    selection = select_inventory_candidate(entries, cycle)
+    if selection:
+        print(f"Pending coverage cycle {cycle['cycle']}: {done}/{total} reviewed; "
+              f"next {selection[0]['id']}", flush=True)
+    else:
+        cycle["complete"] = True
+        write_pending_cycle(cycle)
+        print(f"Pending coverage cycle {cycle['cycle']} complete: "
+              f"{done}/{total} reviewed", flush=True)
+    return selection
 
 
-def defer_candidate(candidate_id):
-    skipped = json.loads(NO_CHANGE_CANDIDATES.read_text()) if NO_CHANGE_CANDIDATES.exists() else {}
-    skipped[candidate_id] = time.time()
-    NO_CHANGE_CANDIDATES.write_text(json.dumps(skipped, indent=2) + "\n")
+def write_pending_cycle(cycle):
+    STATE.mkdir(parents=True, exist_ok=True)
+    temporary = PENDING_CYCLE.with_suffix(".tmp")
+    temporary.write_text(json.dumps(cycle, indent=2, ensure_ascii=False) + "\n")
+    temporary.replace(PENDING_CYCLE)
 
 
-def record_second_pass(candidate_id):
-    entry = next(entry for entry in inventory_entries() if entry["id"] == candidate_id)
-    revisited = json.loads(SECOND_PASS_CANDIDATES.read_text()) if SECOND_PASS_CANDIDATES.exists() else {}
-    revisited[candidate_id] = {"fingerprint": review_fingerprint(entry),
-                              "checkedAt": time.time()}
-    temporary = SECOND_PASS_CANDIDATES.with_suffix(".json.tmp")
-    temporary.write_text(json.dumps(revisited, indent=2) + "\n")
-    temporary.replace(SECOND_PASS_CANDIDATES)
+def load_pending_cycle(entries=None):
+    entries = inventory_entries() if entries is None else entries
+    previous = json.loads(PENDING_CYCLE.read_text()) if PENDING_CYCLE.exists() else None
+    cycle = reconcile_pending_cycle(entries, previous, time.time())
+    write_pending_cycle(cycle)
+    return cycle
+
+
+def record_pending_cycle(candidate_id):
+    entries = inventory_entries()
+    cycle = load_pending_cycle(entries)
+    entry = next((entry for entry in entries if entry["id"] == candidate_id), None)
+    if entry is None:
+        raise ValueError(f"Pending cycle entry disappeared: {candidate_id}")
+    cycle["completed"][candidate_id] = {
+        "fingerprint": pending_entry_fingerprint(entry),
+        "checkedAt": time.time(),
+    }
+    write_pending_cycle(cycle)
+    done, total = pending_cycle_progress(entries, cycle)
+    print(f"Pending coverage cycle {cycle['cycle']}: completed {candidate_id}; "
+          f"{done}/{total} reviewed", flush=True)
 
 
 def deploy_containers(services=("app", "scraper", "web")):
@@ -261,7 +347,8 @@ def continue_inventory():
         print("Skipped: main checkout is not on main")
         return False
     changed = run("git", "status", "--porcelain=v1").splitlines()
-    if any(line != "?? codex.sh" for line in changed):
+    allowed_untracked = {"?? codex.sh", "?? opencode.sh"}
+    if any(line not in allowed_untracked for line in changed):
         print("Skipped: main checkout has other local changes")
         return False
 
@@ -281,7 +368,6 @@ def continue_inventory():
         return True
     selection = next_inventory_candidate()
     if selection is None:
-        print("No inventory candidate is due for review")
         return False
     candidate, phase = selection
 
@@ -335,10 +421,7 @@ def continue_inventory():
             return False
         commit_count = run("git", "rev-list", "--count", f"{start}..HEAD", cwd=worktree)
         if commit_count == "0":
-            if phase == "coverage-followup":
-                record_second_pass(candidate["id"])
-            else:
-                defer_candidate(candidate["id"])
+            record_pending_cycle(candidate["id"])
             print(f"No increment for {candidate['id']}; trying another candidate")
             return True
         if commit_count != "1":
@@ -357,8 +440,7 @@ def continue_inventory():
             PENDING_DEPLOY.write_text(run("git", "rev-parse", "HEAD", cwd=worktree) + "\n")
         run("git", "fetch", "origin", "main")
         run("git", "merge", "--ff-only", "origin/main")
-        if phase == "coverage-followup":
-            record_second_pass(candidate["id"])
+        record_pending_cycle(candidate["id"])
         print(f"Pushed {run('git', 'rev-parse', '--short', 'HEAD')}")
         if services:
             deploy_containers(services)

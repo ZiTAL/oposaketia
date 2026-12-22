@@ -11,26 +11,31 @@ scriptak ez du push egiten; hurrengo orduko cron-saiakerak berriro probatuko du.
 Modeloa `OPENCODE_INVENTORY_MODEL` ingurune-aldagaiarekin hautatzen da; lehenetsia
 `opencode-go/deepseek-v4.1-flash` da.
 
-`--loop` aukerak iturri bat amaitu ondoren hurrengo iturriarekin jarraitzen du.
-OpenCode CLIa ez bada erabilgarri, saioa gelditzen da; orduko cron-ak berriro
-saiatuko da. Blokeo bakar batek saio osoa babesten du, orduko exekuzioek elkar
-ez zapaltzeko. Akats batek begizta eteten du hurrengo orduko saiakerara arte.
-Lehenik, oraindik berrikusi gabeko `pending` sarrerak aukeratzen dira. Saioak
-aldaketarik egiten ez badu, sarrera 24 orduz atzeratzen da. Lehen berrikuspen
-guztiak amaitzean, bigarren faseak dagoeneko berrikusita baina estaldura
-`pending` duten entitateak lantzen ditu. Deialdi edo oinarri ofizialen aztarnak
-dituztenak lehenesten dira; blokeatutako atariak amaierarako uzten dira.
-Bigarren fasean ez da aldaketa kosmetikorik egiten: deialdi edo agiri berriak
-egiaztatzen badira soilik gehitzen da scraper-a edo eguneratzen da inbentarioa.
-Udalerrien jarraipena erregistro ofizialeko kode eta izenetan oinarritzen da,
-eta hurrenkera hau du: Bizkaia, Gipuzkoa, Araba, Nafarroa, Lapurdi, Behe
-Nafarroa eta Zuberoa. Probintzia zehaztu gabeko udalerriak eta gainerako
-erakundeak hurrenkera horren ondoren lantzen dira. Probintzia berean,
-deialdi edo oinarri ofizialen aztarnak dituztenak lehenesten dira.
-Saiakera bakoitza `~/.local/state/oposaketia/second-pass-candidates.json`
-fitxategian gordetzen da. Sarrera bera ez da 30 egunetan berriro aukeratzen,
-salbu bere berrikuspenaren ebidentzia aldatzen bada. Horrela, bigarren faseak
-ez ditu emaitzarik gabeko bilaketak etengabe errepikatzen.
+`--loop` aukerak pending entitateen estaldura-ziklo aktiboan jarraitzen du,
+OpenCodek huts egin edo hornitzailearen muga jo arte, edo zikloko hautagai
+guztiek berrikuspen-saiakera bat izan arte. Saiakera bat bakarrik osatutzat
+markatzen da OpenCodek garbi amaitu eta, dagokionean, commit-a push egin
+ondoren. OpenCode huts egiten badu, worktreea zikina bada edo push-ak huts
+egiten badu, entitatea ez da osatutzat markatzen eta hurrengo cron-saiakerak
+berriz hartzen du. Blokeo bakar batek saio osoa babesten du, orduko exekuzioek
+elkar ez zapaltzeko.
+
+Zikloaren egoera `~/.local/state/oposaketia/pending-cycle.json` fitxategi
+pribatuan gordetzen da. Ziklo berriak une horretan `pending` dauden entitateak
+hartzen ditu; gero `pending` bihurtzen direnak ere gehitzen dira. Udalerriak
+Bizkaia, Gipuzkoa, Araba, Nafarroa, Lapurdi, Behe Nafarroa eta Zuberoa
+hurrenkeran lantzen dira; ondoren probintzia zehaztu gabeko udalerriak eta
+erakundeak. Deialdi edo oinarri ofizialen aztarnak dituztenak lehenesten dira.
+Zikloak `x/y reviewed` aurrerapena idazten du. Amaitutako berrikuspenaren
+ebidentzia aldatzen bada, entitatea berriro ilaran sartzen da.
+
+Saiakera amaitzeak ez du esan nahi entitatearen estaldura osoa denik edo
+`pending` egoeratik atera daitekeenik. Iturri egokia aurkitzen ez bada,
+blokeatuta badago edo estaldura partziala bada, hori dokumentatu eta entitatea
+`pending` gera daiteke; zikloak berrikuspen-saiakera guztiak egin ondoren
+geldituko da, eta ez du emaitzarik gabeko bilaketa bera orduro errepikatuko.
+`second-pass-candidates.json` aurreko scheduler-aren historia da eta ez du
+ziklo berriko hautaketa blokeatzen.
 
 Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
 OpenCodek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
@@ -41,6 +46,9 @@ eta `/health` erantzuna egiaztatzen du. Datu-basea eta bolumen iraunkorrak ez
 ditu birsortzen. Scraper berriak abioan hasten du lehen bilketa; fitxak bilketa
 amaitutakoan agertzen dira. Akatsa edo saio erdiko muga gertatuz gero, ez da
 push egiten. `codex.sh` fitxategi lokala ukitu gabe mantentzen da.
+Hosteko `scripts/continue-inventory.py` schedulerra aldatzeak ez du edukiontzirik
+berreraikitzea eskatzen; crontabeko hurrengo exekuzioak eguneratutako kodea
+erabiltzen du.
 
 Dokumentazio hutseko berrikuspenek ez dute exekutatzen ari den kodea aldatzen,
 eta ez dute edukiontzirik berreraikitzen. Scraper-aren kodea soilik aldatu bada,

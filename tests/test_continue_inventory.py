@@ -12,7 +12,7 @@ SPEC.loader.exec_module(inventory)
 
 
 def entry(identifier, review=None, status="pending", province=None, entity_type=None):
-    result = {"id": identifier, "status": status}
+    result = {"id": identifier, "status": status, "name": identifier}
     if province is not None:
         result["province"] = province
     if entity_type is not None:
@@ -22,35 +22,40 @@ def entry(identifier, review=None, status="pending", province=None, entity_type=
     return result
 
 
+def cycle(rows, completed=None):
+    return {
+        "cycle": 1,
+        "startedAt": 1_000,
+        "pendingIds": [row["id"] for row in rows if row["status"] == "pending"],
+        "completed": completed or {},
+        "complete": False,
+    }
+
+
+def completed_record(row):
+    return {"fingerprint": inventory.pending_entry_fingerprint(row), "checkedAt": 1_000}
+
+
 class CandidateSelectionTests(unittest.TestCase):
-    def test_unreviewed_entry_precedes_followups(self):
-        rows = [entry("followup", {"officialCallUrl": "https://example.test/call"}),
-                entry("first")]
-        self.assertEqual(inventory.select_inventory_candidate(rows, {}, {}, 1_000),
-                         (rows[1], "first-review"))
-
-    def test_followup_prefers_call_evidence_and_skips_blocked_source(self):
-        rows = [entry("blocked", {"status": "official-site-robots-disallowed"}),
-                entry("source", {"officialEmploymentSourceUrl": "https://example.test/jobs"}),
-                entry("call", {"officialCallUrl": "https://example.test/call"})]
-        self.assertEqual(inventory.select_inventory_candidate(rows, {}, {}, 1_000),
-                         (rows[2], "coverage-followup"))
-
-    def test_recently_deferred_first_review_does_not_block_followup(self):
-        rows = [entry("first"), entry("followup", {"basesUrl": "https://example.test/bases"})]
-        self.assertEqual(inventory.select_inventory_candidate(
-            rows, {"first": 1_000}, {}, 1_001),
-            (rows[1], "coverage-followup"))
+    def test_selects_every_pending_entry_even_if_it_has_a_previous_review(self):
+        rows = [entry("covered", {"officialCallUrl": "https://example.test/call"}),
+                entry("new", {"officialEmploymentSourceUrl": "https://example.test/jobs"})]
+        state = cycle(rows)
+        self.assertIn(inventory.select_inventory_candidate(rows, state),
+                      [(row, "coverage-followup") for row in rows])
 
     def test_municipalities_follow_requested_province_order(self):
         provinces = ["Zuberoa", "Baja Navarra", "Lapurdi", "Navarra",
                      "Araba / Álava", "Gipuzkoa", "Bizkaia"]
-        rows = [entry("municipality-" + str(index), {"officialCallUrl": "https://example.test/call"},
+        rows = [entry("municipality-" + str(index),
+                      {"officialCallUrl": "https://example.test/call"},
                       province=province, entity_type="municipality")
                 for index, province in enumerate(provinces)]
+        state = cycle(rows)
         ranked = sorted([(row, "coverage-followup") for row in rows],
                         key=inventory.candidate_priority)
         self.assertEqual([row["province"] for row, _ in ranked], list(reversed(provinces)))
+        self.assertEqual(inventory.select_inventory_candidate(rows, state), (rows[-1], "coverage-followup"))
 
     def test_bizkaia_municipality_precedes_other_institutions_and_provinces(self):
         rows = [entry("institution-one", {"officialCallUrl": "https://example.test/call"}),
@@ -58,25 +63,71 @@ class CandidateSelectionTests(unittest.TestCase):
                       province="Gipuzkoa"),
                 entry("municipality-bizkaia", {"officialEmploymentSourceUrl": "https://example.test/jobs"},
                       province="Bizkaia")]
-        self.assertEqual(inventory.select_inventory_candidate(rows, {}, {}, 1_000),
+        self.assertEqual(inventory.select_inventory_candidate(rows, cycle(rows)),
                          (rows[2], "coverage-followup"))
 
-    def test_processed_review_waits_until_due_or_evidence_changes(self):
+    def test_completed_entry_is_skipped_until_its_evidence_changes(self):
         row = entry("reviewed", {"officialCallUrl": "https://example.test/call"})
-        previous = {"reviewed": {"fingerprint": inventory.review_fingerprint(row),
-                                 "checkedAt": 1_000}}
-        self.assertIsNone(inventory.select_inventory_candidate([row], {}, previous, 1_001))
-        self.assertEqual(inventory.select_inventory_candidate(
-            [row], {}, previous, 1_000 + inventory.SECOND_PASS_RECHECK_SECONDS),
-            (row, "coverage-followup"))
+        state = cycle([row], {"reviewed": completed_record(row)})
+        self.assertIsNone(inventory.select_inventory_candidate([row], state))
         changed = entry("reviewed", {"officialCallUrl": "https://example.test/new-call"})
-        self.assertEqual(inventory.select_inventory_candidate([changed], {}, previous, 1_001),
+        state = inventory.reconcile_pending_cycle([changed], state, 2_000)
+        self.assertNotIn("reviewed", state["completed"])
+        self.assertEqual(inventory.select_inventory_candidate([changed], state),
                          (changed, "coverage-followup"))
 
-    def test_non_pending_entry_is_not_selected(self):
+    def test_new_pending_entities_are_added_to_the_active_cycle(self):
+        original = entry("original", {"officialCallUrl": "https://example.test/call"})
+        state = cycle([original], {"original": completed_record(original)})
+        new = entry("new", {"officialEmploymentSourceUrl": "https://example.test/jobs"})
+        state = inventory.reconcile_pending_cycle([original, new], state, 2_000)
+        self.assertEqual(state["pendingIds"], ["original", "new"])
+        self.assertEqual(state["cycle"], 1)
+        self.assertEqual(inventory.select_inventory_candidate([original, new], state),
+                         (new, "coverage-followup"))
+
+    def test_completed_cycle_restarts_for_new_or_changed_pending_evidence(self):
+        row = entry("reviewed", {"officialCallUrl": "https://example.test/call"})
+        state = cycle([row], {"reviewed": completed_record(row)})
+        state["complete"] = True
+        new = entry("new", {"officialEmploymentSourceUrl": "https://example.test/jobs"})
+        state = inventory.reconcile_pending_cycle([row, new], state, 2_000)
+        self.assertEqual(state["cycle"], 2)
+        self.assertFalse(state["complete"])
+        self.assertEqual(inventory.select_inventory_candidate([row, new], state),
+                         (new, "coverage-followup"))
+
+    def test_non_pending_entries_count_as_resolved_and_are_not_selected(self):
+        row = entry("connected", {"officialCallUrl": "https://example.test/call"},
+                    status="connected-partial")
+        state = {"cycle": 1, "startedAt": 1_000,
+                 "pendingIds": ["connected"], "completed": {}}
+        self.assertIsNone(inventory.select_inventory_candidate([row], state))
+        self.assertEqual(inventory.pending_cycle_progress([row], state), (1, 1))
+
+    def test_progress_distinguishes_review_attempts_from_remaining_pending(self):
+        first = entry("first", {"officialCallUrl": "https://example.test/call"})
+        second = entry("second", {"officialEmploymentSourceUrl": "https://example.test/jobs"})
+        state = cycle([first, second], {"first": completed_record(first)})
+        self.assertEqual(inventory.pending_cycle_progress([first, second], state), (1, 2))
+        self.assertEqual(inventory.select_inventory_candidate([first, second], state),
+                         (second, "coverage-followup"))
+
+    def test_non_pending_entries_are_never_added_to_the_cycle(self):
         rows = [entry("connected", {"officialCallUrl": "https://example.test/call"},
                       "connected-partial")]
-        self.assertIsNone(inventory.select_inventory_candidate(rows, {}, {}, 1_000))
+        state = inventory.reconcile_pending_cycle(rows, None, 1_000)
+        self.assertEqual(state["pendingIds"], [])
+        self.assertIsNone(inventory.select_inventory_candidate(rows, state))
+
+    def test_scheduler_and_test_changes_do_not_rebuild_application_containers(self):
+        self.assertEqual(inventory.services_for_changes(
+            ["scripts/continue-inventory.py", "tests/test_continue_inventory.py",
+             "docs/inventory/automation.md"]), ())
+        self.assertEqual(inventory.services_for_changes(["scripts/scrapers/example.ts"]),
+                         ("scraper",))
+        self.assertEqual(inventory.services_for_changes(["src/lib/example.ts"]),
+                         ("app", "scraper", "web"))
 
 
 if __name__ == "__main__":

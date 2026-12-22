@@ -66,14 +66,19 @@ orduro, `:00` minutuan, exekutatzen du sarrera hori OpenCode bidez; `--check-onl
 probak OpenCode CLIa erabilgarri dagoela egiaztatzen du. `oposaketia_scraper_1`
 kontainerra martxan dago: erregistratutako iturriak sei orduko tartearekin
 kontsultatzen ditu. `app`, `web` eta `db` kontainerrak ere martxan eta APIa
-osasuntsu zeuden. Azken commit egiaztatua `c2b8e4a` zen (`tvcp` zerrenda
-orokorra), `main` adarrarekin sinkronizatuta.
+osasuntsu zeuden. `main` adarreko azken scheduler commit-ak OpenCode erabiltzen
+du, eta crontabeko sarrera aktibo dago.
 
-Cron-a gelditu aurretik, haren hautatzaileak ez zuen une horretan berrikuspen
-hautagairik. Bigarren berrikuspenen egoera **tokiko**
-`~/.local/state/oposaketia/second-pass-candidates.json` fitxategian dago;
-orduko lehen berrikuspenen hurrengo epea 2027-01-15 ingurukoa zen. Fitxategi
-hori ez dago Git-en: beste makinan ez da egoera hori automatikoki heredatuko.
+Cron-aren aurreko hautatzaileak 30 eguneko atzerapena aplikatzen zuen bigarren
+berrikuspenen ondoren, eta horregatik `pending` hautagairik gabe geratu zen.
+2026-12-22an erabiltzaileak argitu zuen helburua pending entitate guztiak
+berriz aztertzea dela. Scheduler berriak `~/.local/state/oposaketia/pending-cycle.json`
+egoera lokala erabiltzen du eta zikloan oraindik saiatu gabeko pending entitateak
+aukeratzen ditu; 30 eguneko bigarren berrikuspenen atzerapena ez da hautaketarako
+erabiltzen. Amaitutako berrikuspen-saiakera ez da estaldura osoaren froga:
+entitatea `pending` gera daiteke. Aurreko
+`~/.local/state/oposaketia/second-pass-candidates.json` fitxategia historia
+lokal gisa mantentzen da, baina ez du ziklo berria blokeatzen.
 
 ## Kodearen mapa
 
@@ -84,8 +89,8 @@ hori ez dago Git-en: beste makinan ez da egoera hori automatikoki heredatuko.
 - `scripts/scrapers/`: atari zehatzen parseatzaileak; `scripts/scrape.ts`-k
   lotzen eta datu-basean gordetzen ditu.
 - `scripts/continue-inventory.py`: OpenCode bidezko inbentario-automatizazioa;
-  cron bidez aktibo dago eta hautaketa, aldi baterako worktree, egiaztapena,
-  push eta deploy egiten ditu.
+  cron bidez aktibo dago eta pending estaldura-zikloaren aurrerapena tokiko
+  egoeran gordetzen du, baita hautaketa, worktree, egiaztapena, push eta deploy ere.
 - `src/app/api/v1/`, `src/lib/api/contracts.ts`, `src/lib/api/openapi.ts`:
   API publikoa eta Swagger kontratua.
 - `src/components/sources-view.tsx`, `src/lib/i18n/messages.ts`: «Iturriak»
