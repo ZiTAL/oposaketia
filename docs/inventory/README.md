@@ -318,6 +318,21 @@ enplegurako estekarik aurkitu. [IVAPeko `robots.txt`](https://www.ivap.euskadi.e
 fitxategiak kontsultatutako bideak baimentzen ditu. Udaleko gainerako
 deialdiak eta gaurko lanpostu hutsak ez dira egiaztatu.
 
+2026-12-22ko estaldura-berrikuspenean udal-webgunearen Lana orria, tramiteen
+katalogoa eta iragarki-taulak aztertu ziren. Lana orriak tokiko garapen eta
+enplegu-agentzien kontaktuak baino ez ditu; tramiteen katalogo publikoko 50
+fitxek ez dute hautaketa-prozesurik eta Procesos selectivos kategoriaren
+menuko estekek egoitzako saioa eskatzen dute; tablonaren 20 dokumentuetan eta
+7 iragarkietan ez dago enplegu-deialdirik. IVAPeko bilaketa ofizialak,
+Ayuntamiento de Aulestik iragazita, 2022ko peoi-deialdia eta 2013ko
+Bake-epailearen eta ordezkoaren bi plazen deialdia zerrendatzen ditu; azken
+horren BOB 119/2013 PDFa ez zen lortu kontrol-egiaztapenagatik. Gaur egun ez
+dago emaitza aktiborik. `aulesti` konektore berriak IVAPeko bilaketa ofizial
+hori irakurtzen du (lehen orria; paginazioa `robots.txt` bidez baztertuta) eta
+ficha bakoitzak Aulestiko Udalari dagokiola egiaztatzen du. Estaldura
+partziala da: IVAPen agertzen ez diren udal-ohar edo BOB deialdiak ez ditu
+estaltzen.
+
 ## Mungia: 2023ko modernizazio teknikariaren deialdi zuzendua (2026-12-08)
 
 [Udalaren enplegu-orriak](https://www.mungia.eus/lan-eskaintza-publikoa)
