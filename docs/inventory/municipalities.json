@@ -20341,12 +20341,14 @@
     "name": "Abadiño",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48001",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "abadino"
+    ],
+    "note": "Abadiñoko IVAPeko enplegu publikoko bilaketak udalerria iragazten du, eta estaldura partziala ematen du. 2026ko Conserje deialdia, 2026ko Operario/a de Obras y Servicios, 2025eko Administrativo/a, 2025eko Técnico/a de Euskera, 2024ko Operario de obras y servicios (especialista) eta Técnico/a de Medio Ambiente bi deiak egiaztatu dira; xehetasunak eta mugak employmentPageReview eremuan daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.829Z",
@@ -20357,10 +20359,54 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T13:18:00Z",
-      "url": "https://www.abadiño.org/",
-      "outcome": "official-bulletin-calls-verified-direct-index-unverified",
-      "note": "The municipal homepage and sitemap were retrieved directly (HTTP 200); their inspected links did not expose a usable employment-call index. The municipal robots.txt disallows /tablondocumentos/ and /tablonficheros/. BOE-A-2026-19805 verifies a free-turn Conserje call and cites its bases in Bizkaia bulletin 177/2026; the IVAP official record links directly to BOB II-4842 and reports the application window. BOE-A-2026-20349 and BOE-A-2026-20637 verify internal-promotion calls for four Administrativo/a posts and one Oficial/a Fontanero/a post, citing BOB 182/2026 and 183/2026 for their bases. Existing Euskadi aggregate catalogue matches are partial evidence only. The municipal website's full call coverage and a permitted, stable direct index were not verified; no municipal scraper or new call is added."
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Abadi%C3%B1o,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "abadino"
+      ],
+      "municipalOpeUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/Paginas/default.aspx",
+      "ivapConserjeCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1790231244178/es_def/index.shtml",
+      "conserjeBobUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/16/II-4842_cas.pdf",
+      "conserjeBoeUrl": "https://www.boe.es/boe/dias/2026/09/24/pdfs/BOE-A-2026-19805.pdf",
+      "conserjeBoeSha256": "26ee80db14d42fe0e5029d70c3ed23f19127b6a7856ddb9c150c949886aa8191",
+      "ivapOperario2026CallUrl": "https://www.ivap.euskadi.eus/empleo_publico/operarioa-de-obras-y-servicios/webivap00-a3lanesk/es/",
+      "operario2026BobUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/03/25/II-1509_cas.pdf",
+      "operario2026BoeUrl": "https://www.boe.es/boe/dias/2026/04/03/pdfs/BOE-A-2026-7586.pdf",
+      "operario2026BoeSha256": "d0d3a178f86d8b4db49e11715ff2661b891252f2645cab6f27b7a3a7f040efa6",
+      "ivapAdministrativo2025CallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/abadino_adm_bob135/es_def/index.shtml",
+      "administrativo2025BobUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2025/07/16/II-4440_cas.pdf",
+      "ivapEuskera2025CallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/abadino_euskera/es_def/index.shtml",
+      "euskera2025GeneralBasesUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2022_oferta_publica_empleo/20240801-bases-procesos-selectivos-2024.pdf",
+      "euskera2025SpecificBasesUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2022_oferta_publica_empleo/20250227-bases-euskera-cas.pdf",
+      "ivapOperario2024CallUrl": "https://www.ivap.euskadi.eus/empleo_publico/operario-de-obras-y-servicios-especialista/webivap00-a3lanesk/es/",
+      "operario2024BasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/abadino_peoi/es_def/adjuntos/Abadino_oper_obr.pdf",
+      "operario2024BasesSha256": "e22a8c47816ba1561da9dad09baec9fb72d1ce0027f379758899e06f62cb708c",
+      "operario2024BoeUrl": "https://www.boe.es/boe/dias/2024/11/30/pdfs/BOE-A-2024-24989.pdf",
+      "operario2024BoeSha256": "e2aee1bb50e990d6ac93afcc431aba3e7fa617fc7445f9b972980c13a1606ef0",
+      "ivapMedioAmbiente2024CallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/abadino_tec_medioambiente/es_def/index.shtml",
+      "medioAmbiente2024GeneralBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/abadino_tec_medioambiente/es_def/adjuntos/Bases_generales_Abadino.pdf",
+      "medioAmbiente2024GeneralBasesSha256": "39b842b8695dc29666188109acc0f1df3040edc72b17f3a3edaab02f1947d1c9",
+      "medioAmbiente2024CorrectionBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/abadino_tec_medioambiente/es_def/adjuntos/Bases_Abadino_tec_medio_ambi.pdf",
+      "medioAmbiente2024CorrectionBasesSha256": "687adfe6b7e3b9b9f7e6e159f9d9ade1e03793ccdf35999e1fae5f67d8eeaa0f",
+      "ivapMedioAmbiente2024bCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/abadino_tec_medioam/es_def/index.shtml",
+      "medioAmbiente2024bGeneralBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/abadino_tec_medioam/es_def/adjuntos/Abadino_OINARRI-OROKORRAK-ERDERAZ-.pdf",
+      "medioAmbiente2024bGeneralBasesSha256": "086f528069581c2dd690ee711080939dc4e1b301d98c6e623ac3cce0b9314ad2",
+      "medioAmbiente2024bSpecificBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/abadino_tec_medioam/es_def/adjuntos/Bases_abadino_tec_medio-ambi.pdf",
+      "medioAmbiente2024bSpecificBasesSha256": "e1af10d4bb8639a087f3c60d4eb50584801fe552ef9bb790a86d2170cf15c493",
+      "municipalOpe2026FontaneroBasesUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2026_lan_eskaintza_publikoa/20260924-bases-especificas-convocatoria-plaza-fontanero.pdf",
+      "municipalOpe2026FontaneroBasesSha256": "85fa96cb05b74059f10b9b4bec27586a690a4b96e33b6c750f5e47f2df1d72da",
+      "municipalOpe2026AdminBasesUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2026_lan_eskaintza_publikoa/20260923-bases-especificas-convocatoria-plazas-administrativo.pdf",
+      "municipalOpe2026AdminBasesSha256": "4e17e03ab9372812eee6e9113cac05ab12fc133541e02d28d745ea4147a67016",
+      "municipalOpe2026PlanUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2026_lan_eskaintza_publikoa/20261002-oferta-publica-empleo-2026.pdf",
+      "municipalOpe2026PlanSha256": "79a5a25d5d31df80c821fcfc776a98a1e722f00acf523d5c6bf38991cd2e5f0b",
+      "municipalOpe2026AdminResultUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2026_lan_eskaintza_publikoa/20261211-listado-definitivo-administrativos-tribunal-fecha-examen.pdf",
+      "municipalOpe2026AdminResultSha256": "877dd5e61c3f9a39e35edf95753d4894d7d2000bab354b4bf2149d6499d6bfae",
+      "municipalOpe2026FontaneroResultUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2026_lan_eskaintza_publikoa/20261211-iturgin-ofiziala.pdf",
+      "municipalOpe2026FontaneroResultSha256": "a0fac41aa8ccdaaabf04b667ec53a90bcab80881af49b8765e27d42d8e8ca49f",
+      "municipalOpe2026AdminAppointmentUrl": "https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/2022_oferta_publica_empleo/20261221-karrerako-funtzionarioen-izendapena-administrariak-2.pdf",
+      "municipalOpe2026AdminAppointmentSha256": "34cf13d60baa64b55a557db6a76c922955fbcd999bcbd6eb320f56bd723f707a",
+      "note": "Coverage follow-up on 2026-12-22. The official IVAP public-employment search filtered by sponsor Ayuntamiento de Abadiño returned HTTP 200; the active query with rrhhEndDate.GTE.TODAY returns IVAP's explicit no-results message, so no current Abadiño call is verified as open. Without the end-date filter, the first page (no pagination controls observed) lists ten records and seven distinct processes after dedupe: (1) 2026 Conserje, one free-turn post, 24/09/2026-22/10/2026, BOB 177/2026 II-4842 and BOE-A-2026-19805, whose legacy IVAP card title is stale ('Operario de Obras y Servicios (Especialista)') while its detail heading/content and official bases name Conserje; the BOE PDF was fetched and hashed, confirms 20 working days from 24/09/2026, and the BOB PDF returned an HTML WAF challenge; (2) 2026 Operario/a de Obras y Servicios, one post, 07/04/2026-05/05/2026, BOB 57/2026 II-1509 and BOE-A-2026-7586 (fetched and hashed; one fixed labor post by free concurso-oposición, 20 working days from 03/04/2026), plus a legacy duplicate reporting deadline 04/05/2026 with the same BOB bases; (3) 2025 Administrativo/a, two posts, 28/07/2025-15/08/2025, BOB 135/2025 II-4440, plus a legacy duplicate whose BOB link differs only by query hash and shares the same deadline/title stem; (4) 2025 Técnico/a de Euskera, one post, 08/03/2025-27/03/2025, whose IVAP-linked municipal bases URLs now return SharePoint File Not Found; (5) 2024 Operario de obras y servicios (especialista), one post, 01/12/2024-20/12/2024, BOB 134/2024 correction PDF hosted by IVAP (11 pages, fetched and hashed), plus a legacy duplicate headed peón/peona especialista citing BOB 73/2024 II-1781 and BOE-A-2024-24989 (fetched and hashed; original bases corrected in BOB 134/2024); (6) 2024 Técnico/a de Medio Ambiente, one post, 24/11/2024-13/12/2024, IVAP-hosted general bases BOB 138/2024 (30 pages) and corrected specific bases BOB 218/2024 (10 pages), all fetched and hashed; (7) 2024 Técnico/a de Medio Ambiente, one post, 07/08/2024-26/08/2024, general bases (18 pages) and specific bases BOB 143/2024 (11 pages), all fetched and hashed. Direct BOB PDF URLs on bizkaia.eus returned an HTML WAF challenge, so BOB hashes were not verified; BOE and IVAP-hosted PDFs were retrieved. The municipal Oferta Pública de Empleo index is now verified accessible over HTTPS (HTTP 200; robots.txt allows it and disallows /tablondocumentos/, /tablonficheros/ and /tablonfirma/): it lists 2026 documents for internal-promotion Oficial Fontanero (BOB 183/2026 II-4972) and four Administrativo/a (BOB 182/2026 II-4951), the OPE 2026 plan (BOB 153/2026), definitive admit/exam lists dated 11/12/2026, and a 17/12/2026 BOB appointment of a career Administrativo/a from the 2022 free-turn consolidation process, plus year archives; those PDFs were fetched and hashed above. Its document-list structure mixes plans, bases, results and appointments without structured call metadata or deadlines, so the new recurring abadino source discovers future calls from the official IVAP search only (first page; pagination commands disallowed by robots.txt), validates municipality identity, accepts explicit empty results, reads legacy detail headings and requirements, links official bases, and keeps structured records when legacy duplicates share an official bases URL or deadline and title stem. It does not cover calls published only on the municipal board, BOB or BOE; the municipal OPE document archive remains outside automated coverage. The earlier employmentDiscovery and four-call recordEvidence are historical partial snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
@@ -20369,7 +20415,9 @@
         "euskadi"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Abadi%C3%B1o,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22"
   },
   {
     "id": "municipality-abanto-y-ciervana-abanto-zierbena",

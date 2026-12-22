@@ -1,5 +1,77 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Abadiño: IVAPeko bilaketa ofiziala eta udal-enplegu artxiboa (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Abadi%C3%B1o,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Abadiñora iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian (paginazio-kontrolik
+ageri ez da) hamar erregistro zerrendatzen dira eta deduplikazioaren ondoren zazpi
+prozesu bereizten dira:
+
+- 2026ko **Conserje**, plaza 1, turno librea, 2026-09-24tik 2026-10-22ra, BOB
+  177/2026 II-4842 eta BOE-A-2026-19805. IVAPeko txartel zaharraren izenburua
+  desegokia da ("Operario de Obras y Servicios (Especialista)"), baina fitxaren
+  goiburua eta edukia Conserje dira. BOEko PDFa eskuratu da (SHA-256
+  `26ee80db14d42fe0e5029d70c3ed23f19127b6a7856ddb9c150c949886aa8191`): plaza
+  bat, turno librean, eta eskaerak BOEren argitalpenetik hurrengo 20 lanegunetan.
+- 2026ko **Operario/a de Obras y Servicios**, plaza 1, 2026-04-07tik 2026-05-05era,
+  BOB 57/2026 II-1509 eta BOE-A-2026-7586 (SHA-256
+  `d0d3a178f86d8b4db49e11715ff2661b891252f2645cab6f27b7a3a7f040efa6`): lanpostu
+  laboral finko bat, concurso-oposición librean, 20 lanegun BOEtik. IVAPeko
+  iragarki orokor zaharrak 2026-05-04ko epemuga ematen du BOB oinarri berberekin.
+- 2025eko **Administrativo/a**, plaza 2, 2025-07-28tik 2025-08-15era, BOB 135/2025
+  II-4440; haren iragarki orokor zaharrak BOB esteka bera baina query-hash
+  desberdina du.
+- 2025eko **Técnico/a de Euskera**, plaza 1, 2025-03-08tik 2025-03-27ra.
+  IVAPeko fitxak udalerriko bi oinarri-esteka lotzen ditu, baina biak SharePoint
+  "File Not Found" (404) erantzuten dute egun.
+- 2024ko **Operario de obras y servicios (especialista)**, plaza 1, 2024-12-01etik
+  2024-12-20ra; IVAPek ostatutako BOB 134/2024 zuzenketa-PDFa (11 orri; SHA-256
+  `e22a8c47816ba1561da9dad09baec9fb72d1ce0027f379758899e06f62cb708c`), eta
+  iragarki orokor zaharra peón/peona especialista izenburuarekin, BOB 73/2024
+  II-1781 eta BOE-A-2024-24989 lotuta (SHA-256
+  `e2aee1bb50e990d6ac93afcc431aba3e7fa617fc7445f9b972980c13a1606ef0`).
+- 2024ko **Técnico/a de Medio Ambiente**, plaza 1, 2024-11-24tik 2024-12-13ra;
+  IVAPek ostatutako oinarri orokorrak BOB 138/2024 (30 orri; SHA-256
+  `39b842b8695dc29666188109acc0f1df3040edc72b17f3a3edaab02f1947d1c9`) eta
+  zuzenketako oinarri espezifikoak BOB 218/2024 (10 orri; SHA-256
+  `687adfe6b7e3b9b9f7e6e159f9d9ade1e03793ccdf35999e1fae5f67d8eeaa0f`).
+- 2024ko **Técnico/a de Medio Ambiente**, plaza 1, 2024-08-07tik 2024-08-26ra;
+  oinarri orokorrak (18 orri; SHA-256
+  `086f528069581c2dd690ee711080939dc4e1b301d98c6e623ac3cce0b9314ad2`) eta
+  oinarri espezifikoak BOB 143/2024 (11 orri; SHA-256
+  `e1af10d4bb8639a087f3c60d4eb50584801fe552ef9bb790a86d2170cf15c493`).
+
+Bizkaia.eus-en BOB PDF zuzenek HTML WAF erronka itzuli zuten, beraz haien hashak
+ez dira egiaztatu; BOE eta IVAPek/udalak ostatutako PDFak bai. Udalaren
+[Oferta Pública de Empleo ataria](https://www.xn--abadio-0wa.org/es-ES/Tuayuntamiento/Oferta%20Publica%20de%20Empleo/Paginas/default.aspx)
+orain HTTPS egiaztatuz HTTP 200 erantzuten du, eta `robots.txt`-ek ez du bide hau
+baztertzen (`/tablondocumentos/`, `/tablonficheros/` eta `/tablonfirma/` bai).
+Bertan 2026ko dokumentuak daude: barne-sustapeneko Oficial Fontanero baten
+oinarri espezifikoak (BOB 183/2026 II-4972; SHA-256
+`85fa96cb05b74059f10b9b4bec27586a690a4b96e33b6c750f5e47f2df1d72da`), lau
+Administrativo/a plazaren oinarri espezifikoak (BOB 182/2026 II-4951; SHA-256
+`4e17e03ab9372812eee6e9113cac05ab12fc133541e02d28d745ea4147a67016`), 2026ko
+enplegu-eskaintza plana (BOB 153/2026; SHA-256
+`79a5a25d5d31df80c821fcfc776a98a1e722f00acf523d5c6bf38991cd2e5f0b`), 2026-12-11ko
+behin betiko onartu/examendu-zerrendak (SHA-256
+`877dd5e61c3f9a39e35edf95753d4894d7d2000bab354b4bf2149d6499d6bfae` eta
+`a0fac41aa8ccdaaabf04b667ec53a90bcab80881af49b8765e27d42d8e8ca49f`) eta
+2026-12-17ko BOB 242/2026ko Administrativo/a funtzionarioaren izendapena (SHA-256
+`34cf13d60baa64b55a557db6a76c922955fbcd999bcbd6eb320f56bd723f707a`), urteko
+artxiboekin. Hala ere, dokumentu-zerrenda bat da, planak, oinarriak, emaitzak eta
+izendapenak nahasten dituena, deialdien metadatu eta epemugarik gabekoa; beraz,
+`abadino` konektore berriak IVAPeko bilaketa ofizialari baino ez dio segika (lehen
+orria; paginazioa `robots.txt` bidez baztertuta), udal-identitatea egiaztatzen du,
+IVAPen emaitza-hutsa onartzen du, iragarki orokor zaharretan fitxaren goiburua eta
+baldintzak irakurtzen ditu, oinarri ofizialak lotzen ditu eta egituratua gordetzen
+du dokumentu ofizial bera edo epemuga eta izenburu-erro bera partekatzen dutenean.
+Estaldura partziala da: udal-oharretan, BOBen edo BOEn bakarrik argitaratutako
+deialdiak eta udalaren OPE artxiboko dokumentuak automatizatutako estalduratik
+kanpo geratzen dira. Aurreko 2026-11-27ko berrikuspena eta lau-deialdiko
+`recordEvidence` argazki historikoak dira.
+
 ## Iurreta: IVAPeko bilaketa ofiziala, 2015/2021/2026 deialdiak eta udal-zerrenda (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Iurreta,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
