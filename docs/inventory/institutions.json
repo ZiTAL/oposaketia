@@ -5834,11 +5834,13 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Emploi Territorial atarian 2026ko bi eskaintza itxi eta CDG 64ren lanpostu hutsen adierazpena egiaztatu dira. Aparteko hautaketa-oinarri edo gai-zerrendarik ez da egiaztatu; zuzeneko enplegu-estaldura pending da.",
-    "officialEmploymentUrl": "https://www.emploi-territorial.fr/",
+    "note": "Emploi Territorial atarian 2026ko eskaintza itxiak eta CDG 64ren lanpostu hutsen adierazpena egiaztatu dira. Enplegatzailearen bilaketa ofiziala eta departamenduko bilaketa errepikakorra identifikatu dira; aparteko hautaketa-oinarri edo gai-zerrendarik ez da egiaztatu.",
+    "officialEmploymentUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39071",
     "employmentReview": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-22",
       "status": "official-expired-offers-no-selection-documents",
+      "employerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39071",
+      "recurringDepartmentListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
       "reviewedOfferUrls": [
         "https://www.emploi-territorial.fr/offre/o064260422001025-adjoint-secretaire-comptable",
         "https://www.emploi-territorial.fr/offre/o064260521001714-agent-technique-polyvalent"
@@ -5851,7 +5853,7 @@
       "vacancyDeclarationSha256": "e2a916b96c9821482e9e3529d8a2025a38a704b345b95ec23cf5d2d026356911",
       "portalRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
       "portalRobotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
-      "note": "Both official offer pages and the CDG 64 vacancy-declaration PDF returned HTTP 200 over verified HTTPS using the configured proxy CA. The offers identify the commission as employer and Saint-Jean-Pied-de-Port as workplace, and both display a 2026-06-14 application deadline and an expired status. The CDG 64 PDF records corresponding April 2026 vacancy declarations; it is not a selection-rules document. No separate selection bases or syllabus were verified. The portal's robots.txt excludes /exportoffres/ PDF exports; that route was not fetched. These historical examples do not establish current vacancy absence or complete coverage. No scraper or catalogue record was added."
+      "note": "The official employer link on the expired Gérant du chalet Etxola offer resolves to a reusable employer-filtered listing (search-col=39071), which returned 0 current results on 2026-12-22. The existing registered emploi-territorial scraper starts from the official department 64 listing and filters actual Iparralde workplaces, including Saint-Jean-Pied-de-Port; no duplicate institution scraper was added. The two previously reviewed official offers and CDG 64 vacancy-declaration PDF identify this commission and remain historical evidence. No separate selection bases or syllabus were verified. The portal's robots.txt excludes /exportoffres/ PDF exports; that route was not fetched. The zero-result employer view is a point-in-time observation, not proof of complete coverage or a future vacancy absence."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
