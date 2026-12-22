@@ -5992,13 +5992,14 @@
       "note": "Own institutional website checked; no complete employment coverage is implied."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-03",
-      "status": "official-record-reviewed-no-documented-call",
+      "checkedAt": "2026-12-22",
+      "status": "official-record-reviewed-no-official-call-document",
       "identityUrl": "https://www.communaute-paysbasque.fr/culture-et-loisirs/tourisme-au-pays-basque-qui-fait-quoi",
       "officialSiteUrl": "https://www.en-pays-basque.fr/",
       "statutoryPageUrl": "https://www.en-pays-basque.fr/vie-statutaire/",
       "committeeMinutesUrl": "https://static.en-pays-basque.fr/wp-content/uploads/2025/12/del-365-01072025-annexe-cr-codir-27032025.pdf",
-      "note": "CAPBren orri ofizialak Office de Tourisme Pays Basque erakundearen identitatea eta en-pays-basque.fr webgunea baieztatzen ditu, Bayonneko turismo-bulegotik eta bost udal-bulegoetatik bereizita. Webguneko Vie statutaire orriak 2024ko Recrutement personnel saisonnier erabakia eta 2025eko batzorde-agiriak lotzen ditu. 2025-03-27ko bilera-aktaren 11. orriak 2025eko sasoirako harrera-bulegoetan berrogei bat sasoiko kontratu proposatzeko erabakia jasotzen du; ez da hautagaientzako lanpostu-deialdia, eskabide-epea edo hautaketa-oinarrien agiria. Orri eta PDF horiek web bidez irakurri dira; ingurune honetako zuzeneko HTTPS kontsultak ziurtagiri-katearen balidazioan huts egin du eta robots.txt ezin izan da egiaztatu. Ez da TLS balidazioa saihestu, scraper edo katalogo-fitxarik gehitu, ezta lanposturik eza edo enplegu-estaldura osoa ondorioztatu."
+      "thirdPartyCallUrl": "https://www.tourisme-espaces.com/emplois-stages/56724-l-office-de-tourisme-pays-basque-recherche-un-e-conseiller-ere-en-sejour-pour-un-cdd-saisonnier-6-mois-pour-son-bureau-d-urrugne",
+      "note": "CAPBren orri ofizialak Office de Tourisme Pays Basque erakundearen identitatea eta en-pays-basque.fr webgunea baieztatzen ditu, Bayonneko turismo-bulegotik eta bost udal-bulegoetatik bereizita. Webguneko Vie statutaire orriak 2024ko Recrutement personnel saisonnier erabakia eta 2025eko batzorde-agiriak lotzen ditu. 2025-03-27ko bilera-aktaren 11. orriak 2025eko sasoirako harrera-bulegoetan berrogei bat sasoiko kontratu proposatzeko erabakia jasotzen du; ez da hautagaientzako deialdia. Emplois Espaces hirugarrenaren guneak bulegoak proposatutako Urrugneko 2024ko sasoiko lan-eskaintza argitaratzen du, baina kontratazioa itxita dago eta ez da enplegatzailearen webguneko deialdi-agiri ofizialik egiaztatu. 2026-12-22an enplegatzailearen robots.txt eta orri-sitemapak curl bidez irakurri dira; sitemap horietan ez da enplegu edo kontratazio orririk aurkitu. Python requests bidezko HTTPS kontsultak ziurtagiri-katearen balidazioan huts egiten du oraindik. Ez da TLS balidazioa saihestu. Ez da etorkizuneko deialdiak aurkitzeko zerrenda ofizial berrerabilgarririk egiaztatu; ez da scraper edo katalogo-fitxarik gehitu, ezta estaldura osoa ondorioztatu."
     }
   },
   {

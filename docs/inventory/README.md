@@ -10178,6 +10178,16 @@ eta ez dute etorkizuneko edukia aldatuko ez denik bermatzen.
 
 ## Office de Tourisme Pays Basque: sasoiko kontratazioaren berrikuspena (2026-12-03)
 
+2026-12-22ko jarraipenean, [Emplois Espaceseko iragarkiak](https://www.tourisme-espaces.com/emplois-stages/56724-l-office-de-tourisme-pays-basque-recherche-un-e-conseiller-ere-en-sejour-pour-un-cdd-saisonnier-6-mois-pour-son-bureau-d-urrugne)
+Office de Tourisme Pays Basquek proposatutako Urrugneko 2024ko sasoiko
+lanpostua dokumentatzen du. Hautagaitza-epea amaituta dago; iragarkia
+hirugarrenaren gunean dago eta ez da enplegatzailearen webguneko deialdi-agiri
+ofizialik egiaztatu. Enplegatzailearen `robots.txt` eta orri-sitemapak `curl`
+bidez irakurri dira; sitemap horietan ez da enplegu-orri edo kontratazio-orri
+berrerabilgarririk aurkitu. Python `requests` bidezko HTTPS balidazioak huts
+egiten du oraindik. Ez da etorkizuneko deialdiak aurkitzeko zerrenda ofizialik
+egiaztatu; scraper eta katalogo-fitxa gehitu gabe mantendu dira.
+
 [CAPBren orri ofizialak](https://www.communaute-paysbasque.fr/culture-et-loisirs/tourisme-au-pays-basque-qui-fait-quoi)
 Office de Tourisme Pays Basque erakundea eta haren
 [webgunea](https://www.en-pays-basque.fr/) identifikatzen ditu; Bayonneko
