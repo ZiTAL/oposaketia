@@ -5470,7 +5470,7 @@
     "province": null,
     "reportLine": 55,
     "status": "pending",
-    "note": "Estatuko oposizioen egutegi ofiziala eta enplegu-atari publikoa egiaztatu dira. Egutegiko adibideak deialdiaren agiri ofiziala dauka, baina ez du Iparraldeko lanposturik identifikatzen; atariak hiru funtzio publikoetako eskaintzak biltzen ditu. Ez da lurralde honi esleitzeko moduko deialdi eta hautaketa-agiri bikoterik egiaztatu; zuzeneko estaldura pending da.",
+    "note": "Estatuko oposizioen egutegi ofiziala eta enplegu-atari publikoa egiaztatu dira. Egutegiko adibideak deialdiaren agiri ofiziala dauka, baina ez du Iparraldeko lanposturik identifikatzen. Atariaren 64 departamenduko bilaketan Baionako Estatuko lanpostu bat eta bere PDF ofiziala egiaztatu dira; lehendik dagoen choisir-public konektoreak bilaketa hori erabiltzen du. Lanpostu-eskaintza ez da oposizio-deialdia, eta ez du hautaketa-oinarririk edo temariorik; zuzeneko estaldura pending da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5479,13 +5479,15 @@
     },
     "employmentPageReview": {
       "url": "https://www.fonction-publique.gouv.fr/devenir-agent-public/calendrier-general-concours",
-      "checkedAt": "2026-12-04",
-      "status": "official-national-sources-reviewed-no-local-call",
+      "checkedAt": "2026-12-22",
+      "status": "official-local-vacancy-verified-no-selection-bases",
       "publicJobsReferralUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/R51187",
       "publicJobsPortalUrl": "https://choisirleservicepublic.gouv.fr/",
       "exampleCalendarUrl": "https://www.fonction-publique.gouv.fr/devenir-agent-public/calendrier-general-concours/ingenieurs-de-la-statistique-de-leconomie-et-de-la-donnee-stagiaires-1",
       "exampleOpeningOrderUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160128",
-      "note": "The official civil-service calendar says it gathers state-service concours notices and opening orders published in the Journal officiel; ministry-specific forecasts are separate and indicative. The reviewed 2027 INSEE engineering concours page links to its Légifrance opening order, but neither establishes an Iparralde post or workplace. The calendar page states an 11 January 2027 23:59 closing time while its registration text and the opening order state 17:00; no deadline is imported from this example. Service-Public points to Choisir le service public for job offers; that portal covers all three branches of the French public service and its Pyrénées-Atlantiques department filter also includes places outside Iparralde. No locally attributable call with its official selection documents was verified for this umbrella institution, so no scraper or catalogue record was added. Pending does not imply absence of vacancies or full coverage."
+      "localOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-du-bureau-des-securites-reference-MINT_BA064ATA-130078/",
+      "localOfferDocumentUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-mint_ba064ata-130078/1797710760/chef-du-bureau-des-securites-choisir-le-service-public.pdf",
+      "note": "The official civil-service calendar gathers state-service concours notices and opening orders published in the Journal officiel; ministry-specific forecasts are separate and indicative. The reviewed 2027 INSEE engineering concours page links to its Légifrance opening order, but neither establishes an Iparralde post or workplace. The calendar page states an 11 January 2027 23:59 closing time while its registration text and the opening order state 17:00; no deadline is imported from this example. Service-Public points to Choisir le service public for job offers across all three branches. On 22 December 2026 its reusable Pyrénées-Atlantiques search included offer MINT_BA064ATA-130078, Chef du bureau des sécurités, from the Préfecture des Pyrénées Atlantiques at the Sous-préfecture de Bayonne. The linked four-page official offer PDF confirms the Bayonne workplace and 1 March 2027 application deadline. This is a vacancy open to civil servants and contract workers, not an examination announcement; its PDF repeats the offer and points to a general ministry application form, without selection bases or syllabus. The already registered choisir-public scraper discovers geographically explicit Iparralde offers from that department search; its coverage is partial because the filter also includes Béarn and excludes offers without a named local workplace. No separate umbrella scraper or institution-specific catalogue record was added. Pending does not imply absence of vacancies or full coverage."
     }
   },
   {
