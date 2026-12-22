@@ -6531,10 +6531,10 @@
     },
     "employmentPageReview": {
       "url": "https://recrute.francetravail.org/offre-de-emploi/liste-offres.aspx?changefacet=1&facet_JobDepartment=10569&facet_JobRegion=-4142&mode=layer&showSearchUrl=1",
-      "status": "bayonne-filter-empty-direct-https-unverified",
-      "checkedAt": "2026-12-03",
+      "status": "bayonne-filter-empty-rss-feed-inaccessible",
+      "checkedAt": "2026-12-22",
       "officialSourceUrl": "https://www.francetravail.org/accueil/rejoignez-nous/processus-de-recrutement-et-conseils-pour-le-reussir.html",
-      "note": "France Travail's recruitment guide identifies recrute.francetravail.org as its own job portal. A web-readable Bayonne agency filter showed zero results on this review, while the national portal had offers elsewhere. Direct verified-HTTPS requests to the guide, portal and both robots.txt endpoints failed certificate validation (unable to get local issuer certificate). Robots rules, individual Iparralde calls and official supporting documents could not be verified directly. The empty Bayonne filter is a point-in-time observation, not proof of no vacancies in Iparralde or complete coverage. No scraper or call was added."
+      "note": "France Travail's recruitment portal exposes a reusable Bayonne agency search and an RSS link for that search (https://recrute.francetravail.org/handlers/offerRss.ashx?Rss_Department=10569&lcid=1036); its RSS directory also links a national feed. The web-readable Bayonne search still showed zero results on 22 December 2026. Direct verified-HTTPS requests to the search, RSS endpoint and robots.txt still failed certificate validation (unable to get local issuer certificate); the RSS endpoint was also inaccessible through the web reader. Feed contents, robots rules, individual Iparralde calls and official supporting documents could not be verified. The empty filter is a point-in-time observation, not proof of no vacancies or complete coverage. No scraper or call was added."
     }
   },
   {

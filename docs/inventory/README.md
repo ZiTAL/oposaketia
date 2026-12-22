@@ -10332,6 +10332,18 @@ saihestu. Ezin izan dira zuzenean egiaztatu robots arauak, Iparraldeko
 deialdi zehatzik edo haren hautaketa-agiri ofizialik. Ez da scraper edo
 katalogo-fitxarik gehitu; erakundea `pending` mantendu da.
 
+2026-12-22ko jarraipenean, [Baionako bilaketak](https://recrute.francetravail.org/Pages/Offre/ListeOffre.aspx?facet_Department=10569&lcid=1036&mode=layer)
+zero emaitza erakusten jarraitzen zuen. Orrialdeak bilaketa horretarako
+[RSS esteka](https://recrute.francetravail.org/handlers/offerRss.ashx?Rss_Department=10569&lcid=1036)
+eskaintzen du; [atariaren RSS direktorioak](https://recrute.francetravail.org/Pages/Offre/ListeRss.aspx)
+eskaintza guztien fluxua ere lotzen du. Fluxu horiek etorkizuneko eskaintzak
+aurkitzeko iturri berrerabilgarriak izan litezke, baina web irakurgailuak
+ezin izan zuen RSS amaierako puntua ireki. Zuzeneko HTTPS kontsultak
+ziurtagiriaren balidazioan huts egiten du oraindik, baita `robots.txt`-rako
+eta RSS amaierako punturako ere (`unable to get local issuer certificate`). Ez dira fluxuaren edukia,
+robots arauak edo Iparraldeko deialdi eta agiri ofizialak egiaztatu. Ez da
+scraperrik edo katalogo-fitxarik gehitu.
+
 ## Préfecture des Pyrénées-Atlantiques: Paueko fitxa eta eskualdeko muga (2026-12-03)
 
 [Prefekturaren kontratazio-orriak](https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours)
