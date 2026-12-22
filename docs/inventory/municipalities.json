@@ -22275,12 +22275,14 @@
     "name": "Gautegiz Arteaga",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48041",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gautegiz-arteaga"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Gautegiz Arteaga soilik iragazten du; estaldura partziala da, IVAPen ez da Gautegiz Arteagako deialdirik edo gaur egungo deialdirik egiaztatu, eta 2012ko hondartzainaren ohar historikoa eta BOEko deialdi historikoak ez dira konektorearen bidez estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
@@ -22291,10 +22293,22 @@
       "candidates": [],
       "error": "fetch failed"
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gautegiz%20Arteaga,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-08",
-      "url": "https://www.gautegizarteaga.eus/eu-ES/Albisteak/Orriak/Convocatoriaparalacontrataciondeunhondartzaina.aspx",
-      "outcome": "historical-municipal-notice-selection-documents-unavailable",
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gautegiz%20Arteaga,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "gautegiz-arteaga"
+      ],
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Gautegiz%20Arteaga;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "municipalHomepageUrl": "https://www.gautegizarteaga.eus/es-ES/Paginas/default.aspx",
+      "municipalEmploymentUrl": "https://www.gautegizarteaga.eus/es-ES/Servicios/Empleo/Paginas/default.aspx",
+      "municipalRobotsUrl": "https://www.gautegizarteaga.eus/robots.txt",
+      "municipalRobotsSha256": "df831a6052eae2f2996b4f3322443cbedffc39ade4f5953aa45f3443198e19de",
+      "municipalSitemapUrl": "https://www.gautegizarteaga.eus/sitemap0.xml",
+      "municipalSitemapSha256": "21147672cd0bdcb21c30b77fccc4185f4b01df1c0cfcb6e59a46909aae8ea3af",
       "municipalPageSha256": "f1b1ba7a22f81ce91aec01f064586fe54511f2883f89b9c65fd1447a5623b063",
       "noticeUrl": "https://www.gautegizarteaga.eus/es-ES/Noticias/Documents/Bandoa%201.pdf",
       "noticeSha256": "22830ad2bb2766ba71293c9783a989d5ff620500b6b89021612e65d32d853616",
@@ -22302,8 +22316,8 @@
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-2741",
         "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-9490"
       ],
-      "coverageFollowupAt": "2026-12-16",
-      "note": "The directory-listed www.gautegizarteaga.com failed TLS certificate verification. The municipal www.gautegizarteaga.eus site, robots.txt, sitemap and linked one-page PDF returned HTTP 200 with TLS verification active; robots.txt does not disallow the reviewed paths. The municipal news page and scanned mayoral notice verify a historical 2012 seasonal Kanalape beach attendant hiring notice, dated 13 April 2012. The notice directs applicants to submit by 30 April 2012 and says service conditions and evaluation criteria are available only in the municipal offices; those selection documents were not available online for verification. The 18 November 2025 municipal page titled 'Convocatoria' is for a council meeting, not employment. In the 16 December 2026 follow-up, the accessible municipal sitemap listed no 2026 staff-selection page; its 2026 'convocatoria' news item concerns subsidies. Official BOE-A-2003-2741 verifies historical calls for an Auxiliar Administrativo and an Operario de Funciones Múltiples, with bases cited in BOB 249/2002; BOE-A-2010-9490 verifies a Dinamizador Social call, with bases cited in BOB 90/2010. Both BOE pages returned HTTP 200, but the cited full bases were not verified from an official source in this review. These old calls and the 2012 notice are closed. No dedicated employment listing or verifiable current municipal selection call was found in the accessible sitemap or official-source search, and no scraper or call record is added. This review does not establish that the municipality has no current vacancies."
+      "coverageFollowupAt": "2026-12-22",
+      "note": "Coverage follow-up on 2026-12-22. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Gautegiz Arteaga returned HTTP 200. Both the active query with rrhhEndDate.GTE.TODAY and the all-time query without the end-date filter returned IVAP's explicit no-results message on 22 December 2026, so no current or historical Gautegiz Arteaga call is recorded in IVAP and no current call is verified. The new recurring gautegiz-arteaga source reads that filtered IVAP search (first page only; robots.txt disallows pagination commands), validates the Ayuntamiento de Gautegiz Arteaga identity without matching the separate municipalities of Artea or Arteaga, accepts the explicit empty result, will parse future listing windows, places and detail pages, reads legacy generic headings and requirements where present, upgrades approved HTTP official document links to HTTPS, and deduplicates matching legacy/structured records while keeping distinct posts that share bases separate. It covers only IVAP records, not calls published exclusively on the municipal site, notice board, BOB or BOE. On 22 December 2026 the municipal www.gautegizarteaga.eus site still returned HTTP 200 with TLS verification active; robots.txt allows the reviewed public paths and sitemap0.xml contains 500 URLs. The directory-listed www.gautegizarteaga.com fails verified HTTPS with a SharePoint login 401, while plain HTTP redirects to the official .eus site. The municipal Servicios/Empleo page links only external employment services (IVAP, Lanbide, Bizkaia and SEPE) and has no local call listing. No dedicated municipal employment-call listing was found in the accessible sitemap or site. Its news sections include the previous historical 2012 seasonal Kanalape beach-attendant notice, a 2014 summer-hiring notice and a 2014 Consorcio de Aguas de Busturialdea pool notice, all closed and not a reusable municipal employment listing. The previous 8 December 2026 review, the 16 December 2026 follow-up, the 2012 notice, the historical BOE-A-2003-2741 and BOE-A-2010-9490 notices, the November employmentDiscovery timeout and the zero-call recordEvidence remain historical partial snapshots. This review does not establish that the municipality has no current vacancies."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
