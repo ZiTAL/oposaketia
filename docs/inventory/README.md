@@ -6866,6 +6866,17 @@ Udalaren [`robots.txt`](http://www.legarda.es/robots.txt) fitxategiak (HTTP 200;
 
 ## Montejurrako Mankomunitatea: webgunearen erronka eta enplegatzailearen bereizketa
 
+2026-12-22ko jarraipenean [enplegu-eskaintzen zerrenda ofiziala](https://www.montejurra.com/empleo-ofertas/)
+eta haren [2.](https://www.montejurra.com/empleo-ofertas/page/2/) eta
+[3.](https://www.montejurra.com/empleo-ofertas/page/3/) orriak bilatzailearen
+indizean aurkitu dira. Indizean ikusgai dauden 2023-2026ko eskaintzek
+**Servicios de Montejurra S.A.** edo **SERTECMA S.L.** izendatzen dituzte
+enplegatzaile; ez dute Mankomunitatearen beraren plaza egiaztatzen. Zerrendaren
+zuzeneko HTTPS kontsultak HTTP 202ko reload erronka itzuli du (1.484 byte;
+SHA-256: `e335258f89edab80e54a2637101fe344b9ca6401d50dda6289130bcbb6668824`).
+Indizea ez da zuzeneko scraper baten oinarria, eta ez da Mankomunitatearen
+deialdi berririk edo hautaketa-agiri ofizialik egiaztatu. Ez da scraper gehitu.
+
 2026-12-01ean [mankomunitatearen webguneak](https://www.montejurra.com/),
 [`robots.txt` fitxategiak](https://www.montejurra.com/robots.txt) eta bilatzailean
 ageri diren hiru enplegu-fitxek (`/tecnico_ot/`,
