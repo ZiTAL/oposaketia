@@ -6648,15 +6648,17 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Gizarte Segurantzaren enplegu-atari ofiziala eta EAEko TGSSko lanpostuak jasotzen dituen BOEko lehiaketa egiaztatu dira. Lehiaketa funtzionarioen lanpostu-hornidurarako da, ez sarbide libreko hautaketa. Ez da EAEko TGSSko destino zehatza eta sarbide libreko hautaketa-agiriak dituen deialdirik egiaztatu; lurralde-estaldura egiaztatzeko dago.",
+    "note": "BOE-A-2025-19228 sarbide libreko M2 Erizaintzako deialdiaren III. eranskinak TGSSko Bizkaiko lanpostu bat jasotzen du. Deialdi historikoa da, eta ez da TGSS/EAEko etorkizuneko deialdiak aurkitzeko zerrenda ofizial berrerabilgarririk egiaztatu; estaldura osatu gabe dago.",
     "employmentReview": {
-      "checkedAt": "2026-12-04",
-      "status": "official-general-source-verified-no-territorial-public-entry-call",
+      "checkedAt": "2026-12-22",
+      "status": "official-territorial-public-entry-call-verified-no-reusable-tgss-listing",
       "officialSourceUrl": "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/9950",
       "ministrySourceUrl": "https://www.inclusion.gob.es/web/oposicionesseguridadsocial",
       "mobilitySourceUrl": "https://inclusion.gob.es/movilidad-funcionarios",
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3113",
-      "note": "The Social Security public-employment portal lists national corps and process pages, not a TGSS/Euskadi-specific public-entry vacancy list. The ministry's recruitment page likewise describes national corps and its 2026 public-employment offer as upcoming calls. BOE-A-2026-3113 (published 2026-02-11) is an official general competition for provision of Social Security Administration posts; its annex lists TGSS destinations in Araba/Álava, Bizkaia and Gipuzkoa, and its participation bases address existing civil servants. The ministry lists this proceeding under civil-servant mobility. Those posts therefore do not establish an open-entry TGSS call. No public-entry call with official selection documents and an explicit TGSS destination in Euskadi was verified in this bounded review. No call, deadline, qualification or syllabus was imported; absence of vacancies and full coverage are not inferred."
+      "publicEntryDocumentUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-19228",
+      "followupDocumentUrl": "https://inclusion.gob.es/documents/20121/7420502/NOTA%2BINFORMATIVA%2Bfirma%2Bcontratos%2Btgss.pdf/d4a9e471-7dcc-4195-db1a-556f13ff929f",
+      "note": "The Social Security public-employment portal and ministry recruitment page list national corps/processes, not a TGSS/Euskadi-specific discovery listing. A previously missed historical open-entry call is verified: BOE-A-2025-19228, published 2025-09-29, calls an M2 nursing selection process for permanent labour staff; Annex III row 35 names Tesorería General de la Seguridad Social and Bizkaia as the province/locality (post ISM009). The ministry's TGSS contract-signing notice identifies Bizkaia among destination offices for successful applicants. This is one completed process, not a reusable TGSS listing or evidence of current vacancies. The earlier BOE-A-2026-3113 competition covers mobility of existing civil servants, not open entry. No TGSS/Euskadi-specific official listing able to discover future calls was verified; no recurring scraper was added and complete coverage is not claimed."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
