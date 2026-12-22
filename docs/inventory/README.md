@@ -10776,6 +10776,19 @@ ez du lanposturik eza edo deialdi guztien estaldura frogatzen.
 
 ## AEAT: estatuko deialdia eta Euskadiko lurralde-muga (2026-12-03)
 
+**2026-12-22ko jarraipena.** [AEATen lan-kontratudun langileen deialdien
+zerrendak](https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat.html)
+txanda libreko deialdi berriak eta haien agiri ofizialak lotzen ditu.
+[BOE-A-2025-27151 deialdiaren](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27151)
+V. eranskinean T3 plaza bana ageri da Bizkaian eta Gipuzkoan, Euskal Herriko
+Ordezkaritza Bereziaren barruan. Banaketak ez du plaza horien txanda zehazten;
+deialdiak txanda librea eta barne-sustapena bateratzen ditu. Horregatik,
+`aeat` scraper berrerabilgarriak lurralde-aipamena eta BOEko oinarriak jasotzen
+ditu, baina plazen txanda, baldintzak eta epeak egiaztatzeko uzten ditu.
+[2026ko T3/T5 iragarkiak](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22557)
+ez du Euskadiko plazarik banaketa orientagarrian. Scraper honek ez ditu AEATen
+funtzionarioen OPEak edo azken destinoak estaltzen.
+
 [AEATen enplegu-atari ofizialak](https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html)
 OPEko hautaketa-prozesuak eta langileentzako hornidura-prozesuak bereizten ditu.
 [BOE-A-2026-20167 deialdiak](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20167)
