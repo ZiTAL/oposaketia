@@ -60,13 +60,14 @@ daiteke. `scripts/audit-inventory.ts`-ek katalogoko fitxen presentzia
 zenbatzen du, baina ez du estaldura osoa frogatzen.
 
 **Automatizazioaren bereizketa:** 2026-12-22an erabiltzaileak inbentarioa
-lantzen zuen **cron-a gelditzeko agindu zuen**. `crontab`-etik
-`scripts/continue-inventory.py --loop` sarrera kenduta dago, eta prozesua ez
-zegoen martxan. Ez berrabiarazi baimen berri espliziturik gabe. Bestalde,
-`oposaketia_scraper_1` kontainerra martxan geratu da: dagoeneko erregistratutako
-iturriak sei orduko tartearekin kontsultatzen ditu. `app`, `web` eta `db`
-kontainerrak ere martxan eta APIa osasuntsu zeuden. Azken commit egiaztatua
-`c7ea88b` zen, `main` adarrarekin sinkronizatuta.
+lantzen zuen cron-a gelditzeko agindu zuen, eta geroago esplizituki eskatu zuen
+`scripts/continue-inventory.py --loop` sarrera berriro aktibatzea. Crontab-ak
+orduro, `:00` minutuan, exekutatzen du sarrera hori; `--check-only` probak
+«Codex can work» erantzun zuen berriro aktibatu ondoren. `oposaketia_scraper_1`
+kontainerra martxan dago: erregistratutako iturriak sei orduko tartearekin
+kontsultatzen ditu. `app`, `web` eta `db` kontainerrak ere martxan eta APIa
+osasuntsu zeuden. Azken commit egiaztatua `c2b8e4a` zen (`tvcp` zerrenda
+orokorra), `main` adarrarekin sinkronizatuta.
 
 Cron-a gelditu aurretik, haren hautatzaileak ez zuen une horretan berrikuspen
 hautagairik. Bigarren berrikuspenen egoera **tokiko**
@@ -144,7 +145,9 @@ hori ez dago Git-en: beste makinan ez da egoera hori automatikoki heredatuko.
 > deialdi historiko bakarreko konektoreak zerrenda ofizialetatik deialdi
 > berriak aurkitzen dituzten konektoreekin, Bizkaia → Gipuzkoa → Araba →
 > Nafarroa → Lapurdi → Behe Nafarroa → Zuberoa hurrenkeran. Egin urrats
-> egiaztatu bakoitzeko commit eta push `zital` nortasunarekin. **Ez aktibatu
-> inbentarioaren cron-a erabiltzaileak berriro eskatu arte.** Mantendu
-> webgunearen anonimotasuna, API ingelesez, interfazearen hiru hizkuntzak
-> eta iturri historikoen fitxak. Ez ukitu jarraitu gabeko `codex.sh`.
+> egiaztatu bakoitzeko commit eta push `zital` nortasunarekin. Inbentarioaren
+> cron-loopa (`scripts/continue-inventory.py --loop`) 2026-12-22an berriro
+> aktibatu zen erabiltzailearen baimen esplizituarekin; ez gelditu ez birkonfiguratu
+> baimen berririk gabe. Mantendu webgunearen anonimotasuna, API ingelesez,
+> interfazearen hiru hizkuntzak eta iturri historikoen fitxak. Ez ukitu
+> jarraitu gabeko `codex.sh`.
