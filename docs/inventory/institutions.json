@@ -6818,7 +6818,7 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-22",
       "status": "central-age-source-verified-no-attributable-call",
       "officialIdentityUrl": "https://administracion.gob.es/espanaadmon/quienesquien/ficha-unidad-organica?selectorServicio=organigramasEstructurasDirectorios&selectorget=EA0040664",
       "officialIdentitySha256": "75d30f169f651d77696f3d8829b45f64b7335002a623bd62dd95db42f2d41545",
@@ -6829,8 +6829,11 @@
       "searchGuideSha256": "38637693d1e764da408f12d6dc1b260fa139651b620af4b336bd2a7f23f5636a",
       "robotsUrl": "https://administracion.gob.es/robots.txt",
       "robotsSha256": "11f0474727ab03f5782e76638d659aebcd1e1d918d32fbe6fa97b3b68429056d",
-      "ministryPageUrl": "https://mpt.gob.es/portal/delegaciones_gobierno/delegaciones/navarra.html",
-      "note": "The official DIR3 page identifies this Navarra delegation as an AGE administrative unit in Pamplona. The official state employment search and its guide were retrieved directly over verified HTTPS (HTTP 200); the guide describes AGE calls and geographic filters, which do not by themselves establish this unit as the hiring body. No call attributable to the delegation with its official selection documents was verified. The ministry's delegation page failed TLS certificate validation in this environment, and administracion.gob.es robots.txt restricts automated access by visit time and rate. No scraper or catalog call was added. This review does not prove vacancy absence or complete employment coverage."
+      "ministryPageUrl": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/navarra",
+      "ministryPageSha256": "447aedeb2a82e68d4626d72b6db6e27d496c00e9",
+      "serviceCharterUrl": "https://mptmd.gob.es/content/dam/mpt/delegaciones_gobierno/delegaciones/navarra/servicios/Carta-de-Servicios/NAVARRA_CARTA_SERVICIOS.pdf",
+      "serviceCharterSha256": "213224e76787b32a8cbe5ad39f48e7661e7f07ddd6da21a884824561b1e7016f",
+      "note": "The official DIR3 page identifies this Navarra delegation as an AGE administrative unit in Pamplona. The official state employment search and its guide were retrieved directly over verified HTTPS (HTTP 200); the guide describes AGE calls and geographic filters, which do not by themselves establish this unit as the hiring body. On follow-up, the ministry moved to mptmd.gob.es: its Navarra delegation page and 2024–2027 service charter both returned HTTP 200 over certificate-verified HTTPS. The delegation page links news, services and a directory, but presents no dedicated recruitment listing; the charter lists services related to employment or emigrants, without presenting recruitment calls. No call attributable to the delegation with its official selection documents was verified. The central search is AGE-wide, and administracion.gob.es robots.txt restricts automated access by visit time and rate. No scraper or catalog call was added. This review does not prove vacancy absence or complete employment coverage."
     }
   },
   {
