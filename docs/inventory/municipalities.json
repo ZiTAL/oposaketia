@@ -22157,20 +22157,27 @@
     "name": "Getxo",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48044",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "getxo"
+    ],
+    "note": "Getxoko Udalaren OPE atari ofizialeko bost zerrendetatik (udal nagusia, musika eskola, Getxo Kirolak, Residencia Municipal eta Getxo Kultura) prozesuak automatikoki jasota; estaldura partziala. Zerrenden hurrengo orriak eta PDFen deskarga postback ASP.NET bidez egiten dira eta errore-orria itzultzen dute; beraz, epe, baldintza eta gai-zerrendak ez dira automatikoki egiaztatzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.835Z",
     "websiteFromDirectory": "www.getxo.eus",
     "employmentDiscovery": {
-      "status": "no-link-found",
-      "checkedAt": "2026-11-18T08:21:23.404Z",
-      "candidates": []
+      "status": "candidates-found",
+      "checkedAt": "2026-12-22T16:11:36Z",
+      "candidates": [
+        {
+          "title": "Oferta Pública de Empleo del Ayuntamiento (OPE)",
+          "url": "https://eudala.getxo.eus/OPE/MenuOPE.aspx?ChangeIdioma=CA&OpcionMNU_Llamado=534"
+        }
+      ]
     },
     "employmentPageReview": {
       "reviewedAt": "2026-12-16",
@@ -22184,7 +22191,9 @@
       "boeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15700",
       "administrativeBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/03/04/II-1003_cas.pdf",
       "specialistBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/03/04/II-997_cas.pdf",
-      "note": "The municipal transparency page links to the official OPE portal, whose current-processes table still lists 30 entries across three pages; 'vigentes' does not mean applications remain open. The municipal document table for code 02131 identifies 'Bases reguladoras y convocatoria' dated 4 March 2026, but exposes its download through an ASP.NET image-button postback rather than a stable document URL. The official BOE notice BOE-A-2026-15700 verifies a 2026 Getxo call for 25 Operario/a Especialista posts and 34 Administrativo/a posts (29 general and five disability-reserved), referring to BOB 43 of 4 March 2026. IVAP independently lists the same 59 posts with an application period of 20 July to 17 August 2026 and links separate BOB bases PDFs. Those PDFs returned a human-verification challenge rather than PDF bytes in this worktree; a municipal document postback redirected to an error page. TLS-verified requests to the municipal portal failed certificate-chain verification in this environment, while an exploratory request with verification disabled returned the document table. The bases, individual requirements and syllabus could not be independently checked, so no municipal scraper was added. The existing 19 Euskadi catalogue matches show partial presence only and do not establish full OPE coverage. Recheck the bases and document download before adding a source."
+      "note": "The municipal transparency page links to the official OPE portal, whose current-processes table still lists 30 entries across three pages; 'vigentes' does not mean applications remain open. The municipal document table for code 02131 identifies 'Bases reguladoras y convocatoria' dated 4 March 2026, but exposes its download through an ASP.NET image-button postback rather than a stable document URL. The official BOE notice BOE-A-2026-15700 verifies a 2026 Getxo call for 25 Operario/a Especialista posts and 34 Administrativo/a posts (29 general and five disability-reserved), referring to BOB 43 of 4 March 2026. IVAP independently lists the same 59 posts with an application period of 20 July to 17 August 2026 and links separate BOB bases PDFs. Those PDFs returned a human-verification challenge rather than PDF bytes in this worktree; a municipal document postback redirected to an error page. TLS-verified requests to the municipal portal failed certificate-chain verification in this environment, while an exploratory request with verification disabled returned the document table. The bases, individual requirements and syllabus could not be independently checked, so no municipal scraper was added. The existing 19 Euskadi catalogue matches show partial presence only and do not establish full OPE coverage. Recheck the bases and document download before adding a source.",
+      "followupAt": "2026-12-22",
+      "followupNote": "TLS-verified official portal requests now returned HTTP 200 in this worktree. The current-process tables are directly addressable by organism: AG 30 entries over three pages (first page 10 accessible), ME 3, GK 1, RM 9 and AC 2. Each accessible row gives code, job title, OPE year, publication date and printed deadline; the linked documentacion.aspx?IdCod=...&o=... page returns HTTP 200 for the sampled codes across all five organisms and lists the official document rows, including code 02131's bases dated 04/03/2026, BOE notice dated 18/07/2026 and later exercise/results notices through 22/12/2026. The ASP.NET postback for pagination and for every document download still redirects to ErrorPersonalizado.aspx, and the BOB bases PDFs still return an HTML challenge instead of PDF bytes, so bases, individual requirements and syllabus remain unverified. The recurring getxo scraper reads the first accessible page of each of the five official current-process tables and each call's document page. It can discover future calls because new rows are published first on each page, but it cannot retrieve the remaining pages of AG or download documents; status is based on the printed deadline and visible document phases. On this review RM 00021 and 00022 show 31/12/2026 while older rows remain listed despite past deadlines. This does not establish complete OPE coverage or replace review of the bases."
     },
     "recordEvidence": {
       "auditedAt": "2026-12-08T08:48:36.801Z",
