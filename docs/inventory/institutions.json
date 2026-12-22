@@ -2105,6 +2105,15 @@
       "ownSiteUrl": "https://basquetrade.spri.eus/",
       "ownSiteResponseSha256": "c88f587092183d2db1b75df267161ed1642b73a468275059b7058cfec4be1543",
       "note": "Euskadiko fitxa ofizialak Agencia Vasca de Internacionalización-Basque Trade & Investment, S.A. (AVI-BTI) eta A95903027 IFZa identifikatzen ditu. IVAPen orriak Gestor/a Jurídico y de Programas lanpostu bakarreko aldi baterako lan-eskaintza argitaratzen du Bilbon, 2026-06-16tik 2026-06-26ra. Orri horretako 'Bases' atalak 'Información de la oferta' izeneko Lanbideko esteka du, ez hautaketa-oinarrien agiri bereizi bat; estekaren orriaren erantzunak Lanbide izenburua bakarrik erakusten du HTML ikusgarrian. Basque Traderen webgunearen eta robots.txt fitxategiaren HTTPS erantzunek 'Request Rejected' diote (HTTP 200); ez dira enplegu-iturri irakurgarri gisa hartu. Euskadiko eta IVAPeko robots.txt fitxategiek kontsultatutako bideak baimentzen dituzte. Deialdiaren baldintza zehatzak eta erakundearen gainerako deialdien estaldura egiaztatzeko daude; ez da scraper edo fitxarik gehitu eta ez da gaur egungo eskaintzarik eza ondorioztatzen."
+    },
+    "employmentPageReview": {
+      "checkedAt": "2026-12-22",
+      "status": "shared-listing-partial-coverage",
+      "sourceUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+      "listingSha256": "3ea9070f95233be3e8dd68c6244a29431ed2e2a93af7b5388cce3ac4684653be",
+      "additionalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/project-manager-brasil-sao-paulo/webivap00-a3lanesk/es/",
+      "additionalCallSha256": "626f4f591a066c5f0f5361fd26477364424315c7a8aa80732660cdcbaccbac9f",
+      "note": "IVAPen enplegu-atariko 'Ofertas de empleo' esteka deialdi berriak aurki ditzakeen bilaketa orokor batera doa; dagoen ivap scraperra scripts/recurring-sources.ts fitxategian erregistratuta dago eta lehen emaitza-orria irakurtzen du. Orrialdekatzea robots.txt fitxategiak mugatzen du; ez dago Basque Traderako iragazki edo estaldura oso egiaztaturik. IVAPeko beste fitxa ofizial batek Basque Traderen Brasil-Sao Pauloko zuzendari plaza bakarreko kontratu mugagabearen eskaintza jasotzen du, 2026-07-28tik 2026-08-28ra. Fitxako 'Bases' estekak kanpoko izen-emate orrira eramaten du, ez hautaketa-oinarrien agiri bereizi batera. Basque Traderen webgunea orain irakurgarria da, baina ez da langile-hautaketako zerrenda ofizial berrerabilgarririk identifikatu. Ez da scraper bereizirik gehitu; deialdi historikoek ez dute estaldura osoa frogatzen."
     }
   },
   {

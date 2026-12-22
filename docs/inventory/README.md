@@ -9435,6 +9435,21 @@ estalduraren egiaztapena falta dela adierazten du, ez eskaintzarik eza.
 izenarekin parekatutako fitxarik; horrek ez du IVAPeko eskaintza historikoa
 ezeztatzen.
 
+2026-12-22ko jarraipenean, [IVAPen enplegu-atariak](https://www.ivap.euskadi.eus/empleo-ivap/)
+«Ofertas de empleo» bilaketa orokorra lotzen du (lehen emaitza-orria HTTP 200;
+SHA-256 `3ea9070f95233be3e8dd68c6244a29431ed2e2a93af7b5388cce3ac4684653be`).
+`ivap` scraper berrerabilgarria dagoeneko `scripts/recurring-sources.ts` fitxategian
+erregistratuta dago. Lehen emaitza-orria baino ez du irakurtzen, IVAPen
+`robots.txt` fitxategiak orrialdekatzea mugatzen duelako; beraz, ez du
+Basque Traderen deialdi guztiak estaltzen. [Beste IVAP fitxa batek](https://www.ivap.euskadi.eus/empleo_publico/project-manager-brasil-sao-paulo/webivap00-a3lanesk/es/)
+Brasil-Sao Pauloko zuzendari plaza bat jasotzen du, 2026-07-28tik
+2026-08-28ra, kontratu mugagabearekin (HTTP 200; SHA-256
+`626f4f591a066c5f0f5361fd26477364424315c7a8aa80732660cdcbaccbac9f`).
+Haren «Bases» esteka kanpoko izen-emate orrira doa; ez da hautaketa-oinarrien
+agiri bereizirik egiaztatu. Basque Traderen webgunea orain irakurgarria da,
+baina ez da bertan langile-deialdietarako zerrenda berrerabilgarririk aurkitu.
+Ez da erakunde honetarako beste scraper bat gehitu.
+
 ## Consejo Económico y Social Vasco: langileen hautaketa-iturriaren berrikuspena (2026-12-03)
 
 [Euskadiko erakunde-orri ofizialak](https://www.euskadi.eus/gobierno-vasco/-/entidad/consejo-economico-y-social-del-pais-vasco/)
