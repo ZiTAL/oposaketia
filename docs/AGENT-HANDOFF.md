@@ -62,8 +62,8 @@ zenbatzen du, baina ez du estaldura osoa frogatzen.
 **Automatizazioaren bereizketa:** 2026-12-22an erabiltzaileak inbentarioa
 lantzen zuen cron-a gelditzeko agindu zuen, eta geroago esplizituki eskatu zuen
 `scripts/continue-inventory.py --loop` sarrera berriro aktibatzea. Crontab-ak
-orduro, `:00` minutuan, exekutatzen du sarrera hori; `--check-only` probak
-«Codex can work» erantzun zuen berriro aktibatu ondoren. `oposaketia_scraper_1`
+orduro, `:00` minutuan, exekutatzen du sarrera hori OpenCode bidez; `--check-only`
+probak OpenCode CLIa erabilgarri dagoela egiaztatzen du. `oposaketia_scraper_1`
 kontainerra martxan dago: erregistratutako iturriak sei orduko tartearekin
 kontsultatzen ditu. `app`, `web` eta `db` kontainerrak ere martxan eta APIa
 osasuntsu zeuden. Azken commit egiaztatua `c2b8e4a` zen (`tvcp` zerrenda
@@ -83,8 +83,9 @@ hori ez dago Git-en: beste makinan ez da egoera hori automatikoki heredatuko.
 - `scripts/recurring-sources.ts`: aldizkako exekuzioaren zerrenda zuria.
 - `scripts/scrapers/`: atari zehatzen parseatzaileak; `scripts/scrape.ts`-k
   lotzen eta datu-basean gordetzen ditu.
-- `scripts/continue-inventory.py`: geldirik dagoen inbentario-automatizazioa;
-  hautaketa, aldi baterako worktree, egiaztapena, push eta deploy egiten zituen.
+- `scripts/continue-inventory.py`: OpenCode bidezko inbentario-automatizazioa;
+  cron bidez aktibo dago eta hautaketa, aldi baterako worktree, egiaztapena,
+  push eta deploy egiten ditu.
 - `src/app/api/v1/`, `src/lib/api/contracts.ts`, `src/lib/api/openapi.ts`:
   API publikoa eta Swagger kontratua.
 - `src/components/sources-view.tsx`, `src/lib/i18n/messages.ts`: «Iturriak»
@@ -147,7 +148,8 @@ hori ez dago Git-en: beste makinan ez da egoera hori automatikoki heredatuko.
 > Nafarroa → Lapurdi → Behe Nafarroa → Zuberoa hurrenkeran. Egin urrats
 > egiaztatu bakoitzeko commit eta push `zital` nortasunarekin. Inbentarioaren
 > cron-loopa (`scripts/continue-inventory.py --loop`) 2026-12-22an berriro
-> aktibatu zen erabiltzailearen baimen esplizituarekin; ez gelditu ez birkonfiguratu
-> baimen berririk gabe. Mantendu webgunearen anonimotasuna, API ingelesez,
+> aktibatu zen erabiltzailearen baimen esplizituarekin eta OpenCode bidez
+> exekutatzen da (Codex erabili gabe); ez gelditu ez birkonfiguratu baimen
+> berririk gabe. Mantendu webgunearen anonimotasuna, API ingelesez,
 > interfazearen hiru hizkuntzak eta iturri historikoen fitxak. Ez ukitu
 > jarraitu gabeko `codex.sh`.

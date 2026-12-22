@@ -1,16 +1,20 @@
 # Inbentarioaren jarraipen automatikoa
 
-`scripts/continue-inventory.py` scriptak Codexen `account/rateLimits/read`
-kontsulta egiten du. `ordinaryUsageAllowed` balioa `true` bada soilik hasten du
-lana. Erantzuna ezezaguna bada, saioa amaitzen da eta ez da Git eragiketarik
-egiten. Kontsulta horrek une horretako baimena adierazten du; ez du saio osoa
-amaitzeko adina token egongo direla bermatzen.
+`scripts/continue-inventory.py` scriptak OpenCode CLIaren prestutasuna
+egiaztatzen du (`opencode --version`) eta `opencode run --standalone --auto
+--archived` abiarazten du aldi baterako worktree bakoitzeko. OpenCodek ez du
+Codexen erabilera-kuota kontsultatzeko baliokiderik; CLIa ez bada abiarazten,
+saioa ez da hasten eta ez da Git eragiketarik egiten. Hornitzailearen muga edo
+errore bat gertatzen bada, `opencode run` ez-zero kodearekin amaitzen da eta
+scriptak ez du push egiten; hurrengo orduko cron-saiakerak berriro probatuko du.
 
-`--loop` aukerak iturri bat amaitu ondoren erabilera-baimena berriro galdetzen
-du eta hurrengo iturriarekin jarraitzen du. Erabilera agortzen bada, saioa
-gelditzen da; orduko cron-ak berriro saiatzen da. Blokeo bakar batek saio osoa
-babesten du, orduko exekuzioek elkar ez zapaltzeko. Akats batek begizta
-eteten du hurrengo orduko saiakerara arte.
+Modeloa `OPENCODE_INVENTORY_MODEL` ingurune-aldagaiarekin hautatzen da; lehenetsia
+`opencode-go/deepseek-v4.1-flash` da.
+
+`--loop` aukerak iturri bat amaitu ondoren hurrengo iturriarekin jarraitzen du.
+OpenCode CLIa ez bada erabilgarri, saioa gelditzen da; orduko cron-ak berriro
+saiatuko da. Blokeo bakar batek saio osoa babesten du, orduko exekuzioek elkar
+ez zapaltzeko. Akats batek begizta eteten du hurrengo orduko saiakerara arte.
 Lehenik, oraindik berrikusi gabeko `pending` sarrerak aukeratzen dira. Saioak
 aldaketarik egiten ez badu, sarrera 24 orduz atzeratzen da. Lehen berrikuspen
 guztiak amaitzean, bigarren faseak dagoeneko berrikusita baina estaldura
@@ -29,7 +33,7 @@ salbu bere berrikuspenaren ebidentzia aldatzen bada. Horrela, bigarren faseak
 ez ditu emaitzarik gabeko bilaketak etengabe errepikatzen.
 
 Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
-Codexek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
+OpenCodek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
 osoa eta commit bakarra badaude, scriptak `main` adarrera bidaltzen du eta
 tokiko checkout-a eguneratzen du. Ondoren, Podmanen `app` eta `scraper` irudiak
 behar denean berreraikitzen ditu, aldatutako zerbitzuak birsortzen ditu,
@@ -52,8 +56,8 @@ bolumena martxan mantentzen dira.
 
 Push egin eta hedapenak huts egiten badu, commit-a `pending-deploy` fitxategian
 markatzen da. Hurrengo exekuzioan hedapena berriro saiatzen da beste iturri bat
-landu aurretik. Codexen erabilera-baimenik ez badago, exekuzio horrek ere ez du
-ezer egiten.
+landu aurretik. OpenCode CLIa ez badago erabilgarri edo saioak huts egiten badu,
+exekuzio horrek ere ez du ezer egiten.
 
 Makina honetako erabiltzailearen cron-ak orduro, `:00` minutuan, exekutatzen du:
 
@@ -69,14 +73,15 @@ crontab -l
 tail -n 80 ~/.local/state/oposaketia/inventory.log
 ```
 
-Huts egindako hedapena eskuz errepikatzeko, Codex saioa abiatu gabe:
+Huts egindako hedapena eskuz errepikatzeko, OpenCode saioa abiatu gabe:
 
 ```sh
 python3 scripts/continue-inventory.py --deploy-only
 ```
 
-Cron-ak erabiltzaile beraren Codex saioa, GitHub-erako sarbidea eta
-`/opt/node/bin` PATHean behar ditu. Sare-proxyaren konfigurazioa erabiltzailearen
-`~/.config/oposaketia/inventory-env.json` fitxategi pribatuan dago; ez da
-biltegian gordetzen. Irudiak eraikitzeko dokumentatutako `npm_ca` sekretua
-erabiltzen da, CA fitxategia konfiguratuta badago.
+Cron-ak erabiltzaile beraren OpenCode CLIa eta OpenCode Go saioa, GitHub-erako
+sarbidea eta `/opt/node/bin` PATHean behar ditu. Sare-proxyaren konfigurazioa
+eta aukerako modeloa erabiltzailearen `~/.config/oposaketia/inventory-env.json`
+fitxategi pribatuan dago; ez da biltegian gordetzen. Irudiak eraikitzeko
+dokumentatutako `npm_ca` sekretua erabiltzen da, CA fitxategia konfiguratuta
+badago.

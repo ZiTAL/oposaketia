@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Continue one verified inventory source when the Codex account can work."""
+"""Continue one verified inventory source with OpenCode."""
 
 import argparse
 import fcntl
@@ -7,7 +7,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import select
 import shutil
 import subprocess
 import sys
@@ -25,6 +24,7 @@ PENDING_DEPLOY = STATE / "pending-deploy"
 NO_CHANGE_CANDIDATES = STATE / "no-change-candidates.json"
 SECOND_PASS_CANDIDATES = STATE / "second-pass-candidates.json"
 SECOND_PASS_RECHECK_SECONDS = 30 * 24 * 3600
+DEFAULT_OPENCODE_MODEL = "opencode-go/deepseek-v4.1-flash"
 MUNICIPALITY_PROVINCE_ORDER = (
     "Bizkaia", "Gipuzkoa", "Araba / Álava", "Navarra", "Lapurdi",
     "Baja Navarra", "Zuberoa",
@@ -61,50 +61,12 @@ def run(*args, cwd=REPO, timeout=120):
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout.strip()
 
 
-def codex_available():
-    """Fail closed when the usage answer is absent or uncertain."""
-    process = subprocess.Popen(["codex", "app-server", "--stdio"],
-                               stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                               stderr=subprocess.DEVNULL, text=True, bufsize=1)
-
-    def request(request_id, method, params):
-        process.stdin.write(json.dumps({"id": request_id, "method": method,
-                                        "params": params}) + "\n")
-        process.stdin.flush()
-        deadline = time.monotonic() + 20
-        while time.monotonic() < deadline:
-            ready, _, _ = select.select([process.stdout], [], [],
-                                        max(0, deadline - time.monotonic()))
-            if not ready:
-                break
-            line = process.stdout.readline()
-            if not line:
-                break
-            message = json.loads(line)
-            if message.get("id") == request_id:
-                return message
-        raise TimeoutError(f"No response to {method}")
-
+def opencode_available():
+    """Fail closed unless the OpenCode CLI answers."""
     try:
-        init = request(1, "initialize", {"clientInfo": {
-            "name": "oposaketia_inventory_cron", "title": "Oposaketia inventory cron",
-            "version": "1.0.0"}})
-        if "result" not in init:
-            return False
-        process.stdin.write(json.dumps({"method": "initialized"}) + "\n")
-        process.stdin.flush()
-        usage = request(2, "account/rateLimits/read",
-                        {"excludeResetCreditDetails": True})
-        return usage.get("result", {}).get("ordinaryUsageAllowed") is True
-    except (OSError, ValueError, TimeoutError, BrokenPipeError):
+        return bool(run("opencode", "--version", timeout=20))
+    except (OSError, subprocess.SubprocessError):
         return False
-    finally:
-        process.terminate()
-        try:
-            process.wait(timeout=5)
-        except subprocess.TimeoutExpired:
-            process.kill()
-            process.wait()
 
 
 def services_for_changes(paths):
@@ -350,10 +312,11 @@ def continue_inventory():
                   "first review, record the official source and access limits in "
                   "employmentPageReview or employmentReview if no call is "
                   "verifiable.\n")
-        command = ["codex", "exec", "-C", str(worktree), "--ephemeral",
-                   "--sandbox", "danger-full-access", "-c", "approval_policy=never",
+        model = os.environ.get("OPENCODE_INVENTORY_MODEL") or DEFAULT_OPENCODE_MODEL
+        command = ["opencode", "run", "--standalone", "--auto", "--archived",
+                   "--model", model, "--title", f"inventory-{candidate['id']}",
                    PROMPT + target]
-        print(f"Codex has capacity; reviewing {candidate['id']}", flush=True)
+        print(f"OpenCode reviewing {candidate['id']} with {model}", flush=True)
         environment = os.environ.copy()
         environment.update({
             "GIT_AUTHOR_NAME": "zital",
@@ -365,7 +328,7 @@ def continue_inventory():
                                    env=environment, text=True,
                                    stdout=sys.stdout, stderr=sys.stderr)
         if completed.returncode != 0:
-            print(f"Codex stopped with exit code {completed.returncode}; no push")
+            print(f"OpenCode stopped with exit code {completed.returncode}; no push")
             return False
         if run("git", "status", "--porcelain=v1", cwd=worktree):
             print("Worktree is not clean; no push")
@@ -414,16 +377,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--check-only", action="store_true",
-                       help="Read Codex usage without changing the repository")
+                       help="Check OpenCode availability without changing the repository")
     modes.add_argument("--deploy-only", action="store_true",
-                       help="Deploy the current checkout without starting Codex")
+                       help="Deploy the current checkout without starting OpenCode")
     modes.add_argument("--loop", action="store_true",
-                       help="Keep processing increments while Codex has capacity")
+                       help="Keep processing increments while OpenCode can work")
     args = parser.parse_args()
     network_config = Path.home() / ".config" / "oposaketia" / "inventory-env.json"
     if network_config.exists():
         saved = json.loads(network_config.read_text())
-        for name in ("HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS"):
+        for name in ("HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "NODE_EXTRA_CA_CERTS",
+                     "OPENCODE_INVENTORY_MODEL"):
             if isinstance(saved.get(name), str):
                 os.environ[name] = saved[name]
     STATE.mkdir(parents=True, exist_ok=True)
@@ -438,8 +402,8 @@ def main():
             PENDING_DEPLOY.unlink(missing_ok=True)
             return
         while True:
-            available = codex_available()
-            print("Codex can work" if available else "Skipped: Codex has no confirmed capacity",
+            available = opencode_available()
+            print("OpenCode is ready" if available else "Skipped: OpenCode CLI is unavailable",
                   flush=True)
             if not available or args.check_only:
                 return
