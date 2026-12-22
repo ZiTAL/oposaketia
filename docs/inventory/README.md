@@ -1,5 +1,58 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Iurreta: IVAPeko bilaketa ofiziala, 2015/2021/2026 deialdiak eta udal-zerrenda (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Iurreta,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Iurreta iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orrian (paginazio-kontrolik
+ageri ez da) bost erregistro zerrendatzen dira: 2026ko Técnica/o de Administración
+General egituratua (2 plaza, 2026-05-14tik 2026-06-10era, BOB 58/2026 II-1461
+PDFari lotuta), haren iragarki orokor zahar bat (txartelaren izenburua
+"1 plaza de operario/a" dio, baina fitxaren goiburuak eta edukia bi Técnico/a
+plaza berberak dira, BOE-A-2026-10372 eta BOB oinarri berari lotuta), 2021eko
+Operario/a de la Brigada de Obras egituratua (plaza 1, 2021-05-18tik
+2021-06-06ra), haren iragarki orokor zahar bat eta 2015eko Juez de Paz titular y
+sustituto egituratua (plaza 1, 2015-10-14tik 2015-10-28ra).
+[BOB 80/2021 II-1509 oinarrien IVAPeko 17 orriko kopia](https://www.ivap.euskadi.eus/contenidos/empleo_publico/iurreta_operario/es_def/Bases_Iurreta_Langile.pdf)
+eta [udalaren 19 orriko kopia](https://www.iurreta.eus/es-ES/Ayuntamiento/empleo-publico/2021_plaza_operario/01-210430-BOB-castellano.pdf)
+HTTPS egiaztatuz eskuratu dira (SHA-256
+`78b67c1d209c490d660819e740c8ee6d71489c23f7d34022687fbcc6dfaab07a` eta
+`bc39c49b1d96644d4e32aca33a10782066b61060194816351b60907f4000bea3`):
+lan-karrera funtzionarioko Operario/a de la Brigada de Obras plaza bat,
+concurso-oposición librean, eskola-ziurtagiria, PL2 euskara nahitaezkoa
+(2020-05-27ko prezeptibitatea) eta B gidabaimena; eskaerak BOEko iragarkitik
+hurrengo 20 egun naturaletan. 2015eko Juez de Paz fitxak bizkaia.net-eko BOB
+2015-10-13 iragarki zaharrari lotzen dio, eta IVAPeko fitxak BOBen argitalpenetik
+15 egun naturaleko epea ematen du Bake Epaileen erregelamenduaren arabera.
+`iurreta` konektore berriak IVAPeko bilaketa iragazia irakurtzen du (lehen orria;
+paginazioa `robots.txt` bidez baztertuta), udal-identitatea egiaztatzen du,
+IVAPen emaitza-hutsa onartzen du, iragarki orokor zaharretan fitxaren goiburua eta
+baldintzak irakurtzen ditu, onartutako BOB esteka zaharra HTTPtik HTTPSera igotzen
+du, eta egituratua gordetzen du iragarki orokorrak oinarri-dokumentu bera edo
+epemuga eta izenburu-erro bera partekatzen dutenean. Estaldura partziala da:
+udal-oharretan, BOBen edo BOEn bakarrik argitaratutako deialdiak ez ditu
+estaltzen.
+
+2026-12-22an www.iurreta.eus-eko HTTPS egiaztatua funtzionatu zuen (abenduaren
+14ko ziurtagiri-katearen hutsa ez zen gertatu): robots.txt, enplegu-ataria,
+indarreko eta amaitutako deialdien zerrendak, deialdi-orriak eta PDFak HTTP 200
+erantzuten dute. Indarreko zerrendak BOB 33/2026ko oinarri orokorrak (SHA-256
+`b4bf764f26c1d03f8dc43645a37b295dd00467d7bf4b7087c76cdd5c7cc72db3`) eta 2026ko
+Técnicos de administración general orria (zazpi PDF) lotzen ditu; 2026ko
+oinarrien eta BOB 129/2026 zuzenketaren hashak berretsi dira. Amaitutako
+zerrendak sei prozesu lotzen ditu, 2021eko Operario/a orria (20 dokumentu,
+izendapena eta lan-poltsaren berrantolaketa barne) eta antzinako bi plaza
+Técnico/a prozesu bat barne. BOBeko PDF zuzenak bizkaia.eus/bizkaia.net-en F5
+WAFaren HTML erronka itzuli zuten lan-arbel honetatik, beraz haien BOB hashak ez
+dira egiaztatu; IVAPek ostatutako eta udal-PDFak bai. BOE-A-2026-10372 eta
+BOE-A-2026-15343 HTTPS egiaztatuz irakurri dira. 2026ko lan-eskaintza publikoa
+plana da, ez irekitako deialdia; ez da 2026ko azken egun zuzendua edo gaur egungo
+hutsune-egoera asmatzen. Konektoreak IVAPeko erregistroak baino ez ditu estaltzen;
+udal-zerrenda eskuragarria eta haren emaitza-dokumentuak automatizatutako
+estalduratik kanpo geratzen dira. Aurreko employmentDiscovery eta bi-deialdiko
+recordEvidence argazki historiko partzialak dira.
+
 ## Nabarniz: IVAPeko bilaketa ofiziala eta 2016ko Juez de Paz deialdia (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Nabarniz,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
