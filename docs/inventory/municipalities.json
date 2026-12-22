@@ -22617,12 +22617,14 @@
     "name": "Ibarrangelu",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48048",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "ibarrangelu"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Ibarrangelu soilik iragazten du; estaldura partziala da, IVAPen ez da Ibarrangeluko gaur egungo deialdirik egiaztatu, eta 2022-2023 bitarteko zazpi prozesu historiko itxi baino ez dira ageri (2023ko sei plaza eta 2022ko administratibo bat, IVAPen zortzi erregistro, 2022koak bikoiztuta).",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.836Z",
@@ -22633,19 +22635,22 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16T15:00:00Z",
-      "url": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/default.aspx",
-      "currentWebsiteDirectoryUrl": "https://udalengida.eudel.eus/ibarrangelu/",
-      "outcome": "historical-municipal-calls-and-documents-verified-scraper-blocked-by-tls",
-      "callPageUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/concurso-oposicion.aspx",
-      "detailUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/administrativo.aspx",
-      "specificBasesUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Documents/20240223-bases-especificas-ibarrangelu.pdf",
-      "boeNoticeUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Documents/20240229-anuncio-boe-concurso-oposicion-ibarrangelu.pdf",
-      "archivedWorkPoolPageUrl": "https://www.ibarrangelu.eus/eu-ES/Udala/Orriak/BolsadetrabajoparaadministrativodelaCasadeCultura.aspx",
-      "archivedWorkPoolBasesUrl": "https://www.ibarrangelu.eus/eu-ES/Udala/Administrari%20lan%20poltsa/CONVOCATORIA.pdf",
-      "archivedWorkPoolNoticeUrl": "https://www.ibarrangelu.eus/eu-ES/Udala/Administrari%20lan%20poltsa/ANUNCIO%20BOLSA%20DE%20TRABAJO.pdf",
-      "note": "The directory-listed www.ibarrangelu.net returned HTTP 200 but now displays unrelated tourism articles, not the council. The current municipal site www.ibarrangelu.eus is also listed by Eudel. Its employment index and linked concurso-oposicion and Administrativo/a pages returned HTTP 200 and show one historical free-turn administrative place, with an application period displayed as 1 March to 2 April 2024 and a later appointment notice. The linked specific bases and BOE announcement returned HTTP 200 as PDFs; the general bases were linked but not downloaded. The linked application procedure returned HTTP 403. On 16 December 2026 the employment index still linked only that 2024 call. The municipal sitemap also exposed a previously missed archived cultural administrator work-pool page. Its 17-page official call and bases PDF and one-page announcement PDF returned HTTP 200; the announcement records council approval on 14 November 2017, and the page links to 2017-2018 selection results. This is a separate historical work-pool call, not evidence of a current vacancy. Standard HTTPS certificate validation still failed on the municipal domain; these pages and PDFs were inspected with verification disabled for research only. This prevents a reliable unattended municipal scraper, so direct coverage remains pending. The review does not establish whether other calls exist or whether vacancies are currently open."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ibarrangelu,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ibarrangelu"
+      ],
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ibarrangelu;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "municipalEmploymentUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/default.aspx",
+      "municipalEmploymentSha256": "b33483472dd489f8a0d12a4bf7b1765c69c3874716ee80ade8f427c7b25e4bb1",
+      "municipalCallPageUrl": "https://www.ibarrangelu.eus/es-ES/Ayuntamiento/Empleo/Paginas/concurso-oposicion.aspx",
+      "municipalCallPageSha256": "de8368fe3b125171f1237fef353d59c01a15781213d6e29863918167394ee54a",
+      "coverageFollowupAt": "2026-12-23",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Ibarrangelu returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned IVAP's explicit no-results message, so no current Ibarrangelu call is verified. The all-time query without the end-date filter returned eight historical records on the first page with no pagination controls (robots.txt disallows pagination commands), representing seven processes, all closed: six 2023 stabilisation calls from 16/05/2023 to 12/06/2023 — Auxiliar de Biblioteca (1 place, AP), Auxiliar administrativo (1 place, C2, ESO/graduado escolar/FP1 or equivalent), Peón (4 places, AP), Recepcionista de camping (1 place, AP), Vigilante (2 places, AP) and Limpieza (3 places, AGP) — and the 2022 Administrativo/a call (1 place, C1, Bachiller or Técnico or equivalent, PL3/C1, 04/01/2022-25/01/2022), which also appears as the legacy record '1 plaza de administrativo/a en el Ayuntamiento de Ibarrangelu' (card places 0, 03/01/2022-25/01/2022, heading, requirements and Plazo 25/01/2022). The new recurring ibarrangelu source reads the filtered active IVAP search (first page only; robots.txt disallows pagination commands), validates the Ayuntamiento de Ibarrangelu identity, accepts the explicit empty result, will parse future listing windows, places and detail pages, reads legacy generic headings and requirements, upgrades approved HTTP official document links to HTTPS, skips nonofficial PDF links, and deduplicates matching legacy/structured records while keeping distinct posts that share bases and deadlines separate. It covers only IVAP records, not calls published exclusively on the municipal site, notice board, BOB or BOE. Official documents were verified with HTTP 200 on 23 December 2026: the six 2023 IVAP-hosted specific-bases PDFs identify BOB 248 of 30 December 2022 stabilisation bases for their categories (Auxiliar de Biblioteca 14 pages, SHA-256 206d576303c705d92c06d9e6c76c354ac221231f815ed38ae9f8ad37b4250d81; Auxiliar administrativo 14 pages, SHA-256 3f60c9989a724b463fb6867a94df7fbc0c5f602d374d36b16454a2a146a43c1c; Peón 18 pages, SHA-256 184e5955861605a53b1a2ae7c0f04dba63f12325d74c0fa9cd7a0a096f3ef5de; Recepcionista de camping 14 pages, SHA-256 b3d7117bd4d6374a65edd0a612ac144c6dc1d910db91331b5619a6627ccaf5c7; Vigilante 15 pages, SHA-256 63b95870a68c0118bdc9a2e0a92dac1a4be694215564c3c519ab910e9e563241; Limpieza 15 pages, SHA-256 7e67277c4bc69475952de4290c5273948d67378a804f64e0ac47a63ab7730cb7; mostly scanned, so only first-page text was extracted); the 2022 IVAP-hosted bases PDF and the linked BOB 228 of 26 November 2021 PDF are identical (10 pages, SHA-256 4682c274216bca8f9f710b0b0d11dc72d36ffc0207161b92202e13b4cee37729) and contain the Administrativo call and bases; the legacy detail links BOE-A-2022-77 (1 page, SHA-256 6f5034f52580d9073d92b2c0fb937b5051401ba18f8e4332a018c4f35cdf7501), which states one Administrativo place by concurso-oposición in turno libre and a 15-business-day application period from the day after BOE publication. On 23 December 2026 the municipal employment index returned HTTP 200 (SHA-256 b33483472dd489f8a0d12a4bf7b1765c69c3874716ee80ade8f427c7b25e4bb1) and still linked only the 2024 concurso-oposición call; its concurso-oposición page returned HTTP 200 (SHA-256 de8368fe3b125171f1237fef353d59c01a15781213d6e29863918167394ee54a) with the same 2024 documents and no new call listing. The previous 16 December 2026 review, its 2024 municipal call and 2017 archived work-pool documents, the November no-link-found employmentDiscovery and the zero-call recordEvidence remain historical partial snapshots. This review does not establish that the municipality has no current vacancies."
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ibarrangelu,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
