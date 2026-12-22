@@ -1,5 +1,25 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Ondarroa: IVAPeko bilaketa ofiziala eta deialdi historikoak (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [Ondarroako udal-enplegu orria](https://www.ondarroa.eus/eu-ES/Udala/Lan-Eskaintza-Publikoa/Orriak/default.aspx)
+egoitzako saio-pantailara birbideratzen da; gune hori ez dago publikoki
+irakurgarri. [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ondarroa,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Ondarroa iragazita HTTP 200 erantzuten du eta lehendabiziko
+orrian hamar deialdi historiko zerrendatzen ditu, BOB eta BOE loturekin.
+Haietako batzuk aurretik ez zeuden berrikuspenean: Arkitekto/a deialdia,
+udaltzaingoko eta erizaintzako laguntzailearen lan-poltsak, Administrativo/a
+deialdia (bi C1 plaza, 2025-12-22tik 2026-01-21era) eta brigadako
+arduradunarena. Egun aktibo dagoen kontsultak IVAPen emaitzarik ezaren
+mezua ematen du; beraz, ez da gaur egungo deialdirik egiaztatzen. BOEko bi
+laburpen-PDFak HTTP 200 erantzuten dute, baina BOBeko oinarrien PDFek giza
+egiaztapenaren HTMLa itzultzen jarraitzen dute, eta IVAPeko fitxa batzuek
+beste Ondarroa deialdi baten edukia erakusten dute. `ondarroa` konektore
+berriak IVAPeko bilaketa iragazia irakurtzen du (lehen orria; paginazioa
+`robots.txt` bidez baztertuta), udal-identitatea egiaztatzen du eta IVAPen
+emaitza-hutsa onartzen du. Estaldura partziala da: udal-oharretan edo BOBen
+bakarrik argitaratutako deialdiak ez ditu estaltzen.
+
 ## Buñuel: 2019ko zerbitzu anitzeko udal-langilearen deialdia (2026-12-20)
 
 [Udalaren 16/2019 ebazpen sinatuak eta oinarriek](https://www.bunuel.es/wp-content/uploads/2019/03/BASES-CONVOCATORIA-AYUNTAMIENTO.pdf)

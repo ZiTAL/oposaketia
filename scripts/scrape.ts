@@ -99,6 +99,7 @@ import {scrapeArrigorriagaTag2026} from './scrapers/arrigorriaga-tag-2026';
 import {scrapeUbideAdminPool2016} from './scrapers/ubide-admin-pool-2016';
 import {scrapeAulestiPeon2022} from './scrapers/aulesti-peon-2022';
 import {scrapeAulesti} from './scrapers/aulesti';
+import {scrapeOndarroa} from './scrapers/ondarroa';
 import {scrapeLaukizCleaner2022} from './scrapers/laukiz-cleaner-2022';
 import {scrapeBakioOperario2026} from './scrapers/bakio-operario-2026';
 import {scrapeLarrabetzuServices2018} from './scrapers/larrabetzu-services-2018';
@@ -798,6 +799,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           leioa:()=>scrapeLeioa(client,now,warn),
           getxo:()=>scrapeGetxo(client,now,warn),
           aulesti:()=>scrapeAulesti(client,now,warn),
+          ondarroa:()=>scrapeOndarroa(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           'zierbena-operario-2026':()=>scrapeZierbenaOperario2026(client,now),
           'legazpi-peons-2026':()=>scrapeLegazpiPeons2026(client,now),

@@ -23430,12 +23430,12 @@
     "name": "Ondarroa",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48073",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["ondarroa"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Ondarroa soilik iragazten du; estaldura partziala da eta udal-enplegu atariak saioa eskatzen du.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.839Z",
@@ -23445,6 +23445,26 @@
       "checkedAt": "2026-11-18T08:22:27.440Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ondarroa,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22",
+    "employmentPageReview": {
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Ondarroa,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": ["ondarroa"],
+      "municipalEmploymentPageUrl": "https://www.ondarroa.eus/eu-ES/Udala/Lan-Eskaintza-Publikoa/Orriak/default.aspx",
+      "officialCallUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/varios_ondarroa/es_def/index.shtml",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20562",
+      "additionalBoeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22490",
+      "appointmentIssueUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20261209&_IYBIWBCC_bnum=236&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "basesUrls": [
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4946_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4953_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4955_cas.pdf",
+        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/10/22/II-5408_cas.pdf"
+      ],
+      "note": "Coverage follow-up on 2026-12-22: the directory-listed municipal employment page now redirects to the egoitza login (HTTP 200 login page), while its Spanish path returns HTTP 404. The official IVAP public-employment search filtered by sponsor Ayuntamiento de Ondarroa returned HTTP 200 and exposes a reusable listing: its archived search shows ten records on the first page with links to IVAP detail pages and BOB/BOE documents. These include the previously reviewed Culture, Organization and Sports technician calls, the Operario/a Polivalente call confirmed by BOE-A-2026-22490, and previously missed historical records such as an Arquitecto/a call, local-police and nursing-assistant employment pools, a 2025 Administrative call (two C1 places, 22/12/2025–21/01/2026) and a brigade-supervisor call. Listing cards display historical closed windows; the active query with rrhhEndDate.GTE.TODAY returns IVAP's explicit no-results message, so no current Ondarroa call is verified. BOE-A-2026-20562 and BOE-A-2026-22490 PDFs return HTTP 200, but the BOB bases PDFs above still return an HTML human-verification challenge instead of PDFs, so their full requirements and syllabus remain unverified. Some IVAP detail pages are inconsistent with their listing cards and display another Ondarroa post (for example the Técnico/a de Deportes card shows a 27/10/2026–24/11/2026 window while its detail page shows an Operario/a Polivalente notice citing BOB 203/2026), so dates come from the listing cards and official bases must be checked. The new recurring ondarroa source reads that filtered IVAP search (first page only; pagination commands are disallowed by robots.txt), validates the Ayuntamiento identity in each detail and returns an explicit empty list when no active call exists. It covers only IVAP records, not calls published exclusively on municipal boards or BOB. Earlier employmentDiscovery and recordEvidence remain historical snapshots."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 11,
@@ -23453,21 +23473,6 @@
         "lanbide"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    },
-    "employmentPageReview": {
-      "reviewedAt": "2026-12-16",
-      "url": "https://www.ondarroa.eus/eu-ES/Udala/Lan-Eskaintza-Publikoa/Orriak/default.aspx",
-      "outcome": "official-calls-verified-bases-inaccessible",
-      "officialCallUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/varios_ondarroa/es_def/index.shtml",
-      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20562",
-      "additionalBoeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22490",
-      "appointmentIssueUrl": "https://www.bizkaia.eus/es/bob/resultados?_IYBIWBCC_bdate=20261209&_IYBIWBCC_bnum=236&_IYBIWBCC_mvcRenderCommandName=%2Fdetail&p_p_id=IYBIWBCC&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
-      "basesUrls": [
-        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4946_cas.pdf",
-        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4953_cas.pdf",
-        "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/09/28/II-4955_cas.pdf"
-      ],
-      "note": "The directory-listed municipal website was reachable in the earlier review, but its public-employment page, linked by an official IVAP listing, returned HTTP 403 to a direct verified-HTTPS request. The IVAP listing identifies three Ondarroa council posts: one each for Culture, Organization and Sports technicians, with a displayed application period of 05/10/2026–03/11/2026. BOE-A-2026-20562, published 03/10/2026, independently confirms those open-turn concurso-oposición calls and refers their bases to BOB 185/2026 of 28/09/2026. IVAP links the three BOB base PDFs above, but direct requests returned an HTML human-verification challenge instead of PDFs. Follow-up on 16/12/2026 found another official call: BOE-A-2026-22490, published 27/10/2026, confirms two permanent labour Operario/a Polivalente posts by open-turn concurso-oposición, with twenty working days for applications after BOE publication; it cites bases in BOB 203/2026 of 22/10/2026. A direct request for that BOB issue returned HTTP 200 with an HTML human-verification challenge, so its full bases, requirements and syllabus could not be verified. The BOB 236/2026 issue index of 09/12/2026 also lists career appointments for four Administrative posts; that is an outcome of an earlier process, not a new call. The verified application periods are historical and closed; no current vacancy or complete municipal coverage is inferred. No scraper was added because official selection documents could not be retrieved and checked. Earlier employmentDiscovery and recordEvidence remain partial historical snapshots."
     }
   },
   {
