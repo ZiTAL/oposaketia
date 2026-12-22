@@ -2504,6 +2504,15 @@ Alos-Sibas-Abense `pending` mantendu da, udal-scraper edo fitxa berririk gabe;
 berrikuspen honek ez du lanpostu hutsik eza edo udalaren enpleguaren estaldura
 osoa frogatzen.
 
+2026-12-22ko jarraipenean udalaren hasierako orriak [2027ko negu eta udaberriko
+«Recrutement» kartel berria](http://www.alos-sibas-abense.com/Images/flyer261212.jpg)
+erakusten zuen. Aisialdiko sasoiko animatzaileak bilatzen ditu, baina harremanetarako
+CAPBren Soule Xiberoa haur eta gazte zerbitzua baino ez du ematen; ez du udala
+enplegatzaile gisa egiaztatzen, ezta udal-deialdiaren oinarririk ematen ere.
+Hasierako albiste-orriak askotariko oharrak nahasten ditu, udalaren etorkizuneko
+deialdiak modu fidagarrian bereizteko zerrendarik gabe. Ez da udal-scraperrik
+gehitu.
+
 ## Amendeuix-Oneix: udal-enplegu iturriaren berrikuspena
 
 2026-11-27an [Estatuko zerbitzu publikoaren direktorioak](https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/51ec7238-15b0-4995-994b-5d3f1f13f25e)
