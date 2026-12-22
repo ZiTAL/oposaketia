@@ -1,5 +1,53 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Arakaldo: IVAPeko bilaketa ofiziala, udal-atariaren 2025eko Juez de Paz deialdia eta 2022ko bi plaza (2026-12-22)
+
+2026-12-22ko estaldura-berrikuspenean [IVAPeko enplegu publikoko bilaketa ofizialak](https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Arakaldo,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;)
+Ayuntamiento de Arakaldora iragazita HTTP 200 erantzuten du. Egun aktibo dagoen
+kontsultak IVAPen emaitzik ezaren mezua ematen du; beraz, ez da gaur egungo
+deialdirik egiaztatzen. Epemuga-iragazkirik gabe, lehen orriak (paginazio-kontrolik
+ageri ez da) hiru erregistro historiko zerrendatzen ditu: Administrativa (plaza 1,
+2023-04-21etik 2023-05-22ra) eta Alguacil (plaza 1, tarte bera), biak IVAPek
+ostatutako BOB 248/2022ko oinarri-PDF berari lotuta (SHA-256
+`5d2a0484f2f65381be416dea7bf6d7836a6d8283d13552fe627ad685232f03b8`; BOB-2022b248-(II-6231)),
+eta Juez de Paz titular y suplente (2 plaza, 2016-12-21etik 2017-01-11ra),
+2016-12-20ko BOB PDFari lotuta (esteka horrek HTML giza-egiaztapenaren erronka
+itzultzen du orain). [BOE-A-2023-9663](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9663)
+oharrak 2023-04-20ko txanda libreko konkurso-deialdiak baieztatzen ditu
+Administrativo bat eta Alguacil batentzat, BOEko argitalpenaren ondorengo 20
+laneguneko epe erlatiboarekin.
+
+Udal-enplegu ataria, www.arakaldo.eus alias ofizialean, repository runtimean
+eskuragarri dago eta robots.txt-ek enplegu-bidea onartzen du; direktorioak
+emandako www.arakaldo.org HTTPS egiaztatuan huts egiten du. Ataria eskuz
+kudeatutako SharePoint dokumentu-zerrenda da. Bere 2025eko Juez de Paz atalak
+[Convocatoria PDFa](https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/juezdepaztitularysuplente/01-convocatoria.pdf)
+lotzen du (SHA-256 `3436e5d7496ad41f3cd46c20f854aba08f8d68375df7c49eeeec9e8b7a6bc72a`),
+BOB 54/2025 (2025-03-19) II-1458 bikoizten duena: Juez/Jueza de Paz titular eta
+ordezkoaren lau urteko hautaketa, BOBen argitalpenaren biharamunetik 15 lanegun,
+18 urte edo gehiago, espainiar nazionalitatea, ezintasun/bateraezintasun judizialik
+ez, alderdi politiko edo sindikatuetako enplegurik ez, CV eta aitorpenarekin.
+Deialdi hori itxita dago eta IVAPek duen 2016ko Juez de Paz erregistroaren
+desberdina da; ez dago IVAPen eta ez dago konektore automatikoaren estalduran.
+Atariak 2025eko behin-behineko kontratazio-oinarriak, aipatutako BOB 248/2022ko
+oinarri-PDFa eta 2026ko oporretako materialak ere zerrendatzen ditu; 2026-06-26ko
+administratibo-PDFa (SHA-256 `72515f0cc4b3ebfe93254271d725e300f7daa995c74ff66068df1b545b18690e`)
+tribunal-akta da, 2026-09-04an amaitzen den kontraturako, ez da gaur egungo
+deialdia; eta tokiko enplegu-planeko bi estekak dagoeneko berrikusitako Lanbide
+offertara daramatzate (162026005426 eta 162026005421). Ez da gaur egungo
+deialdirik edo eskaera-eperik egiaztatu.
+
+`arakaldo` konektore berriak IVAPeko bilaketa iragazia irakurtzen du (lehen orria;
+robots.txt-ek paginazio-komandoak baztertzen ditu), udal-identitatea egiaztatzen du,
+IVAPen emaitza-hutsa onartzen du, zerrendako epea eta plaza-kopurua irakurtzen
+ditu, onartutako HTTP dokumentu-esteka zaharra HTTPSera igotzen du eta 2022ko bi
+plazak bereiz gordetzen ditu oinarri-PDF bera partekatu arren. Estaldura partziala
+da: IVAPeko erregistroak baino ez ditu estaltzen, ez udalerriko oharretan, BOBen
+edo BOEn bakarrik argitaratutako deialdiak; 2025eko udal Juez de Paz deialdia ez
+dago IVAPen eta automatizatutako estalduratik kanpo geratzen da. 2026-12-16ko
+aurreko berrikuspena eta azaroko `employmentDiscovery` eta `recordEvidence`
+argazki historikoak dira.
+
 ## Amoroto: IVAPeko bilaketa ofiziala, udal-enplegu ataria eta 2025eko Limpiador/a deialdia (2026-12-22)
 
 2026-12-22ko estaldura-berrikuspenean direktorioak emandako www.amoroto.net

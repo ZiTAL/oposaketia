@@ -20612,12 +20612,12 @@
     "name": "Arakaldo",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48005",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": ["arakaldo"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Arakaldo soilik iragazten du; estaldura partziala da eta 2016ko Juez de Paz deialdia, 2022ko bi plaza eta 2025eko udal Juez de Paz deialdia dokumentazio ofizialarekin egiaztatuta daude.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.829Z",
@@ -20634,11 +20634,23 @@
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Arakaldo,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-22",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16T09:10:45Z",
-      "url": "https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/Paginas/default.aspx",
-      "outcome": "official-calls-verified-municipal-tls-untrusted",
-      "note": "The directory-listed https://www.arakaldo.org/ returned HTTP 401. The municipal employment page at www.arakaldo.eus and its robots.txt returned HTTP 200 only with TLS certificate verification disabled; normal verified HTTPS failed because the certificate issuer could not be validated. Its robots.txt does not disallow the employment path. The page links to a municipal PDF of the full BOB 248/2022 stabilization bases (https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/oferta_empleo_publico_2023/20220105-bob-anuncio-01.pdf), retrieved as a PDF over unverified TLS. An independently accessible, certificate-verified official IVAP copy of those full BOB bases is https://www.ivap.euskadi.eus/contenidos/empleo_publico/arakaldo_alguacil/eu_def/adjuntos/ARAKALDOBASES20220105-bob-anuncio-01.pdf; its first page identifies the two Arakaldo stabilization posts and the 30 December 2022 BOB issue. The official BOE notice https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9663 independently confirms the 20 April 2023 free-turn, merit-competition calls for one administrative and one alguacil post, with a relative 20-working-day application period. The municipal page also links to 2025 temporary-hiring bases and completed selection minutes, and to 2026 Lanbide vacation-cover offers; its linked June 2026 PDFs are tribunal minutes for contracts ending 4 September 2026, not current open calls. A 16 December 2026 follow-up found the same municipal employment links; the two Lanbide offers labeled as the 2026 local employment plan lead to the already reviewed vacation-cover offers 162026005426 and 162026005421. No new call or current application period was verified. No municipal scraper was added because the live municipal source fails certificate-verified HTTPS and the independently verified bases concern a completed historical call. This review does not establish complete coverage or absence of other vacancies."
+      "reviewedAt": "2026-12-22",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Arakaldo,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": ["arakaldo"],
+      "municipalEmploymentUrl": "https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/Paginas/default.aspx",
+      "adminCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/_arakaldo_administrativa/es_def/index.shtml",
+      "alguacilCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/alguacil/webivap00-a3lanesk/es/",
+      "juezPaz2016CallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-arakaldo/webivap00-a3lanesk/es/",
+      "bases2022Url": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/arakaldo_alguacil/es_def/adjuntos/ARAKALDOBASES20220105-bob-anuncio-01.pdf",
+      "bases2022Sha256": "5d2a0484f2f65381be416dea7bf6d7836a6d8283d13552fe627ad685232f03b8",
+      "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9663",
+      "juezPaz2025Url": "https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/juezdepaztitularysuplente/01-convocatoria.pdf",
+      "juezPaz2025Sha256": "3436e5d7496ad41f3cd46c20f854aba08f8d68375df7c49eeeec9e8b7a6bc72a",
+      "note": "Coverage follow-up on 2026-12-22. The directory-listed www.arakaldo.org still fails verified TLS, while the official municipal alias www.arakaldo.eus and its robots.txt are reachable in the repository runtime and robots.txt allows the employment path. The municipal Oferta Pública de empleo page remains a manually curated SharePoint document list. Its 2025 Juez de Paz section links https://www.arakaldo.eus/es-ES/Ayuntamiento/oferta-publica-empleo/juezdepaztitularysuplente/01-convocatoria.pdf (SHA-256 3436e5d7496ad41f3cd46c20f854aba08f8d68375df7c49eeeec9e8b7a6bc72a), which reproduces BOB 54 of 19 March 2025 II-1458: election of Juez/Jueza de Paz titular and suplente for a four-year term, 15 working days from the day after BOB publication, age 18+, Spanish nationality, no judicial incapacity or incompatibility, not employed by political parties or unions, with CV and declaration; the call is closed and differs from IVAP's 2016 Juez de Paz record. The page still lists the 2025 temporary-hiring bases, the BOB 248/2022 bases PDF (SHA-256 5d2a0484f2f65381be416dea7bf6d7836a6d8283d13552fe627ad685232f03b8, BOB-2022b248-(II-6231)), and 2026 vacation-cover materials; the 2026-06-26 administrative PDF (SHA-256 72515f0cc4b3ebfe93254271d725e300f7daa995c74ff66068df1b545b18690e) is a tribunal act for a contract ending 4 September 2026, not a current call, and the two 2026 local-plan links are the already reviewed Lanbide offers 162026005426 and 162026005421. The official IVAP public-employment search filtered by sponsor Ayuntamiento de Arakaldo returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returns IVAP's explicit no-results message, so no current Arakaldo call is verified. Without the end-date filter, the first page (no pagination controls observed) lists three historical records: Administrativa (1 post, 21/04/2023-22/05/2023), Alguacil (1 post, same window), both linking the IVAP-hosted BOB 248/2022 bases PDF above, and Juez de Paz titular y suplente (2 posts, 21/12/2016-11/01/2017), linking a BOB 20 December 2016 PDF that now returns a human-verification HTML challenge. BOE-A-2023-9663 confirms the 20 April 2023 free-turn concurso calls for one Administrativo and one Alguacil post, with a relative 20-working-day application period after BOE publication. The new recurring arakaldo source reads the filtered IVAP search (first page only; pagination commands disallowed by robots.txt), validates the Ayuntamiento identity, accepts the explicit empty result, parses the listing window and places, upgrades approved HTTP official document links to HTTPS, and keeps the two 2022 posts separate even though they share the same bases PDF. It covers only IVAP records, not calls published exclusively on the municipal listing, BOB or BOE; the 2025 municipal Juez de Paz call is not present in IVAP and remains outside automated coverage. Earlier December 16 review and November no-link-found employmentDiscovery and zero-call recordEvidence are historical partial snapshots."
     }
   },
   {
