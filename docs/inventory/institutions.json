@@ -1309,7 +1309,7 @@
     "province": null,
     "reportLine": 25,
     "status": "pending",
-    "note": "Euskadiko direktorioak BRTA partzuergo gisa identifikatzen du. Bere enplegu-orri ofizialak aliantzako zentroetako lan-ingurunea azaltzen du, baina ez du BRTAren langile-deialdirik edo hautaketa-agiririk zerrendatzen; zuzeneko estaldura egiaztatzeko dago.",
+    "note": "Euskadiko direktorioak BRTA partzuergo gisa identifikatzen du. Bere enplegu-orri ofizialak ez du partzuergoaren deialdi-zerrendarik; SPRIren 2019ko albisteak zuzendaritza nagusirako hautaketa historikoa berresten du, baina ez ditu hautaketa-agiriak ematen. Zuzeneko estaldura egiaztatzeko dago.",
     "websiteFromDirectory": "https://brta.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/consorcio-cientifico-tecnologico-vasco-basque-research-and-technology-alliance-brta/web01-a2ogafin/es/",
     "websiteDirectoryName": "Consorcio Científico-Tecnológico Vasco Basque Research and Technology Alliance (BRTA)",
@@ -1321,12 +1321,13 @@
       "candidates": []
     },
     "employmentReview": {
-      "checkedAt": "2026-11-27T18:18:25Z",
-      "status": "official-employment-page-no-verifiable-brta-call",
+      "checkedAt": "2026-12-22T02:19:09Z",
+      "status": "official-employment-page-no-reusable-listing",
       "officialSourceUrl": "https://brta.euskadi.eus/empleo/webbrta00-content/es/",
+      "historicalSelectionAnnouncementUrl": "https://www.spri.eus/es/blog/tecnologia-comunicacion/iniciado-el-proceso-de-seleccion-de-la-direccion-general-del-consorcio-cientifico-tecnologico-vasco-basque-research-and-technology-brta/",
       "transparencyUrl": "https://brta.euskadi.eus/es/portal-de-transparencia/",
       "citizenRelationsUrl": "https://brta.euskadi.eus/relacion-con-la-ciudadania/webbrta00-content/es/",
-      "note": "BRTAren enplegu-orria eta gardentasuneko bi orri zuzenean eskuratu dira (HTTP 200). Enplegu-orriak aliantzako 17 zentroetako lan-baldintzei buruzko azalpen orokorra eta kontakturako esteka ditu, baina ez BRTA partzuergoaren lanpostu edo hautaketa-agirien zerrendarik. Gardentasuneko ikusitako orriek informazio instituzionala eta informazio publikora sartzeko bidea eskaintzen dituzte, ez langileen deialdiak. BRTAri espresuki esleitutako deialdi zehatzik eta haren hautaketa-agiri ofizialik ez da batera egiaztatu. Aliantzako kideen enplegua ez zaio partzuergoari egotzi. Berrikuspenak ez du artxibo osoa estaltzen edo lanpostu hutsik eza frogatzen; ez da fitxarik inportatu."
+      "note": "BRTAren enplegu-orriak aliantzako zentroetako lan-baldintzak eta kontaktua azaltzen ditu, baina ez partzuergoaren deialdi-zerrenda. SPRIren 2019-04-08ko albiste ofizialak BRTA partzuergoaren zuzendaritza nagusirako hautaketa historikoa berresten du; xehetasun eta izen-emateetarako kanpoko Spring atarira bidaltzen zuen, 2019-04-23 baino lehen. Ez da hautaketa-oinarrien edo emaitzen agiri ofizialik egiaztatu; SPRIren albiste orokorrak ez du BRTAren etorkizuneko deialdiak aurkitzeko zerrenda erabilgarririk osatzen. 2019ko kontratazio-espediente batek beste hiru lanposturen hautaketa-zerbitzua aipatzen du, baina ez da hautaketa-deialdia bera. Gardentasuneko aurreko berrikuspenean ez zen zerrendarik aurkitu. Aliantzako kideen enplegua ez zaio partzuergoari egotzi. Ez da fitxarik edo aldizkako scraperrik gehitu; berrikuspenak ez du artxibo osoa estaltzen edo gaurko lanpostu hutsik eza frogatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

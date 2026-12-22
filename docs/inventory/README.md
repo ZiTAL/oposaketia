@@ -2945,10 +2945,15 @@ eskaintzen dituzte, ez langileen hautaketa-zerrenda.
 
 BRTA [17 zentroko aliantza](https://brta.euskadi.eus/conoce-brta/) da;
 zentro kideen kontratazioak ezin zaizkio automatikoki partzuergoari esleitu.
-Berrikusitako iturrietan ez da BRTAri espresuki atxikitako deialdi bat eta haren
-hautaketa-agiri ofizialak batera egiaztatu. `pending` egoera mantendu da,
-scraper edo fitxa berririk gabe. Berrikuspenak ez du artxibo osoa estaltzen,
-ezta lanpostu hutsik eza frogatzen ere.
+Berrikuspen osagarrian [SPRIren 2019-04-08ko albiste ofizialak](https://www.spri.eus/es/blog/tecnologia-comunicacion/iniciado-el-proceso-de-seleccion-de-la-direccion-general-del-consorcio-cientifico-tecnologico-vasco-basque-research-and-technology-brta/)
+BRTA partzuergoaren zuzendaritza nagusirako hautaketa historikoa berresten du.
+Xehetasun eta izen-emateetarako kanpoko Spring atarira bidaltzen zuen;
+hautaketa-oinarrien edo emaitzen agiri ofizialik ez da egiaztatu. [2019ko
+kontratazio-espedienteak](https://www.contratacion.euskadi.eus/webkpe00-kpereva/es/y46aRevasconWar/datosContratosC/consultaPerfil?codContrato=2019001BRTA1124_0000000000000000000001)
+beste hiru lanposturen hautaketa-zerbitzua aipatzen du, ez hautaketa-deialdia.
+Iturri horiek ez dute etorkizuneko BRTA deialdiak aurkitzeko zerrenda osatzen.
+`pending` egoera mantendu da, scraper edo fitxa berririk gabe. Berrikuspenak
+ez du artxibo osoa estaltzen, ezta lanpostu hutsik eza frogatzen ere.
 
 ## Adiós: egoitza elektronikoaren sarbide-muga
 
