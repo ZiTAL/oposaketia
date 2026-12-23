@@ -17,8 +17,10 @@ function listUrlFromHome(html:string,now:string){
 export function parseIvapList(html:string,base=IVAP_HOME){
  const $=load(html);const results:IvapListing[]=[];
  $('.r01srItem').each((_,element)=>{
-  const card=$(element),link=card.find('.r01srItemDocName a[href*="/empleo_publico/"]').first();if(!link.length)return;
-  const url=canonical(link.attr('href')??'',base);if(!url)return;const title=clean(link.text());const summary=clean(card.text());
+  const card=$(element),link=card.find('.r01srItemDocName a[href]').first();if(!link.length)return;
+  const url=canonical(link.attr('href')??'',base);if(!url)return;
+  const path=new URL(url).pathname;if(!path.includes('/empleo_publico/')&&!path.includes('/webivap00-a3lanesk/'))return;
+  const title=clean(link.text());const summary=clean(card.text());
   const count=summary.match(/N[ºo.]?\s*Plazas:\s*(\d+)/i);const range=summary.match(/Plazo de inscripci[oó]n\s+(abierto|cerrado)\s*\((\d{1,2}\/\d{1,2}\/\d{4})\s*-\s*(\d{1,2}\/\d{1,2}\/\d{4})\)/i);
   const documents=card.find('.r01srItemMetaData a[href]').map((__,anchor)=>({title:clean($(anchor).attr('title')??$(anchor).text()),url:canonical($(anchor).attr('href')??'',url)})).get().filter((item):item is {title:string;url:string}=>!!item.url&&/base|temario|programa|bibliograf/i.test(item.title));
   results.push({title,url,summary,places:count?Number(count[1])||null:null,deadline:range?parseDate(range[3]):null,open:!!range&&/abierto/i.test(range[1]),documents});
