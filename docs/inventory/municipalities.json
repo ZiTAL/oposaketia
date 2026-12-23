@@ -1241,16 +1241,17 @@
     "name": "ANSOÁIN / ANTSOAIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31016",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ansoain"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Ansoáin / Antsoain udalerrirako hamaika babesle-izen zehatzekin: ANSOÁIN, ANSOAIN, ANTSOAIN, AYUNTAMIENTO DE ANSOÁIN, AYUNTAMIENTO DE ANSOAIN, AYUNTAMIENTO DE ANTSOAIN, ANSOÁIN / ANTSOAIN, ANSOAIN / ANTSOAIN, AYUNTAMIENTO DE ANSOÁIN / ANTSOAIN, AYUNTAMIENTO DE ANSOAIN / ANTSOAIN eta ANTSOAINGO UDALA. Hamaika kontsulta aktiboek IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe. Denbora osoko lehen orriek AYUNTAMIENTO DE ANSOÁIN izenarekin lau erregistro historiko itxi eta AYUNTAMIENTO DE ANSOAIN izenarekin hamar erregistro historiko itxi (paginazioarekin) erakusten dituzte; gainerakoek ez zuten emaitzik. BON 2026/231/17, 2026/190/11, 2026/47/8, 2024/127/26, 2024/61/24 eta 2024/242/20 agiri ofizialekin hainbat deialdi historiko egiaztatu ziren, besteak beste 2026ko hiru plaza elkartuak, 2024ko direktore eta hirigintza-teknikari deialdiak eta 2024ko dinamizazio-auxiliar lan-poltsa. Ez da gaur egungo deialdirik egiaztatu: IVAPeko fitxetako zenbait izenburu oker lerrokatuta daude eta scraperrak txartelaren datuak gordetzen ditu fitxarekin bat ez datozenean. Udal webguneak 2024ko enplegu-albiste historikoak ditu; egoitza elektronikoaren robots.txt fitxategiak iragarki-taula baztertzen du. Ez da udal-enplegu estaldura osoa frogatzen.",
     "aliases": [
       "Ansoáin / Antsoain"
     ],
@@ -1279,10 +1280,142 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T10:08:00Z",
-      "url": "https://www.ansoain.es/noticias/convocatorias-de-empleo/",
-      "outcome": "official-selection-documents-robots-excluded",
-      "note": "The directory-listed municipal site, its 2024-03-22 employment news, a 2024-02-20 human-resources selection notice, the sitemap and both hosts' robots.txt were retrieved directly (HTTP 200). The March news identifies historical urban-planning and nursery-cook selections and links to four official seat documents; the February notice links to seat notice 3770. On 2026-12-20 the official seat homepage (HTTP 200) listed a 2026-12-18 notice titled 'Convocatoria técnico/a organización administrativa, nivel B con euskera C1' linking to seat notice 29558. The BON 2026/190/11 article and bulletin summary (both HTTP 200) publish the corresponding one-place call and full bases from 2026-09-24; this BON section is already monitored by bon-local. The seat robots.txt still disallows /firma and /tablondeanuncios, so the December seat notice and its documents were not fetched or parsed. No new deadline, requirements, syllabus, reopening or current application status was inferred from the December title. Full municipal coverage remains unverified; no separate scraper or call was added.",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ansoain"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "5fe1bff3417e4f0a46ac5afb37ef899390ea2a0eae3b40eca7a55b90417905f9",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "0a243491309276f40fb28f92ae99853a40f0f03e6d159615e2c1ebc017290eeb",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ANSOÁIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5fe1bff3417e4f0a46ac5afb37ef899390ea2a0eae3b40eca7a55b90417905f9",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0a243491309276f40fb28f92ae99853a40f0f03e6d159615e2c1ebc017290eeb",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "484d38798d4da30e35b7a65470ab6afcbc88735b539d331efb599357f018cc45",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fc9c80f14e8377cf9dfc030a10f76cc7f13509e809ce61177685e8d5ae2cca0b",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANTSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fd7e5a195bcc7020b73e438733574640a245c6c1068b2d86906585535161eb77",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1138739975eebd9d0c96aa0af031bed8b2af2866acf3d36aafbb752af40480e0",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANSOÁIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fc93642cc69b5c061cfd00f5eef44e6e52a89f82f1f5a01e0a3181ecaeea8ccc",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7730c4406fd68ad539e2cd9bf975706acfcc3977bfd3f25ee389a07b0adf7472",
+          "allTimeFirstPageRecordCount": 4,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "927b29bdf3705f4066c24d744dbed71140816a4da21e398585443d884cecbacd",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5b2d4255ae552689b5e964c8e2e21cee5927055441fee9dfcd930d5d86bb83f2",
+          "allTimeFirstPageRecordCount": 10,
+          "allTimePaginationPresent": true
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANTSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANTSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0d04f61e93537cae2ed754a6668c1003beb509546d491344e4f9496eda537de3",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANTSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8c2d40ccd24f185ff310548aeecb747e31cf1e0835e56e6f96040c588103cd07",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANSOÁIN / ANTSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN%20%2F%20ANTSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "eb2250301c3d2fda1c08e665ffbb279b0df624058286275cdaacdee731bb26a9",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN%20%2F%20ANTSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "96d6a34e32eae3637fc898dc27eca65f56de0af499140fda07bf1d31c217e0fd",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANSOAIN / ANTSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSOAIN%20%2F%20ANTSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "03ecbb46473c6dbdd6383643c7c3aebc3e0ad57f061bc58f36dd57cc4d5e277a",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSOAIN%20%2F%20ANTSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c035ba1fbde58ab6facb6d1ed3706d5e1258f7ecdf0b0b6fc86bed03c720d324",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANSOÁIN / ANTSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSO%C3%81IN%20%2F%20ANTSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "500e779b7033700e8f5a46ae3eae2c91c7b85aac59a872933fa222849d5f381c",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSO%C3%81IN%20%2F%20ANTSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4c64a22a0b74095ce2b5049c71725605da29544d0f331859b989e2c8c110e8e4",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANSOAIN / ANTSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSOAIN%20%2F%20ANTSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "177353259e71faab9ce8201c746a4a3e14b9a12ff4ea99b8db6c1e2badbc5965",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANSOAIN%20%2F%20ANTSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "212abd106e933fc27f5844a84163feb8c58acd97b9788cb0154fb61335a5b437",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANTSOAINGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTSOAINGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bb456ecc897737dee80748748e5c4bedd09746e31057b478d59e528dde61aa04",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTSOAINGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3280596d018f1e666c09547eda22d226e572aa886c751390a09d1a9c35e28601",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "https://www.ansoain.es/",
+      "municipalEmploymentNewsUrl": "https://www.ansoain.es/noticias/convocatorias-de-empleo/",
+      "municipalEmploymentCategoryUrl": "https://www.ansoain.es/categoria-noticias/empleo/",
+      "municipalRobotsUrl": "https://www.ansoain.es/robots.txt",
+      "municipalRobotsSha256": "ebdcbfc71db734e338d011760271cd8db2bbdd0d3242f79fc309d0e9dadd5e4f",
+      "electronicOfficeUrl": "https://sedeelectronica.ansoain.es/",
+      "selectionSeatRobotsUrl": "https://sedeelectronica.ansoain.es/robots.txt",
+      "selectionSeatRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
       "municipalNewsUrls": [
         "https://www.ansoain.es/noticias/convocatorias-de-empleo/",
         "https://www.ansoain.es/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-direccion-de-recursos-humanos/"
@@ -1290,8 +1423,27 @@
       "selectionSeatUrl": "https://sedeelectronica.ansoain.es/tablondeanuncios/anuncio.aspx?id=3770",
       "latestSeatNoticeUrl": "https://sedeelectronica.ansoain.es/tablondeanuncios/anuncio.aspx?id=29558",
       "verifiedBonBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/190/11",
-      "selectionSeatRobotsUrl": "https://sedeelectronica.ansoain.es/robots.txt"
-    }
+      "verifiedHistoricalBonNoticeUrls": [
+        "https://bon.navarra.es/es/anuncio/-/texto/2024/127/26",
+        "https://bon.navarra.es/es/anuncio/-/texto/2024/61/24",
+        "https://bon.navarra.es/es/anuncio/-/texto/2024/242/20",
+        "https://bon.navarra.es/es/anuncio/-/texto/2026/231/17",
+        "https://bon.navarra.es/es/anuncio/-/texto/2026/47/8",
+        "https://bon.navarra.es/es/anuncio/-/texto/2026/190/11"
+      ],
+      "verifiedHistoricalIvapDetailUrls": [
+        "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1720166640420/es_def/index.shtml",
+        "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1711445670884/es_def/index.shtml",
+        "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1732787982575/es_def/index.shtml",
+        "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1795078781483/es_def/index.shtml",
+        "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1790228190845/es_def/index.shtml",
+        "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1772693612235/es_def/index.shtml"
+      ],
+      "priorReview": "The directory-listed municipal site, its 2024-03-22 employment news, a 2024-02-20 human-resources selection notice, the sitemap and both hosts' robots.txt were retrieved directly (HTTP 200). The March news identifies historical urban-planning and nursery-cook selections and links to four official seat documents; the February notice links to seat notice 3770. On 2026-12-20 the official seat homepage (HTTP 200) listed a 2026-12-18 notice titled 'Convocatoria técnico/a organización administrativa, nivel B con euskera C1' linking to seat notice 29558. The BON 2026/190/11 article and bulletin summary (both HTTP 200) publish the corresponding one-place call and full bases from 2026-09-24; this BON section is already monitored by bon-local. The seat robots.txt still disallows /firma and /tablondeanuncios, so the December seat notice and its documents were not fetched or parsed. No new deadline, requirements, syllabus, reopening or current application status was inferred from the December title. Full municipal coverage remains unverified; no separate scraper or call was added.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by eleven exact sponsor labels ANSOÁIN, ANSOAIN, ANTSOAIN, AYUNTAMIENTO DE ANSOÁIN, AYUNTAMIENTO DE ANSOAIN, AYUNTAMIENTO DE ANTSOAIN, ANSOÁIN / ANTSOAIN, ANSOAIN / ANTSOAIN, AYUNTAMIENTO DE ANSOÁIN / ANTSOAIN, AYUNTAMIENTO DE ANSOAIN / ANTSOAIN and ANTSOAINGO UDALA. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls, so no current call or absolute deadline is verified. The all-time AYUNTAMIENTO DE ANSOÁIN query returned HTTP 200 with four closed historical records and no pagination; the all-time AYUNTAMIENTO DE ANSOAIN query returned HTTP 200 with ten closed historical records on the permitted first page and pagination controls (further pages were not fetched because IVAP robots.txt disallows pagination commands). The other nine all-time queries returned the explicit no-results message with zero records and no pagination. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429). Verified closed historical calls from those first pages include the IVAP detail for one place of director/a de recursos humanos at Ayuntamiento de Ansoain and official BON 2024/127/26 (HTTP 200), which republishes the concurso-oposición call after the earlier call was set aside; the IVAP detail for one place of técnico/a de urbanismo and official BON 2024/61/24 (HTTP 200); the IVAP detail for a temporary recruitment pool of auxiliar de dinamización comunitaria and BON 2024/242/20 (HTTP 200); and the IVAP detail for a joint concurso-oposición of three educador/a social places assigned to Ansoáin, Burlada and Villava with official BON 2026/231/17 (HTTP 200). In that last record the IVAP card title says técnico/a organización administrativa while its detail heading/body and BON agree on the three social-educator places. BON 2026/47/8 (HTTP 200) publishes two agente de policía places, and BON 2026/190/11 was already verified in the prior review as the one-place técnico/a organización administrativa call. Some legacy IVAP cards are misaligned with their detail pages; the connector preserves card data when a legacy detail heading does not match and does not attach mismatched requirements or documents. The directory-listed municipal site and its WordPress API still show only the 2024-03-22 'Convocatorias de empleo' news and the 2024-02-20 human-resources notice as employment items; the Empleo news category archive contains that same single 2024 item, not a reusable current listing. The selection-seat homepage returned HTTP 200 and links to the notice board, but its robots.txt (HTTP 200, SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) still disallows /tablondeanuncios and /firma, so the 2026-12-18 seat notice 29558 and its documents were not fetched or parsed. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The ansoain connector covers only future IVAP-published calls under those eleven exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANSO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-017",
