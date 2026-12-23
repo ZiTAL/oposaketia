@@ -2803,16 +2803,17 @@
     "name": "ARIBE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31034",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "aribe"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ARIBE eta AYUNTAMIENTO DE ARIBE babesle-izen zehatzekin; bi kontsulta aktiboek emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginazio gabe. Denbora osoko AYUNTAMIENTO DE ARIBE kontsultak 2016ko Bake Epaile titular eta ordezkoaren deialdi historiko itxi bat eman zuen (bi plaza, 2016-02-02tik 2016-02-18ra), eta denbora osoko ARIBE kontsulta hutsik geratu zen. Udal webgunearen enplegu-orri izenburuduna oraindik hutsik dago eta WordPress post-sitemapek ez dute enplegu-oharrik; egoitza elektronikoa Cloudflare 403 bidez blokeatuta jarraitzen du. Ez da gaur egungo deialdirik edo katalogoko fitxarik gehitu; udalerria `connected-partial` egoeran geratzen da.",
     "aliases": [
       "Aribe"
     ],
@@ -2826,15 +2827,67 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T12:03:47Z",
-      "url": "http://www.aribe.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "official-municipal-employment-page-empty-no-call-verified",
-      "note": "Coverage follow-up: the directory-listed Aribe municipal website, robots.txt, published page and post sitemaps, and its employment-stabilization page were retrieved directly over HTTP (200); HTTPS still reset the connection. The published page is titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (dated 2022-11-10 in its sitemap), but its entry body is empty and supplies no call, bases or attachments. The public news archive contains no later staff-selection post in its published post sitemap. The municipal home page links an electronic office at aribe.tecsoluciones.es, but direct access was blocked by Cloudflare (403), so its notice board could not be reviewed. Searches of official bulletin material did not verify an Aribe council staff call with selection documents. The Junta General del Valle de Aezkoa is a separate body headquartered in Aribe; its calls are not council calls. Keep direct coverage pending; this does not establish that there are no vacancies or that all bulletin notices have been reviewed.",
-      "homepageUrl": "http://www.aribe.es/",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "aribe"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "adf5670b3cc00c61e9bae7a4176591fc7404d4b4c9cc3750a544bb278ccc9200",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "14adec26aec13624344f683b1a586cb833cbe2d81dfc55bc1dd87c96cb8f5531",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ARIBE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "adf5670b3cc00c61e9bae7a4176591fc7404d4b4c9cc3750a544bb278ccc9200",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "14adec26aec13624344f683b1a586cb833cbe2d81dfc55bc1dd87c96cb8f5531",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARIBE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARIBE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1ba2de1e35be71f043b2aa88318226b5de2cb9ba09d59121cba6b0aa840b5121",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARIBE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ca9b6a1a924d6a08b8014d7befa12876040892b5a0e1e471d80a946415c004a5",
+          "allTimeFirstPageRecordCount": 1,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-aribe/webivap00-a3lanesk/es/",
+      "officialHistoricalCallSha256": "b69805664745875a6bcca7d0f1d8e5dc896f2f80d82fe862ed5735ee808a9f6f",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/20/6",
+      "officialHistoricalNoticeSha256": "e5bedcf20e99e1780ab90576fc67380e9a73c281836fb8dc21e702f2514bf1de",
+      "municipalHomepageUrl": "http://www.aribe.es/",
+      "municipalHomepageSha256": "c674d08e3a434fbad4d98cf9d33d04cb83cd326d04734bb16692a694d662a661",
+      "municipalRobotsUrl": "http://www.aribe.es/robots.txt",
+      "municipalRobotsSha256": "f550d645f748c9ae26f9431b8f369831e3d2ded50f7e4d3bb44f029cfe65aa6e",
+      "municipalSitemapUrl": "http://www.aribe.es/sitemap_index.xml",
+      "municipalSitemapSha256": "df51736b419fd8479fab6df03af7a4c707e60f43a2f9b0a0423f0c27910eb5a9",
+      "municipalPostSitemapUrl": "http://www.aribe.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "1b972bdd0181029806157eb3e2589766d1c68f950ce69c086549f746d0ab02c1",
+      "municipalPostSitemapUrlCount": 8,
+      "municipalEmploymentPageUrl": "http://www.aribe.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "35218b64cb9183d599004e3bc45554b95c5f6b32bdc58b0248c3dcc99827b14e",
       "electronicOfficeUrl": "https://aribe.tecsoluciones.es/sede-portal/home",
+      "electronicOfficeRobotsUrl": "https://aribe.tecsoluciones.es/robots.txt",
+      "electronicOfficeRobotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
       "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0340000",
       "bonSearchGuidanceUrl": "https://bon.navarra.es/es/ayuda/preguntas-frecuentes",
-      "separateBodyEvidenceUrl": "https://camaradecomptos.navarra.es/imgx/informes/InformeComptos1416_firmado.pdf"
+      "separateBodyEvidenceUrl": "https://camaradecomptos.navarra.es/imgx/informes/InformeComptos1416_firmado.pdf",
+      "priorReview": "2026-12-20T12:03:47Z review: Coverage follow-up: the directory-listed Aribe municipal website, robots.txt, published page and post sitemaps, and its employment-stabilization page were retrieved directly over HTTP (200); HTTPS still reset the connection. The published page is titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (dated 2022-11-10 in its sitemap), but its entry body is empty and supplies no call, bases or attachments. The public news archive contains no later staff-selection post in its published post sitemap. The municipal home page links an electronic office at aribe.tecsoluciones.es, but direct access was blocked by Cloudflare (403), so its notice board could not be reviewed. Searches of official bulletin material did not verify an Aribe council staff call with selection documents. The Junta General del Valle de Aezkoa is a separate body headquartered in Aribe; its calls are not council calls. Keep direct coverage pending; this does not establish that there are no vacancies or that all bulletin notices have been reviewed.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by sponsor ARIBE and AYUNTAMIENTO DE ARIBE. Both active queries with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 values and URLs in ivapSearchVariants), so no current call or absolute deadline is verified. The all-time AYUNTAMIENTO DE ARIBE query returned HTTP 200 (SHA-256 ca9b6a1a924d6a08b8014d7befa12876040892b5a0e1e471d80a946415c004a5) with one historical closed record and no pagination: 'Juez de Paz titular y suplente en Aribe', offerer AYUNTAMIENTO DE ARIBE (Aribe - Navarra), Nº Plazas 2, application window closed 02/02/2016-18/02/2016. The all-time ARIBE query returned HTTP 200 (SHA-256 14adec26aec13624344f683b1a586cb833cbe2d81dfc55bc1dd87c96cb8f5531) with the same explicit no-results message, zero records and no pagination. The historical IVAP detail page returned HTTP 200 (SHA-256 b69805664745875a6bcca7d0f1d8e5dc896f2f80d82fe862ed5735ee808a9f6f): '¿Quién oferta? AYUNTAMIENTO DE ARIBE', 'Plaza: Juez de Paz titular y suplente en Aribe', 'Puesto: Juez de Paz: Titular y Suplente', 'Nº Plazas: 2', and a Presencial field opening a fifteen-business-day request period from the day after publication in the Boletín Oficial de Navarra for applications at the Secretaría municipal. Its BASES link, upgraded from http://www.navarra.es/home_es/Actualidad/BON/Boletines/2016/20/Anuncio-6/, redirects to BON 20/2016 notice 6 of 1 February 2016 (https://bon.navarra.es/es/anuncio/-/texto/2016/20/6, retrieved HTTP 200, SHA-256 e5bedcf20e99e1780ab90576fc67380e9a73c281836fb8dc21e702f2514bf1de), section 2.2 Disposiciones y anuncios ordenados por localidad ARIBE, titled 'Convocatoria para la provisión del cargo de Juez de Paz titular y sustituto', signed in Aribe on 13 January 2016 by Mayor Asier Txikirrin Elizondo, code L1600449; it states the same fifteen-business-day period from the day after publication and contains no syllabus or additional selection requirements. The record is historical and closed, and no catalogue call was added. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring aribe source reads only the permitted first public results page for each of the two sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Concejo de Aribe, Junta General del Valle de Aezkoa and other municipalities. The directory-listed municipal site http://www.aribe.es/ returned HTTP 200 (SHA-256 c674d08e3a434fbad4d98cf9d33d04cb83cd326d04734bb16692a694d662a661) over HTTP; HTTPS still resets the connection, and its robots.txt returned HTTP 200 (SHA-256 f550d645f748c9ae26f9431b8f369831e3d2ded50f7e4d3bb44f029cfe65aa6e) without disallow rules for the public site; its sitemap index returned HTTP 200 (SHA-256 df51736b419fd8479fab6df03af7a4c707e60f43a2f9b0a0423f0c27910eb5a9), its post sitemap returned HTTP 200 (SHA-256 1b972bdd0181029806157eb3e2589766d1c68f950ce69c086549f746d0ab02c1) with eight posts and no employment notice, and its page sitemap returned HTTP 200 (SHA-256 37bf64d9cc57c55cdf6ddd939ed35968aa69107c0093043f57518beaab2ae5f8) listing the same titled extraordinary employment-stabilization page; that page returned HTTP 200 (SHA-256 35218b64cb9183d599004e3bc45554b95c5f6b32bdc58b0248c3dcc99827b14e) but its entry body remains empty with no call, bases or attachments. The electronic-office home at https://aribe.tecsoluciones.es/sede-portal/home still returned Cloudflare HTTP 403, and its robots.txt returned HTTP 200 (SHA-256 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add) but the notice board could not be reviewed. The Junta General del Valle de Aezkoa is a separate body headquartered in Aribe; its calls are not council calls. Prior 2026-12-20 review is retained in priorReview; no current call, requirements, syllabus or catalogue call was verified, and the municipality is connected-partial; complete municipal employment coverage is not established."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -2848,7 +2901,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARIBE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-035",

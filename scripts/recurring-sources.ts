@@ -12,7 +12,7 @@ export const recurringSourceIds = [
   'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa', 'getxo', 'aulesti', 'ondarroa', 'orduna', 'otxandio', 'orozko', 'abadino', 'amorebieta-etxano', 'amoroto', 'arakaldo', 'arantzazu', 'artea', 'berriatua', 'bilbao', 'ea', 'elantxobe', 'ereno', 'ermua', 'etxebarri', 'forua', 'fruiz', 'gamiz-fika', 'gautegiz-arteaga', 'gizaburuaga', 'gordexola', 'ibarrangelu', 'manaria', 'maruri-jatabe', 'morga', 'mundaka', 'sukarrieta', 'santurtzi', 'sestao', 'balmaseda', 'atxondo', 'urduliz', 'kortezubi', 'murueta', 'nabarniz', 'iurreta', 'sopela',
   'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute', 'bedia', 'zalla', 'azkoitia', 'olaberria', 'aizarnazabal',
   'osatek', 'navarra-parliament', 'miguel-indurain', 'baluarte',
-  'donemiliaga', 'anorbe', 'aria', 'cirauqui', 'longuida', 'tiebas-muruarte', 'oloriz', 'abaigar', 'adios', 'ancin', 'ansoain', 'anue', 'aranarache', 'arantza', 'abaurreagaina', 'abaurrepea',
+  'donemiliaga', 'anorbe', 'aria', 'aribe', 'cirauqui', 'longuida', 'tiebas-muruarte', 'oloriz', 'abaigar', 'adios', 'ancin', 'ansoain', 'anue', 'aranarache', 'arantza', 'abaurreagaina', 'abaurrepea',
   'aeat', 'ddfip',
   'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
   'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas',
