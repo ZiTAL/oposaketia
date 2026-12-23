@@ -8324,16 +8324,17 @@
     "name": "ELGORRIAGA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31087",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "elgorriaga"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ELGORRIAGA, AYUNTAMIENTO DE ELGORRIAGA, ELGORRIAGAKO UDALA, UDALA DE ELGORRIAGA, ELGORRIAGA / ELGORRIAGA eta AYUNTAMIENTO DE ELGORRIAGA / ELGORRIAGA babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Elgorriaga aipatzen duen erregistrorik. Egoitza elektronikoaren hasiera-orria eskuragarri dago HTTP 200arekin (SHA-256 c69bdb8c9ab162b0a965cc5e6ff2fd4edccb9b583b81b0c86ceca3751f1995b2) eta ELGORRIAGA - P3108600B identifikatzen du, baina haren robots.txt fitxategiak /tablondeanuncios, /firma, /portafirmas eta /tsa baztertzen ditu, beraz iragarki-taula eta hautespen-agiriak ez dira arakatu. Aurreko 2026-11-30eko berrikuspena priorReview eremuan gordetzen da (www.elgorriaga.es HTTPSarekin eten egin zen, www.elgorriaga.biaizpe.net proxyaren CONNECT 502 itzuli zuen, eta BONeko bilaketan ez zen udal-langile-deialdirik haren hautaketa-agiriekin egiaztatu; Doneztebe/Elgorriaga/Ituren/Zubieta elkartearen aipamenak ez dira udalerri honi esleitu). Ez da katalogoko fitxarik edo udal-webgunerako scraperrik gehitu; `elgorriaga` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Elgorriaga"
     ],
@@ -8354,13 +8355,109 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T18:10:42Z",
-      "url": "https://sedeelectronica.elgorriaga.es/",
-      "outcome": "official-office-verified-notice-board-disallowed",
-      "note": "The Navarra local-entity register identifies Elgorriaga as municipality 0870000 and lists no municipal website. The electronic-office home page returned HTTP 200 over verified HTTPS (SHA-256 2fad56d61239d4d7c8ee5f06f5b8de3e8d960e31f783de043bc64613a5e79478), identifies ELGORRIAGA - P3108600B, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths, so the board and selection documents were not crawled. Direct HTTPS requests to www.elgorriaga.es and www.elgorriaga.biaizpe.net failed with a connection reset and proxy CONNECT 502 respectively. An official BON search did not verify an Elgorriaga council staff call together with selection documents; references to the separate Doneztebe/Elgorriaga/Ituren/Zubieta administrative grouping must not be assigned to this municipality. No scraper or catalogue record was added. Direct coverage remains pending; zero aggregate catalogue matches and recent BON monitoring do not prove absence of vacancies.",
-      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1983",
-      "robotsUrl": "https://sedeelectronica.elgorriaga.es/robots.txt"
-    }
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "elgorriaga"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "f7403c0763d045e4a2fc7323392b41e8bb3a63ec23f2cfcf16af050fd3c7cc77",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "a86bc184cd6e4b690cdca1ee4c0243255cf8fd38037be8029fba18004f757a19",
+      "ivapSearchVariants": [
+        {
+          "label": "ELGORRIAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f7403c0763d045e4a2fc7323392b41e8bb3a63ec23f2cfcf16af050fd3c7cc77",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a86bc184cd6e4b690cdca1ee4c0243255cf8fd38037be8029fba18004f757a19",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ELGORRIAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "998362751ae551c8a8ce81626e103d8882f33313e7bf66c536d49fab41ea7ddd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ELGORRIAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1ea0cb6e48058ebd75fd71e00dbeeeeaeab9d22a002727370af6141eef53df84",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ELGORRIAGAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "94d9bf0d72afa21c02d92c3c8eb39b3e20d35d164984fd1c4a56a62606989c24",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ed571fa2e432545042887b67e1cb84d29f8a9de777378d7a3f7bb9c39b444927",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ELGORRIAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b7398e3126f82d84ff1c88f8d6247bf3bc8cafde3b0edb220a011c8cdc833464",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ELGORRIAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "882244283d8794330b783e882c48dfc181746d6b4dde67c658ed3e4c015ff511",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ELGORRIAGA / ELGORRIAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA%20%2F%20ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "34a48d2f7f545f8176b6d653eb83fc604500ee51ccddb2c357ab843f2b97b5aa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA%20%2F%20ELGORRIAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a7949f8d11cb3d0b1b7f303fbbff5ab963df51a9b1a244ed3d049c834922affe",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ELGORRIAGA / ELGORRIAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ELGORRIAGA%20%2F%20ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8cf7756b632a7f8aea60bbdfdc7b0f4b0051ce16f26aa11b249f70f281936241",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ELGORRIAGA%20%2F%20ELGORRIAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9cab159fb15c1b5bb2c00376e223179989f2d327f79d915b2396f13de22b2be3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "electronicOfficeUrl": "https://sedeelectronica.elgorriaga.es/",
+      "electronicOfficeSha256": "c69bdb8c9ab162b0a965cc5e6ff2fd4edccb9b583b81b0c86ceca3751f1995b2",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.elgorriaga.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-11-30T18:10:42Z (official-office-verified-notice-board-disallowed; url https://sedeelectronica.elgorriaga.es/; directoryUrl https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1983; robotsUrl https://sedeelectronica.elgorriaga.es/robots.txt): The Navarra local-entity register identifies Elgorriaga as municipality 0870000 and lists no municipal website. The electronic-office home page returned HTTP 200 over verified HTTPS (SHA-256 2fad56d61239d4d7c8ee5f06f5b8de3e8d960e31f783de043bc64613a5e79478), identifies ELGORRIAGA - P3108600B, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths, so the board and selection documents were not crawled. Direct HTTPS requests to www.elgorriaga.es and www.elgorriaga.biaizpe.net failed with a connection reset and proxy CONNECT 502 respectively. An official BON search did not verify an Elgorriaga council staff call together with selection documents; references to the separate Doneztebe/Elgorriaga/Ituren/Zubieta administrative grouping must not be assigned to this municipality. No scraper or catalogue record was added. Direct coverage remains pending; zero aggregate catalogue matches and recent BON monitoring do not prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels ELGORRIAGA, AYUNTAMIENTO DE ELGORRIAGA, ELGORRIAGAKO UDALA, UDALA DE ELGORRIAGA, ELGORRIAGA / ELGORRIAGA and AYUNTAMIENTO DE ELGORRIAGA / ELGORRIAGA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 f7403c0763d045e4a2fc7323392b41e8bb3a63ec23f2cfcf16af050fd3c7cc77, main all-time SHA-256 a86bc184cd6e4b690cdca1ee4c0243255cf8fd38037be8029fba18004f757a19); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring elgorriaga source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Elgorriaga / Elgorriagako Udala identity, rejects Doneztebe, Ituren, Zubieta, the separate Doneztebe/Elgorriaga/Ituren/Zubieta administrative grouping, mancomunidades, concejos and other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no row mentioning Elgorriaga or any of the search variants. The Elgorriaga electronic-office home page returned HTTP 200 fresh retrieval (SHA-256 c69bdb8c9ab162b0a965cc5e6ff2fd4edccb9b583b81b0c86ceca3751f1995b2), identifies ELGORRIAGA - P3108600B and links to /tablondeanuncios/; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and still disallows /tablondeanuncios, /firma, /portafirmas, /tsa and child paths, so the notice board and signed selection documents were not crawled. No accessible current municipal staff call or official selection documents were verified, and no catalogue fixture is added. Elgorriaga becomes connected-partial; complete municipal employment coverage is not established."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELGORRIAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-088",
