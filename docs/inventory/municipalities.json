@@ -19690,16 +19690,19 @@
     "name": "Leintz-Gatzaga",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20068",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "leintz-gatzaga"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an Gipuzkoako hautaketa-egoitzako 068 indizea konektatu da; udal-egoitza elektronikoak EPE estekarik ez du erakusten, baina indizeak LEINTZ-GATZAGA identifikatzen du eta enplegu publikoko esparrua hutsik zegoen, gaur egungo deialdirik gabe. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
     "websiteFromDirectory": "www.leintzgatzaga.eus",
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/068?idioma=eu",
     "employmentDiscovery": {
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:18:51.288Z",
@@ -19726,6 +19729,24 @@
         "162026013150"
       ],
       "note": "The municipal homepage links an Iragarki taula (noticeboard), but no dedicated public-employment page was identified in its navigation. On 7 December 2026 the noticeboard and its first three archive pages returned HTTP 200; their visible announcement titles did not include a public-employment call. The municipal robots.txt returned HTTP 200 and disallows all paths for ChatGPT-User and GPTBot, while its general rules also disallow asset-publisher pagination URLs; this prevents a compliant automated municipal feed. The official Basque gazette's 10 June 2024 notice (2794) confirms a 2024 public-employment plan naming an administrative post, but it is approval of the plan, not a selection call. A 2 December 2026 official Sistema Nacional de Empleo PDF snapshot lists two Lanbide offers dated 19 November in Leintz-Gatzaga: municipal communications technician (162026013158) and municipal brigade worker (162026013150), both with a planned 14 December start. These are employment offers, but the entries do not identify the hiring entity or link municipal selection bases or application documents. Their presence does not verify a municipal selection call suitable for a dedicated scraper or catalogue record. The snapshot URL uses an opaque flow identifier and is not a stable municipal feed. This review does not establish that the municipality has no current vacancies."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/068?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "leintz-gatzaga"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=68",
+      "electronicOfficeSha256": "3044213709112044b0a8f5fca61a24e580260c72af9573ca950bc8696a7abbb1",
+      "selectionSeatSha256": "858dd94f3bd37840cac24c8bda154cae5a4f93016db45d85d56f36eaa1a4348e",
+      "ivapActiveSearchSha256": "0e6ff433394fa0f664d6cc68400e1609afe5c0ff0de5de1b9dd03ef825a07a33",
+      "ivapAllTimeSearchSha256": "96a4b119e61a0ae0ed0118a17c1e8af23d3644f6aaf9a1496d95cf845dbf3110",
+      "municipalRobotsUrl": "https://www.leintzgatzaga.eus/robots.txt",
+      "municipalRobotsSha256": "57e137f795ac171e8cab17445777eea9ad7c40738568f128634fb43c624d695c",
+      "municipalNoticeBoardUrl": "https://www.leintzgatzaga.eus/eu/iragarki-taula",
+      "municipalNoticeBoardSha256": "5854fcb259d62b7221a484be83ef55f2a8f5ba2974e2a7993a37e2089cc86f31",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified directly: the official Gipuzkoa selection seat for Leintz-Gatzaga municipality code 068 returned HTTP 200 (SHA-256 858dd94f3bd37840cac24c8bda154cae5a4f93016db45d85d56f36eaa1a4348e), identifies LEINTZ-GATZAGA and shows its ENPLEGU PUBLIKOAREN ESKAINTZA module empty, with no process or document links; this is not proof that no calls exist on other channels. The municipal electronic office (https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=68, HTTP 200, SHA-256 3044213709112044b0a8f5fca61a24e580260c72af9573ca950bc8696a7abbb1) identifies Leintz-Gatzagako Egoitza elektronikoa and Leintz-Gatzagako Udala but exposes no EPE link; the recurring leintz-gatzaga entry therefore uses the existing municipal-gipuzkoa connector directly on the official seat for code 68, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Leintz-Gatzaga returned HTTP 200 and IVAP's explicit no-results message for both the active query (SHA-256 0e6ff433394fa0f664d6cc68400e1609afe5c0ff0de5de1b9dd03ef825a07a33) and the all-time query (SHA-256 96a4b119e61a0ae0ed0118a17c1e8af23d3644f6aaf9a1496d95cf845dbf3110), so no IVAP record was added. The municipal robots.txt still returned HTTP 200 (SHA-256 57e137f795ac171e8cab17445777eea9ad7c40738568f128634fb43c624d695c) with its prior agent-specific and asset-publisher restrictions, and the current noticeboard (HTTP 200, SHA-256 5854fcb259d62b7221a484be83ef55f2a8f5ba2974e2a7993a37e2089cc86f31) and second archive page visible titles did not show a current staff selection call. The 2026-12-17 employmentPageReview, November employmentDiscovery/recordEvidence and historical gazette/Lanbide references remain partial snapshots. No current opening, deadline, requirements, syllabus, catalogue call or complete municipal employment coverage is verified."
     }
   },
   {

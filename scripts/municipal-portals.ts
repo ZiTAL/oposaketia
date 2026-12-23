@@ -28,6 +28,7 @@ export const municipalPortals = {
   elgoibar: {url:'https://elgoibar.eus/lan-eskaintza/',name:'Ayuntamiento de Elgoibar',code:'32'},
   hondarribia: {url:'https://www.hondarribia.eus/eu/lan-eskaintza',name:'Ayuntamiento de Hondarribia',code:'36'},
   ibarra: {url:'https://www.ibarra.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Ibarra',code:'42'},
+  'leintz-gatzaga': {url:'https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/068?idioma=eu',name:'Ayuntamiento de Leintz-Gatzaga',code:'68'},
   orio: {url:'https://orio.eus/lan-eskaintzak/',name:'Ayuntamiento de Orio',code:'61'},
   orexa: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=60',name:'Ayuntamiento de Orexa',code:'60'},
   ormaiztegi: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA062',name:'Ayuntamiento de Ormaiztegi',code:'62'},

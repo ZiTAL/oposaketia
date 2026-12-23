@@ -54,6 +54,8 @@ export async function scrapeMunicipalGipuzkoa(client:OfficialClient,id:Municipal
   }).get();
   // All matching links identify this municipality's one selection index.
   if(seats.length){const seat=seats[0],seatHtml=await client.text(seat);calls.push(...parseMunicipalGipuzkoa(seatHtml,id,now,seat));if(!calls.length&&isEmptyMunicipalSeat(seatHtml,id))return [];}
+  // A directly registered seat URL may itself be the empty public-employment module.
+  if(!calls.length&&isEmptyMunicipalSeat(html,id))return [];
   if(!calls.length)throw new Error(`No se reconocen procesos municipales de ${id}`);
   return [...new Map(calls.map(call=>[call.id,call])).values()];
 }
