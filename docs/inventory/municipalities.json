@@ -5503,17 +5503,18 @@
     "name": "CÁRCAR",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31066",
     "type": "municipality",
     "sourceIds": [
       "navarra",
       "lanbide",
-      "carcar-admin-2022"
+      "carcar-admin-2022",
+      "carcar"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BON 225/2022ko administrari ofizialaren deialdi historikoa eta 18 gaiak egiaztatu dira; 2025eko bi hautaketa-prozesuen oinarriak egoitza elektronikoko robots arauek baztertutako iragarki-taulan daude. Zuzeneko estaldura pending mantentzen da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da CÁRCAR, AYUNTAMIENTO DE CÁRCAR, CARCAR eta AYUNTAMIENTO DE CARCAR babesle-izen zehatzekin; lau kontsulta aktiboek eta lau denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak zazpi Cárcar aipamen ditu: lau udal-deialdi historiko itxi (2017ko auxiliar administratiboa, 2023ko liburuzain-koordinatzailea, eta 2025eko oficial administratiboa eta liburuzain-koordinatzailea, biak 2025-11-20tik 2025-12-10era) eta hiru Mancomunidad de Servicios Sociales de San Adrián, Azagra, Andosilla y Cárcar erakundearenak, baztertuak. 2025eko bi deialdietako BON 2025/233/16 eta 2025/233/17 oinarri osoak eta IVAP/Gazteaukera fitxak eta XML datuak egiaztatu dira; 2025eko bi fitxek karta-izenburua eta fitxako goiburua gurutzatuta dituzte, beraz konektoreak txartelaren datuak gordetzen ditu eta ez ditu fitxako baldintza edo agiri okerrak lotzen. Udal webgunea HTTPS bidez eskuragarri dago (www.carcar.es, robots.txt-ek gune publikoa baimentzen du), baina 2025eko oharrak egoitzako iragarki-taulan robots bidez baztertutako 18258 eta 18257 fitxetara bidaltzen jarraitzen du, eta WordPress REST APIak ez ditu /noticias/ enplegu-berriak erakusten; ez da udal-webgunerako scraperrik gehitu. Ez da katalogo-fitxarik edo gaur egungo deialdirik gehitu; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Cárcar"
     ],
@@ -5541,20 +5542,133 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T17:50:04Z",
-      "outcome": "historic-call-bases-verified-2025-bases-robots-disallowed",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "carcar"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "0e52c029a17e5459db1325d2960fe5f23123d2a534dace783478929c68089e24",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "d018419fe20dd19a20c6c2009ca9ca37b19994efdd595eaffee36b0db4a1fea2",
+      "ivapSearchVariants": [
+        {
+          "label": "CÁRCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0e52c029a17e5459db1325d2960fe5f23123d2a534dace783478929c68089e24",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d018419fe20dd19a20c6c2009ca9ca37b19994efdd595eaffee36b0db4a1fea2",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "AYUNTAMIENTO DE CÁRCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20C%C3%81RCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "011787f06b0f42e6da2fa24c3481bf6203b2bbef50e7984a9c28b1608b2d636b",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20C%C3%81RCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "778d49338c78af042f670091fdf1724bb436007051556baff57380159889af61",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "CARCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3448e7a84997a8476e357127dcaa92f63ad60bf165f1cd0dc10db4746d6fb87e",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "07980b3abf45e1ad34d280b6cd0aa77c221a1fe46dd380187eab88423fb79671",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "AYUNTAMIENTO DE CARCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CARCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9677c3dac55381f89753f14c1ebf699a5b30d23fdc3db071cef63b634a2a17f0",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CARCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f370db1848ad4015f85f82d4230d688b403ad21d127225fef8c7a92123260c0b",
+          "allTimeOutcome": "service-unavailable-generic"
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialHistoricalCalls": [
+        {
+          "year": 2017,
+          "title": "Auxiliar administrativo/a temporal (concurso-oposición)",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/carcar_administrari_laguntzail/es_def/index.shtml",
+          "detailSha256": "89fedf4513506db738935a26eeb27f3131347c765efe2aed408cdff066958025",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/carcar_administrari_laguntzail/es_def/data/es_r01dtpd159ca69f93b1a0df97eea7d902d7ac22009",
+          "dataSha256": "582fb23c8a0f2f6fa3c99256151f13e6084369c277e280e53bfe5d3f23c4d93f",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/8/5",
+          "bulletinSha256": "ee07fdf7977fa8d519c41a1b7bc0e2935868e16dcda541ff39861b7405360873",
+          "startDate": "2017-01-13",
+          "endDate": "2017-02-01"
+        },
+        {
+          "year": 2023,
+          "title": "Bibliotecario/a-coordinador/a cultural 60% (oposición temporal)",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1686823448522/es_def/index.shtml",
+          "detailSha256": "8a7f1168348626ba815072fe6e7e8b01338c40619f1fc8c20b32daf8f2f22f12",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1686823448522/es_def/data/es_r01dtpd188be832fcb1b2dbabaa43a54677bc7fd32",
+          "dataSha256": "9aa8f5859619943cb5bbda7319cbb2370f82a98b43037c37b987722ff29d2c0e",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/126/29",
+          "bulletinSha256": "d8488fa377583e8f853dc29421786173a01b9cfd263cb8706e26c0414f95f936",
+          "startDate": "2023-06-15",
+          "endDate": "2023-07-10"
+        },
+        {
+          "year": 2025,
+          "title": "Oficial administrativo/a · Hacienda-Contabilidad",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1763622799992/es_def/index.shtml",
+          "detailSha256": "6b7095443e6782d1cc519d3c7aabb04e216670a5a2fce71c4926097691036101",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1763622799992/es_def/data/es_r01dtpd19aa01c4a781bbdce7b8ac776bf98125cfa",
+          "dataSha256": "373321eaf6564464fa34f3dd34b1b0e31110b100154d1d2d79f346a8c762592b",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/233/16",
+          "bulletinSha256": "347d97a01e2397e0c4fa3a308f3b330d17c369564712f0f24ce2c7b056d9f3c5",
+          "startDate": "2025-11-20",
+          "endDate": "2025-12-10"
+        },
+        {
+          "year": 2025,
+          "title": "Bibliotecario/a-coordinador/a cultural · 60% jornada",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1763624334494/es_def/index.shtml",
+          "detailSha256": "29999fa2cd97d5fcdbe264cef74bf178e31707d4ce6af9ee79793066f46ce347",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1763624334494/es_def/data/es_r01dtpd19aa033b4b91bbdce7bf62c1c9cdc538f78",
+          "dataSha256": "bcb99799edf002011ec2dc8e584e90832551a74a1964713cb40a201c433a44ba",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/233/17",
+          "bulletinSha256": "55deee647cadabb9749dc6328d5902934ae9f221e788dd77475e5bcaa60aa474",
+          "startDate": "2025-11-20",
+          "endDate": "2025-12-10"
+        }
+      ],
+      "municipalHomepageUrl": "https://www.carcar.es/",
+      "municipalHomepageSha256": "5e9fd95b03f5612ce8dbde02382253100c1ea4fbcc6ae264fc4f1363ce29f937",
+      "municipalRobotsUrl": "https://www.carcar.es/robots.txt",
+      "municipalRobotsSha256": "908f70585f9bc85ba0cee81341401b10df7de1e909ea681e93751941422d1673",
       "municipalNoticeUrl": "https://www.carcar.es/noticias/convocatoria-seleccion-personal/",
+      "municipalNoticeSha256": "68269300db08c1f57ad7d4fb39da48d77e9c27fe6bfac1425d2071b3375d480a",
       "municipalDocumentUrl": "https://www.carcar.es/wp-content/uploads/2025/11/CONVOCATORIAS_SELECCION_PERSONAL_-_SEFYCU_236284.pdf",
-      "historicBonUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/4",
+      "municipalDocumentSha256": "66a089eb545ec275a09fe812814f43176caf9045b0030ace890702fc1d44b98b",
       "historicMunicipalIndexUrl": "https://www.carcar.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/",
       "historicMunicipalBasesUrl": "https://www.carcar.es/wp-content/uploads/2022/11/CONVOCATORIA-CONCURSO-OPOSICION-1.pdf",
       "historicMunicipalBasesSha256": "b9f0bbfafa3fe0f07b8e0f76e0eca617326443597777ca6b66b0e945e50065d8",
       "historicMunicipalAnnexUrl": "https://www.carcar.es/wp-content/uploads/2022/11/ANEXO-I-CUADRO-CARACTERISTICAS-CONCURSO-OPOSICION-1.pdf",
       "historicMunicipalAnnexSha256": "1824074ae364e35d6e5dd4702e974a16837067a7de904e2a4172da3a19a21fb8",
+      "historicBonUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/4",
       "municipalSedeUrl": "https://sedeelectronica.carcar.es/",
       "municipalSedeRobotsUrl": "https://sedeelectronica.carcar.es/robots.txt",
-      "note": "On 2026-12-20 the municipal transparency page and its signed 2022 bases and annex PDFs returned HTTP 200 over HTTPS. BON 225/2022 article 4 independently publishes the complete bases and annex: one open-turn civil-service level C administrative officer post by competition-opposition, Bachillerato/second-degree vocational training or equivalent, 15 calendar days from publication, and 18 syllabus topics. This closed historical call has a dedicated BON scraper; it does not cover later calls. The earlier 2025 municipal news page and signed PDF announce a librarian-cultural coordinator and a finance-accounting administrative officer, but their bases remain on the e-office notice board (IDs 18258 and 18257), disallowed by robots.txt. No absolute 2025 deadline was inferred and neither 2025 call was imported. The municipal Empleo service page links to a regional employment office, while the Ofertas de Empleo category also carries third-party posts. Direct municipal coverage remains pending; no absence of other calls is inferred."
-    }
+      "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0660000",
+      "entityRecordSha256": "ba6b662723b58b4a94a8cd1c401c119d098c1ae72038bf40320e27bd0e482304",
+      "priorReview": "2026-12-20T17:50:04Z (historic-call-bases-verified-2025-bases-robots-disallowed): On 2026-12-20 the municipal transparency page and its signed 2022 bases and annex PDFs returned HTTP 200 over HTTPS. BON 225/2022 article 4 independently publishes the complete bases and annex: one open-turn civil-service level C administrative officer post by competition-opposition, Bachillerato/second-degree vocational training or equivalent, 15 calendar days from publication, and 18 syllabus topics. This closed historical call has a dedicated BON scraper; it does not cover later calls. The earlier 2025 municipal news page and signed PDF announce a librarian-cultural coordinator and a finance-accounting administrative officer, but their bases remain on the e-office notice board (IDs 18258 and 18257), disallowed by robots.txt. No absolute 2025 deadline was inferred and neither 2025 call was imported. The municipal Empleo service page links to a regional employment office, while the Ofertas de Empleo category also carries third-party posts. Direct municipal coverage remains pending; no absence of other calls is inferred.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by four exact sponsor labels CÁRCAR, AYUNTAMIENTO DE CÁRCAR, CARCAR and AYUNTAMIENTO DE CARCAR. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.') instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 0e52c029a17e5459db1325d2960fe5f23123d2a534dace783478929c68089e24, main all-time SHA-256 d018419fe20dd19a20c6c2009ca9ca37b19994efdd595eaffee36b0db4a1fea2); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring carcar source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates municipal identity, rejects Mancomunidad de Servicios Sociales de San Adrián, Azagra, Andosilla y Cárcar and other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those four exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains seven rows mentioning Cárcar, of which four have municipal sponsor Ayuntamiento de Cárcar/AYUNTAMIENTO DE CÁRCAR (2017 auxiliary administrator temporary, 2023 librarian-cultural coordinator 60% temporary, and two 2025 calls) while three belong to the separate Mancomunidad de Servicios Sociales de San Adrián, Azagra, Andosilla y Cárcar and were excluded. All four municipal calls are historical and closed: the official IVAP legacy detail page (HTTP 200; SHA-256 89fedf4513506db738935a26eeb27f3131347c765efe2aed408cdff066958025), data XML (HTTP 200; SHA-256 582fb23c8a0f2f6fa3c99256151f13e6084369c277e280e53bfe5d3f23c4d93f) and BON 2017/8/5 confirm the 2017-01-13 to 2017-02-01 temporary Auxiliar Administrativo call with one vacancy and bases published in the BON; the 2023-06-15 to 2023-07-10 librarian-coordinator call has an IVAP/Gazteaukera detail page (SHA-256 8a7f1168348626ba815072fe6e7e8b01338c40619f1fc8c20b32daf8f2f22f12), data XML (SHA-256 9aa8f5859619943cb5bbda7319cbb2370f82a98b43037c37b987722ff29d2c0e), Bachiller o equivalente requirement and BON 2023/126/29; its linked 2023/126/29 notice was retrieved at https://bon.navarra.es/es/anuncio/-/texto/2023/126/29 (HTTP 200; SHA-256 d8488fa377583e8f853dc29421786173a01b9cfd263cb8706e26c0414f95f936). For 2025, BON 2025/233/16 (HTTP 200; snapshot SHA-256 347d97a01e2397e0c4fa3a308f3b330d17c369564712f0f24ce2c7b056d9f3c5) publishes the full bases for one full-time funcionarial oficial administrativo post assigned to Hacienda-Contabilidad, level C, Bachiller/FP de Segundo Grado or equivalent, 20 calendar days from the day after BON publication, and an annex I syllabus; BON 2025/233/17 (HTTP 200; snapshot SHA-256 55deee647cadabb9749dc6328d5902934ae9f221e788dd77475e5bcaa60aa474) publishes the full bases for one laboral fijo bibliotecario-coordinador cultural post at 60% jornada, level C, Bachiller/FP de Segundo Grado or equivalent, oposición, 20 calendar days from the day after BON publication, and an annex I syllabus. Both 2025 calls ran from 2025-11-20 to 2025-12-10 and are closed. The two 2025 official Gazteaukera detail pages and their data XML expose a cross-label mismatch: the URL whose catalogue card and HTML title say bibliotecario (detail SHA-256 6b7095443e6782d1cc519d3c7aabb04e216670a5a2fce71c4926097691036101, data SHA-256 373321eaf6564464fa34f3dd34b1b0e31110b100154d1d2d79f346a8c762592b) has the h3/body/data XML and BON 233/16 of oficial administrativo, while the URL whose card/title say oficial administrativo (detail SHA-256 29999fa2cd97d5fcdbe264cef74bf178e31707d4ce6af9ee79793066f46ce347, data SHA-256 bcb99799edf002011ec2dc8e584e90832551a74a1964713cb40a201c433a44ba) has the h3/body/data XML and BON 233/17 of bibliotecario. The connector preserves card data and does not attach mismatched detail requirements or documents; the calls are identified from the official BON notices and data XML, not from the swapped card labels alone. BON pages include rotating markup, so recorded bulletin hashes are retrieval snapshots. The directory-listed municipal site https://www.carcar.es/ returned HTTP 200 (SHA-256 5e9fd95b03f5612ce8dbde02382253100c1ea4fbcc6ae264fc4f1363ce29f937) and its robots.txt returned HTTP 200 (SHA-256 908f70585f9bc85ba0cee81341401b10df7de1e909ea681e93751941422d1673), allowing public crawling. The 2025-11-09 municipal news notice (HTTP 200; SHA-256 68269300db08c1f57ad7d4fb39da48d77e9c27fe6bfac1425d2071b3375d480a) and its signed PDF (HTTP 200; SHA-256 66a089eb545ec275a09fe812814f43176caf9045b0030ace890702fc1d44b98b) still link the old e-office notice-board entries 18258 and 18257, which remain disallowed by https://sedeelectronica.carcar.es/robots.txt. The municipal WordPress REST posts/pages APIs do not expose the /noticias/ employment news items, and the Ofertas de Empleo category mixes third-party offers, so no separate municipal website scraper was added. The official Navarra entity registry record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0660000 returned HTTP 200 (SHA-256 ba6b662723b58b4a94a8cd1c401c119d098c1ae72038bf40320e27bd0e482304) confirming Cárcar (P3106500F) and www.carcar.es. The prior 2026-12-20 review remains preserved in priorReview. No current call, requirements, syllabus or catalogue record was added; the municipality is connected-partial and complete municipal employment coverage is not established."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.C%C3%81RCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-067",
