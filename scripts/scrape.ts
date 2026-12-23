@@ -123,6 +123,7 @@ import {scrapeGordexola} from './scrapers/gordexola';
 import {scrapeIbarrangelu} from './scrapers/ibarrangelu';
 import {scrapeManaria} from './scrapers/manaria';
 import {scrapeMaruriJatabe} from './scrapers/maruri-jatabe';
+import {scrapeMorga} from './scrapers/morga';
 import {scrapeKortezubi} from './scrapers/kortezubi';
 import {scrapeMurueta} from './scrapers/murueta';
 import {scrapeNabarniz} from './scrapers/nabarniz';
@@ -851,6 +852,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ibarrangelu:()=>scrapeIbarrangelu(client,now,warn),
           manaria:()=>scrapeManaria(client,now,warn),
           'maruri-jatabe':()=>scrapeMaruriJatabe(client,now,warn),
+          morga:()=>scrapeMorga(client,now,warn),
           kortezubi:()=>scrapeKortezubi(client,now,warn),
           murueta:()=>scrapeMurueta(client,now,warn),
           nabarniz:()=>scrapeNabarniz(client,now,warn),
