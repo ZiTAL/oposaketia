@@ -4602,16 +4602,17 @@
     "name": "AURITZ / BURGUETE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31058",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "auritz-burguete"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da hamabi babesle-izen zehatzekin; kontsulta-endpointak zerbitzu ez-eskurako orri generikoa itzuli zuen eta ez da emaitza-huts gisa zenbatzen. Euskadiko enplegu publikoko datu irekien katalogoan 2016ko Bake Epaileen deialdi historiko bat egiaztatu da (AYUNTAMIENTO DE AURITZ/BURGUETE, bi plaza, 2016-05-19tik 2016-06-04ra, BON 2016/95/11 oinarri gisa; itxita dago eta ez du gai-zerrendarik). Udal webgune ofizialeko 2026ko maiatzaren 15eko «DESEMPLEADOS 2026» oharrak lotzen duen bandoak 2026ko ekainaren 1etik irailaren 15era bitarteko aldi baterako kontratazio-eskaintza bat dokumentatzen du: pertsona desempleatu bat, lanaldi osoa, zerbitzu anitzak, SNEko Agoizko bulegoaren bidez 2026ko maiatzaren 20ko 12:00ak baino lehen eta hautaketa-probak maiatzaren 22an; oinarri, baldintza edo temariorik gabe eta itxita. Ez da gaur egungo deialdirik edo katalogo-fitxarik gehitu. Aurreko 2022ko merezimendu-lehiaketaren berrikuspena eta 2026ko BON 55/2026 delegazioaren berrikuspena balio dute; estaldura partziala da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Auritz / Burguete"
     ],
@@ -4625,15 +4626,53 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T02:20:33Z",
-      "url": "http://www.burguete.es/convocatoria-mediante-concurso-de-meritos-derivada-del-proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "historical-call-verified-https-unavailable",
-      "note": "The directory-listed municipal website, robots.txt, employment search result and linked call page were retrieved directly over HTTP (200); robots.txt has an empty Disallow rule and the post sitemap lists the call. The call page links the 2022 merits-competition announcement in the BON, two municipal application annexes and subsequent municipal selection documents. Both annex PDFs and municipal Resolution 157/2024 were retrieved directly (HTTP 200). The resolution identifies the municipality as employer, confirms the technician of Basque post, cites the 2022 published bases and appoints the successful candidate with a 17 December 2024 start date. This is a completed historical process, not an open vacancy. Direct HTTPS requests to the municipal site reset the connection, and the linked electronic-office HTTPS certificate could not be validated. The current scraper client requires HTTPS; no municipal scraper was added. Keep direct coverage pending; this review does not cover every bulletin notice or establish absence of other vacancies.",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AURITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AURITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "auritz-burguete"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapSearchAttemptUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AURITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapSearchAttemptSha256": "3e949ad8a0df6ed65e87c1abec19d9f63d5f9269585eca1e25f0e8712db55929",
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-auritzburguete/webivap00-a2enpleg/es/",
+      "officialHistoricalCallSha256": "ed43d54bce5cd1ff1d99e65917498d3eb777b498a2be451e5c663f1be4dea4d6",
+      "officialHistoricalDataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titular_suplen_auritz/es_def/data/es_r01dtpd154c28419a6181c97e9c715f850c671606e",
+      "officialHistoricalDataSha256": "7e781daf22357142a3d0b9d6f4185548d5d480990d4245fc0d056fd5c502f8b8",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/95/11",
+      "officialHistoricalNoticeSha256": "b31174f37dd9878ad940bc7319b026c0c22e4b11ad6496d048a9bccf9493ca69",
+      "municipalHomepageUrl": "http://www.burguete.es/",
+      "municipalHomepageSha256": "1cca0c9070572a5689722e9cfad199dd702e20f125278ed91990ad374f717a13",
+      "municipalHttpsError": "connection reset by peer",
+      "municipalRobotsUrl": "http://www.burguete.es/robots.txt",
+      "municipalRobotsSha256": "defd153350f9e7765ca3dcdd279bbbffd27e1b55e5d45e267e20bc94caa577d9",
+      "municipalPostSitemapUrl": "http://www.burguete.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "8c40e00875b7a806e5bb47f675c69ca44e1d918da687170bcd963df70571c48c",
+      "municipalPageSitemapUrl": "http://www.burguete.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910",
+      "municipalPagesApiUrl": "http://www.burguete.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "eddb1bf9f145795eebfd06228c624097872ad1afc1714455691c535aa6b5d885",
+      "municipalPagesApiCount": 39,
+      "municipalPostsApiUrl": "http://www.burguete.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "8eee1243db263c7168edd68ffc8d76c050162d13666e322e55b510e4ece9bbe7",
+      "municipalPostsApiCount": 100,
+      "municipalPostsTotal": 438,
+      "municipalVerifiedCallPageUrl": "http://www.burguete.es/desempleados-2026/",
+      "municipalVerifiedCallPageSha256": "eded35a2f7932fcf79527655bc1ca825183d75d8b9de2ae3c8a78932b66557fc",
+      "municipalVerifiedCallBandoUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2026/05/BANDO-LANGABETUAK-DESEMPLEADOS-2026.pdf",
+      "municipalVerifiedCallBandoSha256": "75eac872ef59ea81887d86eb7d56c44682775a965c1d6133a9466ae23d38bc7d",
       "historicalBonUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/231/2",
       "applicationAnnexUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2022/11/ANEXO-II.pdf",
       "meritsAnnexUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2022/11/ANEXO-III.pdf",
       "appointmentResolutionUrl": "http://www.burguete.es/wp-content/uploads/sites/85/2024/10/RESOLUCION-nombramiento-157-2024.pdf",
-      "electronicOfficeUrl": "https://burguete.tecsoluciones.es/"
+      "electronicOfficeUrl": "https://burguete.tecsoluciones.es/",
+      "priorReview": "2026-12-01T02:20:33Z (historical-call-verified-https-unavailable): The directory-listed municipal website, robots.txt, employment search result and linked call page were retrieved directly over HTTP (200); robots.txt has an empty Disallow rule and the post sitemap lists the call. The call page links the 2022 merits-competition announcement in the BON, two municipal application annexes and subsequent municipal selection documents. Both annex PDFs and municipal Resolution 157/2024 were retrieved directly (HTTP 200). The resolution identifies the municipality as employer, confirms the technician of Basque post, cites the 2022 published bases and appoints the successful candidate with a 17 December 2024 start date. This is a completed historical process, not an open vacancy. Direct HTTPS requests to the municipal site reset the connection, and the linked electronic-office HTTPS certificate could not be validated. The current scraper client requires HTTPS; no municipal scraper was added. Keep direct coverage pending; this review does not cover every bulletin notice or establish absence of other vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels AURITZ, BURGUETE, AURITZ / BURGUETE, AURITZ/BURGUETE, AYUNTAMIENTO DE AURITZ, AYUNTAMIENTO DE BURGUETE, AYUNTAMIENTO DE AURITZ / BURGUETE, AYUNTAMIENTO DE AURITZ/BURGUETE, AURITZEKO UDALA, BURGUETEKO UDALA, UDALA DE AURITZ and UDALA DE BURGUETE. On this review the IVAP search endpoint returned HTTP 200 with its generic service-unavailable page (SHA-256 3e949ad8a0df6ed65e87c1abec19d9f63d5f9269585eca1e25f0e8712db55929 for the AURITZ active query) instead of an explicit no-results message or records; all attempted active and all-time queries returned that generic page, so none is counted as an empty result and no current IVAP call or absolute deadline is verified. The new auritz-burguete connector includes all twelve exact sponsor labels for future calls, reads only the permitted first public results page per query, requires an explicit IVAP no-results message or real records, validates municipal identity and rejects Orreaga / Roncesvalles, Burlada / Burlata, mancomunidades, concejos and other entities. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) with one Auritz/Burguete record: sponsor AYUNTAMIENTO DE AURITZ/BURGUETE, title Juez de Paz titular y suplente en Auritz/Burguete, Nº Plazas 2, dates 19/05/2016-04/06/2016. Its official data XML returned HTTP 200 (SHA-256 7e781daf22357142a3d0b9d6f4185548d5d480990d4245fc0d056fd5c502f8b8) confirming the sponsor, town Auritz/Burguete, two vacancies, place Juez de Paz: Titular y suplente, and a fifteen-business-day application period from the day after BON publication, with no qualification, linguistic profile or topics; its IVAP detail page returned HTTP 200 (SHA-256 ed43d54bce5cd1ff1d99e65917498d3eb777b498a2be451e5c663f1be4dea4d6) but its body is misaligned to Etxarri Aranaz, so requirements and identity are taken from the official XML and BON notice rather than that mismatched body. Official BON 2016/95/11 returned HTTP 200 (SHA-256 b31174f37dd9878ad940bc7319b026c0c22e4b11ad6496d048a9bccf9493ca69) and publishes the 28 April 2016 municipal call for Juez de Paz titular and sustituto, 15 business days from the day after publication, applications at the Secretaría Municipal with capacity/compatibility declarations and a dossier on academic qualification, experience and merits; no selection syllabus is published. That historical process is closed and does not establish current vacancies. The directory-listed municipal site is HTTP-only (https://www.burguete.es/ resets the connection): http://www.burguete.es/ returned HTTP 200 (SHA-256 1cca0c9070572a5689722e9cfad199dd702e20f125278ed91990ad374f717a13), robots.txt permits crawling (SHA-256 defd153350f9e7765ca3dcdd279bbbffd27e1b55e5d45e267e20bc94caa577d9), post sitemap lists 439 URLs including newer council-session and municipal-building posts (SHA-256 8c40e00875b7a806e5bb47f675c69ca44e1d918da687170bcd963df70571c48c), page sitemap returned HTTP 200 (SHA-256 9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910), pages API lists 39 pages (SHA-256 eddb1bf9f145795eebfd06228c624097872ad1afc1714455691c535aa6b5d885) and posts API returns 100 latest of 438 posts (SHA-256 8eee1243db263c7168edd68ffc8d76c050162d13666e322e55b510e4ece9bbe7; all 438 were reviewed through API pages). One municipal employment notice was found: 2026-05-15 DESEMPLEADOS 2026 (page HTTP 200, SHA-256 eded35a2f7932fcf79527655bc1ca825183d75d8b9de2ae3c8a78932b66557fc) links the signed municipal BANDO LANGABETUAK-DESEMPLEADOS-2026 PDF (HTTP 200, SHA-256 75eac872ef59ea81887d86eb7d56c44682775a965c1d6133a9466ae23d38bc7d). The bando records the 28 April 2026 agreement to contract one unemployed person full-time from 1 June to 15 September 2026 for multiple services, contact with the SNE Aoiz office before 12:00 on 20 May 2026, and selection tests on 22 May 2026 at 9:00 in the Casa Consistorial; it supplies no selection bases, education requirement, minimum age, deadline beyond that SNE contact date or syllabus, and the offer is closed. Because the official municipal site is HTTP-only, no municipal scraper was added; it is not a reusable HTTPS listing for the official client. The prior 2026-12-01 historical 2022 merits-competition review remains preserved and valid, and the separate 2026-12-20 BON 55/2026 delegation review remains recorded under employmentReview. No current call, current requirements, syllabus or catalogue record was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The auritz-burguete connector covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "employmentReview": {
       "reviewedAt": "2026-12-20",
@@ -4654,7 +4693,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AURITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-059",
