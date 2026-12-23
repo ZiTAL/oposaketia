@@ -8834,16 +8834,17 @@
     "name": "ERATSUN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31090",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "eratsun"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ERATSUN, AYUNTAMIENTO DE ERATSUN, ERATSUNGO UDALA, UDALA DE ERATSUN, ERATSUN / ERATSUN eta AYUNTAMIENTO DE ERATSUN / ERATSUN babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Eratsuni buruzko 2024ko erregistro historiko bat du (auxiliar administrativo/a lan-poltsa, 2024-10-31tik 2024-11-04ra); IVAPeko fitxak Derecho edo Economía gradua edo lizentziatura eta C1 euskara aipatzen ditu, baina oinarri osoak egoitza elektronikoan daude eta robots.txt fitxategiak baimendutako bideak soilik dira /, /info eta /info.0; egoitzak /info.0 helbidean birbideratzeko begizta jarraitzen du, beraz oinarriak eta temarioa ez dira egiaztatu. Ez da katalogoko fitxarik edo gaur egungo deialdirik gehitu; `eratsun` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Eratsun"
     ],
@@ -8872,18 +8873,129 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T18:39:17Z",
-      "url": "https://eratsun.egoitzaelektronikoa.eus/info.0",
-      "outcome": "official-seat-redirect-loop-selection-bases-unavailable",
-      "note": "The Navarra local-entity register identifies Eratsun (local-entity code 0900000) and lists this electronic office. Its robots.txt returned HTTP 200 and allows only /, /info and /info.0; the notice board was not crawled. Direct verified-TLS requests returned HTTP 302 from / to /info, from /info to /info.0, and from /info.0 to itself, so the official selection bases could not be retrieved. BON 2024/217/36 is an Eratsun council notice for a temporary auxiliary-administrative candidate list, but expressly places the complete call and bases at the inaccessible seat. BON 2026/169/20 announces a separate temporary auxiliary-administrative list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, and likewise refers its bases to the seat; it must not be attributed to Eratsun council alone. The existing one-record BON name match is partial evidence only. No bases, current application period, or complete direct coverage were verified; no scraper or catalogue call was added, and no absence of vacancies is inferred.",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "eratsun"
+      ],
+      "priorReview": "2026-11-30T18:39:17Z (official-seat-redirect-loop-selection-bases-unavailable; url https://eratsun.egoitzaelektronikoa.eus/info.0; directoryUrl https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2005; robotsUrl https://eratsun.egoitzaelektronikoa.eus/robots.txt; municipalNoticeUrl https://bon.navarra.es/es/anuncio/-/texto/2024/217/36; jointNoticeUrl https://bon.navarra.es/es/anuncio/-/texto/2026/169/20): The Navarra local-entity register identifies Eratsun (local-entity code 0900000) and lists this electronic office. Its robots.txt returned HTTP 200 and allows only /, /info and /info.0; the notice board was not crawled. Direct verified-TLS requests returned HTTP 302 from / to /info, from /info to /info.0, and from /info.0 to itself, so the official selection bases could not be retrieved. BON 2024/217/36 is an Eratsun council notice for a temporary auxiliary-administrative candidate list, but expressly places the complete call and bases at the inaccessible seat. BON 2026/169/20 announces a separate temporary auxiliary-administrative list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, and likewise refers its bases to the seat; it must not be attributed to Eratsun council alone. The existing one-record BON name match is partial evidence only. No bases, current application period, or complete direct coverage were verified; no scraper or catalogue call was added, and no absence of vacancies is inferred.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels ERATSUN, AYUNTAMIENTO DE ERATSUN, ERATSUNGO UDALA, UDALA DE ERATSUN, ERATSUN / ERATSUN and AYUNTAMIENTO DE ERATSUN / ERATSUN. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 70e48f38fee804dc830a4f5ecd5f7428283074ce921f9f1bab11fdcc266204c9, main all-time SHA-256 b72d23423ff251db1606477e445d980113f9d9aa3567dff7704aa34bff22262f); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring eratsun source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Eratsun / Eratsungo Udala identity, rejects Ezkurra, Saldías, the separate Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, mancomunidades, concejos and other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row for the Ayuntamiento de Eratsun / Eratsungo Udala: Bolsa de empleo: auxiliar administrativo/a, 2024-10-31 to 2024-11-04 (IVAP detail SHA-256 3cd996c38df5d821835eda5d48a5dd94e1d755b448c8b7c59e6df3f7055f609e, data XML SHA-256 ba9df59e250ba2367ba22b2e4dd34f0f54a4a46e27f1d70138280baad7e62c2c, BON 2024/217/36 publication code L2414978, dynamic page tokens; detail lists requisitos Grado o licenciatura en Derecho o Economía and Euskera C1, content describes a temporary candidate pool, and no selection syllabus is published). The detail's Bases and Anuncio links point to https://eratsun.egoitzaelektronikoa.eus/preview-document.10 and https://eratsun.egoitzaelektronikoa.eus/preview-document.12, which were not crawled because robots.txt allows only /, /info and /info.0 and the electronic office still loops on /info.0. BON 2024/217/36 sets ten calendar days from the day after BON publication and also points to the inaccessible seat. The BON 2026/169/20 notice belongs to the separate Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías and is not attributed to Eratsun council alone. Historical and closed; no catalogue fixture or current municipal call/bases/deadline is verified. The Navarra local-entity register identifies Eratsun (local-entity code 0900000) and lists https://eratsun.egoitzaelektronikoa.eus/info.0; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0, while direct requests still redirect / to /info, /info to /info.0 and /info.0 to itself until the 50-redirect limit, so the notice board and signed selection documents were not crawled. Eratsun becomes connected-partial; complete municipal employment coverage is not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "70e48f38fee804dc830a4f5ecd5f7428283074ce921f9f1bab11fdcc266204c9",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "b72d23423ff251db1606477e445d980113f9d9aa3567dff7704aa34bff22262f",
+      "ivapSearchVariants": [
+        {
+          "label": "ERATSUN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "70e48f38fee804dc830a4f5ecd5f7428283074ce921f9f1bab11fdcc266204c9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b72d23423ff251db1606477e445d980113f9d9aa3567dff7704aa34bff22262f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ERATSUN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "06512888063456c45877d6196f552d94bce650dfaee8818e327867ec389733f4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ERATSUN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "61077d4563f24090d87248e9d0934e80f07668f779f7b2d7f72f6e2ea4ad35cd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ERATSUNGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUNGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bad3a813d1603b08d4d2a5ae7233caca40d7c52f6a6290c9f7219b6c481aed8c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUNGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f4005d9faf14726c6b957214ec91edc8e7b8b4e677b046f5633026ef6e7092b7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ERATSUN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "43bcf1d3987fa9791c599ae8d2b949ce04337c865c5ce6ad6bbfe0a7a5f4f221",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ERATSUN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c8996bc64e2f29815c6e3009e779a032ac1bf77d145427df86533b20ebb9d067",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ERATSUN / ERATSUN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN%20%2F%20ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "10531e79646f0ca855acdb0f5ccff30ad5b9f104044fe907ce84bd8933293841",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN%20%2F%20ERATSUN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a5eee1f1799de784cee86afeef2771a286b063b6544c84d34436a0e8f643cbd8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ERATSUN / ERATSUN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ERATSUN%20%2F%20ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ed94f5f544debbe1db9fd5a0cab344de62e0e9c15c43fd2dfe98a6d43284076b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ERATSUN%20%2F%20ERATSUN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a501b38af8d89540c845de624bfe0c5b275e4c64ad5e6b8b76adb3089428f5bd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2024,
+          "title": "Bolsa de empleo: auxiliar administrativo/a: Ayuntamiento de Eratsun",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1730365009373/es_def/index.shtml",
+          "detailSha256": "3cd996c38df5d821835eda5d48a5dd94e1d755b448c8b7c59e6df3f7055f609e",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1730365009373/es_def/data/es_r01dtpd192e1caaddd1b0b14ae27c1ada5154c77e6",
+          "dataSha256": "ba9df59e250ba2367ba22b2e4dd34f0f54a4a46e27f1d70138280baad7e62c2c",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/217/36",
+          "bulletinSha256": "5ab8bfd5fbc3f90e112947c21a6984bf387441d34fd7d8a24aaabdea3d86a9e4",
+          "startDate": "2024-10-31",
+          "endDate": "2024-11-04",
+          "note": "Closed historical call. The official Euskadi open-data row lists the Eratsun council temporary auxiliary-administrative candidate pool from 2024-10-31 to 2024-11-04 (sponsor Ayuntamiento de Eratsun; Basque metadata sponsor Eratsungo Udala). The Gazteaukera detail page states requirements \"Grado o licenciatura en Derecho o Economía.\" and \"Euskera: C1.\" and describes the selective test and merits pool; no selection syllabus is published on the detail page. Its Bases and Anuncio links point to https://eratsun.egoitzaelektronikoa.eus/preview-document.10 and https://eratsun.egoitzaelektronikoa.eus/preview-document.12, which were not crawled because the electronic office robots.txt allows only /, /info and /info.0 and the office itself loops on /info.0; the complete bases remain unverified. BON 2024/217/36 (published 2024-10-25; code L2414978; BON page hash from a fetch with dynamic tokens) sets ten calendar days from the day after BON publication and also directs readers to the inaccessible seat. Historical and closed; no current vacancy inferred."
+        }
+      ],
       "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2005",
-      "robotsUrl": "https://eratsun.egoitzaelektronikoa.eus/robots.txt",
-      "robotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeUrl": "https://eratsun.egoitzaelektronikoa.eus/info.0",
+      "electronicOfficeOutcome": "redirect-loop",
+      "electronicOfficeRobotsUrl": "https://eratsun.egoitzaelektronikoa.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
       "municipalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/217/36",
-      "municipalNoticeSha256": "28ac6bc9838389e139d33dfbf17c8d7fdb29b8ce45eacd736df5035b6fc4f999",
+      "municipalNoticeSha256": "5ab8bfd5fbc3f90e112947c21a6984bf387441d34fd7d8a24aaabdea3d86a9e4",
       "jointNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/169/20",
-      "jointNoticeSha256": "ce5972ef40363345252a5dccf1a6a15068597868b20f6bb60a01a73ec22eea7e"
-    }
+      "jointNoticeSha256": "1c0f0f321addb41f0b54f8d184e375fcd45457935d04609dd945728c4f90b9e9"
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ERATSUN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-091",
