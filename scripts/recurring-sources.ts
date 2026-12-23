@@ -10,7 +10,7 @@ export const recurringSourceIds = [
   'defensor-navarra', 'ribera', 'mairaga', 'lekunberri', 'villava', 'baranain',
   'tafalla', 'bon-local', 'oana-bon', 'valdizarbe', 'comptos', 'mcp', 'egues',
   'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa', 'getxo', 'aulesti', 'ondarroa', 'orduna', 'otxandio', 'orozko', 'abadino', 'amorebieta-etxano', 'amoroto', 'arakaldo', 'arantzazu', 'artea', 'berriatua', 'bilbao', 'ea', 'elantxobe', 'ereno', 'ermua', 'etxebarri', 'forua', 'fruiz', 'gamiz-fika', 'gautegiz-arteaga', 'gizaburuaga', 'gordexola', 'ibarrangelu', 'manaria', 'maruri-jatabe', 'morga', 'mundaka', 'sukarrieta', 'santurtzi', 'sestao', 'balmaseda', 'atxondo', 'urduliz', 'kortezubi', 'murueta', 'nabarniz', 'iurreta', 'sopela',
-  'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute', 'bedia', 'zalla',
+  'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute', 'bedia', 'zalla', 'azkoitia',
   'osatek', 'navarra-parliament', 'miguel-indurain', 'baluarte',
   'aeat', 'ddfip',
   'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
