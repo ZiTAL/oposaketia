@@ -16695,12 +16695,14 @@
     "name": "Altzo",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20007",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Udal-webguneak eta GAOren egoitzak ChatGPT-User agentearentzat edukia baztertzen dute. BOEko 2005eko udal-deialdi historikoa egiaztatu da, baina haren oinarriak eta egungo udal-enpleguaren estaldura egiteke daude.",
+    "sourceIds": [
+      "altzo"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. BOEko 2005eko udal-deialdi historikoa egiaztatu da, baina haren oinarriak ez dira irakurri. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 007 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez ditu udal-webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.819Z",
@@ -16710,6 +16712,7 @@
       "checkedAt": "2026-11-18T08:17:31.800Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/007?idioma=eu",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -16721,6 +16724,20 @@
       "url": "https://www.altzo.eus/eu/",
       "outcome": "historical-call-verified-direct-site-blocked",
       "note": "The official directory lists www.altzo.eus. Its home page returned HTTP 302 to /eu/ and a HEAD request there returned HTTP 200. The site's robots.txt returned HTTP 200 and disallows / for ChatGPT-User, so no page content was crawled. BOE-A-2005-4360 was retrieved directly (HTTP 200): a historical open competition-examination for one career civil-service auxiliary administrative post, referring to full bases in Gipuzkoa's gazette number 41 of 2005-03-02. Gipuzkoa's robots.txt also disallows / for ChatGPT-User; the bases were not read. This notice does not establish an open call, the requirements or syllabus, or complete coverage of Altzo's employment source."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/007?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "altzo"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=7",
+      "electronicOfficeSha256": "d9eac199416c7bf2bc51b983ecf18bab72bff7b1af60184d505f9df6a9ec59c0",
+      "selectionSeatSha256": "a793f802dc9ffbcb5313aa565a765e995d2082fcc4555b07904880173a4e06b7",
+      "ivapActiveSearchSha256": "9a610bdfa8f17b2013a0e4d3624d0db28a0d2ba96ad72a974f3626b7d70989a7",
+      "ivapAllTimeSearchSha256": "0e63562db78509f133900c5d3de622550750459e1a310d148a9d6b0cfd09f872",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was found and connected: the official Altzo electronic office (HTTP 200, SHA-256 d9eac199416c7bf2bc51b983ecf18bab72bff7b1af60184d505f9df6a9ec59c0) identifies Altzoko Egoitza elektronikoa and ALTZO and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 007 (HTTP 200, SHA-256 a793f802dc9ffbcb5313aa565a765e995d2082fcc4555b07904880173a4e06b7). The seat identifies ALTZO and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring altzo portal entry uses the existing municipal-gipuzkoa connector with code 7, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Altzo returned HTTP 200 and IVAP's explicit no-results message for both the active (SHA-256 9a610bdfa8f17b2013a0e4d3624d0db28a0d2ba96ad72a974f3626b7d70989a7) and all-time (SHA-256 0e63562db78509f133900c5d3de622550750459e1a310d148a9d6b0cfd09f872) queries, so no IVAP record was added. The municipal website robots.txt still returns HTTP 200 and disallows ChatGPT-User from /, while the repository's undici identity is not blocked; checking the home page, web map and notice board with that identity found no reusable municipal employment listing (the notice board showed only a 2027 budget/staffing draft PDF, not a call). The 2026-11-28 historical review remains applicable: BOE-A-2005-4360 verifies a historical 2005 auxiliary administrative call whose full bases were not read. No current opening, deadline, requirements, syllabus, catalogue call or complete employment coverage was verified."
     }
   },
   {
