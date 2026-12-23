@@ -908,22 +908,25 @@
     "name": "AÑORBE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31018",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "anorbe"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23an aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala Ayuntamiento de Añorbe iragazita konektatu da: kontsulta aktiboak eta denbora osokoak IVAPen emaitzik ezaren mezu berariazkoa eman zuten, erregistrorik gabe. Udal webgunearen HTTP enplegu-artxiboak, RSS jarioak eta WordPress posten APIak 2024ko lau sarrera baino ez dituzte, ez hautaketa-agiridun udal-deialdirik; HTTPS bidezko webguneak konexioa eteten jarraitzen du. Egoitza elektronikoaren robots.txt fitxategiak iragarki-taula baztertzen du. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, BON edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "aliases": [
       "Añorbe"
     ],
     "websiteFromDirectory": "www.anorbe.es",
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20A%C3%B1orbe,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "employmentDiscovery": {
       "status": "unavailable",
       "checkedAt": "2026-11-18T14:59:44.215Z",
@@ -931,14 +934,43 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T00:57:12Z",
-      "url": "http://www.anorbe.es/category/empleo/",
-      "officialEmploymentSourceUrl": "http://www.anorbe.es/category/empleo/",
-      "outcome": "historical-call-verified-direct-source-stale",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20A%C3%B1orbe,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20A%C3%B1orbe,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "anorbe"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20A%C3%B1orbe,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "bac5b1fdc33fa71442920e68edcf0253019093e5b90d0a35cc9d47bbdf4ff039",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20A%C3%B1orbe;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "0678655e3858838c6337cd4fd303314213b1f21d2ceaef4a629936603a4073e5",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
       "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/257/17",
       "officialFollowupUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/25/47",
+      "municipalEmploymentArchiveUrl": "http://www.anorbe.es/category/empleo/",
+      "municipalEmploymentArchiveSha256": "ce929bfebf0d007c2afd81c7363526230d1d7da2f1745825cbb21360a4b8c735",
+      "municipalRobotsUrl": "http://www.anorbe.es/robots.txt",
+      "municipalRobotsSha256": "3bf14297a87c827b0b64039984c031910ee88b5d9c53a3b9adb1b701329a786b",
+      "municipalFeedUrl": "http://www.anorbe.es/category/empleo/feed/",
+      "municipalFeedSha256": "ec0e8950c0f667cd80698ba7ad3bd40843e38a2d45a202fcf9efdcc6d6738692",
+      "municipalPostsFeedUrl": "http://www.anorbe.es/wp-json/wp/v2/posts?categories=15&per_page=100",
+      "municipalPostsFeedSha256": "d7ba4745b4f2f37e2645db16d9fb2e4e01af326143e7dabec6be6d904928fbbe",
+      "municipalPostsFeedRecordCount": 4,
+      "municipalPostsFeedLatestDate": "2024-06-06",
+      "municipalAllPostsFeedUrl": "http://www.anorbe.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalAllPostsFeedSha256": "3fcc8b9869901eac5d61e528c40701c35fc69a41ebc5fc76fc86105bf0e372e3",
+      "municipalAllPostsFeedRecordCount": 57,
+      "municipalAllPostsFeedLatestDate": "2025-03-28",
+      "municipalHttpsError": "TLS connection reset",
       "electronicOfficeUrl": "https://anorbe.sedelectronica.es/info.0",
-      "note": "The directory-listed municipal site remains inaccessible over HTTPS, but its HTTP www host and /category/empleo/ archive returned HTTP 200 on 2026-12-20; its robots.txt allows crawling. The archive has four posts, all dated 2024. The council's temporary two-helper multiple-services post has no linked selection document. The other posts advertise an Apyma Odaiza caregiver role, an Asociación Txapartea summer-camp role with a PDF, and a cleaning-services contract with a PDF; these are not verified council public-employment calls with official selection documents. The BON's 2024-12-19 council call and full bases and 2025-02-06 provisional admissions notice remain the previously verified historical call. The electronic-office notice board remains excluded by its robots.txt. No new council call with official documents was verified; keep coverage pending and do not infer an absence of current vacancies or complete archive coverage."
+      "electronicOfficeRobotsUrl": "https://anorbe.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by sponsor Ayuntamiento de Añorbe. The active query with rrhhEndDate.GTE.TODAY returned HTTP 200 (SHA-256 bac5b1fdc33fa71442920e68edcf0253019093e5b90d0a35cc9d47bbdf4ff039) with IVAP's explicit no-results message, zero records and no pagination controls, so no current call or absolute deadline is verified. The all-time query returned HTTP 200 (SHA-256 0678655e3858838c6337cd4fd303314213b1f21d2ceaef4a629936603a4073e5) with the same explicit no-results message, zero records and no pagination controls; no historical IVAP record is available for Añorbe. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows only pagination commands and other paths; the first public results page is permitted, and the recurring anorbe source reads only that page and validates Ayuntamiento de Añorbe identity. The directory-listed municipal site still fails over HTTPS with a TLS connection reset, so it cannot be used by the HTTPS-only official client. Over HTTP its robots.txt returned HTTP 200 (SHA-256 3bf14297a87c827b0b64039984c031910ee88b5d9c53a3b9adb1b701329a786b) and allows crawling. The /category/empleo/ archive returned HTTP 200 (SHA-256 ce929bfebf0d007c2afd81c7363526230d1d7da2f1745825cbb21360a4b8c735) and its RSS feed returned HTTP 200 (SHA-256 ec0e8950c0f667cd80698ba7ad3bd40843e38a2d45a202fcf9efdcc6d6738692); the WordPress category-15 posts API returned HTTP 200 (SHA-256 d7ba4745b4f2f37e2645db16d9fb2e4e01af326143e7dabec6be6d904928fbbe) with four posts, all dated 2024-03-04 through 2024-06-06. The all-posts API returned HTTP 200 (SHA-256 3fcc8b9869901eac5d61e528c40701c35fc69a41ebc5fc76fc86105bf0e372e3) with 57 posts from 2016 through 2025-03-28 and no later employment publication. The four employment posts remain the council's temporary two-helper multiple-services notice without a linked selection document, an Apyma Odaiza caregiver role, an Asociación Txapartea summer-camp role with a PDF, and a cleaning-services contract with a PDF; none is a verified council public-employment call with official selection documents. The BON's 2024-12-19 council call and full bases (https://bon.navarra.es/es/anuncio/-/texto/2024/257/17) and 2025-02-06 provisional admissions notice (https://bon.navarra.es/es/anuncio/-/texto/2025/25/47) remain the previously verified historical call and were not refetched as new evidence. The electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and disallows everything except /info and /info.0, so its notice board remains excluded. No new council call with official documents, current opening, requirements, syllabus or catalogue record was verified; the municipality remains connected-partial and complete municipal employment coverage is not established."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
