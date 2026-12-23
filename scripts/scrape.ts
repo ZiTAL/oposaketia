@@ -129,6 +129,7 @@ import {scrapeMorga} from './scrapers/morga';
 import {scrapeMundaka} from './scrapers/mundaka';
 import {scrapeSukarrieta} from './scrapers/sukarrieta';
 import {scrapeSanturtzi} from './scrapers/santurtzi';
+import {scrapeSestao} from './scrapers/sestao';
 import {scrapeKortezubi} from './scrapers/kortezubi';
 import {scrapeMurueta} from './scrapers/murueta';
 import {scrapeNabarniz} from './scrapers/nabarniz';
@@ -863,6 +864,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           mundaka:()=>scrapeMundaka(client,now,warn),
           sukarrieta:()=>scrapeSukarrieta(client,now,warn),
           santurtzi:()=>scrapeSanturtzi(client,now,warn),
+          sestao:()=>scrapeSestao(client,now,warn),
           kortezubi:()=>scrapeKortezubi(client,now,warn),
           murueta:()=>scrapeMurueta(client,now,warn),
           nabarniz:()=>scrapeNabarniz(client,now,warn),
