@@ -19382,16 +19382,19 @@
     "name": "Ormaiztegi",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20062",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "ormaiztegi"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 062 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta ez dago gaur egungo deialdirik baieztatuta. IVAPen denbora osoko bilaketak 2025eko bolsa eta 2024ko administrari deialdi historiko itxiak baino ez ditu zerrendatzen. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.826Z",
     "websiteFromDirectory": "www.ormaiztegi.eus",
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/062?idioma=eu",
     "employmentDiscovery": {
       "status": "unavailable",
       "checkedAt": "2026-11-18T15:00:52.922Z",
@@ -19409,6 +19412,22 @@
       "url": "https://ormaiztegi.eus/kudeaketak/Langileak%20eta%20enplegu%20publikoa",
       "outcome": "historical-call-verified-source-robots-disallowed",
       "note": "The municipal home page links to this official 'Langileak eta Enplegu publikoa' page. It describes the application procedure but does not list specific calls. The municipality's robots.txt returns 'User-agent: * / Disallow: /', so its pages cannot be used as an automated scraper source. The official Ormaiztegi electronic seat (https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA062) links its public-employment selection index (https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/062?idioma=es); on 2026-12-17 that index returned HTTP 200 but displayed no calls or documents. Euskadi's official employment portal independently records a 2024 Ormaiztegi administrative post (https://www.euskadi.eus/web01-sedeopec/eu/contenidos/empleo_publico/ormaiztegi_adminis/eu_def/index.shtml) and links the municipality's published selection bases (https://www.euskadi.eus/contenidos/empleo_publico/ormaiztegi_adminis/eu_def/adjuntos/Oinarriak_Ormaitzegi_Adminis.pdf). The portal dates that application period 2024-08-22 to 2024-09-18; this historical call does not verify a current vacancy or a complete municipal listing. No scraper was added; the empty selection index does not establish complete municipal coverage or absence of vacancies."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/062?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ormaiztegi"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA062",
+      "electronicOfficeSha256": "b3fc45b41d6d0c16811b0906d241c75d96cf616d19b796739c97c471c5a00411",
+      "selectionSeatSha256": "9ba2ad1dafaaf2f2fcf7a2483101a8034aa0e244337925b9e38e0e84bd9c9922",
+      "ivapActiveSearchSha256": "d7b03a83c84c1fd63a26c8d89e193708811d588c0e4d349cda2cf09680e4dc35",
+      "ivapAllTimeSearchSha256": "a2e899077716c6ee233ff1442b7ee833f56980f32609d45999b4f34975a461b1",
+      "municipalRobotsUrl": "https://ormaiztegi.eus/robots.txt",
+      "municipalRobotsSha256": "b508e58072c714364afcdddd1fd31fce0ff6e851b4377cf1a55fa8cacf099f7f",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified and connected: the official Ormaiztegi electronic office (HTTP 200, SHA-256 b3fc45b41d6d0c16811b0906d241c75d96cf616d19b796739c97c471c5a00411) identifies ORMAIZTEGI and links its EPE list to the Gipuzkoa selection seat for municipality code 062 (HTTP 200, SHA-256 9ba2ad1dafaaf2f2fcf7a2483101a8034aa0e244337925b9e38e0e84bd9c9922). The seat identifies ORMAIZTEGI and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring ormaiztegi portal entry uses the existing municipal-gipuzkoa connector with code 62, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Ormaiztegi returned HTTP 200: the active query returned IVAP's explicit no-results message (SHA-256 d7b03a83c84c1fd63a26c8d89e193708811d588c0e4d349cda2cf09680e4dc35), while the all-time query listed closed historical records only (SHA-256 a2e899077716c6ee233ff1442b7ee833f56980f32609d45999b4f34975a461b1), including a 2025 temporary multi-service pool closed 26/03/2025-09/04/2025 and the 2024 administrative post already reviewed on 2024-08-22-2024-09-18; no separate IVAP scraper, current opening or catalogue call was added. The municipal website robots.txt (HTTP 200, SHA-256 b508e58072c714364afcdddd1fd31fce0ff6e851b4377cf1a55fa8cacf099f7f) still disallows crawling; the connected source is the official Gipuzkoa seat, not the municipal site. The 2026-12-17 employmentPageReview remains a historical snapshot. No current opening, deadline, requirements, syllabus, catalogue call or complete municipal employment coverage is verified."
     }
   },
   {
