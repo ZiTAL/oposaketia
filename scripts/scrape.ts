@@ -465,6 +465,7 @@ import {scrapeIfbsRiskPrevention2026} from './scrapers/ifbs-risk-prevention-2026
 import {scrapeTorresDelRioAdmin2022} from './scrapers/torres-del-rio-admin-2022';
 import {scrapeGenevillaCleaning2022} from './scrapers/genevilla-cleaning-2022';
 import {scrapeLosArcosAdminPool2025} from './scrapers/los-arcos-admin-pool-2025';
+import {scrapeLosArcos} from './scrapers/los-arcos';
 import {scrapeBunuelServices2019} from './scrapers/bunuel-services-2019';
 import {scrapeAguilarDeCodesServices2022} from './scrapers/aguilar-de-codes-services-2022';
 import {scrapeSorladaSharedAdmin2025} from './scrapers/sorlada-shared-admin-2025';
@@ -655,6 +656,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'torres-del-rio-admin-2022':()=>scrapeTorresDelRioAdmin2022(client,now),
           'genevilla-cleaning-2022':()=>scrapeGenevillaCleaning2022(client,now),
           'los-arcos-admin-pool-2025':()=>scrapeLosArcosAdminPool2025(client,now),
+          'los-arcos':()=>scrapeLosArcos(client,now,warn),
           'bunuel-services-2019':()=>scrapeBunuelServices2019(client,now),
           'aguilar-de-codes-services-2022':()=>scrapeAguilarDeCodesServices2022(client,now),
           'sorlada-shared-admin-2025':()=>scrapeSorladaSharedAdmin2025(client,now),

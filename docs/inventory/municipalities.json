@@ -2421,16 +2421,17 @@
     "name": "LOS ARCOS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31029",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "los-arcos"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean udal webgunearen WordPress noticias jario ofiziala aurkitu eta konektatu da (los-arcos scraperra, scripts/recurring-sources.ts fitxategian erregistratua): azken 365 eguneko oharrak irakurtzen ditu, Ayuntamiento de Los Arcos edo Oficina Municipal de Empleo aipatzen duten enplegu-deialdi propioak bakarrik hartzen ditu, eta Mancomunidad, kanpoko enpresak, lizitazioak, dirulaguntza-ekitaldiak eta fase-oharrak baztertzen ditu. 2026an sei udal-deialdi/eskaintza egiaztatu dira: Educador/a Social edo Trabajador/a Social kontratu-zerrenda (bases eta 306/2026 zuzenketa, epe erlatiboa ez da kalkulatu) eta bost aldi baterako lan-eskaintza (Mantenedor/a 2026-03-26; Limpieza-recepcion 2026-05-27; Socorristas 2026-05-14; Conserje 2026-11-12; Operario/a limpieza 2026-11-24; guztiak itxita). 2025eko administrari-ofizialaren deialdi historikoa bere scraper berezian gordetzen da. Estaldura partziala da: ez ditu 365 egunetik kanpoko artxiboa, tablondeanuncios (robots.txt-ek baztertua), BON/IVAPeko deialdiak, ezta udalerriko enplegu-estaldura osoa ere.",
     "aliases": [
       "Los Arcos"
     ],
@@ -2457,10 +2458,97 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-18T14:59:26.220Z",
-      "url": "https://www.losarcos.es/noticias/oposicion-de-dos-plazas-de-trabajador-a-familiar-en-regimen-laboral-fijo-mancomunidad-de-servicios-sociales-de-base-de-la-zona-de-los-arcos/",
-      "outcome": "requires-format-review",
-      "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.losarcos.es/wp-json/wp/v2/noticias",
+      "officialEmploymentSourceUrl": "https://www.losarcos.es/wp-json/wp/v2/noticias",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "los-arcos"
+      ],
+      "municipalHomepageUrl": "https://www.losarcos.es/",
+      "municipalHomepageSha256": "6853e5dea080cc881fef3d3e548ec597d4694b2a3865c8f09995dec88adc7e2d",
+      "municipalRobotsUrl": "https://www.losarcos.es/robots.txt",
+      "municipalRobotsSha256": "8450263c56cbc7a6751d38751394c8317131da63b54bfc1b622b22f19788783c",
+      "listingSnapshotUrl": "https://www.losarcos.es/wp-json/wp/v2/noticias?after=2025-12-23T15%3A00%3A00.000Z&orderby=date&order=desc&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "listingSnapshotSha256": "be7fe240a19f35bb02f79c116d18919b3b658cdb0a0d4d80cf11b0b9e84b8596",
+      "listingSnapshotCount": 72,
+      "listingWindowDays": 365,
+      "verifiedCallCount": 6,
+      "verifiedCalls": [
+        {
+          "title": "Contratación Temporal: Educador/a Social o Trabajador/a Social al servicio del Ayuntamiento de Los Arcos",
+          "url": "https://www.losarcos.es/noticias/contratacion-temporal-educador-a-social-o-trabajador-a-social-al-servicio-del-ayuntamiento-de-los-arcos/",
+          "pageSha256": "61c8e1ad9003e454cbdf8334b6cffa6df6f79f1ab89ea85b7421c3988d7b7bba",
+          "publishedAt": "2026-07-03T13:25:57",
+          "deadline": null,
+          "status": "En curso",
+          "basesUrl": "https://www.losarcos.es/wp-content/uploads/2026/06/Bases-Convocatoria-TE-Social-Programa-Comunitario-Los-Arcos-SEFYCU-339385.pdf",
+          "basesSha256": "698c7cfea527ec812ab652af753ded74a655b601ff7ec9946888cb9d4c2ff5fc",
+          "basesPages": 15,
+          "correctionUrl": "https://www.losarcos.es/wp-content/uploads/2026/06/Resolucion-No-306-de-19_06_2026-_Resolucion-Alcaldia_error-material-tema-3.pdf_-SEGRA-132153.pdf",
+          "correctionSha256": "2ede8f1777acb7a1c693990850204cf92073aaea5642be7f337e65ed2e423f33",
+          "correctionPages": 1
+        },
+        {
+          "title": "Nueva oferta de trabajo: MANTENEDOR/A DE EDIFICIOS Y/O ESPACIOS PÚBLICOS – Ayuntamiento de Los Arcos",
+          "url": "https://www.losarcos.es/noticias/nueva-oferta-de-trabajo-mantenedor-a-de-edificios-y-o-espacios-publicos-ayuntamiento-de-los-arcos/",
+          "publishedAt": "2026-03-10T13:34:17",
+          "deadline": "2026-03-26",
+          "status": "Cerrada",
+          "documentUrl": "https://www.losarcos.es/wp-content/uploads/2026/03/Bando-oferta_1-MANTENEDOR-A-JC-6m-.pdf",
+          "documentSha256": "9e0d2c20392fde215674f4040f39cc3d54d95521e2271884051138dc3ab19768"
+        },
+        {
+          "title": "Nueva oferta de trabajo: PERSONAL LIMPIEZA-RECEPCIÓN PISCINAS – Ayuntamiento de Los Arcos",
+          "url": "https://www.losarcos.es/noticias/nueva-oferta-de-trabajo-socorristas-de-piscinas-ayuntamiento-de-los-arcos-2/",
+          "publishedAt": "2026-04-30T13:49:32",
+          "deadline": "2026-05-27",
+          "status": "Cerrada",
+          "documentUrl": "https://www.losarcos.es/wp-content/uploads/2026/04/Bando-oferta_3-personas-personal-limpieza-10.06.2026-SEFYCU-315737.pdf",
+          "documentSha256": "819dfceaab7314e8fa65c6f671b44d4b9cfa2f288522a370cae992d857b97b0c"
+        },
+        {
+          "title": "Oferta de trabajo: SOCORRISTAS DE PISCINAS – Ayuntamiento de Los Arcos",
+          "url": "https://www.losarcos.es/noticias/nueva-oferta-de-trabajo-socorristas-de-piscinas-ayuntamiento-de-los-arcos/",
+          "publishedAt": "2026-05-21T07:23:25",
+          "deadline": "2026-05-14",
+          "status": "Cerrada",
+          "documentUrls": [
+            {
+              "url": "https://www.losarcos.es/wp-content/uploads/2026/04/Bando-oferta_2-socorristas-inicio-13junio2026_correccion-plazo_-14.05.2026-SEFYCU-314190.pdf",
+              "sha256": "2a954f9423eb65873a1b20045333acd2a67712f409b0c7b3d480a645b01860d1"
+            },
+            {
+              "url": "https://www.losarcos.es/wp-content/uploads/2026/04/Bando-oferta-2-Socorristas-Piscinas-Los-Arcos-2026-SEFYCU-313946.pdf",
+              "sha256": "8395c88eea35d3bef93f87fba29815d1bf0a704507d7b3c137aaa8a71c0ad679"
+            }
+          ]
+        },
+        {
+          "title": "Oferta de Trabajo – 1 puesto de trabajo para persona desempleada – «Conserje»",
+          "url": "https://www.losarcos.es/noticias/oferta-de-trabajo-1-puesto-de-trabajo-para-persona-desempleada-conserje/",
+          "publishedAt": "2026-10-23T09:03:07",
+          "deadline": "2026-11-12",
+          "status": "Cerrada"
+        },
+        {
+          "title": "Oferta de Trabajo – 1 puesto de trabajo para persona desempleada – «Operario/a limpieza»",
+          "url": "https://www.losarcos.es/noticias/oferta-de-trabajo-1-puesto-de-trabajo-para-persona-desempleada-operario-a-limpieza/",
+          "publishedAt": "2026-11-05T14:40:42",
+          "deadline": "2026-11-24",
+          "status": "Cerrada"
+        }
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LOS%20ARCOS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1e90e7578444c19fa2f1a24375dc993a55afc9bf551096fa5118724cb9fd5ace",
+      "ivapActiveSearchRecordCount": 0,
+      "priorReview": {
+        "reviewedAt": "2026-11-18T14:59:26.220Z",
+        "url": "https://www.losarcos.es/noticias/oposicion-de-dos-plazas-de-trabajador-a-familiar-en-regimen-laboral-fijo-mancomunidad-de-servicios-sociales-de-base-de-la-zona-de-los-arcos/",
+        "outcome": "requires-format-review",
+        "note": "First published employment link reviewed; this does not establish absence of vacancies or complete coverage."
+      },
+      "note": "Coverage follow-up on 2026-12-23. The official WordPress noticias feed is reusable, HTTP 200, and allowed by robots.txt; it lists 72 notices in the latest 365-day window. The new los-arcos scraper reads the feed, keeps only notices explicitly identifying the Ayuntamiento de Los Arcos or its municipal employment office, rejects Mancomunidad de Servicios Sociales de Base and external-employer notices, procurement and grants, and phase-only announcements, and verifies linked official PDFs by SHA-256. Six municipal notices were verified in the window: one 2026 temporary social-worker pool (bases with 5 topics and a 6-natural-day publication-relative application period, plus Alcaldía Resolution 306/2026 correcting topic 3; the relative deadline is not converted to an absolute date, and later applicants/exam notices show the process in progress) and five temporary job offers with explicit closing dates, all now closed as of 2026-12-23 (26/03/2026, 27/05/2026, 14/05/2026, 12/11/2026 and 24/11/2026). The last two offers publish requirements/deadline in the notice body and have no separate PDF; the other three link official bando PDFs. The earlier Mancomunidad de Servicios Sociales de Base notices remain excluded as a separate employer, and the earlier 2025 official-admin pool remains a separate historical connector. IVAP's filtered active search for Ayuntamiento de Los Arcos returned zero records; the municipal sede electrónica robots.txt disallows /tablondeanuncios, so that notice board was not crawled. Complete municipal employment coverage is not established."
     },
     "employmentReview": {
       "reviewedAt": "2026-12-20",
