@@ -147,6 +147,7 @@ import {scrapeAria} from './scrapers/aria';
 import {scrapeAribe} from './scrapers/aribe';
 import {scrapeArtazu} from './scrapers/artazu';
 import {scrapeElBusto} from './scrapers/el-busto';
+import {scrapeCabanillas} from './scrapers/cabanillas';
 import {scrapeBeire} from './scrapers/beire';
 import {scrapeBelascoain} from './scrapers/belascoain';
 import {scrapeBetelu} from './scrapers/betelu';
@@ -916,6 +917,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           aribe:()=>scrapeAribe(client,now,warn),
           artazu:()=>scrapeArtazu(client,now,warn),
           'el-busto':()=>scrapeElBusto(client,now,warn),
+          cabanillas:()=>scrapeCabanillas(client,now,warn),
           beire:()=>scrapeBeire(client,now,warn),
           belascoain:()=>scrapeBelascoain(client,now,warn),
           betelu:()=>scrapeBetelu(client,now,warn),

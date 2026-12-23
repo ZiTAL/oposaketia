@@ -4961,16 +4961,17 @@
     "name": "CABANILLAS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31062",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "cabanillas"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da CABANILLAS, AYUNTAMIENTO DE CABANILLAS, CABANILLASKO UDALA, CABANILLAS / CABANILLAS, AYUNTAMIENTO DE CABANILLAS / CABANILLAS eta UDALA DE CABANILLAS babesle-izen zehatzekin; sei kontsulta aktiboek emaitzik ezaren mezu berariazkoa eman zuten zero erregistrorekin eta paginaziorik gabe, eta denbora osoko AYUNTAMIENTO DE CABANILLAS kontsultak sei erregistro historiko itxi (2014, 2021, 2022 eta 2026ko hiru) itzuli zituen; ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoan ere sei erregistro daude eta 2014ko Bake Epaileen deialdia BON 2014/30/21ean egiaztatu da; 2026ko BON 143/34, 153/17 eta 183/9 deialdiak eta 247/18 izendapena aurreko 2026-12-20ko berrikuspenean daude. Udal webgunearen robots.txt fitxategiak / baztertzen du eta egoitzakoak /, /info eta /info.0 soilik baimentzen ditu, beraz ez zen udal-ataria edo iragarki-taula arakatu. Ez da gaur egungo deialdirik edo katalogo-fitxarik gehitu; estaldura partziala da.",
     "aliases": [
       "Cabanillas"
     ],
@@ -5000,11 +5001,116 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T17:33:22Z",
-      "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/143/34",
-      "outcome": "official-bon-calls-verified-municipal-site-robots-disallowed",
-      "note": "Official BON announcements https://bon.navarra.es/es/anuncio/-/texto/2026/153/17 (official de brigada, 2026-08-06) and https://bon.navarra.es/es/anuncio/-/texto/2026/183/9 (operario de brigada, 2026-09-15) were retrieved directly over verified TLS (HTTP 200); each contains its own selection bases, and the latter includes an Annex II syllabus. These are distinct calls with distinct qualifications. Follow-up found a third, separate municipal call: BON https://bon.navarra.es/es/anuncio/-/texto/2026/143/34 (2026-07-23) publishes the bases for one full-time, level C official administrativo/a post in the open competition, with an Annex I syllabus. BON https://bon.navarra.es/es/anuncio/-/texto/2026/247/18 (2026-12-11) records the appointment for that same process; it does not announce a new vacancy. Both BON pages returned HTTP 200, but the local proxy certificate prevented TLS validation, so they were retrieved with certificate verification disabled and cross-checked against the official BON issue summaries 143 and 247. The municipal website's robots.txt was retrieved directly (HTTP 200) and disallows / for generic crawlers; the electronic-office robots.txt permits only /, /info and /info.0. An indexed municipal news page confirms the September call, but its site must not be crawled. Existing bon-local monitoring and catalog matches provide partial bulletin coverage. The municipal notice board and any further process documents remain unverified; no municipality-site scraper or catalogue record was added, and direct coverage stays pending. These dated calls do not establish a current application period or complete municipal vacancy coverage."
-    }
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "cabanillas"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "6989bc066c292a602477309c764057080e4f5fc1fd484998425715d7973ad532",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "bd6de63a856178e5681467a7984b90eb4f4f8d12b4b627aa2111872c87b6ad28",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "CABANILLAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6989bc066c292a602477309c764057080e4f5fc1fd484998425715d7973ad532",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bd6de63a856178e5681467a7984b90eb4f4f8d12b4b627aa2111872c87b6ad28",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CABANILLAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "56536b69b988f80f5b06132697f98679d146f3b374e7856fb0c56400a684b32d",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CABANILLAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3759bc384b2a59938b855f599b81b7330722d36351904cf252b434f2fc2900e5",
+          "allTimeSearchOutcome": "records",
+          "allTimeFirstPageRecordCount": 6,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CABANILLASKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLASKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "917fc5f1cce464c795b5b271d3d4fbff2f08680ad38b8f5ff8b0fd2b3b377626",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLASKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "23c9a3cf1b0c7c38cd9c99e1589d02bdb80fd1af54b26347f781f017ff72b182",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CABANILLAS / CABANILLAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS%20%2F%20CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8c856511066b0bed880637043d4df3de2e602874a9c71988338add2555629111",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS%20%2F%20CABANILLAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9751bb92fe6f842725e7a2da054f22f6f0c6fec99f483490a5159ea6f950d602",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CABANILLAS / CABANILLAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CABANILLAS%20%2F%20CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cbd7691def222ef442f53b4fd408e3b38ccf1bd156c55e3751d9468ea4e51be5",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CABANILLAS%20%2F%20CABANILLAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a7553dc54e578e09abcff0176c91bf423ef82bb5eaff58451f31eca14a70e41a",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE CABANILLAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6458f7ee5c2a720d38914c6532eff8702132d22b0c4121fc3dd0b87a6334dee2",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CABANILLAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e964c521f5b912ec5912fd50e79692df7557725eef7ae62181141267d20b356a",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacantes-juez-de-paz-titular-y-juez-sustituto/webivap00-a2enpleg/es/",
+      "officialHistoricalCallSha256": "77412065368b4a9b0a3a7e265c2845437707ea0e3c875fc236f211a2a6dadb2f",
+      "officialHistoricalDataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_cabanillas_juezpaz/es_def/data/es_r01dpd1442a2f511018df07e2f62be40b0d761e74",
+      "officialHistoricalDataSha256": "25f1b5ce0315c6aa2357cab03d7043544b2a510cd302c3d515d8945d26901b24",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/30/21",
+      "officialHistoricalNoticeSha256": "577b0169b7a70a20957a22d71f6e3170b6359e6ad6c3791276ffcc24434de039",
+      "municipalHomepageUrl": "https://www.cabanillas.es/",
+      "municipalHomepageSha256": "e33163b5407069cd521736e791278cf3e2741e17a1dcd26c7fdd1fa84d3bce58",
+      "municipalRobotsUrl": "https://www.cabanillas.es/robots.txt",
+      "municipalRobotsHttpStatus": 200,
+      "municipalRobotsSha256": "4054601403da390ff959325768c179a73ec8618a6e820e859b2506b0b1832fcc",
+      "electronicOfficeRobotsUrl": "https://cabanillas.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "priorReview": "2026-12-20T17:33:22Z (official-bon-calls-verified-municipal-site-robots-disallowed): Official BON announcements https://bon.navarra.es/es/anuncio/-/texto/2026/153/17 (official de brigada, 2026-08-06) and https://bon.navarra.es/es/anuncio/-/texto/2026/183/9 (operario de brigada, 2026-09-15) were retrieved directly over verified TLS (HTTP 200); each contains its own selection bases, and the latter includes an Annex II syllabus. These are distinct calls with distinct qualifications. Follow-up found a third, separate municipal call: BON https://bon.navarra.es/es/anuncio/-/texto/2026/143/34 (2026-07-23) publishes the bases for one full-time, level C official administrativo/a post in the open competition, with an Annex I syllabus. BON https://bon.navarra.es/es/anuncio/-/texto/2026/247/18 (2026-12-11) records the appointment for that same process; it does not announce a new vacancy. Both BON pages returned HTTP 200, but the local proxy certificate prevented TLS validation, so they were retrieved with certificate verification disabled and cross-checked against the official BON issue summaries 143 and 247. The municipal website's robots.txt was retrieved directly (HTTP 200) and disallows / for generic crawlers; the electronic-office robots.txt permits only /, /info and /info.0. An indexed municipal news page confirms the September call, but its site must not be crawled. Existing bon-local monitoring and catalog matches provide partial bulletin coverage. The municipal notice board and any further process documents remain unverified; no municipality-site scraper or catalogue record was added, and direct coverage stays pending. These dated calls do not establish a current application period or complete municipal vacancy coverage.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels CABANILLAS, AYUNTAMIENTO DE CABANILLAS, CABANILLASKO UDALA, CABANILLAS / CABANILLAS, AYUNTAMIENTO DE CABANILLAS / CABANILLAS and UDALA DE CABANILLAS. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (URLs and SHA-256 hashes are in ivapSearchVariants; main active SHA-256 6989bc066c292a602477309c764057080e4f5fc1fd484998425715d7973ad532, main all-time SHA-256 bd6de63a856178e5681467a7984b90eb4f4f8d12b4b627aa2111872c87b6ad28), so no current IVAP call or absolute deadline is verified. Five all-time queries also returned the explicit no-results message with zero records and no pagination; the all-time AYUNTAMIENTO DE CABANILLAS query returned HTTP 200 with six closed historical records and no pagination (SHA-256 3759bc384b2a59938b855f599b81b7330722d36351904cf252b434f2fc2900e5): a 2014 Juez de Paz call, 2021-08-03 to 2021-09-02, 2022-10-26 to 2022-12-01, and three 2026 cards dated 2026-07-23 to 2026-08-12, 2026-08-06 to 2026-08-26 and 2026-09-15 to 2026-10-05. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring cabanillas source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates municipal identity and rejects Cabanillas del Campo, Cabanillas de la Sierra, mancomunidades, concejos and other entities. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) with the same six Cabanillas records. The 2014 official data XML returned HTTP 200 (SHA-256 25f1b5ce0315c6aa2357cab03d7043544b2a510cd302c3d515d8945d26901b24) confirming sponsor AYUNTAMIENTO DE CABANILLAS, town Cabanillas, two Juez de Paz titular/sustituto vacancies, applications at municipal offices within fifteen business days from BON publication, and no qualification, linguistic profile or topics; its IVAP detail page returned HTTP 200 (SHA-256 77412065368b4a9b0a3a7e265c2845437707ea0e3c875fc236f211a2a6dadb2f) with matching identity and bases link. Official BON 2014/30/21 returned HTTP 200 (SHA-256 577b0169b7a70a20957a22d71f6e3170b6359e6ad6c3791276ffcc24434de039) and publishes the 6 February 2014 call for Juez de Paz titular and sustituto, fifteen business days from publication, applications at municipal offices, signed by Alcalde-Presidente Alberto Santos Alegría, code L1401853; that historical process is closed and does not establish current vacancies. The directory-listed municipal site https://www.cabanillas.es/ returned HTTP 200 (SHA-256 e33163b5407069cd521736e791278cf3e2741e17a1dcd26c7fdd1fa84d3bce58) and its robots.txt returned HTTP 200 (SHA-256 4054601403da390ff959325768c179a73ec8618a6e820e859b2506b0b1832fcc) and disallows / for generic crawlers; the electronic-office robots.txt at https://cabanillas.sedelectronica.es/robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0, so the municipal site and notice board were not crawled. The prior 2026-12-20 review, including the three official BON 2026 calls (143/34, 153/17, 183/9) and the appointment in 247/18, remains preserved in priorReview. No current call, current requirements, syllabus or catalogue record was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The cabanillas connector covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.CABANILLAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-063",
