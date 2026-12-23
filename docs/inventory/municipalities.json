@@ -1006,16 +1006,17 @@
     "name": "ANCÍN / ANTZIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31014",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ancin"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ANCÍN, ANCIN, ANTZIN, AYUNTAMIENTO DE ANCÍN, AYUNTAMIENTO DE ANCIN, AYUNTAMIENTO DE ANTZIN, ANCÍN / ANTZIN, ANCIN / ANTZIN, AYUNTAMIENTO DE ANCÍN / ANTZIN, AYUNTAMIENTO DE ANCIN / ANTZIN eta ANTZINGO UDALA babesle-izen zehatzekin; hamaika kontsulta aktiboek eta denbora osokoek IVAPen emaitzik ezaren mezu berariazkoa, zero erregistro eta paginazio-kontrolik gabe eman zituzten. Ez da gaur egungo edo historikoko deialdirik egiaztatu. Udal webguneak HTTP 500 ematen jarraitzen du eta egoitza elektronikoko /info.0 bideak denbora-muga izan du; iragarki-taula robots.txt bidez baztertuta dago. Ez da udal-enplegu estaldura osoa frogatzen.",
     "aliases": [
       "Ancín / Antzin"
     ],
@@ -1029,10 +1030,140 @@
       "error": "HTTP 500 en www.ancin-antzin.com/index.php/es/"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T06:49:46Z",
-      "url": "https://www.ancin-antzin.com/index.php/es/",
-      "outcome": "municipal-site-unavailable-and-board-robots-blocked",
-      "note": "On 2026-12-20 the directory-listed municipal HTTPS page and its bare-domain variant returned HTTP 500 through the available proxy. The HTTP variant redirected via https://ancin-antzin.org/index.php/es/ to the unrelated https://callejero.club/ancin/; it cannot be used as a municipal employment source. A live request to the official electronic-seat /info.0 timed out; its robots.txt remained accessible and still disallowed /board while allowing /info.0. The previously verified landing page identified Ayuntamiento de Ancín-Antzin, but its notice preview is not current evidence. Targeted BON searches found no verifiable direct municipal selection call with official documents; the 2025 Ancín-Améscoa social-services mancomunidad appointment concerns a different employer. Keep direct municipal coverage pending; this does not establish that there are no vacancies."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ancin"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "dcb14b921a8a3c4e2556a5ce065d69e6f08e7fb79d6dfe795e1d4c69ed3c375a",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "0232299dc7278a95aafb3069bf5a07d9c51deb6abf097e47093703e3df20608b",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ANCÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "dcb14b921a8a3c4e2556a5ce065d69e6f08e7fb79d6dfe795e1d4c69ed3c375a",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0232299dc7278a95aafb3069bf5a07d9c51deb6abf097e47093703e3df20608b",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANCIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANCIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "381ef2e131055638a7aa587dd927ac36793521a79cbdcb8492b4beef76e7bfec",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANCIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0e1a3b724eb79e5495c974f3a1e43ebccb9259f1cb7c51166066899004e93017",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANTZIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTZIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "09ec1fae78cb3c7c556543b108118303213af69c0832aa319c30e24800dbcb7c",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTZIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "13b78d528ba5fa66353c4dafe66df8a3a33dfd9b13937eb4ce44d94f15011352",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANCÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANC%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2d0e809352416cad2a4e06359416ad99ada4e242a6b324e94c89750c02208193",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANC%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a33ee5e7fdef1d54a859ee813bf5aa94a803339e2904a1078cf1fa582c30bbf1",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANCIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANCIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "972952e1e154ecf64c8ee416d6cbcc3390b328e0eb28c5cf38df43a7b74dc90f",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANCIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ceb8ce38cdb293c7c2b435e95d6a43dc00dd9d5484f45b116f4efcfaa38bab78",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANTZIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANTZIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d5c6bf1ec23413786a6450bd102244e7eee49e4e3f4250ed8831bcd05d54e392",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANTZIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ddc4086ffd2602df1b6165a7ea6dee3de01f8de14ec0eda6facb62c0597d74a4",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANCÍN / ANTZIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN%20%2F%20ANTZIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f32d807f66639c3028f0eb6ef419e79bff80fdd0278c99e1c22690cc448f1a0c",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN%20%2F%20ANTZIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "46f4982e2c85f4587fa96e347a712a9497a28095b09a6a0068d74ab412253a2c",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANCIN / ANTZIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANCIN%20%2F%20ANTZIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b008f8539316f29106b3d8b2e1002a31da6d95c9d2f9f901cebd9ffc3bcea62d",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANCIN%20%2F%20ANTZIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6b613651986a36d0770d4987122a27fa2444520434382effbca13992a853c824",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANCÍN / ANTZIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANC%C3%8DN%20%2F%20ANTZIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7d04e65219df23ca9c225b4009213b884bffb790f6310bdc0482148a2f372368",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANC%C3%8DN%20%2F%20ANTZIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2d3699e977877be15d941d4831f26ceb5e58fee4aa3726959b8b8acdbd6183d0",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANCIN / ANTZIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANCIN%20%2F%20ANTZIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8154b47e092f2f93a5689661af913800938acc9867dd5a4adb8f63fb1fbd4118",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANCIN%20%2F%20ANTZIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "071b7b9a9f8baef786fe74e324ce9459a6af52845eb6ecfe30442f388e6ce740",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANTZINGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTZINGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "36fc1a2b2d37c9b5724b747954ad489cc5bfd7d33bb2447b7d6e7d3bcc99720a",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANTZINGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e314e971fc1d80afee51a1489baad3f8d9c50ed1d7085f049fdc22cb83315c11",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "https://www.ancin-antzin.com/index.php/es/",
+      "electronicOfficeUrl": "https://ancin-antzin.sedelectronica.es/info.0",
+      "electronicOfficeRobotsUrl": "https://ancin-antzin.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "priorReview": "2026-12-20: The directory-listed municipal HTTPS page and its bare-domain variant returned HTTP 500 through the available proxy. The HTTP variant redirected via https://ancin-antzin.org/index.php/es/ to the unrelated https://callejero.club/ancin/; it cannot be used as a municipal employment source. A live request to the official electronic-seat /info.0 timed out; its robots.txt remained accessible and still disallowed /board while allowing /info.0. The previously verified landing page identified Ayuntamiento de Ancín-Antzin, but its notice preview is not current evidence. Targeted BON searches found no verifiable direct municipal selection call with official documents; the 2025 Ancín-Améscoa social-services mancomunidad appointment concerns a different employer.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by eleven exact sponsor labels ANCÍN, ANCIN, ANTZIN, AYUNTAMIENTO DE ANCÍN, AYUNTAMIENTO DE ANCIN, AYUNTAMIENTO DE ANTZIN, ANCÍN / ANTZIN, ANCIN / ANTZIN, AYUNTAMIENTO DE ANCÍN / ANTZIN, AYUNTAMIENTO DE ANCIN / ANTZIN and ANTZINGO UDALA. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 dcb14b921a8a3c4e2556a5ce065d69e6f08e7fb79d6dfe795e1d4c69ed3c375a, 381ef2e131055638a7aa587dd927ac36793521a79cbdcb8492b4beef76e7bfec, 09ec1fae78cb3c7c556543b108118303213af69c0832aa319c30e24800dbcb7c, 2d0e809352416cad2a4e06359416ad99ada4e242a6b324e94c89750c02208193, 972952e1e154ecf64c8ee416d6cbcc3390b328e0eb28c5cf38df43a7b74dc90f, d5c6bf1ec23413786a6450bd102244e7eee49e4e3f4250ed8831bcd05d54e392, f32d807f66639c3028f0eb6ef419e79bff80fdd0278c99e1c22690cc448f1a0c, b008f8539316f29106b3d8b2e1002a31da6d95c9d2f9f901cebd9ffc3bcea62d, 7d04e65219df23ca9c225b4009213b884bffb790f6310bdc0482148a2f372368, 8154b47e092f2f93a5689661af913800938acc9867dd5a4adb8f63fb1fbd4118, 36fc1a2b2d37c9b5724b747954ad489cc5bfd7d33bb2447b7d6e7d3bcc99720a respectively), so no current call or absolute deadline is verified. Each all-time query also returned HTTP 200 with the same explicit no-results message, zero records and no pagination (SHA-256 0232299dc7278a95aafb3069bf5a07d9c51deb6abf097e47093703e3df20608b, 0e1a3b724eb79e5495c974f3a1e43ebccb9259f1cb7c51166066899004e93017, 13b78d528ba5fa66353c4dafe66df8a3a33dfd9b13937eb4ce44d94f15011352, a33ee5e7fdef1d54a859ee813bf5aa94a803339e2904a1078cf1fa582c30bbf1, ceb8ce38cdb293c7c2b435e95d6a43dc00dd9d5484f45b116f4efcfaa38bab78, ddc4086ffd2602df1b6165a7ea6dee3de01f8de14ec0eda6facb62c0597d74a4, 46f4982e2c85f4587fa96e347a712a9497a28095b09a6a0068d74ab412253a2c, 6b613651986a36d0770d4987122a27fa2444520434382effbca13992a853c824, 2d3699e977877be15d941d4831f26ceb5e58fee4aa3726959b8b8acdbd6183d0, 071b7b9a9f8baef786fe74e324ce9459a6af52845eb6ecfe30442f388e6ce740, e314e971fc1d80afee51a1489baad3f8d9c50ed1d7085f049fdc22cb83315c11 respectively), so no historical IVAP call was verified either. Tested variants ANCÍN/ANTZIN, ANCIN/ANTZIN, AYUNTAMIENTO DE ANCÍN/ANTZIN, AYUNTAMIENTO DE ANCÍN-ANTZIN, AYUNTAMIENTO DE ANCIN-ANTZIN, AYUNTAMIENTO DE ANCÍN / ANTZINGO UDALA, ANCÍN-ANTZIN, ANCINGO UDALA, ANZIN and AYUNTAMIENTO DE ANZIN returned no records in active or all-time queries. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring ancin source reads only the permitted first public results page for each of the eleven sponsor filters plus permitted detail pages and validates municipal identity, rejecting separate entities such as Mancomunidad de Servicios Sociales de Ancín-Améscoa and Concejo de Ancín. On 2026-12-23 the directory-listed municipal HTTPS page https://www.ancin-antzin.com/index.php/es/ and its bare-domain variant still returned HTTP 500 with no body; the HTTP variant redirected via https://ancin-antzin.org/index.php/es/ to the unrelated https://callejero.club/ancin/ and cannot be used as a municipal employment source. The electronic office /info.0 returned HTTP 302 and then timed out without page content. The electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, so the notice board was not crawled. The prior 2026-12-20 review remains a partial historical snapshot: it recorded the same municipal HTTP 500, unrelated redirect, electronic-seat timeout and robots restriction, no verifiable direct municipal selection call with official documents in targeted BON searches, and a 2025 Ancín-Améscoa social-services mancomunidad appointment concerning a different employer. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The ancin connector covers only future IVAP-published calls under those eleven exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -1046,7 +1177,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANC%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-015",
