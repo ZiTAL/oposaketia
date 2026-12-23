@@ -20614,16 +20614,19 @@
     "name": "Orendain",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20905",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2023ko lau lanpostuen BOEko deialdia egiaztatua; oinarri osoak eta udaleko enplegu-estaldura egiaztatzeko daude.",
+    "sourceIds": [
+      "orendain"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an Orendaingo udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 086 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta udal EPE orriak 2022-2023ko dokumentazio historikoa baino ez du erakusten. Ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
     "websiteFromDirectory": "www.orendain.eus",
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/086?idioma=eu",
     "employmentDiscovery": {
       "status": "candidates-found",
       "checkedAt": "2026-11-18T08:19:55.864Z",
@@ -20643,10 +20646,24 @@
       "note": "The municipal robots.txt returned HTTP 200 and explicitly disallows all paths for ChatGPT-User, so the employment page and linked bases were not inspected. The official BOE notice of 22 February 2023 (BOE-A-2023-4735) verifies one auxiliary administrative, one social assistant and two multipurpose services posts, each by open merit competition. It cites full bases in Gipuzkoa bulletin no. 248 of 30 December 2022 and sets a historical application period of twenty working days from the day after BOE publication. The bulletin host also disallows ChatGPT-User in robots.txt; the full bases and later process state were not verified. The shared class-three interim Secretary selection for Abaltzisketa, Baliarrain and Orendain is separately documented by official Gipuzkoa bulletin notices in the Abaltzisketa inventory review; its 3 September 2026 notice says that process concluded. No requirements, detailed criteria or syllabus are inferred. No scraper or catalogue call was added; these historical notices do not establish current vacancies or complete Orendain employment coverage."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.orendain.eus/eu/lan-eskaintzak",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/086?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "orendain"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=EU086",
+      "electronicOfficeSha256": "18fe3089ba9f1cf2cc62d070a776eb958793af860daece028d50d68a24849789",
+      "selectionSeatSha256": "ce5f1cbc07a7a85f488ac97a0ebe7ae0c4fbaf1c4dc7d64ae6feb3c69dc15a99",
+      "ivapActiveSearchSha256": "4b93c75829ffdac0d467362f7311b4f480c724dd86f5071b6349b08600c08825",
+      "ivapAllTimeSearchSha256": "1de86649db824acf8f477261f4db382142723a23aa4b044ff5be6c5733798787",
+      "municipalEmploymentPageUrl": "https://www.orendain.eus/eu/lan-eskaintzak",
+      "municipalEmploymentPageSha256": "805052e728b3ca11b3c804a15ad5851e32ae2e5c97c671d46a65644c23ae900d",
+      "municipalEpePageUrl": "https://www.orendain.eus/eu/epe",
+      "municipalEpePageSha256": "0d349b13677fd6aa2cbe0ab6384a48c708d54a45e067862f5aa39ba72dbbd2b9",
+      "municipalRobotsUrl": "https://www.orendain.eus/robots.txt",
+      "municipalRobotsSha256": "1fe2493f67a3cfdd948762d79bea4ade4a135ccac9f259a53ae4d5b77b94a0c5",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified and connected: the official Orendain electronic office (HTTP 200, SHA-256 18fe3089ba9f1cf2cc62d070a776eb958793af860daece028d50d68a24849789; linked from the municipal home page via uzt.gipuzkoa.eus and redirecting to udal.egoitza.gipuzkoa.eus) identifies ORENDAIN and links the EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 086 (HTTP 200, SHA-256 ce5f1cbc07a7a85f488ac97a0ebe7ae0c4fbaf1c4dc7d64ae6feb3c69dc15a99). The seat identifies ORENDAIN and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring orendain portal entry uses the existing municipal-gipuzkoa connector with code 86, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. The municipal robots.txt (HTTP 200, SHA-256 1fe2493f67a3cfdd948762d79bea4ade4a135ccac9f259a53ae4d5b77b94a0c5) disallows all paths for named agents including ChatGPT-User but allows the reviewed /eu/lan-eskaintzak and /eu/epe paths for the repository's undici client. The municipal Lan eskaintzak page (HTTP 200, SHA-256 805052e728b3ca11b3c804a15ad5851e32ae2e5c97c671d46a65644c23ae900d) shows only a link to the shared Abaltzisketa-Baliarrain-Orendain secretary page and an EPE navigation link, not a separate future-call listing. The municipal EPE page (HTTP 200, SHA-256 0d349b13677fd6aa2cbe0ab6384a48c708d54a45e067862f5aa39ba72dbbd2b9) preserves historical documentation for the 2022 public-employment offer and the 2023-2 and 2023-3 processes, including publication, evaluation and appointment files and links to the 2023 BOE notice; it is historical documentation, not a current call, and was not connected as a new scraper. IVAP public-employment searches filtered by Ayuntamiento de Orendain returned HTTP 200 and IVAP's explicit no-results message for both the active query (SHA-256 4b93c75829ffdac0d467362f7311b4f480c724dd86f5071b6349b08600c08825) and the all-time query (SHA-256 1de86649db824acf8f477261f4db382142723a23aa4b044ff5be6c5733798787), so no IVAP record was added. The earlier 2026-12-17 employmentPageReview, November employmentDiscovery/recordEvidence and BOE/shared-secretary history remain partial snapshots. No current opening, deadline, requirements, syllabus, catalogue call or complete municipal employment coverage is verified."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
