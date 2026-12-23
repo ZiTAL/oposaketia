@@ -10577,16 +10577,17 @@
     "name": "EZKURRA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31102",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ezkurra"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da EZKURRA, AYUNTAMIENTO DE EZKURRA, EZKURRAKO UDALA, UDALA DE EZKURRA, EZKURRA / EZKURRA eta AYUNTAMIENTO DE EZKURRA / EZKURRA babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Ezkurrari buruzko erregistrorik. Udal webgunearen ordez egoitza elektronikoak /, /info eta /info.0 baino ez ditu robots.txt bidez baimentzen eta /info.0 bere burura birbideratzen du; BON 2026/169/20 Ezkurra, Eratsun eta Saldiasko udalen elkargoari dagokio, ez Ezkurrako Udalari bakarrik, eta Eratsungo egoitzak ere birbideratze-begizta du. Ez da katalogoko fitxarik edo udal-webgunerako scraperrik gehitu; `ezkurra` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Ezkurra"
     ],
@@ -10600,10 +10601,108 @@
       "error": "Demasiadas redirecciones"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T19:38:48Z",
-      "url": "https://ezkurra.egoitzaelektronikoa.eus/info.0",
-      "outcome": "official-bases-inaccessible-and-joint-call-not-municipal",
-      "note": "The Navarra local-entity register identifies Ezkurra (local-entity code 1020000) and lists this electronic office. Its robots.txt permits only /, /info and /info.0; direct HTTPS requests returned HTTP 302 from / to /info, from /info to /info.0 and from /info.0 to itself. BON 2026/169/20 announces a temporary auxiliary-administrative candidate list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, not Ezkurra council alone, and directs readers to the Eratsun office for the complete bases. That office has the same redirect loop and robots restriction. The prior one-record BON name match is partial evidence only. No complete bases, application period, municipal call or direct employment coverage was verified; no scraper or catalogue call was added, and no absence of vacancies is inferred."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ezkurra"
+      ],
+      "priorReview": "2026-11-30T19:38:48Z (official-bases-inaccessible-and-joint-call-not-municipal; url https://ezkurra.egoitzaelektronikoa.eus/info.0): The Navarra local-entity register identifies Ezkurra (local-entity code 1020000) and lists this electronic office. Its robots.txt permits only /, /info and /info.0; direct HTTPS requests returned HTTP 302 from / to /info, from /info to /info.0 and from /info.0 to itself. BON 2026/169/20 announces a temporary auxiliary-administrative candidate list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, not Ezkurra council alone, and directs readers to the Eratsun office for the complete bases. That office has the same redirect loop and robots restriction. The prior one-record BON name match is partial evidence only. No complete bases, application period, municipal call or direct employment coverage was verified; no scraper or catalogue call was added, and no absence of vacancies is inferred.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels EZKURRA, AYUNTAMIENTO DE EZKURRA, EZKURRAKO UDALA, UDALA DE EZKURRA, EZKURRA / EZKURRA and AYUNTAMIENTO DE EZKURRA / EZKURRA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 62371109467faec2915eb60d1bd13e6a1d9d09f3bdfe55b439203e31a601cbe2, main all-time SHA-256 12f8e255a3341c42cfa8d753408e71c3125e69580f90c7dbcb85f94904a8bb0d); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring ezkurra source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Ezkurra or Ezkurrako Udala identity, rejects the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, Eratsun, Saldías, Mancomunidad de Servicios Generales de Malerreka, mancomunidades, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no row mentioning Ezkurra (match count 0); no historical IVAP call or catalogue fixture is added. On 2026-12-24 the Navarra local-entity register still identified Ezkurra as municipality 1020000 (NIF P3110100I) and listed https://ezkurra.egoitzaelektronikoa.eus/info.0; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, while direct HTTPS requests still loop / to /info, /info to /info.0 and /info.0 to itself. BON 2026/169/20 remained accessible (HTTP 200 with dynamic page tokens) and announces a temporary auxiliary-administrative candidate list issued by the Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, not Ezkurra council alone, directing readers to the Eratsun electronic office, which has the same redirect loop; its notice board and signed selection documents were not crawled. No complete bases, current municipal call or catalogue fixture is verified. Ezkurra becomes connected-partial; complete municipal employment coverage is not established and absence of vacancies is not inferred.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "62371109467faec2915eb60d1bd13e6a1d9d09f3bdfe55b439203e31a601cbe2",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "12f8e255a3341c42cfa8d753408e71c3125e69580f90c7dbcb85f94904a8bb0d",
+      "ivapSearchVariants": [
+        {
+          "label": "EZKURRA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "62371109467faec2915eb60d1bd13e6a1d9d09f3bdfe55b439203e31a601cbe2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "12f8e255a3341c42cfa8d753408e71c3125e69580f90c7dbcb85f94904a8bb0d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE EZKURRA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7c9533293956923e9733d8ae35f3b23043282180d5c1fdb428cced26f9e7a72b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EZKURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b77bf863243ee1e2c3965c1b62ac4084ee0fbd895aa82eb4642bd8f08cc1648f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "EZKURRAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2bf4340d5a5bc0d871248095ba45d36ca7084a3447bcf3938b4afed77e223b2d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fd974369514197b82aaa3bca5ca7e912cd82e8be98783be333fd0d473ff39781",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE EZKURRA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9ab53e072bbd710f6e988f5fd14ef066c1af6c8d6aff568019e4787309d5ca95",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20EZKURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7ffc6d80526eade9c51f20301ab68da1f46f3dee1954dce8c5f190b20fbe3a61",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "EZKURRA / EZKURRA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA%20%2F%20EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9308e5bcc88a668d5a745217d059fc1a44682c255a1d09eec51a41eea4954051",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA%20%2F%20EZKURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e5bf60d834e1ce665ccd5bbc483f26797c9b1465995fe914c06476e09837dedd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE EZKURRA / EZKURRA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EZKURRA%20%2F%20EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "05b2b55009bc9d7827512032a9c3c82bc464e6519a41663f57e47ee24a203ac0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EZKURRA%20%2F%20EZKURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1927a9ec8895bddc8dc6452cfb00ca5d5c08b101f6ba78c3f188811c51959c18",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2104",
+      "electronicOfficeUrl": "https://ezkurra.egoitzaelektronikoa.eus/info.0",
+      "electronicOfficeOutcome": "redirect-loop",
+      "electronicOfficeRobotsUrl": "https://ezkurra.egoitzaelektronikoa.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "jointNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/169/20"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -10619,7 +10718,9 @@
         "bon-local"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EZKURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-103",
