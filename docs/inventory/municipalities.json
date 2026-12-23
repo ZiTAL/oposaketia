@@ -4458,16 +4458,17 @@
     "name": "BIURRUN-OLCOZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31056",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "biurrun-olcoz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da BIURRUN-OLCOZ, BIURRUN-OLKOZ, AYUNTAMIENTO DE BIURRUN-OLCOZ, AYUNTAMIENTO DE BIURRUN-OLKOZ, BIURRUN-OLKOZKO UDALA, BIURRUN-OLCOZKO UDALA, UDALA DE BIURRUN-OLCOZ, UDALA DE BIURRUN-OLKOZ, BIURRUN-OLCOZ / BIURRUN-OLKOZ, AYUNTAMIENTO DE BIURRUN-OLCOZ / BIURRUN-OLKOZ, BIURRUN-OLCOZ / BIURRUN-OLCOZ eta AYUNTAMIENTO DE BIURRUN-OLCOZ / BIURRUN-OLCOZ babesle-izen zehatzekin. BIURRUN-OLCOZ kontsulta aktiboak IVAPen emaitzik ezaren mezu berariazkoa, zero erregistro eta paginazio-kontrolik gabe eman zuen; gainerako kontsultek eta denbora osoko ikuspegiak IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten erritmo-mugaren ondoren, beraz ez dira emaitza-huts gisa zenbatzen. Udal webgune ofiziala (http://www.biurrun-olcoz.es/, HTTP bidez bakarrik; HTTPS-k konexioa berrezartzen du) aurkitu da direktorioak webgune-rik gabe utzi arren; WordPress orri APIak 38 orri eta post APIak 27 post zerrendatzen ditu, eta EMPLEO kategoriako post bakarra 2026-02-25eko CENASA enpresa pribatuaren lan-eskaintza bat da, ez udal-hautaketa-deialdia. Aurreko 2026-12-20ko BON 2026/44/20 OPEa eta 2026-03-05eko Bandomovil garbiketa-eskaintza (epea 2026-02-23an amaituta, oinarri, baldintza eta temariorik gabe) froga historikoak dira; ez da hautaketa-deialdi aktiborik edo katalogo-fitxarik gehitu. Estaldura partziala da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Biurrun-Olcoz"
     ],
@@ -4488,11 +4489,57 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T17:12:01Z",
-      "url": "https://biurrun-olcoz.sedelectronica.es/",
-      "outcome": "official-employment-plan-found-no-verifiable-selection-call-board-robots-disallowed",
-      "note": "The earlier direct review established that the official Navarra local-entity directory lists Biurrun-Olcoz, NIF P3105600E, with no website, and that the municipal electronic seat notice board is disallowed by robots.txt. Follow-up found the official BON notice of 2026-03-02 (https://bon.navarra.es/es/anuncio/-/texto/2026/44/20): the 2026 public employment offer provides one official administrativo/tesorería post, level C, by restricted concurso-oposición, and explicitly orders a later call within three years. This OPE is not itself a selection call and supplies no selection bases or application period. The municipality's Bandomovil channel published a cleaning work offer on 2026-03-05 (https://www.bandomovil.com/biurrunolcoz/1515225/0), with an official-headed cleaning plan and a simple application form; its text says applications end 23 February, before the posting date. Neither attachment supplies selection bases, requirements or a syllabus, and the notice does not establish a public-employment selection process. No corresponding selection call and official bases were verified. Keep direct coverage pending; do not infer absence of other vacancies."
-    }
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIURRUN-OLCOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIURRUN-OLCOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "biurrun-olcoz"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIURRUN-OLCOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "9039a766e3edd49ea79a909629ead846189971b6830303b2a8a81c4301d8d5cd",
+      "ivapActiveRecordCount": 0,
+      "ivapSearchVariants": [
+        {
+          "label": "BIURRUN-OLCOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIURRUN-OLCOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9039a766e3edd49ea79a909629ead846189971b6830303b2a8a81c4301d8d5cd",
+          "activeRecordCount": 0
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "http://www.biurrun-olcoz.es/",
+      "municipalHomepageSha256": "cdbf3327b324cff54d0017be954afec53a822f76ffd1cbf64f4cd3ab912438e8",
+      "municipalHttpsError": "connection reset by peer",
+      "municipalRobotsUrl": "http://www.biurrun-olcoz.es/robots.txt",
+      "municipalRobotsSha256": "cc5dffaed08f4439247e8a895cb69caf22f65482471cbc3d87c13d9114609da6",
+      "municipalSitemapIndexUrl": "http://www.biurrun-olcoz.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "bd621bb7e4c54d8e81e0e4120bbbac3143baaaf3832f75bc7a31003cd59230b1",
+      "municipalPageSitemapUrl": "http://www.biurrun-olcoz.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "5b9224767c2c93ec85e344e5536be56d12306a1c6a6430759ddd18171a1c0b03",
+      "municipalPostSitemapUrl": "http://www.biurrun-olcoz.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "d369e17b6a994ce606cbde45dce48aee5ec02e31385af6a00e3be4ef1380ee9b",
+      "municipalPagesApiUrl": "http://www.biurrun-olcoz.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "9331d1a45c7d9c2a1904b549dc904db1aab587253b324f6b81af4944fb0f6cef",
+      "municipalPagesApiCount": 38,
+      "municipalPostsApiUrl": "http://www.biurrun-olcoz.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "072f387dd8bfe3e926af7c26612877a5e0d534d2814128a77b2020f3f222347f",
+      "municipalPostsApiCount": 27,
+      "municipalEmploymentCategoryUrl": "http://www.biurrun-olcoz.es/category/empleo/",
+      "municipalEmploymentCategorySha256": "a7c9407f63b067eedbeaec0ed2e46498bfe8546d86a6080bc3c916e6df07b75e",
+      "municipalEmploymentPostUrl": "http://www.biurrun-olcoz.es/oferta-de-empleo/",
+      "municipalEmploymentPostSha256": "186c01bb021ad87e37254662c70632cf3304af5c48b3195621e3c3b5aa1ffe65",
+      "electronicOfficeUrl": "https://biurrun-olcoz.sedelectronica.es/",
+      "electronicOfficeRobotsUrl": "https://biurrun-olcoz.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0560000",
+      "entityRecordSha256": "017619bec30a8e893750feda229b3434b1e7c47b47752c72a0df06691285ffc9",
+      "priorReview": "2026-12-20T17:12:01Z: The earlier direct review established that the official Navarra local-entity directory lists Biurrun-Olcoz, NIF P3105600E, with no website, and that the municipal electronic seat notice board is disallowed by robots.txt. Follow-up found the official BON notice of 2026-03-02 (https://bon.navarra.es/es/anuncio/-/texto/2026/44/20): the 2026 public employment offer provides one official administrativo/tesorería post, level C, by restricted concurso-oposición, and explicitly orders a later call within three years. This OPE is not itself a selection call and supplies no selection bases or application period. The municipality's Bandomovil channel published a cleaning work offer on 2026-03-05 (https://www.bandomovil.com/biurrunolcoz/1515225/0), with an official-headed cleaning plan and a simple application form; its text says applications end 23 February, before the posting date. Neither attachment supplies selection bases, requirements or a syllabus, and the notice does not establish a public-employment selection process. No corresponding selection call and official bases were verified. Keep direct coverage pending; do not infer absence of other vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels BIURRUN-OLCOZ, BIURRUN-OLKOZ, AYUNTAMIENTO DE BIURRUN-OLCOZ, AYUNTAMIENTO DE BIURRUN-OLKOZ, BIURRUN-OLKOZKO UDALA, BIURRUN-OLCOZKO UDALA, UDALA DE BIURRUN-OLCOZ, UDALA DE BIURRUN-OLKOZ, BIURRUN-OLCOZ / BIURRUN-OLKOZ, AYUNTAMIENTO DE BIURRUN-OLCOZ / BIURRUN-OLKOZ, BIURRUN-OLCOZ / BIURRUN-OLCOZ and AYUNTAMIENTO DE BIURRUN-OLCOZ / BIURRUN-OLCOZ. The active BIURRUN-OLCOZ query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 9039a766e3edd49ea79a909629ead846189971b6830303b2a8a81c4301d8d5cd), so no current call or absolute deadline is verified. Subsequent queries for the other labels and the all-time view returned IVAP's generic service-unavailable page after rate limiting (HTTP 200, no explicit no-results), so they are not counted as verified empty results; the recurring biurrun-olcoz source includes those exact labels for future calls but requires either an explicit empty result or real records, reads only the permitted first public results page per query, validates municipal identity and rejects the separate Concejo de Biurrun, Concejo de Olcoz, mancomunidades and other municipalities. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands. The Navarra local-entity directory still lists Biurrun-Olcoz (P3105600E) with no website field, but its contact domain hosts a previously missed official WordPress site at http://www.biurrun-olcoz.es/ (HTTP 200; SHA-256 cdbf3327b324cff54d0017be954afec53a822f76ffd1cbf64f4cd3ab912438e8; https://www.biurrun-olcoz.es/ resets the connection). Its robots.txt allows crawling (HTTP 200; SHA-256 cc5dffaed08f4439247e8a895cb69caf22f65482471cbc3d87c13d9114609da6); its pages API lists 38 pages (SHA-256 9331d1a45c7d9c2a1904b549dc904db1aab587253b324f6b81af4944fb0f6cef) and posts API lists 27 posts (SHA-256 072f387dd8bfe3e926af7c26612877a5e0d534d2814128a77b2020f3f222347f). The only EMPLEO-category post (2026-02-25; SHA-256 186c01bb021ad87e37254662c70632cf3304af5c48b3195621e3c3b5aa1ffe65) advertises a private CENASA technical-project role in Caparroso, not a municipal selection call; the employment category archive has that single item (SHA-256 a7c9407f63b067eedbeaec0ed2e46498bfe8546d86a6080bc3c916e6df07b75e) and the transparency staffing page lists generic sections without a linked call. The HTTP-only WordPress listing is not polled by the HTTPS-only official client and does not supply a verified municipal selection-call flow. The previous 2026-12-20 review's BON 2026/44/20 OPE (one official administrativo/tesorería post, level C, restricted concurso-oposición, ordering a later call within three years, not itself a selection call) and 2026-03-05 Bandomovil cleaning offer (application deadline 23 February, before posting, with cleaning plan and simple application form but no selection bases, requirements or syllabus) remain historical evidence; no corresponding selection call or official bases were verified. The electronic-office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) still disallows the notice board. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The biurrun-olcoz connector covers only future IVAP-published calls under those exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIURRUN-OLCOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-057",
