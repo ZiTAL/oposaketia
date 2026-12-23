@@ -18191,12 +18191,14 @@
     "name": "Gabiria",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20038",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gabiria"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 038 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta ez dago gaur egungo deialdirik baieztatuta. IVAPen denbora osoko bilaketak 2017ko Bake Epaile titular eta ordezkoaren deialdi historiko itxia baino ez du erakusten. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.823Z",
@@ -18206,11 +18208,37 @@
       "checkedAt": "2026-11-18T08:18:27.980Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/038?idioma=eu",
     "employmentPageReview": {
       "reviewedAt": "2026-12-07T14:13:59.656Z",
       "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/038?idioma=eu",
       "outcome": "no-municipal-call-verified",
       "note": "Gabiria’s official electronic office links to the Gipuzkoa selection listing for municipality code 038. The Basque and Spanish listings were retrieved directly (HTTP 200); both identify GABIRIA and show an empty public-employment panel, with no process or selection-document links. The municipal Iragarki ofizialak page was also retrieved directly; the visible notices concern works procurement and a property valuation announcement, not staff selection. No Gabiria staff call with official selection documents was verified, so direct coverage remains pending. This is a snapshot of the checked pages, not evidence that no vacancies exist or that the full archive is covered."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/038?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "gabiria"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=38",
+      "electronicOfficeSha256": "95c64238a83a3276b40d144e66d0e41c27f13e68462ae1b90debbe55d23a2ef9",
+      "selectionSeatSha256": "10d3999b750c6dc16689995de162259277c22bd666e65b5bba91a2a20fd25216",
+      "ivapActiveSearchSha256": "e206e45326f89d13ad9e69eec2a194a91d1d59850d4c1450953429c5736521c1",
+      "ivapAllTimeSearchSha256": "17c04287345fb53269a98ab4ca6ec3a7ec13c89f21da77f3f6cfe5e88a9d5266",
+      "ivapHistoricalDetailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-gabiria/webivap00-a3lanesk/es/",
+      "ivapHistoricalDetailSha256": "06607ae7e16112db19d57c8e9f1d1ed30efef23832d766ec453b55d7247bf04a",
+      "basesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2017/07/11/c1704966.pdf",
+      "basesSha256": "1459a2bf99875c279d20f3d48eb9cf8549e009f853d21610211d5456df33fd3e",
+      "basesPages": 2,
+      "municipalRobotsUrl": "https://gabiria.eus/robots.txt",
+      "municipalRobotsSha256": "0c642baf1b5f88d6917c2183a86fa2a3406ee600464acf6b386f836abc4e4159",
+      "municipalHomepageUrl": "https://gabiria.eus/",
+      "municipalHomepageSha256": "6468e9e1f97936dc89122f098b3b8bad6115a6c40900dedbf315ba7d40999ed8",
+      "municipalNoticeBoardUrl": "https://gabiria.eus/iragarki-taula",
+      "municipalNoticeBoardSha256": "d2bba2a1b0664b64da85dd876f54e36f1a73a4b98d45ba656b3c5eaa78e63051",
+      "note": "Coverage follow-up on 2026-12-23. A previously unconnected reusable official listing was found and connected: the official Gabiria electronic office (HTTP 200, SHA-256 95c64238a83a3276b40d144e66d0e41c27f13e68462ae1b90debbe55d23a2ef9) identifies Gabiriako Egoitza elektronikoa and GABIRIA and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 038 (HTTP 200, SHA-256 10d3999b750c6dc16689995de162259277c22bd666e65b5bba91a2a20fd25216). The seat identifies GABIRIA and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring gabiria portal entry uses the existing municipal-gipuzkoa connector with code 38, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Gabiria returned HTTP 200: the active query returned IVAP's explicit no-results message (SHA-256 e206e45326f89d13ad9e69eec2a194a91d1d59850d4c1450953429c5736521c1), while the all-time query returned one closed historical record, Juez de Paz titular y suplente en Gabiria, 2 places, registration 12/07/2017-10/08/2017 (SHA-256 17c04287345fb53269a98ab4ca6ec3a7ec13c89f21da77f3f6cfe5e88a9d5266). Its official IVAP detail page (HTTP 200, SHA-256 06607ae7e16112db19d57c8e9f1d1ed30efef23832d766ec453b55d7247bf04a) confirms AYUNTAMIENTO DE GABIRIA and the historical Juez de Paz titular/suplente call; it is closed and no current opening is implied, so no separate IVAP scraper was added. The detail's legacy ssl4.gipuzkoa.net bases link timed out; the equivalent current Gipuzkoa bulletin PDF (HTTP 200, 2 pages, SHA-256 1459a2bf99875c279d20f3d48eb9cf8549e009f853d21610211d5456df33fd3e) verifies the 11 July 2017 official notice and statutory conditions for the historical call. The municipal website redirects to gabiria.eus; its homepage (HTTP 200, SHA-256 6468e9e1f97936dc89122f098b3b8bad6115a6c40900dedbf315ba7d40999ed8) and Iragarki-taula notice board (HTTP 200, SHA-256 d2bba2a1b0664b64da85dd876f54e36f1a73a4b98d45ba656b3c5eaa78e63051) were reviewed with the repository's undici identity, and the visible notices concern works procurement, not staff selection. Its robots.txt (HTTP 200, SHA-256 0c642baf1b5f88d6917c2183a86fa2a3406ee600464acf6b386f836abc4e4159) disallows only /wp-admin/ and one plugin JSON path. The 2026-12-07 employmentPageReview and November employmentDiscovery/recordEvidence remain partial historical snapshots. No current opening, absolute deadline, syllabus, catalogue call or complete employment coverage is verified. The historical 2017 call is inventory evidence only; the scraper is registered because the electronic office/selection seat is a reusable official listing."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
