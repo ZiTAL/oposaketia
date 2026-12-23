@@ -149,6 +149,7 @@ import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
 import {scrapeOloriz} from './scrapers/oloriz';
 import {scrapeAbaigar} from './scrapers/abaigar';
+import {scrapeAbaurregaina} from './scrapers/abaurreagaina';
 import {scrapeAzkoitia} from './scrapers/azkoitia';
 import {scrapeAizarnazabal} from './scrapers/aizarnazabal';
 import {scrapeLaukizCleaner2022} from './scrapers/laukiz-cleaner-2022';
@@ -900,6 +901,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
           oloriz:()=>scrapeOloriz(client,now,warn),
           abaigar:()=>scrapeAbaigar(client,now,warn),
+          abaurreagaina:()=>scrapeAbaurregaina(client,now,warn),
           azkoitia:()=>scrapeAzkoitia(client,now,warn),
           aizarnazabal:()=>scrapeAizarnazabal(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
