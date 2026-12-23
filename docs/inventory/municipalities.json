@@ -20548,16 +20548,19 @@
     "name": "Baliarrain",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20904",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2023ko hiru lanpostuen BOEko deialdia eta 2026ko Idazkaritza partekatuko GAOko iragarkiak egiaztatuak; oinarri osoak eta udaleko enplegu-estaldura egiaztatzeko daude.",
+    "sourceIds": [
+      "baliarrain"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an Baliarraingo udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 085 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta udal EPE orriak 2022-2023ko dokumentazio historikoa baino ez du erakusten. Ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
     "websiteFromDirectory": "www.baliarrain.eus",
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/085?idioma=eu",
     "employmentDiscovery": {
       "status": "candidates-found",
       "checkedAt": "2026-11-18T08:19:55.468Z",
@@ -20580,10 +20583,24 @@
       "note": "The municipal employment URL responds HTTP 200, but its robots.txt disallows all paths for ChatGPT-User, so its listings and linked bases were not inspected. The official BOE notice of 21 February 2023 (BOE-A-2023-4559) verifies one auxiliary administrative, one social worker and one multipurpose services post, each by open merit competition. It cites full bases in Gipuzkoa bulletin no. 247 of 30 December 2022 and sets a historical application period of twenty working days from the day after BOE publication; the full bases and later process state were not verified. Separately, the official Gipuzkoa bulletin PDFs linked above document the shared class-three interim Secretary selection for Abaltzisketa, Baliarrain and Orendain: the 7 January 2026 announcement, 6 February correction and application extension, and 3 September appointment after the process concluded. These PDFs were previously verified in the Abaltzisketa inventory review; the first also returned HTTP 200 during this follow-up. The corrected municipal bases remain unverified, and the bulletin host also disallows ChatGPT-User in robots.txt. No requirements, detailed criteria or syllabus are inferred. No scraper or catalogue call was added; this bulletin history does not establish current vacancies or complete Baliarrain employment coverage."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.baliarrain.eus/eu/lan-eskaintzak",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/085?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "baliarrain"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=85",
+      "electronicOfficeSha256": "6f4e04e346ef1f865990822d33fd235e0bc45c0a890b1b3c2e03c7ffc76d160b",
+      "selectionSeatSha256": "49054f387747d1c8478bf678b2cd9a37a41461ed00d290fb4626556bf542e8b2",
+      "ivapActiveSearchSha256": "a2c621b5eb6afd545d98cb38053ab3885252a721539f87f9f01f75e603204b61",
+      "ivapAllTimeSearchSha256": "908a63c2799c47fcae447466a45ff23688f17344b4b84a408f2ed50ddee0b994",
+      "municipalEmploymentPageUrl": "https://www.baliarrain.eus/eu/lan-eskaintzak",
+      "municipalEmploymentPageSha256": "5727f05ef356f579c13b9fdc040b9daca92609d447ab5783242d619340ad2452",
+      "municipalEpePageUrl": "https://www.baliarrain.eus/eu/epe",
+      "municipalEpePageSha256": "075b453d9eb2eb5551cdcd1e1a843b4de40dc4004c3347ea1e439770c8707706",
+      "municipalRobotsUrl": "https://www.baliarrain.eus/robots.txt",
+      "municipalRobotsSha256": "2de0fb2d9737f17d9c84b2162e6f4b3e45634c75be47ca409460684b48dcf11c",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified and connected: the official Baliarrain electronic office (HTTP 200, SHA-256 6f4e04e346ef1f865990822d33fd235e0bc45c0a890b1b3c2e03c7ffc76d160b) identifies Baliarraingo Egoitza elektronikoa and Baliarraingo Udala and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 085 (HTTP 200, SHA-256 49054f387747d1c8478bf678b2cd9a37a41461ed00d290fb4626556bf542e8b2). The seat identifies BALIARRAIN and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring baliarrain portal entry uses the existing municipal-gipuzkoa connector with code 85, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. The municipal robots.txt (HTTP 200, SHA-256 2de0fb2d9737f17d9c84b2162e6f4b3e45634c75be47ca409460684b48dcf11c) disallows all paths for named agents including ChatGPT-User but allows the reviewed /eu/lan-eskaintzak and /eu/epe paths for the repository's undici client. The municipal Lan eskaintzak page (HTTP 200, SHA-256 5727f05ef356f579c13b9fdc040b9daca92609d447ab5783242d619340ad2452) shows only a link to the shared Abaltzisketa-Baliarrain-Orendain secretary page and an EPE navigation link, not a separate future-call listing. The municipal EPE page (HTTP 200, SHA-256 075b453d9eb2eb5551cdcd1e1a843b4de40dc4004c3347ea1e439770c8707706) preserves historical documentation for the 2022 public-employment offer and the 2023-2 and 2023-3 processes, including evaluation and publication files and a link to the 13 April 2023 Gipuzkoa bulletin notice; it is historical documentation, not a current call, and was not connected as a new scraper. IVAP public-employment searches filtered by Ayuntamiento de Baliarrain returned HTTP 200 and IVAP's explicit no-results message for both the active query (SHA-256 a2c621b5eb6afd545d98cb38053ab3885252a721539f87f9f01f75e603204b61) and the all-time query (SHA-256 908a63c2799c47fcae447466a45ff23688f17344b4b84a408f2ed50ddee0b994), so no IVAP record was added. The earlier 2026-12-17 employmentPageReview, November employmentDiscovery/recordEvidence and BOE/shared-secretary history remain partial snapshots. No current opening, deadline, requirements, syllabus, catalogue call or complete municipal employment coverage is verified."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

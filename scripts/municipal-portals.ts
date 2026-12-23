@@ -9,6 +9,7 @@ export const municipalPortals = {
   arama:{url:'https://www.arama.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Arama',code:'12'},
   asteasu:{url:'https://www.asteasu.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Asteasu',code:'14'},
   ataun:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=15',name:'Ayuntamiento de Ataun',code:'15'},
+  baliarrain:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=85',name:'Ayuntamiento de Baliarrain',code:'85'},
   berastegi:{url:'https://www.berastegi.eus/eu/lan-eskaintza',name:'Ayuntamiento de Berastegi',code:'22'},
   berrobi:{url:'https://www.berrobi.eus/eu/epe-lan-eskaintzak',name:'Ayuntamiento de Berrobi',code:'23'},
   bidania:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=24',name:'Ayuntamiento de Bidania-Goiatz',code:'24'},
