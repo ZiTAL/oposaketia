@@ -17056,12 +17056,14 @@
     "name": "Ataun",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20015",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Udalaren enplegu-orriak ez aurkitu mezua ematen du; egonkortze ataleko lau prozesu historikoen udal-agiriak eta 2024ko deialdiaren Gipuzkoako atari ofiziala egiaztatu dira. Oinarri osoak eta udal-enpleguaren estaldura egiteko daude.",
+    "sourceIds": [
+      "ataun"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Udalaren enplegu-orriak ez aurkitu mezua ematen du; egonkortze ataleko lau prozesu historikoen udal-agiriak eta 2024ko deialdiaren Gipuzkoako atari ofiziala egiaztatu dira. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 015 indizea konektatu da; bertan 2023ko lau deialdi historiko eta 2024/ILAK/0001 deialdi historikoa daude eta ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez ditu udal-webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.820Z",
@@ -17073,11 +17075,14 @@
       "error": "fetch failed"
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-23T07:15:00.000Z",
+      "calls": 5,
+      "sourceIds": [
+        "ataun"
+      ],
+      "matching": "Focused live scrape of the Ataun selection-seat source; normalized organization name. Five observed historical processes prove partial presence only, not complete coverage."
     },
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/015?idioma=eu",
     "employmentPageReview": {
       "reviewedAt": "2026-12-16T21:12:52Z",
       "url": "https://www.ataun.eus/es/pagina/empleo",
@@ -17085,6 +17090,23 @@
       "robotsUrl": "https://www.ataun.eus/robots.txt",
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9011",
       "note": "The official directory lists www.ataun.net; its HTTPS certificate failed validation in the 2026-11-28 review. On 2026-12-16 www.ataun.eus/robots.txt returned HTTP 200 with Disallow empty and Crawl-delay: 60; the Empleo page again returned HTTP 200 with “Ez dugu aurkitu bilatzen duzuna” (not found). Its linked stabilization section exposes four historical process pages (multiple-services operative, library administrator, secretarial administrative assistant, cleaner). The municipal pages contain official PDF notices of provisional admitted/excluded lists for 2022 stabilization processes, not full bases or new application windows. A separate municipal menu link leads to the official Gipuzkoa portal entry https://uzt.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6594/0/15/ver for the 2024 multiple-services operative call. That entry identifies Ataungo Udala, cites the full bases in the Gipuzkoa bulletin of 25 April 2024, links BOE-A-2024-9011, and states registration 06/05/2024–31/05/2024. The bulletin PDF link could not be opened by the review tool; its robots.txt now disallows ChatGPT-User. The prior review had verified the BOE notice directly but had not verified the portal entry or inspected the stabilization PDFs. These historical pages do not establish an open call, readable full bases, eligibility requirements, a syllabus, or complete employment coverage. No scraper or catalogue record was added."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/015?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ataun"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=15",
+      "electronicOfficeSha256": "667a810d97a4ef37443e748eda5808d269b8f6babf9408a07030d8f5e72c2474",
+      "selectionSeatSha256": "be38f8dce8ef09b0bf2c069556e887682bd6cf78cea0739ba5d5787b63fa7053",
+      "ivapActiveSearchSha256": "09e53aae079e871275d82c2e1508fff39dcec5f081e42a9c4197789a98fdb43c",
+      "ivapAllTimeSearchSha256": "54d8557648efafffa606653bdeb1c0e7682d1092016b624896742b2de96ca41a",
+      "basesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2024/04/25/c2402790.pdf",
+      "basesSha256": "0cd91bf627cc2ccc4a6f9de1174560e43ae550b94e049dbb0f4db02192628241",
+      "basesPages": 13,
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was found and connected: the official Ataun electronic office (HTTP 200, SHA-256 667a810d97a4ef37443e748eda5808d269b8f6babf9408a07030d8f5e72c2474) identifies Ataungo Egoitza elektronikoa and ATAUN and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 015 (HTTP 200, SHA-256 be38f8dce8ef09b0bf2c069556e887682bd6cf78cea0739ba5d5787b63fa7053). The seat identifies ATAUN and lists five historical processes: 5961, 5962, 5963 and 6087, with registration 25/03/2023–26/04/2023, and 6594 (2024/ILAK/0001), with registration 06/05/2024–31/05/2024. No current or open registration period is shown. The recurring ataun portal entry uses the existing municipal-gipuzkoa connector with code 15, validates the municipality identity and follows published process links; it will surface future processes on the same seat. The official GAO 80/2024 bases PDF (HTTP 200, 13 pages, SHA-256 0cd91bf627cc2ccc4a6f9de1174560e43ae550b94e049dbb0f4db02192628241) and BOE-A-2024-9011 PDF (HTTP 200, 1 page, SHA-256 0072726e2596cc0159178a9f211741bc876dba95508c7b0e3265089393759a77) confirm the archived 2024/ILAK/0001 open-turn concurso-oposición call for one labourer post and its 20-working-day publication-relative period. IVAP public-employment searches filtered by Ayuntamiento de Ataun returned HTTP 200: the active query showed IVAP's explicit no-results message (SHA-256 09e53aae079e871275d82c2e1508fff39dcec5f081e42a9c4197789a98fdb43c), while the all-time query listed six closed historical records (SHA-256 54d8557648efafffa606653bdeb1c0e7682d1092016b624896742b2de96ca41a), including the 2017 sports technician call; no separate IVAP scraper or current call was added. The municipal site robots.txt returns HTTP 200 with empty Disallow and Crawl-delay: 60, while its Empleo page remains not found; the connected source is the official Gipuzkoa seat, not the municipal site. The 2026-12-16 historical review remains applicable, except that the 2024 bases PDF is now directly verified. No current opening, absolute deadline, requirements, syllabus, catalogue call or complete employment coverage is verified."
     }
   },
   {
