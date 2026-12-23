@@ -306,16 +306,17 @@
     "name": "ABAURREPEA / ABAURREA BAJA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31004",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "abaurrepea"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ABAURREPEA, ABAURREA BAJA, AYUNTAMIENTO DE ABAURREPEA, AYUNTAMIENTO DE ABAURREA BAJA, ABAURREPEAKO UDALA, ABAURREPEA / ABAURREA BAJA eta AYUNTAMIENTO DE ABAURREPEA / ABAURREA BAJA babesle-izen zehatzekin: zazpi kontsulta aktiboek eta zazpi denbora osoko kontsultak IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe. Udal webgunea ez da eskuragarri egon; Abaurrepeako egoitza elektronikoaren /info eta /info.0 bideek «Sede Electrónica Indeterminada» hautatzaile orri generikoa ematen dute eta robots.txt fitxategiak /, /info eta /info.0 bakarrik baimentzen ditu, beraz iragarki-taula ez zen arakatu. Aurreko 2026-11-27ko berrikuspenean ez zen udalerriko hautaketa-deialdirik egiaztatu; Aezkoako Batzarre Nagusiaren informazio-zerbitzuen lan-poltsa ez da udalerriko deialdia. Gaur egungo udal-deialdirik ez dago egiaztatuta.",
     "aliases": [
       "Abaurrepea / Abaurrea Baja"
     ],
@@ -328,14 +329,107 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T16:18:20Z",
-      "url": "https://aezkoa.org/valle-de-aezkoa/servicios-administrativos/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity directory was retrieved directly (HTTP 200) and lists aezkoa.org for Abaurrepea. The Aezkoa administrative-services page (HTTP 200) says Abaurrepea has no separate service desk and is attended at Abaurregaina town hall. The latter's website, robots.txt and published post/page sitemaps were retrieved directly (HTTP 200); the site identifies itself as Abaurrea Alta's, labels its electronic office 'Próximamente', and its published sitemaps showed no Abaurrepea staff-selection page. The official contracting register identifies Abaurrepea council as a contracting entity (NIF P3100400E). A search of official bulletin material did not verify a council staff call together with its selection documents. The shared secretariat vacancy in the 2022 foral law is a vacancy listing, not an Abaurrepea recruitment notice. Keep direct coverage pending; this review does not cover every bulletin notice or establish that no vacancies exist.",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "abaurrepea"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "0e6d43b60151fe8c864dfe23e22b6fc8f8267cf47676d2937c197503bb5f5833",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "37788a7b0cf785f8b7cd34d8c2ee54fc772f8b73688d9306e2b8403fdb62fa69",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ABAURREPEA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0e6d43b60151fe8c864dfe23e22b6fc8f8267cf47676d2937c197503bb5f5833",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "37788a7b0cf785f8b7cd34d8c2ee54fc772f8b73688d9306e2b8403fdb62fa69",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ABAURREA BAJA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREA%20BAJA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e3d8b8be4a7312e3181f45310f745af84b46c5b4553447fcccf84f569f538572",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREA%20BAJA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8de803f0320a05f37414a8c37c0b79135e20879a42d966ec6dab0933b551fe9d",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ABAURREPEA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAURREPEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2358929e2a760c6e613762f8a3fb872ba671b727145c08b61355e8ccc6506146",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAURREPEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0db769933d1c7532a2530ea2cb2a4e699f3076d3495999e0e1582a28180562b9",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ABAURREA BAJA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAURREA%20BAJA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1f09866b62a01d19dee928408e6a0eaa915363302ac43b2f6b7e9ef68b012bdc",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAURREA%20BAJA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0881bf135107917403eafa3ac2928b12a81c60925b2b129c302ee46636c5052a",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ABAURREPEAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ee5b894acffbedc9a3084756696f922b59cda374323c8e49ead5e1d09135334b",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cf6579f3b3ec64a51c972e8cc7b80545f61e32ea85bd10d0fb65e135e78eae73",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ABAURREPEA / ABAURREA BAJA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA%20%2F%20ABAURREA%20BAJA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "34364790fda32243d1a53d3c37da6aef428de75d61819fa3ba8b18ea1cac14fa",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA%20%2F%20ABAURREA%20BAJA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2443193d53256492431e6f8f4cf72ad770c12d7b6bd68b853c3588ce57ff6701",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ABAURREPEA / ABAURREA BAJA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAURREPEA%20%2F%20ABAURREA%20BAJA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d85c645263ad50875159ddba22480e5d68dc2f3042d604f392dd79f8d74159db",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAURREPEA%20%2F%20ABAURREA%20BAJA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "be65e966d17c30779e034ebe36ddb73d86fe584af68c1687161a1d5f05f15514",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "https://abaurreagaina.com/",
+      "municipalHomepageSha256": "3b5b0f717cc81f1d4fa9f3cfa49ae74b6f5afde1c199797f2760ad00750da789",
+      "electronicOfficeUrl": "https://abaurrepea.sedelectronica.es/info.0",
+      "electronicOfficeRobotsUrl": "https://abaurrepea.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeSha256": "d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f",
+      "electronicOfficeOutcome": "generic-selection-page",
       "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1545",
       "sharedTownHallWebsiteUrl": "https://abaurreagaina.com/",
       "contractingEntityUrl": "https://hacienda.navarra.es/sicpportal/mtoFichaEntidad.aspx?Cod=8218",
-      "vacancyListingUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9766"
+      "vacancyListingUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9766",
+      "priorReview": "The Navarra local-entity directory was retrieved directly (HTTP 200) and lists aezkoa.org for Abaurrepea. The Aezkoa administrative-services page (HTTP 200) says Abaurrepea has no separate service desk and is attended at Abaurregaina town hall. The latter's website, robots.txt and published post/page sitemaps were retrieved directly (HTTP 200); the site identifies itself as Abaurrea Alta's, labels its electronic office 'Próximamente', and its published sitemaps showed no Abaurrepea staff-selection page. The official contracting register identifies Abaurrepea council as a contracting entity (NIF P3100400E). A search of official bulletin material did not verify a council staff call together with its selection documents. The shared secretariat vacancy in the 2022 foral law is a vacancy listing, not an Abaurrepea recruitment notice. Keep direct coverage pending; this review does not cover every bulletin notice or establish that no vacancies exist.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by seven exact sponsor labels ABAURREPEA, ABAURREA BAJA, AYUNTAMIENTO DE ABAURREPEA, AYUNTAMIENTO DE ABAURREA BAJA, ABAURREPEAKO UDALA, ABAURREPEA / ABAURREA BAJA and AYUNTAMIENTO DE ABAURREPEA / ABAURREA BAJA. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 0e6d43b60151fe8c864dfe23e22b6fc8f8267cf47676d2937c197503bb5f5833, e3d8b8be4a7312e3181f45310f745af84b46c5b4553447fcccf84f569f538572, 2358929e2a760c6e613762f8a3fb872ba671b727145c08b61355e8ccc6506146, 1f09866b62a01d19dee928408e6a0eaa915363302ac43b2f6b7e9ef68b012bdc, ee5b894acffbedc9a3084756696f922b59cda374323c8e49ead5e1d09135334b, 34364790fda32243d1a53d3c37da6aef428de75d61819fa3ba8b18ea1cac14fa and d85c645263ad50875159ddba22480e5d68dc2f3042d604f392dd79f8d74159db respectively), so no current call or deadline is verified. Each all-time query returned HTTP 200 with the same explicit no-results message, zero records and no pagination (SHA-256 37788a7b0cf785f8b7cd34d8c2ee54fc772f8b73688d9306e2b8403fdb62fa69, 8de803f0320a05f37414a8c37c0b79135e20879a42d966ec6dab0933b551fe9d, 0db769933d1c7532a2530ea2cb2a4e699f3076d3495999e0e1582a28180562b9, 0881bf135107917403eafa3ac2928b12a81c60925b2b129c302ee46636c5052a, cf6579f3b3ec64a51c972e8cc7b80545f61e32ea85bd10d0fb65e135e78eae73, 2443193d53256492431e6f8f4cf72ad770c12d7b6bd68b853c3588ce57ff6701 and be65e966d17c30779e034ebe36ddb73d86fe584af68c1687161a1d5f05f15514 respectively), so no historical IVAP call was verified. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring abaurrepea source reads only the permitted first public results page for each of the seven sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Abaurregaina/Abaurrea Alta, Concejos and the Junta General del Valle de Aezkoa. The town-hall site returned HTTP 200 on 2026-12-23 (home page SHA-256 3b5b0f717cc81f1d4fa9f3cfa49ae74b6f5afde1c199797f2760ad00750da789), identifies itself as Abaurrea Alta's and still labels its electronic office 'Próximamente'; the directory-listed aezkoa.org administrative-services page returned HTTP 200 (SHA-256 4c70435461a0a0b3e9aec25e46fd4e2695b968a8811908f66ffdb939563f3512) and states Abaurrepea has no separate service and is attended at Abaurregaina town hall. Abaurrepea's own electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0; all three returned the same generic 'Sede Electrónica Indeterminada' selector page (SHA-256 d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f), so no notice board could be reviewed. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The abaurrepea connector covers only future IVAP-published calls under those seven exact sponsor labels, not calls published exclusively on the municipality's shared site, notice board/edicts, BON or BOE."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -349,7 +443,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAURREPEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-005",
