@@ -16990,12 +16990,14 @@
     "name": "Aia",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20016",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2022ko egonkortze-deialdiko garbitzaileen oinarriak udal-zerbitzarian egiaztatu dira; robots.txt fitxategiak agente honen sarbidea baztertzen du, eta enplegu-iturriaren estaldura berrikusteko dago.",
+    "sourceIds": [
+      "aia"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2022ko egonkortze-deialdiko garbitzaileen oinarriak eta 2023ko BOE iragarkia historikoak egiaztatu dira. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 016 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez du webgunean, iragarki-taulan, BOEn edo GAOn bakarrik argitaratutako deialdirik estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.820Z",
@@ -17005,6 +17007,7 @@
       "checkedAt": "2026-11-18T08:17:48.640Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/016?idioma=eu",
     "employmentPageReview": {
       "reviewedAt": "2026-12-16T20:33:28Z",
       "url": "https://www.aia.eus/",
@@ -17014,6 +17017,20 @@
       "boeNoticeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-21250",
       "withdrawalUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-20717",
       "note": "The official directory identifies www.aia.eus as the municipal website. Its robots.txt again returned HTTP 200 on 16 December 2026 and explicitly disallows ChatGPT-User from /; no municipal page crawling was performed. A municipal PDF fetched during the prior review contains decree 197/2022 of 23 December 2022 and general and specific bases for three cleaner posts in the exceptional stabilization process, with 92%, 70% and 52% schedules. A newly verified BOE notice (BOE-A-2023-21250, published 14 October 2023) identifies the same three cleaner posts plus one multiple duties operative post, all by concurso, and cites the full bases in Gipuzkoa bulletin 247 of 30 December 2022 with a correction in bulletin 139 of 18 July 2023. It gave a 20-working-day application period after publication. BOE-A-2023-20717 withdrew the earlier 30 May 2023 notice; that withdrawn notice must not be counted as a separate call. The operative bases and a current municipal employment listing were not accessible or independently read. These historical documents do not establish a current opening, an absolute application deadline, or complete coverage. No scraper or catalogue call was added."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/016?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "aia"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA016",
+      "electronicOfficeSha256": "202bdd4fc711dc86cb41b8dcb77b28de6069019b07e18648a6bb4597a66dba10",
+      "selectionSeatSha256": "cdfe1040cab72a0b3d5959be2b14fd9ac7a35cdc1969990cc50f2c556437f24c",
+      "ivapActiveSearchSha256": "424e92afb953fac0b64e190c6337e50e27091fed15b0e9426585168f6f52eea1",
+      "ivapAllTimeSearchSha256": "10a83616dcfd6511152f5b038040682e114c60b97554020a7150ef01b95509f6",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was found and connected: the official Aia electronic office (HTTP 200, SHA-256 202bdd4fc711dc86cb41b8dcb77b28de6069019b07e18648a6bb4597a66dba10) identifies Ayuntamiento de Aia and links its Listado de OPEs to the Gipuzkoa selection seat for municipality code 016 (HTTP 200, SHA-256 cdfe1040cab72a0b3d5959be2b14fd9ac7a35cdc1969990cc50f2c556437f24c). The seat identifies AIA and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring aia portal entry uses the existing municipal-gipuzkoa connector with code 16, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Aia returned HTTP 200 and IVAP's explicit no-results message for both the active (SHA-256 424e92afb953fac0b64e190c6337e50e27091fed15b0e9426585168f6f52eea1) and all-time (SHA-256 10a83616dcfd6511152f5b038040682e114c60b97554020a7150ef01b95509f6) queries, so no IVAP record was added. The municipal website robots.txt still returns HTTP 200 and disallows ChatGPT-User and other named agents from /; the connected source is the official Gipuzkoa seat, not the municipal site. The 2026-12-16 historical review remains applicable: the 2022/2023 cleaner stabilization bases and BOE-A-2023-21250/withdrawal BOE-A-2023-20717 are historical evidence, not a current opening or complete coverage. No catalogue call or deadline is added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
