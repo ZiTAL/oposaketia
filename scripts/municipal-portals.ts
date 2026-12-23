@@ -15,6 +15,7 @@ export const municipalPortals = {
   irura:{url:'https://www.irura.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Irura',code:'46'},
   itsasondo:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/047?idioma=eu',name:'Ayuntamiento de Itsasondo',code:'47'},
   lizartza:{url:'https://www.lizartza.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Lizartza',code:'54'},
+  larraul:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=EU048',name:'Ayuntamiento de Larraul',code:'48'},
   mendaro:{url:'https://www.mendaro.eus/eu/lan-eskaintza',name:'Ayuntamiento de Mendaro',code:'82'},
   pasaia:{url:'https://www.pasaia.eus/eu/lep',name:'Ayuntamiento de Pasaia',code:'64'},
   villabona:{url:'https://www.villabona.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Villabona',code:'75'},

@@ -18663,16 +18663,19 @@
     "name": "Larraul",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20048",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "larraul"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 048 indizea konektatu da; bertan Administrari laguntzailea %45 dedikazioan deialdi historiko bakarra dago (6283 prozesua, izen-ematea 2023-05-31tik 2023-06-27ra) eta ez dago gaur egungo deialdirik baieztatuta. IVAPen denbora osoko bilaketak 2013ko Bake Epaile titular eta ordezkoaren deialdi historiko itxia ere erakusten du. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.824Z",
     "websiteFromDirectory": "www.larraul.eus",
+    "officialEmploymentUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/048?idioma=eu",
     "employmentDiscovery": {
       "status": "candidates-found",
       "checkedAt": "2026-11-18T08:18:35.808Z",
@@ -18693,16 +18696,51 @@
       "note": "The municipal employment page and linked six-page official selection bases returned HTTP 200 over certificate-validated HTTPS. The page advertises a temporary social-worker call, but the bases dated 2026-10-29 explicitly identify Aiztondo Mankomunitatea as the employer, not Larraul municipality. A second linked official PDF (2026-11-27 provisional results and interview notice) confirms the same employer and shows that selection was already under way. Larraul's municipal notice board at https://www.larraul.eus/eu/iragarki-taula returned HTTP 200 and showed only a 2025 urban-planning notice. No Larraul municipal staff call with official selection documents was verified; direct municipal coverage remains pending and absence of other vacancies is not inferred."
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-11-19T09:36:56.308820+00:00",
-      "url": "https://www.larraul.eus/eu/lan-eskaintzak",
-      "outcome": "no-supported-seat-link",
-      "note": "This employment page has no recognized link to the supported Gipuzkoa selection seat. Its own recruitment format still requires integration; this does not imply no vacancies."
+      "reviewedAt": "2026-12-23",
+      "url": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/048?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "larraul"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=EU048",
+      "electronicOfficeSha256": "3a83b3e650484473e4091f035920bf441b180a07395d623607ac3ba9962836ac",
+      "selectionSeatSha256": "beea239a4dde9123a6563b9a7dd5a7aea3e593749897b129405747af3b2004bc",
+      "processUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6283/0/48/ver",
+      "processSha256": "1aaf97d2ad51b374c36bfbc24aecb3b02d0ec312292b3e306bd41ffbdd62b780",
+      "ivapActiveSearchSha256": "68d9c406a9d81afffbe9da5d0f70cdc08e104bd6469e54f3618bfddd77fccc30",
+      "ivapAllTimeSearchSha256": "f31df8b54f8e3e178c0408c4b04034dd6fe70b563f27bd79eff6f142895295b5",
+      "ivapHistoricalDetailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-sustituto-de-larraul/webivap00-a3lanesk/es/",
+      "ivapHistoricalDetailSha256": "5d8761845c63984584b2b95c2fedbc7be0465cb01b49288d7d0dffa71954be7b",
+      "ivapHistoricalBasesUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2013/07/19/c1307138.pdf",
+      "ivapHistoricalBasesSha256": "546e8cfdc6c2af1d423d7f8715150779e12d139124170cfe1645eb5585aa1fe9",
+      "ivapHistoricalBasesPages": 1,
+      "basesUrl": "https://ssl7.gipuzkoa.net/convocatorias/seleccion/apuntes/CE006283-20230427180235.pdf",
+      "basesSha256": "29fbc8a7b3524796ff23cf47126b2aa17189de1facb7b5801033e2f3a5dd420a",
+      "basesPages": 22,
+      "gaoUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2022/12/30/c2208367.pdf",
+      "gaoSha256": "9acf0fb57adef9ff6d749da04e7822059e97bfaf326d5658fe40eb9ce55cfd5e",
+      "gaoPages": 4,
+      "bopvUrl": "https://www.euskadi.eus/web01-bopv/eu/bopv2/datos/2023/05/2302394e.pdf",
+      "bopvSha256": "1736cb403a8a2006c196223264c9cafc8961bfbecee4dadd2f6bb9f7e1302826",
+      "bopvPages": 1,
+      "boeUrl": "https://www.boe.es/boe/dias/2023/05/30/pdfs/BOE-A-2023-12711.pdf",
+      "boeSha256": "282fedcb2b4bcdae8bba7f95efc58d681d2bb891e8899f8666e5c37451caab4b",
+      "boePages": 1,
+      "municipalEmploymentPageUrl": "https://www.larraul.eus/eu/lan-eskaintzak",
+      "municipalEmploymentPageSha256": "4a66601cb4ae9bcf51e174419252994361eda57b99191ba257d4640249519123",
+      "municipalNoticeBoardUrl": "https://www.larraul.eus/eu/iragarki-taula",
+      "municipalNoticeBoardSha256": "bde0f97da673b1ad8e5718cdf45082e325726dad871053a030819fd9021694eb",
+      "municipalRobotsUrl": "https://www.larraul.eus/robots.txt",
+      "municipalRobotsSha256": "821baff3cb8a047c9ee09a3262be525755ebcacc120ed570e37cd2fa08ea676c",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified and connected: the Larraul municipal website menu links its Zerbitzu telematikoak entry to the official Gipuzkoa electronic office, which resolves over certificate-validated HTTPS to https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=EU048 (HTTP 200, SHA-256 3a83b3e650484473e4091f035920bf441b180a07395d623607ac3ba9962836ac), identifies Larraulgo Egoitza elektronikoa / Larraulgo Udala, and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 048 (HTTP 200, SHA-256 beea239a4dde9123a6563b9a7dd5a7aea3e593749897b129405747af3b2004bc). The seat identifies LARRAUL and lists one historical process, 6283: Administrari laguntzailea %45 dedikazioan. Its official detail page (HTTP 200, SHA-256 1aaf97d2ad51b374c36bfbc24aecb3b02d0ec312292b3e306bd41ffbdd62b780) records the information, merit-assessment observation, Gipuzkoa bulletin publication, BOPV and BOE notices, official bases/forms/notes PDFs, provisional and final admission lists, and registration period 31/05/2023-27/06/2023. The archived call is closed; no current opening is implied. Official documents verified: GAO 247/2022 approval resolution and specific bases PDF (HTTP 200, 4 pages, SHA-256 9acf0fb57adef9ff6d749da04e7822059e97bfaf326d5658fe40eb9ce55cfd5e) approves the concurso de méritos call for one Auxiliar Administrativo post (C2) with a 20-working-day publication-relative application period; the 22-page general bases PDF (HTTP 200, SHA-256 29fbc8a7b3524796ff23cf47126b2aa17189de1facb7b5801033e2f3a5dd420a), BOPV PDF (HTTP 200, 1 page, SHA-256 1736cb403a8a2006c196223264c9cafc8961bfbecee4dadd2f6bb9f7e1302826) and BOE-A-2023-12711 notice (HTTP 200, 1 page, SHA-256 282fedcb2b4bcdae8bba7f95efc58d681d2bb891e8899f8666e5c37451caab4b) confirm the one-post Auxiliar Administrativo C2, turno libre, concurso call and 20-working-day application period from the day after BOE publication. The connector does not extract requirements, dates, syllabus or attachments from these documents. The recurring larraul portal entry uses the existing municipal-gipuzkoa connector with code 48 and follows process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Larraul returned HTTP 200: the active query returned IVAP's explicit no-results message (SHA-256 68d9c406a9d81afffbe9da5d0f70cdc08e104bd6469e54f3618bfddd77fccc30); the all-time query returned one closed historical record, Juez de Paz Titular y Sustituto de Larraul, 2 places, registration 19/07/2013-07/08/2013 (SHA-256 f31df8b54f8e3e178c0408c4b04034dd6fe70b563f27bd79eff6f142895295b5). Its official IVAP detail page (HTTP 200, SHA-256 5d8761845c63984584b2b95c2fedbc7be0465cb01b49288d7d0dffa71954be7b) confirms AYUNTAMIENTO DE LARRAUL, 2 places and a maximum 15-working-day application period from the official bulletin publication; the linked ssl4.gipuzkoa.net bases URL timed out, while the equivalent current Gipuzkoa bulletin PDF of 19 July 2013 (HTTP 200, 1 page, SHA-256 546e8cfdc6c2af1d423d7f8715150779e12d139124170cfe1645eb5585aa1fe9) confirms the historical notice and 15-working-day period. No separate IVAP scraper was added because this record is closed and no current opening is shown. The municipal employment page (HTTP 200, SHA-256 4a66601cb4ae9bcf51e174419252994361eda57b99191ba257d4640249519123) still advertises only the Aiztondo Mankomunitatea temporary social-worker call, not a Larraul post; the notice board (HTTP 200, SHA-256 bde0f97da673b1ad8e5718cdf45082e325726dad871053a030819fd9021694eb) shows only the 2025 urban-planning notice; robots.txt (HTTP 200, SHA-256 821baff3cb8a047c9ee09a3262be525755ebcacc120ed570e37cd2fa08ea676c) disallows named agents including ChatGPT-User from / but does not block the repository's undici identity. The 2026-12-17 employmentPageReview, November employmentDiscovery and the 2026-11-19 no-supported-seat-link note (limited to the employment page) remain historical snapshots. No current opening, requirements, syllabus, catalogue call or complete municipal employment coverage is verified."
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-23T06:30:59.000Z",
+      "calls": 1,
+      "sourceIds": [
+        "larraul"
+      ],
+      "matching": "Focused live scrape of the Larraul selection-seat source; normalized organization name. One observed historical process proves partial presence only, not complete coverage."
     }
   },
   {
