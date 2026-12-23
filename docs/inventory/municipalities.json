@@ -5675,16 +5675,17 @@
     "name": "CARCASTILLO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31067",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "carcastillo"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da CARCASTILLO, AYUNTAMIENTO DE CARCASTILLO, CARCASTILLOKO UDALA, UDALA DE CARCASTILLO, CARCASTILLO / CARCASTILLO eta AYUNTAMIENTO DE CARCASTILLO / CARCASTILLO babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Carcastillo aipatzen duten lau erregistro ditu: hiru udal-deialdi historiko itxi (2013ko garbiketa-plaza, BON 2013/198/14 bidez baliorik gabe utzia; 2021eko eta 2024ko zerbitzu anitzetako plazak) eta Mancomunidad de Servicios Sociales de Base zona Carcastillo erakundearen 2026ko erregistro bat, baztertua. IVAP fitxak, XML datuak eta BON 2013/182/6, 2013/198/14, 2021/8/6 eta 2024/116/31 oinarri osoak egiaztatu dira. Udal webgunearen eta agiri-hostaren sarbide-mugak indarrean jarraitzen dute (st1.carcastillo.es robots.txt HTTP 400 eta egoitzako robots.txtak ia bide guztiak baztertzen ditu), eta ez da udal-webgunerako scraperrik gehitu. Ez da katalogo-fitxarik edo gaur egungo deialdirik gehitu; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Carcastillo"
     ],
@@ -5697,9 +5698,142 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T18:05:00Z",
-      "url": "https://www.carcastillo.es/category/oferta-de-empleo/",
-      "outcome": "historical-municipal-calls-verified-document-host-robots-unavailable",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "carcastillo"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "8d909ff09629c9bcddd1d63bb77dfee4b259a51bb71f900f21459f9521657b10",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "4ba4c4ce12ba4c9790142645b9fee5d8194e1ea04a72dd021c273fff4289112b",
+      "ivapSearchVariants": [
+        {
+          "label": "CARCASTILLO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8d909ff09629c9bcddd1d63bb77dfee4b259a51bb71f900f21459f9521657b10",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4ba4c4ce12ba4c9790142645b9fee5d8194e1ea04a72dd021c273fff4289112b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CARCASTILLO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fe621207867e4a2a3edf958e28a9e495edbcad7b7299f212c07d3cb622b44e1d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CARCASTILLO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d6debe9674ef91525a4bc60a748ad3960dc04f0ec327e687b644fc38b1d1b203",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CARCASTILLOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c08ec77b710fdf1ba343739c42a2b23a9a16d4a2b2af47771b69f4ce6633de28",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6f44e48f5b6ad85c553b9121c83a6ce2310874eaa300c7627f111e214db50570",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE CARCASTILLO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "618a1b42260dee127b4c20661911557b6a829eeb8629422265454cabf2f8128d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CARCASTILLO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fe48afca0722580acbb21c58bde74414ae004e492c14e6064dc4a24a5dcffa45",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CARCASTILLO / CARCASTILLO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO%20%2F%20CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b9d90fef499b93386c48030a16518344e3196c89df70597f9a55225420796852",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO%20%2F%20CARCASTILLO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4eeec2c22d83fbccc855c9d8a6e829f463aec7ecf821c9934bdde36c855175fb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CARCASTILLO / CARCASTILLO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CARCASTILLO%20%2F%20CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a23956ce05585369867818f6681eeed5f6c5c04dcc276a69ef8e44c7c7efe0fb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CARCASTILLO%20%2F%20CARCASTILLO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "caaeabda567672e4c8eaebdcdcc1e4b476ef3f1390adc6d8993154c71f9020f9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialHistoricalCalls": [
+        {
+          "year": 2013,
+          "title": "Una plaza de Trabajo de Limpieza para el Ayuntamiento.",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/2013_carcastillo_limpieza/es_def/index.shtml",
+          "detailSha256": "fd3d66dabd330e97c174381c7e082554971d4f3dd9e6a01a0e6efd593b298d02",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2013_carcastillo_limpieza/es_def/data/es_r01dpd1413a3567721c1df3ec6bb99854da680025",
+          "dataSha256": "4a134d2055990010ae27a29ae143ee786719e49b7c2af7840c1969e9c88a9424",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2013/182/6",
+          "bulletinSha256": "f14511f95313be11de890e4d022d52852d4706e951184cf8c3d832fe166dc4ad",
+          "cancellationUrl": "https://bon.navarra.es/es/anuncio/-/texto/2013/198/14",
+          "cancellationSha256": "a80a54fabf37a7df28558062690fb1314255a95091af55c2076f1e6c63676bc6",
+          "startDate": "2013-09-21",
+          "endDate": "2013-10-21",
+          "note": "BON 2013/198/14 published on 2013-10-14 cancelled the call before the advertised application period ended. BON 2013/182/6 publishes the full bases: one half-time permanent labour cleaning post, opposition, school certificate or equivalent, Annex II professional topics; no absolute deadline was inferred from the BON 30-day rule."
+        },
+        {
+          "year": 2021,
+          "title": "1 plaza de empleado/a de servicios múltiples en el Ayuntamiento de Carcastillo",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1610609563060/es_def/index.shtml",
+          "detailSha256": "c97449a5343bd3f50a3c09c92297435dcde9b43910ac890a2a822cc7cb56b0e4",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1610609563060/es_def/data/es_r01dtpd176ffcf95dd18b499f036fbc73cc544dd84",
+          "dataSha256": "484176b95232fef76455ceecda26295a2182d4c2c8a3faf73ca7f491750888fa",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2021/8/6",
+          "bulletinSha256": "0d0c860ec6f942f9fab251294ae560640860d3b3b8b42186074b9ac125414b44",
+          "startDate": "2021-01-14",
+          "endDate": "2021-02-13",
+          "note": "Closed historical call. BON 2021/8/6 publishes the full bases: one full-time permanent labour post of Empleado/a de Servicios Múltiples with Alguacil functions, level E, concurso-oposición, Certificado de Escolaridad or equivalent, class B driving licence, qualified phytosanitary product user card and operator cards for forklift, lift platform, telescopic machinery and dumper; 30 calendar days from the day after BON publication. BON gives no syllabus Annex."
+        },
+        {
+          "year": 2024,
+          "title": "1 plaza de empleado/a de servicios múltiples en el Ayuntamiento de Carcastillo",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1717741673752/es_def/index.shtml",
+          "detailSha256": "f666a351d794694147534e4e70599dd1fb75e7670cbce7d98fe871f8c3cc7ff1",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1717741673752/es_def/data/es_r01dtpd18ff161dd341b2848b4ea2899b1fb534129",
+          "dataSha256": "bebd9410cdab3cb0e0f0c5e9395dfa5d23eb3afeac96bbe4f9e83a8a8fea2b1d",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/116/31",
+          "bulletinSha256": "d6d84e07480daf972d8f7bead47db1a1514a83a88e3d689f6e39c6b1b5e135c8",
+          "startDate": "2024-06-07",
+          "endDate": "2024-07-06",
+          "note": "Closed historical call. BON 2024/116/31 publishes the full bases: one full-time permanent civil-service post of Empleado/a de Servicios Múltiples, level D, concurso-oposición, Graduado Escolar/FP de primer grado or equivalent, class B driving licence, 30 calendar days from the day after BON publication, and Annex II syllabus. Aligns with the municipal June 2024 call page and bases previously recorded in this review."
+        }
+      ],
       "municipalCallUrl": "https://www.carcastillo.es/convocatoria-oficial-administrativo-2-3/",
       "municipalBasesUrl": "https://st1.carcastillo.es/media/2024/12/Bases-oficial-administrativo-baja-maternal.pdf",
       "municipalBasesSha256": "23885abdca27e6ca3eb8864e1858e8b7465b13d33bc45d2c09b3b8ffd06358f9",
@@ -5708,7 +5842,11 @@
       "additionalMunicipalBasesSha256": "1e71d90bb1dc3b1ef652e8b403de91eddb49108873ec77d6dac59c22fda1cf8d",
       "lifeguardNoticeUrl": "https://www.carcastillo.es/socorristas-piscinas-2026/",
       "documentHostRobotsUrl": "https://st1.carcastillo.es/robots.txt",
-      "note": "The 2024-12 municipal call page and its linked, signed seven-page bases were fetched directly over verified HTTPS (HTTP 200). They establish one temporary administrative officer substitution for the Ayuntamiento de Carcastillo, second-degree vocational training or equivalent, an Annex I syllabus, and an application deadline of 2025-01-08 at 14:00; the period is closed. Follow-up on 2026-12-20 also verified the municipal 2024-06-06 services-multiple call page and linked 12-page bases (HTTP 200; SHA-256 recorded above): one full-time, level D, permanent civil-service post by concurso-oposición, with school graduate/first-degree vocational training or equivalent, class B driving licence, and an Annex II syllabus. Its application period was 30 calendar days after BON publication and is historical; no absolute closing date was inferred. The 2026-03-23 municipal pool lifeguard notice was also fetched (HTTP 200), with applications due 2026-04-17 at 13:00, but its only linked document lists accepted lifeguard qualifications, not selection bases. The municipal employment category also publishes 2026 calls and results explicitly attributed to the separate Mancomunidad de Servicios Sociales de Base del Area de Carcastillo; they are not municipal staff calls. The document host's robots.txt still returns HTTP 400, which OfficialClient treats as a collection error, so the municipal bases PDFs cannot be collected by a scraper under the current client policy. No scraper or new catalogue call was added. Direct coverage stays pending; these pages and existing aggregate matches do not prove full coverage or absence of other vacancies."
+      "municipalSedeUrl": "https://carcastillo.sedelectronica.es/",
+      "municipalSedeRobotsUrl": "https://carcastillo.sedelectronica.es/robots.txt",
+      "municipalSedeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "priorReview": "2026-12-20T18:05:00Z (historical-municipal-calls-verified-document-host-robots-unavailable): The 2024-12 municipal call page and its linked, signed seven-page bases were fetched directly over verified HTTPS (HTTP 200). They establish one temporary administrative officer substitution for the Ayuntamiento de Carcastillo, second-degree vocational training or equivalent, an Annex I syllabus, and an application deadline of 2025-01-08 at 14:00; the period is closed. Follow-up on 2026-12-20 also verified the municipal 2024-06-06 services-multiple call page and linked 12-page bases (HTTP 200; SHA-256 recorded above): one full-time, level D, permanent civil-service post by concurso-oposición, with school graduate/first-degree vocational training or equivalent, class B driving licence, and an Annex II syllabus. Its application period was 30 calendar days after BON publication and is historical; no absolute closing date was inferred. The 2026-03-23 municipal pool lifeguard notice was also fetched (HTTP 200), with applications due 2026-04-17 at 13:00, but its only linked document lists accepted lifeguard qualifications, not selection bases. The municipal employment category also publishes 2026 calls and results explicitly attributed to the separate Mancomunidad de Servicios Sociales de Base del Area de Carcastillo; they are not municipal staff calls. The document host's robots.txt still returns HTTP 400, which OfficialClient treats as a collection error, so the municipal bases PDFs cannot be collected by a scraper under the current client policy. No scraper or new catalogue call was added. Direct coverage stays pending; these pages and existing aggregate matches do not prove full coverage or absence of other vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels CARCASTILLO, AYUNTAMIENTO DE CARCASTILLO, CARCASTILLOKO UDALA, UDALA DE CARCASTILLO, CARCASTILLO / CARCASTILLO and AYUNTAMIENTO DE CARCASTILLO / CARCASTILLO. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.') instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 8d909ff09629c9bcddd1d63bb77dfee4b259a51bb71f900f21459f9521657b10, main all-time SHA-256 4ba4c4ce12ba4c9790142645b9fee5d8194e1ea04a72dd021c273fff4289112b); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring carcastillo source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates municipal identity, rejects Mancomunidad de Servicios Sociales de Base zona Carcastillo, concejo and other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains four rows mentioning Carcastillo: three municipal calls (2013, 2021 and 2024) with sponsor Ayuntamiento de Carcastillo/CARCASTILLO, and one 2026-11-06 to 2026-12-06 row for the separate Mancomunidad de Servicios Sociales de Base zona Carcastillo that was excluded. All three municipal calls are historical and closed. The 2013-09-21 to 2013-10-21 cleaning call has official IVAP detail page (HTTP 200; SHA-256 fd3d66dabd330e97c174381c7e082554971d4f3dd9e6a01a0e6efd593b298d02), data XML (HTTP 200; SHA-256 4a134d2055990010ae27a29ae143ee786719e49b7c2af7840c1969e9c88a9424) and BON 2013/182/6 (HTTP 200; SHA-256 f14511f95313be11de890e4d022d52852d4706e951184cf8c3d832fe166dc4ad), which publishes bases for one half-time permanent labour cleaning post by opposition, school certificate or equivalent, Annex II professional topics and a 30-calendar-day application rule; BON 2013/198/14 (HTTP 200; SHA-256 a80a54fabf37a7df28558062690fb1314255a95091af55c2076f1e6c63676bc6) published on 2013-10-14 and cancelled the call before the period recorded by IVAP ended. The 2021-01-14 to 2021-02-13 call has official IVAP/Gazteaukera detail page (HTTP 200; SHA-256 c97449a5343bd3f50a3c09c92297435dcde9b43910ac890a2a822cc7cb56b0e4), data XML (HTTP 200; SHA-256 484176b95232fef76455ceecda26295a2182d4c2c8a3faf73ca7f491750888fa) and BON 2021/8/6 (HTTP 200; SHA-256 0d0c860ec6f942f9fab251294ae560640860d3b3b8b42186074b9ac125414b44), which publishes bases for one full-time permanent labour post of Empleado/a de Servicios Múltiples with Alguacil functions, level E, concurso-oposición, Certificado de Escolaridad or equivalent, class B driving licence, qualified phytosanitary product user card, and operator cards for forklift, lift platform, telescopic machinery and dumper; the bases set 30 calendar days from the day after BON publication and include no syllabus annex. The 2024-06-07 to 2024-07-06 call has official IVAP/Gazteaukera detail page (HTTP 200; SHA-256 f666a351d794694147534e4e70599dd1fb75e7670cbce7d98fe871f8c3cc7ff1), data XML (HTTP 200; SHA-256 bebd9410cdab3cb0e0f0c5e9395dfa5d23eb3afeac96bbe4f9e83a8a8fea2b1d) and BON 2024/116/31 (HTTP 200; SHA-256 d6d84e07480daf972d8f7bead47db1a1514a83a88e3d689f6e39c6b1b5e135c8), which publishes bases for one full-time permanent civil-service post of Empleado/a de Servicios Múltiples, level D, concurso-oposición, Graduado Escolar/FP de primer grado or equivalent, class B driving licence, 30 calendar days from the day after BON publication and an Annex II syllabus; this aligns with the municipal June 2024 call page and bases already verified in the prior review. BON pages include rotating markup, so recorded bulletin hashes are retrieval snapshots. The prior 2026-12-20 municipal review remains preserved in priorReview, including the December 2024 temporary administrative officer call, the 2024 services-multiple bases, the 2026 pool lifeguard notice, the separation from the Mancomunidad's 2026 calls and the st1.carcastillo.es robots.txt HTTP 400 limitation that keeps the municipal bases out of the HTTPS-only OfficialClient. The municipal e-office robots.txt https://carcastillo.sedelectronica.es/robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallowing everything except /, /info and /info.0; no notice board was crawled. The municipality remains connected-partial and complete municipal employment coverage is not established; no current call, requirements, syllabus, catalogue fixture or municipal website scraper was added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
@@ -5725,7 +5863,9 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CARCASTILLO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-068",

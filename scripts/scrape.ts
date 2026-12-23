@@ -156,6 +156,7 @@ import {scrapeAuritzBurguete} from './scrapers/auritz-burguete';
 import {scrapeCabredo} from './scrapers/cabredo';
 import {scrapeCaparroso} from './scrapers/caparroso';
 import {scrapeCarcar} from './scrapers/carcar';
+import {scrapeCarcastillo} from './scrapers/carcastillo';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
@@ -929,6 +930,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           cabredo:()=>scrapeCabredo(client,now,warn),
           caparroso:()=>scrapeCaparroso(client,now,warn),
           carcar:()=>scrapeCarcar(client,now,warn),
+          carcastillo:()=>scrapeCarcastillo(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
