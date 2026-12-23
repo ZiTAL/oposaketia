@@ -4803,16 +4803,17 @@
     "name": "EL BUSTO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31061",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "el-busto"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da zortzi babesle-izen zehatzekin (EL BUSTO, BUSTO, AYUNTAMIENTO DE EL BUSTO, AYUNTAMIENTO DE BUSTO, UDALA DE EL BUSTO, UDALA DE BUSTO, EL BUSTO / EL BUSTO eta AYUNTAMIENTO DE EL BUSTO / EL BUSTO); kontsulta aktiboek eta denbora osokoek zerbitzu ez-eskurako orri generikoa itzuli zuten eta ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoan 2015eko Bake Epaileen deialdi historikoa egiaztatu da (EL BUSTO, bi plaza, 2015-01-06–2015-01-23, BON 2015/2/17 oinarri gisa; itxita eta gairik gabe). Udal webguneak HTTP bidez bakarrik erantzuten du eta Bando Plaza Secretaría/Intervención orrian 2021eko Sansol, Desojo eta El Busto elkarteen agrupazioaren plaza-deialdi historiko itxia du; egoitzako robots.txt fitxategiak iragarki-taula baztertzen du. Ez da gaur egungo deialdirik edo katalogo-fitxarik gehitu; estaldura partziala da.",
     "aliases": [
       "El Busto"
     ],
@@ -4826,13 +4827,118 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T10:38:15Z",
-      "url": "https://elbusto.sedipualba.es/",
-      "outcome": "municipal-website-inaccessible-electronic-notice-board-robots-disallowed",
-      "municipalUrl": "https://www.elbusto.es/",
-      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/1873",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "el-busto"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "c020552e22a4440236a2c7612e687814441afe7895b22af6a93355a5cf4d589c",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "5284f18435cbad6547b73e6a833a666d84ecd5e18f1bcffa7ff9e4576fc3a870",
+      "ivapSearchVariants": [
+        {
+          "label": "EL BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c020552e22a4440236a2c7612e687814441afe7895b22af6a93355a5cf4d589c",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5284f18435cbad6547b73e6a833a666d84ecd5e18f1bcffa7ff9e4576fc3a870",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fea3d3517a1378c757901abf520d49341956895923f8558a8aeb9f9cd9575e92",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "715c8b685ba6f67a1a538c164e3ae92932a51b32432b2763503b736e42ec82d5",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "AYUNTAMIENTO DE EL BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "14f0d0e1fa23e83734611fe60f76b9a83566cde8c05cd7b774d1ac917d73e465",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EL%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a157258f977c74c4a896df12ac8daabbe23b0e7099c1a83936f9b8f4e91299ff",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "AYUNTAMIENTO DE BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "805c05cae99cd2b5238aab862fffb88613cedeb1be354736182af456e75b97a9",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c4ba53c58fdc400ecc9c2653ee58a4fcb86e4e0f98e01bbb3ec57f0c03710b1b",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "UDALA DE EL BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "db304c9d9c2a118eed9e79768cf631589740fdc397af0e2940f1604deb7c525a",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20EL%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6bf3dc12dcc29deaa28b9e6f248c2db94926cad4f14b729fdd6a12deba3ac665",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "UDALA DE BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "42717a16436aa1b21a10a09dba42480a61347375f686b47a30ff4af39b1f2edc",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "be76ece16048e4b1bbc1398782f426d0efc791f1155058a83f4fab3e33de2bf7",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "EL BUSTO / EL BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO%20%2F%20EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ce9b92834fe813d6227d17e812f61eec35e05b805210bfbfe7b749ee3df0d5df",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO%20%2F%20EL%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7814f1c183498066166bb3ec0cbffdcd5350edd2cbd0c3585570c07b602ebff2",
+          "allTimeOutcome": "service-unavailable-generic"
+        },
+        {
+          "label": "AYUNTAMIENTO DE EL BUSTO / EL BUSTO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EL%20BUSTO%20%2F%20EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e3052c210e40cb271c58b384728ddf500d94f093e93dcade46b4460360d6eacf",
+          "activeOutcome": "service-unavailable-generic",
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20EL%20BUSTO%20%2F%20EL%20BUSTO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4bc2db4877fcb2606f0b74589189a41bfe833ddee25861db57eb554954a496ca",
+          "allTimeOutcome": "service-unavailable-generic"
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacantes-de-juez-de-paz-titular-y-sustituto-de-este-municipio/webivap00-a2enpleg/es/",
+      "officialHistoricalCallSha256": "c632b7b843cadbc1bb40586b10000e74b273dea4fd3088be11a88c813451fe79",
+      "officialHistoricalDataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/elbusto_juez/es_def/data/es_r01d0pd14ab905e6131c917f55c5203d3eabf26a08",
+      "officialHistoricalDataSha256": "c2dc46ab0e78af2ed964132f8f7afb65117d6c2f1f4cf201ec99f78b04a54991",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/2/17",
+      "officialHistoricalNoticeSha256": "86a7b03f3e31fed8925d804f74b2027745fbe8eb7fca3efc7b71a5db39e89e10",
+      "municipalHomepageUrl": "http://www.elbusto.es/",
+      "municipalHomepageSha256": "20abff9709a752ee61a101cfd75c710307525fa40f71a80d091d0be0f0f9e288",
+      "municipalHttpsError": "HTTP 403 default website",
+      "municipalRobotsUrl": "http://www.elbusto.es/robots.txt",
+      "municipalRobotsHttpStatus": 404,
+      "municipalRobotsSha256": "d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3",
+      "municipalNoticePageUrl": "http://www.elbusto.es/es/bando-plaza-secretaria.php",
+      "municipalNoticePageSha256": "5364b3b092249f6330f4bc14405a897fa5adc6446ab2d3f986d62de3bf1570ef",
+      "municipalNoticePdfUrl": "http://www.elbusto.es/elbusto/contenido/archivos/file/CONVOCATORIA-BASES-PLAZA-SECRETARIA_signed.pdf",
+      "municipalNoticePdfSha256": "0d69a4fee6adb64bd199c5c0dfaeca941152ab84b190cf114ab6f89fb3f2b7bd",
+      "electronicOfficeUrl": "https://elbusto.sedipualba.es/",
+      "electronicOfficeSha256": "8c3b1dca5c366c50246e3b7464664d3a3bc4b76054c8be57764e63f7fd7c8905",
       "electronicOfficeRobotsUrl": "https://elbusto.sedipualba.es/robots.txt",
-      "note": "The Navarra local-entity registry returned HTTP 200, identifies El Busto as a simple municipality (registry code 0610000), and publishes www.elbusto.es. That HTTPS site returned HTTP 403 with a default-site page. The El Busto electronic office returned HTTP 200 and identifies its Navarra address and P3106000G; its robots.txt returned HTTP 200 and disallows /tablondeanuncios, so it cannot be used for recurring scraper monitoring. A web-search view of the board displayed no announcements, but that is not complete coverage. Direct HTTPS certificate verification failed in this environment; the stated HTTP results were obtained with certificate verification disabled and the electronic-office identity was also corroborated in web search. A bounded BON search did not verify a municipal selection call with official bases. No scraper or catalogue call was added. Direct coverage remains pending; this does not establish absence of vacancies."
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-12-01T10:38:15Z (municipal-website-inaccessible-electronic-notice-board-robots-disallowed): The Navarra local-entity registry returned HTTP 200, identifies El Busto as a simple municipality (registry code 0610000), and publishes www.elbusto.es. That HTTPS site returned HTTP 403 with a default-site page. The El Busto electronic office returned HTTP 200 and identifies its Navarra address and P3106000G; its robots.txt returned HTTP 200 and disallows /tablondeanuncios, so it cannot be used for recurring scraper monitoring. A web-search view of the board displayed no announcements, but that is not complete coverage. Direct HTTPS certificate verification failed in this environment; the stated HTTP results were obtained with certificate verification disabled and the electronic-office identity was also corroborated in web search. A bounded BON search did not verify a municipal selection call with official bases. No scraper or catalogue call was added. Direct coverage remains pending; this does not establish absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels EL BUSTO, BUSTO, AYUNTAMIENTO DE EL BUSTO, AYUNTAMIENTO DE BUSTO, UDALA DE EL BUSTO, UDALA DE BUSTO, EL BUSTO / EL BUSTO and AYUNTAMIENTO DE EL BUSTO / EL BUSTO. Each active and all-time query returned HTTP 200 with IVAP's generic service-unavailable page ('Lo sentimos...') instead of an explicit no-results message or records (URLs and SHA-256 hashes are in ivapSearchVariants; main active SHA-256 c020552e22a4440236a2c7612e687814441afe7895b22af6a93355a5cf4d589c, main all-time SHA-256 5284f18435cbad6547b73e6a833a666d84ecd5e18f1bcffa7ff9e4576fc3a870), so none is counted as an empty result and no current IVAP call or absolute deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring el-busto source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates municipal identity and rejects Sansol, Desojo, Agrupación de Ayuntamientos de Sansol, Desojo y El Busto, mancomunidades, concejos and other entities. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) with one El Busto historical record: sponsor EL BUSTO, title 'Vacantes de Juez de Paz Titular y Sustituto de este municipio.', Nº Plazas 2, dates 06/01/2015-23/01/2015. Its official data XML returned HTTP 200 (SHA-256 c2dc46ab0e78af2ed964132f8f7afb65117d6c2f1f4cf201ec99f78b04a54991) confirming sponsor EL BUSTO, town Busto (El), two Juez de Paz vacancies, a fifteen-business-day application period from BON publication at municipal offices, and no qualification, linguistic profile or topics; its IVAP detail page returned HTTP 200 (SHA-256 c632b7b843cadbc1bb40586b10000e74b273dea4fd3088be11a88c813451fe79) with matching municipal identity, two vacancies and the linked bases. Official BON 2015/2/17 returned HTTP 200 (SHA-256 86a7b03f3e31fed8925d804f74b2027745fbe8eb7fca3efc7b71a5db39e89e10; dynamic asset timestamps vary between fetches) and publishes the 31 December 2014 municipal call for Juez de Paz titular and sustituto, fifteen business days from publication, applications at municipal offices, signed by Alcalde Jesús María Ripa Asensio, code L1417455; no selection syllabus is published. That historical process is closed and does not establish current vacancies. The directory-listed municipal site is HTTP-only (https://www.elbusto.es/ returns HTTP 403 default-site page while http://www.elbusto.es/ returns HTTP 200, SHA-256 20abff9709a752ee61a101cfd75c710307525fa40f71a80d091d0be0f0f9e288): robots.txt returned HTTP 404 (SHA-256 d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3). Its fixed Bando Plaza Secretaría/Intervención page http://www.elbusto.es/es/bando-plaza-secretaria.php returned HTTP 200 (SHA-256 5364b3b092249f6330f4bc14405a897fa5adc6446ab2d3f986d62de3bf1570ef) and links a signed 2021 bases PDF (HTTP 200, SHA-256 0d69a4fee6adb64bd199c5c0dfaeca941152ab84b190cf114ab6f89fb3f2b7bd) for the Agrupación de Ayuntamientos de Sansol, Desojo y El Busto temporary Secretaría/Intervención post, level A, Grado en Derecho or Ciencias Políticas y de la Administración/Sociología, applications at the Sansol registry or electronically until 14:00 on 21 April 2021; this joint-entity process is historical, closed, not solely El Busto, and the page is a single fixed notice rather than a reusable listing, so no municipal scraper or catalogue record was added. The El Busto electronic office https://elbusto.sedipualba.es/ returned HTTP 200 (SHA-256 8c3b1dca5c366c50246e3b7464664d3a3bc4b76054c8be57764e63f7fd7c8905; dynamic page tokens vary) and identifies El Busto and P3106000G; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and /firma, so the notice board was not crawled. The prior 2026-12-01 review remains preserved in priorReview. No current call, current requirements, syllabus or catalogue record was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The el-busto connector covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -4846,7 +4952,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EL%20BUSTO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-062",
