@@ -149,6 +149,7 @@ import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
 import {scrapeOloriz} from './scrapers/oloriz';
 import {scrapeAbaigar} from './scrapers/abaigar';
+import {scrapeAdios} from './scrapers/adios';
 import {scrapeAbaurregaina} from './scrapers/abaurreagaina';
 import {scrapeAbaurrepea} from './scrapers/abaurrepea';
 import {scrapeAzkoitia} from './scrapers/azkoitia';
@@ -902,6 +903,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
           oloriz:()=>scrapeOloriz(client,now,warn),
           abaigar:()=>scrapeAbaigar(client,now,warn),
+          adios:()=>scrapeAdios(client,now,warn),
           abaurreagaina:()=>scrapeAbaurregaina(client,now,warn),
           abaurrepea:()=>scrapeAbaurrepea(client,now,warn),
           azkoitia:()=>scrapeAzkoitia(client,now,warn),
