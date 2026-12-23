@@ -16336,12 +16336,14 @@
     "name": "Abaltzisketa",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20001",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026ko Idazkaritza bitarteko deialdiaren iragarkia GAOn egiaztatuta; udaleko oinarriak ezin izan dira egiaztatu robots murrizketagatik, eta enplegu-estaldura egiaztatzeko dago.",
+    "sourceIds": [
+      "abaltzisketa"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026ko Idazkaritza bitarteko deialdiaren iragarkia GAOn egiaztatu da; udaleko oinarriak ez dira egiaztatu. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 001 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez du webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdirik estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
@@ -16351,6 +16353,7 @@
       "checkedAt": "2026-11-18T08:17:27.008Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/001?idioma=eu",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -16375,6 +16378,20 @@
       "municipalElectronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA001",
       "municipalEmploymentListUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/001?idioma=es",
       "note": "The Euskadi local-entities register identifies www.abaltzisketa.eus. The municipal homepage linked the Secretary post page above. The official Gipuzkoa bulletin notice of 7 January 2026 announces an interim, concurso-oposicion selection for the class-three Secretary post shared by Abaltzisketa, Baliarrain and Orendain and points to municipal bases; its original application period was ten working days from the day after publication. A second official bulletin PDF, dated 6 February 2026, corrects an error in the bases' merits assessment and extends applications by another ten working days from the day after its publication. The 3 September 2026 official bulletin PDF states that the selection process concluded and records an interim appointment. All three bulletin PDFs returned HTTP 200; their SHA-256 hashes and page counts are recorded. Abaltzisketa's electronic office links to an OPE list, but the inspected list exposed no process records or corrected bases. Municipal and bulletin robots.txt explicitly disallow all paths for ChatGPT-User. The corrected municipal bases remain unverified, so requirements, detailed criteria and any syllabus must not be inferred. No scraper or catalogue call was added; the earlier no-link-found employmentDiscovery predates this review and complete municipal employment coverage remains pending."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/001?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "abaltzisketa"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA001",
+      "electronicOfficeSha256": "fe7309268fe0013f633c742ff561c63c58da070404eb662f298b74417ad11586",
+      "selectionSeatSha256": "1b0cd7e89bad2a077ba8ad1e5892e619189ea694611e3600c609e227af9fcbad",
+      "ivapActiveSearchSha256": "19701735154990e79eff0a8483591ad2ca0229af5717924d7cdf8f63a0e44442",
+      "ivapAllTimeSearchSha256": "9ad8276dc780acf219ee1f31a15a5822c91433b51c6a2f48872f8f2a445b149d",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was found and connected: the official Abaltzisketa electronic office (HTTP 200, SHA-256 fe7309268fe0013f633c742ff561c63c58da070404eb662f298b74417ad11586) identifies Ayuntamiento de Abaltzisketa and links its Listado de OPEs to the Gipuzkoa selection seat for municipality code 001 (HTTP 200, SHA-256 1b0cd7e89bad2a077ba8ad1e5892e619189ea694611e3600c609e227af9fcbad). The seat identifies ABALTZISKETA and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring abaltzisketa portal entry uses the existing municipal-gipuzkoa connector with code 1, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Abaltzisketa returned HTTP 200 and IVAP's explicit no-results message for both the active (SHA-256 19701735154990e79eff0a8483591ad2ca0229af5717924d7cdf8f63a0e44442) and all-time (SHA-256 9ad8276dc780acf219ee1f31a15a5822c91433b51c6a2f48872f8f2a445b149d) queries, so no IVAP record was added. The municipal website has a TLS certificate validation error and its robots.txt previously disallowed ChatGPT-User from /; the connected source is the official Gipuzkoa seat, not the municipal site. The 2026-12-16 historical review remains applicable: the January 2026 shared interim Secretary bulletin, February correction/extension and September appointment are historical evidence, not a current opening or complete coverage. The corrected municipal bases remain unverified. No catalogue call or deadline is added."
     }
   },
   {
