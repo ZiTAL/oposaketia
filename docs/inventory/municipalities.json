@@ -7655,16 +7655,17 @@
     "name": "DONAMARIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31081",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "donamaria"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da DONAMARIA, AYUNTAMIENTO DE DONAMARIA, DONAMARIAKO UDALA, UDALA DE DONAMARIA, DONAMARIA / DONAMARIA eta AYUNTAMIENTO DE DONAMARIA / DONAMARIA babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Donamaria aipatzen duten bi erregistro historiko ditu (2016ko Bake Epaileen deialdia eta 2024ko administrazio-ofizialaren deialdia), guztiak itxita. Udalaren webgunea HTTP bidez bakarrik dago eskuragarri (HTTPS konexioa eteten da eta host aluan proxyaren CONNECT 502 ematen du); WordPress atariak 120 sarrera ditu, azkena 2026-09-07koa, eta ez du enplegu-zerrenda errepikakorrik; 2023tik aurrera iragarkiak egoitza elektronikoaren taulan argitaratzen dira, eta robots.txt fitxategiak /tablondeanuncios, /firma eta /portafirmas baztertzen ditu. Ez da katalogoko fitxarik gehitu; `donamaria` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Donamaria"
     ],
@@ -7691,11 +7692,153 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T22:24:10Z",
-      "url": "https://sedeelectronica.donamaria.eus/",
-      "outcome": "historical-bon-call-verified-bases-on-disallowed-board",
-      "note": "Coverage follow-up verified a previously missed Donamaria announcement in the official BON 106 of 23 May 2024 (https://bon.navarra.es/es/anuncio/-/texto/2024/106/19, SHA-256 0b08c973890663d67f843f09645d17c83e6fdc2109ad2dd08919282b69a296e2). It announces an official-administrative recruitment process; its heading describes a temporary hiring list, while the body also describes one fixed-labour level C post at 50% hours, with C1 Basque, planned for 2025-2026. The notice links its full bases only at https://sedeelectronica.donamaria.eus/tablondeanuncios/anuncio.aspx?id=5421. The electronic-office robots.txt was previously verified to disallow /tablondeanuncios and child paths, so the bases, detailed eligibility, application period and syllabus were not verified and no scraper or catalogue record was added. The main www.donamaria.eus host still resets HTTPS requests; the bare host still returns proxy CONNECT 502. The municipal electronic-office home page and its recent visible notices were verified in the prior review, but its notice board was not crawled. Direct coverage remains pending; this historical BON notice does not establish a current vacancy or complete municipal coverage."
-    }
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "donamaria"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "ceaef8786c665362ee26bec07b6a15aad925996715df415dcaec0a29ab5c2f22",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "872968e28717b1e8945e1e2c6c9600137369494df483f90da638d120e57e9451",
+      "ivapSearchVariants": [
+        {
+          "label": "DONAMARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ceaef8786c665362ee26bec07b6a15aad925996715df415dcaec0a29ab5c2f22",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "872968e28717b1e8945e1e2c6c9600137369494df483f90da638d120e57e9451",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE DONAMARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cf499be92ee661bda3be73c78b2aae8cc5c9d5186e54ecd97e1d6d16306c5fd9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DONAMARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "198691ea6be599f5359124f48b3524ff0b2fd2c910e93f33d87ba2708a3a99b1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "DONAMARIAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6be79e35c4529748ddb036e7639cca394affc7c9cee1c188ab6a1c094dbfb547",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5b3ecd6aafe75c2fb1241df6642afa9f87941b3544bc223cd52307a1c1320810",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE DONAMARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c637bd893716e485614add0e43ea8459d26d4d25bae0b7618a70b494daea8fb0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20DONAMARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d886a034e004bb58241dd8e96e3c968663a9ce289d3614e197d06d05e56382ca",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "DONAMARIA / DONAMARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA%20%2F%20DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b927441b41311147489818c40d874af50c8d8b574a715c19b144caddeee71637",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA%20%2F%20DONAMARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2196a533f4c18d0fc834dff6f71981a0212783cb6d1ea531026746185a0f6fa4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE DONAMARIA / DONAMARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DONAMARIA%20%2F%20DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "477fc07f03f5d5765d98c3b2ce495e1d5d886be906915343f8e93ac0c3c06e0d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DONAMARIA%20%2F%20DONAMARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "35dcabea146e203ef48d9904c0a1cc528af2fbfabd20a940e904f65e3e6e2272",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 2,
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular y sustituto en Donamaria",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-sustituto-en-donamaria/webivap00-a2enpleg/es/",
+          "detailSha256": "84d20559a556d5ddd390078420aafe5200de06f3dac8cfe54dad6dd3fd57b9f0",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titular_sus_donamaria/es_def/data/es_r01dtpd1569c38aa151b14b4134b0ef4b33535cda7",
+          "dataSha256": "b2776b8c9d4c8af3a8cb8632f1c452e898f652e5986084cca634795aa62726cc",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/159/22",
+          "bulletinSha256": "3adf1f79ebd9d3acc6ce0f1634b1a20019decdd87d889906c3979c534be6ccbf",
+          "startDate": "2016-08-19",
+          "endDate": "2016-09-05",
+          "note": "Two posts (Juez de Paz titular and sustituto). Applications are submitted at municipal offices within 15 business days from the day after publication of the BON 159/2016 announcement. The IVAP XML and BON notice state no academic qualification or selection syllabus; historical and closed."
+        },
+        {
+          "year": 2024,
+          "title": "1 plaza de oficial/oficiala adminsitrativo/a en el ayuntamiento de Donamaria",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1716529928062/es_def/index.shtml",
+          "detailSha256": "89f0b45f7d96020f4607527acd3cfb10ea854730033e4f58ab40d4a46ee844ed",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1716529928062/es_def/data/es_r01dtpd18fa928177e19795b37beba5d52d192d7a4",
+          "dataSha256": "362824783473ed29fc15c815a43bb0185e435c674f71fb349cd5ed2175f53c41",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/106/19",
+          "bulletinSha256": "ae5a1ba8be404868673940431a88e52a1a787d58ba66a855b219619d7c781c0d",
+          "startDate": "2024-05-24",
+          "endDate": "2024-06-13",
+          "note": "The Gazteaukera card describes a temporary hiring list for oficial administrativo (Bachiller/FP2 or equivalent and Basque C1 on the detail page) and links its Bases to the robots-disallowed /firma document. The BON notice heading calls it a temporary list while the body describes one fixed-labour level C post at 50% jornada planned for 2025-2026 with mandatory C1 Basque, and links its full bases only to the robots-disallowed electronic notice board. Historical and closed; detailed bases and syllabus were not verified."
+        }
+      ],
+      "municipalHomepageUrl": "http://www.donamaria.eus/",
+      "municipalHomepageSha256": "76abe41f82ce98884b9cd2c4380d2c96159736de841506911b28083ddba64667",
+      "municipalRobotsUrl": "http://www.donamaria.eus/robots.txt",
+      "municipalRobotsSha256": "b17983923c9dc3abfcc1492a0c6e5e92c82432503ea1f809da4cb8a6181f9df9",
+      "municipalPostsUrl": "http://www.donamaria.eus/wp-json/wp/v2/posts?per_page=100&_fields=id,date,link,title,categories",
+      "municipalPostsSha256": "f1b0ede4be8e34cf18c15ac0778866ad241fc64fa77810f5a54798f014f41a97",
+      "municipalPostsPage2Url": "http://www.donamaria.eus/wp-json/wp/v2/posts?per_page=100&page=2&_fields=id,date,link,title,categories",
+      "municipalPostsPage2Sha256": "11ca1e1a54c7e7bba9ba919e15ada4da851eac764d908a4c354d637313f7fc63",
+      "municipalPostsRecordCount": 120,
+      "municipalLatestPostDate": "2026-09-07",
+      "municipalEmploymentSearchUrl": "http://www.donamaria.eus/wp-json/wp/v2/posts?search=empleo&per_page=100&_fields=id,date,link,title,categories",
+      "municipalEmploymentSearchSha256": "3541e3e98438a932bd85039d37a4630fc0822363d5ea9008928a0b8aa5592018",
+      "municipalEmploymentSearchRecordCount": 1,
+      "municipalEmploymentPdfUrl": "http://www.donamaria.eus/wp-content/uploads/sites/17/2025/02/Donamaria-EMPLEO-PUBLICO.pdf",
+      "municipalEmploymentPdfSha256": "73953c99e933b95f6189854fb917fe0838f4653ea6f9bf46b8752b3e4a35234b",
+      "municipalHttpsError": "TLS connection reset on www.donamaria.eus; proxy CONNECT 502 for bare donamaria.eus",
+      "electronicOfficeUrl": "https://sedeelectronica.donamaria.eus/",
+      "electronicOfficeSha256": "fcca72f287813f36198af1bbead2477c97fdec26c7c006d43fde4ab223812d75",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.donamaria.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-12-20T22:24:10Z (historical-bon-call-verified-bases-on-disallowed-board): Coverage follow-up verified a previously missed Donamaria announcement in the official BON 106 of 23 May 2024 (https://bon.navarra.es/es/anuncio/-/texto/2024/106/19, SHA-256 0b08c973890663d67f843f09645d17c83e6fdc2109ad2dd08919282b69a296e2). It announces an official-administrative recruitment process; its heading describes a temporary hiring list, while the body also describes one fixed-labour level C post at 50% hours, with C1 Basque, planned for 2025-2026. The notice links its full bases only at https://sedeelectronica.donamaria.eus/tablondeanuncios/anuncio.aspx?id=5421. The electronic-office robots.txt was previously verified to disallow /tablondeanuncios and child paths, so the bases, detailed eligibility, application period and syllabus were not verified and no scraper or catalogue record was added. The main www.donamaria.eus host still resets HTTPS requests; the bare host still returns proxy CONNECT 502. The municipal electronic-office home page and its recent visible notices were verified in the prior review, but its notice board was not crawled. Direct coverage remains pending; this historical BON notice does not establish a current vacancy or complete municipal coverage.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels DONAMARIA, AYUNTAMIENTO DE DONAMARIA, DONAMARIAKO UDALA, UDALA DE DONAMARIA, DONAMARIA / DONAMARIA and AYUNTAMIENTO DE DONAMARIA / DONAMARIA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 ceaef8786c665362ee26bec07b6a15aad925996715df415dcaec0a29ab5c2f22, main all-time SHA-256 872968e28717b1e8945e1e2c6c9600137369494df483f90da638d120e57e9451); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring donamaria source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Donamaria / Donamariako Udala identity, rejects mancomunidades such as Mancomunidad de Servicios Sociales de Base de Malerreka, concejos and other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains two historical rows mentioning Donamaria, both closed: the 2016-08-19 to 2016-09-05 Juez de Paz titular y sustituto call (two posts, applications at municipal offices within 15 business days from the day after BON 159/2016 publication, no qualification or syllabus stated in the IVAP XML or BON announcement), and the 2024-05-24 to 2024-06-13 official administrative call from BON 106/2024/19 whose Gazteaukera detail describes a temporary hiring list for oficial administrativo with Bachiller/FP2 or equivalent and Basque C1 and whose Bases link points to the robots-disallowed /firma document, while the BON announcement heading describes a temporary list and its body describes one fixed-labour level C 50% post planned for 2025-2026 with mandatory C1 Basque and links its bases only to the robots-disallowed electronic notice board. The prior 2026-12-20 review preserved in priorReview had already verified the BON 2024/106/19 announcement and the disallowed bases link; this review records the two catalog rows and the 2016 call with current snapshot hashes. The directory-listed www.donamaria.eus still resets HTTPS requests and bare donamaria.eus still returns proxy CONNECT 502, but http://www.donamaria.eus/ returned HTTP 200 (SHA-256 76abe41f82ce98884b9cd2c4380d2c96159736de841506911b28083ddba64667), its robots.txt returned HTTP 200 (SHA-256 b17983923c9dc3abfcc1492a0c6e5e92c82432503ea1f809da4cb8a6181f9df9) and allows crawling, and its WordPress posts API returned 120 posts (page 1 SHA-256 f1b0ede4be8e34cf18c15ac0778866ad241fc64fa77810f5a54798f014f41a97, page 2 SHA-256 11ca1e1a54c7e7bba9ba919e15ada4da851eac764d908a4c354d637313f7fc63), latest 2026-09-07, with only Noticias, Carrusel, Dónde comer and Lo egin categories. Its posts search for empleo returned one 2019-05-09 lifeguard notice (SHA-256 3541e3e98438a932bd85039d37a4630fc0822363d5ea9008928a0b8aa5592018) and the archive also holds a 2018-09-21 Juez de Paz notice and a 2023-10-04 Auzolana notice; a 2023-07-11 post announces that notices moved to the electronic board. The media search for empleo found only the 2025-02-25 data-protection processing record Donamaria EMPLEO PUBLICO.pdf (HTTP 200 application/pdf; SHA-256 73953c99e933b95f6189854fb917fe0838f4653ea6f9bf46b8752b3e4a35234b), not a vacancy, and the HTTP-only WordPress site has no reusable municipal employment listing and cannot be polled by the HTTPS-only official client. The electronic-office page returned HTTP 200 (SHA-256 fcca72f287813f36198af1bbead2477c97fdec26c7c006d43fde4ab223812d75) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) still disallowing /tablondeanuncios, /firma, /portafirmas and /tsa, so board notices and signed documents were not crawled. Donamaria becomes connected-partial; complete municipal employment coverage is not established and no current call, requirements, syllabus or catalogue fixture is added."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DONAMARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-082",
