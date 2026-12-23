@@ -144,6 +144,7 @@ import {scrapeOlaberria} from './scrapers/olaberria';
 import {scrapeDonemiliaga} from './scrapers/donemiliaga';
 import {scrapeAnorbe} from './scrapers/anorbe';
 import {scrapeAria} from './scrapers/aria';
+import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeAzkoitia} from './scrapers/azkoitia';
 import {scrapeAizarnazabal} from './scrapers/aizarnazabal';
 import {scrapeLaukizCleaner2022} from './scrapers/laukiz-cleaner-2022';
@@ -890,6 +891,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           donemiliaga:()=>scrapeDonemiliaga(client,now,warn),
           anorbe:()=>scrapeAnorbe(client,now,warn),
           aria:()=>scrapeAria(client,now,warn),
+          cirauqui:()=>scrapeCirauqui(client,now,warn),
           azkoitia:()=>scrapeAzkoitia(client,now,warn),
           aizarnazabal:()=>scrapeAizarnazabal(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
