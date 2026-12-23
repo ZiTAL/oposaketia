@@ -7457,16 +7457,17 @@
     "name": "DESOJO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31079",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "desojo"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da DESOJO, AYUNTAMIENTO DE DESOJO, DESOJOKO UDALA, UDALA DE DESOJO, DESOJO / DESOJO eta AYUNTAMIENTO DE DESOJO / DESOJO babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Desojo aipatzen duen erregistrorik. Udalaren webgune zaharra HTTP bidez eskuragarri dago (HTTPS ziurtagiriak huts egiten du eta 403 default-site orria itzultzen du), baina orrialde estatiko hutsak dira eta lotura bakarra Sansol, Desojo eta El Bustoren 2021eko idazkaritza-plazaren iragarki finkoa da; ez da enplegu-zerrenda errepikakorra. Egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios, /firma eta /portafirmas baztertzen ditu. Ez da katalogoko fitxarik edo udal-webgunerako scraperrik gehitu; `desojo` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Desojo"
     ],
@@ -7493,11 +7494,114 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T16:28:45Z",
-      "url": "https://desojo.sedipualba.es/default.aspx",
-      "outcome": "official-office-verified-notice-board-disallowed",
-      "note": "The directory-listed www.desojo.es failed TLS certificate validation for both the home page and robots.txt; certificate verification was not disabled. The old desojo.sedelectronica.es/info returned HTTP 200 but explicitly says Sede Electrónica Inactiva. The current Sedipualba home page returned HTTP 200, identifies DESOJO - P3107800I and links to its notice board. Its robots.txt returned HTTP 200 and disallows /tablondeanuncios, so the board and selection documents were not crawled. No municipal staff call with accessible official selection documents was verified for ingestion. No scraper or catalogue record was added. Direct coverage remains pending; zero matching catalogue calls and recent BON monitoring do not prove absence of vacancies."
-    }
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "desojo"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "335cb7555e834c9febfba6ad8c586f466450676bc32342d0dac0c10b832af4df",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "79416dd47b1e0139570381f99eab3a325761b7948ef718137cb7324cace8df2f",
+      "ivapSearchVariants": [
+        {
+          "label": "DESOJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "335cb7555e834c9febfba6ad8c586f466450676bc32342d0dac0c10b832af4df",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "79416dd47b1e0139570381f99eab3a325761b7948ef718137cb7324cace8df2f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE DESOJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9e6a0e93ed610aba4f2ab2809e16d28f61153f371cb6d7f858dcb80653113de9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DESOJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8daa1b4bd7b4f0c5cc313c115196e3ab4224c52dcd16d478db1a19b104123fa7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "DESOJOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ec669063a024a89169f1e67ba0783a6b4b2e3d961b55e3c668d31a62af6861a0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b5ecc49f33214c2d0196aff1e0026dbec2cbf5198751017ea4cb04ca84b90ec5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE DESOJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "44dd47a7a0fd3856482d313aeda649ebba5aa3021836cd02adf525056f21bade",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20DESOJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c8c20dcfb9031083c862ddd9f90a496e6705b57680746268235496813a26b200",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "DESOJO / DESOJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO%20%2F%20DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "41f56c6ac9d4b1c968fd00e37fc3d582ce845caae63d10623c95f49c3c516ca2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO%20%2F%20DESOJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f7813ad55af8ea9c02707e6b67423710aac9efba6f05732447986d561f316049",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE DESOJO / DESOJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DESOJO%20%2F%20DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b59584a4b2e4335d27b29d194638cd3e94d71b57b3b1b81536f9fc14d2b2e3ef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20DESOJO%20%2F%20DESOJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bc7b91db1f293e4a62709f47331be35cbd0dfdd5726dea4f5afc20b80db6a2c7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "municipalHomepageUrl": "http://www.desojo.es/es/presentacion.php",
+      "municipalHomepageSha256": "730620a93d8ea81bd262ac0ebf9559aa7f5b4a3159139727a1a38b8868f90f83",
+      "municipalRobotsUrl": "http://www.desojo.es/robots.txt",
+      "municipalRobotsHttpStatus": 404,
+      "municipalBandoUrl": "http://www.desojo.es/es/bando-plaza-secretaria.php",
+      "municipalBandoSha256": "d21aa33a355ffe954c614937e99f2c16074cfb8e3dc814d243960ce934ef7c1f",
+      "municipalSedeUrl": "https://desojo.sedipualba.es/default.aspx",
+      "municipalSedeRobotsUrl": "https://desojo.sedipualba.es/robots.txt",
+      "municipalSedeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-11-30T16:28:45Z (official-office-verified-notice-board-disallowed): The directory-listed www.desojo.es failed TLS certificate validation for both the home page and robots.txt; certificate verification was not disabled. The old desojo.sedelectronica.es/info returned HTTP 200 but explicitly says Sede Electrónica Inactiva. The current Sedipualba home page returned HTTP 200, identifies DESOJO - P3107800I and links to its notice board. Its robots.txt returned HTTP 200 and disallows /tablondeanuncios, so the board and selection documents were not crawled. No municipal staff call with accessible official selection documents was verified for ingestion. No scraper or catalogue record was added. Direct coverage remains pending; zero matching catalogue calls and recent BON monitoring do not prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels DESOJO, AYUNTAMIENTO DE DESOJO, DESOJOKO UDALA, UDALA DE DESOJO, DESOJO / DESOJO and AYUNTAMIENTO DE DESOJO / DESOJO. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 335cb7555e834c9febfba6ad8c586f466450676bc32342d0dac0c10b832af4df, main all-time SHA-256 79416dd47b1e0139570381f99eab3a325761b7948ef718137cb7324cace8df2f); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring desojo source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Desojo / Desojoko Udala identity, rejects Sansol, El Busto, Agrupación de Ayuntamientos de Sansol, Desojo y El Busto, mancomunidades, concejos and other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no row mentioning Desojo or any of the search variants. The directory-listed www.desojo.es still fails TLS certificate validation and returns HTTP 403 default-site content over HTTPS, but the HTTP site root redirects to http://www.desojo.es/es/presentacion.php (HTTP 200; SHA-256 730620a93d8ea81bd262ac0ebf9559aa7f5b4a3159139727a1a38b8868f90f83), an old static municipal site with no employment listing; its robots.txt returned HTTP 404 (SHA-256 d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3) and sitemap.xml returned HTTP 404 with the same body hash. Its only notice is the fixed 2021 shared Secretariat/Intervención post page at http://www.desojo.es/es/bando-plaza-secretaria.php (HTTP 200; SHA-256 d21aa33a355ffe954c614937e99f2c16074cfb8e3dc814d243960ce934ef7c1f), linking the signed bases for the Sansol, Desojo and El Busto agrupación; it is a single historical notice, not a reusable listing, so no municipal website scraper was added. The old desojo.sedelectronica.es/info still says Sede Electrónica Inactiva (HTTP 200; SHA-256 b327960cc6a2009b4791fae7edfcf884f086597ec8c2ef815729df6bf397d56b), and the current desojo.sedipualba.es office identifies DESOJO - P3107800I while its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) still disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so board notices and documents were not crawled. The prior 2026-11-30 review remains preserved in priorReview. Desojo becomes connected-partial; complete municipal employment coverage is not established and no current call, requirements, syllabus or catalogue fixture is added."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DESOJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-080",

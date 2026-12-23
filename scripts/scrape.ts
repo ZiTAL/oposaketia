@@ -162,6 +162,7 @@ import {scrapeCastillonuevo} from './scrapers/castillonuevo';
 import {scrapeCiriza} from './scrapers/ciriza';
 import {scrapeCizur} from './scrapers/cizur';
 import {scrapeCorella} from './scrapers/corella';
+import {scrapeDesojo} from './scrapers/desojo';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
@@ -941,6 +942,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ciriza:()=>scrapeCiriza(client,now,warn),
           cizur:()=>scrapeCizur(client,now,warn),
           corella:()=>scrapeCorella(client,now,warn),
+          desojo:()=>scrapeDesojo(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
