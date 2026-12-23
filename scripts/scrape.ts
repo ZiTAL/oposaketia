@@ -153,6 +153,7 @@ import {scrapeAdios} from './scrapers/adios';
 import {scrapeAncin} from './scrapers/ancin';
 import {scrapeAnsoain} from './scrapers/ansoain';
 import {scrapeAnue} from './scrapers/anue';
+import {scrapeAranarache} from './scrapers/aranarache';
 import {scrapeAbaurregaina} from './scrapers/abaurreagaina';
 import {scrapeAbaurrepea} from './scrapers/abaurrepea';
 import {scrapeAzkoitia} from './scrapers/azkoitia';
@@ -910,6 +911,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ancin:()=>scrapeAncin(client,now,warn),
           ansoain:()=>scrapeAnsoain(client,now,warn),
           anue:()=>scrapeAnue(client,now,warn),
+          aranarache:()=>scrapeAranarache(client,now,warn),
           abaurreagaina:()=>scrapeAbaurregaina(client,now,warn),
           abaurrepea:()=>scrapeAbaurrepea(client,now,warn),
           azkoitia:()=>scrapeAzkoitia(client,now,warn),

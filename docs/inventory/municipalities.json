@@ -1810,16 +1810,17 @@
     "name": "ARANARACHE / ARANARATXE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31021",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "aranarache"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ARANARACHE, ARANARATXE, ARANARACHE / ARANARATXE, AYUNTAMIENTO DE ARANARACHE, AYUNTAMIENTO DE ARANARATXE, AYUNTAMIENTO DE ARANARACHE / ARANARATXE, ARANARACHEKO UDALA eta ARANARATXEKO UDALA babesle-izen zehatzekin; zortzi kontsulta aktiboek emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginazio gabe. Denbora osoko ARANARACHE kontsultak 2015eko Bake Epailearen deialdi historiko itxi bat eman zuen (bi plaza, 2015-05-15etik 2015-06-01era), eta gainerako denbora osoko zazpi kontsultak hutsik geratu ziren. Udal webgunearen zuzeneko kontsulta batek denbora-muga izan zuen berrikuspenean; egoitza elektronikoa eta haren robots.txt eskuragarri daude eta iragarki-taula baztertuta jarraitzen du. Ez da gaur egungo deialdirik edo katalogo-fitxarik gehitu; udalerria `connected-partial` egoeran geratzen da.",
     "aliases": [
       "Aranarache / Aranaratxe"
     ],
@@ -1832,14 +1833,118 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T22:18:30Z",
-      "url": "https://www.aranarache.es/",
-      "outcome": "other-employer-call-and-staffing-plan-only",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "aranarache"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "351b366563de30784af9f9bed4c3543cfe0457da6b4526062a4b4bd1fa216b25",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "5798ad7cf2e5e830d6197cc9c405f6b76595962f9e40565ba43a6d6b09dc638e",
+      "ivapAllTimeFirstPageRecordCount": 1,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ARANARACHE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "351b366563de30784af9f9bed4c3543cfe0457da6b4526062a4b4bd1fa216b25",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5798ad7cf2e5e830d6197cc9c405f6b76595962f9e40565ba43a6d6b09dc638e",
+          "allTimeFirstPageRecordCount": 1,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARANARATXE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARATXE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "825e574c58b42700fe9dbe9e044e02d0531f04f184b2d8f3718ad48ba52dd65e",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARATXE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f5befd0e2a61259b9ca6fd4d2ec8501c7b8fa6e6bef5bce90149c7a1ae63c7a5",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARANARACHE / ARANARATXE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE%20%2F%20ARANARATXE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6e442b8aaa7276a0536487bf4c963a670e2bdf34d2c9cdae4050931f78433750",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE%20%2F%20ARANARATXE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e8c79b45afb39ee98fc9734a77e905f0eb888b781694f4d09c5fb2ffe16046a9",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARANARACHE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANARACHE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9c4e845269a7af6bcafbd15f88a3c480512d79addc3474e019b024e4f96676ea",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANARACHE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9ac5bff5c7853e006d334717978df28d728cc9c58de12afcc527896c14102928",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARANARATXE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANARATXE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e984515bcc69a3daf8e85a1d8d9ff49dbfa8977c6ee1c94b80688355469a3d23",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANARATXE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "70666ab3188027a734f93937302968a7a13944b2d3ebca5c6b5a33dba689f653",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARANARACHE / ARANARATXE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANARACHE%20%2F%20ARANARATXE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "90f9cb8b2436350d04672823ec5cf1aa6cde50ad0601775bd603486d4323d4df",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANARACHE%20%2F%20ARANARATXE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "be407909d3751e04598548f2ac49e4d905d5962b8a075794fb4dd222bbcd2116",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARANARACHEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f0fb1533338261cc795fb142a089f920fed0f9511e4b3829fedcd277d5e6855d",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "38ed93ac64111849a6f43b3e99d796f23a35d39a677040f04f073f433065a706",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARANARATXEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARATXEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1e794dd9ece0a64e595176a073672fa49d1bde42aeb71ffd8ef731b518b518e2",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARATXEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fe337f3bd45bce7829e272743151369d411d4f337506c609f2a7a1e251063048",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-de-juez-de-paz-y-sustituto-en-aranarache/webivap00-a3lanesk/es/",
+      "officialHistoricalCallSha256": "d338a6466595fc4703009b67125da8a2111808d7734ae1c08d86ad7d55466596",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/92/25",
+      "municipalHomepageUrl": "https://www.aranarache.es/",
       "municipalNewsUrl": "https://www.aranarache.es/portal/noticia.aspx?Imprimir=1&N=417",
       "otherEmployerBasesUrl": "https://www.aranarache.es/docs/ImagenesEditor/2020/11/BASES_CONTRATACION_TEMP_TECNICO_APOYO_SECRETARIA_E_INTERVENCION_JUNTA._0.pdf",
+      "otherEmployerBasesSha256": "e045308c966b083722042e9ee38cb2397a98011078f9e3f53135e789530968ba",
       "municipalStaffingPlanUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/54/22",
       "electronicOfficeUrl": "https://sedeelectronica.aranarache.es/",
-      "note": "The directory-listed municipal home page, news listing, a 2024 employment notice and its linked full rules PDF were retrieved directly (HTTP 200; PDF SHA-256 e045308c966b083722042e9ee38cb2397a98011078f9e3f53135e789530968ba). The notice and rules identify the Junta del Monte de Limitaciones de las Améscoas, not Aranarache council, as the hiring body; the 2024 application deadline has passed. The official BON 2026/54/22 staffing plan was retrieved directly (HTTP 200) and lists a vacant secretary post shared with Eulate and Larraona, but it is not a recruitment call or selection rules. The municipal electronic-office home page and robots.txt were retrieved directly (HTTP 200); robots.txt excludes /tablondeanuncios, so that board was not reviewed. No council call with official selection documents was verified. Keep direct coverage pending; the review does not prove complete employment coverage or absence of vacancies."
+      "electronicOfficeUrlSha256": "7fa3e1dd89653755da8dca24596916a0ca4c9f011c0060619326cb7a2f173ec3",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.aranarache.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-11-28: The directory-listed municipal home page, news listing, a 2024 employment notice and its linked full rules PDF were retrieved directly; the notice and rules identified the Junta del Monte de Limitaciones de las Améscoas, not Aranarache council, as the hiring body, and the 2024 deadline had passed. The BON 2026/54/22 staffing plan listed a vacant secretary post shared with Eulate and Larraona but was not a recruitment call. The municipal electronic-office robots.txt excluded /tablondeanuncios, so that board was not reviewed. No council call with official selection documents was verified.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by eight exact sponsor labels ARANARACHE, ARANARATXE, ARANARACHE / ARANARATXE, AYUNTAMIENTO DE ARANARACHE, AYUNTAMIENTO DE ARANARATXE, AYUNTAMIENTO DE ARANARACHE / ARANARATXE, ARANARACHEKO UDALA and ARANARATXEKO UDALA. All eight active queries with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 values and URLs in ivapSearchVariants), so no current call or absolute deadline is verified. The all-time ARANARACHE query returned HTTP 200 (SHA-256 5798ad7cf2e5e830d6197cc9c405f6b76595962f9e40565ba43a6d6b09dc638e) with one historical closed record and no pagination: 'Convocatoria de Juez de Paz y sustituto en Aranarache.', offerer ARANARACHE (Aranarache/Aranaratxe - Navarra), Nº Plazas 2, application window closed 15/05/2015-01/06/2015. The other seven all-time queries returned HTTP 200 with the same explicit no-results message, zero records and no pagination. The historical IVAP detail page returned HTTP 200 (SHA-256 d338a6466595fc4703009b67125da8a2111808d7734ae1c08d86ad7d55466596): '¿Quién oferta? ARANARACHE', 'Plaza: Convocatoria de Juez de Paz y sustituto en Aranarache.', 'Puesto: Juez de Paz', 'Nº Plazas: 2', a Presencial field opening a fifteen-business-day request period under Ley Orgánica del Poder Judicial article 101 and Reglamento 3/1995 articles 5, 6 and 7 for election as Juez de Paz and sustituto through municipal offices, and a BASES link upgraded from http://www.navarra.es/home_es/Actualidad/BON/Boletines/2015/92/Anuncio-25/. That link redirects to BON 92/2015 notice 25 of 14 May 2015 (https://bon.navarra.es/es/anuncio/-/texto/2015/92/25, retrieved HTTP 200), section 2.2 Disposiciones y anuncios ordenados por localidad ARANARACHE, titled 'Convocatoria de Juez de Paz y sustituto', signed in Aranarache on 28 April 2015 by Mayor Alfonso Ulibarri Iparraguirre, code L1506611; it states the same fifteen-business-day period from publication and contains no syllabus or additional selection requirements. The record is historical and closed, and no catalogue call was added. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring aranarache source reads only the permitted first public results page for each of the eight sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Concejo de Aranarache, Junta del Monte de Limitaciones de las Améscoas and other municipalities. The directory-listed municipal website timed out directly on this follow-up. The municipal electronic-office homepage returned HTTP 200 (SHA-256 7fa3e1dd89653755da8dca24596916a0ca4c9f011c0060619326cb7a2f173ec3) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), which still excludes /tablondeanuncios, so that board was not reviewed. Prior 2026-11-28 evidence is retained above; no current call, requirements, syllabus or catalogue call was verified, and complete municipal employment coverage is not established. The aranarache connector covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -1853,7 +1958,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANARACHE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-022",
