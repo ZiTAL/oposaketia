@@ -3868,16 +3868,17 @@
     "name": "BEIRE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31051",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "beire"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da BEIRE, AYUNTAMIENTO DE BEIRE, BEIREKO UDALA, BEIRE / BEIRE, AYUNTAMIENTO DE BEIRE / BEIRE eta UDALA DE BEIRE babesle-izen zehatzekin: sei kontsulta aktiboek eta sei denbora osoko kontsultek IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe, beraz ez dago IVAPeko deialdi aktibo edo historikorik egiaztatuta. Udal webguneak HTTPS bidez erantzuten du; Actualidad atalak bost ohar erakusten ditu, enplegu-deialdirik gabe, eta robots.txt fitxategiak 404 ematen du. Egoitza elektronikoak Beire eta P3105100F identifikatzen ditu, baina robots.txt fitxategiak /tablondeanuncios eta /firma baztertzen ditu, beraz iragarki-taula ez zen arakatu. 2026-03-26ko BON 61eko barne-sustapeneko deialdia jada 2026-12-20ko berrikuspenean dokumentatuta zegoen eta ez da sarbide publikokotzat hartu. Gaur egungo udal-deialdirik edo katalogo-fitxarik ez da gehitu; estaldura partziala da.",
     "aliases": [
       "Beire"
     ],
@@ -3890,10 +3891,100 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T16:36:12Z",
-      "url": "https://beire.sedipualba.es/tablondeanuncios/",
-      "outcome": "official-board-robots-excluded-restricted-call-only",
-      "note": "The municipality's official Sedipualba notice board and website now respond over HTTPS, but https://beire.sedipualba.es/robots.txt disallows /tablondeanuncios and its children; the board was not crawled. Official BON 61 of 2026-03-26 lists Beire's employment offer (https://bon.navarra.es/es/anuncio/-/texto/2026/61/12) and the full bases and annexes for one level-D services-multiple post (https://bon.navarra.es/es/anuncio/-/texto/2026/61/13). Bases 1.1 and 2.1(a) restrict this concurso-oposición to existing Beire staff in level E, with at least five years' public-service seniority; it is internal promotion, excluded from public-access scraper coverage. No unrestricted municipal call or board archive was verified. Keep direct public employment coverage pending; no absence of other vacancies is inferred."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "beire"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "f134dc602dd674b352c9158f1179f14a24a24580b247f88a4920b074ddcbbc13",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "4d397affcf16a88fa98645f78a56225d74b62a0c572b78abf3f8604fae77461f",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "BEIRE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f134dc602dd674b352c9158f1179f14a24a24580b247f88a4920b074ddcbbc13",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4d397affcf16a88fa98645f78a56225d74b62a0c572b78abf3f8604fae77461f",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BEIRE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cc3b1a24aa4c0c4406fc87d831f69286749dad218f7bf23bf5f711abe2084c9e",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEIRE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "932393c7ee30e69509205e99ac56c65253ff67e642355edc488283dff571f453",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEIREKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIREKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5deb4257ea2d84bc6f98e96637cc8895d6615fffe5a75340b0c16aa5eb28085f",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIREKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "010404c03a517a179ee7b9936059a4d0cabfd3894f713dab34af63461cd66c70",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEIRE / BEIRE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE%20%2F%20BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a5f8303907536a7ff21f3ec336fe7874dadd98343e33129b0a71f526206b2083",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE%20%2F%20BEIRE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cb22b2a88b511d4c60f2b7e0c230214a2ba83db419bb67715235c0f836cdc800",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BEIRE / BEIRE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEIRE%20%2F%20BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d3e7d17650a55c60e3ecd34451be897cf1b59c2d168f0bbc3d83bd25ddaa8255",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEIRE%20%2F%20BEIRE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0c67383bc11d4902a7f32d9092c21506b674b360852b90ff54b4bdb192711c5a",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BEIRE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "90bab25d9ef851e694e921e0b23aea1c77af17400dfaeecc9792c8dca9b73fe2",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BEIRE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7034e506ea4e713ba729ed9eba61e979e0df0e2359cda76257d02b338a2ef1e6",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "https://www.beire.es/",
+      "municipalHomepageSha256": "14fbfbb863f53bed4dec92145f93996ead9e59e1a131d0bec35b343ff0e52186",
+      "municipalRobotsUrl": "https://www.beire.es/robots.txt",
+      "municipalRobotsHttpStatus": 404,
+      "municipalNewsUrl": "https://www.beire.es/noticias.php",
+      "municipalNewsSha256": "bbf1d7b5ac366acdb79b97ffe6b64b7e41d731ed17b1747f1f16d52cce00216f",
+      "municipalNewsItemCount": 5,
+      "municipalTramitesUrl": "https://www.beire.es/tramites.php",
+      "municipalTramitesSha256": "c60eabed1f931f4898bd51a7eba992b109b19bbb4bc9c232ae061e42ab1a5bcc",
+      "electronicOfficeUrl": "https://beire.sedipualba.es/",
+      "electronicOfficeSha256": "df6a6f5749a60b26067ecf8e5019964a6599537329ed891f4859a25260de3bb9",
+      "electronicOfficeRobotsUrl": "https://beire.sedipualba.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0510000",
+      "priorReview": "2026-12-20T16:36:12Z: The municipality's official Sedipualba notice board and website now respond over HTTPS, but https://beire.sedipualba.es/robots.txt disallows /tablondeanuncios and its children; the board was not crawled. Official BON 61 of 2026-03-26 lists Beire's employment offer (https://bon.navarra.es/es/anuncio/-/texto/2026/61/12) and the full bases and annexes for one level-D services-multiple post (https://bon.navarra.es/es/anuncio/-/texto/2026/61/13). Bases 1.1 and 2.1(a) restrict this concurso-oposición to existing Beire staff in level E, with at least five years' public-service seniority; it is internal promotion, excluded from public-access scraper coverage. No unrestricted municipal call or board archive was verified. Keep direct public employment coverage pending; no absence of other vacancies is inferred.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by six exact sponsor labels BEIRE, AYUNTAMIENTO DE BEIRE, BEIREKO UDALA, BEIRE / BEIRE, AYUNTAMIENTO DE BEIRE / BEIRE and UDALA DE BEIRE. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 f134dc602dd674b352c9158f1179f14a24a24580b247f88a4920b074ddcbbc13, cc3b1a24aa4c0c4406fc87d831f69286749dad218f7bf23bf5f711abe2084c9e, 5deb4257ea2d84bc6f98e96637cc8895d6615fffe5a75340b0c16aa5eb28085f, a5f8303907536a7ff21f3ec336fe7874dadd98343e33129b0a71f526206b2083, d3e7d17650a55c60e3ecd34451be897cf1b59c2d168f0bbc3d83bd25ddaa8255, 90bab25d9ef851e694e921e0b23aea1c77af17400dfaeecc9792c8dca9b73fe2 respectively), so no current call or absolute deadline is verified. Each all-time query returned HTTP 200 with the same explicit no-results message, zero records and no pagination (SHA-256 4d397affcf16a88fa98645f78a56225d74b62a0c572b78abf3f8604fae77461f, 932393c7ee30e69509205e99ac56c65253ff67e642355edc488283dff571f453, 010404c03a517a179ee7b9936059a4d0cabfd3894f713dab34af63461cd66c70, cb22b2a88b511d4c60f2b7e0c230214a2ba83db419bb67715235c0f836cdc800, 0c67383bc11d4902a7f32d9092c21506b674b360852b90ff54b4bdb192711c5a, 7034e506ea4e713ba729ed9eba61e979e0df0e2359cda76257d02b338a2ef1e6 respectively), so no IVAP historical record was verified. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring beire source reads only the permitted first public results page for each of the six sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Mancomunidad de Beire y Pitillas, concejos and other municipalities. The directory-listed municipal site https://www.beire.es/ returned HTTP 200 (SHA-256 14fbfbb863f53bed4dec92145f93996ead9e59e1a131d0bec35b343ff0e52186) and its robots.txt returned HTTP 404; its Actualidad listing https://www.beire.es/noticias.php returned HTTP 200 (SHA-256 bbf1d7b5ac366acdb79b97ffe6b64b7e41d731ed17b1747f1f16d52cce00216f) with five current municipal items (Cl@ve, FNMT certificate, appointment service, Mi Carpeta Ciudadana and certificate/volante service) and no employment call. The tramites page https://www.beire.es/tramites.php returned HTTP 200 (SHA-256 c60eabed1f931f4898bd51a7eba992b109b19bbb4bc9c232ae061e42ab1a5bcc) and links to the electronic office. The electronic-office homepage https://beire.sedipualba.es/ returned HTTP 200 (SHA-256 df6a6f5749a60b26067ecf8e5019964a6599537329ed891f4859a25260de3bb9) and identifies Beire and P3105100F; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and expressly disallows /tablondeanuncios, /firma and their children, so the notice board was not crawled. The prior 2026-12-20 review already documented the internal-promotion BON 61/2026 call restricted to existing Beire staff in level E; no new public call was verified there. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The beire connector covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -3907,7 +3998,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BEIRE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-052",

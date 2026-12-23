@@ -146,6 +146,7 @@ import {scrapeAnorbe} from './scrapers/anorbe';
 import {scrapeAria} from './scrapers/aria';
 import {scrapeAribe} from './scrapers/aribe';
 import {scrapeArtazu} from './scrapers/artazu';
+import {scrapeBeire} from './scrapers/beire';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
@@ -909,6 +910,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           aria:()=>scrapeAria(client,now,warn),
           aribe:()=>scrapeAribe(client,now,warn),
           artazu:()=>scrapeArtazu(client,now,warn),
+          beire:()=>scrapeBeire(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
