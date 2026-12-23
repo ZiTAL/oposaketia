@@ -2,6 +2,7 @@
 // municipal links and Gipuzkoa's selection portal.
 export const municipalPortals = {
   abaltzisketa:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA001',name:'Ayuntamiento de Abaltzisketa',code:'1'},
+  albiztur:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=4',name:'Ayuntamiento de Albiztur',code:'4'},
   alkiza:{url:'https://www.alkiza.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Alkiza',code:'6'},
   aia:{url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA016',name:'Ayuntamiento de Aia',code:'16'},
   arama:{url:'https://www.arama.eus/eu/lan-eskaintzak',name:'Ayuntamiento de Arama',code:'12'},

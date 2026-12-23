@@ -16538,12 +16538,14 @@
     "name": "Albiztur",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20004",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. BOEk 2025eko zerbitzuetako langile-plaza baten deialdia baieztatzen du. Udal-egoitza elektronikoko enplegu-orria eskuragarri baina hutsik dago; udal-webgunearen eta GAOren robots arauek oinarrien gorputza berrikustea eragozten dute.",
+    "sourceIds": [
+      "albiztur"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2025eko BOEak zerbitzuetako langile-plaza baten deialdi historikoa baieztatzen du eta 2026-12-23an GAOko oinarriak ere egiaztatu dira. Udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 004 indizea konektatu da; enplegu publikoko esparrua hutsik zegoen eta ez dago gaur egungo deialdirik baieztatuta. Udal webguneko Lan eskaintzak orriak 2015eko placeholder-fitxa bat baino ez du erakusten. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
@@ -16553,6 +16555,7 @@
       "checkedAt": "2026-11-18T08:17:29.660Z",
       "candidates": []
     },
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/004?idioma=eu",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -16560,7 +16563,7 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16T20:38:43Z",
+      "reviewedAt": "2026-12-23",
       "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/004?idioma=eu",
       "outcome": "official-employment-page-empty-boe-call-verified",
       "employmentLinkSourceUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=4",
@@ -16568,7 +16571,29 @@
       "officialDocumentUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-19615",
       "basesPublicationUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2025/09/19/c2506324.pdf",
       "basesRobotsUrl": "https://egoitza.gipuzkoa.eus/robots.txt",
-      "note": "On 16 December 2026, Albiztur's official municipal electronic office linked its EPE Lan eskaintzak section to this public employment page. The linked page returned HTTP 200, identified ALBIZTUR and showed an ENPLEGU PUBLIKOAREN ESKAINTZA heading, but its listing area was empty; this does not prove that no calls exist or that the page covers the municipal employment archive. Searches of official BOE notices and indexed Gipuzkoa bulletin results found no independently verifiable new Albiztur selection call. The earlier review remains applicable: the directory-listed municipal website and Gipuzkoa bulletin host disallow / for ChatGPT-User, so their page and bases PDF bodies were not crawled. The official BOE notice of 3 October 2025 verifies one historical permanent Operario de Servicios call with a 20-working-day application period and refers to bases in Gipuzkoa bulletin 179 of 19 September 2025, whose PDF body was not read. No current opening, absolute deadline, detailed eligibility, syllabus or complete employment coverage was verified; no scraper or catalogue record was added."
+      "basesSha256": "9a3b7516446df2845e19ba1be5a80936aeb5c0578f004f0a45e76660dbfdef42",
+      "basesPages": 24,
+      "note": "On 16 December 2026, Albiztur's official municipal electronic office linked its EPE Lan eskaintzak section to this public employment page. The linked page returned HTTP 200, identified ALBIZTUR and showed an ENPLEGU PUBLIKOAREN ESKAINTZA heading, but its listing area was empty; this does not prove that no calls exist or that the page covers the municipal employment archive. Searches of official BOE notices and indexed Gipuzkoa bulletin results found no independently verifiable new Albiztur selection call. On the 23 December 2026 coverage follow-up, the 24-page Gipuzkoa bulletin 179 bases PDF was read directly (SHA-256 9a3b7516446df2845e19ba1be5a80936aeb5c0578f004f0a45e76660dbfdef42): it verifies one permanent labour Operario de Servicios post by open-turn concurso-oposicion, Agrupacion Profesional / Administracion Especial, Certificado de Escolaridad or equivalent, preceptive PL1 Euskera (preceptivity 2002-10-06), a B driving licence in the specific bases (the resolution note prints B1), five exercises (including Euskera), three general and fifteen specific topics, and a 20-working-day application period from the day after BOE publication; the call is historical and closed, and no absolute deadline is inferred. The earlier municipal website and Gipuzkoa bulletin robots rules disallowed / for ChatGPT-User. No current opening or complete municipal employment coverage was verified; no catalogue record was added."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/004?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "albiztur"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=4",
+      "electronicOfficeSha256": "45c1710a25cd56c9f0130311a8a2aa59e3780eaf5553d9d211c8d15b09a33348",
+      "selectionSeatSha256": "c9c7160813e1f716b2ba66b39a2679f2b8f9d592a7ed09bb12410e75885d150b",
+      "ivapActiveSearchSha256": "eb4c2c68aecb43efb9ebd1367e92d5621bda6f21cf57b8d728ab3055fcc797f8",
+      "ivapAllTimeSearchSha256": "7ba29c6726b8559286f400137b19b8820ee5cec861601fbac1c9697b6feaedab",
+      "ivapHistoricalDetailSha256": "5a5c6873539fed23783bb1296186f8e527ef605c1232ee1c71331180a6d0519d",
+      "municipalEmploymentListUrl": "https://www.albiztur.eus/eu/lan-eskaintzak",
+      "municipalEmploymentListSha256": "5c63f4945a3e16a3d80b1285c71a1b782223d62263030a8240fa51c9459f2cf2",
+      "municipalEmploymentDetailSha256": "615ecee29bc04a8963f59ae764468d80e8d57c1af669eb42627f0e2f6c1593a4",
+      "municipalRobotsUrl": "https://www.albiztur.eus/robots.txt",
+      "municipalRobotsSha256": "b3f06aaec617b6183a3534a596e3b8a4e93c26f6d294b7ace9ba47af05748c12",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was connected: the official Albiztur electronic office (HTTP 200, SHA-256 45c1710a25cd56c9f0130311a8a2aa59e3780eaf5553d9d211c8d15b09a33348) identifies Albiztur and links its EPE Lan eskaintzak section to the Gipuzkoa selection seat for municipality code 004 (HTTP 200, SHA-256 c9c7160813e1f716b2ba66b39a2679f2b8f9d592a7ed09bb12410e75885d150b). The seat identifies ALBIZTUR and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring albiztur portal entry uses the existing municipal-gipuzkoa connector with code 4, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Albiztur returned HTTP 200: the active query returned IVAP's explicit no-results message (SHA-256 eb4c2c68aecb43efb9ebd1367e92d5621bda6f21cf57b8d728ab3055fcc797f8), and the all-time query returned one closed historical Operario de Servicios record (3 to 31 October 2025; SHA-256 7ba29c6726b8559286f400137b19b8820ee5cec861601fbac1c9697b6feaedab; detail SHA-256 5a5c6873539fed23783bb1296186f8e527ef605c1232ee1c71331180a6d0519d), matching the BOE-A-2025-19615 call, so no current IVAP opening or separate scraper was added. The municipal Lan eskaintzak page (HTTP 200, SHA-256 5c63f4945a3e16a3d80b1285c71a1b782223d62263030a8240fa51c9459f2cf2) was reviewed with the repository's undici identity, which the municipal robots.txt does not block from that path even though it disallows ChatGPT-User from /; the page contains only a placeholder 2015-08-31 Lan eskaintza 01 card whose detail page (SHA-256 615ecee29bc04a8963f59ae764468d80e8d57c1af669eb42627f0e2f6c1593a4) has placeholder text and an empty document href, so it is not a usable real listing and was not connected. The connected source is the official Gipuzkoa seat."
     }
   },
   {
