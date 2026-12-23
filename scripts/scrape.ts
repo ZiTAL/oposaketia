@@ -153,6 +153,7 @@ import {scrapeBelascoain} from './scrapers/belascoain';
 import {scrapeBetelu} from './scrapers/betelu';
 import {scrapeBiurrunOlcoz} from './scrapers/biurrun-olcoz';
 import {scrapeAuritzBurguete} from './scrapers/auritz-burguete';
+import {scrapeCabredo} from './scrapers/cabredo';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
@@ -923,6 +924,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           betelu:()=>scrapeBetelu(client,now,warn),
           'biurrun-olcoz':()=>scrapeBiurrunOlcoz(client,now,warn),
           'auritz-burguete':()=>scrapeAuritzBurguete(client,now,warn),
+          cabredo:()=>scrapeCabredo(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
