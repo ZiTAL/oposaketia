@@ -1967,16 +1967,17 @@
     "name": "ARANTZA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31022",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "arantza"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ARANTZA, AYUNTAMIENTO DE ARANTZA, ARANTZAKO UDALA, UDALA DE ARANTZA, ARANTZA / ARANTZA eta AYUNTAMIENTO DE ARANTZA / ARANTZA babesle-izen zehatzekin; sei kontsulta aktiboek emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginazio gabe. Denbora osoko AYUNTAMIENTO DE ARANTZA kontsultak 2017ko Bake Epaile titular eta ordezkoaren deialdi historiko itxi bat eman zuen (bi plaza, 2017-01-19tik 2017-02-08ra), eta gainerako denbora osoko bost kontsultak hutsik geratu ziren. Udal webgunearen enplegu-orri izenburuduna hutsik jarraitzen du eta WordPress bilaketek ez dute enplegu-zerrenda errepikagarririk aurkitu; egoitza elektronikoa eta haren robots.txt eskuragarri daude eta iragarki-taula baztertuta jarraitzen dute. Ez da gaur egungo deialdirik edo katalogoko fitxarik gehitu; udalerria `connected-partial` egoeran geratzen da.",
     "aliases": [
       "Arantza"
     ],
@@ -1989,13 +1990,98 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T23:19:00Z",
-      "url": "https://www.arantza.eus/aldi-baterako-enplegua-egonkortzeko-eta-finkatzeko-ezohiko-prozesua/",
-      "outcome": "empty-employment-page-notice-board-robots-excluded",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "arantza"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "62036d8072f31b60783b5516e8a1f60fc49d38863d5fb1d6c2b902b365f9bfc5",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "e482af48cbcd7c9a97de33c665a2db38f5fda89387af6a619b8dca83f6602121",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ARANTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "62036d8072f31b60783b5516e8a1f60fc49d38863d5fb1d6c2b902b365f9bfc5",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e482af48cbcd7c9a97de33c665a2db38f5fda89387af6a619b8dca83f6602121",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARANTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "631df9967b7d37531377653a3819dd33d627b480ce1963b02d2097e10400de5c",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "544fcdcbe6d364d3939777b5eb9e515441484592f4e3d3ce3fb50ff33c1564da",
+          "allTimeFirstPageRecordCount": 1,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARANTZAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c30c9f5d9faa1b63a264b83c45b572c3c19056a3692b546c36ba6f9213e3f14e",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c3627c7f6dda4feb9a0c2327388e9f7edcda2dfcfd0d6cd1611c51eb8e9996f2",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ARANTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c9c28a9b003af3aa6aacb3a8fa5d1a4d2c19b71b1574ec1bc9460c909c0d3153",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ARANTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d99c9c7992c7f4a24fc9ff958a8554e490517980f2dc8c267d24c83619bc619d",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARANTZA / ARANTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA%20%2F%20ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ed4603ddd95c356b6316786af754536b5192af302c300a276cb51e3ec4cb3514",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA%20%2F%20ARANTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1c3630e78a63b186a9cc8d26e14a39baba35adf76b9a62de98bdd7b3f4ae3ba9",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARANTZA / ARANTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANTZA%20%2F%20ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "390d85678306c55e5fd98c1f07d2f9b0f07da01f1bf9cf9e2fc46b14f28721c5",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARANTZA%20%2F%20ARANTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e8084e2e73b622d095eed6a783c8d2fb2111485621fbd3815cd555e954cca965",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-arantza/webivap00-a3lanesk/es/",
+      "officialHistoricalCallSha256": "2ae7ab2e7311cfd70fa2b567264f97ecd50d7103adebc8650d00c5c78dc33550",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/12/3",
+      "municipalHomepageUrl": "https://www.arantza.eus/",
+      "municipalEmploymentPageUrl": "https://www.arantza.eus/aldi-baterako-enplegua-egonkortzeko-eta-finkatzeko-ezohiko-prozesua/",
+      "municipalEmploymentPageSha256": "2ea1e25c1ff1169998f7652c5e598ac7a59822155d3971d3c7f41f8839f1ff48",
+      "municipalRobotsUrl": "https://www.arantza.eus/robots.txt",
+      "municipalRobotsSha256": "9dcf1ffb3d822ed384dbbc71814ea3d1d3e283457e8d2d975a9786b3db3e96f7",
       "electronicOfficeUrl": "https://sedeelectronica.arantza.eus/default.aspx",
       "electronicOfficeRobotsUrl": "https://sedeelectronica.arantza.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
       "bulletinSummaryUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/63",
-      "note": "The directory-listed municipal home page and its titled extraordinary employment-stabilization page returned HTTP 200, but the latter displayed no call, selection rules or document links in either language. The municipal electronic-office home page returned HTTP 200 and links a notice board; its robots.txt disallows /tablondeanuncios, so the board and its documents were not crawled. The directly retrieved BON 63/2026 summary lists Arantza's 2026 staffing plan and budget in local notices (2.2), not a selection call in section 2.1. A staffing plan is not a recruitment call, and this single issue is not a complete archive search. No Arantza call with official selection documents was verified; keep direct coverage pending without inferring absence of vacancies."
+      "priorReview": "2026-11-28: The directory-listed municipal home page and its titled extraordinary employment-stabilization page returned HTTP 200, but the latter displayed no call, selection rules or document links in either language. The municipal electronic-office home page returned HTTP 200 and links a notice board; its robots.txt disallows /tablondeanuncios, so the board and its documents were not crawled. The directly retrieved BON 63/2026 summary lists Arantza's 2026 staffing plan and budget in local notices (2.2), not a selection call in section 2.1. A staffing plan is not a recruitment call, and this single issue is not a complete archive search. No Arantza call with official selection documents was verified; keep direct coverage pending without inferring absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by six exact sponsor labels ARANTZA, AYUNTAMIENTO DE ARANTZA, ARANTZAKO UDALA, UDALA DE ARANTZA, ARANTZA / ARANTZA and AYUNTAMIENTO DE ARANTZA / ARANTZA. All six active queries with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 values and URLs in ivapSearchVariants), so no current call or absolute deadline is verified. The all-time AYUNTAMIENTO DE ARANTZA query returned HTTP 200 (SHA-256 544fcdcbe6d364d3939777b5eb9e515441484592f4e3d3ce3fb50ff33c1564da) with one historical closed record and no pagination: 'Juez de Paz titular y suplente en Arantza', offerer AYUNTAMIENTO DE ARANTZA (Arantza - Navarra), Nº Plazas 2, application window closed 19/01/2017-08/02/2017. The other five all-time queries returned HTTP 200 with the same explicit no-results message, zero records and no pagination. The historical IVAP detail page returned HTTP 200 (SHA-256 2ae7ab2e7311cfd70fa2b567264f97ecd50d7103adebc8650d00c5c78dc33550): '¿Quién oferta? AYUNTAMIENTO DE ARANTZA', 'Plaza: Juez de Paz titular y suplente en Arantza', 'Puesto: Juez de Paz: Titular y suplente', 'Nº Plazas: 2', and a Presencial field opening a fifteen-business-day request period from the day after publication in the Boletín Oficial de Navarra for applications at municipal offices for the post of Juez de Paz Sustituto. Its BASES link, upgraded from http://www.navarra.es/home_es/Actualidad/BON/Boletines/2017/12/Anuncio-3/, redirects to BON 12/2017 notice 3 of 18 January 2017 (https://bon.navarra.es/es/anuncio/-/texto/2017/12/3, retrieved HTTP 200), section 2.2 Disposiciones y anuncios ordenados por localidad ARANTZA, titled 'Vacante de Juez de Paz sustituto', signed in Arantza on 9 January 2017 by Mayor Juan Miguel Almandoz Michelena, code L1700183; it states the same fifteen-business-day period from the day after publication and contains no syllabus or additional selection requirements. The notice names only the substitute post while the IVAP record says two places and titular y suplente; both are reported as published, without reconciling them or inventing vacancies. The record is historical and closed, and no catalogue call was added. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring arantza source reads only the permitted first public results page for each of the six sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Concejo de Arantza, Arantzazu and other municipalities. The directory-listed municipal website returned HTTP 200 (SHA-256 baea9ef40ece864bead4a97a5e33fd0b793e18716ae62e0fdfb84d68534dede0); its WordPress page/post API searches found no reusable employment listing, only the same titled extraordinary employment-stabilization page (HTTP 200, SHA-256 2ea1e25c1ff1169998f7652c5e598ac7a59822155d3971d3c7f41f8839f1ff48, no call or document links) and transparency/staffing pages without selection calls. The municipal electronic-office homepage returned HTTP 200 and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), which still excludes /tablondeanuncios, so that board was not reviewed. Prior 2026-11-28 evidence is retained above; no current call, requirements, syllabus or catalogue call was verified, and complete municipal employment coverage is not established. The arantza connector covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -2009,7 +2095,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARANTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-023",
