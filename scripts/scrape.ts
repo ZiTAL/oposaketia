@@ -170,6 +170,8 @@ import {scrapeEneriz} from './scrapers/eneriz';
 import {scrapeEratsun} from './scrapers/eratsun';
 import {scrapeEslava} from './scrapers/eslava';
 import {scrapeEsparza} from './scrapers/esparza';
+import {scrapeEspronceda} from './scrapers/espronceda';
+import {scrapeEsproncedaIvap} from './scrapers/espronceda-ivap';
 import {scrapeEzcaroz} from './scrapers/ezcaroz';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
@@ -958,6 +960,8 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           eratsun:()=>scrapeEratsun(client,now,warn),
           eslava:()=>scrapeEslava(client,now,warn),
           esparza:()=>scrapeEsparza(client,now,warn),
+          espronceda:()=>scrapeEspronceda(client,now,warn),
+          'espronceda-ivap':()=>scrapeEsproncedaIvap(client,now,warn),
           ezcaroz:()=>scrapeEzcaroz(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),

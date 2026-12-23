@@ -9968,16 +9968,18 @@
     "name": "ESPRONCEDA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31096",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "espronceda",
+      "espronceda-ivap"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean bi iturri errepikakor ofizial berri konektatu dira: udal webgunearen WordPress posten API publikoa (espronceda scraperra) eta IVAPeko sei babesle-izen zehatzetarako bilaketa ofiziala (espronceda-ivap scraperra). Udal webgunea HTTPS bidez eskuragarri dago orain (lehen 403); azken 365 egunetan ez dago enplegu-deialdi berririk, baina 2023ko sorosleen oinarriak eta 2022ko peoi-bandoa zuzenean egiaztatu dira, eta IVAPeko 2014ko Bake Epaileen erregistro historikoa datu irekien katalogoan. IVAPeko sei kontsulta aktiboek eta denbora osokoek zerbitzu ez-eskurako orri generikoa itzuli zuten; ez da gaur egungo deialdirik egiaztatu. Estaldura partziala da: ez ditu artxibo osoa, iragarki-taula, BON/BOE soilik, agrupazio/mankomunitateen deialdiak edo udalerria osoaren enplegu-estaldura frogatzen.",
     "aliases": [
       "Espronceda"
     ],
@@ -10003,11 +10005,161 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T22:53:18Z",
-      "url": "https://aytoespronceda.es/",
-      "outcome": "municipal-site-403-verified-historical-lifeguard-bases-not-scrapable",
-      "note": "The official Navarra directory lists www.aytoespronceda.es for Espronceda. The 2026-12-01 review found a 2022 municipal labourer bando without linked selection bases and a 2024 secretary/intervention call belonging to the Torralba del Río, Azuelo and Espronceda grouping, not Espronceda alone. A previously missed municipal page at https://aytoespronceda.es/index.php/2023/05/23/convocatoria-para-la-contratacion-de-socorristas/ links the official five-page bases at https://aytoespronceda.es/wp-content/uploads/2023/05/BASES-CONTRATACION-SOCORRISTAS.pdf. Both were readable through the web index on 2026-12-20. The bases specify two temporary lifeguards for the shared pools in summer 2023 and explicitly name Ayuntamiento de Espronceda as the contracting municipality (base 1.3). The historical hiring period ended on 2023-09-03; the bases do not state a fixed application deadline or an exam syllabus. Direct HTTPS requests with the configured CA returned HTTP 403 for both the page (response SHA-256 d08c5a85af6cda02e2d697d4116c001e6ee9871ff8dc912b2d77380a3b4cb6d9) and PDF (response SHA-256 3448426b28150d3c06645ba7bfb32e486ecb75e86ab6b88a7ea6431924a5f12d); HTTP, www and WordPress API alternatives were also 403. The verified historical call cannot be fetched reliably by a runtime scraper, so no scraper or catalogue record was added. Direct coverage remains pending; this does not prove absence of other calls or current vacancies."
-    }
+      "reviewedAt": "2026-12-24",
+      "url": "https://aytoespronceda.es/wp-json/wp/v2/posts",
+      "officialEmploymentSourceUrl": "https://aytoespronceda.es/wp-json/wp/v2/posts",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "espronceda",
+        "espronceda-ivap"
+      ],
+      "priorReview": "2026-12-20T22:53:18Z (municipal-site-403-verified-historical-lifeguard-bases-not-scrapable; url https://aytoespronceda.es/): The official Navarra directory lists www.aytoespronceda.es for Espronceda. The 2026-12-01 review found a 2022 municipal labourer bando without linked selection bases and a 2024 secretary/intervention call belonging to the Torralba del Río, Azuelo and Espronceda grouping, not Espronceda alone. A previously missed municipal page at https://aytoespronceda.es/index.php/2023/05/23/convocatoria-para-la-contratacion-de-socorristas/ links the official five-page bases at https://aytoespronceda.es/wp-content/uploads/2023/05/BASES-CONTRATACION-SOCORRISTAS.pdf. Both were readable through the web index on 2026-12-20. The bases specify two temporary lifeguards for the shared pools in summer 2023 and explicitly name Ayuntamiento de Espronceda as the contracting municipality (base 1.3). The historical hiring period ended on 2023-09-03; the bases do not state a fixed application deadline or an exam syllabus. Direct HTTPS requests with the configured CA returned HTTP 403 for both the page (response SHA-256 d08c5a85af6cda02e2d697d4116c001e6ee9871ff8dc912b2d77380a3b4cb6d9) and PDF (response SHA-256 3448426b28150d3c06645ba7bfb32e486ecb75e86ab6b88a7ea6431924a5f12d); HTTP, www and WordPress API alternatives were also 403. The verified historical call cannot be fetched reliably by a runtime scraper, so no scraper or catalogue record was added. Direct coverage remains pending; this does not prove absence of other calls or current vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. The municipal site that returned HTTP 403 on 2026-12-20 is now directly accessible over HTTPS: homepage https://aytoespronceda.es/ returned HTTP 200 (SHA-256 fb9fb9744ad7b2688850295c1839281c7cd77cc6bf07fa24ce20d3cd308d10e3) and robots.txt returned HTTP 200 (SHA-256 43d73ebb1e35002c45e64ebb31ff62ee9c13db491900c676309d65b9817ac876), allowing public pages except /wp-admin. Its official WordPress posts API lists 34 published posts (SHA-256 f1a0a22f3894818aebe5b210047818a325c4f232835451f1bc62cbc05b10e4db), pages API lists 56 pages (SHA-256 12eefc84aba5e8843afd330f831bd14c5c8aa03a731d9200b47efb667d54ad61), and categories API lists 11 categories including Bando and Administracion (SHA-256 74918316c017783b4acf3541e573615b3df919c29dfc58e5be5ec06130b505a6). The new recurring espronceda scraper reads the public posts feed for the latest 365 days (no recent employment call exists in that window on 2026-12-24: after cursor 2025-12-24 lists 2 posts, snapshot SHA-256 f8aefb20ab435756ab8d4af78d9149fa1f9b20b2764eb3f070ed2cf4650568ca), filters for municipal employment calls, excludes Ayuntamiento de Los Arcos offers, joint grouping notices and phase/result notices, restricts linked PDFs to the same official host, and hashes them over HTTPS. Two historical municipal calls were verified from the listing: the 2023-05-23 Convocatoria para la contratacion de socorristas (post content SHA-256 a287e9e76644f68360e1e8033f785e8b74da463436d3e2752e66690a9152a12e) links the official five-page BASES-CONTRATACION-SOCORRISTAS.pdf (https://aytoespronceda.es/wp-content/uploads/2023/05/BASES-CONTRATACION-SOCORRISTAS.pdf, now HTTP 200, SHA-256 34c1ed12676e32366ec9a765ca70b8f5a9d68a9d57bf041f659ce221575568a9), which identifies two temporary lifeguards for the shared pools, full-time from 2023-06-23 to 2023-09-03, with Ayuntamiento de Espronceda as contracting municipality, lifeguard title and DESA accreditation, age/nationality/health/SNE registration requirements, and no fixed application deadline or exam syllabus; and the 2022-02-15 BANDO: OFERTA DE EMPLEO PEON DE SERVICIOS MULTIPLES ESPRONCEDA (post content SHA-256 3f4280b4311459cc0548e8558655b270cd4b5c7ef116414df5736bf67dc66cd1), an image-based notice for one temporary five-month municipal services labourer post whose text requires female neighbour status in Espronceda, SNE registration by 2022-02-16 12:00 and curriculum submission by 2022-02-22 15:00, with no PDF bases or academic qualification published. The 2024-10-11 Torralba del Rio/Azuelo/Espronceda grouping secretary-intervention call and its PDF remain a joint grouping call, not an Espronceda-only call, and the 2023-10-30/31 Los Arcos offers are excluded as another municipality. The six exact IVAP sponsor queries (ESPRONCEDA, AYUNTAMIENTO DE ESPRONCEDA, ESPRONCEDAKO UDALA, UDALA DE ESPRONCEDA, ESPRONCEDA / ESPRONCEDA and AYUNTAMIENTO DE ESPRONCEDA / ESPRONCEDA) each returned HTTP 200 with the generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") rather than an explicit no-results message or records; URLs and SHA-256 snapshots are in ivapSearchVariants. They are not counted as empty results, so no current IVAP call or deadline is verified; the recurring espronceda-ivap scraper covers future IVAP-published calls under those six exact sponsor labels only. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination, so only the first public results page per active query is read. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row mentioning Espronceda: the 2014 Juez de Paz titular/sustituto vacancy, sponsored by ESPRONCEDA, 2 posts, 2014-04-11 to 2014-05-02; its IVAP detail page returned HTTP 200 (SHA-256 22ce05e64d3bff3cb6bcf757165d15441076ed739101481943e0d34638329ccc), data XML returned HTTP 200 (SHA-256 b08421a5efb5d29d70ab7ed338a15cf980b3afc7a47d0e090f931e1d99ac2af0), and BON 2014/71/30 returned HTTP 200 (SHA-256 cb1534e7a45a057bbd5249022bbe8170dc7ef19264dd7400ac645dbac82da9ee), confirming fifteen business days from the day after publication, applications at municipal offices, and no qualification, language profile or syllabus. The electronic-office host https://espronceda.sedelectronica.es/ has robots.txt (HTTP 200, SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a5c5a9a94fdd6879a) allowing only /, /info and /info.0; /info.1 redirects in a loop and the notice board/signed documents were not crawled. Espronceda becomes connected-partial: the scrapers cover future municipal WordPress notices in the 365-day window and future IVAP calls under the six exact sponsor labels, not the full archive, the notice board, BON/BOE-only calls, joint-agrupación or mancomunidad calls, or complete municipal employment coverage, and absence of vacancies is not inferred.",
+      "municipalHomepageUrl": "https://aytoespronceda.es/",
+      "municipalHomepageSha256": "fb9fb9744ad7b2688850295c1839281c7cd77cc6bf07fa24ce20d3cd308d10e3",
+      "municipalRobotsUrl": "https://aytoespronceda.es/robots.txt",
+      "municipalRobotsHttpStatus": 200,
+      "municipalRobotsSha256": "43d73ebb1e35002c45e64ebb31ff62ee9c13db491900c676309d65b9817ac876",
+      "municipalPostsApiUrl": "https://aytoespronceda.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "f1a0a22f3894818aebe5b210047818a325c4f232835451f1bc62cbc05b10e4db",
+      "municipalPostCount": 34,
+      "municipalPagesApiSha256": "12eefc84aba5e8843afd330f831bd14c5c8aa03a731d9200b47efb667d54ad61",
+      "municipalPageCount": 56,
+      "municipalCategoriesApiSha256": "74918316c017783b4acf3541e573615b3df919c29dfc58e5be5ec06130b505a6",
+      "municipalCategoryCount": 11,
+      "listingWindowDays": 365,
+      "listingSnapshotUrl": "https://aytoespronceda.es/wp-json/wp/v2/posts?after=2025-12-24T00%3A00%3A00.000Z&orderby=date&order=desc&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "listingSnapshotSha256": "f8aefb20ab435756ab8d4af78d9149fa1f9b20b2764eb3f070ed2cf4650568ca",
+      "listingSnapshotCount": 2,
+      "verifiedCalls": [
+        {
+          "title": "Convocatoria para la contratación de socorristas",
+          "url": "https://aytoespronceda.es/index.php/2023/05/23/convocatoria-para-la-contratacion-de-socorristas/",
+          "publishedAt": "2023-05-23T18:48:17",
+          "postContentSha256": "a287e9e76644f68360e1e8033f785e8b74da463436d3e2752e66690a9152a12e",
+          "deadline": null,
+          "status": "Cerrada",
+          "documentUrl": "https://aytoespronceda.es/wp-content/uploads/2023/05/BASES-CONTRATACION-SOCORRISTAS.pdf",
+          "documentSha256": "34c1ed12676e32366ec9a765ca70b8f5a9d68a9d57bf041f659ce221575568a9",
+          "documentPages": 5,
+          "note": "Two temporary full-time lifeguards for the shared pools in summer 2023 (2023-06-23 to 2023-09-03); Ayuntamiento de Espronceda is the contracting municipality. The bases state lifeguard title and DESA accreditation, no fixed application deadline and no exam syllabus."
+        },
+        {
+          "title": "BANDO: OFERTA DE EMPLEO PEÓN DE SERVICIOS MULTIPLES ESPRONCEDA",
+          "url": "https://aytoespronceda.es/index.php/2022/02/15/bando-oferta-de-empleo-peon-de-servicios-multiples-espronceda/",
+          "publishedAt": "2022-02-15T14:26:49",
+          "postContentSha256": "3f4280b4311459cc0548e8558655b270cd4b5c7ef116414df5736bf67dc66cd1",
+          "deadline": null,
+          "status": "Cerrada",
+          "note": "One temporary five-month municipal services labourer post. The image-based bando specifies female neighbour status in Espronceda, SNE registration by 2022-02-16 12:00 and curriculum submission by 2022-02-22 15:00; no PDF bases or academic qualification are published."
+        }
+      ],
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Vacante de Juez de Paz titular y sustituto de Espronceda.",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/espronceda_juez/es_def/index.shtml",
+          "detailSha256": "22ce05e64d3bff3cb6bcf757165d15441076ed739101481943e0d34638329ccc",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/espronceda_juez/es_def/data/es_r01dpd1454a4a38c619c5294cb44d091d4e323784",
+          "dataSha256": "b08421a5efb5d29d70ab7ed338a15cf980b3afc7a47d0e090f931e1d99ac2af0",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/71/30",
+          "bulletinSha256": "cb1534e7a45a057bbd5249022bbe8170dc7ef19264dd7400ac645dbac82da9ee",
+          "note": "ESPRONCEDA sponsor, Espronceda, 2 posts, start 2014-04-11, end 2014-05-02. Fifteen business days from the day after BON publication, applications at municipal offices, no qualification, language profile or syllabus. Closed historical call; no catalogue fixture added."
+        }
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "19d29d2f5bb6876fc8e08c0c6c48715e62e01731945bb026de26363d13ea13eb",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "927b9ad41506522499dae83ce9d9dc9c9d4f3fcf695289e92f51cc15a9472347",
+      "ivapSearchVariants": [
+        {
+          "label": "ESPRONCEDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "19d29d2f5bb6876fc8e08c0c6c48715e62e01731945bb026de26363d13ea13eb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "927b9ad41506522499dae83ce9d9dc9c9d4f3fcf695289e92f51cc15a9472347",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ESPRONCEDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ESPRONCEDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4a76bf4ba469b9e35c2482fa24effaebe0cc1ce0d5dc2dcbe7ae93abff5c40e1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ESPRONCEDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "69a54b6da45bc8eb665fe54175844d0f25b9ff73a5cea0a77c4a9bbca64a2feb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ESPRONCEDAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4f62feecfccaed71e1ecca1fc7f4877d84f8c7ec7830c0c931b2dcfd9bae6c64",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5d7d70132781edbf30a78cf4377038809b74a7bc7eb16f62924e645009521a22",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ESPRONCEDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ESPRONCEDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "569e11ca936ee3a9012cfd8b17a95f62dc2397242d00dea69ec137e2f9882915",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ESPRONCEDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "31447001711d2a5c9fa09e7b05315eabb197968f2289392f9f1ce8454b759c4f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ESPRONCEDA / ESPRONCEDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDA%20%2F%20ESPRONCEDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "16746fab7b1520268d737f98384f761476d039ee0ad2921def12d4ae9e1dc5db",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ESPRONCEDA%20%2F%20ESPRONCEDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "51dd0193d3d60199b35e3d1451177dd144b1fedff298171074c3c59136b48499",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ESPRONCEDA / ESPRONCEDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ESPRONCEDA%20%2F%20ESPRONCEDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bcabed882bcdc9fcba32b4a641152df0158724449f2db3110d7786fd71d9de14",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ESPRONCEDA%20%2F%20ESPRONCEDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6c7fbdb632e318ec89d594e553f0edbc18a9f058abffabc3ace49fc608b2636c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "municipalSedeUrl": "https://espronceda.sedelectronica.es/",
+      "municipalSedeRobotsUrl": "https://espronceda.sedelectronica.es/robots.txt",
+      "municipalSedeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a5c5a9a94fdd6879a"
+    },
+    "officialEmploymentUrl": "https://aytoespronceda.es/wp-json/wp/v2/posts",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-097",
