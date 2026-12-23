@@ -24653,12 +24653,14 @@
     "name": "Urduliz",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48089",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "urduliz"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Urduliz soilik iragazten du; estaldura partziala da eta ez da Urdulizko gaur egungo deialdirik egiaztatu, 2016ko Bake Epailearen erregistro historiko itxi bakarra baizik ez baita ageri. Udalaren iragarki-taulan 2026ko abenduko azken oharrak ageri dira (besteak beste, 2027ko lanpostuen zerrendaren aldaketa), baina ez dute eskaera-epe egituraturik.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -24668,16 +24670,30 @@
       "checkedAt": "2026-11-18T08:22:53.456Z",
       "candidates": []
     },
-    "officialEmploymentUrl": "https://www.urduliz.eus/es-ES/Ayuntamiento/tablonanuncios/ayuntamiento/Paginas/default.aspx",
-    "siteCheckedAt": "2026-12-14",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Urduliz,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-14",
-      "url": "https://www.urduliz.eus/es-ES/Ayuntamiento/tablonanuncios/ayuntamiento/Paginas/default.aspx",
-      "outcome": "official-notice-board-no-current-call-verified",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Urduliz,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "urduliz"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Urduliz,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "6a05c01d7094074edb32c86cdc62b68d1c87449350d71d9fea2f119fe278469a",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Urduliz;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "8c5497acfc28f654e3eb3f21331a344fec472e7bdb4275c20257e95d8391c333",
+      "ivapAllTimeRecordCount": 1,
+      "ivapCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-urduliz/webivap00-a3lanesk/es/",
+      "ivapCallSha256": "5a449cb7097e67bd7b91ccd73cc2ab2b74fcbeff66292f5f5d7bff9a27ad5e2b",
+      "bobCallPdfUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2016/12/20161209a233.pdf",
+      "bobCallPdfSha256": "1aa32616534ab5f111482300639b84772d5a1680591b53d084b91d955c0118d9",
+      "municipalNoticeBoardUrl": "https://www.urduliz.eus/es-ES/Ayuntamiento/tablonanuncios/ayuntamiento/Paginas/default.aspx",
+      "municipalNoticeBoardSha256": "89ebcb091dae354fa6b11ee41b040bf35c8a70c747404b4a55112c06a59823c1",
       "bopvOfferUrl": "https://www.euskadi.eus/bopv2/datos/2026/03/2601241a.pdf",
       "bopvOfferSha256": "ae6dd1c2442de4672e4850bb0bf245f7274b23236aad17205db31994d6fbd383",
       "historicalBoeCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-7773",
-      "note": "The directory-listed municipal site and its Ayuntamiento notice-board list returned HTTP 200 on 14 December 2026. The seven visible notices dated May–December 2026 concern budget, planning, a jury list and a staffing-table amendment; none is a public selection call. The official BOPV 54/2026 PDF was downloaded and verified as a two-page employment offer for one Administrativo de Gestión Tributaria and one Conserje post. It explicitly says that subsequent calls will set the procedures and access requirements, so this offer supplies no application window, selection bases or syllabus. BOE-A-2023-7773 verifies a historical stabilization call for Auxiliar OAC and Auxiliar Bibliotecario and directs later announcements to the municipal website and notice board, but the BOB 246/2022 bases it cites were not retrieved in this review. The board's visible list is only a snapshot and cannot establish absence of other municipal calls or complete coverage. No document-backed current call or scraper was added; the earlier employmentDiscovery and recordEvidence remain historical partial snapshots."
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Urduliz returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned IVAP's explicit no-results message, so no current Urduliz call is verified. The all-time query without the end-date filter returned one historical closed record on its only results page: Juez de Paz titular y suplente en Urduliz, 2 posts, application window 12/12/2016-09/01/2017, confirming AYUNTAMIENTO DE URDULIZ. The IVAP detail page confirms the offerer, 2 posts, the Juez de Paz titular/suplente duties and the 20-working-day application period from publication in the Boletín Oficial de Bizkaia. The detail links the BOB bases over plain HTTP with a page fragment; the upgraded HTTPS PDF at bizkaia.eus is the 4-page BOB 233/2016 (09/12/2016) file and its page 22437 carries the bilingual Urduliz call with requirements, 4-year appointment, documentation and the 20-working-day period. The newer recurring urduliz source reads the filtered active IVAP search first page only, validates Ayuntamiento de Urduliz / Urdulizko Udala identity, accepts the explicit empty result, parses future listing windows, places and detail pages, reads legacy generic headings and requirements, adds Presencial to requirements, upgrades approved HTTP official document links to HTTPS, strips fragments, skips nonofficial PDFs, and dedupes matching legacy/structured records. It covers only IVAP records, not calls published exclusively on the municipal site, notice board, BOB or BOE, or archive processes beyond the first page. On 2026-12-23 the municipal notice board returned HTTP 200 and showed 8 of 9 notices, including a 18/12/2026 padrón notification and a 14/12/2026 approval of the 2027 staffing-table amendment in the Empleo Público category (validity 14/12/2026-31/12/2026); neither is a selection call with an application window. The official BOPV 54/2026 PDF still verifies as a two-page employment offer for one Administrativo de Gestión Tributaria and one Conserje post, but explicitly leaves procedures and access requirements to later calls, so it supplies no application window, bases or syllabus. BOE-A-2023-7773 verifies a historical stabilization call for Auxiliar OAC and Auxiliar Bibliotecario; the BOB 246/2022 bases it cites were not retrieved in this review. The board's visible list is only a snapshot and cannot establish absence of other municipal calls or complete coverage. The earlier no-link-found discovery and zero matching records are historical partial snapshots."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
