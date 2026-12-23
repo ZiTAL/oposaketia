@@ -9945,16 +9945,17 @@
     "name": "OLÓRIZ / OLORITZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31192",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "oloriz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea ezin izan da eskuratu eta egoitza elektronikoak birbideratze-begizta du; enplegu-deialdi eta haren agiri ofizialik ez da egiaztatu. Zuzeneko estaldura egiteke dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da OLORITZ, OLÓRIZ, AYUNTAMIENTO DE OLORITZ eta AYUNTAMIENTO DE OLÓRIZ babesle-izen zehatzekin: lau kontsulta aktiboek eta lau denbora osokoek emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe. Udal WordPress webgunea HTTP bidez eskuragarri dago oraindik (HTTPS konexioa eten egiten da), bi post, 37 orri eta 10 fitxategi ditu, eta 2022ko egonkortze-orriak ez du edukirik ez hautaketa-agiririk. Egoitza elektronikoaren robots.txt fitxategiak iragarki-taula baztertzen du. Ez da gaur egungo deialdirik, baldintza osorik edo katalogo-fitxarik egiaztatu; udalerria connected-partial egoeran dago eta ez du udal-enplegu-estaldura osoa frogatzen.",
     "aliases": [
       "Olóriz / Oloritz"
     ],
@@ -9993,16 +9994,87 @@
       "note": "The official Navarra local-entity directory returned HTTP 200 and publishes www.oloriz.es for Olóriz / Oloritz. The HTTPS connection to www.oloriz.es reset; the bare host returned proxy HTTP 502. The electronic office root redirects to /info, /info redirects to /info.0, and /info.0 redirects to itself (HTTP 302); its robots.txt allows only these landing paths, so the notice board was not accessed. BON issue 126/2026 contains an Olóriz tax-ordinance notice, not a municipal staff selection call. No municipal staff call with official selection documents was verified. No scraper or catalogue record was added; this review and the zero matching catalogue records do not establish absence of vacancies. TLS was verified for the accessible official sources."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
-      "url": "http://www.oloriz.es/",
-      "outcome": "official-site-accessible-no-verified-call",
-      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2567",
-      "employmentPageUrl": "http://www.oloriz.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "oloriz"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "c1e0c6338f3071b11eb17e66c03612d4977e969aa6784aeadcc3ad180d77846a",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "b279e31835b98d0f74b2fdfed1ef3d54db2ddbadf6c1b965fa902609149b0441",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OLORITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c1e0c6338f3071b11eb17e66c03612d4977e969aa6784aeadcc3ad180d77846a",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b279e31835b98d0f74b2fdfed1ef3d54db2ddbadf6c1b965fa902609149b0441",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLÓRIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%93RIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "417467f6e61791dbe2a325108af1e642ca90f509d16e2544cbfd71896a1e7025",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%93RIZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a952aa90e08fa9b3e148face58e2b2420b272b6bd34dccbae823aa9e0116e614",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLORITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLORITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7b454b5facc3bb82d4fd99a60e7ee2805761471916e9a5e0f2c74b6e21615168",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLORITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2bdef942c885e2c7401a16cce6f6001b62858d8d320c28f14e6d0ab24c1aa4cf",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLÓRIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%93RIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "44ed5496d8ad01ea2d705c0a1aa3f66e9fece99d12edacb6276f3427034b29be",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%93RIZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "86b5843acb73d5d45573705cdf367f123f316977baa99793dece4ecbd1024f8f",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "http://www.oloriz.es/",
+      "municipalHomepageSha256": "6e61a13eda577b499957276a686d9c4adccdb56ee71af0c00b38f4fc6b7dbd4f",
+      "municipalPostsFeedUrl": "http://www.oloriz.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsFeedSha256": "801060e5decb5dce5ffdb8550dc7610d690165ce22532482e4f4901c3a9fab8c",
+      "municipalPostsFeedRecordCount": 2,
+      "municipalPagesFeedUrl": "http://www.oloriz.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesFeedSha256": "6643b407353988a7d9f68882ef89c8f8b867cc7512e0e0c408edb9ca0b36e918",
+      "municipalPagesFeedRecordCount": 37,
+      "municipalMediaFeedUrl": "http://www.oloriz.es/wp-json/wp/v2/media?per_page=100",
+      "municipalMediaFeedSha256": "9f1302a9ced968d17e1dfbf9a6d3a4cb1165302b0754f15e8a9d2eeaddb1f151",
+      "municipalMediaFeedRecordCount": 10,
+      "municipalEmploymentPageUrl": "http://www.oloriz.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "31a1fe27413a099d0cf2bf7f39fcc70dbabd4b1d1c3eb8ed8463761a8d5bd3a8",
       "electronicOfficeUrl": "https://oloriz.sedelectronica.es/info.0",
-      "robotsUrl": "https://oloriz.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsUrl": "https://oloriz.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
       "bulletinUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/126",
-      "note": "Navarra's official local-entity register identifies Olóriz / Oloritz and lists www.oloriz.es. On this follow-up, the municipal WordPress site returned HTTP 200 over HTTP, while its HTTPS connection reset. Its page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10) has an empty article body and no linked selection documents. The site's WordPress API listed two posts, neither a staff call. The electronic-office robots.txt still disallows deeper paths, so the notice board was not accessed; /info.0 timed out after redirects. No municipal staff call with official selection documents was verified, so no scraper or call was added. This limited review does not establish that the municipality has no vacancies."
-    }
+      "bulletinSha256": "160ca9b38d44b16804013b8101c4d2409b0b1be994a83246341cbb97ed97631d",
+      "priorReview": "2026-12-21: municipal WordPress site accessible over HTTP only; employment page empty; WordPress API listed two posts; electronic-office robots.txt disallowed deeper paths; /info.0 timed out; no municipal staff call with official documents verified.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by four exact sponsor labels OLORITZ, OLÓRIZ, AYUNTAMIENTO DE OLORITZ and AYUNTAMIENTO DE OLÓRIZ. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 c1e0c6338f3071b11eb17e66c03612d4977e969aa6784aeadcc3ad180d77846a, 417467f6e61791dbe2a325108af1e642ca90f509d16e2544cbfd71896a1e7025, 7b454b5facc3bb82d4fd99a60e7ee2805761471916e9a5e0f2c74b6e21615168 and 44ed5496d8ad01ea2d705c0a1aa3f66e9fece99d12edacb6276f3427034b29be respectively). Each all-time query also returned HTTP 200 with the same explicit no-results message, zero records and no pagination controls (SHA-256 b279e31835b98d0f74b2fdfed1ef3d54db2ddbadf6c1b965fa902609149b0441, a952aa90e08fa9b3e148face58e2b2420b272b6bd34dccbae823aa9e0116e614, 2bdef942c885e2c7401a16cce6f6001b62858d8d320c28f14e6d0ab24c1aa4cf and 86b5843acb73d5d45573705cdf367f123f316977baa99793dece4ecbd1024f8f respectively), so no Olóriz/Oloritz historical or current IVAP call was verified. Additional tested variants OLORITZKO UDALA, OLORIZKO UDALA, OLORITZ / OLORIZ, OLORIZ / OLORITZ and OLORITZ-OLORIZ returned no records in active or all-time queries. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring oloriz source reads only the permitted first public results page for each of the four sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities. The directory-listed municipal WordPress site returned HTTP 200 over HTTP (SHA-256 6e61a13eda577b499957276a686d9c4adccdb56ee71af0c00b38f4fc6b7dbd4f) while its HTTPS connection still resets; its WordPress API returned 2 posts (SHA-256 801060e5decb5dce5ffdb8550dc7610d690165ce22532482e4f4901c3a9fab8c), 37 pages (SHA-256 6643b407353988a7d9f68882ef89c8f8b867cc7512e0e0c408edb9ca0b36e918) and 10 media files (SHA-256 9f1302a9ced968d17e1dfbf9a6d3a4cb1165302b0754f15e8a9d2eeaddb1f151), none a municipal staff call. The page 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10; SHA-256 31a1fe27413a099d0cf2bf7f39fcc70dbabd4b1d1c3eb8ed8463761a8d5bd3a8) still has an empty article body and no linked selection documents. The electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, so the notice board was not accessed; /info.0 timed out after redirects in the prior review. BON issue 126/2026 returned HTTP 200 (SHA-256 160ca9b38d44b16804013b8101c4d2409b0b1be994a83246341cbb97ed97631d) and still contains an Olóriz tax-ordinance notice, not a municipal staff selection call. The prior 2026-12-21 review remains a partial historical snapshot. No current call, current requirements, syllabus or catalogue record was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The oloriz connector covers only future IVAP-published calls under those four exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.OLORITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-193",
