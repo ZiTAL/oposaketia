@@ -5872,16 +5872,17 @@
     "name": "CASCANTE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31068",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "cascante"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da CASCANTE, AYUNTAMIENTO DE CASCANTE, CASCANTEKO UDALA, UDALA DE CASCANTE, CASCANTE / CASCANTE eta AYUNTAMIENTO DE CASCANTE / CASCANTE babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Cascante aipatzen duten hiru udal-erregistro ditu: 2014ko Agente Municipal plaza, 2016ko Oficial Administrativo izangaien zerrenda eta 2026ko erregistro bat; azken horren karta-izenburuak «empleado de servicios múltiples con funciones de enterrador» dio, baina estekak lotzen duen Gazteaukera fitxak, XMLak eta BON 2026/52/20ak «oficial de mantenimiento de edificios e instalaciones municipales» plaza zehazten dute. 2026ko bi deialdi bereiziak ere egiaztatu dira: martxoaren 12ko mantenimendu-ofiziala (BON 2026/52/20) eta otsailaren 19ko ehorzle-eginkizunetako zerbitzu anitzetako langilea (BON 2026/36/14); biak historiko eta itxita daude. IVAP/Gazteaukera fitxak, XML datuak, BON 2014/182/0, 2016/202/2, 2026/36/14 eta 2026/52/20 oinarri osoak eta udal jakinarazpenen PDFak egiaztatu dira. Udal webguneak eta egoitza elektronikoak sarbide-muga berberak dituzte (cascante.es robots.txt-ak albisteak baimentzen ditu; cascante.sedelectronica.es robots.txt-ak ia bide guztiak baztertzen ditu), eta WordPress albiste-kategoria ez da enplegu-iturri oso gisa egiaztatu. Ez da katalogo-fitxarik edo gaur egungo deialdirik gehitu; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Cascante"
     ],
@@ -5895,10 +5896,172 @@
       "error": "URL fuera de las fuentes oficiales permitidas"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T14:31:25Z",
-      "url": "https://cascante.es/noticias/convocada-oposicion-de-una-plaza-de-oficial-de-mantenimiento-de-edificios-e-instalaciones-municipales/",
-      "outcome": "municipal-calls-verified-notice-board-robots-disallowed",
-      "note": "The directory's www.cascante.com redirects to cascante.es (HTTP 200). The municipal news page and its official BON 52/2026 bases PDF for one maintenance-officer opposition were retrieved directly (HTTP 200; PDF SHA-256 f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3). BON 36/2026/14 and the municipal copy of its bases for one multi-service employee with gravedigger duties were also retrieved (HTTP 200; PDF SHA-256 6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c). The municipal website robots.txt allows public pages, but the official sede robots.txt disallows the notice board and transparency paths. The 2026 calls are historical and the existing bon-local source monitors recent BON section 2.1 notices; no separate municipal scraper or catalog record was added. The municipal news category also includes unrelated announcements, so it is not verified as a complete employment feed. Keep direct coverage pending; no current application window or absence of other calls is inferred."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "cascante"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1e446866f27728e6fae867c56377856bd11dc8fdded7153c49b06b97a5de6f74",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "25cc4e754801f55238eb948bb82febb321f4e2763f077f5b6fdc9647562b25cb",
+      "ivapSearchVariants": [
+        {
+          "label": "CASCANTE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1e446866f27728e6fae867c56377856bd11dc8fdded7153c49b06b97a5de6f74",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "25cc4e754801f55238eb948bb82febb321f4e2763f077f5b6fdc9647562b25cb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CASCANTE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "861cbba5aafc4b04c8f0f3449eba52cd0a137c8f10ac597dde8e719adf3c8320",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASCANTE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0a883716aced1c5faa9ec2c7f9a247dd5981d89752a692cde71d0133f1cb5a24",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CASCANTEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4e0d8adf09ff4ea3fa9f299a930de610a58d5d166dbbad96823faac279111394",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fed477bde7e89b3234ac99683863928b84389bf08dd25f5907845d4c9e936ea6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE CASCANTE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5d70df7669fefffa47dc64cceb15d894949315f44582e36619f00b6fbb979701",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CASCANTE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2ffd1115da37b6fe3ed7d4a1b6f03b837fb6242f7eaffc249b62e4a3bd4e2911",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CASCANTE / CASCANTE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE%20%2F%20CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8db781cbbff19ba904ee46d51807871b93c8a821c739fa396e8564c9164c1772",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE%20%2F%20CASCANTE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "952d7333fb573cd9a29dc55f6cffd6cdf209ce0f8546556861a51b907d40f15c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CASCANTE / CASCANTE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASCANTE%20%2F%20CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d4b600b74aa287e2caeeedd46e1b011f57659d457f368184a95006390266345a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASCANTE%20%2F%20CASCANTE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f27e7a9ef1b6ba962825381f97541c8ee631f332713ebbc6e2ae7d0be288398a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "1 Agente Municipal.",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/copia_casacante_policia/es_def/index.shtml",
+          "detailSha256": "4ee3201a2997d9d0f23858eb62c3e20188220e033c592a510298083432fe9600",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/copia_casacante_policia/es_def/data/es_r01dpd01488268483d184f87497c0f849f95fdede",
+          "dataSha256": "8963508515268b38f7c48166771e875ff87dd512d6adb902571c435fe4131be4",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/182/0",
+          "bulletinSha256": "49173ce52f67ec1f5ca6c4dfd1e6881d4577f8b71ff6977559c50c19e32f531a",
+          "startDate": "2014-09-18",
+          "endDate": "2014-10-17",
+          "note": "Closed historical call. IVAP records one Agente Municipal post (group C, funcionaria/o, 18/09/2014-17/10/2014) requiring Bachiller/FP de Segundo Grado or equivalent, age 18-35, minimum heights, driving licences A or A2, B and BTP, and weapons commitment; its detail/XML also contains 20 topics. BON 2014/182/0 (published 2014-09-17) is a joint call including two Cascante Agente Municipal posts (one turno libre, one promocion) plus posts for other municipalities, and sets 30 calendar days from the day after BON publication. No current vacancy is inferred."
+        },
+        {
+          "year": 2016,
+          "title": "CONVOCATORIA PARA LA CONSTITUCION DE UNA RELACIÓN DE ASPIRANTES A LA CONTRATACIÓN TEMPORAL COMO OFICIAL ADMINISTRATIVO",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/adminstrari_ofizial_cascante/es_def/index.shtml",
+          "detailSha256": "6e5349e5dbfaa59112e807321224bcecc60f35a780f4644eb54521f3ab5f48f3",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/adminstrari_ofizial_cascante/es_def/data/es_r01dtpd157dc17aa36182c0feb50abfd3d3a0f7100",
+          "dataSha256": "dd46fba8fadce10fd808bd4f92656071632b51026ee68ee0e2857799d2b45d97",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/202/2",
+          "bulletinSha256": "873e85da38ede5a1d24649f4321280dc57b295faa9b8ad222608ce3d2ea649e3",
+          "startDate": "2016-10-20",
+          "endDate": "2016-11-24",
+          "note": "Closed historical call to constitute a temporary candidate pool for Oficial Administrativo (Funcionaria/o interina/o), requiring Bachiller/FP de Segundo Grado or equivalent. IVAP records the application window 20/10/2016-24/11/2016 and a 13-topic syllabus; BON 2016/202/2 (published 2016-10-19) sets thirty business days from the day after BON publication. No current vacancy is inferred."
+        },
+        {
+          "year": 2026,
+          "title": "1 plaza de empleado de servicios múltiples con funciones de enterrador en el Ayuntamiento de Cascante",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/36/14",
+          "bulletinSha256": "df8aa128ad13952256a31cab29bbfce24197b9753d202cef77a45621053d63e3",
+          "bulletinDate": "2026-02-19",
+          "municipalNoticeUrl": "https://cascante.es/noticias/convocada-plaza-de-empleado-de-servicios-multiples-con-funciones-de-enterrador/",
+          "municipalNoticeSha256": "481552c7281162b8922ca9be04286976f9c7f6aff14d2e3abfa3ee03b45a32d2",
+          "municipalBasesUrl": "https://cascante.es/wp-content/uploads/BON-CONVOCATORIA-PLAZA-EMPLEADO-SERVICIOS-MULTIPLES-FUNCIONES-ENTERRADOR-1.pdf",
+          "municipalBasesSha256": "6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c",
+          "note": "Closed historical call. BON 2026/36/14 (published 2026-02-19) approves bases for one permanent labour post (level D) of Empleado/a de Servicios Multiples with gravedigger and municipal cemetery duties, by opposition; requires Graduado Escolar/FP de Primer Grado or equivalent and class B1 driving licence, with a 28-topic Annex II syllabus. Applications are 20 calendar days from the day after BON publication via the municipal e-office; no absolute closing date was inferred. The municipal notice links a copy of the same bases PDF."
+        },
+        {
+          "year": 2026,
+          "title": "1 plaza de oficial de mantenimiento de edificios e instalaciones municipales en el Ayuntamiento de Cascante",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1773295520024/es_def/index.shtml",
+          "detailSha256": "2c1ab4b23c0bde38b5be04ab3ba64b0e0339b48298320c9dbc79abd72a88da70",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1773295520024/es_def/data/es_r01dtpd19ce0a649321a5c95ece96a53175a235cb1",
+          "dataSha256": "13528f213310f4501be851e94419deda1046364176012279a98779be06c4f17a",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/52/20",
+          "bulletinSha256": "6a416c7537f03c79096891ed86aad8cab032879b8e4471d6aecb0f1ec1565022",
+          "bulletinDate": "2026-03-12",
+          "startDate": "2026-03-12",
+          "endDate": "2026-04-01",
+          "municipalNoticeUrl": "https://cascante.es/noticias/convocada-oposicion-de-una-plaza-de-oficial-de-mantenimiento-de-edificios-e-instalaciones-municipales/",
+          "municipalNoticeSha256": "b430332a60f8e3f551829202484a180e2366fade52983bbd7c50852a330d0991",
+          "municipalBasesUrl": "https://cascante.es/wp-content/uploads/BON-52-26031220312-OPOSICION-OFICIAL-MANTENIMIENTO.pdf",
+          "municipalBasesSha256": "f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3",
+          "note": "Closed historical call. The official Euskadi open-data catalogue row labels this call as empleado de servicios multiples con funciones de enterrador, but its linked Gazteaukera detail page and data XML, the BON 2026/52/20 notice (published 2026-03-12) and the municipal notice all identify one permanent labour post (level C) of Oficial de Mantenimiento de Edificios e Instalaciones Municipales by opposition, requiring Bachillerato or listed FP superior branches or equivalent, class B1 driving licence, a 28-topic Annex II syllabus and a 20-calendar-day application period from the day after BON publication. Gazteaukera lists 2026-03-12 to 2026-04-01. The municipal notice links a copy of the same bases PDF."
+        }
+      ],
+      "municipalCallUrl": "https://cascante.es/noticias/convocada-oposicion-de-una-plaza-de-oficial-de-mantenimiento-de-edificios-e-instalaciones-municipales/",
+      "municipalCallSha256": "b430332a60f8e3f551829202484a180e2366fade52983bbd7c50852a330d0991",
+      "municipalBasesUrl": "https://cascante.es/wp-content/uploads/BON-52-26031220312-OPOSICION-OFICIAL-MANTENIMIENTO.pdf",
+      "municipalBasesSha256": "f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3",
+      "additionalMunicipalCallUrl": "https://cascante.es/noticias/convocada-plaza-de-empleado-de-servicios-multiples-con-funciones-de-enterrador/",
+      "additionalMunicipalCallSha256": "481552c7281162b8922ca9be04286976f9c7f6aff14d2e3abfa3ee03b45a32d2",
+      "additionalMunicipalBasesUrl": "https://cascante.es/wp-content/uploads/BON-CONVOCATORIA-PLAZA-EMPLEADO-SERVICIOS-MULTIPLES-FUNCIONES-ENTERRADOR-1.pdf",
+      "additionalMunicipalBasesSha256": "6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c",
+      "municipalRobotsUrl": "https://cascante.es/robots.txt",
+      "municipalRobotsSha256": "40fc0ff64cec2187a5030b713917750766e72984e6216be07d5e8f629485b060",
+      "municipalSedeUrl": "https://cascante.sedelectronica.es/",
+      "municipalSedeRobotsUrl": "https://cascante.sedelectronica.es/robots.txt",
+      "municipalSedeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "priorReview": "2026-11-30T14:31:25Z (municipal-calls-verified-notice-board-robots-disallowed): The directory's www.cascante.com redirects to cascante.es (HTTP 200). The municipal news page and its official BON 52/2026 bases PDF for one maintenance-officer opposition were retrieved directly (HTTP 200; PDF SHA-256 f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3). BON 36/2026/14 and the municipal copy of its bases for one multi-service employee with gravedigger duties were also retrieved (HTTP 200; PDF SHA-256 6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c). The municipal website robots.txt allows public pages, but the official sede robots.txt disallows the notice board and transparency paths. The 2026 calls are historical and the existing bon-local source monitors recent BON section 2.1 notices; no separate municipal scraper or catalog record was added. The municipal news category also includes unrelated announcements, so it is not verified as a complete employment feed. Keep direct coverage pending; no current application window or absence of other calls is inferred.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels CASCANTE, AYUNTAMIENTO DE CASCANTE, CASCANTEKO UDALA, UDALA DE CASCANTE, CASCANTE / CASCANTE and AYUNTAMIENTO DE CASCANTE / CASCANTE. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1e446866f27728e6fae867c56377856bd11dc8fdded7153c49b06b97a5de6f74, main all-time SHA-256 25cc4e754801f55238eb948bb82febb321f4e2763f077f5b6fdc9647562b25cb); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring cascante source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates municipal identity, rejects other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains three rows mentioning Cascante, all Ayuntamiento de Cascante calls: 2014 Agente Municipal, 2016 temporary Oficial Administrativo candidate pool, and one 2026 row whose documentName says \"empleado de servicios múltiples con funciones de enterrador\" while its linked Gazteaukera detail page/XML, BON 2026/52/20 and the municipal notice identify one Oficial de Mantenimiento de Edificios e Instalaciones Municipales call (2026-03-12 to 2026-04-01). All are historical and closed. The 2014 IVAP detail (HTTP 200; SHA-256 4ee3201a2997d9d0f23858eb62c3e20188220e033c592a510298083432fe9600), data XML (HTTP 200; SHA-256 8963508515268b38f7c48166771e875ff87dd512d6adb902571c435fe4131be4) and joint BON 2014/182/0 (HTTP 200; SHA-256 49173ce52f67ec1f5ca6c4dfd1e6881d4577f8b71ff6977559c50c19e32f531a) were verified; BON includes two Cascante Agente Municipal posts (turno libre and promoción) and IVAP records one, with Bachiller/FP2 or equivalent, age 18-35, minimum heights, A/A2/B/BTP licences and weapons commitment. The 2016 IVAP detail (HTTP 200; SHA-256 6e5349e5dbfaa59112e807321224bcecc60f35a780f4644eb54521f3ab5f48f3), data XML (HTTP 200; SHA-256 dd46fba8fadce10fd808bd4f92656071632b51026ee68ee0e2857799d2b45d97) and BON 2016/202/2 (HTTP 200; SHA-256 873e85da38ede5a1d24649f4321280dc57b295faa9b8ad222608ce3d2ea649e3) were verified; they cover a temporary Oficial Administrativo candidate pool, Bachiller/FP2 or equivalent, 13 topics, IVAP dates 2016-10-20 to 2016-11-24 and a BON rule of thirty business days from the day after publication. The 2026 enterrador call was verified from BON 2026/36/14 (HTTP 200; SHA-256 df8aa128ad13952256a31cab29bbfce24197b9753d202cef77a45621053d63e3) and the municipal notice linking its bases PDF (PDF SHA-256 6186591970dbfec01a07c1b148c952ae7deb8ad8ffe89e21383f8c82e1fbbd2c): one permanent labour level D post by opposition, Graduado Escolar/FP1 or equivalent, B1 licence, 28-topic Annex II, 20 calendar days from the day after BON publication; no absolute closing date was inferred. The 2026 maintenance call was verified from the Gazteaukera detail (HTTP 200; SHA-256 2c1ab4b23c0bde38b5be04ab3ba64b0e0339b48298320c9dbc79abd72a88da70), XML (HTTP 200; SHA-256 13528f213310f4501be851e94419deda1046364176012279a98779be06c4f17a), BON 2026/52/20 (HTTP 200; SHA-256 6a416c7537f03c79096891ed86aad8cab032879b8e4471d6aecb0f1ec1565022) and municipal notice/bases PDF (PDF SHA-256 f532c36ea1b2883e2c34c4a23fa0e7d8018fcf1848e71774d7a5fee355c9cec3): one permanent labour level C post by opposition, Bachillerato or listed FP superior branches or equivalent, B1 licence, 28-topic Annex II, Gazteaukera dates 2026-03-12 to 2026-04-01. BON pages include rotating markup, so recorded bulletin hashes are retrieval snapshots. The prior 2026-11-30 municipal review remains preserved in priorReview. Cascante.es robots.txt returned HTTP 200 (SHA-256 40fc0ff64cec2187a5030b713917750766e72984e6216be07d5e8f629485b060) and allows public pages, while https://cascante.sedelectronica.es/robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallowing everything except /, /info and /info.0; no notice board was crawled. The municipal WordPress \"Contrataciones y convocatorias\" category has 22 posts mixing employment calls with contracts, grants and works, so it is not verified as a complete employment feed and no municipal website scraper was added. The municipality remains connected-partial and complete municipal employment coverage is not established; no current call, requirements, syllabus, catalogue fixture or municipal website scraper was added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
@@ -5914,7 +6077,9 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASCANTE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-069",
