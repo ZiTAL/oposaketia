@@ -25042,12 +25042,14 @@
     "name": "Zalla",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48096",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "zalla"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Zalla soilik iragazten du; estaldura partziala da eta 2026-12-23an Auxiliar Administrativo/a plaza baterako deialdi irekia ageri da, 2027-01-22ko epearekin, baina IVAPeko fitxa generikoak tarjeta-izenburu zahara bat eta alboko Administrativo/a oharraren baldintza/dokumentu-esteka nahasten ditu. Konektioak fitxako goiburua/epea/plaza-kopurua gordetzen ditu, baldintza eta dokumentu horiek baztertzen ditu eta dokumentu ofizialak berrikuspenean egiaztatzen dira: BOE-A-2026-26826 eta BOB 240/2026 II-6520. Udalaren webguneak, egoitza elektronikoak eta iragarki-taula zaharrak ez zuten zerrenda erabilgarririk eman 2026-12-16an.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.842Z",
@@ -25066,12 +25068,30 @@
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
-    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-zalla-tecnicoa-de-deporte/webivap00-a3lanesk/es/",
-    "siteCheckedAt": "2026-12-16",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Zalla,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16",
-      "url": "https://www.ivap.euskadi.eus/empleo_publico/ayuntamiento-de-zalla-tecnicoa-de-deporte/webivap00-a3lanesk/es/",
-      "outcome": "official-historical-call-verified-bob-bases-inaccessible",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Zalla,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "zalla"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Zalla,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "3b5fe9d78c7e0bb512cd10025f420b1a95df11ceb3c208baf1201b1f78550db6",
+      "ivapActiveRecordCount": 1,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Zalla;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "bc831ad668682c1e13e4c431a3fc55dfb6f2174a956053d33b594576973abe63",
+      "ivapAllTimeFirstPageRecordCount": 10,
+      "ivapAllTimePaginationPresent": true,
+      "ivapCurrentCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1797923037305/es_def/index.shtml",
+      "ivapCurrentCallSha256": "8677136b52868520182a40fef64147ccba8d0f5a8cc23aafec9d796add9675d2",
+      "boeCurrentCallUrl": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26826.pdf",
+      "boeCurrentCallSha256": "39da48d6a7d6e2e0125a0483297ab8dfb02b2c4b71ad787c20362ff79b9af922",
+      "bobCurrentCallBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6520_cas.pdf",
+      "bobCurrentCallBasesSha256": "a7ce4089bf7fd980bfc90e12588f510d4f1b4593cfd4eab54812460862f0b01f",
+      "bobCurrentCallLinkedSiblingUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6504_cas.pdf",
+      "bobCurrentCallLinkedSiblingSha256": "669ba863f52ed1784081371669471076246c9d963420d38cd720cba9954c24f4",
       "municipalBoardUrl": "https://sac-old.zalla.eus/siac/Tablon.aspx",
       "currentMunicipalSedeUrl": "https://sac.zalla.eus/info.0",
       "boeCallUrl": "https://www.boe.es/boe/dias/2026/08/19/pdfs/BOE-A-2026-17921.pdf",
@@ -25085,7 +25105,7 @@
         "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6506_cas.pdf",
         "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/15/II-6504_cas.pdf"
       ],
-      "note": "The official IVAP employment listing returned HTTP 200 on 14 December 2026. It identifies a Zalla sports technician A2 call for one post, lists the application period as 20 July to 17 September 2026, and links the BOB bases. The official BOE-A-2026-17921 PDF was readable through the web source and confirms one Técnico/a de deporte post by open-turn concurso-oposición; it says applications run for 20 working days after its 19 August 2026 publication. These two official application-period descriptions differ, so no exact deadline is adopted here. The BOB 152/2026 bases URL returned HTTP 200 text/html containing a human-verification challenge, rather than a PDF; the original bases, complete requirements and syllabus could not be verified. Direct HTTPS requests to the directory-listed municipal site (www.zalla.eus), its current electronic office (sac.zalla.eus) and old notice board (sac-old.zalla.eus) failed TLS certificate verification in this environment. A web-indexed snapshot of the old board shows only two 2023 employment notices, and a snapshot of the current office shows newer employment notices, but neither supplies a directly accessible, reliable call listing here. On 16 December 2026 the official IVAP listing for two Zalla Administrativos/as posts (2025) was readable, and official BOE-A-2025-4462 confirms two open-turn concurso-oposición posts; its linked BOB bases returned a human-verification page, so their full requirements and syllabus were not verified. An independent index of the 15 December 2026 BOB names four new Zalla notices: one Auxiliar Administrativo/a post (II-6520), one Arquitecto/a Técnico/a post (II-6511), a temporary Subalterno pool (II-6506), and one Administrativo/a post (II-6504). Their linked official BOB URLs all returned human-verification pages rather than readable PDFs; these are indexed leads, not verified bases or extracted requirements, deadlines or syllabus. The municipal employment page redirected to SharePoint authentication even with TLS verification disabled, and the current electronic office timed out. No scraper or new call record was added. The November employmentDiscovery failure and aggregate recordEvidence are historical partial snapshots, not proof of no other calls or complete coverage."
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Zalla returned HTTP 200 (SHA-256 3b5fe9d78c7e0bb512cd10025f420b1a95df11ceb3c208baf1201b1f78550db6). The active query with rrhhEndDate.GTE.TODAY returned one record on its only results page: an open window 22/12/2026-22/01/2027 whose card title is still '1 plaza de Técnica/o de Deporte, en el Ayuntamiento de Zalla' with 0 posts, while its detail page (SHA-256 8677136b52868520182a40fef64147ccba8d0f5a8cc23aafec9d796add9675d2) is headed '1 plaza de Auxiliar Administrativo/a, en el Ayuntamiento de Zalla', names Ayuntamiento de Zalla, lists one Auxiliar Administrativo/a post by oposición in turno libre, deadline 22/01/2027, and cites BOB 240 of 15/12/2026 and BOE 316 of 22/12/2026. Official BOE-A-2026-26826 (HTTP 200, one-page PDF, SHA-256 39da48d6a7d6e2e0125a0483297ab8dfb02b2c4b71ad787c20362ff79b9af922) confirms one Auxiliar Administrativo/a post by oposición in turno libre and a 20-working-day application period from the day after its 22/12/2026 publication. Official BOB 240/2026 II-6520 (HTTP 200 with a browser user agent, 24-page PDF, SHA-256 a7ce4089bf7fd980bfc90e12588f510d4f1b4593cfd4e54812460862f0b01f) confirms the same Auxiliar Administrativo/a post (expediente 6337/2026, Decreto 2680/2026), ESO or equivalent, B2/PL2 preceptivo, 10-euro fee and 20 working days from BOE publication. However, the IVAP detail page's requisitos (Bachiller/FP2, PL2 preceptivo) and its Convocatoria/Bases link point to BOB 240/2026 II-6504 (HTTP 200 with a browser user agent, 23-page PDF, SHA-256 669ba863f52ed1784081371669471076246c9d963420d38cd720cba9954c24f4), which is the sibling call for one Administrativo/a de Administración General (expediente 6310/2026, Decreto 2674/2026), not II-6520. The recurring zalla connector therefore reads the filtered active IVAP search first page, validates Zalla identity, accepts IVAP's explicit empty result, parses windows/places/detail pages, reads matching legacy headings and requirements, upgrades approved HTTP document links to HTTPS, strips fragments and filters nonofficial PDFs, but when a legacy card and detail title disagree it keeps the detail heading, deadline and place count and omits the detail requirements and linked documents because IVAP can mix sibling metadata. The inventory record manually documents the independently verified official BOE-A-2026-26826 and BOB II-6520. The all-time IVAP search first page (SHA-256 bc831ad668682c1e13e4c431a3fc55dfb6f2174a956053d33b594576973abe63) shows ten records and pagination controls; IVAP robots.txt disallows r01kTgtPg/r01kPgCmd pagination, so the scraper reads only the active first page. The other three 15/12/2026 Zalla BOB notices previously known only as indexed leads are now readable with a browser user agent: II-6504 Administrativo/a (23 pages, SHA-256 669ba863f52ed1784081371669471076246c9d963420d38cd720cba9954c24f4), II-6520 Auxiliar Administrativo/a (24 pages, SHA-256 a7ce4089bf7fd980bfc90e12588f510d4f1b4593cfd4e54812460862f0b01f), II-6511 Arquitecto/a Técnico/a and bolsa (30 pages, SHA-256 a2535927597278ed83fc05fdfa16a16be0321cedcb8057985d7d0a2a02dcc50f) and II-6506 temporary Grupo E/Subalterno pool (18 pages, SHA-256 ceade85b8d77e260c6294c54a2c80511e3a00e36959e9b9872a1fc11f14c60fb); only the Auxiliar call appears in the active IVAP listing as of this review, and no deadlines or requirements are inferred for the other three without verified BOE announcements. The 2026-12-16 review remains historical evidence: the closed 2026 Técnico/a de deporte call had conflicting IVAP window and BOE-A-2026-17921 statements, direct municipal and electronic-office access failed, and the earlier four-new-BOB notice findings were indexed leads only. The recurring source covers IVAP records only, not calls published exclusively on the municipal site, notice board, BOB or BOE, nor archive records beyond the active first page. The November employmentDiscovery failure and aggregate recordEvidence are historical partial snapshots, not proof of no other calls or complete coverage."
     }
   },
   {
