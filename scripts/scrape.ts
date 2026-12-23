@@ -167,6 +167,7 @@ import {scrapeDonamaria} from './scrapers/donamaria';
 import {scrapeEcharri} from './scrapers/echarri';
 import {scrapeElgorriaga} from './scrapers/elgorriaga';
 import {scrapeEneriz} from './scrapers/eneriz';
+import {scrapeEtayo} from './scrapers/etayo';
 import {scrapeEratsun} from './scrapers/eratsun';
 import {scrapeEslava} from './scrapers/eslava';
 import {scrapeEsparza} from './scrapers/esparza';
@@ -957,6 +958,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           echarri:()=>scrapeEcharri(client,now,warn),
           elgorriaga:()=>scrapeElgorriaga(client,now,warn),
           eneriz:()=>scrapeEneriz(client,now,warn),
+          etayo:()=>scrapeEtayo(client,now,warn),
           eratsun:()=>scrapeEratsun(client,now,warn),
           eslava:()=>scrapeEslava(client,now,warn),
           esparza:()=>scrapeEsparza(client,now,warn),

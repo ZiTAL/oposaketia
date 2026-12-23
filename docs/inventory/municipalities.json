@@ -10270,16 +10270,17 @@
     "name": "ETAYO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31099",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "etayo"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ETAYO, ETAIU, ETAYO / ETAIU, ETAYO/ETAIU, AYUNTAMIENTO DE ETAYO, AYUNTAMIENTO DE ETAIU, AYUNTAMIENTO DE ETAYO / ETAIU, AYUNTAMIENTO DE ETAYO/ETAIU, ETAYOKO UDALA, ETAIUKO UDALA, UDALA DE ETAYO eta UDALA DE ETAIU babesle-izen zehatzekin; hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Etayo edo Etaiu aipatzen duen erregistrorik. Udal webguneak ez du enplegu-zerrenda errepikakorrik eta iragarki-taula robots.txt bidez baztertuta dago; BON 2024/58/49 bake-epaileen iragarkia da eta 2026/239/5 plantilla organikoaren onespena, ez hautaketa-deialdiak. Ez da katalogoko fitxarik edo udal-webgunerako scraperrik gehitu; `etayo` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Etayo"
     ],
@@ -10305,11 +10306,177 @@
       "matching": "The 2473-call catalogue audit found no normalized organization-name match for Etayo. A zero match does not establish vacancy absence or complete direct-source coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T22:55:36Z",
-      "url": "https://www.etayo.es/portal/seccion.aspx?S=9",
-      "outcome": "no-municipal-call-verified-notice-board-robots-disallowed",
-      "note": "The Navarra local-entity register identifies Etayo as municipality 0990000 and lists www.etayo.es. The municipal home page, Ayuntamiento section and news archive were retrieved directly (HTTP 200); their visible navigation has no employment or selection section. The 2024 valuation-project notice is about cadastral valuation, not hiring. The municipal robots.txt returns HTTP 404. Etayo's electronic-seat home page was retrieved (HTTP 200) and shows a notice-board link, but its robots.txt allows only the home/info pages and disallows /board; the board was not crawled. On 2026-12-20, official BON 2024/58/49 was verified: it calls for a substitute justice of the peace, not a municipal staff post with selection bases. Official BON 2026/239/5 records initial approval and public consultation of the 2027 staffing table, not a hiring call. Both BON pages returned HTTP 200. HTTPS certificate verification failed in this environment, so direct responses were obtained without it; the municipal site's identity was cross-checked against the official register. No municipal staff call with official selection documents was verified. No scraper was added, direct coverage remains pending, and this limited review does not prove vacancy absence."
-    }
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "etayo"
+      ],
+      "priorReview": "2026-12-20T22:55:36Z (no-municipal-call-verified-notice-board-robots-disallowed; url https://www.etayo.es/portal/seccion.aspx?S=9): The Navarra local-entity register identifies Etayo as municipality 0990000 and lists www.etayo.es. The municipal home page, Ayuntamiento section and news archive were retrieved directly (HTTP 200); their visible navigation has no employment or selection section. The 2024 valuation-project notice is about cadastral valuation, not hiring. The municipal robots.txt returns HTTP 404. Etayo's electronic-seat home page was retrieved (HTTP 200) and shows a notice-board link, but its robots.txt allows only the home/info pages and disallows /board; the board was not crawled. On 2026-12-20, official BON 2024/58/49 was verified: it calls for a substitute justice of the peace, not a municipal staff post with selection bases. Official BON 2026/239/5 records initial approval and public consultation of the 2027 staffing table, not a hiring call. Both BON pages returned HTTP 200. HTTPS certificate verification failed in this environment, so direct responses were obtained without it; the municipal site's identity was cross-checked against the official register. No municipal staff call with official selection documents was verified. No scraper was added, direct coverage remains pending, and this limited review does not prove vacancy absence.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by 12 exact sponsor labels ETAYO, ETAIU, ETAYO / ETAIU, ETAYO/ETAIU, AYUNTAMIENTO DE ETAYO, AYUNTAMIENTO DE ETAIU, AYUNTAMIENTO DE ETAYO / ETAIU, AYUNTAMIENTO DE ETAYO/ETAIU, ETAYOKO UDALA, ETAIUKO UDALA, UDALA DE ETAYO and UDALA DE ETAIU. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 13b4382dc872d6326f7d52f6fdca2f5c3e33e6089e088235351ee12171cd636f, main all-time SHA-256 d2a22ea5752f75b741f8d17cbf4c3f3ad9b9577b51c93db05b578fa92d05a854); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring etayo source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Etayo / Etaiu or Etayoko/Etaiuko Udala identity, rejects mancomunidades, concejos, Juntas Generales, other municipalities and separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those 12 exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no row mentioning Etayo or Etaiu (match count 0); no historical IVAP call or catalogue fixture is added. The prior 2026-12-20 review found the municipal home page, Ayuntamiento section and news archive accessible with no employment navigation, the municipal robots.txt returning HTTP 404, a notice-board link on the electronic-seat home page whose robots.txt only allows the home and /info pages (so /board was not crawled), the 2024 valuation-project notice as cadastral rather than hiring, BON 2024/58/49 as a justice-of-the-peace notice and BON 2026/239/5 as staffing-table approval rather than a hiring call, and HTTPS certificate verification failing in this environment. Etayo becomes connected-partial; complete municipal employment coverage is not established and absence of vacancies is not inferred.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "13b4382dc872d6326f7d52f6fdca2f5c3e33e6089e088235351ee12171cd636f",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "d2a22ea5752f75b741f8d17cbf4c3f3ad9b9577b51c93db05b578fa92d05a854",
+      "ivapSearchVariants": [
+        {
+          "label": "ETAYO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "13b4382dc872d6326f7d52f6fdca2f5c3e33e6089e088235351ee12171cd636f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d2a22ea5752f75b741f8d17cbf4c3f3ad9b9577b51c93db05b578fa92d05a854",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e976b7093235471c2ffc5f44ef34a9cba1c925281ef690b27fc0ed299e1ab823",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1f9fba3d554e36587f94f8709f1bb4840160bfb3f34f02a53621a40150e661c0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ETAYO / ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO%20%2F%20ETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4be72ef7c92687a353d3d2aa2f9154bc7566601ca75acba4f33b3ccb5926c941",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO%20%2F%20ETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7c2f32ac24db21e0bfffd0984b09d3e2688eb3bd44f75da8546940d5337d1b52",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ETAYO/ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO%2FETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f0afc1079efc6d32b4db9ee37abaf90c967202edf129f67a678aacfd6bc73a15",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO%2FETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "14ca8e85b2f5c35ce9c3531a2893908a5ff4e3d8246cc4063d9bb14518e8a4b5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ETAYO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8b23fa56e0e3c1a3659010679272071bfc12cf9cd202546b61c8e7d8ea1cbd76",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c6a47f94f43977cff11fe0fe5117980ef2d6411da220e0a28960ac35a7de7e6b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1d0850a016d408c3b055a9783d5d20807b18410e12b0b7298f2a340051e2a171",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cde4d301e2b30ca0acd8e83c920832874e6c65bd3f8dd49dcf80f59089000f0c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ETAYO / ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAYO%20%2F%20ETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1c6def06e36ec68f71e801970e44014b1b43577aaa4e098dbc20489c751bed51",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAYO%20%2F%20ETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f9faef2184d7759f150197a7a73b186f657e3fe6ed82c9fd7689d9435ad4cca4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ETAYO/ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAYO%2FETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9175cb46780eabe61cf19cc47b44d2b753ddee5b5d65f5acf156978a3514b849",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ETAYO%2FETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1d017919e39abb802fecf839247c00ed91c32b4fdec0fac6408812ed572483d5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ETAYOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f118f46c8f7eded53dd8e1e2c78cba20e5fd8cce40afc5f7241175ddeeb07015",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e0dd7e36b8bd8e84deb6287f19fa3713a6a2a451c2a43ee5b5259cc8e657bad1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ETAIUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAIUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ae9becce9b672b1f0b9082a186befa7fc9cfb478a2728f33efb642c6cbff2d22",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAIUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "86ac08eda552692519e952cdf47bd46dc1b984a7414577cc4df1a619932c8442",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ETAYO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "008f3252247c08a105ab8a269fb38084389073abce9070381cf6acefe232fefb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ETAYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bf18db61669c5c14b4c1fdcd41ad40801d80286b8a57c228dc6fe69ccb4251fe",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ETAIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ETAIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5f38f18d7f540a0395b63a81ddc788234799357b983c329fd71a76ec0241d7ab",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ETAIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6c28d87b8cf3a4675c24bb8c08cd9260f4561f94a3e0b1821ef83085d60e8318",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETAYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-100",
