@@ -4007,16 +4007,17 @@
     "name": "BELASCOÁIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31052",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "belascoain"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da BELASCOÁIN, BELASCOAIN, AYUNTAMIENTO DE BELASCOÁIN, AYUNTAMIENTO DE BELASCOAIN, BELASCOÁIN / BELASCOAIN, AYUNTAMIENTO DE BELASCOÁIN / BELASCOAIN, UDALA DE BELASCOÁIN eta BELASCOAINKO UDALA babesle-izen zehatzekin: zortzi kontsulta aktiboek eta haien zortzi denbora osoko kontsultek IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe, beraz ez dago IVAPeko deialdi aktibo edo historikorik egiaztatuta. BERASKOAIN, AYUNTAMIENTO DE BERASKOAIN, BELASCOÁIN / BERASKOAIN eta BERASKOAINGO UDALA aldaerak ere probatu ziren, baina IVAPek hasierako orri generikoa itzuli zuen erritmo-mugaren ondoren, ez emaitzik ezaren berariazko mezua; scraperrak aldaera horiek barne hartzen ditu etorkizuneko deialdietarako, baina berariazko emaitza-hutsa edo benetako erregistroak eskatzen ditu. Udal webgunea HTTP bidez eskuragarri dago (HTTPS-k konexioa berrezartzen du); WordPress orri APIak 36 orri eta post APIak zero post zerrendatzen ditu, enplegu-ohar edo deialdirik gabe. Egoitza elektronikoaren hasierak Belascoáin eta P3105200D identifikatzen ditu, baina robots.txt fitxategiak /tablondeanuncios eta /firma baztertzen ditu, beraz iragarki-taula ez zen arakatu. Aurreko 2026-12-20ko berrikuspenak taulako uneko eta kendutako iragarkiak egiaztatu zituen, enplegu-deialdirik gabe. Gaur egungo udal-deialdirik edo katalogo-fitxarik ez da gehitu; estaldura partziala da.",
     "aliases": [
       "Belascoáin"
     ],
@@ -4030,10 +4031,125 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T16:37:50Z",
-      "url": "https://sedeelectronica.belascoain.net/tablondeanuncios/",
-      "outcome": "official-board-live-and-retired-notices-checked-no-call-verified",
-      "note": "On 2026-12-20 the official Belascoáin electronic office notice board was directly reachable over HTTPS with certificate validation. Its published-notices view reported no announcements, and its RSS feed reported no current announcements. The retired-notices view listed two notices: a local protocol against sexist aggression (11/09/2023–31/12/2025) and a valuation document (17/08/2023–31/10/2023); neither is a public-employment call. The board offers an Empleo público category, but no municipal selection call or official selection documents were verified in these views. The Navarra local-entity directory still lists www.belascoain.net as the municipal website, whose HTTPS connection reset on this review. Keep direct employment coverage pending; the observed board views do not prove an absence of vacancies elsewhere or a complete historical archive."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "belascoain"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "d5cd948df760f722ad9d200e8ef5b303e84949a4a59a3b814e32a128900af258",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "a852192bc3b975f7a89410650b745283e47ed3f125202af8e4d932813a018bed",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "BELASCOÁIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d5cd948df760f722ad9d200e8ef5b303e84949a4a59a3b814e32a128900af258",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a852192bc3b975f7a89410650b745283e47ed3f125202af8e4d932813a018bed",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BELASCOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1b72f4fe3182bd43f2869ea0a7fe4941eab7626c8338827f1cd05f40dcab29a7",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8061d6f8f7e104d94ca522d7f795b87bd951a1a6f3e340f28674e233526b8c16",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BELASCOÁIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b1a9bfd30ceb9520dbc9bb93527673cde73e343cdd4e03a9739954507d94dfc9",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BELASCO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "00428e674b9bf8b855182fd696c43f4b9cee34ec527e1a0af279126f08efd867",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BELASCOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BELASCOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "606b62aa19aae137ca37e41cd7c78fa092249cb940df7225029b09c31d183596",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BELASCOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a483c0c3c20b0bd9da7256c0b342d21a8dada4f65610123e7653f7d4936a8c81",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BELASCOÁIN / BELASCOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN%20%2F%20BELASCOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "85eb03478ba1cd659685159cf1936be404603f991609aa021ba586af7ed7ccee",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN%20%2F%20BELASCOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f5902ba973ff0a01f68aade4bbfd6dec11e1ebe57f16344ef7c327c311bf6f7e",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BELASCOÁIN / BELASCOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BELASCO%C3%81IN%20%2F%20BELASCOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "77734c304ced4134fb0cc51d95949a729dcf55e09c6e2322b28890903181fb08",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BELASCO%C3%81IN%20%2F%20BELASCOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8ee9487c505836acabd793e3558e0b0938bc1d1e87b8e921f8c59934db0b4fad",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BELASCOÁIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7fa69e05ad5604e62fa65d4d11c8884de802ddd6ae36762b767b80245b3c17f0",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BELASCO%C3%81IN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f36dd96e2f0255f40d0e3873351bdf2ec8c16c06fc9812b1e7b41ba7e9232ecc",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BELASCOAINKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCOAINKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2ebbc785a31ed068ecd54ac8b0c693cf809db181c07e935b7f0e75df3a223ccb",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCOAINKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1df842bb4d8dba2ed55462ab3a14407783823cb85b2ef28bce224ba2b5f87233",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "http://www.belascoain.net/",
+      "municipalHomepageSha256": "fd3d4371738081f24c8da6d61cded0b3e068fe7f380b76ac71658f2931397ba9",
+      "municipalRobotsUrl": "http://www.belascoain.net/robots.txt",
+      "municipalRobotsSha256": "6c04139a7f2747770960a3e28eef97a2c6631fbd003a9784ea7bae6fa26a31d5",
+      "municipalSitemapIndexUrl": "http://www.belascoain.net/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "c5a7ed324f9e633f9859958a7b9ad06980b596a73f631bf3aab050f7c3aa0901",
+      "municipalPageSitemapUrl": "http://www.belascoain.net/page-sitemap.xml",
+      "municipalPageSitemapSha256": "86862df4066db927921e056f3dc8053f1e0e880dbb6590935aa15cac4ef9a2ac",
+      "municipalNewsSitemapUrl": "http://www.belascoain.net/noticias-sitemap.xml",
+      "municipalNewsSitemapSha256": "9055e20b5e916fc0793a756c5bb7697521f9f1ecbf32636381f7252824b04291",
+      "municipalPagesApiUrl": "http://www.belascoain.net/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "f1bdc0f69f90c8243c28aa01a953462f301e4ca73bcd72e3ed412abe3bd71748",
+      "municipalPagesApiCount": 36,
+      "municipalPostsApiUrl": "http://www.belascoain.net/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "municipalPostsApiCount": 0,
+      "electronicOfficeUrl": "https://sedeelectronica.belascoain.net/",
+      "electronicOfficeSha256": "ed56b3d6d7d461ca608d0869c7de6667aaf19e599fdf016cb461f4ab0e6e17b2",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.belascoain.net/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-12-20T16:37:50Z: On 2026-12-20 the official Belascoáin electronic office notice board was directly reachable over HTTPS with certificate validation. Its published-notices view reported no announcements, and its RSS feed reported no current announcements. The retired-notices view listed two notices: a local protocol against sexist aggression (11/09/2023–31/12/2025) and a valuation document (17/08/2023–31/10/2023); neither is a public-employment call. The board offers an Empleo público category, but no municipal selection call or official selection documents were verified in these views. The Navarra local-entity directory still lists www.belascoain.net as the municipal website, whose HTTPS connection reset on this review. Keep direct employment coverage pending; the observed board views do not prove an absence of vacancies elsewhere or a complete historical archive."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -4047,7 +4163,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BELASCO%C3%81IN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-053",
