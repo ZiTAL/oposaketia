@@ -19261,11 +19261,13 @@
     "name": "Orexa",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20060",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "orexa"
+    ],
     "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
@@ -19298,10 +19300,26 @@
       "error": "robots.txt no permite www.orexa.eus/eu/hasiera/-/asset_publisher/WMXailqhWeCM/content/uli-mankomunitateko-gizarte-langile-plaza-bat-merezimendu-lehiaketaren-bidez-betetzeko-hautaketa-prozesua-2"
     },
     "selectionSeatReview": {
-      "reviewedAt": "2026-12-17",
+      "reviewedAt": "2026-12-23",
       "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/060?idioma=eu",
-      "outcome": "official-seat-empty",
-      "note": "Orexa's official electronic office (https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=60) links this Gipuzkoa employment index for municipal code 060. Both pages returned HTTP 200 on 2026-12-17; the index identifies OREXA and its employment section contains no listed calls. This is a snapshot, not proof that no calls exist elsewhere or historically."
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "orexa"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=60",
+      "electronicOfficeSha256": "e82f49e34fe658f2ed1db7ac2f95a40bcb00eb000b9f72ab1432cdc41e7f8759",
+      "selectionSeatSha256": "f26ef6d2eebee5ed2842adfb45ed31e779028e85084a1162acb7b686f84e3167",
+      "ivapActiveSearchSha256": "10088ddac87f7c9a97a57374d2f45e8cea511d34da5933b47c1f3ece6ed27314",
+      "ivapAllTimeSearchSha256": "dd95b368bf56fe93b1688a13b401d99afb8aa4e95a4cc5ccf2581b6811f4ba7f",
+      "municipalEmploymentPageUrl": "https://www.orexa.eus/eu/lan-eskaintzak",
+      "municipalEmploymentPageSha256": "f5ecd45c093e8a528a804df76b755916b44734d1ccf7d8b47ceaa10e2d6d8edd",
+      "municipalEmploymentDetailUrl": "https://www.orexa.eus/eu/-/lan-eskaintza-01",
+      "municipalEmploymentDetailSha256": "2ba553853990ec532db5bcaa1c0307503b400d30811c393cfba9ea0a09e8ce97",
+      "municipalNoticeBoardUrl": "https://www.orexa.eus/eu/albisteak",
+      "municipalNoticeBoardSha256": "654e8402f841e73528e45de708928490db64c3c177655d4da454943dbe73bd04",
+      "municipalRobotsUrl": "https://www.orexa.eus/robots.txt",
+      "municipalRobotsSha256": "4ba5d905b9cf2f0803855b7b6a4c7a69a79416fe78b1afe376d74b88be672ff3",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified and connected: the official Orexa electronic office (HTTP 200, SHA-256 e82f49e34fe658f2ed1db7ac2f95a40bcb00eb000b9f72ab1432cdc41e7f8759) identifies Orexako Egoitza elektronikoa and Orexako Udala and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 060 (HTTP 200, SHA-256 f26ef6d2eebee5ed2842adfb45ed31e779028e85084a1162acb7b686f84e3167). The seat identifies OREXA and its ENPLEGU PUBLIKOAREN ESKAINTZA module is empty, listing no process or document; this is not proof that no calls exist on other channels. The recurring orexa portal entry uses the existing municipal-gipuzkoa connector with code 60, validates the municipality identity, accepts this specific empty module, and will follow process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Orexa returned HTTP 200 and IVAP's explicit no-results message for both the active (SHA-256 10088ddac87f7c9a97a57374d2f45e8cea511d34da5933b47c1f3ece6ed27314) and all-time (SHA-256 dd95b368bf56fe93b1688a13b401d99afb8aa4e95a4cc5ccf2581b6811f4ba7f) queries, so no IVAP record was added. The municipal website's asset-publisher employment links remain disallowed by robots.txt (/*asset_publisher), while robots.txt (HTTP 200, SHA-256 4ba5d905b9cf2f0803855b7b6a4c7a69a79416fe78b1afe376d74b88be672ff3) allows /eu/lan-eskaintzak; that page (HTTP 200, SHA-256 f5ecd45c093e8a528a804df76b755916b44734d1ccf7d8b47ceaa10e2d6d8edd) contains only placeholder entries (Ordenantzak, Zergak and the 2015-08-31 Lan eskaintza 01 whose detail page SHA-256 2ba553853990ec532db5bcaa1c0307503b400d30811c393cfba9ea0a09e8ce97 contains placeholder text and a dummy PDF proba.pdf link), so it is not a usable real listing and was not connected. The news/notice listing /eu/albisteak (HTTP 200, SHA-256 654e8402f841e73528e45de708928490db64c3c177655d4da454943dbe73bd04) shows general municipal news and Uli Mankomunitatea employment announcements, not an Orexa municipal staff call; the prior 2023 Uli bases evidence and the 2026-12-17 empty-seat review remain applicable. No current opening, deadline, requirements, syllabus, catalogue call or complete employment coverage was verified."
     },
     "employmentReview": {
       "reviewedAt": "2026-12-17",

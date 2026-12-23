@@ -29,6 +29,7 @@ export const municipalPortals = {
   hondarribia: {url:'https://www.hondarribia.eus/eu/lan-eskaintza',name:'Ayuntamiento de Hondarribia',code:'36'},
   ibarra: {url:'https://www.ibarra.eus/eu/lan-eskaintzak1',name:'Ayuntamiento de Ibarra',code:'42'},
   orio: {url:'https://orio.eus/lan-eskaintzak/',name:'Ayuntamiento de Orio',code:'61'},
+  orexa: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=60',name:'Ayuntamiento de Orexa',code:'60'},
   errenteria: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/67?idioma=es',name:'Ayuntamiento de Errenteria',code:'67'},
   'ezkio-itsaso': {url:'https://udal.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/035?idioma=eu',name:'Ayuntamiento de Ezkio-Itsaso',code:'35'},
   gabiria: {url:'https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=38',name:'Ayuntamiento de Gabiria',code:'38'},
