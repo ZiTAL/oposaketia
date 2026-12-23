@@ -24707,12 +24707,14 @@
     "name": "Balmaseda",
     "territory": "Euskadi",
     "province": "Bizkaia",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "48090",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "balmaseda"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. IVAPeko enplegu publikoko bilaketak Balmaseda soilik iragazten du; estaldura partziala da eta 2026-12-23an Peón/a-Operario/a deialdi egituratu irekia (2 plaza, 2026-12-08tik 2027-01-08ra) eta deialdi bere fitxa erakusten duen erregistro generiko bat ageri dira. Udalaren enplegu-orria zaharkituta dago oraindik.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.840Z",
@@ -24722,17 +24724,33 @@
       "checkedAt": "2026-11-18T08:22:55.624Z",
       "candidates": []
     },
-    "officialEmploymentUrl": "https://www.balmaseda.eus/es-ES/Servicios/Trabajo/Paginas/Ofertapublicadeempleo.aspx",
-    "siteCheckedAt": "2026-12-16",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Balmaseda,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-16",
-      "url": "https://www.balmaseda.eus/es-ES/Servicios/Trabajo/Paginas/Ofertapublicadeempleo.aspx",
-      "outcome": "official-bob-bases-verified-municipal-page-stale",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Balmaseda,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "balmaseda"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Balmaseda,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "7a3a430b31b36f9a7eaf4c4c64c41b3a1fc78c4ccc972aa006f8a37430bcf3cb",
+      "ivapActiveRecordCount": 2,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.Ayuntamiento%20de%20Balmaseda;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "604daf378445e11669aa19036bf2e10e96cbfcbf2f30d4c2f8e6200c4079fc04",
+      "ivapAllTimeRecordCount": 9,
+      "ivapCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/peona-operarioa/webivap00-a3lanesk/es/",
+      "ivapCallSha256": "d3480416b6056cb30e788562d1d8ad26057eca72e4365de1d12d7c1117cd9247",
+      "ivapLegacyCallUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/empleo_publico_1796626994819/es_def/index.shtml",
+      "ivapLegacyCallSha256": "117eb59b2e368c48ca01039a7152758b6d5b4d1bd49d29515615174f8ed1c556",
+      "ivapSummaryUrl": "https://www.ivap.euskadi.eus/empleo_publico/peona-operarioa/webivap00-a3lanesk/es/",
       "boeCallUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25685",
+      "boeCallSha256": "2fa3564e745e879ff1bd71907ae6ab8db84ddb127502c81a8b515d5c74305c6a",
       "bobBasesUrl": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/01/II-6209_cas.pdf",
       "bobBasesSha256": "6db3b0ef1681932fce6bb7142fad0e696f342ec990d32e310af808cfd1b83221",
-      "ivapSummaryUrl": "https://www.ivap.euskadi.eus/empleo_publico/peona-operarioa/webivap00-a3lanesk/es/",
-      "note": "On 16 December 2026 the municipal Oferta pública de empleo page still returned HTTP 200 and said 'Actualmente no hay ninguna Oferta Pública de Empleo', despite the official BOE-A-2026-25685 call for two fixed-labour Peón/a-Operario/a posts by concurso-oposición, published 7 December 2026. The BOB 231/2026 consolidated bases (II-6209, 1 December) were retrieved as an HTTP 200 application/pdf with a browser user agent and verified by SHA-256 above. They specify group AP, certificado de escolaridad, a current class B driving licence, a 20-euro examination fee, and PL1 without a mandatory date; Annex I contains ten syllabus topics. The BOE and bases set an application period of 20 working days from the day after BOE publication; no absolute closing date is inferred. The same BOB URL still returned HTTP 200 human-verification HTML with an ordinary curl user agent, so document fetching through the shared scraper client is unverified. The municipal page omits this call and supplies no reliable listing. No scraper or new call record was added. The earlier no-link-found employmentDiscovery and aggregate recordEvidence remain historical partial snapshots, not proof of no vacancies or complete coverage."
+      "municipalEmploymentPageUrl": "https://www.balmaseda.eus/es-ES/Servicios/Trabajo/Paginas/Ofertapublicadeempleo.aspx",
+      "municipalEmploymentPageSha256": "57f3376d05b2c339d1d2428b8c8c168321a4550eeed4596941c7e6ebe60bc4bf",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by sponsor Ayuntamiento de Balmaseda returned HTTP 200. The active query with rrhhEndDate.GTE.TODAY returned two open records on its only results page: the structured call peón/a operario/a (2 fixed-labour posts, application window 08/12/2026-08/01/2027, BOB II-6209 bases) and a generic legacy record whose card title is '1 plaza de Técnico/a de Administración General, en el Ayuntamiento de Balmaseda' but whose detail page actually displays the same 2-post Peón/a-Operario/a process, citing BOB 231/2026 and BOE 303/2026 and linking the same BOB II-6209 bases and BOE-A-2026-25685 PDF. No separate technical call is verified; the recurring source keeps card data without detail documents for mismatched legacy pages and suppresses this mislabelled duplicate when its official detail links match a structured record. The all-time query without the end-date filter returned nine records on one results page (closed processes from 2017, 2018, 2020 and August-September 2026 in addition to the two current records); no pagination controls were present and IVAP robots.txt disallows pagination commands. The structured IVAP detail confirms the offerer, 2 posts, certified escolaridad, PL1 without a mandatory date, a current class B driving licence and the 20-working-day application period from the day after BOE publication. The BOB 231/2026 consolidated bases (II-6209, 1 December 2026) were re-downloaded as an HTTP 200 12-page application/pdf with a browser user agent and verified by the same SHA-256; they confirm group AP, requirements, the 20-euro examination fee, the 20-working-day period and ten Annex I syllabus topics. BOE-A-2026-25685 (published 7 December 2026) confirms two Peón/a-Operario/a posts, fixed labour, free-turn concurso-oposición stabilization and twenty working days from the day after publication. The municipal Oferta pública de empleo page still returned HTTP 200 on 2026-12-23 and still said 'Actualmente no hay ninguna Oferta Pública de Empleo', so it remains stale and is not a reusable listing. The recurring balmaseda source reads the filtered active IVAP search first page only, validates Ayuntamiento de Balmaseda / Balmasedako Udala identity, accepts IVAP's explicit empty result, parses future listing windows, places and detail pages, reads matching legacy generic headings and requirements, adds Presencial to requirements, upgrades approved HTTP official document links to HTTPS, strips fragments, filters nonofficial PDFs, keeps card data without detail documents for mismatched legacy pages, drops a mismatched legacy duplicate when its official detail links match a structured listing, and dedupes matching legacy/structured records. It covers only IVAP records, not calls published exclusively on the municipal site, notice board, BOB or BOE, or archive processes beyond the first page. The earlier no-link-found employmentDiscovery and aggregate recordEvidence remain historical partial snapshots, not proof of no vacancies or complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
