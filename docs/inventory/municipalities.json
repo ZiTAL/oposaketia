@@ -11775,16 +11775,17 @@
     "name": "TIEBAS-MURUARTE DE RETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31228",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "tiebas-muruarte"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "The Navarra local-entity registry identifies Tiebas-Muruarte de Reta as a compound municipality (NIF P3122800J) and publishes www.tiebas-muruarte.es (HTTP 200; SHA-256 7c9a0a5d29cb79ac2e04e3001b7c6f13dd907f8fe69f3526ad7de9ac38950d2c). BON 2017/219/7 directly publishes the municipality's Resolution 73/2017 and selection bases for a temporary official-administrator list (HTTP 200; SHA-256 c229b28d710ae93a5ee95cc5b890b67bee509d5932228b87692f82817bb3211e), including Bachillerato/FP2 or equivalent, A-1 or B-1 driving licence, a 15-calendar-day application period after publication, and a nine-topic Annex II. This 2017 call is historical and does not establish current applications. The municipal home page, notice board and robots.txt returned HTTP 200 only with TLS certificate validation disabled; normal requests failed certificate-chain verification. The municipal electronic office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows notice-board crawling. The current notice-board page did not expose a verifiable employment call. No scraper or catalogue record was added; direct coverage remains pending. The 90-day BON aggregate window and this review do not prove absence of vacancies or full historical coverage.",
+    "note": "The Navarra local-entity registry identifies Tiebas-Muruarte de Reta as a compound municipality (NIF P3122800J) and publishes www.tiebas-muruarte.es (HTTP 200; SHA-256 7c9a0a5d29cb79ac2e04e3001b7c6f13dd907f8fe69f3526ad7de9ac38950d2c). The 2026-12-23 coverage follow-up connected the previously missed official IVAP public-employment search for the two exact sponsor labels TIEBAS-MURUARTE DE RETA and AYUNTAMIENTO DE TIEBAS-MURUARTE DE RETA. Both active queries returned IVAP's explicit no-results message, zero records and no pagination; both all-time queries returned one closed historical record each: the 2017 temporary official-administrator list and the 2016 Juez de Paz titular y sustituto call. Their IVAP detail pages and BON notices (2017/219/7 and 2016/141/32) were verified as historical municipal records; no current call, current requirements or syllabus was verified, and no catalogue record was added. The Concejo de Tiebas is a separate entity and is excluded. The municipal website still fails normal TLS validation; the electronic office robots.txt disallows notice-board crawling. The 90-day BON aggregate window and this review do not prove absence of current vacancies or full historical coverage.",
     "aliases": [
       "Tiebas-Muruarte de Reta"
     ],
@@ -11798,13 +11799,44 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20",
-      "url": "https://www.tiebas-muruarte.es/actualidad/tablon/",
-      "outcome": "municipal-employment-source-tls-unverified",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.TIEBAS-MURUARTE%20DE%20RETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.TIEBAS-MURUARTE%20DE%20RETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "tiebas-muruarte"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.TIEBAS-MURUARTE%20DE%20RETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "b01c39d439fbf2f784b14ca0af4b32d803d8a4655187aa6a5ffd3ae35d2c1144",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.TIEBAS-MURUARTE%20DE%20RETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "baad6b80099b7be93c00fb7f39a29a2fb6451a28e7c1767eb236bec8b5c07ecc",
+      "ivapAllTimeFirstPageRecordCount": 1,
+      "ivapAllTimePaginationPresent": false,
+      "ivapAyuntamientoActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20TIEBAS-MURUARTE%20DE%20RETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAyuntamientoActiveSearchSha256": "e75037e459367f825cda252b95dbd8fd559ba94afce676a041716a55bf645e5a",
+      "ivapAyuntamientoActiveRecordCount": 0,
+      "ivapAyuntamientoAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20TIEBAS-MURUARTE%20DE%20RETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAyuntamientoAllTimeSearchSha256": "ae18b023193e1ff64f51577d30cdd79ca55dffcb585a17da75ad4afadc65ba40",
+      "ivapAyuntamientoAllTimeFirstPageRecordCount": 1,
+      "ivapAyuntamientoAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
       "officialCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/219/7",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/lista-de-oficiales-administrativos/webivap00-a3lanesk/es/",
+      "officialHistoricalCallSha256": "e14526756d48be775d694b34143e2f8e7b96854132ad6203b559102eeb9b9896",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/219/7",
+      "officialHistoricalJudgeCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-sustituto-en-tiebas-muruarte-de-reta/webivap00-a3lanesk/es/",
+      "officialHistoricalJudgeCallSha256": "769653b2429c01f6e30c7fc7a779d8ee5042470c4af074dab67ac0e4957df46c",
+      "officialHistoricalJudgeNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/141/32",
+      "municipalNoticeBoardUrl": "https://www.tiebas-muruarte.es/actualidad/tablon/",
       "electronicOfficeRobotsUrl": "https://tiebas-muruarte.sedelectronica.es/robots.txt",
-      "note": "The official registry and historical BON selection bases were fetched with the configured CA. The municipal website's current notice board and robots.txt returned HTTP 200 only with TLS validation disabled (SHA-256 849ea52adda8812dbec39d185a7f593a34d5f9789cb4482e4d6579902c23b2c2 and e692e2e4e7ac03cc570ac4a3587401c623de72f994e0c0fb81bd0bebecee7c18); the TLS chain still failed verification on 2026-12-20. The board did not expose a directly verifiable current employment call. The electronic office disallows crawling outside its landing and info pages. BON 2026/73/17 (https://bon.navarra.es/es/anuncio/-/texto/2026/73/17) publishes selection bases for a services-multiple post, but expressly names the Concejo de Tiebas as employer; this is a separate entity, not a call of the Ayuntamiento de Tiebas-Muruarte de Reta. The 2017 municipal BON call is historical; direct municipal employment coverage remains pending."
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "priorReview": "2026-12-20: municipal website TLS chain unverified; board not directly verifiable; BON 2026/73/17 belongs to the separate Concejo de Tiebas.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the IVAP public-employment search filtered by the two exact municipal sponsor labels TIEBAS-MURUARTE DE RETA and AYUNTAMIENTO DE TIEBAS-MURUARTE DE RETA. The short-label active query with rrhhEndDate.GTE.TODAY returned HTTP 200 (SHA-256 b01c39d439fbf2f784b14ca0af4b32d803d8a4655187aa6a5ffd3ae35d2c1144) with IVAP's explicit no-results message, zero records and no pagination controls, so no current call or absolute deadline is verified. The short-label all-time query returned HTTP 200 (SHA-256 baad6b80099b7be93c00fb7f39a29a2fb6451a28e7c1767eb236bec8b5c07ecc) with one closed historical record and no pagination: 'Lista de Oficiales Administrativos.', offerer TIEBAS-MURUARTE DE RETA (Tiebas - Navarra), Nº Plazas 0, closed application window 15/11/2017-29/11/2017. Its official IVAP detail page returned HTTP 200 (SHA-256 e14526756d48be775d694b34143e2f8e7b96854132ad6203b559102eeb9b9896), confirming offerer TIEBAS-MURUARTE DE RETA, Plaza Lista de Oficiales Administrativos, Puesto Oficial Administrativo, Grupo C, Bachillerato/FP2 or equivalent, A-1 or B-1 driving licence, 15 calendar days from BON publication to apply at the municipal registry, and a BASES/ANEXO II link to the historical navarra.es BON 2017/219/7 notice, which redirects to https://bon.navarra.es/es/anuncio/-/texto/2017/219/7 (Resolution 73/2017; the BON bases contain a nine-topic Annex II; historical and closed; no separate selection syllabus attached to the IVAP record). The formal-sponsor active query returned HTTP 200 (SHA-256 e75037e459367f825cda252b95dbd8fd559ba94afce676a041716a55bf645e5a) with the same explicit no-results message, zero records and no pagination. The formal-sponsor all-time query returned HTTP 200 (SHA-256 ae18b023193e1ff64f51577d30cdd79ca55dffcb585a17da75ad4afadc65ba40) with one closed historical record and no pagination: 'Juez de Paz titular y sustituto en Tiebas-Muruarte de Reta', offerer AYUNTAMIENTO DE TIEBAS-MURUARTE DE RETA (Navarra), Nº Plazas 2, closed application window 22/07/2016-09/08/2016. Its official IVAP detail page returned HTTP 200 (SHA-256 769653b2429c01f6e30c7fc7a779d8ee5042470c4af074dab67ac0e4957df46c), confirming offerer AYUNTAMIENTO DE TIEBAS-MURUARTE DE RETA, Puesto Juez de Paz titular y sustituto, Nº Plazas 2, applications at the municipal secretary within 15 business days from BON publication, and a BASES link to https://bon.navarra.es/es/anuncio/-/texto/2016/141/32 (BON 141/2016, 21 July 2016, public call for Juez de Paz titular and sustituto; historical and closed, no selection syllabus). Variants TIEBAS, TIEBAS-MURUARTE, MURUARTE, TIEBAS MURUARTE DE RETA and AYUNTAMIENTO DE TIEBAS-MURUARTE returned no records. The separate Concejo de Tiebas query returned its own 2026 services-multiple call and is excluded from municipal coverage; the search parser validates Tiebas-Muruarte identity and rejects Concejo de Tiebas even when the municipality appears in parentheses. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring tiebas-muruarte source reads only the permitted first public results page for both sponsor filters plus permitted detail pages, verifies the municipality, adds the Presencial field to requirements, upgrades approved HTTP document links to HTTPS, strips fragments and dedupes matching legacy and structured records. The municipal website still fails normal TLS certificate validation on 2026-12-23; the prior 2026-12-20 review records the board and the electronic-office robots.txt (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) that disallows notice-board crawling. The 2026 BON notice 2026/73/17 belongs to the separate Concejo de Tiebas. Both recovered municipal calls are historical and closed; no current call, current requirements, syllabus or catalogue call was verified. The municipality is connected-partial and complete municipal employment coverage is not established. The tiebas-muruarte connector covers only future IVAP-published calls under the two exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.TIEBAS-MURUARTE%20DE%20RETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23",
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
