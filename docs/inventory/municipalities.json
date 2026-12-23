@@ -4287,16 +4287,17 @@
     "name": "BETELU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31055",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "betelu"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da BETELU, AYUNTAMIENTO DE BETELU, BETELUKO UDALA, BETELU / BETELU, AYUNTAMIENTO DE BETELU / BETELU eta UDALA DE BETELU babesle-izen zehatzekin. Sei kontsulta aktiboek IVAPen emaitzik ezaren mezu berariazkoa, zero erregistro eta paginazio-kontrolik gabe eman zuten; denbora osoko sei kontsultek ere zero erregistro eman zuten, AYUNTAMIENTO DE BETELU izenarekin 2014ko Juez de Paz titular eta ordezkoaren hautaketa-deialdi historiko itxia izan ezik. Ez da gaur egungo deialdirik, haren baldintzarik edo eperik egiaztatu. Udal webgunea HTTP bidez eskuragarri dago (HTTPS konexioak berrezartzen du); WordPress orri APIak 58 orri eta post APIak 28 post zerrendatzen ditu, eta 2022ko estabilizazio-prozesu historikoaren orria eta haren bost PDFak eta BON 2022/231/8 oinarriak egiaztatu dira, baina ez dago gaur egungo enplegu-deialdi edo deialdi-erabilgarri berririk. Egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios eta /firma baztertzen ditu. Aurreko 2026-11-30eko berrikuspenean bezala, ez da gaur egungo deialdirik edo katalogo-fitxarik gehitu; estaldura partziala da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Betelu"
     ],
@@ -4323,11 +4324,134 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T04:18:00Z",
-      "url": "https://sedeelectronica.betelu.eus/default.aspx",
-      "outcome": "official-homepage-verified-board-robots-disallowed-staffing-plan-only",
-      "note": "The Navarra local-entity directory identifies www.betelu.eus as the municipal website; its HTTPS connection reset during direct review. betelu.animsa.es redirects to the official electronic office. The office home page was retrieved with verified TLS (HTTP 200), identifies BETELU (P3105500G), and previews seven notices dated 2026-05-08 to 2026-11-24; their visible titles do not identify a municipal staff selection call. Its robots.txt disallows /tablondeanuncios and subpaths, preventing verification of the full notice board and selection documents. The official BON announcement for the definitive 2026 staffing establishment (2026/28/43) was directly retrieved (HTTP 200): it lists a vacant secretary post in the Araitz–Betelu municipal grouping, but is a staffing establishment, not a selection call with bases or an application period. No current Betelu selection call, deadline, requirements or syllabus was verified. Keep direct coverage pending; do not infer absence of other vacancies."
-    }
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "betelu"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "b8dcbd08edb4bcf212758ceedeeb219de69e933db2e2d2a9d563cb64993939c3",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ffed9670120329ed6c929262bf5fc1a671a30e7669f15fa37d9a3161c7c817cb",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b8dcbd08edb4bcf212758ceedeeb219de69e933db2e2d2a9d563cb64993939c3",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ffed9670120329ed6c929262bf5fc1a671a30e7669f15fa37d9a3161c7c817cb",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3e8f76bda057f6aa798185821e1330edf43258a08509dd1d98e348b616f3cd7c",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fb4435499d6b362295b6fdc9810535437696ee7d703a680989bc69043aec3a84",
+          "allTimeFirstPageRecordCount": 1,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BETELUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b78357ddcaf07dc45e27f0ceb313b2375c37f722b0f6a7d78babc2de9baef054",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "557985f53483951e241357d5fa328445f974ada60cce38787e1ec87f18933477",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BETELU / BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU%20%2F%20BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "046c1e6d2a6f8b33fcf4af49d345725be6da57d02de9667a928e774bc5109afd",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU%20%2F%20BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f704830c2fe9f843ba42a762a8f0fa97a422556e9bd7f39ca75003f4a8689fc2",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BETELU / BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BETELU%20%2F%20BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "af4fdca8680d77f6d83bcde2095c7a788fa0ebbb43b50f02f14ff319383dcbe1",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BETELU%20%2F%20BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fcb7d5eb801bceb7913c14636d116807f0f908f866bcc76eaead9c56647f80e9",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "aafaa20d7aa5cfd7671eb614957cfe01211061796a00a7796762c0c145c4e607",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e9dcdbc35d99915654911a617be0248f099152430f0712557e2798f1d689167f",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/eleccion-de-juez-de-paz-titular-y-sustituto-en-betelu/webivap00-a3lanesk/es/",
+      "officialHistoricalCallSha256": "f24d813d50720ed96066e8840698decbcf25a9dd60c48f88a5194a5a5c170817",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/211/5",
+      "officialHistoricalNoticeSha256": "74471e5c7aa0e953f5d054bde583294b7e8cb4fb8b2143d0d8ba618b2a455f50",
+      "municipalHomepageUrl": "http://www.betelu.eus/",
+      "municipalHomepageSha256": "a6456c8e80b25582e6711d3944af0d6793bdc1ad6da851c6a4bc1f566f1df843",
+      "municipalHttpsError": "connection reset by peer",
+      "municipalRobotsUrl": "http://www.betelu.eus/robots.txt",
+      "municipalRobotsSha256": "9db0fdc3d22c8543e4ced341c5fb3c4081b81041bbf33dcf8ab70af575bd7950",
+      "municipalPagesApiUrl": "http://www.betelu.eus/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "e26770eb3d29036cae6657f65f5bfa456ec1cd35209787ff041dbeae2fedac25",
+      "municipalPagesApiCount": 58,
+      "municipalPostsApiUrl": "http://www.betelu.eus/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "cd9126b1894a95921c3f9c2c95617606b4648301abee4ff1ce7ba7f7fbff44f9",
+      "municipalPostsApiCount": 28,
+      "municipalStabilizationPageUrl": "http://www.betelu.eus/aldi-baterako-enplegua-egonkortzeko-eta-finkatzeko-ezohiko-prozesua/",
+      "municipalStabilizationPageSha256": "e9ca20ce186efee93db4d42a047a2889644ada20e8fbcf871cb94326244c9642",
+      "officialHistoricalNoticeUrl2022": "https://bon.navarra.es/es/anuncio/-/texto/2022/231/8",
+      "officialHistoricalNoticeSha2562022": "f5ba12c868bdcd9eae3ab3cc8154bd7f92652e18744415dde64a1621025cc246",
+      "historicalMunicipalDocuments2022": [
+        {
+          "url": "http://www.betelu.eus/wp-content/uploads/sites/140/2022/12/SKMBT_42322122716161.pdf",
+          "sha256": "63a8eb83570bf064c01043e2592524ba32058714c4429d86841b80ef9af3b907"
+        },
+        {
+          "url": "http://www.betelu.eus/wp-content/uploads/sites/140/2023/01/EBAZPENA-BEHIN-BETIKO-ZERRENDA.pdf",
+          "sha256": "06066a31f6569a3156e70c68e6f71835c103713de62b591864fbcab2fae9d630"
+        },
+        {
+          "url": "http://www.betelu.eus/wp-content/uploads/sites/140/2023/08/60-2023-EBAZPENA-EPAIMAHAIAREN-ALDAKETA.pdf",
+          "sha256": "20f8dcb74fff3e8f249fc0e4705e5c097291a203c2947517db7f4ce9f1607055"
+        },
+        {
+          "url": "http://www.betelu.eus/wp-content/uploads/sites/140/2023/08/behin-behineko-balorazioaren-akta.pdf",
+          "sha256": "e1edb98d235eb79d77cf29b19abcd16fadea1f9dfb17ea425b4b8a0c9205a551"
+        },
+        {
+          "url": "http://www.betelu.eus/wp-content/uploads/sites/140/2023/09/izendapen-proposamena.pdf",
+          "sha256": "188b1160223751e2b6c61125567559a51bf81f6748bd72ee46e2d81b35a9454d"
+        }
+      ],
+      "electronicOfficeUrl": "https://sedeelectronica.betelu.eus/default.aspx",
+      "electronicOfficeSha256": "13f611c5a20cce1f1f47efe8c1c9cce4c993f609c85b1cd520f703ab4c5bf10c",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.betelu.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "The Navarra local-entity directory identifies www.betelu.eus as the municipal website; its HTTPS connection reset during direct review. betelu.animsa.es redirects to the official electronic office. The office home page was retrieved with verified TLS (HTTP 200), identifies BETELU (P3105500G), and previews seven notices dated 2026-05-08 to 2026-11-24; their visible titles do not identify a municipal staff selection call. Its robots.txt disallows /tablondeanuncios and subpaths, preventing verification of the full notice board and selection documents. The official BON announcement for the definitive 2026 staffing establishment (2026/28/43) was directly retrieved (HTTP 200): it lists a vacant secretary post in the Araitz–Betelu municipal grouping, but is a staffing establishment, not a selection call with bases or an application period. No current Betelu selection call, deadline, requirements or syllabus was verified. Keep direct coverage pending; do not infer absence of other vacancies.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels BETELU, AYUNTAMIENTO DE BETELU, BETELUKO UDALA, BETELU / BETELU, AYUNTAMIENTO DE BETELU / BETELU and UDALA DE BETELU. Each of the six active queries with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 b8dcbd08edb4bcf212758ceedeeb219de69e933db2e2d2a9d563cb64993939c3, 3e8f76bda057f6aa798185821e1330edf43258a08509dd1d98e348b616f3cd7c, b78357ddcaf07dc45e27f0ceb313b2375c37f722b0f6a7d78babc2de9baef054, 046c1e6d2a6f8b33fcf4af49d345725be6da57d02de9667a928e774bc5109afd, af4fdca8680d77f6d83bcde2095c7a788fa0ebbb43b50f02f14ff319383dcbe1 and aafaa20d7aa5cfd7671eb614957cfe01211061796a00a7796762c0c145c4e607 respectively), so no current call, deadline, requirements or syllabus is verified. Five of the six all-time queries also returned HTTP 200 with the explicit no-results message, zero records and no pagination (SHA-256 ffed9670120329ed6c929262bf5fc1a671a30e7669f15fa37d9a3161c7c817cb, 557985f53483951e241357d5fa328445f974ada60cce38787e1ec87f18933477, f704830c2fe9f843ba42a762a8f0fa97a422556e9bd7f39ca75003f4a8689fc2, fcb7d5eb801bceb7913c14636d116807f0f908f866bcc76eaead9c56647f80e9 and e9dcdbc35d99915654911a617be0248f099152430f0712557e2798f1d689167f respectively). The AYUNTAMIENTO DE BETELU all-time query returned HTTP 200 (SHA-256 fb4435499d6b362295b6fdc9810535437696ee7d703a680989bc69043aec3a84) with one closed historical record and no pagination: Elección de Juez de Paz titular y sustituto en Betelu, offerer AYUNTAMIENTO DE BETELU (Betelu - Navarra), Nº Plazas 0, closed application window 29/10/2014-15/11/2014. Its IVAP detail page returned HTTP 200 (SHA-256 f24d813d50720ed96066e8840698decbcf25a9dd60c48f88a5194a5a5c170817), confirming offerer AYUNTAMIENTO DE BETELU, Plaza Elección de Juez de Paz titular y sustituto en Betelu, Puesto Juez de Paz titular y sustituto, applications at the municipal Registro General, and a BASES link to the historical BON notice 2014/211/5. That BON article (HTTP 200, SHA-256 74471e5c7aa0e953f5d054bde583294b7e8cb4fb8b2143d0d8ba618b2a455f50) is the 28/10/2014 call opening a 15-business-day application period for legally qualified interested persons to request election at the municipal offices; it is a historical judicial appointment notice without employment selection bases or syllabus, and is closed. IVAP robots.txt (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) disallows pagination commands, so only the first public page of each permitted query is read. The municipal website was reachable over HTTP (homepage SHA-256 a6456c8e80b25582e6711d3944af0d6793bdc1ad6da851c6a4bc1f566f1df843; HTTPS connection reset) and its robots.txt allows crawling (SHA-256 9db0fdc3d22c8543e4ced341c5fb3c4081b81041bbf33dcf8ab70af575bd7950). Its WordPress API lists 58 pages (SHA-256 e26770eb3d29036cae6657f65f5bfa456ec1cd35209787ff041dbeae2fedac25) and 28 posts (SHA-256 cd9126b1894a95921c3f9c2c95617606b4648301abee4ff1ce7ba7f7fbff44f9); search=empleo returned no posts and only the stabilization page plus a data-protection page among pages. That stabilization page (SHA-256 e9ca20ce186efee93db4d42a047a2889644ada20e8fbcf871cb94326244c9642) documents a closed 2022 selection process, not a current reusable listing: its official BON bases 2022/231/8 (SHA-256 f5ba12c868bdcd9eae3ab3cc8154bd7f92652e18744415dde64a1621025cc246) approve one part-time (10 hours/week) labor post of Auxiliar Administrativo level D, with Graduado Escolar/FP1 or equivalent, Euskara EGA/C-1 preceptivo and 15 calendar days from BON publication; the five linked municipal PDFs were retrieved with HTTP 200 and hashed. The 2023 municipal documents confirm the process advanced to provisional/definitive assessment and appointment proposal, so it is historical and closed. A 2026-12-23 BON search for Betelu in the local OPE section returned only the 2022 call, 2022 OPE, 2024 appointment and unrelated item; no 2026 selection call was found. The electronic office home page (SHA-256 13f611c5a20cce1f1f47efe8c1c9cce4c993f609c85b1cd520f703ab4c5bf10c) still previews non-employment notices, and its robots.txt (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios and /firma, so the full board was not crawled. No catalogue record was added; direct coverage remains partial and does not prove absence of current vacancies."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-056",
