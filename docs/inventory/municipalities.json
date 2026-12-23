@@ -20711,27 +20711,66 @@
     "name": "Gaztelu",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20907",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
+    "sourceIds": [
+      "gaztelu"
+    ],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026-12-23an udal-egoitza elektronikoak lotutako Gipuzkoako hautaketa-egoitzako 088 indizea konektatu da; bertan Administrari laguntzailea lan eskeintza deialdi historiko bakarra dago (6321 prozesua, izen-ematea 2023-05-30etik 2023-06-26ra) eta ez dago gaur egungo deialdirik baieztatuta. IVAPen denbora osoko bilaketak 2024ko Operario/a deialdi historiko itxia ere erakusten du. Estaldura partziala da eta ez ditu webgunean, iragarki-taulan, GAOn edo BOEn bakarrik argitaratutako deialdiak estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.828Z",
     "websiteFromDirectory": null,
+    "officialEmploymentUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/088?idioma=eu",
     "employmentPageReview": {
       "reviewedAt": "2026-12-07T00:00:00Z",
       "url": "https://www.gaztelu.eus/eu/",
       "outcome": "historical-calls-verified-direct-site-blocked",
       "note": "The municipal homepage identifies Gazteluko Udala and has a Lan eskaintzak menu; an official Euskadi procurement record (https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso645073/eu_doc/adjuntos/fichaExpediente.pdf) also names https://www.gaztelu.eus/eu/ as the town's website. The site's robots.txt returns HTTP 200 and disallows / for ChatGPT-User, while normal TLS validation fails, so the employment page and its coverage were not crawled. Official BOE-A-2023-12558 verifies a historical free-turn Auxiliar Administrativo call and cites Gipuzkoa bulletin 246/2022 bases and 28/2023 correction; an indexed PDF hosted by the municipality contains the 246/2022 official bases (https://www.gaztelu.eus/documents/65555/31724534/Oinarriak.pdf/0caf9f87-1ad2-b35b-ec2d-9abef04daa11). Official BOE-A-2024-9489 verifies a historical free-turn Operario call and cites Gipuzkoa bulletin 246/2022 bases and 83/2024 correction. BOE notices: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-12558 and https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9489. These closed calls do not establish a permitted, stable direct employment index or current vacancy. No scraper or catalogue record was added."
     },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/088?idioma=eu",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "gaztelu"
+      ],
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=88",
+      "electronicOfficeSha256": "f0a67dd7f3c16cb34935f1e69971ddb630fab2d344e6da9efe82d73638576b25",
+      "selectionSeatSha256": "9b32ef8ae99288f6e889cd6f51daf749e7c78d3c04237c656be205df363fc11f",
+      "processUrl": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/6321/0/88/ver",
+      "processSha256": "d8db5e8df3e921577808f43b636ed42957852ccba6c0e3e6a291c4d25c1ca64f",
+      "ivapActiveSearchSha256": "70bb709dccc4f1aaed6ac7dde6606f96c80ba2dda7acf407ac600e45e941a2ff",
+      "ivapAllTimeSearchSha256": "3a2e4c3ffc96266ee8e739dff0a063d273a90fffac5635be4aed42d5838f7e34",
+      "ivapHistoricalDetailUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/contenidos/empleo_publico/gaztelu_operario/es_def/index.shtml",
+      "ivapHistoricalDetailSha256": "d6ede058bf240df87b8263c42cfb8167d938a55226bc6b3e1929093b2b7ffab3",
+      "ivapHistoricalBasesUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/gaztelu_operario/es_def/adjuntos/Oinarriak_Gaztelu_Oper.pdf",
+      "ivapHistoricalBasesSha256": "f38abf78857ff58c2697b49e5c6e28f51570155c3fadd8880d4b4ab2b0d448fa",
+      "ivapHistoricalBasesPages": 16,
+      "gaoUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2022/12/29/c2208030.pdf",
+      "gaoSha256": "54d060ba2974ee1cfe39aaac5dd58bb9a78482afcc18a73f8c5f6256fe74828b",
+      "gaoPages": 23,
+      "boeUrl": "https://www.boe.es/boe/dias/2023/05/29/pdfs/BOE-A-2023-12558.pdf",
+      "boeSha256": "a3671a55e2287e747521065862dbe9307ec4b407b4078290c20ae2595f55fc7d",
+      "boePages": 1,
+      "ivapHistoricalBoeUrl": "https://www.boe.es/boe/dias/2024/05/11/pdfs/BOE-A-2024-9489.pdf",
+      "ivapHistoricalBoeSha256": "173b7e6deb40610930e9b7a51249a0d0d80088f494d32696bfb68f3e94e8e7e7",
+      "ivapHistoricalBoePages": 1,
+      "municipalEmploymentPageUrl": "https://www.gaztelu.eus/eu/lan-eskaintzak",
+      "municipalEmploymentPageSha256": "be9e82f0b7be8c66d92b88838b568ffd01347492fd8ea67e8f10947597e06c9b",
+      "municipalRobotsUrl": "https://www.gaztelu.eus/robots.txt",
+      "municipalRobotsSha256": "ce226a6d296d1051e72feba315bf8531c070820351845ade840370acdfaeb798",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing was verified and connected: the municipal website menu links its Zerbitzu telematikoak entry to the Gipuzkoa electronic office, and the canonical official Gaztelu electronic office (https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?ayto=88, HTTP 200, SHA-256 f0a67dd7f3c16cb34935f1e69971ddb630fab2d344e6da9efe82d73638576b25) identifies Gazteluko Egoitza elektronikoa / Gazteluko Udala and links its EPE-en zerrenda to the Gipuzkoa selection seat for municipality code 088 (HTTP 200, SHA-256 9b32ef8ae99288f6e889cd6f51daf749e7c78d3c04237c656be205df363fc11f). The seat identifies GAZTELU and lists one historical process, 6321: Administrari laguntzailea lan eskeintza. Its official detail page (HTTP 200, SHA-256 d8db5e8df3e921577808f43b636ed42957852ccba6c0e3e6a291c4d25c1ca64f) records the exceptional stabilization call for one half-time interim Auxiliary Administrative post by concurso, the Gipuzkoa bulletin general bases of 29 December 2022, the BOE-A-2023-12558 notice of 29 May 2023, related application/dedication PDFs, provisional and final admitted/excluded lists, and registration period 30/05/2023-26/06/2023. The archived call is closed; no current opening is implied. Official documents verified: the 23-page Gipuzkoa bulletin 246/2022 PDF (HTTP 200, SHA-256 54d060ba2974ee1cfe39aaac5dd58bb9a78482afcc18a73f8c5f6256fe74828b) contains the call resolution and general bases for one Auxiliar Administrativo C2 post (50% dedication, Basque profile 2, ESO graduate requirement) by concurso in turno libre, with a publication-relative 20-working-day application period; the 1-page BOE-A-2023-12558 PDF (HTTP 200, SHA-256 a3671a55e2287e747521065862dbe9307ec4b407b4078290c20ae2595f55fc7d) confirms the one-post Auxiliar Administrativo call and 20-working-day period from the day after BOE publication. The connector does not extract requirements, dates, syllabus or attachments from these documents. The recurring gaztelu portal entry uses the existing municipal-gipuzkoa connector with code 88 and follows process links published on the seat in the future. IVAP public-employment searches filtered by Ayuntamiento de Gaztelu returned HTTP 200: the active query returned IVAP's explicit no-results message (SHA-256 70bb709dccc4f1aaed6ac7dde6606f96c80ba2dda7acf407ac600e45e941a2ff); the all-time query returned one closed historical record, Operario/a, 1 place, laboral fijo, registration 04/03/2024-03/04/2024 (SHA-256 3a2e4c3ffc96266ee8e739dff0a063d273a90fffac5635be4aed42d5838f7e34). Its official IVAP detail page (HTTP 200, SHA-256 d6ede058bf240df87b8263c42cfb8167d938a55226bc6b3e1929093b2b7ffab3) confirms AYUNTAMIENTO DE GAZTELU, 1 place, certificado de escolaridad or equivalent, compulsory PL1 Basque profile, and links the 16-page official bases PDF (HTTP 200, SHA-256 f38abf78857ff58c2697b49e5c6e28f51570155c3fadd8880d4b4ab2b0d448fa) for the concurso-oposición libre of one 50% laboral Operario post; the official BOE-A-2024-9489 PDF of 11 May 2024 (HTTP 200, 1 page, SHA-256 173b7e6deb40610930e9b7a51249a0d0d80088f494d32696bfb68f3e94e8e7e7) confirms the call and 20-working-day period from the day after BOE publication. No separate IVAP scraper was added because this record is closed and no current opening is shown. The municipal robots.txt (HTTP 200, SHA-256 ce226a6d296d1051e72feba315bf8531c070820351845ade840370acdfaeb798) disallows / for named agents including ChatGPT-User while allowing the reviewed /eu/lan-eskaintzak path for the repository's undici client; the municipal Lan eskaintzak page (HTTP 200, SHA-256 be9e82f0b7be8c66d92b88838b568ffd01347492fd8ea67e8f10947597e06c9b) lists only the historical 29/12/2022 Administrari laguntzailea item and no separate current-call listing. The earlier 2026-12-07 employmentPageReview and November employmentDiscovery/recordEvidence remain partial snapshots; the earlier note that normal TLS validation fails was not reproduced in this certificate-validated review. No current opening, deadline, requirements, syllabus, catalogue call or complete municipal employment coverage is verified."
+    },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-23T09:15:00.000Z",
+      "calls": 1,
+      "sourceIds": [
+        "gaztelu"
+      ],
+      "matching": "Focused live scrape of the Gaztelu selection-seat source; normalized organization name. One observed historical process proves partial presence only, not complete coverage."
     }
   },
   {
