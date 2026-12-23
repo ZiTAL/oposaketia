@@ -6178,16 +6178,17 @@
     "name": "CASTILLONUEVO / GAZTELUBERRI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31071",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "castillonuevo"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da hamabi babesle-izen zehatzekin; hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Castillonuevo edo Gazteluberri aipatzen duen erregistrorik. Udal webgunea, robots.txt, sitemapa eta 2026ko informazio-orria berrikusi dira; abenduaren 12ko agenda-irudiak udal-gaiak biltzen ditu eta ez da enplegu-deialdi berririk ageri. Egoitza elektronikoaren robots.txt-ak /tablondeanuncios baztertzen du oraindik, eta ez dira iragarki-taulako dokumentuak arakatu. Ez da katalogo-fitxarik edo gaur egungo deialdirik gehitu; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Castillonuevo / Gazteluberri"
     ],
@@ -6195,10 +6196,185 @@
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T18:10:51Z",
-      "url": "https://castillonuevo.com/sede-electronica/",
-      "outcome": "municipal-site-verified-notice-board-robots-disallowed",
-      "note": "The municipal website identifies itself as the Castillonuevo/Gazteluberri town hall and links its Sedipualba electronic office, which displays the municipality and P3107000F. Its 2026 information page (https://castillonuevo.com/te-informamos-2026/) includes an image of the 28 February council-session agenda listing a proposed half-time municipal general-services employee hire as item eight (https://castillonuevo.com/wp-content/uploads/2026/02/2026-02-28.jpg). This agenda is not a public application notice and supplies no selection rules, deadline or call documents. The later October and December agenda images concern council business, not an employment call; the website sitemap does not establish complete employment coverage. The electronic office's robots.txt still disallows /tablondeanuncios, so board notices and documents were not reviewed. No public employment call with official documents was verified and no scraper or catalogue record was added. Existing bon-local monitoring covers recent BON section 2.1 notices only. Direct employment coverage remains pending; zero matching catalogue records do not prove that no vacancies exist."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "castillonuevo"
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "3a1fd5a32ee3468d01283a2a1dccda6ff5ebeca6308e5ab72560de7435515647",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "13687b26441cf0fd8d0ac627c905c2735bcb89a0bdfe9c5c122409942e089236",
+      "ivapSearchVariants": [
+        {
+          "label": "CASTILLONUEVO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3a1fd5a32ee3468d01283a2a1dccda6ff5ebeca6308e5ab72560de7435515647",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "13687b26441cf0fd8d0ac627c905c2735bcb89a0bdfe9c5c122409942e089236",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "62eb761b4d6d585ee889910503c05890e77757c566c915ea0b72eed970b411c1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4eef735cf4a62b7726399546e33e800a4d5ebbd09f8279179ac8f65489e2bc89",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CASTILLONUEVO / GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO%20%2F%20GAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bd6521c32668a93248255abd319a89c0970a9613b94a4ab97aff12d8de71d03e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO%20%2F%20GAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e6900f3cb0e358d69aaa44b83e5d15d19e34ea124577467345e069c3a93ba709",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CASTILLONUEVO/GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO%2FGAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d459cea55cd2f3998c468fac4b7b35a8134682214e7b7d73b7aa4dc96e5914c1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO%2FGAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "afb20f596b4f735a3186f781f8de5a130bd1203dce8161cc7fdb23cc34672f04",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CASTILLONUEVO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "eafff85d7248338aabf2e844ff49ab8d09bbc3a00d1dee8b34d68b6599dc577b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASTILLONUEVO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5b55d3606c3dc443c7716738fca4071be3ca860d409f415acd33128c759ea3a5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "881754869cf44f6f07c9c59f5f1a789dff833d3ffd5d751ea32259edf4339674",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "907de65f4081a43249e11051253ec140794a2b4b44e2c6df560c30c0fc914492",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CASTILLONUEVO / GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASTILLONUEVO%20%2F%20GAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "215a00b5f4764fdfaef0e720f9bd6df3a4df119a49c1aea322bfbededa4039a5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASTILLONUEVO%20%2F%20GAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "45a4191a5d28e4ae6dee53361bba233b3284355ba9cc97b0a7668034defaf7d7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE CASTILLONUEVO/GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASTILLONUEVO%2FGAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d96a0a55b785996dc2a319f9e9327790333439cb49c0ce897da3c158092b9ea5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20CASTILLONUEVO%2FGAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "272ed00cf0e47fa5c7d628ee8ba285135c5746f42f8e485ecbb16cefbf96329a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "CASTILLONUEVOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7f59c9470a19435e542cac5c3172b6b2172d6883af3b2662754b60ffaf5cf5e3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c14b9c0bd1f4271f28f2019a20ab839330cb57b531ebf8b1b0af585330674a5e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GAZTELUBERRIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GAZTELUBERRIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6c2bd8c514bf9b3af372c40faa90d424c9aebfa819274c81ebfcbc9b802072dc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GAZTELUBERRIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4d47e08979edd7d78d6b939a99f95f55fe5059f4479303d0827bae9c26bbe0a6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE CASTILLONUEVO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "da2120e68391821b796563fcf89d8309132af4c86fea00effa5959a934b249b6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20CASTILLONUEVO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c101a2098e690706d378d38c7af2e494d014bbfee32f9789a5d317bf564ac0c0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE GAZTELUBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GAZTELUBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "616b86e7fcbe7a14b2b9ee27eb317961a0bd59711aad602e26c270f14226e498",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GAZTELUBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "71c3049ddf112adaad56b0390a75853b823e234618220b08891f5a8d5dc6a162",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "municipalHomepageUrl": "https://castillonuevo.com/",
+      "municipalHomepageSha256": "d53b2b1bde39cba2fa56e01a59ed9d278c2fafe834acd0c172b3c69616a7746c",
+      "municipalRobotsUrl": "https://castillonuevo.com/robots.txt",
+      "municipalRobotsSha256": "a8902407e10c4ddfc7cdc7923cfcad7bcb12bf8730d2e9af1da1ea5f958f07a1",
+      "municipalSitemapUrl": "https://castillonuevo.com/sitemap.xml",
+      "municipalSitemapSha256": "e4d6a144e015ceea7cf919c65d64541bde96d4d5f8dafdc464545a98303711d3",
+      "municipalSitemapUrlCount": 35,
+      "municipalInfoPageUrl": "https://castillonuevo.com/te-informamos-2026/",
+      "municipalInfoPageSha256": "4746d977d45854a6c6f7aca2a70a80b3dbe3d149cf066c4702e4cbfa10d5d455",
+      "municipalSedeRobotsUrl": "https://castillonuevo.sedipualba.es/robots.txt",
+      "municipalSedeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "priorReview": "2026-12-20T18:10:51Z (municipal-site-verified-notice-board-robots-disallowed): The municipal website identifies itself as the Castillonuevo/Gazteluberri town hall and links its Sedipualba electronic office, which displays the municipality and P3107000F. Its 2026 information page (https://castillonuevo.com/te-informamos-2026/) includes an image of the 28 February council-session agenda listing a proposed half-time municipal general-services employee hire as item eight (https://castillonuevo.com/wp-content/uploads/2026/02/2026-02-28.jpg). This agenda is not a public application notice and supplies no selection rules, deadline or call documents. The later October and December agenda images concern council business, not an employment call; the website sitemap does not establish complete employment coverage. The electronic office's robots.txt still disallows /tablondeanuncios, so board notices and documents were not reviewed. No public employment call with official documents was verified and no scraper or catalogue record was added. Existing bon-local monitoring covers recent BON section 2.1 notices only. Direct employment coverage remains pending; zero matching catalogue records do not prove that no vacancies exist.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels CASTILLONUEVO, GAZTELUBERRI, CASTILLONUEVO / GAZTELUBERRI, CASTILLONUEVO/GAZTELUBERRI, AYUNTAMIENTO DE CASTILLONUEVO, AYUNTAMIENTO DE GAZTELUBERRI, AYUNTAMIENTO DE CASTILLONUEVO / GAZTELUBERRI, AYUNTAMIENTO DE CASTILLONUEVO/GAZTELUBERRI, CASTILLONUEVOKO UDALA, GAZTELUBERRIKO UDALA, UDALA DE CASTILLONUEVO and UDALA DE GAZTELUBERRI. All twelve active queries (rrhhEndDate.GTE.TODAY) and all twelve all-time queries returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") rather than an explicit no-results message or records; URLs and SHA-256 snapshots are in ivapSearchVariants (main active SHA-256 3a1fd5a32ee3468d01283a2a1dccda6ff5ebeca6308e5ab72560de7435515647, main all-time SHA-256 13687b26441cf0fd8d0ac627c905c2735bcb89a0bdfe9c5c122409942e089236). They are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring castillonuevo source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates municipal identity, rejects other entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no row mentioning Castillonuevo or Gazteluberri. The municipal website homepage (HTTP 200; SHA-256 d53b2b1bde39cba2fa56e01a59ed9d278c2fafe834acd0c172b3c69616a7746c), robots.txt (HTTP 200; SHA-256 a8902407e10c4ddfc7cdc7923cfcad7bcb12bf8730d2e9af1da1ea5f958f07a1), sitemap.xml (HTTP 200; 35 URLs; SHA-256 e4d6a144e015ceea7cf919c65d64541bde96d4d5f8dafdc464545a98303711d3) and 2026 information page (HTTP 200; SHA-256 4746d977d45854a6c6f7aca2a70a80b3dbe3d149cf066c4702e4cbfa10d5d455) were rechecked; the 12 December agenda image contains council business and no new employment call appears. The electronic office robots.txt still returns HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, so board notices and documents were not reviewed. The prior 2026-12-20 municipal review remains preserved in priorReview. The municipality becomes connected-partial; complete municipal employment coverage is not established; no current call, requirements, syllabus, catalogue fixture or municipal website scraper was added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -6212,7 +6388,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CASTILLONUEVO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-072",
