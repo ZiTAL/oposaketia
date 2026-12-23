@@ -1450,16 +1450,17 @@
     "name": "ANUE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31017",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "anue"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ANUE, AYUNTAMIENTO DE ANUE, ANUEKO UDALA, ANUE / ANUE, AYUNTAMIENTO DE ANUE / ANUE, VALLE DE ANUE eta UDALA DE ANUE babesle-izen zehatzekin; zazpi kontsulta aktiboek eta denbora osokoek IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginazio gabe. Udal webgunea HTTP bidez eskuragarri dago (HTTPS ziurtagiri-errorea); Convocatorias y Avisos orriak 2022ko egonkortze-prozesuko hiru plaza historikoen (bi garbiketa eta zerbitzu anitzeko bat, E maila, %10eko lanaldia) deialdia lotzen du BON 2022/225/0ko oinarriekin, eta 2023ko izendapenek prozesua amaituta dagoela erakusten dute. Ez da gaurko deialdirik eta ez da udal-enplegu estaldura osoa frogatzen.",
     "aliases": [
       "Anue"
     ],
@@ -1473,11 +1474,131 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T16:18:54Z",
-      "url": "https://anue.es/",
-      "outcome": "official-site-inaccessible-no-call-verified",
-      "note": "The directory-listed anue.es and www.anue.es could not be verified over HTTPS: certificate verification failed, the proxy presented a Bad Server Certificate and its diagnostic response was HTTP 403; a direct connection timed out. The site's robots.txt and selection documents could not be reviewed. The indexed official BON 63/2026 summary lists Anue's 2026 staffing plan and budget approval under local notices (2.2), while its local selection section (2.1) lists Etxarri Aranatz, not Anue. The BON page itself also could not be retrieved directly. A staffing plan is not a recruitment call, and this single indexed issue is not a full archive search. No Anue call together with official selection documents was verified; keep direct coverage pending without inferring absence of vacancies.",
-      "bulletinSummaryUrl": "https://bon.navarra.es/es/inicio/-/sumario/2026/63"
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "anue"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "05fb1735526cd5cb1d48bd1e665f929a4afdb79c43599637154b71ce7deceb09",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "eece0d6b140ae2099ef99e162f1960c3b1a527159ae10896d42aae8a9fb1c8ee",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ANUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "05fb1735526cd5cb1d48bd1e665f929a4afdb79c43599637154b71ce7deceb09",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eece0d6b140ae2099ef99e162f1960c3b1a527159ae10896d42aae8a9fb1c8ee",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9b602091fa8306d6b81c84a10538e08295777d94d972bba77ee0c9239e0bd857",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "78b3b15c79e6e516ac2e3b13be27ccefac58b052c1e035b1e114dec3ae54a318",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANUEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0bab070c46407b6e0a1ec9a87236af183606a9bb164dd117fafebeaec1e51197",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "282e55a5b9dcca05610cf6bea5b645ef877893ca5a5c1e8f7cfb11dd1ff9056d",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ANUE / ANUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE%20%2F%20ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "30fcb66a0dba22d29a9510a0a7660b02ece0cda10b0213fb40dda16396305695",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE%20%2F%20ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cb730ee785714a101b5368d17e427289335e8b472d3793f6383a1bfd3a3c48f3",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ANUE / ANUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANUE%20%2F%20ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "baecc6ef438994d135e865de3ec271ef4b9263816f663f700ed009590564fefa",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ANUE%20%2F%20ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "11a4faf24348e28b7e6e18586cd08f29746d5b1b1d43dd31e0316aeaa7a6bb0c",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VALLE DE ANUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.VALLE%20DE%20ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "31d68a2402a18435ac96d71f02ec1a986baa26b12e4d05bc1d043b15dd1ff6eb",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.VALLE%20DE%20ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "184b3b0396897c226f163fa8d266611ebce74485567d39ef31e74c8ffd9d81e3",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ANUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0a38e4e81994744ebc9ab7d1a14bf9fcbf3d1ecf8f9742ed332a8692f1fecd06",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ANUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6193656ca9f57afc868f78fc8eb2cc7e11f5131d0b6c71a39128b5c8e7cec119",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "http://anue.es/",
+      "municipalHomepageSha256": "d189ddd3e3cd0f40d853b5a0c43aba893f9fa50ca39ce9aeb9ac8a620badb9ad",
+      "municipalRobotsUrl": "http://anue.es/robots.txt",
+      "municipalRobotsSha256": "8cf0c50ffb9a36b5baabfa1f0c0fd69e0b33246896885dae6d6fa18ed51314eb",
+      "municipalConvocatoriasUrl": "http://anue.es/ayuntamiento/convocatorias-y-avisos/",
+      "municipalConvocatoriasSha256": "ce0ec2f9aecb73cc02c5ee8f5ec9551000729ffebda7fc7ea8bee6f233802366",
+      "municipalPagesFeedSha256": "84e3ec89d1c96a87af9f234605f86e4ad698dc88dc7dd7e4a47cc128c5e00ca3",
+      "municipalPostsFeedSha256": "f25c54c5a1eb31f703c6d05494e75e74820f8b90d4ea7b9ebd07bc276e28d50a",
+      "officialHistoricalCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/0",
+      "officialHistoricalCallSha256": "6e8185e87b0b9f1fde16d8149c71854f3834f51ad995270a50e1b8e3bfd2dcfa",
+      "municipalHistoricalCallPdfUrl": "http://anue.es/wp-content/uploads/2023/01/CONVOCATORIA_PROVISION_VACANTES.pdf",
+      "municipalHistoricalCallPdfSha256": "360cccfd825f4bc0824c5c217b565b9c94baf7db1a29aa8aaae778d9d014a5bb",
+      "municipalHistoricalElectionUrl": "http://anue.es/wp-content/uploads/2023/02/elecci%C3%B3n-vacantes.pdf",
+      "municipalHistoricalElectionSha256": "bec393afcd8723149c69941aa1403b828a242a77a1fddb0d62090616eb3c98ce",
+      "municipalHistoricalAppointmentUrl": "http://anue.es/wp-content/uploads/2023/02/NOMBRAMIENTO-DE-EMPLEADAS-DEL-AYUNTAMIENTO-DE-ANUE-CONFORME-A-LA-CONVOCATORIA-EXTRAORDINARIA-PARA-LA-REDUCCI%C3%93N-DE-LA-TEMPORALIDAD-.docx",
+      "municipalHistoricalAppointmentSha256": "b753c98aa7670cf51b70bf64cf04a416267710363a34fa28dd506b06a6b75155",
+      "verifiedHistoricalMunicipalDocumentUrls": [
+        "http://anue.es/wp-content/uploads/2023/01/CONVOCATORIA_PROVISION_VACANTES.pdf",
+        "http://anue.es/wp-content/uploads/2022/10/ANEXO-II-INSTANCIA-PARA-PARTICIPAR.pdf",
+        "http://anue.es/wp-content/uploads/2022/10/ANEXO_III_AUTOVALORACION_MERITOS.pdf",
+        "http://anue.es/wp-content/uploads/2023/01/TRIBUNAL_VALORACION_CONCURSO_DE_MERITOS.pdf",
+        "http://anue.es/wp-content/uploads/2023/01/LISTA_DEFINITIVA_ESTABILIACION.pdf",
+        "http://anue.es/wp-content/uploads/2023/02/LISTADO-CALIFICACI%C3%93N-MERITOS-PROVISIONALES.pdf",
+        "http://anue.es/wp-content/uploads/2023/02/LISTADO-CON-LA-VALORACI%C3%93N-DEFINITIVA-DE-MERITOS-.pdf",
+        "http://anue.es/wp-content/uploads/2023/02/elecci%C3%B3n-vacantes.pdf",
+        "http://anue.es/wp-content/uploads/2023/02/NOMBRAMIENTO-DE-EMPLEADAS-DEL-AYUNTAMIENTO-DE-ANUE-CONFORME-A-LA-CONVOCATORIA-EXTRAORDINARIA-PARA-LA-REDUCCI%C3%93N-DE-LA-TEMPORALIDAD-.docx"
+      ],
+      "verifiedHistoricalBonNoticeUrls": [
+        "https://bon.navarra.es/es/anuncio/-/texto/2022/225/0"
+      ],
+      "municipalBonNoticeUrl": "https://bon.navarra.es/es/boletin/-/sumario/2022/225",
+      "electronicOfficeUrl": "https://anue.sedelectronica.es/",
+      "electronicOfficeRobotsUrl": "https://anue.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeSha256": "d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f",
+      "priorReview": "2026-11-28: anue.es and www.anue.es failed HTTPS certificate verification through the proxy (Bad Server Certificate; HTTP 403 diagnostic) and direct connections timed out, so the site, robots.txt and selection documents were not reviewed; the indexed BON 63/2026 summary showed Anue's 2026 staffing plan and budget approval, not a recruitment call. 2026-12-20: anue.es and www.anue.es still failed HTTPS validation and returned HTTP 403 with certificate validation disabled; BON 61/2026 published Mancomunidad de Servicios Sociales de Base de Ultzama bases allowing member municipalities including Anue to use the resulting list for temporary hiring, and BON 224/2026 recorded an appointment to that mancomunidad post, but the employer was the mancomunidad, not Anue municipality. No direct Anue call was verified in those reviews.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by seven exact sponsor labels ANUE, AYUNTAMIENTO DE ANUE, ANUEKO UDALA, ANUE / ANUE, AYUNTAMIENTO DE ANUE / ANUE, VALLE DE ANUE and UDALA DE ANUE. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 05fb1735526cd5cb1d48bd1e665f929a4afdb79c43599637154b71ce7deceb09, 9b602091fa8306d6b81c84a10538e08295777d94d972bba77ee0c9239e0bd857, 0bab070c46407b6e0a1ec9a87236af183606a9bb164dd117fafebeaec1e51197, 30fcb66a0dba22d29a9510a0a7660b02ece0cda10b0213fb40dda16396305695, baecc6ef438994d135e865de3ec271ef4b9263816f663f700ed009590564fefa, 31d68a2402a18435ac96d71f02ec1a986baa26b12e4d05bc1d043b15dd1ff6eb and 0a38e4e81994744ebc9ab7d1a14bf9fcbf3d1ecf8f9742ed332a8692f1fecd06 respectively), so no current call or absolute deadline is verified. All seven all-time queries returned HTTP 200 with the same explicit no-results message, zero records and no pagination (SHA-256 eece0d6b140ae2099ef99e162f1960c3b1a527159ae10896d42aae8a9fb1c8ee, 78b3b15c79e6e516ac2e3b13be27ccefac58b052c1e035b1e114dec3ae54a318, 282e55a5b9dcca05610cf6bea5b645ef877893ca5a5c1e8f7cfb11dd1ff9056d, cb730ee785714a101b5368d17e427289335e8b472d3793f6383a1bfd3a3c48f3, 11a4faf24348e28b7e6e18586cd08f29746d5b1b1d43dd31e0316aeaa7a6bb0c, 184b3b0396897c226f163fa8d266611ebce74485567d39ef31e74c8ffd9d81e3 and 6193656ca9f57afc868f78fc8eb2cc7e11f5131d0b6c71a39128b5c8e7cec119 respectively), so no IVAP historical record was verified. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring anue source reads only the permitted first public results page for each of the seven sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as concejos and mancomunidades. The directory-listed municipal site is reachable over plain HTTP: http://anue.es/ returned HTTP 200 (SHA-256 d189ddd3e3cd0f40d853b5a0c43aba893f9fa50ca39ce9aeb9ac8a620badb9ad), while https://anue.es/ and https://www.anue.es/ still failed TLS certificate validation through the proxy and returned HTTP 403 with validation disabled. Its robots.txt returned HTTP 200 (SHA-256 8cf0c50ffb9a36b5baabfa1f0c0fd69e0b33246896885dae6d6fa18ed51314eb) and permits public paths, disallowing only /wp-admin/. The WordPress pages API returned HTTP 200 with 20 pages (SHA-256 84e3ec89d1c96a87af9f234605f86e4ad698dc88dc7dd7e4a47cc128c5e00ca3) and the posts API returned only two non-employment posts (SHA-256 f25c54c5a1eb31f703c6d05494e75e74820f8b90d4ea7b9ebd07bc276e28d50a). The official municipal Convocatorias y Avisos page returned HTTP 200 (SHA-256 ce0ec2f9aecb73cc02c5ee8f5ec9551000729ffebda7fc7ea8bee6f233802366) and links the 2022 extraordinary stabilization call documents. Official BON 225/2022 extraordinary (14 November 2022) article L2214712 returned HTTP 200 (SHA-256 6e8185e87b0b9f1fde16d8149c71854f3834f51ad995270a50e1b8e3bfd2dcfa) and publishes Resolution 2/11-2022 of 4 November 2022 and full bases for three level-E laboral posts filled by concurso de méritos: one servicios múltiples at 10% jornada and two limpieza at 10% jornada (Ayuntamiento Anue and Centro de Salud Anue); euskera is a merit, Spanish nationality and no sexual-offence conviction requirements apply, and base 4.2 sets a 15-calendar-day application period from the day after BON publication without stating an absolute end date. The BON Annex I does not show a qualification row despite base 3.1.c referring to it. The linked 14-page municipal call PDF returned HTTP 200 (SHA-256 360cccfd825f4bc0824c5c217b565b9c94baf7db1a29aa8aaae778d9d014a5bb) but is scanned without a text layer, so no requirements were extracted from it; the municipal election notice (HTTP 200, SHA-256 bec393afcd8723149c69941aa1403b828a242a77a1fddb0d62090616eb3c98ce) records the 22 February 2023 election act and asks selected candidates for a school certificate copy; the 23 February 2023 appointment resolution (municipal DOCX HTTP 200, SHA-256 b753c98aa7670cf51b70bf64cf04a416267710363a34fa28dd506b06a6b75155) appoints the three employees, so the historical process is complete. The remaining municipal annexes, tribunal, provisional/definitive lists and election documents were retrieved HTTP 200 and hashed. The electronic-office domain returned the generic Sede Electrónica Indeterminada page and its robots.txt (HTTP 200, SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only /, /info and /info.0, so the notice board was not crawled. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The anue connector covers only future IVAP-published calls under those seven exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "employmentReview": {
       "reviewedAt": "2026-12-20T10:11:19Z",
@@ -1498,7 +1619,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ANUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-018",
