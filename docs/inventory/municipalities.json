@@ -4,16 +4,17 @@
     "name": "ABÁIGAR",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31001",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "abaigar"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ABÁIGAR, ABAIGAR, AYUNTAMIENTO DE ABÁIGAR eta AYUNTAMIENTO DE ABAIGAR babesle-izen zehatzekin: lau kontsulta aktiboek IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe; denbora osoko ABÁIGAR kontsultak 2017ko Bake Epaile ordezkoko deialdi historiko itxi bakarra erakusten du, eta beste hirurek ez dute emaitzarik. Udal webgunea eta egoitza elektronikoa denbora-mugagatik ez dira eskuragarri egon berrikuspenean; aurreko 2026-11-27ko berrikuspenak dio udal-atariak ez duela enplegu-atalik eta egoitzako /info eta /info.0 bideek elkarri 302 birbideratzeak ematen dizkietela. 2022ko idazkaritza-partekatuko deialdi historikoa eta haren izendapena jada erregistratuta zeuden; horrek ez du udal-enplegu estaldura osoa frogatzen.",
     "aliases": [
       "Abáigar"
     ],
@@ -26,10 +27,73 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-27T11:18:30Z",
-      "url": "https://www.abaigar.es/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The municipal home page and Ayuntamiento pages were retrieved directly (HTTP 200). Their visible navigation has no employment or selection section. The home page links to abaigar.sedelectronica.es, but direct requests to /info and /info.0 returned reciprocal HTTP 302 redirects, preventing notice-board verification in this review. A BON search did not verify an Abáigar staff call with official selection documents. Keep direct employment coverage pending; no absence of vacancies is inferred."
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "abaigar"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "a17377f92148a2d163172ac506f12613f5a8b7f026cb4deb4444d93d9a1fe225",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "1ccaf940ce8bf43d6aa45a443f442fea6c1e6fb54c66f04335774738adfa9efa",
+      "ivapAllTimeFirstPageRecordCount": 1,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ABÁIGAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a17377f92148a2d163172ac506f12613f5a8b7f026cb4deb4444d93d9a1fe225",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1ccaf940ce8bf43d6aa45a443f442fea6c1e6fb54c66f04335774738adfa9efa",
+          "allTimeFirstPageRecordCount": 1,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ABAIGAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAIGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9634a115eda8b904c051d442cf035aa7049e4cc26513d05cb01f4482011d8439",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ABAIGAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5c54427f7ca69c2a35aee662fad25e958cc7a35adbfe06a70a051f53d0243477",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ABÁIGAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20AB%C3%81IGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d6f93d737c20e46c46eab637f53c634443284b93d1a5f72452e28fe082a4e5c4",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20AB%C3%81IGAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cabb1fd6f3a4e64b410cf184e938ab5801e9185f2fe2bb8dd98afb1116c70603",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ABAIGAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAIGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "74c48b71034ce0785db05e2805ad3a65536931f445dc131ada3266b649069c1a",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ABAIGAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cdcf3fb3e16927bdfe6686fd7e649834e134003cb167ef8e2ac5296813fa7ca8",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialHistoricalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-sustituto-de-abaigar/webivap00-a3lanesk/es/",
+      "officialHistoricalCallSha256": "fcacde833e0e1323a10bf60129fbfcde48b3124c9a8227c1f1ecbb94e359bf3c",
+      "officialHistoricalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/88/9",
+      "municipalHomepageUrl": "https://www.abaigar.es/",
+      "electronicOfficeUrl": "https://abaigar.sedelectronica.es/info.0",
+      "electronicOfficeRobotsUrl": "https://abaigar.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "priorReview": "2026-11-27: municipal home page and Ayuntamiento pages returned HTTP 200 with no employment or selection section; electronic office /info and /info.0 returned reciprocal HTTP 302 redirects, so the notice board was not verified; no municipal staff call with official selection documents was verified. 2026-12-20: BON 262/2022 Resolution 680/2022 and BON 118/2025 Resolution 184/2025 verified a historical shared Secretaría process for Ancín/Abaigar/Murieta administered by Navarra, not a direct municipal call.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by four exact sponsor labels ABÁIGAR, ABAIGAR, AYUNTAMIENTO DE ABÁIGAR and AYUNTAMIENTO DE ABAIGAR. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 a17377f92148a2d163172ac506f12613f5a8b7f026cb4deb4444d93d9a1fe225, 9634a115eda8b904c051d442cf035aa7049e4cc26513d05cb01f4482011d8439, d6f93d737c20e46c46eab637f53c634443284b93d1a5f72452e28fe082a4e5c4 and 74c48b71034ce0785db05e2805ad3a65536931f445dc131ada3266b649069c1a respectively), so no current call or absolute deadline is verified. The all-time ABÁIGAR query returned HTTP 200 (SHA-256 1ccaf940ce8bf43d6aa45a443f442fea6c1e6fb54c66f04335774738adfa9efa) with one closed historical record and no pagination: 'Juez de Paz sustituto de Abáigar.', offerer ABÁIGAR (Navarra), Nº Plazas 1, closed application window 10/05/2017-26/05/2017. Its official IVAP detail page returned HTTP 200 (SHA-256 fcacde833e0e1323a10bf60129fbfcde48b3124c9a8227c1f1ecbb94e359bf3c), confirming ¿Quién oferta? ABÁIGAR, Plaza Juez de Paz sustituto de Abáigar, Puesto Juez de Paz, Nº Plazas 1, and the Presencial requirement stating that applications must be filed at municipal offices within 15 business days from the day after publication in the Boletín Oficial de Navarra with a DNI photocopy, profession, postal address and capacity/compatibility declaration. Its BASES link upgrades to the historical navarra.es BON 2017/88/9 URL, which redirects to https://bon.navarra.es/es/anuncio/-/texto/2017/88/9; that notice returned HTTP 200 and publishes the Pleno agreement of 30 March 2017, signed in Abaigar on 11 April 2017, calling for election of Juez de Paz sustituto under the same 15-business-day municipal application period and adding that if nobody applies the Corporation may elect freely. The call is historical and closed and contains no selection syllabus. The all-time ABAIGAR, AYUNTAMIENTO DE ABÁIGAR and AYUNTAMIENTO DE ABAIGAR queries returned HTTP 200 (SHA-256 5c54427f7ca69c2a35aee662fad25e958cc7a35adbfe06a70a051f53d0243477, cabb1fd6f3a4e64b410cf184e938ab5801e9185f2fe2bb8dd98afb1116c70603 and cdcf3fb3e16927bdfe6686fd7e649834e134003cb167ef8e2ac5296813fa7ca8 respectively) with the same explicit no-results message, zero records and no pagination. Tested variants ABÁIGAR / ABAIGAR, ABAIGAR / ABÁIGAR, ABÁIGARKO UDALA, ABAIGARKO UDALA, ABÁIGAR (NAVARRA) and ABIGAR (NAVARRA) returned no records in active or all-time queries. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring abaigar source reads only the permitted first public results page for each of the four sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Concejo de Abáigar. The directory-listed municipal site returned connection timeouts on 2026-12-23 for both https://www.abaigar.es/ and http://www.abaigar.es/, so its home page could not be re-read in this review; the electronic office /info and /info.0 timed out after redirects. The electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, so the notice board was not crawled. The prior 2026-11-27 municipal review remains a partial historical snapshot. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The abaigar connector covers only future IVAP-published calls under those four exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
     },
     "employmentReview": {
       "reviewedAt": "2026-12-20",
@@ -52,7 +116,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AB%C3%81IGAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-002",
