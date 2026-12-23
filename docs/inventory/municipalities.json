@@ -3115,16 +3115,17 @@
     "name": "ARTAZU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31039",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "artazu"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-23ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da ARTAZU, AYUNTAMIENTO DE ARTAZU, ARTAZUKO UDALA, ARTAZU / ARTAZU, AYUNTAMIENTO DE ARTAZU / ARTAZU eta UDALA DE ARTAZU babesle-izen zehatzekin: sei kontsulta aktiboek eta sei denbora osoko kontsultek IVAPen emaitzik ezaren mezu berariazkoa eman zuten, zero erregistro eta paginaziorik gabe, beraz ez dago IVAPeko deialdi aktibo edo historikorik egiaztatuta. Udal webgunea HTTP bidez bakarrik dago eskuragarri (HTTPS-k konexioa berrezartzen du); WordPress orri/posta APIek 74 orri eta 64 post zerrendatzen dituzte, eta enpleguarekin loturiko orri bakarra («Proceso extraordinario de estabilización y consolidación de empleo temporal») oraindik izenburu hutsekoa da, deialdi-testu, oinarri edo dokumentu-estekarik gabe. Egoitza elektronikoaren hasierak Artazu identifikatzen du eta iragarki-taulari lotzen dio, baina /info.0 bideek 404 ematen dute eta robots.txt fitxategiak /tablondeanuncios eta /firma baztertzen ditu, beraz iragarki-taula ez zen arakatu. Gaur egungo udal-deialdirik edo katalogo-fitxarik ez da gehitu; estaldura partziala da.",
     "aliases": [
       "Artazu"
     ],
@@ -3151,15 +3152,112 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-29T12:19:34Z",
-      "url": "http://www.artazu.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "official-employment-page-without-verifiable-call-documents",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "artazu"
+      ],
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "f1c343e72916f2f3eadfc863e384b344f719f404d983ac046fc53844b8ba2095",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "1a993367e8051c885ab9acc5473cd8d25564305dac1062b2762f58c0b5d6a794",
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ARTAZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f1c343e72916f2f3eadfc863e384b344f719f404d983ac046fc53844b8ba2095",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1a993367e8051c885ab9acc5473cd8d25564305dac1062b2762f58c0b5d6a794",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARTAZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3aea46f12e489dbad8cfa8b7947eea68e971091db736b4a1c67cda197bfc51d3",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARTAZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "59a8247d4abca0e7221d413ed414745dbb544db180cbf7ad50af74c1b6357c34",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARTAZUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5c9d955fe0f21934f87c54500ae93c7d8060ac02f5744b2cb3f5e39ab538ffe3",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e665b4d31b99abc4a0ebbe7ce4605246ef6600b9a31be9f5ef0619db2685934a",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ARTAZU / ARTAZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU%20%2F%20ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "abc02e0544f4c9d09185eb121d22584bb9eb2908c34dab08176f40ba84cd1bbb",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU%20%2F%20ARTAZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e97364f17368aef9fe391a314f91352fc57286443254695198e90bed93e8149c",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ARTAZU / ARTAZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARTAZU%20%2F%20ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "40f58e3fb218b42893b3815a6f66041dd5d559d9de23bfd7164b634db9066155",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ARTAZU%20%2F%20ARTAZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a3207a29bb944ed5434b48461fe00141ed3ece6bdd17139098784d35b7317c0c",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ARTAZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9d11d976b88b84061466439eedf9b4b878b6d4c433d7b00171389d799de3257b",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ARTAZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "25c2b5cfd81bd0bcf29a3200b2eda9bdc6d709aa8abadcffbb90877c8b2ed25a",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "municipalHomepageUrl": "http://www.artazu.es/",
+      "municipalHomepageSha256": "868757c179a616e31343018e1a6926d1c983e7eb74e9853d1a5ab3c15d444f9c",
+      "municipalRobotsUrl": "http://www.artazu.es/robots.txt",
+      "municipalRobotsSha256": "bc80742702a81c39ec49195a139cfa7ec16189201aeea9f61ec1174bd08f97f6",
+      "municipalPageSitemapUrl": "http://www.artazu.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "2d7cfad121348b5190a24e31fcf1d40eddac1fa753390c7a62cfb1fc173ffbf5",
+      "municipalPageSitemapUrlCount": 74,
+      "municipalPostSitemapUrl": "http://www.artazu.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "4e1b82e4afc9a8a9cd50df9e130b0c4609ba858968ab9cee3944ab6edd5a7a5e",
+      "municipalPostSitemapUrlCount": 65,
+      "municipalPagesFeedUrl": "http://www.artazu.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesFeedSha256": "04ab8cbe9866f44c3ed61af026ebbf836faf76c32667a090d30e7bb02fea49d0",
+      "municipalPagesFeedCount": 74,
+      "municipalPostsFeedUrl": "http://www.artazu.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsFeedSha256": "bbe83ea3b2985404a0ecc5ea6ba412015ab076d1e03e1edcc000948e946f314f",
+      "municipalPostsFeedCount": 64,
+      "municipalTransparencyPageUrl": "http://www.artazu.es/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalTransparencyPageSha256": "c76b4d216766318e162b55c89016725e60d828f998d1add3ab6e5007b6780615",
+      "electronicOfficeUrl": "https://sedeelectronica.artazu.es/",
+      "electronicOfficeSha256": "1916539f3accc10c188460155820ef5909eef3400cd06db058f41b70a616ad1a",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.artazu.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
       "entityRecordUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=0390000",
-      "websiteSitemapUrl": "http://www.artazu.es/page-sitemap.xml",
-      "officeUrl": "https://sedeelectronica.artazu.es/",
-      "officeRobotsUrl": "https://sedeelectronica.artazu.es/robots.txt",
-      "note": "The Navarra local-entity record identifies Artazu as a municipality, NIF P3103900A, and lists www.artazu.es. Its municipal homepage, robots.txt, page sitemap and transparency page were retrieved over HTTP (200); HTTPS requests to www.artazu.es reset the connection in this environment. The sitemap identifies an extraordinary temporary-employment stabilization page, but its retrieved body contains no call text, selection bases or document links. The electronic-office homepage identifies Artazu and links to its notice board; its robots.txt (200, retrieved with local TLS verification disabled) expressly disallows /tablondeanuncios, so no notices or documents there were crawled. A staff call together with authenticated official selection documents was not verified. Keep direct coverage pending without a scraper or catalogue record. This bounded review does not establish vacancy absence or complete municipal/BON coverage."
-    }
+      "priorReview": "2026-11-29T12:19:34Z: The Navarra local-entity record identifies Artazu as a municipality, NIF P3103900A, and lists www.artazu.es. Its municipal homepage, robots.txt, page sitemap and transparency page were retrieved over HTTP (200); HTTPS requests to www.artazu.es reset the connection in this environment. The sitemap identifies an extraordinary temporary-employment stabilization page, but its retrieved body contains no call text, selection bases or document links. The electronic-office homepage identifies Artazu and links to its notice board; its robots.txt (200, retrieved with local TLS verification disabled) expressly disallows /tablondeanuncios, so no notices or documents there were crawled. A staff call together with authenticated official selection documents was not verified. Keep direct coverage pending without a scraper or catalogue record. This bounded review does not establish vacancy absence or complete municipal/BON coverage.",
+      "note": "Coverage follow-up on 2026-12-23. A previously missed reusable official listing is now connected: the official IVAP public-employment search filtered by six exact sponsor labels ARTAZU, AYUNTAMIENTO DE ARTAZU, ARTAZUKO UDALA, ARTAZU / ARTAZU, AYUNTAMIENTO DE ARTAZU / ARTAZU and UDALA DE ARTAZU. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with IVAP's explicit no-results message, zero records and no pagination controls (SHA-256 f1c343e72916f2f3eadfc863e384b344f719f404d983ac046fc53844b8ba2095, 3aea46f12e489dbad8cfa8b7947eea68e971091db736b4a1c67cda197bfc51d3, 5c9d955fe0f21934f87c54500ae93c7d8060ac02f5744b2cb3f5e39ab538ffe3, abc02e0544f4c9d09185eb121d22584bb9eb2908c34dab08176f40ba84cd1bbb, 40f58e3fb218b42893b3815a6f66041dd5d559d9de23bfd7164b634db9066155, 9d11d976b88b84061466439eedf9b4b878b6d4c433d7b00171389d799de3257b respectively), so no current call or absolute deadline is verified. Each all-time query returned HTTP 200 with the same explicit no-results message, zero records and no pagination (SHA-256 1a993367e8051c885ab9acc5473cd8d25564305dac1062b2762f58c0b5d6a794, 59a8247d4abca0e7221d413ed414745dbb544db180cbf7ad50af74c1b6357c34, e665b4d31b99abc4a0ebbe7ce4605246ef6600b9a31be9f5ef0619db2685934a, e97364f17368aef9fe391a314f91352fc57286443254695198e90bed93e8149c, a3207a29bb944ed5434b48461fe00141ed3ece6bdd17139098784d35b7317c0c, 25c2b5cfd81bd0bcf29a3200b2eda9bdc6d709aa8abadcffbb90877c8b2ed25a respectively), so no IVAP historical record was verified. The additional tested variant ARTAZU (NAVARRA) also returned zero records in active and all-time queries. IVAP's robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring artazu source reads only the permitted first public results page for each of the six sponsor filters plus permitted detail pages, validates municipal identity and rejects separate entities such as Concejo de Artazu, mancomunidades and other municipalities. The directory-listed municipal site still responds over plain HTTP; https://www.artazu.es/ resets the connection in this environment. http://www.artazu.es/ returned HTTP 200 (SHA-256 868757c179a616e31343018e1a6926d1c983e7eb74e9853d1a5ab3c15d444f9c) and its robots.txt returned HTTP 200 (SHA-256 bc80742702a81c39ec49195a139cfa7ec16189201aeea9f61ec1174bd08f97f6) with no restriction on public pages. Its page sitemap returned HTTP 200 (74 URLs; SHA-256 2d7cfad121348b5190a24e31fcf1d40eddac1fa753390c7a62cfb1fc173ffbf5) and post sitemap returned HTTP 200 (65 URLs; SHA-256 4e1b82e4afc9a8a9cd50df9e130b0c4609ba858968ab9cee3944ab6edd5a7a5e). The WordPress pages API returned HTTP 200 with 74 pages (SHA-256 04ab8cbe9866f44c3ed61af026ebbf836faf76c32667a090d30e7bb02fea49d0) and the posts API returned HTTP 200 with 64 posts (SHA-256 bbe83ea3b2985404a0ecc5ea6ba412015ab076d1e03e1edcc000948e946f314f). No municipal employment notice appears in the posts. The only employment-related page remains the extraordinary temporary-employment stabilization page (HTTP 200; SHA-256 c76b4d216766318e162b55c89016725e60d828f998d1add3ab6e5007b6780615), whose body still contains only its title and no call text, selection bases or document links. The electronic-office homepage at https://sedeelectronica.artazu.es/ returned HTTP 200 (SHA-256 1916539f3accc10c188460155820ef5909eef3400cd06db058f41b70a616ad1a), identifies Artazu and links to its notice board; /info.0 returned HTTP 404. The electronic-office robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and expressly disallows /tablondeanuncios and /firma, so the notice board was not crawled. No current call, current requirements, syllabus or catalogue call was verified or added; the municipality is connected-partial and complete municipal employment coverage is not established. The artazu connector covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.ARTAZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-23"
   },
   {
     "id": "municipality-navarra-040",
