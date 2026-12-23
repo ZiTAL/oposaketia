@@ -142,6 +142,7 @@ import {scrapeBedia} from './scrapers/bedia';
 import {scrapeZalla} from './scrapers/zalla';
 import {scrapeOlaberria} from './scrapers/olaberria';
 import {scrapeAzkoitia} from './scrapers/azkoitia';
+import {scrapeAizarnazabal} from './scrapers/aizarnazabal';
 import {scrapeLaukizCleaner2022} from './scrapers/laukiz-cleaner-2022';
 import {scrapeBakioOperario2026} from './scrapers/bakio-operario-2026';
 import {scrapeLarrabetzuServices2018} from './scrapers/larrabetzu-services-2018';
@@ -884,6 +885,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           zalla:()=>scrapeZalla(client,now,warn),
           olaberria:()=>scrapeOlaberria(client,now,warn),
           azkoitia:()=>scrapeAzkoitia(client,now,warn),
+          aizarnazabal:()=>scrapeAizarnazabal(client,now,warn),
           'abanto-zierbena':()=>scrapeAbantoZierbena(client,now,warn),
           'zierbena-operario-2026':()=>scrapeZierbenaOperario2026(client,now),
           'legazpi-peons-2026':()=>scrapeLegazpiPeons2026(client,now),

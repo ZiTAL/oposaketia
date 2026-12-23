@@ -1,5 +1,65 @@
 # Sektore publikoaren inbentarioaren integrazioa
 
+## Aizarnazabal: udal «Lan eskaintzak» zerrenda ofiziala eta deialdi historikoak (2026-12-23)
+
+2026-12-23ko estaldura-berrikuspenean lehenago enplegu-zerrendarik gisa
+konpondu ez zen [Aizarnazabalgo Udalaren «Lan eskaintzak» zerrenda](https://www.aizarnazabal.eus/eu/lan-eskaintzak)
+HTTP 200 erantzuten du (SHA-256 `5131f8fd06fe5adc9ba17f972bfcc663a7e80c35325eb91f93294b6beef5fd55`).
+Zerrendak hiru enplegu-sarrera historiko eta enpleguari ez dagozkion 2026ko bi
+ordenantza erakusten ditu; konektoreak ordenantza horiek baztertzen ditu eta
+sarrera bakoitzaren fitxa eta PDF ofizialak lotzen ditu. Hiru deialdiak
+itxitakoak dira eta ez dago gaur egungo lanpostu-hutsik baieztatuta:
+
+- **Eraikinetako garbitzaile bat kontratatzea** (2024-04-30): LANBIDEn
+  bitartezko aldi baterako kontratazio-deialdia eta lan-poltsa. Lotutako
+  15 orrialdeko oinarri elebidunek (SHA-256
+  `7e4ab07716fff67026a6357f5bce6ff0fdf10580fcc1a939ca855e652d102e2c`)
+  LANBIDEko iragarkia argitaratu ondorengo 10 eguneko epea aipatzen dute,
+  baina ez dute epe amaierako data absoluturik ematen; beraz, ez da data
+  absoluturik ondorioztatzen.
+- **Gizarte langilea** (2024-01-05): 4 orrialdeko eranskin eskaneatua
+  (SHA-256 `09b28639993560622aa61e2c0330bae92888bbbf9ba9740b6c0db588533bcb5b`)
+  eta behin-behineko puntuaketaren (3 orrialde/SHA-256
+  `a097d69ba190671c93c4ad9ae3e65bd8a026756bff4400a33e918b0dc3e7a18a`)
+  eta behin betiko zerrendaren (3 orrialde/SHA-256
+  `12cff59eae3d87e609ac89ccdcff403b3ecd705ffb69f442e5977153d4f31608`)
+  PDFak lotzen ditu; orriko testuak ez du eskaera-eperik ematen eta
+  eskaneatuek ez dute testurik ateratzeko.
+- **Liburutegirako laguntzaile eta kultura animatzailea** (2023-06-22):
+  %50 lanaldiko lehiaketa-prozesua. Zerrendak LANBIDEko izen-ematea
+  2023-06-05etik 2023-06-16ra adierazten du. 5 orrialdeko oinarri PDFak
+  (SHA-256 `d682405e039d4c6771f65444138496591db059d338f0f618b9e06a6cad3b23c1`)
+  gutxienez Batxilergoa edo erdi mailako Lanbide Heziketa, 3. euskara-maila
+  eta Udalean merezimendu-agiriak ekainaren 19ra arte aurkeztea eskatzen
+  dute; behin-behineko eta behin betiko emaitzen PDFak eskaneatuak dira
+  (2 orrialde bakoitza, SHA-256
+  `35ab6a6d7e5d66b9394239ebf6b68aef43c25545ac1b100671123081d66bff88` eta
+  `a6f929cd3bf8113166be7cdf4a93b910284faddfb013fab5b6d674c05e653eea`).
+
+`aizarnazabal` iturri errepikakorrak zerrenda eta haren fitxak baino ez ditu
+irakurtzen, estekak udalerriko ostalari ofizialera mugatzen ditu, orrialdeko
+deskribapenean berariaz adierazitako izen-emate-epeak baino ez ditu
+erabiltzen, eta ez du plaza-kopururik, titulaziorik, baldintzarik edo
+temariorik PDFtik ateratzen. Estaldura partziala da: ez ditu udal-webguneko
+beste orri batzuk, iragarki-taula, Gipuzkoako hautaketa-egoitza, IVAP, GAO
+edo BOE bakarrik estaltzen. Udal webguneko `robots.txt` fitxategiak (HTTP 200,
+SHA-256 `eab5b362dbdaaec4205fa9451f0d3cd9a906d28d280e92ee170e5641d2ec41c9`)
+ChatGPT-User barne hainbat agente izendatu baztertzen ditu, baina biltegiaren
+bezeroak erabiltzen duen `undici` identitatea ez dago enplegu-zerrendatik
+baztertuta. IVAPen babesle-iragazkiak kontsulta aktiboan zein denbora osokoan
+IVAPen emaitzarik ezaren mezu berariazkoa eman zuen.
+
+[Udal egoitza elektronikoak](https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA003)
+HTTP 200 erantzuten du eta «Listado de OPEs» [Gipuzkoako hautaketa-egoitzako
+003 indizera](https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/003?idioma=eu)
+darama. Indizeak AIZARNAZABAL identifikatzen du, baina bere elementu bakarra
+«Probaprod (Probaprodexp)» proba-placeholderra da (5391 prozesua, 2022ko
+oinarri zaharra) eta haren fitxak aplikazio-errorea ematen du; ez dago deialdi
+errealik bertan, eta ez da egoitza-iturririk konektatu. [2026-08-31ko GAOko
+agiriak](https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/08/31/c2605715.pdf)
+2026ko enplegu publikoaren eskaintza baino ez du onartzen, hautaketa-deialdia
+geroagorako utziz; ez da deialdi ireki gisa zenbatzen.
+
 ## Abaltzisketa: Gipuzkoako hautaketa-egoitzako 001 indizea eta enplegu-modulu hutsa (2026-12-23)
 
 2026-12-23ko estaldura-berrikuspenean lehenago konektatu gabeko [Abaltzisketako udal-egoitza elektronikoak](https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA001) HTTP 200 erantzuten du (SHA-256 `fe7309268fe0013f633c742ff561c63c58da070404eb662f298b74417ad11586`), “Ayuntamiento de Abaltzisketa” identifikatzen du eta “Listado de OPEs” esteka [Gipuzkoako hautaketa-egoitzako 001 udalerri-indizera](https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/001?idioma=eu) darama. Indizeak HTTP 200 erantzuten du (SHA-256 `1b0cd7e89bad2a077ba8ad1e5892e619189ea694611e3600c609e227af9fcbad`), ABALTZISKETA identifikatzen du eta bere “ENPLEGU PUBLIKOAREN ESKAINTZA” ataleko panela hutsik dago, deialdi edo dokumenturik gabe. `abaltzisketa` ataria `municipalPortals` fitxategian erregistratu da (`code: '1'`, udal-egoitza elektronikoaren URLarekin), eta lehendik dagoen `municipal-gipuzkoa` konektoreak udalerria, kodea eta enplegu-modulu hutsa egiaztatzen ditu; etorkizunean indizean ageri diren prozesu-estekak automatikoki bilduko ditu. Ez dago gaur egungo deialdi edo eperik baieztatuta. IVAPeko enplegu publikoko bilaketak Ayuntamiento de Abaltzisketa iragazita HTTP 200 erantzun zuen bai epemuga aktiboko bai denbora osoko kontsultetan, baina bietan IVAPen emaitzik ezaren berariazko mezua eman zuen (SHA-256 `19701735154990e79eff0a8483591ad2ca0229af5717924d7cdf8f63a0e44442` eta `9ad8276dc780acf219ee1f31a15a5822c91433b51c6a2f48872f8f2a445b149d`), beraz ez dago IVAPeko erregistrorik gehitzeko. Udal webguneak TLS ziurtagiriaren egiaztatze-errorea du eta aurreko berrikuspenean robots.txt fitxategiak ChatGPT-User agenteari `/` bidetik sarbidea baztertzen zion; konektaturiko iturria Gipuzkoako egoitza ofiziala da, ez udal-ataria.

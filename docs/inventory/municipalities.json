@@ -16455,21 +16455,23 @@
       "matching": "Focused inventory audit against the two-call Aduna scrape export; observed records prove partial presence only. This is not a whole-catalogue coverage total."
     }
   },
-  {
+{
     "id": "municipality-aizarnazabal",
     "name": "Aizarnazabal",
     "territory": "Euskadi",
     "province": "Gipuzkoa",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "20003",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
-    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026ko EPEa GAOko agiri ofizialean egiaztatu da, baina hautaketa-deialdia geroagorako aurreikusten du. Udal-webguneko robots arauak bilketa eragozten du; enplegu-atariaren estaldura egiaztatzeko dago.",
+    "sourceIds": ["aizarnazabal"],
+    "note": "Izena eta web-erreferentzia erregistro ofizialean egiaztatuak. 2026ko EPEa GAOko agiri ofizialean egiaztatu da, baina hautaketa-deialdia geroagorako aurreikusten zuen. 2026-12-23an udal-webguneko «Lan eskaintzak» zerrenda ofiziala konektatu da: 2024ko garbitzaile eta gizarte langilearen deialdi historikoak eta 2023ko liburutegiko laguntzaile eta kultura animatzailearen lehiaketa-prozesua argitaratzen ditu, bai eta enpleguari ez dagozkion 2026ko ordenantza bi ere, konektoreak baztertzen dituenak. Ez dago gaur egungo deialdirik baieztatuta. Estaldura partziala da eta ez ditu udal-webguneko beste orri batzuk, iragarki-taula, Gipuzkoako hautaketa-egoitza, IVAP, GAO edo BOE bakarrik estaltzen.",
     "directoryStatus": "verified",
     "directoryUrl": "https://www.gazteaukera.euskadi.eus/contenidos/ds_registros/registro_entidades_locales/opendata/entidades.json",
     "directoryCheckedAt": "2026-11-18T08:11:18.818Z",
     "websiteFromDirectory": "www.aizarnazabal.eus",
+    "officialEmploymentUrl": "https://www.aizarnazabal.eus/eu/lan-eskaintzak",
+    "siteCheckedAt": "2026-12-23",
     "employmentDiscovery": {
       "status": "no-link-found",
       "checkedAt": "2026-11-18T08:17:28.736Z",
@@ -16482,12 +16484,53 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-28T00:18:01Z",
-      "url": "https://www.aizarnazabal.eus/",
-      "outcome": "robots-restricted-official-employment-plan-only",
+      "reviewedAt": "2026-12-23",
+      "url": "https://www.aizarnazabal.eus/eu/lan-eskaintzak",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "aizarnazabal"
+      ],
       "robotsUrl": "https://www.aizarnazabal.eus/robots.txt",
+      "robotsSha256": "eab5b362dbdaaec4205fa9451f0d3cd9a906d28d280e92ee170e5641d2ec41c9",
+      "municipalEmploymentListSha256": "5131f8fd06fe5adc9ba17f972bfcc663a7e80c35325eb91f93294b6beef5fd55",
       "officialDocumentUrl": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/08/31/c2605715.pdf",
-      "note": "The Euskadi local-entities register identifies this municipal website. The root returned HTTP 302 to /eu/, and robots.txt returned HTTP 200 with Disallow: / for ChatGPT-User; no further municipal crawling followed. The official Gipuzkoa bulletin PDF of 31 August 2026 approves the municipal 2026 public employment offer for one building-cleaner position (C2, planned concurso-oposicion), while explicitly requiring a later selection call. This OPE does not verify an open selection call, application deadline, selection bases or syllabus. An indexed 2024 municipal cleaner PDF was not directly checked because of the robots restriction. No scraper or catalogue call was added; complete municipal employment coverage remains pending."
+      "officialCleaningCallUrl": "https://www.aizarnazabal.eus/eu/-/eraikinetako-garbitzaile-bat-kontratatzea",
+      "officialCleaningCallSha256": "d16ff131e8e12529720c7a3f4b9c52011a979725a7003ea756a82b31b19f711a",
+      "officialCleaningBasesUrl": "https://www.aizarnazabal.eus/documents/94050/33293293/lan+eskaitza+garbitzaile+2024-05.pdf/23ff3e45-386e-760f-affe-bb36bad05a46?t=1714487471524",
+      "officialCleaningBasesSha256": "7e4ab07716fff67026a6357f5bce6ff0fdf10580fcc1a939ca855e652d102e2c",
+      "officialCleaningBasesPages": 15,
+      "officialSocialCallUrl": "https://www.aizarnazabal.eus/eu/-/gizarte-langilea",
+      "officialSocialCallSha256": "4c2bc835616c318a97da7fd361952549bb1258d6ecc6789b5e82772b3618a7a8",
+      "officialSocialAnnexUrl": "https://www.aizarnazabal.eus/documents/94050/33293293/Eranskina+gizarte+langilea.pdf/f0a93573-c76c-49a7-6e63-4f29745580c0?t=1704445447000",
+      "officialSocialAnnexSha256": "09b28639993560622aa61e2c0330bae92888bbbf9ba9740b6c0db588533bcb5b",
+      "officialSocialAnnexPages": 4,
+      "officialSocialProvisionalUrl": "https://www.aizarnazabal.eus/documents/94050/33279170/Alkatearen+Dekretua+behin+behineko+puntuaketa.pdf/08cda004-594d-90db-f958-1ca8141b132a?t=1706261642000",
+      "officialSocialProvisionalSha256": "a097d69ba190671c93c4ad9ae3e65bd8a026756bff4400a33e918b0dc3e7a18a",
+      "officialSocialProvisionalPages": 3,
+      "officialSocialFinalUrl": "https://www.aizarnazabal.eus/documents/94050/33293293/Behin+betiko+zerrenda.pdf/c9906bff-c425-28c6-3a9b-ba7186f6b054?t=1707390772000",
+      "officialSocialFinalSha256": "12cff59eae3d87e609ac89ccdcff403b3ecd705ffb69f442e5977153d4f31608",
+      "officialSocialFinalPages": 3,
+      "officialLibraryCallUrl": "https://www.aizarnazabal.eus/eu/-/liburutegirako-laguntzaile-eta-kultura-animatzailea",
+      "officialLibraryCallSha256": "3096b948cf8dea188a8132bead394f6d753dcd281ce54d68899d4707a1dccab1",
+      "officialLibraryBasesUrl": "https://www.aizarnazabal.eus/documents/94050/31887225/Liburutegi+laguntzaile+kultura+animatzaile+Oinarriak.pdf/88c5fc16-f5ad-95b5-0bc2-9597bd88f1d2?t=1687503312000",
+      "officialLibraryBasesSha256": "d682405e039d4c6771f65444138496591db059d338f0f618b9e06a6cad3b23c1",
+      "officialLibraryBasesPages": 5,
+      "officialLibraryProvisionalUrl": "https://www.aizarnazabal.eus/documents/94050/31887225/Liburutegi+laguntzaile+kultura+animatzaile+Lehiaketa+faseko+behin+behineko+emaitzak.pdf/7b04e5b6-a12e-e6c5-3a05-a39604bd588b?t=1687503332000",
+      "officialLibraryProvisionalSha256": "35ab6a6d7e5d66b9394239ebf6b68aef43c25545ac1b100671123081d66bff88",
+      "officialLibraryProvisionalPages": 2,
+      "officialLibraryFinalUrl": "https://www.aizarnazabal.eus/documents/94050/31887225/Liburutegi+laguntzaile+Lehiaketa+faseko+behin+betiko+emaitza.pdf/72d6c212-c84d-884f-1232-9374de613bce?t=1688450292000",
+      "officialLibraryFinalSha256": "a6f929cd3bf8113166be7cdf4a93b910284faddfb013fab5b6d674c05e653eea",
+      "officialLibraryFinalPages": 2,
+      "note": "The Euskadi local-entities register identifies www.aizarnazabal.eus. Coverage follow-up on 2026-12-23 verified the municipal «Lan eskaintzak» listing (HTTP 200, SHA-256 5131f8fd06fe5adc9ba17f972bfcc663a7e80c35325eb91f93294b6beef5fd55), which shows three historical employment entries plus two unrelated 2026 ordinances that the recurring source filters out. (1) Eraikinetako garbitzaile bat kontratatzea, published 2024-04-30, is a temporary building-cleaner contract and work pool via LANBIDE. Its 15-page bilingual bases PDF (SHA-256 7e4ab07716fff67026a6357f5bce6ff0fdf10580fcc1a939ca855e652d102e2c) gives a 10-day LANBIDE application period from publication but no absolute deadline, so no absolute deadline is inferred. (2) Gizarte langilea, published 2024-01-05, has a 4-page scanned annex and provisional and final result PDFs (3 pages each; hashes recorded). The page text gives no application period and the scans have no extractable text. (3) Liburutegirako laguntzaile eta kultura animatzailea, published 2023-06-22, is a 50% part-time competition process. The listing states LANBIDE registration 2023-06-05 to 2023-06-16; the 5-page bases PDF (SHA-256 d682405e039d4c6771f65444138496591db059d338f0f618b9e06a6cad3b23c1) requires at least Bachillerato or FP de grado medio or equivalent, Euskara level PL3, and gives merit evidence at the town hall until 19 June; provisional and final result PDFs (2 pages each, hashes recorded) are scanned. The scraper reads only this listing and its detail pages, follows linked official PDFs on the municipal host, uses explicit registration ranges when the page states them, and does not infer places, qualifications, syllabi or absolute deadlines for calls that lack them. It does not cover other municipal pages, the notice board, Gipuzkoa selection seat, IVAP, GAO or BOE. IVAP sponsor searches returned IVAP’s explicit no-results message for both active and all-time queries. The municipal robots.txt (HTTP 200, SHA-256 eab5b362dbdaaec4205fa9451f0d3cd9a906d28d280e92ee170e5641d2ec41c9) disallows many named agents including ChatGPT-User from /; the repository client’s declared undici identity is not blocked from the employment listing. The 2026-08-31 OPE bulletin remains an employment plan requiring a later selection call, not an open selection call."
+    },
+    "selectionSeatReview": {
+      "reviewedAt": "2026-12-23",
+      "url": "https://erakunde.egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursosAytos/003?idioma=eu",
+      "outcome": "test-placeholder-only",
+      "electronicOfficeUrl": "https://udal.egoitza.gipuzkoa.eus/WAS/AYTO/USCServicioCiudadanoVer15WEB/home.do?De=CA003",
+      "electronicOfficeSha256": "60a1745db753b46e91d286b56f963adfc1814cac3890f1a3c6abc7d5a6263206",
+      "selectionSeatSha256": "9e2631565fe7e546e3f2a1be021457553fce0f91f65cd53c9009d54035118c53",
+      "note": "The official Aizarnazabal electronic office returned HTTP 200 and links its Listado de OPEs to Gipuzkoa selection-seat index 003. The seat identifies AIZARNAZABAL but its only listed item is the test placeholder «Probaprod (Probaprodexp)» (process 5391, with a stale 2022 footer), whose detail page returns an application error. No real call is verified there, so the seat was not connected as a source; the recurring source is the municipal «Lan eskaintzak» listing."
     }
   },
   {
