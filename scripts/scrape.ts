@@ -177,6 +177,7 @@ import {scrapeEzcaroz} from './scrapers/ezcaroz';
 import {scrapeEzkurra} from './scrapers/ezkurra';
 import {scrapeGallues} from './scrapers/gallues';
 import {scrapeGaraioa} from './scrapers/garaioa';
+import {scrapeGarde} from './scrapers/garde';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
@@ -971,6 +972,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ezkurra:()=>scrapeEzkurra(client,now,warn),
           gallues:()=>scrapeGallues(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
+          garde:()=>scrapeGarde(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
