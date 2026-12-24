@@ -17035,16 +17035,17 @@
     "name": "LANTZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31140",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lantz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da LANTZ, AYUNTAMIENTO DE LANTZ, LANTZEKO UDALA, LANTZKO UDALA, UDALA DE LANTZ, LANTZ / LANTZ eta AYUNTAMIENTO DE LANTZ / LANTZ babesle-izen zehatzekin; zazpi kontsulta aktiboek eta zazpi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2015eko Juez de Paz titular eta ordezkoaren deialdi itxia, bi plaza, 2015-01-31–2015-02-18), IVAPeko fitxan, datu-XMLean eta BON 2015/20/93 iragarkian egiaztatua; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak LANTZ bilatuta zero emaitza; izenburuan juez de paz bilatuta bost Juez de Paz deialdi historiko eta itxi (2006, 2010, 2015, 2019 eta 2023); argitaratzailearen atal guztietan 90 iragarki aztertu dira, 2026ko plantilla organikoko onarpenak barne, eta ez da gaur egungo udal-hautaketa deialdirik egiaztatu. Udal WordPress webgunean ez dago berezko enplegu-zerrendarik edo gaur egungo deialdirik; ustezko lantz.sedelectronica.es egoitzak orri generikoa baino ez du ematen. `lantz` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Lantz"
     ],
@@ -17070,14 +17071,213 @@
       "matching": "Live audit of 2461 catalogue calls against all 895 inventory entities found no match for Lantz. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T08:37:46Z",
-      "url": "https://lantz.es/menu/",
-      "outcome": "no-municipal-staff-call-verified",
-      "note": "The Navarra local-entity register (HTTP 200; SHA-256 32d3835b2371dd848334ab4280595a6fecac576a6bb3c65552d7fc99fe96ad54) identifies Lantz as municipality 1400000 and lists www.lantz.es. The municipal home page (HTTP 200; SHA-256 58e5b4e54b8c2bdf848d2253bc48c1955e9a321644e4090303384a840d26ce83) and Municipal Services page (HTTP 200; SHA-256 6e1ab5b76014e93028cce367af00034bd61446afd23ae7c3cd80172ecb9841c1) have no explicit employment section. The latter links to Public Information (HTTP 200; SHA-256 be8fa99273114c7e94af2c39325ba55e12713fe5550e2ae13879c298fdd80db4), which displays 2022 works-contract awards rather than staff selection notices. The site sitemap (HTTP 200; SHA-256 1761c5f9aff0c643f4823cd70b8c3315f10a703a964fe0785f45df3283bff7e9) lists no employment page. Its robots.txt (HTTP 200) allows these paths. Direct HTTPS retrieval required bypassing certificate verification in this environment; the pages and municipality identity were also verified through web search. No municipal staff call with official selection bases or direct employment portal was verified. No scraper or catalogue record is added; direct coverage remains pending. This review does not prove absence of vacancies.",
-      "registerUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2309",
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "lantz"
+      ],
+      "priorReview": "2026-12-01T08:37:46Z (no-municipal-staff-call-verified; url https://lantz.es/menu/): The Navarra local-entity register (HTTP 200; SHA-256 32d3835b2371dd848334ab4280595a6fecac576a6bb3c65552d7fc99fe96ad54) identifies Lantz as municipality 1400000 and lists www.lantz.es. The municipal home page (HTTP 200; SHA-256 58e5b4e54b8c2bdf848d2253bc48c1955e9a321644e4090303384a840d26ce83) and Municipal Services page (HTTP 200; SHA-256 6e1ab5b76014e93028cce367af00034bd61446afd23ae7c3cd80172ecb9841c1) have no explicit employment section. The latter links to Public Information (HTTP 200; SHA-256 be8fa99273114c7e94af2c39325ba55e12713fe5550e2ae13879c298fdd80db4), which displays 2022 works-contract awards rather than staff selection notices. The site sitemap (HTTP 200; SHA-256 1761c5f9aff0c643f4823cd70b8c3315f10a703a964fe0785f45df3283bff7e9) lists no employment page. Its robots.txt (HTTP 200) allows these paths. Direct HTTPS retrieval required bypassing certificate verification in this environment; the pages and municipality identity were also verified through web search. No municipal staff call with official selection bases or direct employment portal was verified. No scraper or catalogue record is added; direct coverage remains pending. This review does not prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by seven exact sponsor labels LANTZ, AYUNTAMIENTO DE LANTZ, LANTZEKO UDALA, LANTZKO UDALA, UDALA DE LANTZ, LANTZ / LANTZ and AYUNTAMIENTO DE LANTZ / LANTZ. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 d9aa4a2f18a935431ed671d37aa41fc371dc7637ea2d1473ff2357b336c739cd, main all-time SHA-256 e4ec38c3d09702bd0e86ef0f07da0b7dfabbc0f1ce9c8199ca60f39fb1f5f83d); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring lantz source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Lantz or Lantzeko/Lantzko Udala identity, rejects Mancomunidad de Servicios Sociales de Base de Ultzama, Basaburua, Odieta, Atez, Anue y Lantz, Mancomunidad de Aguas, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/lantz.test.ts, and covers only future IVAP-published calls under those seven exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row naming Lantz as sponsor: \"Vacante de Juez de Paz en Lantz\", catalog window 31/01/2015-18/02/2015, two vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 928ee3656a73ae4cdf09410efbecc8b0d13aa4843819343c982e8d0ee042166c) and the catalog-listed official data XML returned HTTP 200 (SHA-256 26a4d1f72dffa50355296665232d5dfb3219dc4012414600aad6f080869750c9) agreeing on the 31/01/2015-18/02/2015 window, two vacancies, presencial application at municipal offices within fifteen business days from BON publication, and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2015/20/93 returned HTTP 200 (dynamic page tokens; sampled snapshot SHA-256 8fc511f3565359923ec8b851a74362054f2a16811f50e35cdf0113c27019d6c7), published 30 January 2015, section 2.2, titles the notice \"Vacante de Juez de Paz\", states fifteen business days from BON publication to apply at municipal offices, is signed 15 January 2015 by mayor David Mariñelarena Saralegui and carries code L1500810; it is a historical closed call, so no catalogue fixture is added. BON search for section \"1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo\" with publisher LANTZ returned zero results; title search \"juez de paz\" with publisher LANTZ returned five historical closed Juez de Paz calls (codes L0608795, L1017044, L1500810, L1905218 and L2314495; 2006, 2010, 2015, 2019 and 2023), all with fifteen business days from BON publication at municipal offices and no published qualification, linguistic profile or syllabus. The all-sections publisher search LANTZ returned 90 notices across five pages, including 2026 plantilla orgánica approvals (for example BON 2026/75/48, code L2604598, not a selection call) and the five historical peace-judge calls; no current municipal staff selection call is verified in BON. BON pages have dynamic markup; listed hashes are retrieval snapshots. The official Navarra 2025 local-entity CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Lantz as municipality 1400000, Vascófona, Pamplona merindad, simple entity, NIF P3113900I, 152 inhabitants, website www.lantz.es, and also lists singular population entity Lantz 1400001. The municipal WordPress site is reachable over HTTPS: homepage HTTP 200 (dynamic menu-element IDs; sampled snapshot SHA-256 f4eef7dc12f2d510a877d184ba10a6a793b6a2ad1a6f82a2dc7a54aac363c39b), robots.txt HTTP 200 (SHA-256 f3832ac551913cf0a84b48c2163515af095b0c49c01504fa400c3cc6bfff636a; allows crawling except /wp-admin/), sitemap index HTTP 200 (SHA-256 997d0a76397f338d67b72bbcd1d2bb84b6f27b6ff490131cebaf58b8f7e28d07), page sitemap HTTP 200 (SHA-256 069294fff0a9044759b22a248942f0fad3abc2049adb4fe13a34685497b1cf7a), post sitemap HTTP 200 (SHA-256 e79152a4e57ddc9b4260ca9f990c1de7804e5d50caec9731f9c4b1f055c818cd), WordPress posts API HTTP 200 (SHA-256 bea58756825aa4be78dac043c19b14ec5d96c504da05364b5f80bf6ed442e66c; 9 placeholder/demo posts), pages API HTTP 200 (SHA-256 be74f480b11eadc1648fe8d74b8a33dfbc4090172de7f72c6debe822466b5c24; 23 pages) and categories API HTTP 200 (SHA-256 dfa8ea434523c5d6fd454e232ccc87498d8b61e7fdac24cacd9d1955c4ac181d; 11 placeholder categories). The Municipal Services page (SHA-256 6f52928c2410d0ecc29475b19e3ab809a696db29d100a4fe9eee5c3d716e0869) has a \"Tablón de anuncios y servicios\" section but no employment notices, and the Public Information page (SHA-256 2102fa0785e355e7e3f2bcfe541ddeb583181f12c6fc8d016120cf181e7a9ffd) still displays 2022 works-contract awards rather than staff selection notices; no dedicated municipal employment listing or current municipal call is verified on the website, so no municipal scraper is added. The guessed council seat https://lantz.sedelectronica.es/ returned the generic \"Sede Electrónica Indeterminada\" page (SHA-256 d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f) without municipal identity, and its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a; disallows all paths except / and /info, not a verified municipal source). The prior 2026-12-01T08:37:46Z review is preserved in priorReview. Lantz becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "d9aa4a2f18a935431ed671d37aa41fc371dc7637ea2d1473ff2357b336c739cd",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "e4ec38c3d09702bd0e86ef0f07da0b7dfabbc0f1ce9c8199ca60f39fb1f5f83d",
+      "ivapSearchVariants": [
+        {
+          "label": "LANTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d9aa4a2f18a935431ed671d37aa41fc371dc7637ea2d1473ff2357b336c739cd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e4ec38c3d09702bd0e86ef0f07da0b7dfabbc0f1ce9c8199ca60f39fb1f5f83d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LANTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4076a40c59d3cb3c876d3c310de10b16a1ffc894c43579842d1b061c9a668136",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LANTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ef73ca82f45cdaeedb259e5b9a076ecdaf477afb54ad363d119dea00d608f712",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LANTZEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9ba522d954e7658e540737bec243a7e1a9bf15d48fb7a138e7287d8247426c00",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "30b8bb07466d83ec5c015793daac5bb967c00b1c83b2e9055aef5a248ff6b96c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LANTZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b38de031b3d803995f12dc5bcb158995e83c2c53055df7e7ad325f56651ba8dd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "126f08eb93ba35aa8305c22e74392945eab6eea9c899900a4f7e794a66c1566e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LANTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "07e12734a41fa7e7a3c058f0bb3f589cd4e1d91641b1f936e40e0d63795e0cf2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LANTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dd193af470588564e54c5ca768500ab193ba864b27ca855bee4d2e2dcd6effa1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LANTZ / LANTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ%20%2F%20LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6fe4e1f6e51fb1522da958dd2e032938afd94a0bc58b104d69b55d6da66be158",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ%20%2F%20LANTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9eb5002dd93f56d7600a0899d968abe7d9ff32583ee94ae767afc8b8d9e4bcd9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LANTZ / LANTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LANTZ%20%2F%20LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f3072b2ab6f7405855b7695e60c6009d871e24ae373239204053be7718d254f7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LANTZ%20%2F%20LANTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4ecad16580a42474928fd2ce7a741a678614020f27498230906b09fc06cde2ee",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante de Juez de Paz en Lantz",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-en-lantz/webivap00-a2enpleg/es/",
+          "detailSha256": "928ee3656a73ae4cdf09410efbecc8b0d13aa4843819343c982e8d0ee042166c",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/lantz_juez/es_def/data/es_r01d0pd14b39fc98ef190bc61e9b9e4929b8f9f0b1",
+          "dataSha256": "26a4d1f72dffa50355296665232d5dfb3219dc4012414600aad6f080869750c9",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/20/93",
+          "bulletinSha256": "8fc511f3565359923ec8b851a74362054f2a16811f50e35cdf0113c27019d6c7",
+          "startDate": "2015-01-31",
+          "endDate": "2015-02-18",
+          "note": "Historical closed Juez de Paz Titular and Sustituto call. Catalog window 31/01/2015-18/02/2015, sponsor LANTZ, two vacancies. IVAP detail and official data XML state presencial application at municipal offices within fifteen business days from BON publication and have empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2015/20/93 (30 January 2015; dynamic page tokens; code L1500810) publishes the 15 January 2015 call by mayor David Mariñelarena Saralegui for Juez de Paz Titular and Sustituto, two vacancies, fifteen business days from BON publication at municipal offices; no selection syllabus or academic/linguistic requirements are published. No catalogue fixture added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 0,
+        "municipalTitleResults": 5,
+        "organoSearchSha256": "2bbca294417a1d896f6f32ea4519d082ea963f0883016d08d8d7e21999c77b12",
+        "titleSearchSha256": "932f05af3c768d40bcfafd98538085d0cecf060126f2ce6bf4dc50061175dfca",
+        "municipalAllOrganoResults": 90,
+        "municipalAllOrganoPagesChecked": 5,
+        "municipalAllOrganoSearchSha256": "35e335d9364ed7753773d2bc1c298f9f8ddd838a61d7a261e59e5ff16491ec42",
+        "municipalOrganoNotices": [],
+        "municipalTitleNotices": [
+          {
+            "year": 2019,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2019/91/67",
+            "sha256": "be3df67d77c3423599f24c8884c2e4ef2db7a46856e941e5c2101f37c19a1ead",
+            "noticeCode": "L1905218",
+            "note": "Historical closed Juez de Paz and Juez de Paz sustituto call; BON 91/2019 (13 May 2019), fifteen business days from BON publication at municipal offices, signed 12 April 2019 by mayor Isabel Baleztena Larraza."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/219/27",
+            "sha256": "7791a6e9e537e4a177a7722d6922020eec326b571bcf9fe3be23188c4d01f768",
+            "noticeCode": "L2314495",
+            "note": "Historical closed Juez de Paz titular and sustituto call; BON 219/2023 (23 October 2023), fifteen business days from BON publication at municipal offices, signed 6 October 2023 by mayor Isabel Baleztena Larraza."
+          },
+          {
+            "year": 2015,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2015/20/93",
+            "sha256": "8fc511f3565359923ec8b851a74362054f2a16811f50e35cdf0113c27019d6c7",
+            "noticeCode": "L1500810",
+            "note": "Historical closed Juez de Paz Titular and Sustituto call; BON 20/2015 (30 January 2015), fifteen business days from BON publication at municipal offices, signed 15 January 2015 by mayor David Mariñelarena Saralegui; matches the official Euskadi open-data catalogue record and IVAP detail."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/135/53",
+            "sha256": "9d93051d5211c6c91bf7cd639a919990d287f81cc2812bce8b257954e53b1823",
+            "noticeCode": "L1017044",
+            "note": "Historical closed Juez de Paz Titular and Sustituto call; BON 135/2010 (5 November 2010), fifteen business days from BON publication at municipal offices, signed 18 October 2010 by mayor David Mariñelarena Saralegui."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/69/120",
+            "sha256": "b1ca96b29e6f25fd4cd6247bde9396524cff1e48c3751c771702fe084d78f301",
+            "noticeCode": "L0608795",
+            "note": "Historical closed Juez de Paz Titular and Sustituto call; BON 69/2006 (9 June 2006), fifteen business days from BON publication at municipal offices, signed 22 May 2006 by mayor Domingo Sarasibar Iraizoz."
+          }
+        ],
+        "note": "No current municipal selection call is verified in BON. Classification 1.2.2/2.1 with publisher LANTZ returned zero results. Title search juez de paz with publisher LANTZ across all sections returned five historical closed Juez de Paz calls. All-sections publisher search LANTZ returned 90 notices across five pages, including 2026 plantilla orgánica approvals such as BON 2026/75/48 (code L2604598, not a selection call), and five historical peace-judge calls, with no current staff selection call. BON pages have dynamic markup; hashes are retrieval snapshots."
+      },
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalDirectoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2309",
+      "municipalHomepageUrl": "https://lantz.es/",
+      "municipalHomepageSha256": "f4eef7dc12f2d510a877d184ba10a6a793b6a2ad1a6f82a2dc7a54aac363c39b",
+      "municipalHomepageNote": "Dynamic WordPress/Elementor menu-element IDs vary between requests; hash is a sampled snapshot.",
+      "municipalRobotsUrl": "https://lantz.es/robots.txt",
+      "municipalRobotsSha256": "f3832ac551913cf0a84b48c2163515af095b0c49c01504fa400c3cc6bfff636a",
+      "municipalSitemapUrl": "https://lantz.es/sitemap.xml",
+      "municipalSitemapSha256": "997d0a76397f338d67b72bbcd1d2bb84b6f27b6ff490131cebaf58b8f7e28d07",
+      "municipalPageSitemapUrl": "https://lantz.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "069294fff0a9044759b22a248942f0fad3abc2049adb4fe13a34685497b1cf7a",
+      "municipalPostSitemapUrl": "https://lantz.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "e79152a4e57ddc9b4260ca9f990c1de7804e5d50caec9731f9c4b1f055c818cd",
+      "municipalPostsApiUrl": "https://lantz.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "bea58756825aa4be78dac043c19b14ec5d96c504da05364b5f80bf6ed442e66c",
+      "municipalPagesApiUrl": "https://lantz.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "be74f480b11eadc1648fe8d74b8a33dfbc4090172de7f72c6debe822466b5c24",
+      "municipalCategoriesApiUrl": "https://lantz.es/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "dfa8ea434523c5d6fd454e232ccc87498d8b61e7fdac24cacd9d1955c4ac181d",
+      "municipalServicesUrl": "https://lantz.es/menu/",
+      "municipalServicesSha256": "6f52928c2410d0ecc29475b19e3ab809a696db29d100a4fe9eee5c3d716e0869",
       "publicInformationUrl": "https://lantz.es/informacion-publica/",
-      "sitemapUrl": "https://lantz.es/sitemap.xml"
-    }
+      "publicInformationSha256": "2102fa0785e355e7e3f2bcfe541ddeb583181f12c6fc8d016120cf181e7a9ffd",
+      "municipalEmploymentListingNote": "The WordPress pages API has 23 pages and the posts API has 9 placeholder/demo posts; the sitemaps list no employment page. The Municipal Services page has a Tablón de anuncios y servicios section but no employment notices, and Public Information publishes 2022 works-contract awards. No dedicated municipal employment listing or current municipal call is verified; no municipal scraper is added.",
+      "guessedCouncilSeatUrl": "https://lantz.sedelectronica.es/",
+      "guessedCouncilSeatOutcome": "generic-indeterminate-not-authenticated",
+      "guessedCouncilSeatSha256": "d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f",
+      "electronicOfficeRobotsUrl": "https://lantz.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a"
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LANTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-141",
