@@ -13645,16 +13645,17 @@
     "name": "IBARGOITI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31124",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ibargoiti"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "Ibargoitiko udal-ataria eta egoitza berrikusi dira. Izagako Mankomunitatearen enplegu-deialdia udal-taulan ere ageri da, baina mankomunitatea da deitzailea. Udalaren hautaketa-deialdi eta agiri propiorik ez da egiaztatu; zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Ibargoiti udalerrirako sei babesle-izen zehatzekin (IBARGOITI, AYUNTAMIENTO DE IBARGOITI, IBARGOITIKO UDALA, UDALA DE IBARGOITI, IBARGOITI / IBARGOITI eta AYUNTAMIENTO DE IBARGOITI / IBARGOITI); sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Ibargoitiren bi erregistro historiko ditu: 2015eko Juez de Paz titular eta sustituto deialdia (bi plaza, 2015-06-24–2015-07-10; BON 2015/120/22, L1508523) eta 2016ko Juez de Paz titular eta suplente izenburuduna (IVAPen bi plaza, 2016-04-19–2016-05-06; baina lotutako BON 2016/73/21 iragarkiak sustituto kargua baino ez du iragartzen, L1604384); biak historiko eta itxiak dira eta ez da katalogoko fitxarik gehitu. BONeko enplegu-atalean izenburu-bilaketak zero emaitza eman zituen eta erakunde-bilaketak 2007-2008ko plantilla organikoko lau iragarki administratibo; ez dira hautaketa-deialdiak. Udal webgune partekatua (www.izaga.es) HTTP bidez baino ez da eskuragarri, HTTPSak konexioa eteten du; Ibargoitiko tablonek Mancomunidad de Servicios Administrativos de Izagaren 2026ko enplegu-ohar bat ere badute, baina haren oinarriek mankomunitatea dela enplegatzailea adierazten dute, ez Ibargoiti; ez da udalerriaren enplegu-zerrenda propio errepikagarririk egiaztatu. Egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du eta ez zen arakatu. `ibargoiti` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Ibargoiti"
     ],
@@ -13668,10 +13669,184 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T03:06:08Z",
-      "url": "http://www.izaga.es/ibargoiti/tablon/",
-      "outcome": "no-municipal-call-verified",
-      "note": "Navarra's local-entity registry identifies Ibargoiti (1240000, P3112300C) and www.izaga.es. The municipal landing, news and notice pages returned HTTP 200 over HTTP; the HTTPS host reset the connection. The Ibargoiti notice page cross-posts a 2026 services-multiple selection, but its linked official bases (HTTP 200 PDF) identify the Mancomunidad de Servicios Administrativos de Izaga as the employer, not Ibargoiti. The shared site's Empleo público link also leads to the Mancomunidad section. Ibargoiti's own HTTPS electronic seat returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not crawled. No municipal call with its own selection documents was verified; no absence of vacancies is inferred."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ibargoiti"
+      ],
+      "priorReview": "2026-12-01T03:06:08Z (no-municipal-call-verified; url http://www.izaga.es/ibargoiti/tablon/): Navarra's local-entity registry identifies Ibargoiti (1240000, P3112300C) and www.izaga.es. The municipal landing, news and notice pages returned HTTP 200 over HTTP; the HTTPS host reset the connection. The Ibargoiti notice page cross-posts a 2026 services-multiple selection, but its linked official bases (HTTP 200 PDF) identify the Mancomunidad de Servicios Administrativos de Izaga as the employer, not Ibargoiti. The shared site's Empleo público link also leads to the Mancomunidad section. Ibargoiti's own HTTPS electronic seat returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not crawled. No municipal call with its own selection documents was verified; no absence of vacancies is inferred.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels IBARGOITI, AYUNTAMIENTO DE IBARGOITI, IBARGOITIKO UDALA, UDALA DE IBARGOITI, IBARGOITI / IBARGOITI and AYUNTAMIENTO DE IBARGOITI / IBARGOITI. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 2d02cc48c2a6a4d7702be194e3f816e4c696f55a119ef0b9c093438e4cf548d5, main all-time SHA-256 99891108e1ce786ee7ad3eb89a4ea6f658f90ee415b5d8494df4e2ca839946bd); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring ibargoiti source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Ibargoiti or Ibargoitiko Udala identity, rejects the Mancomunidad de Servicios Administrativos de Izaga, Mancomunidad de Servicios de Izaga, Mancomunidad de la Comarca de Pamplona, Mancomunidad de Residuos Sólidos Urbanos Irati, Mancomunidad de Servicios Sociales de la Zona de Noáin, the Concejos of Abínzano, Idocin, Izco and Salinas de Ibargoiti / Getze Ibargoiti, the singular population entities Celigüeta, Lecáun, Sengáriz, Vesolla and Zabalza de Ibargoiti, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the shared municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains two historical Ibargoiti records: 2015 Juez de Paz titular y Juez de Paz sustituto en Ibargoiti (sponsor IBARGOITI, two vacancies, 24 June to 10 July 2015, detail SHA-256 1d4573a948721327c35d07648dd5c3e31c4e5ec5af6e2a65f55ea019b0e28a1b, XML SHA-256 0e483d6bf0b41ba6d18dd5db09927a5f3174e550711cb402c91fc4cd3194b364) and 2016 Juez de Paz titular y suplente en Ibargoiti (sponsor AYUNTAMIENTO DE IBARGOITI, two vacancies in IVAP data, 19 April to 6 May 2016, detail SHA-256 09b3fbda3c97e577e3bd94dfa3b3e19e62eabc8840754f9cd400f45e121edc17, XML SHA-256 c0595d0a6aa90e8915457b6bf11226add62e66b7e159f7506648def8541bd473). Their linked BON notices returned HTTP 200 (dynamic page tokens; sampled SHA-256 528d9c35e91ef8cc43cbcd3add4d28419052bbeea40f2a019ad12218cb427a9d and 8955ea641077bce9afd69a1b31afdc1e943462683c5a1db62b800dc80c31f61f): BON 2015/120/22 (23 June 2015; notice code L1508523; Alcalde-Presidente José Javier Eslava Armendáriz, 1 June 2015) announces the titular and sustituto vacancies with fifteen business days from the day after publication and applications at the municipal offices; BON 2016/73/21 (18 April 2016; notice code L1604384; Alcalde José Javier Eslava Armendáriz, 11 April 2016) is headed \"Vacante de Juez de Paz sustituto\" and calls only the sustituto post (fifteen business days), contradicting the IVAP title/vacancies of two; neither notice states titulación, language profile or temario. Both are historical closed calls and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas, section 1.2.2 or 2.1 Oposiciones y concursos. Oferta pública de empleo) returned zero results for Ibargoiti as title; the publishing-entity search returned four historical 2007-2008 plantilla orgánica notices, not selection calls: BON 2008/142/67 (L0816619), 2008/65/78 (L0806937), 2008/11/43 (L0800123) and 2007/73/50 (L0707815). The Navarra local-entity registry detail page https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2201 returned HTTP 200 (dynamic page tokens; sampled SHA-256 eb03d826859c4c29c7a0db296734cfcce0bfb5d817f85e774812219b60d2fa63) and confirms Ibargoiti as municipality 1240000 with NIF P3112300C, website www.izaga.es, upper entities including Mancomunidad de Servicios Administrativos de Izaga, and lower population entities and concejos including Abínzano, Idocin, Izco and Salinas de Ibargoiti / Getze Ibargoiti. The shared municipal site remains HTTP-only (HTTPS connection reset). Its Ibargoiti landing page returned HTTP 200 (SHA-256 3d797f6e9da6fd77a916bb446b92ec38b2e83e2e45bc906ea95311004a5483cd); robots.txt returned HTTP 200 (SHA-256 2355f4148ddc15537e854fa9818d49d71e0f38f561e316f4bd9e0ef49f8df4c4) and allows crawling; sitemap.xml returned HTTP 200 (SHA-256 89f4e4393806342931c16ca8f880921e4d6901cc7b35c2170950ee371ed1b520); and the current Ibargoiti tablón returned HTTP 200 (SHA-256 33831d0a13aaaab5ecfde7d6aa481ecf07342b46636a6b49d5ecf5b2295c4362) and cross-posts the 2026 Mancomunidad de Servicios Administrativos de Izaga services-multiple notice (its PDF bases identify the Mancomunidad, not Ibargoiti), while Ibargoiti's own category shows administrative and urban notices; no dedicated reusable Ibargoiti municipal employment listing was verified and no municipal scraper is added. Shared-site WordPress API searches for empleo and convocatoria return broad mixed posts for several shared-site entities, the Mancomunidad and SNE offers, not an Ibargoiti-only employment feed. The electronic-office homepage returned HTTP 200 (dynamic page tokens; sampled SHA-256 7e3fff460c6d1f32c21267508260adb1c2693dad643c386be4c950f3ad71d1cc) and identifies Ibargoiti with a notice board; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so those paths were not crawled. The prior 2026-12-01T03:06:08Z review is preserved in priorReview. Ibargoiti becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "2d02cc48c2a6a4d7702be194e3f816e4c696f55a119ef0b9c093438e4cf548d5",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "99891108e1ce786ee7ad3eb89a4ea6f658f90ee415b5d8494df4e2ca839946bd",
+      "ivapSearchVariants": [
+        {
+          "label": "IBARGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2d02cc48c2a6a4d7702be194e3f816e4c696f55a119ef0b9c093438e4cf548d5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "99891108e1ce786ee7ad3eb89a4ea6f658f90ee415b5d8494df4e2ca839946bd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IBARGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "11c212b424022051f60863610dae04d21777ca36a1e8cd543f2bbeb739b90b66",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IBARGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "157c3142609ac69596d784a17413df7dca2b18c464b8d53447ec91012aa888c4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IBARGOITIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "38a0d4bb5a63996a93fdae47998baf61da7cae014a8368228e68d749fa8c0a0e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "06d0185f2a448ef265869039b2a2021a5f3ed4fe248d6aba3b6ef66eeab02846",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE IBARGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fea4c4bec6ffa72b879d2ad9ada1e43abbc2c0b65da6d872cbcdd920d74c79e1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IBARGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8aa968bb74bb8aeb9a8a6ece551da763e23ce5120d5bcc88883fb02daa157cdb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IBARGOITI / IBARGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI%20%2F%20IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9923e2f06300b32c8d32c519ad680ccb95ee6d9a6a8abac0ee37f4bddf51d6f1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI%20%2F%20IBARGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9cb67927b78ed19195df94a99d8ae3f831947096d38929e75044538d52ef7164",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IBARGOITI / IBARGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IBARGOITI%20%2F%20IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1f14ca5daa99e53669360c3f69a5dea1dd254686cda2ebcb5770c9c55d5b00b2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IBARGOITI%20%2F%20IBARGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4a671baea160039a4f78a84caf324cca33524197085248c86a431b597413dcc8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 2,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Juez de Paz titular y Juez de Paz sustituto en Ibargoiti",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-juez-de-paz-sustituto-en-ibargoiti/webivap00-a2enpleg/es/",
+          "detailSha256": "1d4573a948721327c35d07648dd5c3e31c4e5ec5af6e2a65f55ea019b0e28a1b",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/ibargoiti_juez/es_def/data/es_r01dtpd14e1f1716001a79ec0c94683ef7e9bebd42",
+          "dataSha256": "0e483d6bf0b41ba6d18dd5db09927a5f3174e550711cb402c91fc4cd3194b364",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/120/22",
+          "bulletinSha256": "528d9c35e91ef8cc43cbcd3add4d28419052bbeea40f2a019ad12218cb427a9d",
+          "startDate": "2015-06-24",
+          "endDate": "2015-07-10",
+          "note": "IVAP dataset and detail/XML show two vacancies and an application window of 24 June to 10 July 2015; the linked BON 2015/120/22 notice (published 23 June 2015; dynamic page tokens; sampled SHA-256 528d9c35e91ef8cc43cbcd3add4d28419052bbeea40f2a019ad12218cb427a9d; notice code L1508523; signed by Alcalde-Presidente José Javier Eslava Armendáriz on 1 June 2015) is headed \"Vacantes del Juez de Paz titular y Juez de Paz sustituto\" and sets fifteen business days from the day after publication, with applications at the municipal offices; no titulación, language profile or temario is stated. Historical closed call."
+        },
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular y suplente en Ibargoiti",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-ibargoiti/webivap00-a2enpleg/es/",
+          "detailSha256": "09b3fbda3c97e577e3bd94dfa3b3e19e62eabc8840754f9cd400f45e121edc17",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titu_sup_ibargoiti/es_def/data/es_r01dtpd15427f22e01192aae17fa821d1e02cfdcb8",
+          "dataSha256": "c0595d0a6aa90e8915457b6bf11226add62e66b7e159f7506648def8541bd473",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/73/21",
+          "bulletinSha256": "8955ea641077bce9afd69a1b31afdc1e943462683c5a1db62b800dc80c31f61f",
+          "startDate": "2016-04-19",
+          "endDate": "2016-05-06",
+          "note": "IVAP dataset and detail/XML list two vacancies and an application window of 19 April to 6 May 2016, but the linked BON 2016/73/21 notice (published 18 April 2016; dynamic page tokens; sampled SHA-256 8955ea641077bce9afd69a1b31afdc1e943462683c5a1db62b800dc80c31f61f; notice code L1604384; signed by Alcalde José Javier Eslava Armendáriz on 11 April 2016) is headed \"Vacante de Juez de Paz sustituto\" and calls only the sustituto post, setting fifteen business days from publication and applications at the Ayuntamiento; no titulación, language profile or temario is stated. The vacancy-count/title discrepancy is preserved and no current call is inferred. Historical closed call."
+        }
+      ],
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2201",
+      "directorySha256": "eb03d826859c4c29c7a0db296734cfcce0bfb5d817f85e774812219b60d2fa63",
+      "municipalHomepageUrl": "http://www.izaga.es/ibargoiti/",
+      "municipalHomepageSha256": "3d797f6e9da6fd77a916bb446b92ec38b2e83e2e45bc906ea95311004a5483cd",
+      "municipalRobotsUrl": "http://www.izaga.es/robots.txt",
+      "municipalRobotsSha256": "2355f4148ddc15537e854fa9818d49d71e0f38f561e316f4bd9e0ef49f8df4c4",
+      "municipalSitemapUrl": "http://www.izaga.es/sitemap.xml",
+      "municipalSitemapSha256": "89f4e4393806342931c16ca8f880921e4d6901cc7b35c2170950ee371ed1b520",
+      "municipalTablonUrl": "http://www.izaga.es/ibargoiti/tablon/",
+      "municipalTablonSha256": "33831d0a13aaaab5ecfde7d6aa481ecf07342b46636a6b49d5ecf5b2295c4362",
+      "municipalHttpsOutcome": "connection-reset",
+      "municipalSharedSiteNote": "www.izaga.es is shared by Ibargoiti and other entities; the Ibargoiti tablón cross-posts Mancomunidad de Servicios Administrativos de Izaga notices whose bases identify the Mancomunidad, not the Ayuntamiento de Ibargoiti. No Ibargoiti-only reusable municipal employment listing was verified.",
+      "electronicOfficeUrl": "https://sedeelectronica.ibargoiti.es/",
+      "electronicOfficeOutcome": "public-sede-board-disallowed-by-robots",
+      "electronicOfficeSha256": "7e3fff460c6d1f32c21267508260adb1c2693dad643c386be4c950f3ad71d1cc",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.ibargoiti.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "municipalOrganoNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/142/67",
+            "sha256": "b7073fe5c112a66ebcfa9bd21e060bfc16760a51f8187800fa02ef3cf728fac7",
+            "noticeCode": "L0816619",
+            "note": "Aprobación inicial de plantilla orgánica para 2009; signed 30 October 2008; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/78",
+            "sha256": "eb9536edc718d8f8a3da07380f034a221c4ba75ba56191df44b01a3c36d60c2c",
+            "noticeCode": "L0806937",
+            "note": "Plantilla Orgánica 2008. Aprobación definitiva; signed 28 April 2008; lists a Secretary post whose provision is by concurso oposición in the staff template, but is not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/11/43",
+            "sha256": "15f129233307efdc1fe54149186ce0c66748383c10d689e5f0be291582d5e7a8",
+            "noticeCode": "L0800123",
+            "note": "Aprobación inicial de Plantilla Orgánica para 2008; signed 14 December 2007; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/73/50",
+            "sha256": "21514cf5131a844c8a8d4e8cc001a6e9bcc3b6863aa7b351c06d1ef9f754dc57",
+            "noticeCode": "L0707815",
+            "note": "Plantilla orgánica 2007. Aprobación definitiva; signed 27 April 2007; lists a Secretary post whose provision is by concurso oposición in the staff template, but is not an open selection call."
+          }
+        ],
+        "note": "The four publishing-entity results are historical 2007-2008 plantilla orgánica approval notices, not selection calls; the title search returned zero results. Two historical Juez de Paz calls are linked from the IVAP catalogue (BON 2015/120/22 and BON 2016/73/21) and recorded in officialHistoricalCalls; the 2016 BON notice calls only the sustituto post while the IVAP record lists two vacancies."
+      }
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -13685,7 +13860,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IBARGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-125",
