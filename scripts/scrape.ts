@@ -178,6 +178,7 @@ import {scrapeEzkurra} from './scrapers/ezkurra';
 import {scrapeGallues} from './scrapers/gallues';
 import {scrapeGuesa} from './scrapers/guesa';
 import {scrapeGuesalaz} from './scrapers/guesalaz';
+import {scrapeGuirguillano} from './scrapers/guirguillano';
 import {scrapeGaraioa} from './scrapers/garaioa';
 import {scrapeGarde} from './scrapers/garde';
 import {scrapeGarinoain} from './scrapers/garinoain';
@@ -978,6 +979,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           gallues:()=>scrapeGallues(client,now,warn),
           guesa:()=>scrapeGuesa(client,now,warn),
           guesalaz:()=>scrapeGuesalaz(client,now,warn),
+          guirguillano:()=>scrapeGuirguillano(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
           garde:()=>scrapeGarde(client,now,warn),
           garinoain:()=>scrapeGarinoain(client,now,warn),

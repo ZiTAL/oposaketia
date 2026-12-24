@@ -13354,16 +13354,17 @@
     "name": "GUIRGUILLANO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31121",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "guirguillano"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Guirguillano udalerrirako sei babesle-izen zehatzekin (GUIRGUILLANO, AYUNTAMIENTO DE GUIRGUILLANO, GUIRGUILLANOKO UDALA, UDALA DE GUIRGUILLANO, GUIRGUILLANO / GUIRGUILLANO eta AYUNTAMIENTO DE GUIRGUILLANO / GUIRGUILLANO); sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Guirguillano aipatzen duen erregistrorik. BONeko enplegu-atalean Agrupación de Servicios Administrativos Valdemañeru erakundearen 2022ko bi deialdi historiko elkartu daude (Artazu, Cirauqui/Zirauki, Guirguillano eta Mañeru udalerrietarako), baina ez dira Guirguillanoko Udalari soilik esleitzen eta itxita daude. Udala HTTP bidez baino ez da eskuragarri (HTTPS konexioa eteten du), WordPress posten APIak bi ohar orokor baino ez ditu eta ez du enplegu-zerrenda bereizi errepikagarririk erakusten; egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du eta ez zen arakatu. `guirguillano` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Guirguillano"
     ],
@@ -13390,12 +13391,155 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T02:34:50Z",
-      "url": "http://www.guirguillano.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "empty-official-page-https-unavailable",
-      "note": "The Navarra local-entity registry at https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2186 returned HTTP 200 (SHA-256: 17b2c03e5ad1f49821ab4ebc20c5d80a2b291a30f9d56c5ce244501cafdc6a6f) when the local proxy certificate error was bypassed; it identifies Guirguillano as municipality 1210000 with NIF P3112000I and lists www.guirguillano.es. The municipal HTTP homepage returned 200 (SHA-256: dcec7c409a46f94b168f14098d239ead284c10e81b61b025ae26f987ee3af6d5). Its robots.txt returned 200 (SHA-256: e773c483b6b6d23b9f3e01d7096c68eecc8d05b008bdaf2794c93d9ee057709e) and has no disallowed paths. The page sitemap returned 200 (SHA-256: ffc205f7bd5cb955bb869b6ec17f91e64be178baa343811237e92e315d029ff6) and lists the extraordinary employment stabilization page. That page returned 200 (SHA-256: 942f2f63125468f81574bfb3b7868b4991e4ef1f47f3fe87d78e38f24229dfba) but contains no call or linked selection documents. Municipal-site searches for empleo and convocatoria yielded no other verifiable selection call. The municipal site HTTPS homepage and robots.txt reset the connection, so the HTTPS-only OfficialClient cannot read the continuing source. The linked electronic-office homepage returned 200 (SHA-256: 2744b71f2587e22c24e041375f11257a1bc20e462d1c5c814ede3ab03b5541d3) only with the local proxy certificate error bypassed and identifies Guirguillano. Its robots.txt returned 200 (SHA-256: d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) but disallows /tablondeanuncios, which was not crawled. No municipal call and official selection documents were verified; no scraper was added and direct coverage remains pending. The empty page, zero catalogue matches and limited BON monitoring do not establish absence of vacancies.",
-      "error": "The municipal employment page has no call or selection documents; the municipal site HTTPS connection resets and the electronic-office notice board is disallowed by robots.txt."
-    }
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "guirguillano"
+      ],
+      "priorReview": "2026-12-01T02:34:50Z (empty-official-page-https-unavailable; url http://www.guirguillano.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/): The Navarra local-entity registry at https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2186 returned HTTP 200 (SHA-256: 17b2c03e5ad1f49821ab4ebc20c5d80a2b291a30f9d56c5ce244501cafdc6a6f) when the local proxy certificate error was bypassed; it identifies Guirguillano as municipality 1210000 with NIF P3112000I and lists www.guirguillano.es. The municipal HTTP homepage returned 200 (SHA-256: dcec7c409a46f94b168f14098d239ead284c10e81b61b025ae26f987ee3af6d5). Its robots.txt returned 200 (SHA-256: e773c483b6b6d23b9f3e01d7096c68eecc8d05b008bdaf2794c93d9ee057709e) and has no disallowed paths. The page sitemap returned 200 (SHA-256: ffc205f7bd5cb955bb869b6ec17f91e64be178baa343811237e92e315d029ff6) and lists the extraordinary employment stabilization page. That page returned 200 (SHA-256: 942f2f63125468f81574bfb3b7868b4991e4ef1f47f3fe87d78e38f24229dfba) but contains no call or linked selection documents. Municipal-site searches for empleo and convocatoria yielded no other verifiable selection call. The municipal site HTTPS homepage and robots.txt reset the connection, so the HTTPS-only OfficialClient cannot read the continuing source. The linked electronic-office homepage returned 200 (SHA-256: 2744b71f2587e22c24e041375f11257a1bc20e462d1c5c814ede3ab03b5541d3) only with the local proxy certificate error bypassed and identifies Guirguillano. Its robots.txt returned 200 (SHA-256: d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) but disallows /tablondeanuncios, which was not crawled. No municipal call and official selection documents were verified; no scraper was added and direct coverage remains pending. The empty page, zero catalogue matches and limited BON monitoring do not establish absence of vacancies. Error: The municipal employment page has no call or selection documents; the municipal site HTTPS connection resets and the electronic-office notice board is disallowed by robots.txt.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels GUIRGUILLANO, AYUNTAMIENTO DE GUIRGUILLANO, GUIRGUILLANOKO UDALA, UDALA DE GUIRGUILLANO, GUIRGUILLANO / GUIRGUILLANO and AYUNTAMIENTO DE GUIRGUILLANO / GUIRGUILLANO. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1d4f9a0a64fdef4b446e45117d11238e07f89d72cb91b07d4e7362b9af29468a, main all-time SHA-256 8a87e3d8d8561202042811b29d94155794933ab365328c875cdfd01bcf080221); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring guirguillano source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Guirguillano or Guirguillanoko Udala identity, rejects the Agrupación de Servicios Administrativos Valdemañeru (Artazu, Cirauqui/Zirauki, Mañeru and Guirguillano), Mancomunidad de la Comarca de Pamplona, Mancomunidad de Valdizarbe-Izarbeibarko Mankomunitatea, Mancomunidad de Servicios Sociales de Base y Deportes Valdizarbe, the Concejos of Echarren de Guirguillano and Guirguillano, Arguiñáriz, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains zero rows mentioning Guirguillano. The official BON search (https://bon.navarra.es/es/busquedas, section 1.2.2 or 2.1 Oposiciones y concursos. Oferta pública de empleo) returned zero results for Guirguillano as publishing body or title. A BON search for Valdemañeru in that employment section found two historical 2022 joint-body calls: BON 2022/217/20 (3 November 2022; HTTP 200; dynamic page tokens; sampled SHA-256 4389e27cbfecfc5a0674ecdd5a0fb681f4c8e67edd138c694452ef98ddf85f4c; notice code L2214046), which calls one permanent employe/o de servicios múltiples by oposición for the Agrupación de Servicios Administrativos Valdemañeru with destinations in Artazu, Cirauqui/Zirauki, Guirguillano and Mañeru, with a 30-natural-day application period and level D requirements; and BON 2022/219/39 (7 November 2022; HTTP 200; dynamic page tokens; sampled SHA-256 5916642d54c9bf31d9dcb3e8900df9700e92d128cc4dc44ada223fd218736266; notice code L2214303), which publishes the extraordinary stabilization concurso de méritos bases with a 15-natural-day application period and includes Guirguillano among the agrupación's municipalities in annex I. Both are historical closed calls of the separate Agrupación, not solely the Ayuntamiento de Guirguillano, and no catalogue fixture is added. The Navarra local-entity registry detail page returned HTTP 200 (dynamic page tokens; sampled SHA-256 fe536373c06052c4cfb88abacb8ad6cf49b0ca1ed03fd3003dcfeac2c5329554) and confirms Guirguillano as municipality 1210000 (compuesto) with NIF P3112000I, website www.guirguillano.es, lower entities Arguiñáriz and the Concejos of Echarren de Guirguillano and Guirguillano, and upper entities including the Mancomunidad de la Comarca de Pamplona, Mancomunidad de Valdizarbe-Izarbeibarko Mankomunitatea, Mancomunidad de Servicios Sociales de Base y Deportes Valdizarbe and Agrupación de Servicios Administrativos Valdemañeru. The municipal site remains HTTP-only (HTTPS homepage and robots.txt reset the connection). The municipal HTTP homepage returned HTTP 200 (SHA-256 40a853cac68e4e3e0b340bc2ae55b2d219f4af86ff353edc23d43d752b52d8b3); robots.txt returned HTTP 200 (SHA-256 e773c483b6b6d23b9f3e01d7096c68eecc8d05b008bdaf2794c93d9ee057709e) and allows all paths; the page sitemap returned HTTP 200 (SHA-256 ffc205f7bd5cb955bb869b6ec17f91e64be178baa343811237e92e315d029ff6); and the extraordinary employment stabilization page returned HTTP 200 (SHA-256 c1dea96a062cd6d3212905cd07397d8a47908417591a563edddb6978525b60ca) with no call or linked selection documents. The WordPress posts API returned HTTP 200 (SHA-256 04383c58686e7fe9dd32d33d0676a328f2478e64d6bbdef325338402e02406bf) with two general municipal posts; the pages API returned HTTP 200 (SHA-256 9cf9c21b2a38132d5b2abc91656017c5507024959fb9724325981739da379b4f) with 59 pages; posts searches for empleo and convocatoria and media search for bases returned empty arrays (HTTP 200; SHA-256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945), and page search for empleo only returned the empty stabilization page and an unrelated transparency page. There is no dedicated reusable municipal employment listing, so no municipal scraper is added. The electronic-office homepage returned HTTP 200 (SHA-256 346cf5a04b5eac79c9d9134d9296d207d8e39f0a1c34c5cf7f66f3815b1c860b) and identifies Guirguillano with a notice board; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so those paths were not crawled. The prior 2026-12-01T02:34:50Z review is preserved in priorReview. Guirguillano becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1d4f9a0a64fdef4b446e45117d11238e07f89d72cb91b07d4e7362b9af29468a",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "8a87e3d8d8561202042811b29d94155794933ab365328c875cdfd01bcf080221",
+      "ivapSearchVariants": [
+        {
+          "label": "GUIRGUILLANO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1d4f9a0a64fdef4b446e45117d11238e07f89d72cb91b07d4e7362b9af29468a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8a87e3d8d8561202042811b29d94155794933ab365328c875cdfd01bcf080221",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GUIRGUILLANO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a7e8c09c4283b7ff11f98f1f3c14b63edaffc6d7cb919bd3510a0198eeab6823",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GUIRGUILLANO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6cd69c384c5caa8691193d28fc0c6ac752664fc10360ff93e0df0fcff5948c58",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GUIRGUILLANOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ee451083fb7f833bafa9db98f21d8018ae92a1f0e8dc7a5228a9bd8a878281d0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fcf95dfb281aee04b8c8e8425b9f34be0b8dca85f8194ed817e5eb5a6a3a3003",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE GUIRGUILLANO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "07d2a4ef6bbea00ddd22d91ab91595a0d16f3721f1a88b40c46201c20c0b6bc4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GUIRGUILLANO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e1242afc2afefb0182b18ade7f84110b8fd2f16fe7b9c9666d3a81f935baa8ab",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GUIRGUILLANO / GUIRGUILLANO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO%20%2F%20GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "941a2a928a6bb88dd96486a130ff0474b8231f053f238518894262d228577485",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO%20%2F%20GUIRGUILLANO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e19c5384c170add57a9a091c1d41701a1eb0c821b5b8596b57a7b5c432fba6c2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GUIRGUILLANO / GUIRGUILLANO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GUIRGUILLANO%20%2F%20GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8207d9c2c690a3feee40b0f821f8a20fe9bec3c8d11829ef6fa4c626e7c8463f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GUIRGUILLANO%20%2F%20GUIRGUILLANO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fd87067b89ae2456b946968f1b3137c17f12d66263c4d4461461bf888fbcf661",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2186",
+      "directorySha256": "fe536373c06052c4cfb88abacb8ad6cf49b0ca1ed03fd3003dcfeac2c5329554",
+      "municipalHomepageUrl": "http://www.guirguillano.es/",
+      "municipalHomepageSha256": "40a853cac68e4e3e0b340bc2ae55b2d219f4af86ff353edc23d43d752b52d8b3",
+      "municipalRobotsUrl": "http://www.guirguillano.es/robots.txt",
+      "municipalRobotsSha256": "e773c483b6b6d23b9f3e01d7096c68eecc8d05b008bdaf2794c93d9ee057709e",
+      "municipalSitemapUrl": "http://www.guirguillano.es/page-sitemap.xml",
+      "municipalSitemapSha256": "ffc205f7bd5cb955bb869b6ec17f91e64be178baa343811237e92e315d029ff6",
+      "municipalEmploymentPageUrl": "http://www.guirguillano.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "c1dea96a062cd6d3212905cd07397d8a47908417591a563edddb6978525b60ca",
+      "municipalTypesApiUrl": "http://www.guirguillano.es/wp-json/wp/v2/types",
+      "municipalTypesApiSha256": "70a66fd2e9f7b43ff979abb9cfe77d4e513ea9478b8ce369cb1c319596f9a8f0",
+      "municipalPostsApiUrl": "http://www.guirguillano.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "04383c58686e7fe9dd32d33d0676a328f2478e64d6bbdef325338402e02406bf",
+      "municipalPostsCount": 2,
+      "municipalPagesApiUrl": "http://www.guirguillano.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "9cf9c21b2a38132d5b2abc91656017c5507024959fb9724325981739da379b4f",
+      "municipalPagesCount": 59,
+      "municipalEmploymentSearchUrl": "http://www.guirguillano.es/wp-json/wp/v2/posts?search=empleo&per_page=100",
+      "municipalEmploymentSearchSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "municipalEmploymentSearchRecordCount": 0,
+      "municipalHttpsOutcome": "connection-reset",
+      "electronicOfficeUrl": "https://sedeelectronica.guirguillano.es/",
+      "electronicOfficeOutcome": "public-sede-board-disallowed-by-robots",
+      "electronicOfficeSha256": "346cf5a04b5eac79c9d9134d9296d207d8e39f0a1c34c5cf7f66f3815b1c860b",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.guirguillano.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 0,
+        "municipalTitleResults": 0,
+        "valdemaineruHistoricalCalls": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/217/20",
+            "sha256": "4389e27cbfecfc5a0674ecdd5a0fb681f4c8e67edd138c694452ef98ddf85f4c",
+            "noticeCode": "L2214046",
+            "note": "One permanent empleado/a de servicios múltiples by oposición for Agrupación de Servicios Administrativos Valdemañeru, destination in Artazu, Cirauqui/Zirauki, Guirguillano and Mañeru; level D; 30-natural-day application period; historical closed call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/219/39",
+            "sha256": "5916642d54c9bf31d9dcb3e8900df9700e92d128cc4dc44ada223fd218736266",
+            "noticeCode": "L2214303",
+            "note": "Extraordinary stabilization concurso de méritos bases for Agrupación de Servicios Administrativos Valdemañeru; 15-natural-day application period; annex I includes Guirguillano among member municipalities; historical closed call."
+          }
+        ],
+        "note": "Historical joint-body calls belong to the separate Agrupación de Servicios Administrativos Valdemañeru, not solely Ayuntamiento de Guirguillano; no catalogue fixture added."
+      }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GUIRGUILLANO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-122",
