@@ -18083,16 +18083,17 @@
     "name": "LEGARDA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31147",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "legarda"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Legarda udalerrirako zortzi babesle-izen zehatzekin (LEGARDA, AYUNTAMIENTO DE LEGARDA, LEGARDAKO UDALA, UDALA DE LEGARDA, LEGARDA / LEGARDA, LEGARDA/LEGARDA, AYUNTAMIENTO DE LEGARDA / LEGARDA eta AYUNTAMIENTO DE LEGARDA/LEGARDA); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2016ko Juez de Paz titular eta ordezkoaren deialdi itxia, bi plaza, 2016-03-30–2016-04-15), IVAPeko fitxan, datu-XMLean eta BON 2016/59/25 iragarkian (L1603275) egiaztatua; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak bederatzi iragarki historiko itzuli zituen, 2005-2009ko plantilla organikoko onarpen administratiboak eta ez hautaketa-deialdiak, eta izenburuaren eremuak zero; aurreko 2026-12-01eko berrikuspenak ez zuen hautaketa-deialdirik egiaztatu. Udal webgunea HTTP bidez eskuragarri jarraitzen du (HTTPSak konexioa berrezartzen du); egonkortze-orriak izenburua baino ez du erakusten eta post-orri-mapan ez da hautaketa-deialdiren izenbururik ageri; ez da udalerrian bertan enplegu-zerrenda propio errepikagarririk egiaztatu. Egoitza elektronikoaren robots.txt fitxategiak /info eta hasierako orriak soilik baimentzen ditu eta /info.0 bideak birbideratze-begizta du. `legarda` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Legarda"
     ],
@@ -18119,18 +18120,244 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T19:12:51Z",
-      "url": "http://www.legarda.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The official Navarra local-entity record identifies Legarda and its www.legarda.es website. The municipal HTTP homepage, page sitemap, stabilization page, and post sitemap were retrieved directly. The stabilization page has a title but no call details or attached selection bases; no staff-selection title was identified in the post sitemap. The municipal HTTPS connection reset in this environment. The homepage links to legarda.sedelectronica.es, whose robots.txt allows only the home and /info pages; its notice board was not crawled. The permitted /info.0 page entered a reciprocal redirect loop. A bounded BON search did not verify a Legarda municipal staff call paired with official selection documents. Keep direct coverage pending, without inferring an absence of vacancies.",
-      "directoryEvidenceUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1470000",
-      "directorySha256": "a91926ae642756eb9f74bb2f037782f33c1a9d614feb44708a12948855bca56e",
-      "homeSha256": "52e08c7031fecaffe9dddea8de4af3269a298cdf4014fc10b61898b0733a4776",
-      "pageSitemapSha256": "d976c7fa6edfa90b53e33c464a52b0804041cb7dc71363b5cef53d82c93a3762",
-      "employmentPageSha256": "5fba6a4288b7160d0b17c1aca21e81134a5f6c0361e44a877477ad3b07e51634",
-      "postSitemapSha256": "69b6e739a3612177ea9c9d6e0fe79ca5c6c23192b1a3fc1da972ba3a1f84bc94",
-      "seatRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a"
-    }
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "legarda"
+      ],
+      "priorReview": "2026-12-01T19:12:51Z (no-municipal-call-verified; url http://www.legarda.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/): The official Navarra local-entity record identifies Legarda and its www.legarda.es website. The municipal HTTP homepage, page sitemap, stabilization page, and post sitemap were retrieved directly. The stabilization page has a title but no call details or attached selection bases; no staff-selection title was identified in the post sitemap. The municipal HTTPS connection reset in this environment. The homepage links to legarda.sedelectronica.es, whose robots.txt allows only the home and /info pages; its notice board was not crawled. The permitted /info.0 page entered a reciprocal redirect loop. A bounded BON search did not verify a Legarda municipal staff call paired with official selection documents. Keep direct coverage pending, without inferring an absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels LEGARDA, AYUNTAMIENTO DE LEGARDA, LEGARDAKO UDALA, UDALA DE LEGARDA, LEGARDA / LEGARDA, LEGARDA/LEGARDA, AYUNTAMIENTO DE LEGARDA / LEGARDA and AYUNTAMIENTO DE LEGARDA/LEGARDA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 a7cc2be7042a14e8dd5297b1aafd973b0535b81c22afad48aac7cdf5b107544a, main all-time SHA-256 dd037915ed27b24471da70993969b3b8d4b6d357f3fbc8ad6f69dd1d9106ed66); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring legarda source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Legarda or Legardako Udala identity, rejects the Mancomunidad de Servicios Administrativos Valdizarbe, Obanos, Uterga, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/legarda.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row naming Legarda: \"Juez de Paz titular y suplente en Legarda\", sponsor AYUNTAMIENTO DE LEGARDA, catalog window 30/03/2016-15/04/2016, two vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 26d0fa08af729f61b4adf5ef9007af2d16747fdc013d02b99444c281359f24cd) and the official data XML returned HTTP 200 (SHA-256 5621bb7fa08af31de02be1408a1b76744f83541e18858feb7fea3202420159e4): presencial application within fifteen business days from the day after BON publication, and empty qualification, other-requirements, linguistic-profile, topics and observations fields. BON 2016/59/25 returned HTTP 200 (dynamic page tokens; sampled SHA-256 507041c71476cdf7bd5be57d1111e774a0d03c2a4017aa3453bd35936a677df4), published 29 March 2016, titled \"Convocatoria para la provisión del cargo de Juez de Paz titular y sustituto\", notice code L1603275, signed 7 March 2016 by Alcalde-Presidente Silvestre Belzunegui Otano and invoking article 101 of the Ley Orgánica del Poder Judicial; it publishes no selection syllabus or academic/linguistic requirements. This is a historical closed Juez de Paz call, not a municipal staff selection call, so no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 9 historical notices for organizer LEGARDA (sampled organizer SHA-256 6fecb5cd621dbe21d397bfa07e128d69709e95b08f3db642a902ead94ff80796), all 2005-2009 plantilla orgánica approval notices and not selection calls, and 0 results for title LEGARDA (sampled title SHA-256 f700ffb98a4b65b7bd3f0074eb6ad34421911124951aef23ce760bd2ca93bdbc); no current municipal selection call is verified in BON. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Legarda as municipality 1470000, non-Vascophone, Pamplona merindad, NIF P3114600D, 146 inhabitants, address C/Mayor, 4, 31133, phone 948344555, email legarda@mancomunidad-valdizarbe.es, website www.legarda.es and a separate singular population entity Legarda 1470002. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 82dff9bf702e45b79a6564ab33acecf815cf8d476373c62c349c63291bbfb4d5) with the same Legarda municipality identity and www.legarda.es website. The municipal HTTP homepage returned HTTP 200 (SHA-256 25dfca52139f816b14aeae7195a665ecc96aea97960cd2ee62e55dfe9dde58d4) and the HTTPS connection still resets; robots.txt returned HTTP 200 (SHA-256 f3262decd0bebf90adeb60ba4aa19871fe8f7af313c5f44aafdef965a7739e0d) and allows public pages. The page sitemap (SHA-256 d976c7fa6edfa90b53e33c464a52b0804041cb7dc71363b5cef53d82c93a3762), post sitemap (SHA-256 9b1f3a44482679747076aa62db8933423c9af5957c6743bd0c8a77f609468abe), stabilization page (SHA-256 316f0936a09ce34e63331329c2756aac0682564ee28c3c236039bd795c1d7b0a) and transparency page (SHA-256 46f6c08cbd18bea45ad1ff2168e7e7c771fd17a1d6b9d42dbd03061786e9417e) reveal no dedicated reusable municipal employment listing or current staff-selection call; the stabilization page has only its title and no call details or selection documents. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, disallowing the notice board; the permitted /info.0 request entered a redirect loop (>5 redirects), so the board was not crawled. No municipal-website or board scraper is added. The prior 2026-12-01 review is preserved in priorReview. Legarda becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "a7cc2be7042a14e8dd5297b1aafd973b0535b81c22afad48aac7cdf5b107544a",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "dd037915ed27b24471da70993969b3b8d4b6d357f3fbc8ad6f69dd1d9106ed66",
+      "ivapSearchVariants": [
+        {
+          "label": "LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a7cc2be7042a14e8dd5297b1aafd973b0535b81c22afad48aac7cdf5b107544a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dd037915ed27b24471da70993969b3b8d4b6d357f3fbc8ad6f69dd1d9106ed66",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "864c41931eb7707c445c0c5c0c961e719047dd33a1e403316690dbae97d32137",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "58ba5289901f7b721b5cd8a5d328b6dd93c6a2320bc086c9e2e6c5f0c1aa2464",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEGARDAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "17336c25090aeba1967dc315eafb5452c5a5e509ea0a98ab29e19fd01839a6be",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a0f179b24a9787ec1ec9723d9379e59205b2f986b13200dd7c4a67dac971a664",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e5b62e232cbee3e3e12bf26533b17375bec1b6e14e6d7af6539307484512a9f5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4ad06e101df27c262d811d3f30f3e65722c904babbd4e4010fee4dd495a036c6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEGARDA / LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA%20%2F%20LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a304020dcd696784e0053ae72a5e2d38f4aacbd8834bcb6cd30faa4df5fe7d4b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA%20%2F%20LEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "64d1c402aa13d294156eceaefcda1a3f0f18098af9b8417508baa6be2d8a39eb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEGARDA/LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA%2FLEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "11ee883d0d441924c85fc067a38065dbc8c1837e8846b81a0eb91486396fb860",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA%2FLEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a0316e4dcdc548f7d6709af3ada47790a0059ebf62ee150afcc9a917c4bd2348",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEGARDA / LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARDA%20%2F%20LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b34ee22f6019f12b125f4d2eaae22707fdcf1e361c8a6b30c2647e8e9c0c74bd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARDA%20%2F%20LEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0f4f91ce867b2edc968862c231ea17a20647e60e1f537d247fe7a8179d9c67fe",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEGARDA/LEGARDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARDA%2FLEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e0cb7b3833d309ee8127da5037ea6c33fa8d97f4505d5cfaa62b7dc85c7b6cd2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARDA%2FLEGARDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b33ead4e49349bc23a1d81f83552d4edaa36c8b256b0050bb2dd94e0a0b8aa8d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular y suplente en Legarda",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-legarda/webivap00-a2enpleg/es/",
+          "detailSha256": "26d0fa08af729f61b4adf5ef9007af2d16747fdc013d02b99444c281359f24cd",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titu_sup_legarda/es_def/data/es_r01dtpd153c11c956c183b5674e4074649c25f12b8",
+          "dataSha256": "5621bb7fa08af31de02be1408a1b76744f83541e18858feb7fea3202420159e4",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/59/25",
+          "bulletinSha256": "507041c71476cdf7bd5be57d1111e774a0d03c2a4017aa3453bd35936a677df4",
+          "noticeCode": "L1603275",
+          "publishedAt": "2016-03-29",
+          "startDate": "2016-03-30",
+          "endDate": "2016-04-15",
+          "note": "Historical closed Juez de Paz titular and sustituto call, not a municipal staff selection call. BON 2016/59/25 (published 29 March 2016, signed 7 March 2016 by Alcalde-Presidente Silvestre Belzunegui Otano) invokes article 101 of the Ley Orgánica del Poder Judicial and allows fifteen business days from the day after BON publication to apply; the IVAP data XML specifies presencial application and has empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 9,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "6fecb5cd621dbe21d397bfa07e128d69709e95b08f3db642a902ead94ff80796",
+        "titleSearchSha256": "f700ffb98a4b65b7bd3f0074eb6ad34421911124951aef23ce760bd2ca93bdbc",
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/6/44",
+            "sha256": "d959ac264336f8df3cfc307ded0e4a580c354f9c3332b9010de269845c787277",
+            "noticeCode": "L0819169",
+            "note": "Published 14 January 2009; definitive approval of the 2009 plantilla orgánica; lists a covered Secretary post shared with Obanos and Uterga and transferred to the Mancomunidad de Servicios Administrativos Valdizarbe; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/142/68",
+            "sha256": "c80fdef5c66fa1f28dbd65499ca8dd2e8eb6aa107b2a2d9603876d316d66fef4",
+            "noticeCode": "L0816511",
+            "note": "Published 21 November 2008; initial approval of the 2009 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/24/53",
+            "sha256": "6600c5d2465a018bc744a9d575095ebd03ff21d852d0f4eaa3ab0b8724e9ca3b",
+            "noticeCode": "L0801647",
+            "note": "Published 22 February 2008; definitive approval of the 2008 plantilla orgánica; lists a covered Secretary post shared with Obanos and Uterga and transferred to the Mancomunidad de Servicios Administrativos Valdizarbe; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/6/55",
+            "sha256": "9d13f2b260b64bad2e65195e5042a1194356fc1f0b537c1f89b520781d4ccfb4",
+            "noticeCode": "L0719524",
+            "note": "Published 14 January 2008; initial approval of the 2008 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/60/50",
+            "sha256": "fa019ded57ea0e270f06c49ff40bae8a0a360c8af08d64831a788a5184df7df8",
+            "noticeCode": "L0705690",
+            "note": "Published 14 May 2007; definitive approval of the 2007 plantilla orgánica; lists a covered Secretary post shared with Obanos and Uterga and transferred to the Mancomunidad de Servicios Administrativos Valdizarbe; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/31/64",
+            "sha256": "35730a2356465e7d5be768fd7ec1ff6ffd8bd0c340ed1668aa95723f4220b1bf",
+            "noticeCode": "L0702440",
+            "note": "Published 12 March 2007; initial approval of the 2007 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/34/40",
+            "sha256": "5bfefae265c542cc871d5e4b6e5af4cf1b4be1184c3dad2598779524872dff79",
+            "noticeCode": "L0602914",
+            "note": "Published 20 March 2006; definitive approval of the 2006 plantilla orgánica; lists a covered Secretary post shared with Obanos and Uterga and transferred to the Mancomunidad de Servicios Administrativos Valdizarbe; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/10/46",
+            "sha256": "263dd0f0b15dd435bd0c335fb85659589a8e3aa14279e5e5356321c9cc677e4d",
+            "noticeCode": "L0600363",
+            "note": "Published 23 January 2006; initial approval of the 2006 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/63/55",
+            "sha256": "c3246a219f2f23618708afee2545b8cfb25a2c266bcf36b20aade9763037ff7d",
+            "noticeCode": "L0511372",
+            "note": "Published 27 May 2005; approval of the 2005 plantilla orgánica; lists a covered Secretary post shared among Obanos, Legarda and Uterga with provision by concurso oposición in the staff template and transferred to the Mancomunidad de Servicios Administrativos Valdizarbe; administrative staff-template notice, not an open selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The nine organizer results are historical 2005-2009 plantilla orgánica approval notices, not selection calls; the title search returned zero results. The historical 2016 Juez de Paz call recorded in officialHistoricalCalls is BON 2016/59/25 (L1603275)."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1470000",
+      "directorySha256": "82dff9bf702e45b79a6564ab33acecf815cf8d476373c62c349c63291bbfb4d5",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.legarda.es/",
+      "municipalHomepageSha256": "25dfca52139f816b14aeae7195a665ecc96aea97960cd2ee62e55dfe9dde58d4",
+      "municipalHomepageOutcome": "http-ok-https-connection-reset",
+      "municipalRobotsUrl": "http://www.legarda.es/robots.txt",
+      "municipalRobotsSha256": "f3262decd0bebf90adeb60ba4aa19871fe8f7af313c5f44aafdef965a7739e0d",
+      "municipalRobotsOutcome": "http-ok",
+      "municipalEmploymentPageUrl": "http://www.legarda.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "316f0936a09ce34e63331329c2756aac0682564ee28c3c236039bd795c1d7b0a",
+      "municipalPageSitemapUrl": "http://www.legarda.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "d976c7fa6edfa90b53e33c464a52b0804041cb7dc71363b5cef53d82c93a3762",
+      "municipalPostSitemapUrl": "http://www.legarda.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "9b1f3a44482679747076aa62db8933423c9af5957c6743bd0c8a77f609468abe",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified and no current municipal staff call was found. The stabilization page shows only its title and no call details or selection documents; the post sitemap has no staff-selection entry; the transparency page links no employment-call documents. The HTTP homepage and page sitemap remain retrievable while HTTPS resets connections; no municipal scraper is added.",
+      "electronicOfficeUrl": "https://legarda.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "redirect-loop-and-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://legarda.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt allows only /, /info and /info.0 and disallows the notice board; the permitted /info.0 request entered a redirect loop (>5 redirects), so the board was not crawled."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-148",
