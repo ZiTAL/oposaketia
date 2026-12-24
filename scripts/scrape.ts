@@ -193,6 +193,7 @@ import {scrapeLazagurria} from './scrapers/lazagurria';
 import {scrapeLeache} from './scrapers/leache';
 import {scrapeLegarda} from './scrapers/legarda';
 import {scrapeLegaria} from './scrapers/legaria';
+import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeGaraioa} from './scrapers/garaioa';
 import {scrapeGarde} from './scrapers/garde';
 import {scrapeGarinoain} from './scrapers/garinoain';
@@ -1008,6 +1009,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           leache:()=>scrapeLeache(client,now,warn),
           legarda:()=>scrapeLegarda(client,now,warn),
           legaria:()=>scrapeLegaria(client,now,warn),
+          leoz:()=>scrapeLeoz(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
           garde:()=>scrapeGarde(client,now,warn),
           garinoain:()=>scrapeGarinoain(client,now,warn),

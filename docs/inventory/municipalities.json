@@ -18651,16 +18651,17 @@
     "name": "LEOZ / LEOTZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31150",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "leoz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Leoz / Leotz udalerrirako hamabi babesle-izen zehatzekin (LEOZ, LEOTZ, AYUNTAMIENTO DE LEOZ, AYUNTAMIENTO DE LEOTZ, LEOZKO UDALA, LEOTZKO UDALA, UDALA DE LEOZ, UDALA DE LEOTZ, LEOZ / LEOTZ, LEOZ/LEOTZ, AYUNTAMIENTO DE LEOZ / LEOTZ eta AYUNTAMIENTO DE LEOZ/LEOTZ); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2016ko Juez de Paz titularraren deialdi itxia, plaza bat, 2016-04-05–2016-04-21), IVAPeko fitxan, datu-XMLean eta BON 2016/63/30 iragarkian (L1603509) egiaztatua, eta bi erregistro bereizi Agrupación de Servicios Administrativos de la Valdorba erakundearentzat; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile LEOZ bilatuta 14 emaitza zeuden (2004ko Letrado-Asesor Jurídico hautaketa-deialdi historikoa barne, BON 2004/51/54, L0404209, eta plantilla organikoko hamar iragarki), eta LEOZ izenburuaren bilaketak 4 emaitza; LEOTZ argitaratzailearen eta izenburuaren bilaketek zero emaitza eman zuten. Udal webgunea HTTP bidez eskuragarri dago (http://www.leoz.es/), robots.txt fitxategiak dena baimentzen du eta sitemapean ez dago enplegu-zerrenda dedikaturik; Bandos y comunicados orriak kontratazio-iragarki historikoak (2013–2018) biltzen ditu eta estabilizazio-prozesuko orria hutsik dago. Udal-egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du. Ez da berezko udal-enplegu zerrenda berrerabilgarririk edo gaur egungo udal-hautaketa deialdirik egiaztatu. `leoz` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Leoz / Leotz"
     ],
@@ -18674,10 +18675,383 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T09:51:37Z",
-      "url": "https://leoz.sedipualba.es/",
-      "outcome": "access-limited-no-municipal-call-verified",
-      "note": "The Navarra local-entity registry identifies Leoz / Leotz as a composite municipality (registry code 1500000) and lists www.leoz.es. That website and its robots.txt reset the connection in this environment. The municipal electronic seat returned HTTP 200, but its robots.txt disallows automated crawling of /tablondeanuncios, so no scraper can rely on that board. An official 2025 Navarra resolution records a temporary Secretary appointment from an existing candidate list; it is not an open municipal call with selection bases. Searches of the official BON did not verify such a call. No scraper or catalogue record was added. Direct coverage remains pending; inaccessible sources and this bounded review do not establish absence of vacancies."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "leoz"
+      ],
+      "priorReview": "2026-12-01T09:51:37Z (access-limited-no-municipal-call-verified; url https://leoz.sedipualba.es/): The Navarra local-entity registry identifies Leoz / Leotz as a composite municipality (registry code 1500000) and lists www.leoz.es. That website and its robots.txt reset the connection in this environment. The municipal electronic seat returned HTTP 200, but its robots.txt disallows automated crawling of /tablondeanuncios, so no scraper can rely on that board. An official 2025 Navarra resolution records a temporary Secretary appointment from an existing candidate list; it is not an open municipal call with selection bases. Searches of the official BON did not verify such a call. No scraper or catalogue record was added. Direct coverage remains pending; inaccessible sources and this bounded review do not establish absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels LEOZ, LEOTZ, AYUNTAMIENTO DE LEOZ, AYUNTAMIENTO DE LEOTZ, LEOZKO UDALA, LEOTZKO UDALA, UDALA DE LEOZ, UDALA DE LEOTZ, LEOZ / LEOTZ, LEOZ/LEOTZ, AYUNTAMIENTO DE LEOZ / LEOTZ and AYUNTAMIENTO DE LEOZ/LEOTZ. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 c41c67cee106fc0f40141ea0b69e17120466de7285e065d1b7a953a654125d89, main all-time SHA-256 985b003878d60cb37a8a94d223db7e7f706cd699b239a149a4a35bd49bd07842); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring leoz source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Leoz / Leotz or Leozko/Leotzko Udala identity, rejects the Agrupación de Servicios Administrativos de la Valdorba, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/leoz.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 b7e8a63065657ff779258a83e2db8fa11849ed8f66fe5d2ffe8ae6d9af23f5c4) and contains one historical row naming Leoz as sponsor: \"Juez de Paz titular en Leoz\", catalog window 05/04/2016-21/04/2016, one vacancy. Its IVAP detail page returned HTTP 200 (SHA-256 1ef8a44add118447445b803b43b7acafd553393a21615c05d81af35bb9ec9c81) and the official data XML returned HTTP 200 (SHA-256 462d7648f5b0fad66e6dc0b09104db9f9cae8f6e039a955066524b72a457e9f0): presencial application at municipal offices within fifteen business days from BON publication, empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2016/63/30 (4 April 2016; code L1603509; sampled SHA-256 5c99ca98576ecca40ab0b5114429f34c6d2bef17515f438f568b0fc99e07ae7c) publishes the call and invokes articles 5 and 6 of Reglamento 3/1995; this is a historical closed Juez de Paz call, not a municipal staff selection call. Two catalogue rows belong to the separate Agrupación de Servicios Administrativos de la Valdorba (a 2016 list of aspirants for official administrativo and a current 2026-12-17 to 2027-01-16 official administrativo/treasury call, BON 251 of 17-12-2026); they are excluded from Leoz municipal coverage and catalogued as separate records. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 14 results for organizer LEOZ (sampled SHA-256 d6cf9bf8f1806a48a0d7b913e7ad8ad5db75b34b48b5ebe0507edcc1c9516c01), 4 for title LEOZ (sampled SHA-256 ac42ef84097cd381eac6d99f6cfae113adddcd841c946c2bd69cbdd7329fb3e6), 0 for organizer LEOTZ (sampled SHA-256 f780a3f4d69c46123438245a927f50ee4c04b3e7bb43bbea6252281807fc62b2) and 0 for title LEOTZ (sampled SHA-256 d15a76f7c45ef4664b2678035bb386c6c410d2dedff1ee17028f71535880016e). The 14 organizer results include a historical closed 2004 municipal staff selection call for one level-A Letrado-Asesor Jurídico post with full official bases and later correction and candidate lists (BON 2004/51/54, L0404209; BON 2004/63/51, L0407753; BON 2004/91/25, L0410308; BON 2004/105/25, L0412808), plus ten 2005-2009 plantilla orgánica approvals; no current municipal staff call is verified in BON. The Navarra local-entity IDECAL record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1500000 returned HTTP 200 (sampled SHA-256 641a77f4672fea0a31d0a2051e49c4d1c37ccc3e49d690cd47359e76c475bb91) and confirms Leoz / Leotz as a composite municipality, NIF P3114900H, 202 inhabitants, address C/San Esteban, 12 bajo, 31395, phone 948752005, email ayuntamiento@leoz.es and website www.leoz.es; the official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms municipality 1500000, NIF P3114900H and website www.leoz.es. The municipal WordPress website is reachable over HTTP at http://www.leoz.es/ (HTTP 200; sampled SHA-256 eb9b95be6b4af543fb194aa7e982ac5a4f37508bf68347fcd336ec0c1468ea97), its robots.txt allows crawling (SHA-256 eca38696d8c9d7c2a483e1284fa01dd6adce918718c62cf9232e9469f3d9fbc6), and the sitemap index (SHA-256 87f9e471f3c9ad93ceb92a8029553c555debe17228738bb9d86c6bf62218c6ee) and page sitemap (SHA-256 b5fdd848f4e9e89fd449dbc956402f66882eb12cafa64dacaf7b598cc6d501d1) contain no dedicated employment listing; the Bandos y comunicados page is a general list with historical 2013-2018 hiring PDFs and the extraordinary stabilisation page is empty. The electronic-seat home page https://leoz.sedipualba.es/ returned HTTP 200 (SHA-256 91acbe122b5d8fbb161c66565b4e39dd8c4ed030fdd05bd3e48d16903a9620aa); its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board remains not crawlable. No dedicated reusable municipal employment listing or current municipal staff call is verified, so no municipal or board scraper is added. The prior 2026-12-01 review is preserved in priorReview. Leoz / Leotz becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "c41c67cee106fc0f40141ea0b69e17120466de7285e065d1b7a953a654125d89",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "985b003878d60cb37a8a94d223db7e7f706cd699b239a149a4a35bd49bd07842",
+      "ivapSearchVariants": [
+        {
+          "label": "LEOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c41c67cee106fc0f40141ea0b69e17120466de7285e065d1b7a953a654125d89",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "985b003878d60cb37a8a94d223db7e7f706cd699b239a149a4a35bd49bd07842",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c046ebde31c17e00075b61050b9805b395dc1aeb88142fac83a754dad5c288c7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3c9619ccd4324749848f77c23bd0444c8b91df151720cafce43d3a231641ac1d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b0d4b3407ddd27997bd00e17003e3d683d52602b3a286d4ba2b0a867f21d1999",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "403a66f9b7079e2d0879446137edebd7c38767f082e113c8b7fc3d2e3df47568",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d61acac2c89793166e55310a6e1311452817624e79b10c9ceaac3d793404a2cf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4325801f1f48545cf7e3eb3e00ea611412d7d8639545710dfeec72172bf71432",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEOZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ed755589e7930afcbc1bc97fda7c1a061f46319223a1ca04a432dbccc2e15e0d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e786793da894a5c88993cc1c905701caa7016189968b9769dcc16b135aa356f6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEOTZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOTZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2c1c5b545b3997e98c9628baa813efc60df7045d4d1866d05cdf5e5a09de5a5b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOTZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "66da44cf0e3a297059962dbd555035a5cce06997ac9dea42bb04dc05d560df85",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LEOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "014d5e122967563e70b2329b80ce3a67a7f306ea54a738084b6e458a04ca088c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ce5a339ee1f6ce4dd50e697077e05b72f8d35edb6d54c3bd7ed098ac3c4b4979",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "340e04566540031b699196151fb7c84467d8881fd464b981f49c032290d1bbbf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f9f15c105e63c68472fdd8df85233dc48b6fc623c07fb42d806e0b03ca190836",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEOZ / LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ%20%2F%20LEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fa1a169a264ecc51d4a1c1b7e8af345532de5995c636258c4ed841e3ae6d79e6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ%20%2F%20LEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c56b0c0b3e598751012df38f0a7ad474b1c5cfbb29f1bbfc6b5e3d4abd65fb10",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEOZ/LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ%2FLEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4fd1197304e9a62cfbebf31e0885862b0b3a6b5035bbe38910106fb96497db3f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ%2FLEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b2fceac0b84dc2993ca0a8916d42172211a622c8241d1eb0f056f927e29040de",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEOZ / LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOZ%20%2F%20LEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "746e0cc92ac920ed5076833957bccf7ad8a9f672fd940d14ef58ec7f4fd8a52c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOZ%20%2F%20LEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0ed58fe3d9bc0774cb074892b8330fa84fafff154206d6850dbb52e1ce985cee",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEOZ/LEOTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOZ%2FLEOTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "225eafcf01c12cf85075d6f5f72a5061b649349806c24c53efbe4fe7483f18b6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEOZ%2FLEOTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "94cc5e257bb2680f64893a66eb63e7c0254a18b7a84f466d8dceb3554c1382c6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "b7e8a63065657ff779258a83e2db8fa11849ed8f66fe5d2ffe8ae6d9af23f5c4",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 2,
+      "officialDataCatalogSeparateRecords": [
+        {
+          "year": 2016,
+          "title": "ELABORACIÓN DE UNA LISTA DE ASPIRANTES DE OFICIAL ADMINISTRATIVO",
+          "sponsor": "AGRUPACIÓN DE SERVICIOS ADMINISTRATIVOS DE LA VALDORBA",
+          "startDate": "2016-07-02",
+          "endDate": "2016-07-16",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/elaboracion-de-una-lista-de-aspirantes-de-oficial-administrativo/webivap00-a2enpleg/es/",
+          "detailSha256": "ebb67fe77e376ae62f1ed72ecfc5a173119fb0aa485b50352905fa86b98fa13c",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/admi_ofizi_izan_zerr_nafarroan/es_def/data/es_r01dtpd0155a55982001cfa73651197a565327eef4",
+          "dataSha256": "b0204b2a5360b56849ba42b78d17639c02ea97efb0322b37005bb989b0f42470",
+          "note": "Separate Agrupación de Servicios Administrativos de la Valdorba list-of-aspirants process; not the municipality of Leoz / Leotz."
+        },
+        {
+          "year": 2026,
+          "title": "Bolsa de empleo: oficial/a administrativo/a: Agrupación de Servicios Administrativos de la Valdorba",
+          "sponsor": "Agrupación de Servicios Administrativos de la Valdorba",
+          "startDate": "2026-12-17",
+          "endDate": "2027-01-16",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1797495934372/es_def/index.shtml",
+          "detailSha256": "f73b34798c941f1b80c66458fe6401a234e406bc00e38e071290d04ee19eb49a",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1797495934372/es_def/data/es_r01dtpd1a2831b4da41cd0f46888f4079308f52cce",
+          "dataSha256": "8c9573a9590a68ae86b7589302b687a118f29126d2b0f3b462f55c496cf527c6",
+          "note": "Separate Agrupación de Servicios Administrativos de la Valdorba concurso-oposición for one level-C official administrative/treasury post, BON 251 of 17-12-2026; not the municipality of Leoz / Leotz."
+        }
+      ],
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular en Leoz",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-en-leoz/webivap00-a2enpleg/es/",
+          "detailSha256": "1ef8a44add118447445b803b43b7acafd553393a21615c05d81af35bb9ec9c81",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titu_sup_leotz/es_def/data/es_r01dtpd153e00a9e0d183b5674381b61b2d9ba9ef3",
+          "dataSha256": "462d7648f5b0fad66e6dc0b09104db9f9cae8f6e039a955066524b72a457e9f0",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/63/30",
+          "bulletinSha256": "5c99ca98576ecca40ab0b5114429f34c6d2bef17515f438f568b0fc99e07ae7c",
+          "noticeCode": "L1603509",
+          "publishedAt": "2016-04-04",
+          "startDate": "2016-04-05",
+          "endDate": "2016-04-21",
+          "note": "Historical closed Juez de Paz Titular call. Catalog window 05/04/2016-21/04/2016, sponsor AYUNTAMIENTO DE LEOZ, one vacancy. IVAP detail and official data XML state presencial application at municipal offices within fifteen business days from BON publication and have empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2016/63/30 (4 April 2016; code L1603509; signed 21 March 2016 by mayor Arrate Febrero Vadillo) invokes articles 5 and 6 of Reglamento 3/1995 and sets applications at Ayuntamiento de Leoz in Iracheta; not a municipal staff selection call. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 14,
+        "municipalTitleResults": 4,
+        "organoSearchSha256": "d6cf9bf8f1806a48a0d7b913e7ad8ad5db75b34b48b5ebe0507edcc1c9516c01",
+        "titleSearchSha256": "ac42ef84097cd381eac6d99f6cfae113adddcd841c946c2bd69cbdd7329fb3e6",
+        "leotzOrganoResults": 0,
+        "leotzTitleResults": 0,
+        "leotzOrganoSearchSha256": "f780a3f4d69c46123438245a927f50ee4c04b3e7bb43bbea6252281807fc62b2",
+        "leotzTitleSearchSha256": "d15a76f7c45ef4664b2678035bb386c6c410d2dedff1ee17028f71535880016e",
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/76/52",
+            "sha256": "ac603617eb2d469b401e1853275905da2f866d07364afa8679d3fb8aa619f045",
+            "noticeCode": "L0916938",
+            "note": "Plantilla orgánica approval, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/73/52",
+            "sha256": "fd11a2dd3f20c38ea971ecc654647f6bc5282e2580756f8f564fb63df65b1142",
+            "noticeCode": "L0807875",
+            "note": "Plantilla orgánica modification approval, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/52/50",
+            "sha256": "1d4618301fcb83eec552e0668114296d05140cd1c936a80c5b0045f342528ed3",
+            "noticeCode": "L0805476",
+            "note": "Plantilla orgánica definitive approval, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/30/31",
+            "sha256": "c3e941d4bd98dfbe40ead5f18764fffeae703e9a4a6a5c3dff032b3a940b2fec",
+            "noticeCode": "L0802501",
+            "note": "Plantilla orgánica initial approval, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/134/62",
+            "sha256": "405e044f56847426264bc25ed436844b0853d1725f4bef20eb0df37a5cf3e185",
+            "noticeCode": "L0715704",
+            "note": "Plantilla orgánica definitive approval, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/66/53",
+            "sha256": "3e5679bc157b665097b99862ee640fa301e9a5c91a7644185a565508b0d090fb",
+            "noticeCode": "L0706379",
+            "note": "Plantilla orgánica initial approval, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/102/80",
+            "sha256": "5cf99e205fd46c8426cb1e4532545f90de98a8aede7c55763af2ebd42ea370ed",
+            "noticeCode": "L0612766",
+            "note": "Plantilla orgánica definitive approval, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/76/19",
+            "sha256": "e4863a558ab4aa19f4fc650253118432a02b1eb86a6278eaaa46b1b8fbb92169",
+            "noticeCode": "L0609587",
+            "note": "Plantilla orgánica initial approval, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/10/47",
+            "sha256": "cb299968ce4f5fc3685455aa1e40dc6d502da29df6c6ce3847ca4c1bb8f3a986",
+            "noticeCode": "L0600383",
+            "note": "Plantilla orgánica definitive approval, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/144/72",
+            "sha256": "0c3e5bc00b48eb0fd5f6e4beb652eea8df2097f2b261ef1aa2b27f607b09f81b",
+            "noticeCode": "L0522306",
+            "note": "Plantilla orgánica initial approval, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/105/25",
+            "sha256": "0a450a218712e4073bbc0e0d33436fc314592e0eb7c6204a1565a3c9c442eab3",
+            "noticeCode": "L0412808",
+            "note": "Definitive list of 31 admitted candidates, examination moved to 18 October 2004, definitive tribunal composition and correction for the historical 2004 Letrado-Asesor Jurídico call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/91/25",
+            "sha256": "fb4e017f2ebd87ed405bf37a699e57dbe9026ff55ef6e47588e9df58455a8aae",
+            "noticeCode": "L0410308",
+            "note": "Provisional list of 31 admitted candidates and first examination call for 20 September 2004 in the historical 2004 Letrado-Asesor Jurídico call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/63/51",
+            "sha256": "cebddcf371b472e5f82db86655d7bbc98840757921f10daf432851ba44a9b95d",
+            "noticeCode": "L0407753",
+            "note": "Correction of errors to the 2004/51/54 bases (tribunal, eliminatory exercises, labour-fixed appointment)."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/51/54",
+            "sha256": "aadb9aac8141c26c8aa819aed9372ad4077c1a03054f64089f6ad17355a127f1",
+            "noticeCode": "L0404209",
+            "note": "Historical closed municipal staff selection call: full bases for one level-A Letrado-Asesor Jurídico post, labour-fixed, concurso-oposición, 30 calendar days from publication."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/51/54",
+            "sha256": "aadb9aac8141c26c8aa819aed9372ad4077c1a03054f64089f6ad17355a127f1",
+            "noticeCode": "L0404209",
+            "note": "Historical closed municipal staff selection call: full bases for one level-A Letrado-Asesor Jurídico post, labour-fixed, concurso-oposición, 30 calendar days from publication."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/91/25",
+            "sha256": "fb4e017f2ebd87ed405bf37a699e57dbe9026ff55ef6e47588e9df58455a8aae",
+            "noticeCode": "L0410308",
+            "note": "Provisional list of 31 admitted candidates and first examination call for 20 September 2004 in the historical 2004 Letrado-Asesor Jurídico call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/63/51",
+            "sha256": "cebddcf371b472e5f82db86655d7bbc98840757921f10daf432851ba44a9b95d",
+            "noticeCode": "L0407753",
+            "note": "Correction of errors to the 2004/51/54 bases (tribunal, eliminatory exercises, labour-fixed appointment)."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/105/25",
+            "sha256": "0a450a218712e4073bbc0e0d33436fc314592e0eb7c6204a1565a3c9c442eab3",
+            "noticeCode": "L0412808",
+            "note": "Definitive list of 31 admitted candidates, examination moved to 18 October 2004, definitive tribunal composition and correction for the historical 2004 Letrado-Asesor Jurídico call."
+          }
+        ],
+        "note": "In the employment classification, organizer LEOZ returned 14 results, title LEOZ returned 4 results, and organizer and title LEOTZ each returned 0 results, so no current municipal selection call is verified in BON. The 2004 notices form a historical closed municipal staff selection call for one level-A Letrado-Asesor Jurídico post with full official bases and later candidate lists; the remaining ten LEOZ organizer results are 2005-2009 plantilla orgánica approvals. The historical closed 2016 judge-of-peace notice BON 2016/63/30 (L1603509) is classified under local administration rather than this employment section and is recorded from the official open-data catalogue and bulletin. BON pages have dynamic page tokens; hashes are retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1500000",
+      "directorySha256": "641a77f4672fea0a31d0a2051e49c4d1c37ccc3e49d690cd47359e76c475bb91",
+      "directoryShaNote": "IDECAL record page; hash is a sampled retrieval snapshot.",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.leoz.es/",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalHomepageSha256": "eb9b95be6b4af543fb194aa7e982ac5a4f37508bf68347fcd336ec0c1468ea97",
+      "municipalRobotsUrl": "http://www.leoz.es/robots.txt",
+      "municipalRobotsOutcome": "allowed-all",
+      "municipalRobotsSha256": "eca38696d8c9d7c2a483e1284fa01dd6adce918718c62cf9232e9469f3d9fbc6",
+      "municipalSitemapIndexUrl": "http://www.leoz.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "87f9e471f3c9ad93ceb92a8029553c555debe17228738bb9d86c6bf62218c6ee",
+      "municipalPageSitemapUrl": "http://www.leoz.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "b5fdd848f4e9e89fd449dbc956402f66882eb12cafa64dacaf7b598cc6d501d1",
+      "municipalEmploymentListingNote": "HTTP reaches the municipal WordPress site, but its sitemap has no dedicated employment listing; the Bandos y comunicados page is a general list with historical 2013-2018 hiring PDFs and the extraordinary stabilisation page is empty. No dedicated reusable municipal employment listing was verified, so no municipal scraper is added.",
+      "electronicOfficeUrl": "https://leoz.sedipualba.es/",
+      "electronicOfficeOutcome": "board-disallowed-by-robots",
+      "electronicOfficeSha256": "91acbe122b5d8fbb161c66565b4e39dd8c4ed030fdd05bd3e48d16903a9620aa",
+      "electronicOfficeRobotsUrl": "https://leoz.sedipualba.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "Robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board is not crawlable."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -18691,7 +19065,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-151",
