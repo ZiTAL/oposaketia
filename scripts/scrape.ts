@@ -180,6 +180,7 @@ import {scrapeGaraioa} from './scrapers/garaioa';
 import {scrapeGarde} from './scrapers/garde';
 import {scrapeGarinoain} from './scrapers/garinoain';
 import {scrapeGarralda} from './scrapers/garralda';
+import {scrapeValDeGoni} from './scrapers/val-de-goni';
 import {scrapeCirauqui} from './scrapers/cirauqui';
 import {scrapeLonguida} from './scrapers/longuida';
 import {scrapeTiebasMuruarte} from './scrapers/tiebas-muruarte';
@@ -977,6 +978,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           garde:()=>scrapeGarde(client,now,warn),
           garinoain:()=>scrapeGarinoain(client,now,warn),
           garralda:()=>scrapeGarralda(client,now,warn),
+          'val-de-goni':()=>scrapeValDeGoni(client,now,warn),
           cirauqui:()=>scrapeCirauqui(client,now,warn),
           longuida:()=>scrapeLonguida(client,now,warn),
           'tiebas-muruarte':()=>scrapeTiebasMuruarte(client,now,warn),
