@@ -16040,16 +16040,17 @@
     "name": "JUSLAPEÑA / TXULAPAIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31136",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "juslapena"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren enplegu-iturri zuzena ezin izan da osorik berrikusi; BONeko mankomunitatearen deialdia ez da udalaren deialdia.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Juslapeña / Txulapain udalerrirako hogei babesle-izenez (JUSLAPEÑA, JUSLAPENA, TXULAPAIN, JUSLAPEÑA / TXULAPAIN, JUSLAPEÑA/TXULAPAIN, JUSLAPENA / TXULAPAIN, JUSLAPENA/TXULAPAIN, AYUNTAMIENTO DE JUSLAPEÑA, AYUNTAMIENTO DE JUSLAPENA, AYUNTAMIENTO DE TXULAPAIN, AYUNTAMIENTO DE JUSLAPEÑA / TXULAPAIN, AYUNTAMIENTO DE JUSLAPEÑA/TXULAPAIN, AYUNTAMIENTO DE JUSLAPENA / TXULAPAIN, AYUNTAMIENTO DE JUSLAPENA/TXULAPAIN, TXULAPAINGO UDALA, JUSLAPEÑAKO UDALA, JUSLAPENAKO UDALA, UDALA DE JUSLAPEÑA, UDALA DE JUSLAPENA eta UDALA DE TXULAPAIN); hogei kontsulta aktiboek eta hogei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik edo epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Juslapeña / Txulapaini buruzko udalerri-erregistrorik ez du; sei erregistro Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapeña elkarte bereiziari dagozkio. BONen ataleko 81 argitaratzaile-emaitzetatik 15 Juslapeña Udalarenak dira (beste 66 mankomunitatearenak) eta izenburu-bilaketako 13tik 3 (10 mankomunitatearenak); guztiak historiko eta itxiak dira: 2007ko oficial administratibo plaza finko bat (C maila, lan-kontratua, lehiaketa-oposizioa, Batxilergoa/FP2 edo baliokidea, EGA edo baliokidea, B-1 gidabaimena eta ibilgailua, 30 egun natural BONetik, eskaera udal-erregistroan), haren behin-behineko eta behin betiko zerrendak; 2010eko antzeko oficial administratibo plaza finko bat (C maila, lehiaketa-oposizioa, Batxilergoa/FP2 edo baliokidea, EGA edo baliokidea, 30 egun natural BONetik, eskaera udal-erregistroan edo 30/1992 Legearen bidez), haren behin-behineko zerrenda, zuzenketa eta behin betiko zerrenda; eta 2007-2009ko zortzi plantilla organikoko iragarki (2009ko enplegu-eskaintza barne, hautaketa-oinarri eta eperik gabe); ez da katalogoko fitxarik gehitu. Udal webgunea HTTP bidez soilik dago eskuragarri (HTTPSak konexioa eteten du); gardentasun-orriko 'Oferta Pública de empleo' atalean hautaketa-prozeduren izenburu orokorrak eta href huts bat daude, edictos orriak dokumenturik ez duela dio, eta ez da udalerriaren enplegu-zerrenda propio errepikagarririk edo gaur egungo hautaketa-deialdirik aurkitu. `Tablón` estekak egoitza elektronikora darama, eta haren robots.txt fitxategiak /tablondeanuncios eta haren azpibideak baztertzen ditu, beraz iragarki-taula eta agiriak ez dira arakatu. `juslapena` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Juslapeña / Txulapain"
     ],
@@ -16078,14 +16079,502 @@
       "matching": "The audit found one bon-local name match, but this is not evidence of a Juslapeña council call. BON 2026/224/21 explicitly names the separate social-services mancomunidad as the employer; keep municipal attribution and direct coverage pending."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T04:12:03Z",
-      "url": "http://www.juslapena.es/transparencia/2-informacion-institucional-organizativa-y-de-planificacion/",
-      "outcome": "direct-employment-section-accessible-no-municipal-call-verified",
-      "note": "The Navarra local-entity register identifies Juslapeña / Txulapain as municipality 1360000 (HTTP 200; SHA-256 2edb248b0dbaeb878078517603bf59074cfa03d320233bf70e94700f7b6eeee0). In the 2026-12-01 review, HTTPS requests to the directory-listed www.juslapena.es failed with connection resets. The municipal electronic-office homepage returned HTTP 200 (SHA-256 fe171f7c4bb4aa4f108a2c786e7fc5a7dc50abeb390023a46710ea3e71e47a31), but certificate verification failed in this environment, so it was inspected without TLS verification. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths; the notice board was not crawled. Coverage follow-up on 2026-12-21 found the council's HTTP homepage accessible (HTTP 200; SHA-256 05e0d739af72b3758192e209055585cdfe6082f0c878925f94eadaf0919539fe), while HTTPS still reset the connection. The HTTP robots.txt allows crawling (HTTP 200; SHA-256 2116e5f3eb6fae4825978ea857475c53db1d4e6127912a66a96e42f5147381c5). The council transparency page's 'Oferta Pública de empleo' section is accessible (HTTP 200; SHA-256 f5267b77fd2f0618f53b9e3e24ae02ba5a4b37971aa70075a3738fb912d737c6) but contains generic selection-process headings and an 'Ofertas de Empleo Público' link with an empty href, with no identifiable call or bases. Searches of the council site for empleo, convocatoria, trabajo and oposicion and inspection of its published post, page and news sitemaps found no council call. BON 2026/224/21 (HTTP 200; SHA-256 96b9d8584e70887e61584987d04cfb81d483cdc93080883265696e91be1b29a9; inspected without TLS verification in the prior review) names the separate social-services mancomunidad as employer, so it remains excluded. No valid council selection call with official bases was verified; direct call coverage remains pending and absence of vacancies is not inferred.",
-      "sedeUrl": "https://sedeelectronica.juslapena.es/default.aspx",
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "juslapena"
+      ],
+      "priorReview": "2026-12-21T04:12:03Z (direct-employment-section-accessible-no-municipal-call-verified; url http://www.juslapena.es/transparencia/2-informacion-institucional-organizativa-y-de-planificacion/; sedeUrl https://sedeelectronica.juslapena.es/default.aspx; directoryUrl https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2282; excludedCallUrl https://bon.navarra.es/es/anuncio/-/texto/2026/224/21): The Navarra local-entity register identifies Juslapeña / Txulapain as municipality 1360000 (HTTP 200; SHA-256 2edb248b0dbaeb878078517603bf59074cfa03d320233bf70e94700f7b6eeee0). In the 2026-12-01 review, HTTPS requests to the directory-listed www.juslapena.es failed with connection resets. The municipal electronic-office homepage returned HTTP 200 (SHA-256 fe171f7c4bb4aa4f108a2c786e7fc5a7dc50abeb390023a46710ea3e71e47a31), but certificate verification failed in this environment, so it was inspected without TLS verification. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths; the notice board was not crawled. Coverage follow-up on 2026-12-21 found the council's HTTP homepage accessible (HTTP 200; SHA-256 05e0d739af72b3758192e209055585cdfe6082f0c878925f94eadaf0919539fe), while HTTPS still reset the connection. The HTTP robots.txt allows crawling (HTTP 200; SHA-256 2116e5f3eb6fae4825978ea857475c53db1d4e6127912a66a96e42f5147381c5). The council transparency page's 'Oferta Pública de empleo' section is accessible (HTTP 200; SHA-256 f5267b77fd2f0618f53b9e3e24ae02ba5a4b37971aa70075a3738fb912d737c6) but contains generic selection-process headings and an 'Ofertas de Empleo Público' link with an empty href, with no identifiable call or bases. Searches of the council site for empleo, convocatoria, trabajo and oposicion and inspection of its published post, page and news sitemaps found no council call. BON 2026/224/21 (HTTP 200; SHA-256 96b9d8584e70887e61584987d04cfb81d483cdc93080883265696e91be1b29a9; inspected without TLS verification in the prior review) names the separate social-services mancomunidad as employer, so it remains excluded. No valid council selection call with official bases was verified; direct call coverage remains pending and absence of vacancies is not inferred.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1bb8caf94f5e8ff5fd5cd57018fcc07a061639c32bab2a750a49195c09be9e4a",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "87910e72b064addc94049fcb9f5bd1f5a9c61e2732606a8b6fce1aa88fe40104",
+      "ivapSearchVariants": [
+        {
+          "label": "JUSLAPEÑA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1bb8caf94f5e8ff5fd5cd57018fcc07a061639c32bab2a750a49195c09be9e4a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "87910e72b064addc94049fcb9f5bd1f5a9c61e2732606a8b6fce1aa88fe40104",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPENA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3c766496e900f4a235854790e5fa0b2f38c7a2c9ba456f6a86b1f6510e0b4efb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9b0d760ec747f91b34d8fe8575a22f5eb413e77ef60fca5013d67265d34509e5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "56ab88c94e3933815a41e241fe9c2836f600d6b18d68f7c2f14c43b26588ded6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b15ecfccc2f7af9915abce9028422e7514d52f32214f4decb84eb7fbc5c6a29b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPEÑA / TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A%20%2F%20TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e225a924b99f9917e344411558bb07b1d2b11874f291ac1bb674483e227d55ed",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A%20%2F%20TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9d3c7f8c0b4e4962c52f22c09cc141d95e1fcf03b751c532e6228bdb7920f215",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPEÑA/TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A%2FTXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "01584492a11ad2c169eb355822fbd9d509a1d6a7c87ae63af5a423d3a8b6b9b1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A%2FTXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9139f6de4f959e92c3caaee93fbe143f42a923b95de128f7b950ac19306592f8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPENA / TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENA%20%2F%20TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9dd7f78d17800563591683fbfdd528b8e23437701ce659c41d14e9263d8138bb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENA%20%2F%20TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a347695cc121003fc8a8a580f2c03dc1ed05d8d837d00713bce3ad79b0993d7f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPENA/TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENA%2FTXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a91b647a8bba56062213408be1b9a63469677281c8a218eec731ca7f35bcd0df",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENA%2FTXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a13e691ae1c162cbf41386c8ee3aec0149ed6c8b857c693478cfa4bda2075aa8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JUSLAPEÑA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0d51ed69fcad3d70eb2b63161628f4ddfd12a1cec1236aac4c2b27ef9a54d28d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPE%C3%91A;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8d6ef62588fe55d56839804be3daa6649ff3bb8dfcadea857ee3a1d3fc194fb4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JUSLAPENA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPENA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0300634ebf821ebd3736552d5c414a2bd624c65c90be805b11316953fcf6027a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPENA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ac39143ad3a352d42a0a0f2bd77637652a63edfff007223f323ea8fd36c9c79e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "47e6c9a157dc7b8e0bbe0e80aee70192b55ee000a6ecd5f5713b5da3f66f778c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d7a6aa053eb765beb576f68624c50717a6fb5fad9363293da1d7d39010e4c82e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JUSLAPEÑA / TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPE%C3%91A%20%2F%20TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b5deef862c64e07d8f063ebc3b99c7edc0716757f1f53770de7ee8148a5b28af",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPE%C3%91A%20%2F%20TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "943aa427730ccbc67093bec52817c7f507699066e5656c1df5d66c9bc32413f7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JUSLAPEÑA/TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPE%C3%91A%2FTXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a51c486abf3ca075fd621cc46902db38d75286b0af5aaec1f5eb85241a850be5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPE%C3%91A%2FTXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "714568eb3ff763be719d65bc4a6cec50c4d482b07b35b6db2ea4918b793af6b0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JUSLAPENA / TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPENA%20%2F%20TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "dd8816a82f997ddb6fe0bbf9b1a3a576198cdf38e9f8a11a9146e61dc7315556",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPENA%20%2F%20TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8aa482ae4c0d00dae5dfdd79bdb10adb832af7d10eba74d3274b606361a81d27",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JUSLAPENA/TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPENA%2FTXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2bd00e9757e46e0a18d0e3d485b9fe441d7fd67413342eaaa037a828b71189f4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JUSLAPENA%2FTXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "db75de570fae9047789d0b8630a38833f25ef369b7a0e5e1be1105a8cb914754",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "TXULAPAINGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.TXULAPAINGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5beefb0d3367cda9335bcebe93116ca907698646f153ae06900081fee91b2323",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.TXULAPAINGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c06714d0e18d9dd7f8a3f87b42be38b09e31683538992529e0b6f57d2b709678",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPEÑAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91AKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "28e9e5a591512a763481a3c9f8ebd4d50270d7666422ed00ee8820cd11eba8db",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91AKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7613168f916df587c5f27bc17a813ec33436f72911aa9228345ab35f3112e0ff",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JUSLAPENAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "de8fd016215fc125edbc673f82f03fb79b506b5d9da111aec01b3a23139657fa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPENAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3f3857732c5ac9e961e5b79c023cbf25dc6319df62cbcdceb20c12bdb2cacc98",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE JUSLAPEÑA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a8be739c4cc9cdd9e44441db9560f964aa22ad0fbfb991f77d69fdcf99ea8013",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20JUSLAPE%C3%91A;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ec0b63ec531fa15a1e5a06f74fb0e32cbd702b59a61fcb676de957beb864214d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE JUSLAPENA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20JUSLAPENA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a8ee4d68ba7864711b3f319002606115ab1642ba898e7c88480dac321d9483da",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20JUSLAPENA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0ef9c252f79c8e26d994fe6cad6609a5e6d39b0bd69dfb866bb19b3107b19142",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE TXULAPAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20TXULAPAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f6e1dbdd91c7222353bbfcbe2caf2d84e450b08996665b6d03a99d2b9d408d84",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20TXULAPAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2b686fdc35d77eb3971689bbbbfbc050639cb73679641e7ea020f777a02b3eee",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 6,
       "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2282",
-      "excludedCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/224/21"
-    }
+      "directorySha256": "c6f03dd3ba8e7246391ccf46d0d9043126e965ffdf6e776264b7db1fa7944d76",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 81,
+        "municipalTitleResults": 13,
+        "organoQueries": [
+          {
+            "label": "JUSLAPEÑA",
+            "results": 81,
+            "sha256": "097a81b193a8dc4c5316c0f43e0c830cd790790d21ba3ad56cf1836dcb32dfbb"
+          },
+          {
+            "label": "JUSLAPENA",
+            "results": 81,
+            "sha256": "ffa8928684f4fce5fdf0cea4c335f71c3d988a9168f06558b67148482ba0d210"
+          },
+          {
+            "label": "TXULAPAIN",
+            "results": 0,
+            "sha256": "d46cc4c3e39bcbeb4d2e75e093997f1286fc2ee0662b04e9477d27cb3835177b"
+          },
+          {
+            "label": "TXULAPAINGO",
+            "results": 0,
+            "sha256": "de5ca13af8b9f0929f7488eb70d827ec4b5db4a538ce9081a9440de230ceb641"
+          }
+        ],
+        "titleQueries": [
+          {
+            "label": "JUSLAPEÑA",
+            "results": 13,
+            "sha256": "b747f947e845a381344b78ea156ed7a6f69c6ed5b2dd7c82ec9dcffde611f9e8"
+          },
+          {
+            "label": "JUSLAPENA",
+            "results": 13,
+            "sha256": "29a02d2c95d43549aed746c1078dafe6893b7dbbe16d05c7d0587e7053abab27"
+          },
+          {
+            "label": "TXULAPAIN",
+            "results": 0,
+            "sha256": "3f78e7d8c768a2e4e54d75d390ac7412566e91f7ddbd7d0f498e70b2f6b934b9"
+          },
+          {
+            "label": "TXULAPAINGO",
+            "results": 0,
+            "sha256": "88a0e4a4bcfe657d94f4d699bd67c22e2485b1374a3326de6a1b69dceddcbeb9"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2011,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2011/24/16",
+            "sha256": "d948ee053303afc4a969bd4bf5f6efe120761d5f75d2e15c6459d201c94301cb",
+            "noticeCode": "L1101416",
+            "note": "Definitive admission list for the 2010 call, with tribunal and start date; historical closed process."
+          },
+          {
+            "year": 2011,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2011/16/14",
+            "sha256": "dbae6094914bffbc31a01ea35878dd5885dc35e1459ea189fb138f8faa8e4207",
+            "noticeCode": "L1100985",
+            "note": "Correction to the 2010 call bases: removes base 7.2.b for Formación Profesional de 2.º Grado (2 points); historical closed process."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/76/27",
+            "sha256": "57557132ca5f5e6ef7fa7291e3620e4633e2fde8bad9346ee2d8bb36e37b02b1",
+            "noticeCode": "L1009754",
+            "note": "Provisional admission list for the 2010 call with ten working days to correct or complain; historical closed process."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/28/5",
+            "sha256": "63e8cb31a3202f908d63721b69a6250094f1775c516f3b4c846b98e1cbc03a47",
+            "noticeCode": "L1002805",
+            "note": "2010 selection call and full bases: one fixed full-time labour Oficial Administrativo post, level C, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; thirty natural days from the day after BON publication, applications at the municipal registry or under Law 30/1992; temario in Anexo 2. Historical closed call; not an open vacancy."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/72/67",
+            "sha256": "269c876aaae80b013d0dbc7cc605b78dc0fbd913b75873da2843aae92f36960e",
+            "noticeCode": "L0916280",
+            "note": "Definitive approval of the 2009 plantilla orgánica, including a 2009 public employment offer for one fixed full-time level C Oficial Administrativo post with Basque language profile; not a selection call and no bases or application period."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/35/27",
+            "sha256": "79fb1bf78b003f69078fa5fa7b5a618c92d22fb5a71266318d6b6f13cff82f0a",
+            "noticeCode": "L0910449",
+            "note": "Initial approval of the 2009 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/103/45",
+            "sha256": "bf72976008fb51cc924e7739983c6275b54c146423c12aa6e01c7683f0109bdd",
+            "noticeCode": "L0811513",
+            "note": "Definitive approval of the 2008 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/76/52",
+            "sha256": "6446552deefcc981ce68d00cf12ea41cf9ecd47fde1e17acf8cf0b80ae749cf2",
+            "noticeCode": "L0808901",
+            "note": "Initial approval of the 2008 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/24/52",
+            "sha256": "bcf510c5a887f195983aa9527b804e0f4c71ca3f165d2a44a1987757b762c567",
+            "noticeCode": "L0802096",
+            "note": "Definitive admission list for the 2007 call, with euskera test date and oposición calendar to be posted on the municipal board; historical closed process."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/8/74",
+            "sha256": "73be1d07b855b262fce4db2d2e3edb8c4a5c4f49b6710950f057d7bf02362d2e",
+            "noticeCode": "L0719823",
+            "note": "Provisional admission and exclusion list for the 2007 call with ten working days to complain or correct; historical closed process."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/153/20",
+            "sha256": "dac5937497308dbaf5eb693acd89f9dcb37295c0b975f6357ef559cfc70e8ead",
+            "noticeCode": "L0717648",
+            "note": "Plantilla orgánica 2007 approval/amendment notice; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/141/43",
+            "sha256": "2a4c89ce2e07a7bee7f095f6eae69e07fc35cd1666ca97ccb8b732c4a580a978",
+            "noticeCode": "L0716355",
+            "note": "2007 selection call and full bases: one fixed full-time labour Oficial Administrativo post, level C, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; B-1 driving licence and own vehicle; thirty natural days from the day after BON publication, applications at the municipal registry, until 11:30 on the last day; temario in Anexo 2. Historical closed call; not an open vacancy."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/138/26",
+            "sha256": "0b09c87b932457eaee31c2bc43c5835551392634848a304ccfc369b5501d9c35",
+            "noticeCode": "L0716356",
+            "note": "Initial approval of the second 2007 plantilla orgánica amendment; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/95/39",
+            "sha256": "e8c0ca445f56343aaf8b2b78507fc7c0209bd9eb8c14fe6005024b85aa64f633",
+            "noticeCode": "L0710727",
+            "note": "Initial approval of a 2007 plantilla orgánica amendment; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/63/39",
+            "sha256": "992614f2a50f1d096508a3fbe121e811213db6ddcf03fdf51db5add5851f61cc",
+            "noticeCode": "L0706231",
+            "note": "Initial approval of the 2007 plantilla orgánica; not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/28/5",
+            "sha256": "63e8cb31a3202f908d63721b69a6250094f1775c516f3b4c846b98e1cbc03a47",
+            "noticeCode": "L1002805",
+            "note": "2010 selection call and full bases: one fixed full-time labour Oficial Administrativo post, level C, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; thirty natural days from the day after BON publication, applications at the municipal registry or under Law 30/1992; temario in Anexo 2. Historical closed call; not an open vacancy."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/24/52",
+            "sha256": "bcf510c5a887f195983aa9527b804e0f4c71ca3f165d2a44a1987757b762c567",
+            "noticeCode": "L0802096",
+            "note": "Definitive admission list for the 2007 call, with euskera test date and oposición calendar to be posted on the municipal board; historical closed process."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/8/74",
+            "sha256": "73be1d07b855b262fce4db2d2e3edb8c4a5c4f49b6710950f057d7bf02362d2e",
+            "noticeCode": "L0719823",
+            "note": "Provisional admission and exclusion list for the 2007 call with ten working days to complain or correct; historical closed process."
+          }
+        ],
+        "note": "Official BON search in section 1.2.2 or 2.1 Oposiciones y concursos. Oferta pública de empleo on 2026-12-24; dynamic page tokens, SHA-256 values are sampled snapshots. Organizer JUSLAPEÑA returned 81 raw results: the 15 exact Juslapeña council notices listed here and 66 notices of the separate Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña excluded. Title JUSLAPEÑA returned 13 raw results: the 3 municipal notices listed here and 10 separate Mancomunidad notices excluded. Unaccented JUSLAPENA returned the same 81 organizer and 13 title results; TXULAPAIN and TXULAPAINGO returned zero in both fields. All 15 municipal notices are historical and closed and no catalogue fixture is added; the 2010 call and the 2007 call are historical selection calls, five notices are their admission lists or correction, and eight are 2007-2009 plantilla orgánica notices that are not selection calls."
+      },
+      "officialHistoricalCalls": [
+        {
+          "year": 2007,
+          "title": "Convocatoria Oficial Administrativo",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2007/141/43",
+          "bulletinSha256": "2a4c89ce2e07a7bee7f095f6eae69e07fc35cd1666ca97ccb8b732c4a580a978",
+          "noticeCode": "L0716355",
+          "publishedAt": "2007-11-12",
+          "applicationPeriodNote": "Thirty natural days from the day after BON publication, applications at the municipal registry, until 11:30 on the last day (next working day if nonworking or Saturday).",
+          "note": "One fixed full-time labour Oficial Administrativo post, level C, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; B-1 driving licence and own vehicle; temario in Anexo 2. Its provisional list is BON 2008/8/74 (L0719823) and definitive list BON 2008/24/52 (L0802096). Historical closed call; no catalogue fixture added."
+        },
+        {
+          "year": 2010,
+          "title": "Convocatoria mediante concurso-oposición de un puesto de trabajo de oficial administrativo de carácter laboral fijo por el ayuntamiento del valle de Juslapeña",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2010/28/5",
+          "bulletinSha256": "63e8cb31a3202f908d63721b69a6250094f1775c516f3b4c846b98e1cbc03a47",
+          "noticeCode": "L1002805",
+          "publishedAt": "2010-03-03",
+          "applicationPeriodNote": "Thirty natural days from the day after BON publication, applications at the municipal registry or under Law 30/1992, until 11:30 on the last day (next working day if nonworking or Saturday).",
+          "note": "One fixed full-time labour Oficial Administrativo post, level C, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; temario in Anexo 2. Provisional list BON 2010/76/27 (L1009754), correction BON 2011/16/14 (L1100985) removing base 7.2.b for FP II (2 points), and definitive list BON 2011/24/16 (L1101416). Historical closed call; no catalogue fixture added."
+        }
+      ],
+      "electronicOfficeUrl": "https://sedeelectronica.juslapena.es/default.aspx",
+      "electronicOfficeOutcome": "homepage-http-200-dynamic-tokens-notice-board-disallowed",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.juslapena.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "municipalHomepageUrl": "http://www.juslapena.es/",
+      "municipalHomepageSha256": "05e0d739af72b3758192e209055585cdfe6082f0c878925f94eadaf0919539fe",
+      "municipalTransparencyUrl": "http://www.juslapena.es/transparencia/2-informacion-institucional-organizativa-y-de-planificacion/",
+      "municipalTransparencySha256": "f5267b77fd2f0618f53b9e3e24ae02ba5a4b37971aa70075a3738fb912d737c6",
+      "municipalRobotsUrl": "http://www.juslapena.es/robots.txt",
+      "municipalRobotsSha256": "2116e5f3eb6fae4825978ea857475c53db1d4e6127912a66a96e42f5147381c5",
+      "municipalSitemapUrl": "http://www.juslapena.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "1ee96e15a4764530da6f80deaf4eb547bf11a821c5b7676f4bb2da64e05d0f7e",
+      "municipalEdictosUrl": "http://www.juslapena.es/ayuntamiento/edictos/",
+      "municipalEdictosSha256": "99b920dbb0e88d12ce224c8c05967141f93be51583a2cfa4cb32f48a7ba76224",
+      "municipalNoticiasUrl": "http://www.juslapena.es/noticias/",
+      "municipalNoticiasSha256": "a9b5122351c32c0a09ca7b4f29a12a80139b776e00fc144f647b1098f9a7f6dd",
+      "municipalPostsApiUrl": "http://www.juslapena.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "43499885f5f790ba4fa991d2cfb3c4985285a0a4021870a2a3aeb204b448076a",
+      "municipalPagesApiUrl": "http://www.juslapena.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "63c6aeb125427c6d6d7206bfc10ef0d06835858983ddb9529c2e51766e852302",
+      "municipalEmploymentListingNote": "The municipal HTTP site is accessible but has no dedicated reusable employment listing: the transparency page \"Oferta Pública de empleo\" section contains generic selection-process headings and an \"Ofertas de Empleo Público\" link with an empty href, the edicts page reports no documents, the news page has five general items, the WordPress posts API has one default post, and the pages API has 44 pages. No current municipal selection call with official bases was verified, so no municipal scraper is added.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twenty exact sponsor labels JUSLAPEÑA, JUSLAPENA, TXULAPAIN, JUSLAPEÑA / TXULAPAIN, JUSLAPEÑA/TXULAPAIN, JUSLAPENA / TXULAPAIN, JUSLAPENA/TXULAPAIN, AYUNTAMIENTO DE JUSLAPEÑA, AYUNTAMIENTO DE JUSLAPENA, AYUNTAMIENTO DE TXULAPAIN, AYUNTAMIENTO DE JUSLAPEÑA / TXULAPAIN, AYUNTAMIENTO DE JUSLAPEÑA/TXULAPAIN, AYUNTAMIENTO DE JUSLAPENA / TXULAPAIN, AYUNTAMIENTO DE JUSLAPENA/TXULAPAIN, TXULAPAINGO UDALA, JUSLAPEÑAKO UDALA, JUSLAPENAKO UDALA, UDALA DE JUSLAPEÑA, UDALA DE JUSLAPENA and UDALA DE TXULAPAIN (the official Navarra 2025 municipal directory lists Juslapeña / Txulapain as composite municipality 1360000, mixed, NIF P3113500G, website www.juslapena.es, and the council official site is titled Ayuntamiento de Juslapeña / Txulapaingo Udala). Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1bb8caf94f5e8ff5fd5cd57018fcc07a061639c32bab2a750a49195c09be9e4a, main all-time SHA-256 87910e72b064addc94049fcb9f5bd1f5a9c61e2732606a8b6fce1aa88fe40104); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring juslapena source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Juslapeña / Txulapain or Txulapaingo/Juslapeñako Udala identity, rejects the separate Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña, Mancomunidad de la Comarca de Pamplona, the Concejos of Beorburu, Garciriáin / Gartziriain, Larráyoz, Marcaláin, Navaz, Nuin, Ollacarizqueta / Ollakarizketa, Osácar, Osinaga and Unzu, the singular population entities Belzunce / Beltzuntze, Arístregui / Aristregi, Usi and Iruzkun, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those twenty exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains zero rows naming Juslapeña or Txulapain as the municipal employer; its six rows are all for the separate Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña (2017, 2024 x2, 2025 x2 and 2026) and are excluded from the municipal count. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Juslapeña / Txulapain as municipality 1360000, mixed, Pamplona merindad, NIF P3113500G, website www.juslapena.es; it also lists the separate Mancomunidad (3050200, NIF P3139171G), four singular population entities and ten concejos. The official BON search returned 81 raw organizer JUSLAPEÑA results (15 exact Juslapeña council notices listed here; 66 separate Mancomunidad notices excluded) and 13 raw title JUSLAPEÑA results (3 municipal notices listed here; 10 separate Mancomunidad notices excluded); unaccented JUSLAPENA returned the same 81 and 13, while TXULAPAIN and TXULAPAINGO returned zero. All 15 municipal notices are historical and closed: the 2007 call and bases BON 2007/141/43 (L0716355; 12 November 2007; one fixed full-time labour Oficial Administrativo post, level C, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; B-1 driving licence and own vehicle; thirty natural days from the day after BON publication, applications at the municipal registry, until 11:30 on the last day; temario in Anexo 2), its provisional list BON 2008/8/74 (L0719823) and definitive list BON 2008/24/52 (L0802096); the 2010 call and bases BON 2010/28/5 (L1002805; 3 March 2010; one fixed full-time labour Oficial Administrativo level C post, concurso-oposición; Bachillerato/FP II or equivalent; EGA or equivalent Basque; thirty natural days from the day after BON publication, applications at the municipal registry or under Law 30/1992; temario in Anexo 2), its provisional list BON 2010/76/27 (L1009754), correction BON 2011/16/14 (L1100985; removes base 7.2.b for FP II, 2 points) and definitive list BON 2011/24/16 (L1101416); and eight 2007-2009 plantilla orgánica notices (BON 2007/63/39 L0706231, 2007/95/39 L0710727, 2007/138/26 L0716356, 2007/153/20 L0717648, 2008/76/52 L0808901, 2008/103/45 L0811513, 2009/35/27 L0910449 and 2009/72/67 L0916280, the last including a 2009 public employment offer for one fixed full-time level C Oficial Administrativo post with Basque language profile but no selection bases or application period) that are not open selection calls. No catalogue fixture is added for these historical calls, and BON pages carry dynamic page tokens so SHA-256 values are sampled snapshots. The municipal site remains HTTP-only (HTTPS connection resets). The HTTP homepage returned HTTP 200 (SHA-256 05e0d739af72b3758192e209055585cdfe6082f0c878925f94eadaf0919539fe), robots.txt returned HTTP 200 (SHA-256 2116e5f3eb6fae4825978ea857475c53db1d4e6127912a66a96e42f5147381c5) and allows crawling, sitemap index returned HTTP 200 (SHA-256 1ee96e15a4764530da6f80deaf4eb547bf11a821c5b7676f4bb2da64e05d0f7e), the transparency page (SHA-256 f5267b77fd2f0618f53b9e3e24ae02ba5a4b37971aa70075a3738fb912d737c6) has an Oferta Pública de empleo section with generic selection-process headings and an Ofertas de Empleo Público link with an empty href and only links Empleo público Navarra externally, the edicts page returned HTTP 200 (SHA-256 99b920dbb0e88d12ce224c8c05967141f93be51583a2cfa4cb32f48a7ba76224) and says there are no documents in the category, the news page returned HTTP 200 (SHA-256 a9b5122351c32c0a09ca7b4f29a12a80139b776e00fc144f647b1098f9a7f6dd) with five general items, the WordPress posts API returned HTTP 200 (SHA-256 43499885f5f790ba4fa991d2cfb3c4985285a0a4021870a2a3aeb204b448076a) with one default post and the pages API returned HTTP 200 (SHA-256 63c6aeb125427c6d6d7206bfc10ef0d06835858983ddb9529c2e51766e852302) with 44 pages. No dedicated municipal employment listing or current municipal selection call with official bases was verified, so no municipal scraper is added. The electronic-office homepage returned HTTP 200 (dynamic tokens; inspected without TLS verification in the prior review) and links to a notice board whose robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths, so the board and its documents were not crawled. The prior 2026-12-21T04:12:03Z review is preserved in priorReview. Juslapeña / Txulapain becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JUSLAPE%C3%91A,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-137",
