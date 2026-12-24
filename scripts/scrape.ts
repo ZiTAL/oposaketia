@@ -176,6 +176,7 @@ import {scrapeEsproncedaIvap} from './scrapers/espronceda-ivap';
 import {scrapeEzcaroz} from './scrapers/ezcaroz';
 import {scrapeEzkurra} from './scrapers/ezkurra';
 import {scrapeGallues} from './scrapers/gallues';
+import {scrapeGuesa} from './scrapers/guesa';
 import {scrapeGaraioa} from './scrapers/garaioa';
 import {scrapeGarde} from './scrapers/garde';
 import {scrapeGarinoain} from './scrapers/garinoain';
@@ -974,6 +975,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ezcaroz:()=>scrapeEzcaroz(client,now,warn),
           ezkurra:()=>scrapeEzkurra(client,now,warn),
           gallues:()=>scrapeGallues(client,now,warn),
+          guesa:()=>scrapeGuesa(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
           garde:()=>scrapeGarde(client,now,warn),
           garinoain:()=>scrapeGarinoain(client,now,warn),
