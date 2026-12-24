@@ -14924,16 +14924,17 @@
     "name": "IZA / ITZA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31131",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "iza"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. BONeko 2026ko udal-enplegu eskaintzak plaza bat aurreikusten du baina ez du hautaketa-oinarririk edo izena emateko eperik; egoitzako iragarki-taula robots.txt bidez baztertuta dago. Zuzeneko deialdi-estaldura berrikusteko dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Iza / Itzarako hamabi babesle-izenez (IZA, ITZA, IZA / ITZA, IZA/ITZA, AYUNTAMIENTO DE IZA, AYUNTAMIENTO DE ITZA, AYUNTAMIENTO DE IZA / ITZA, AYUNTAMIENTO DE IZA/ITZA, IZAKO UDALA, ITZAKO UDALA, UDALA DE IZA eta UDALA DE ITZA); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik edo epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Iza udalerriari buruzko erregistro historiko bat du (2015eko Bake Epaile titularra, IZA babeslea) eta sei erregistro Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapena elkarte bereiziari dagozkio. BONen ataleko 84 erakunde-emaitzetatik 18 Iza udalerriarenak dira (beste 66 mankomunitatearenak) eta izenburu-bilaketako 13tik 3 Iza udalerriarenak (10 mankomunitatearenak); guztiak historiko eta itxiak dira: 2024ko hiru oficial administratibo plaza (C maila, lan-kontratua, barne-promozio murriztuko oposizioa, 30 egun natural BONetik, oinarri eta zerrenda/izendapenak), 2022-2023ko egonkortze-deialdia eta izendapenak, 2022, 2024 eta 2026ko enplegu-eskaintzak, 2008ko oficial administratibo deialdia eta 2005-2009ko plantilla organikoko iragarkiak; ez da katalogoko fitxarik gehitu. Udal webgunea eta gardentasun-orria HTTP 200arekin eskuratu dira; gardentasuneko egonkortze-atalean ohar orokorrak baino ez daude eta egonkortze-orri bereiziak ez du edukirik edo enplegu-agiririk. Tablon estekak egoitza elektronikora birbideratzen du eta haren robots.txt fitxategiak /tablondeanuncios eta haren azpibideak baztertzen ditu, beraz iragarki-taula eta agiriak ez dira arakatu. `iza` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Iza / Itza"
     ],
@@ -14961,16 +14962,373 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T05:06:08Z",
-      "url": "https://www.municipiodeiza.es/",
-      "outcome": "municipal-offer-verified-selection-call-unverified",
-      "transparencyUrl": "https://www.municipiodeiza.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/",
-      "officeUrl": "https://sedeelectronica.municipiodeiza.es/",
-      "robotsUrl": "https://sedeelectronica.municipiodeiza.es/robots.txt",
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "iza"
+      ],
+      "priorReview": "2026-12-01T05:06:08Z (municipal-offer-verified-selection-call-unverified; url https://www.municipiodeiza.es/; transparencyUrl https://www.municipiodeiza.es/general/transparencia/informacion-institucional-cargos-electos-y-personal-del-ayuntamiento/; officeUrl https://sedeelectronica.municipiodeiza.es/; robotsUrl https://sedeelectronica.municipiodeiza.es/robots.txt; bulletinUrl https://bon.navarra.es/es/anuncio/-/texto/2026/64/28; otherEmployerUrl https://bon.navarra.es/es/anuncio/-/texto/2026/224/21): The municipal homepage (HTTP 200; SHA-256 fce18b774fb2a2b95107e2abe03b2692cf07f8256cec52d19125ca42fb85a71c) and transparency page (HTTP 200; SHA-256 cd37c81d605e3ea31b9b3b0b03acc9952e66e0a45abce61abcb75a4044432b67) were read directly. The latter labels a section as extraordinary employment stabilization, but its visible content is general notices and grant information, not selection bases. The linked municipal electronic office (HTTP 200) points to a notice board; its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios and child paths, so that board was not crawled. BON 2026/64/28 (HTTP 200; SHA-256 de0fe79ee5f5bfc6fe4299fcaea5702cafddc6c99ed2b461fe28104126161b39) is the Iza council's 2026 public employment offer for one vacant level D multi-service post with B driving licence. It gives no selection bases or application period and is not an open call. BON 2026/224/21 (HTTP 200; SHA-256 6ef2ef1cfe13eb28c352218a452a90536762b359aff0935f1ce8fe816094a066) recruits social workers for the separately named Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña, not for the Iza council. No municipal selection call with official bases was verified, so no scraper or catalogue record was added. Direct coverage remains pending; the prior aggregate match is not proof of a municipal selection call or complete coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "879ee99c50c9cd8ae3148f896ac2154f6302c76931f7d1b8c7bb4423d6bd7c28",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "566826a0a91d1fb402ede07aaabe2bf7fa042714f29eb91e0b89e9f819faf815",
+      "ivapSearchVariants": [
+        {
+          "label": "IZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "879ee99c50c9cd8ae3148f896ac2154f6302c76931f7d1b8c7bb4423d6bd7c28",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "566826a0a91d1fb402ede07aaabe2bf7fa042714f29eb91e0b89e9f819faf815",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f491c1b1a7d1de7c1d582bd161bb5de6f1a27777954e1477a2552be8ec162986",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8cd654dafd94a165c5448b2805c28cbac56b3dc70298f86ac68f6abeb7ddf437",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZA / ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA%20%2F%20ITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4838f1e994bbff54284c6fa3ac186a64d135ee905b9c5a06cac9ffc2a3fe221b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA%20%2F%20ITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5844f57a2e71244a7828dc723720d70e310bdb51988cc0783ec8e41a72909ed7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZA/ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA%2FITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "74c678a2f010e400ef2e7613854b0868d2ddbecdfc6d3c41b28ce4ced8aa74e7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA%2FITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "96f4b246f920614706e1b32f1f44bd4a3f1bb44cd44a869f1996cd4757b08c54",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "56573eb5c755c53f8a86d1c72705d5991ec5c32e622bdf917a811374e2a2fb78",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c8958306442fbacff3200379f8caa4d7acae4031d3c9c8cd8da687d372327479",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "388d77055e450837f21dd41f0cae167bfd137723bda150cf638fb0995f93a572",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a8db5de3de74846beb819aa5a7715dd15e34d533d0ed5291c337fa0d4ec6c429",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZA / ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZA%20%2F%20ITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bc07fa0502f8f223cb59044b6c69f5489b2ee92b4f039755949acc42851d2eec",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZA%20%2F%20ITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e7016b44e6d82916a10f6224f72f5f8da5bc06739f660d10742931a37a9eeadd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZA/ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZA%2FITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "47359c3ad9d21f4b4a79e35a2491a77dc2c55fc95662d779c872c73eedbc4bba",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZA%2FITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d45e8756db380457b060fa6a7bb10e2456d77620aac0ed86b1c5449d36b275c0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "35ec1ddfaff3d6157e63f78849b608badb9be322ceb3038fbb0afe340e49d2fa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a91ef8c6a320f8eeab81bb320bda3826140b7b8274e0d66637bed3ff5b4a866e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ITZAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "88c26f149a7af1e6ff98849a587e6a24b16a0d4a5d4c72c309fa187c2cf8fed4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6ec485289ec7dfe32a67fb487f28e5edf5fb300f326cc5614c5e61b9fd7c7a9b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE IZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "92ee75301f9649e1881bbc42a926ff7d7c6703ef733f4f5e533dd1b89edb9f06",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3c42bcdf92173105b5a8547f9da3eeb0cbb4c5c4249ef2ccd61b0451ebb7fc00",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ITZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ITZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "000d2b503f972f35633f0850cec03a5ca0d047606f97dbe7fb30181676087a46",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ITZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a2cb36ea660eb02113ca2d1951c5dcc15f62ec26d57fa4f3ef5fc9d116f1bd37",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 6,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante de Juez de Paz titular de Iza",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-titular-de-iza/webivap00-a2enpleg/es/",
+          "detailSha256": "9cd4a0eb39c14cace56f979d03a1a32541185e0e854f5b016e142bf1fd05270d",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/iza_juez/es_def/data/es_r01dtpd15012dd161e1a3df0c834787ee7df335081",
+          "dataSha256": "7e9e88411e5e8e146dbe54bf727ee3a9350c89bd38b92a30f892b1a4c5a535af",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/193/8",
+          "bulletinSha256": "769bd5bfa0faab7a815de30393091d1543b3a6ba24fbb7a59dce1cfabb52270a",
+          "startDate": "2015-09-29",
+          "endDate": "2015-10-16",
+          "note": "Open-data record sponsor IZA, one vacancy. BON 2015/193/8 (published 28 September 2015; notice code L1513111; signed by Mayor Floria Pistono Favero on 21 September 2015) calls the Juez de Paz titular post with fifteen business days from BON publication and applications at the Ayuntamiento; no titulacion, language profile or temario is stated. Historical closed call; no catalogue fixture added."
+        }
+      ],
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 18,
+        "municipalTitleResults": 3,
+        "organoSearchRawResults": 84,
+        "organoSearchExcludedSeparateEntityResults": 66,
+        "titleSearchRawResults": 13,
+        "titleSearchExcludedSeparateEntityResults": 10,
+        "organoSearchSha256": "43497f1e67f9c54366c80504daa5103cf268cc549865181ec2ecd73d197086bc",
+        "titleSearchSha256": "aafa4008229ca441a8c2d466404677a6f7f98b9c068b32f3f9e12e0cd1808202",
+        "municipalOrganoNotices": [
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/64/28",
+            "sha256": "a24176abf33e09d1934392611cba1119ef961cb073f544a8ba944d1df382da7a",
+            "noticeCode": "L2604185",
+            "note": "Published 31 March 2026; Resolution 56/2026 of 12 March approves Iza / Itza council's 2026 public employment offer for one vacant level D multi-service post, fixed labour, oposicion, B driving licence; no selection bases or application period and not an open call."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/172/48",
+            "sha256": "b8d8b29e93cfbb75b2e681977a181d66b935ef6d497eab35fec8f6a1fbe7eb53",
+            "noticeCode": "L2411909",
+            "note": "Published 23 August 2024; appointment of Edurne Ciriza Torremocha, Nuria Oses Izu and Berta Ros Nausia as officiales administrativas under the 2024 restricted opposition call; historical appointment notice, not an open call."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/147/30",
+            "sha256": "6fc5eb3cfcd25e8c01bc23fca1f5a718b0391913d89b1db792adbd7115989821",
+            "noticeCode": "L2410432",
+            "note": "Published 18 July 2024; definitive admission list of three candidates for the three official administrativo posts under the 2024 restricted internal-promotion opposition, with theoretical-practical test on 30 July 2024; historical continuation notice."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/106/20",
+            "sha256": "e7b2a6acde6d3cccc3d3024663abfb8c759b0fe9269f1b33c985655dbdfac6ab",
+            "noticeCode": "L2407252",
+            "note": "Published 23 May 2024; Iza / Itza council bases and full call for three level C official administrativo posts, fixed labour, restricted internal-promotion opposition (Resolucion de Alcaldia 090/2024 of 2 May 2024); requires fixed council staff at auxiliar administrativo level D plus Bachillerato/FP2 and 5 years of public service or 8 years; 30 natural days from the day after BON publication; applications at the municipal registry or under Law 39/2015; historical closed call, not an open call."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/58/28",
+            "sha256": "ea18e1d880e5dae134beef94c5cbc7e576fd416abb9d3330d9201064e07dbd45",
+            "noticeCode": "L2403821",
+            "note": "Published 18 March 2024; Iza council 2024 public employment offer for three level C official administrativo posts, fixed labour, restricted opposition, vacant; staffing offer without selection bases or application period."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/60/38",
+            "sha256": "874f37f617bb626986100f74c7ac57b383551ccdefc310adb60cb50e444c9e9f",
+            "noticeCode": "L2304195",
+            "note": "Published 24 March 2023; appointments of Edurne Ciriza Torremocha (post 3) and Berta Ros Nausia (post 4) as fixed labour auxiliary administrativo staff under the 2022 extraordinary stabilization merit contest; historical appointment notice, not an open call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/9",
+            "sha256": "c82a04460ef158d32913f3b7b989d3697a43782eed05b2c716fe67aae93e5419",
+            "noticeCode": "L2214593",
+            "note": "Published 14 November 2022 (extraordinary BON); Resolucion 118/2022 of 31 October approves the 2022 extraordinary stabilization merit-contest call and bases; 15 natural days from the day after BON publication, mandatory electronic application and merit self-assessment; historical closed call, not an open call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/92/58",
+            "sha256": "8a1abfbb68ee5eeb1f38a52c53e778534bdf0cecf1c203c5bf9b849f4666b504",
+            "noticeCode": "L2206117",
+            "note": "Published 12 May 2022; Iza / Itza council 2022 public employment offer for two level D fixed labour auxiliary administrativo posts under the Ley 20/2021 merit contest; staffing offer without selection bases or application period."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/52/19",
+            "sha256": "c722980616a131b1739a9b713dc0bc602a441e724f516624cd768ebd081b633f",
+            "noticeCode": "L0912800",
+            "note": "Published 1 May 2009; initial approval of Iza 2009 plantilla organica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/125/51",
+            "sha256": "478746921e1c739ec938ae056eb73f387e2987e733bf55d6c5d728c1d12873a7",
+            "noticeCode": "L0814387",
+            "note": "Published 13 October 2008; definitive approval of Iza 2008 plantilla organica, noting one vacant level C Oficial Administrativo post to be called as fixed labour staff; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/115/49",
+            "sha256": "8d10d81090083c9ecc57f898576dd2ffe504cca5e444101bfa4c7090d28673af",
+            "noticeCode": "L0813566",
+            "note": "Published 19 September 2008; correction of errors to the 2008 call for one Oficial Administrativo post; historical correction notice, not a new call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/74/103",
+            "sha256": "e3de0cf3f9211cb835273c49c5ed7df734d2373a2e935ed69e5761c80b28561f",
+            "noticeCode": "L0808498",
+            "note": "Published 16 June 2008; definitive admission list, tribunal appointment and opposition start for the 2008 call for one Oficial Administrativo post; historical continuation notice."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/56/41",
+            "sha256": "7118965e2df7f626e30014456fb8477e8f3f32b046500b78be7b13ae5d7c9d01",
+            "noticeCode": "L0805957",
+            "note": "Published 5 May 2008; provisional admission and exclusion list for the 2008 call for one Oficial Administrativo post; historical notice."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/24/51",
+            "sha256": "5a52b6e3bdfc4b43888790cd6aacd99cdb0c6da89645db67afc809f737a82538",
+            "noticeCode": "L0801981",
+            "note": "Published 22 February 2008; Iza council call and bases for one level C Oficial Administrativo post, fixed labour, concurso-oposicion, requires Bachillerato/FP2 or equivalent, 30 natural days from the day after BON publication, applications at the municipal registry; historical closed call, not an open call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/6/53",
+            "sha256": "8e4de9d8fff8b9551c949b181fe9cfd88834f5074597bc97232a1858eb4650f5",
+            "noticeCode": "L0719465",
+            "note": "Published 14 January 2008; initial approval of Iza 2007 plantilla organica modification; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/102/40",
+            "sha256": "b82be4b3b9d0e2a8dbde9f760198c701e1a37ad912569b3e25f54e6ed7cffcb0",
+            "noticeCode": "L0711241",
+            "note": "Published 17 August 2007; initial approval of Iza 2007 plantilla organica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/58/44",
+            "sha256": "25492caee937e91eddcc8374144af82df3a37ae947c997141053337dbf6ddd3a",
+            "noticeCode": "L0607158",
+            "note": "Published 15 May 2006; initial approval of Iza 2006 plantilla organica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/94/16",
+            "sha256": "7a02213095d29a717539d435f83f0d75297a98ac23caf5eda3ccdb5563f7f761",
+            "noticeCode": "L0515619",
+            "note": "Published 8 August 2005; initial approval of Iza 2005 plantilla organica; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/74/103",
+            "sha256": "e3de0cf3f9211cb835273c49c5ed7df734d2373a2e935ed69e5761c80b28561f",
+            "noticeCode": "L0808498",
+            "note": "Title names Iza and the 2008 Oficial Administrativo call; historical continuation notice."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/56/41",
+            "sha256": "7118965e2df7f626e30014456fb8477e8f3f32b046500b78be7b13ae5d7c9d01",
+            "noticeCode": "L0805957",
+            "note": "Title names Iza and the 2008 Oficial Administrativo call; historical notice."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/24/51",
+            "sha256": "5a52b6e3bdfc4b43888790cd6aacd99cdb0c6da89645db67afc809f737a82538",
+            "noticeCode": "L0801981",
+            "note": "Title names Iza and the 2008 Oficial Administrativo call; historical closed call."
+          }
+        ],
+        "note": "Targeted BON search in section 1.2.2 or 2.1 Oposiciones y concursos. Oferta publica de empleo on 2026-12-24. Organizer search IZA returned 84 raw results: 18 exact IZA municipal notices listed here and 66 results for the separate Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapena excluded. Title search IZA returned 13 raw results: 3 Iza notices listed here and 10 separate Mancomunidad notices excluded. The 18 municipal notices are historical and closed: the 2024 restricted internal-promotion call for three official administrativo posts and its list and appointments, 2022-2023 stabilization call, appointments and offer, 2024 and 2026 public employment offers, 2008 official administrativo call and lists/correction, and 2005-2009 plantilla organica notices; none is a current open selection call, and the 2024 restricted call was limited to existing fixed municipal staff in level D auxiliary administrative posts. No catalogue fixture is added. BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots."
+      },
+      "electronicOfficeUrl": "https://sedeelectronica.municipiodeiza.es/",
+      "electronicOfficeOutcome": "homepage-http-200-dynamic-tokens-notice-board-disallowed",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.municipiodeiza.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "municipalHomepageSha256": "fc3f2f3ab606eba2b5b6db8828e43ac0c0c94bcb3883b7364dce1aec8d0a257b",
+      "municipalTransparencySha256": "99a587f9d50834d41f4bb5f514d958a86e6fa397fd225f74c8e33361cd8a6af9",
+      "municipalStabilizationPageUrl": "https://www.municipiodeiza.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalStabilizationPageSha256": "b93108146d5fb124eba6ccccbc469e3cc8c01a837b3c4de0a2924a9c2e569499",
+      "municipalRobotsSha256": "df2899dde08a178699c829bb194cfe1a661eb709afb6df9eb51e559a96009e21",
+      "municipalSitemapIndexSha256": "0d2378361c0c27cd399f10bcc1e27c00bac13a7cd6290d22876b8bece24ffcbf",
       "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/64/28",
+      "bulletinSha256": "a24176abf33e09d1934392611cba1119ef961cb073f544a8ba944d1df382da7a",
       "otherEmployerUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/224/21",
-      "note": "The municipal homepage (HTTP 200; SHA-256 fce18b774fb2a2b95107e2abe03b2692cf07f8256cec52d19125ca42fb85a71c) and transparency page (HTTP 200; SHA-256 cd37c81d605e3ea31b9b3b0b03acc9952e66e0a45abce61abcb75a4044432b67) were read directly. The latter labels a section as extraordinary employment stabilization, but its visible content is general notices and grant information, not selection bases. The linked municipal electronic office (HTTP 200) points to a notice board; its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios and child paths, so that board was not crawled. BON 2026/64/28 (HTTP 200; SHA-256 de0fe79ee5f5bfc6fe4299fcaea5702cafddc6c99ed2b461fe28104126161b39) is the Iza council's 2026 public employment offer for one vacant level D multi-service post with B driving licence. It gives no selection bases or application period and is not an open call. BON 2026/224/21 (HTTP 200; SHA-256 6ef2ef1cfe13eb28c352218a452a90536762b359aff0935f1ce8fe816094a066) recruits social workers for the separately named Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña, not for the Iza council. No municipal selection call with official bases was verified, so no scraper or catalogue record was added. Direct coverage remains pending; the prior aggregate match is not proof of a municipal selection call or complete coverage."
-    }
+      "otherEmployerSha256": "12c73236fb6850d8774597790fa88bee237e88f17d78a709542fa65ba288f57e",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels IZA, ITZA, IZA / ITZA, IZA/ITZA, AYUNTAMIENTO DE IZA, AYUNTAMIENTO DE ITZA, AYUNTAMIENTO DE IZA / ITZA, AYUNTAMIENTO DE IZA/ITZA, IZAKO UDALA, ITZAKO UDALA, UDALA DE IZA and UDALA DE ITZA (the official Navarra 2025 municipal directory lists Iza / Itza as composite municipality 1310000, mixed, NIF P3113000H, website www.municipiodeiza.es). Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 879ee99c50c9cd8ae3148f896ac2154f6302c76931f7d1b8c7bb4423d6bd7c28, main all-time SHA-256 566826a0a91d1fb402ede07aaabe2bf7fa042714f29eb91e0b89e9f819faf815); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring iza source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Iza / Itza or Izako/Itzako Udala identity, rejects the separate Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapena, Mancomunidad de la Comarca de Pamplona, Mancomunidad de Valdizarbe-Izarbeibarko Mankomunitatea, the concejos of Aguinaga de Iza, Aldaba, Ariz, Atondo, Zia, Erice, Gulina, Iza, Larunbe, Lete, Ochovi, Sarasa and Sarasate, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one municipal Iza record plus six separate Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapena records (2017, 2024 x2, 2025 x2 and 2026) excluded from the municipal count; the municipal record is the historical 2015 Juez de Paz titular call of Iza (29 September-16 October 2015; sponsor IZA, one vacancy; IVAP detail and XML hashes and BON 2015/193/8 L1513111 in officialHistoricalCalls; fifteen business days from BON publication and applications at the Ayuntamiento, no titulacion, language profile or temario; historical closed call, no catalogue fixture added). The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Iza / Itza as municipality 1310000, mixed, NIF P3113000H, website www.municipiodeiza.es; it also lists the separate Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapena (3050200, NIF P3139171G) and its thirteen concejos. The official BON search returned 84 raw organizer IZA results (18 exact IZA municipal notices listed here; 66 separate Mancomunidad notices excluded) and 13 raw title IZA results (3 Iza notices listed here; 10 separate Mancomunidad notices excluded), all historical and closed: the 2024 restricted internal-promotion call for three level C Oficial Administrativo fixed-labour posts (BON 2024/106/20 L2407252; bases require fixed council staff at level D auxiliar administrativo plus Bachillerato/FP2 and 5 years public service or 8 years; 30 natural days from the day after BON publication; applications at the municipal registry or under Law 39/2015), its definitive admission list BON 2024/147/30 and appointments BON 2024/172/48; the 2022 extraordinary stabilization merit-contest call BON 2022/225/9 (15 natural days, mandatory electronic application), appointments BON 2023/60/38, and 2022 offer BON 2022/92/58 for two level D auxiliary administrative posts; the 2024 offer BON 2024/58/28 for three level C Oficial Administrativo posts and the 2026 offer BON 2026/64/28 for one level D multi-service post with B driving licence (no bases or application period); the 2008 call and bases BON 2008/24/51 for one level C Oficial Administrativo post, concurso-oposicion, Bachillerato/FP2, 30 natural days from BON publication, applications at the municipal registry, with provisional list BON 2008/56/41, definitive list BON 2008/74/103 and correction BON 2008/115/49; and 2005-2009 plantilla organica notices (BON 2009/52/19, 2008/125/51, 2008/6/53, 2007/102/40, 2006/58/44 and 2005/94/16) that are not selection calls. No catalogue fixture is added for these historical calls. BON 2026/224/21 (L2613624, sampled SHA-256 12c73236fb6850d8774597790fa88bee237e88f17d78a709542fa65ba288f57e) and the other Mancomunidad de Servicios Sociales de Base de Ansoain, Berrioplano, Berriozar, Iza y Juslapena notices belong to that separate mancomunidad, not to the Iza council. The municipal homepage returned HTTP 200 (SHA-256 fc3f2f3ab606eba2b5b6db8828e43ac0c0c94bcb3883b7364dce1aec8d0a257b), transparency page HTTP 200 (SHA-256 99a587f9d50834d41f4bb5f514d958a86e6fa397fd225f74c8e33361cd8a6af9), robots.txt HTTP 200 (SHA-256 df2899dde08a178699c829bb194cfe1a661eb709afb6df9eb51e559a96009e21) and page/post APIs and sitemaps were read; the transparency page's stabilization section contains general notices (accounts, Irurtzun office, an image) and the separate stabilization page (https://www.municipiodeiza.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/, modified 2022-11-10, HTTP 200, SHA-256 b93108146d5fb124eba6ccccbc469e3cc8c01a837b3c4de0a2924a9c2e569499) has no visible content or official document links, so no direct municipal employment listing or selection bases are published there. The tablon link redirects to the electronic office; the electronic-office homepage (https://sedeelectronica.municipiodeiza.es/, HTTP 200, dynamic tokens; municipiodeiza.sedipualba.es redirects to it) links to a notice board whose robots.txt (HTTP 200, SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios and child paths, so the board and its documents were not crawled; no municipal scraper was added. Iza / Itza becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-132",
