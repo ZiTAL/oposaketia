@@ -184,6 +184,7 @@ import {scrapeIguzquiza} from './scrapers/iguzquiza';
 import {scrapeIraneta} from './scrapers/iraneta';
 import {scrapeIturen} from './scrapers/ituren';
 import {scrapeIza} from './scrapers/iza';
+import {scrapeIzagaondoa} from './scrapers/izagaondoa';
 import {scrapeGaraioa} from './scrapers/garaioa';
 import {scrapeGarde} from './scrapers/garde';
 import {scrapeGarinoain} from './scrapers/garinoain';
@@ -990,6 +991,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           iraneta:()=>scrapeIraneta(client,now,warn),
           ituren:()=>scrapeIturen(client,now,warn),
           iza:()=>scrapeIza(client,now,warn),
+          izagaondoa:()=>scrapeIzagaondoa(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
           garde:()=>scrapeGarde(client,now,warn),
           garinoain:()=>scrapeGarinoain(client,now,warn),

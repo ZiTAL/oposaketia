@@ -15335,16 +15335,17 @@
     "name": "IZAGAONDOA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31132",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "izagaondoa"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Izagaondoa udalerrirako sei babesle-izen zehatzekin (IZAGAONDOA, AYUNTAMIENTO DE IZAGAONDOA, IZAGAONDOAKO UDALA, UDALA DE IZAGAONDOA, IZAGAONDOA / IZAGAONDOA eta AYUNTAMIENTO DE IZAGAONDOA / IZAGAONDOA); sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Izagaondoaren erregistrorik; bertan agertzen diren Mancomunidad de Servicios Administrativos de Izaga elkarte bereiziaren hiru erregistroak kanpoan utzi dira. BONeko enplegu-atalean izenburu-bilaketak zero emaitza eman zituen eta erakunde-bilaketak 2007-2008ko plantilla organikoko lau iragarki administratibo, ez dira hautaketa-deialdiak. Udal webgune partekatua (www.izaga.es) HTTP bidez baino ez da eskuragarri, HTTPSak konexioa eteten du; Izagaondoaren tablonek eta kategoria-orriak Mancomunidad de Servicios Administrativos de Izagaren 2026ko enplegu-ohar bat ere badute, baina haren oinarri ofizialek mankomunitatea dela enplegatzailea adierazten dute, ez Izagaondoa; ez da udalerriaren enplegu-zerrenda propio errepikagarririk egiaztatu. Egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du eta ez zen arakatu. `izagaondoa` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Izagaondoa"
     ],
@@ -15358,10 +15359,171 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T05:20:57Z",
-      "url": "http://www.izaga.es/izagaondoa/tablon/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity register identifies Izagaondoa as municipality 1320000 and lists www.izaga.es. The shared Mancomunidad de Izaga site and the Izagaondoa bulletin returned HTTP 200 over HTTP; the HTTPS host reset the connection. The municipal bulletin showed a boundary notice. The wider Izagaondoa bulletin category also carries a 2026 multi-service recruitment notice, but its linked official bases (HTTP 200 PDF, SHA-256 dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) explicitly name the Mancomunidad de Servicios Administrativos de Izaga as employer, not Izagaondoa council. The Izagaondoa electronic-office homepage returned HTTP 200 over HTTPS, but its robots.txt disallows /tablondeanuncios, so that board was not crawled. No Izagaondoa council selection call with its own bases was verified. No scraper or catalogue record was added; direct coverage remains pending, and the reviewed pages do not prove absence of vacancies."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "izagaondoa"
+      ],
+      "priorReview": "2026-12-01T05:20:57Z (no-municipal-call-verified; url http://www.izaga.es/izagaondoa/tablon/): The Navarra local-entity register identifies Izagaondoa as municipality 1320000 and lists www.izaga.es. The shared Mancomunidad de Izaga site and the Izagaondoa bulletin returned HTTP 200 over HTTP; the HTTPS host reset the connection. The municipal bulletin showed a boundary notice. The wider Izagaondoa bulletin category also carries a 2026 multi-service recruitment notice, but its linked official bases (HTTP 200 PDF, SHA-256 dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) explicitly name the Mancomunidad de Servicios Administrativos de Izaga as employer, not Izagaondoa council. The Izagaondoa electronic-office homepage returned HTTP 200 over HTTPS, but its robots.txt disallows /tablondeanuncios, so that board was not crawled. No Izagaondoa council selection call with its own bases was verified. No scraper or catalogue record was added; direct coverage remains pending, and the reviewed pages do not prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels IZAGAONDOA, AYUNTAMIENTO DE IZAGAONDOA, IZAGAONDOAKO UDALA, UDALA DE IZAGAONDOA, IZAGAONDOA / IZAGAONDOA and AYUNTAMIENTO DE IZAGAONDOA / IZAGAONDOA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 d5cba128b34ff32a0d38eff9e26a3566eeff4c33378443667117cc839ba8e350, main all-time SHA-256 86fb49d2fbf9c395761e4e27c5fcff57582b465c04d7448b3301f3f83057023d); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring izagaondoa source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Izagaondoa or Izagaondoako Udala identity, rejects the Mancomunidad de Servicios Administrativos de Izaga, Mancomunidad de Servicios Sociales -Izaga-, Mancomunidad de Residuos Sólidos Urbanos Irati, Mancomunidad de la Comarca de Pamplona, the Concejos and singular population entities of Izagaondoa (Ardanaz de Izagaondoa, Lizarraga de Izagaondoa, Beroiz, Guerguitiáin, Idoate, Induráin, Iriso, Reta, Turrillas, Urbicáin, Zuazu, Izánoz, Mendinueta), mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the shared municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no Izagaondoa record; its three municipal-area records for the separate Mancomunidad de Servicios Administrativos de Izaga (2023-24, March-April 2026 and July-August 2026 administrative officer calls, municipality Urroz-Villa) are excluded. No catalogue fixture is added. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Izagaondoa as municipality 1320000, NIF P3113100F, mixed zone, website www.izaga.es, plus its lower singular population entities and Concejo of Ardanaz de Izagaondoa. The Navarra local-entity registry detail page https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2257 returned HTTP 200 (dynamic page tokens; sampled SHA-256 2941e7426414dbfdf0c698c8bda3dfb7f69adfb31b9d9d2c45db4ed551f12774) and confirms municipality 1320000 with NIF P3113100F, website www.izaga.es, upper entities Mancomunidad de Servicios Administrativos de Izaga, Mancomunidad de Servicios Sociales -Izaga- and Mancomunidad de Residuos Sólidos Urbanos Irati, and lower entities Beroiz, Guerguitiáin, Idoate, Induráin, Iriso, Lizarraga de Izagaondoa, Reta, Turrillas, Urbicáin, Zuazu, Izánoz, Mendinueta and Ardanaz de Izagaondoa. The official BON search (https://bon.navarra.es/es/busquedas, section 1.2.2 or 2.1 Oposiciones y concursos. Oferta pública de empleo) returned zero results for Izagaondoa as title and four historical publishing-entity results, all 2007-2008 plantilla orgánica notices and not selection calls: BON 2008/137/22 (L0815949; initial approval of the 2009 staffing plan), BON 2008/65/79 (L0806938; definitive 2008 staffing plan; lists the Secretary post, covered and transferred to the Mancomunidad de Servicios Administrativos de Izaga, not an open call), BON 2008/11/44 (L0800125; initial approval of the 2008 staffing plan) and BON 2007/73/51 (L0707814; definitive 2007 staffing plan; lists a Secretary post by concurso oposición in the staff template, not an open call); an all-announcement content search returned 52 raw hits, including the separate Mancomunidad de Servicios Administrativos de Izaga and regional notices, not additional Izagaondoa council calls. The shared municipal site remains HTTP-only (HTTPS connection reset). Its Izagaondoa landing page returned HTTP 200 (SHA-256 155b159ae43c1b96b2cefdf1b91f0dc94321d5b5e3dd579ddd01bb410a08ee81); robots.txt returned HTTP 200 (SHA-256 2355f4148ddc15537e854fa9818d49d71e0f38f561e316f4bd9e0ef49f8df4c4) and allows crawling; sitemap.xml returned HTTP 200 (SHA-256 89f4e4393806342931c16ca8f880921e4d6901cc7b35c2170950ee371ed1b520); and the current Izagaondoa tablón returned HTTP 200 (SHA-256 004c9c2732b18461b216ba15e742da702a4a7c6f130f711b2af1cffa20cb130c) while its category page returned HTTP 200 (SHA-256 59f9c3b14792ffb6d21eaa25d75b46194318e1a4a05fe8e6848c619bde3a81ab) and lists only the 2026 valuation ponencia notice and a cross-posted 20 May 2026 Mancomunidad de Servicios Administrativos de Izaga employment notice. Its linked official bases PDF returned HTTP 200 (SHA-256 dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) and explicitly names the Mancomunidad de Servicios Administrativos de Izaga (NIF P3176917G) as employer, not Izagaondoa council; the shared site's Empleo público link leads only to the Mancomunidad employment page (http://www.izaga.es/mancomunidad/empleo-publico-mancomunidad/, HTTP 200; SHA-256 e64a5326025af1bf0f7c6b044239dd50febef76d5cf0dc7e14059485bb36959f). No dedicated reusable Izagaondoa municipal employment listing was verified and no municipal scraper is added. The Izagaondoa electronic-office homepage returned HTTP 200 (dynamic page tokens; sampled SHA-256 738bd4e34a598be578c484e1d607fb0e92e265d87ea22fe78083038987752d3d); its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so those paths were not crawled. The prior 2026-12-01T05:20:57Z review is preserved in priorReview. Izagaondoa becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "d5cba128b34ff32a0d38eff9e26a3566eeff4c33378443667117cc839ba8e350",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "86fb49d2fbf9c395761e4e27c5fcff57582b465c04d7448b3301f3f83057023d",
+      "ivapSearchVariants": [
+        {
+          "label": "IZAGAONDOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d5cba128b34ff32a0d38eff9e26a3566eeff4c33378443667117cc839ba8e350",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "86fb49d2fbf9c395761e4e27c5fcff57582b465c04d7448b3301f3f83057023d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZAGAONDOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0c1a37f1c0e921daa0cd8e4721fd843b1649fde9430b576fcb8a0fbe3c394ad1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZAGAONDOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bef52658baca291279ab437ce91833589a70a885471e7a51a544a22a41c0b13d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZAGAONDOAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "64d4d2a53bdd7ef2dd0f1e09e36835ace294276f30b7f8537fb741d3a7a0101c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e5f56c1f3956123e407733b47a1f049ea659aa82d146458fd74149686f0528c2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE IZAGAONDOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "16968698d1e929840f80becd73f127790a948adfdc0f7cd4f160270612b0a5e9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IZAGAONDOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7952d9934b1b8076bff080d11e3700f41d2f0037a80a8809581fe9893a5cc007",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZAGAONDOA / IZAGAONDOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA%20%2F%20IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3c05d9075290a9f1adaa1db5a9502537ba9c777f57a61069b777b85abe501d54",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA%20%2F%20IZAGAONDOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9bf2a369809e6657144a09f4f8eba3f2c88f36f51a5945c073d7d218ad16721d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZAGAONDOA / IZAGAONDOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZAGAONDOA%20%2F%20IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "96fb529e26e08a044ee3595b2189f8c95fcf221186320cd1baddc2a44f219bf6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZAGAONDOA%20%2F%20IZAGAONDOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "499853a9c2423751ff738bd1da9bd02aaa29f18a90d38aea0297d41c015baf73",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 3,
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2257",
+      "directorySha256": "2941e7426414dbfdf0c698c8bda3dfb7f69adfb31b9d9d2c45db4ed551f12774",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.izaga.es/izagaondoa/",
+      "municipalHomepageSha256": "155b159ae43c1b96b2cefdf1b91f0dc94321d5b5e3dd579ddd01bb410a08ee81",
+      "municipalRobotsUrl": "http://www.izaga.es/robots.txt",
+      "municipalRobotsSha256": "2355f4148ddc15537e854fa9818d49d71e0f38f561e316f4bd9e0ef49f8df4c4",
+      "municipalSitemapUrl": "http://www.izaga.es/sitemap.xml",
+      "municipalSitemapSha256": "89f4e4393806342931c16ca8f880921e4d6901cc7b35c2170950ee371ed1b520",
+      "municipalTablonUrl": "http://www.izaga.es/izagaondoa/tablon/",
+      "municipalTablonSha256": "004c9c2732b18461b216ba15e742da702a4a7c6f130f711b2af1cffa20cb130c",
+      "municipalCategoryUrl": "http://www.izaga.es/category/izagaondoa-tablon/",
+      "municipalCategorySha256": "59f9c3b14792ffb6d21eaa25d75b46194318e1a4a05fe8e6848c619bde3a81ab",
+      "municipalHttpsOutcome": "connection-reset",
+      "municipalSharedSiteNote": "www.izaga.es is shared by Izagaondoa, other municipalities and the Mancomunidad de Servicios Administrativos de Izaga; the Izagaondoa tablón cross-posts Mancomunidad employment notices whose bases identify the Mancomunidad, not the Ayuntamiento de Izagaondoa. The shared site Empleo público link leads only to the Mancomunidad employment page. No Izagaondoa-only reusable municipal employment listing was verified.",
+      "municipalMancomunidadEmploymentUrl": "http://www.izaga.es/mancomunidad/empleo-publico-mancomunidad/",
+      "municipalMancomunidadEmploymentSha256": "e64a5326025af1bf0f7c6b044239dd50febef76d5cf0dc7e14059485bb36959f",
+      "municipalSharedNoticeUrl": "http://www.izaga.es/anuncio-aprobacion-de-convocatoria-provision-temporal-por-tres-meses-de-empleado-para-brigada-de-servicios-multiples-y-bases-para-la-eleboracion-de-bolsa-de-empleo-de-contrataciones-temporales-para-m/",
+      "municipalSharedNoticeSha256": "92cc5353d3b4fc3e97a2947c3e79df464dab651b8551747eebe814548c839ced",
+      "municipalSharedBasesUrl": "http://www.izaga.es/wp-content/uploads/sites/70/2026/05/1.-Bases-operario.a-de-servicios-multiples.refuerzo-brigada-2026.-Def.pdf",
+      "municipalSharedBasesSha256": "dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9",
+      "electronicOfficeUrl": "https://sedeelectronica.izagaondoa.es/",
+      "electronicOfficeOutcome": "public-sede-board-disallowed-by-robots",
+      "electronicOfficeSha256": "738bd4e34a598be578c484e1d607fb0e92e265d87ea22fe78083038987752d3d",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.izagaondoa.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "3f76c120b67f32ee0e2d92b6c48805bb68f948be4e2eddc27baf5fc28e802dd0",
+        "titleSearchSha256": "ea61f05f578731d7b1d541d54a135038165bc05c1beaa5c139e186db45a772c6",
+        "contentSearchRawResults": 52,
+        "contentSearchSha256": "0be3cedeb0f2497f46b2c96630a19d623f47316aa7d56e1c762eba5c49d3283f",
+        "municipalOrganoNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/137/22",
+            "sha256": "81ae7ea611107eccc60c86d7d08612ddb240dd176312a58e1509153b945ecc81",
+            "noticeCode": "L0815949",
+            "note": "Aprobación inicial de plantilla orgánica para 2009; signed 20 October 2008 by Alcalde-Presidente Alejandro Cortés Jiménez; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/79",
+            "sha256": "fde84f878da30be1275d5d352060e0ef0286a7c36b14e81ec7fe767cbaaf8dbf",
+            "noticeCode": "L0806938",
+            "note": "Plantilla Orgánica 2008. Aprobación definitiva; signed 29 April 2008 by Alcalde-Presidente Ioseba Echarte Azcárate; lists the Secretary post as covered and transferred to the Mancomunidad de Servicios Administrativos de Izaga, not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/11/44",
+            "sha256": "81f19863fabbe4fc4967f30e1293a36dc99c0f5b706626a6129af39bd27c8d98",
+            "noticeCode": "L0800125",
+            "note": "Aprobación inicial de Plantilla Orgánica para 2008; signed 30 November 2007 by Alcalde-Presidente Ioseba Echarte Azcárate; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/73/51",
+            "sha256": "217bf1feb58d2480c4b5acee1a185bdd27f43a12dd31e2f009ae5e4ca95af4b3",
+            "noticeCode": "L0707814",
+            "note": "Plantilla orgánica 2007. Aprobación definitiva; signed 27 April 2007; lists a Secretary post by concurso oposición in the staff template, not an open selection call."
+          }
+        ],
+        "note": "The four publishing-entity results are historical 2007-2008 plantilla orgánica approval notices, not selection calls; the title search returned zero results. A 52-result all-announcement content search includes separate Mancomunidad de Servicios Administrativos de Izaga notices and regional resolutions, not additional Izagaondoa council selection calls. No current Izagaondoa municipal selection call with official bases was verified."
+      }
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -15375,7 +15537,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZAGAONDOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-133",
