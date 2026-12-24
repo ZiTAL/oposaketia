@@ -17467,16 +17467,17 @@
     "name": "LAZAGURRÍA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31145",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lazagurria"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Lazagurría udalerrirako hamabi babesle-izen zehatzekin (LAZAGURRÍA, LAZAGURRIA, AYUNTAMIENTO DE LAZAGURRÍA, AYUNTAMIENTO DE LAZAGURRIA, LAZAGURRÍAKO UDALA, LAZAGURRIAKO UDALA, UDALA DE LAZAGURRÍA, UDALA DE LAZAGURRIA, LAZAGURRÍA / LAZAGURRÍA, LAZAGURRIA / LAZAGURRIA, AYUNTAMIENTO DE LAZAGURRÍA / LAZAGURRÍA eta AYUNTAMIENTO DE LAZAGURRIA / LAZAGURRIA); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriarentzako erregistrorik ez du; Lazagurría izenean ageri den erregistro bakarra Mancomunidad de Servicios Sociales de Base de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma mankomunitate bereiziarena da (2022-02-25–2022-03-27, plaza bat), ez udalerria. BONen enplegu-bilaketak udalerriko zortzi iragarki historiko aurkitu ditu (2022ko OPEa, 2022ko egonkortze-deialdia eta 2023ko izendapena, eta 2004–2008ko plantilla organikoko bost iragarki), eta beste hainbat mankomunitatearentzat; ez da gaur egungo udal-hautaketa deialdirik egiaztatu. Udal webgunean ez dago berezko enplegu-zerrendarik eta iragarki-taula hutsik dago; udal-egoitza elektronikoaren erroa /info eta /info.0 artean begizta batean sartzen da, eta robots.txt-ek taula-bideak baztertzen ditu. `lazagurria` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Lazagurría"
     ],
@@ -17502,11 +17503,315 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T09:10:00Z",
-      "url": "https://www.lazagurria.es/es/tablon-anuncios.php",
-      "outcome": "no-municipal-call-verified",
-      "note": "The official local-entity registry identifies Lazagurría as municipality 1450000 and links to the municipal site. Its public notice board reported no announcements; the linked electronic-seat board displayed one communal-pasture auction dated 2026-11-23. BON 2026/209/38 is a judge-of-the-peace appointment notice, not a municipal staff call. The similarly named social-services mancomunidad is a distinct employer. Direct HTTPS certificate verification failed in this environment; the pages were read with verification disabled and their identities also confirmed by web search. No staff selection call with official bases was verified. Direct coverage remains pending; these observations do not prove absence of vacancies."
-    }
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "lazagurria"
+      ],
+      "priorReview": "2026-12-01T09:10:00Z (no-municipal-call-verified; url https://www.lazagurria.es/es/tablon-anuncios.php): The official local-entity registry identifies Lazagurría as municipality 1450000 and links to the municipal site. Its public notice board reported no announcements; the linked electronic-seat board displayed one communal-pasture auction dated 2026-11-23. BON 2026/209/38 is a judge-of-the-peace appointment notice, not a municipal staff call. The similarly named social-services mancomunidad is a distinct employer. Direct HTTPS certificate verification failed in this environment; the pages were read with verification disabled and their identities also confirmed by web search. No staff selection call with official bases was verified. Direct coverage remains pending; these observations do not prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels LAZAGURRÍA, LAZAGURRIA, AYUNTAMIENTO DE LAZAGURRÍA, AYUNTAMIENTO DE LAZAGURRIA, LAZAGURRÍAKO UDALA, LAZAGURRIAKO UDALA, UDALA DE LAZAGURRÍA, UDALA DE LAZAGURRIA, LAZAGURRÍA / LAZAGURRÍA, LAZAGURRIA / LAZAGURRIA, AYUNTAMIENTO DE LAZAGURRÍA / LAZAGURRÍA and AYUNTAMIENTO DE LAZAGURRIA / LAZAGURRIA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 32fe7299804bcf0c0e54c68757adf459836e2c114a18d452843bee94c34a593b, main all-time SHA-256 17a6a3e62485c6bdb699b5047bdccacdb16463139e6125b503e5853cd9061327); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring lazagurria source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Lazagurría or Lazagurriako Udala identity, rejects the Mancomunidad de Servicios Sociales de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma, Mancomunidad de Montejurra, the joint Torres del Río/Armañanzas/Lazagurría employer, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/lazagurria.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no municipal Lazagurría record; its only row mentioning Lazagurría is a separate Mancomunidad de Servicios Sociales de Base de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma social-worker call (25/02/2022-27/03/2022; detail HTTP 200 SHA-256 951398ae663c6043f30ff29d0f7006e98e0842ced22898e9b41f867cdac84b42, official data XML HTTP 200 SHA-256 f25cfbc4b66bc8fe3bcf07ad10c5cb3a24e145c2702e68a36c606461a0fe4b85, sponsor Mancomunidad de Servicios Sociales de Base de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma), and is excluded. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 35 historical notices for organizer LAZAGURRÍA across two pages (dynamic page tokens; sampled SHA-256 394518cf984150121024055fa5658bbfff29a3683c711cf5eca3ec3592905fd0; unaccented organizer LAZAGURRIA returned the same 35 results, sampled SHA-256 9f522344436575d29b101b6d50c9e4f96e21be61524bd0f0879d086ade77e4fe), comprising eight municipal Ayuntamiento de Lazagurría notices and 27 for the separate Mancomunidad; title search LAZAGURRÍA returned six notices, all for the separate Mancomunidad (sampled SHA-256 66ceb563346fba0f84274f70e442e2256e0f90e3e7591c15aa50640bcf6c5df5), and a broad content search returned 86 raw hits including the separate Mancomunidad and other notices (sampled SHA-256 24f3580f58a42039f486830d8736530eba94a1937b38f728ef3dcbfee693034d). The eight municipal notices are: the 2022 public employment offer BON 2022/92/61 (L2206533; 12 May 2022; Resolución 17/2022 of 5 May 2022; one part-time Empleado de Servicios Múltiples labour-fixed level E post, 3.21% post complement, merit contest per DA sexta Ley 20/2021; not itself a selection call), the historical closed stabilization call BON 2022/237/17 (L2215321; 28 November 2022 extraordinary; plenary agreement 11 November 2022, signed 16 November 2022 by alcalde Máximo López Caro; one Empleado de Servicios Múltiples labour-fixed part-time level E post, destination Ayuntamiento de Lazagurría, Certificado de Escolaridad o Equivalente, no mandatory or merit languages, merit contest, applications at the municipal registry within fifteen natural days from the day after BON publication, no fee, no examination syllabus; Annex II and Annex III links returned an HTML access page rather than documents), its resulting appointment BON 2023/34/19 (L2302300; 17 February 2023; Resolución 07/2023 of 10 February 2023 naming Soraya Baquedano Diaz as Empleado de Servicios Múltiples after the call; notice text refers to BON 237/2022), plus five 2004-2008 plantilla orgánica approvals (BON 2008/65/80 L0806968, 2007/86/38 L0710021, 2006/94/33 L0611988, 2005/100/69 L0516592 and 2004/70/40 L0407642) that are not selection calls. All are historical and no single-call catalogue fixture is added. The Navarra local-entity registry detail page https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2339 returned HTTP 200 (dynamic page tokens; sampled SHA-256 1e0300234f10346aff210a1c8dffeec64f6a11ab86f24295075971f6c65217f6) and confirms Lazagurría as municipality 1450000, simple entity, Estella merindad, non-Vascophone, NIF P3114400I, address C/Mayor 82, 31588 Lazagurría, phone 948443005, email ayto.lazagurria@lazagurria.es, website www.lazagurria.es, upper entities Mancomunidad de Montejurra and Mancomunidad de Servicios Sociales de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms municipality 1450000, non-Vascophone, NIF P3114400I, 176 inhabitants, email ayto.lazagurria@lazagurria.es and website www.lazagurria.es, plus the separate social-services mancomunidad 3052600. The municipal homepage https://www.lazagurria.es/ returned HTTP 301 to /es/presentacion.php (HTTP 200; SHA-256 067b18f1b0fc77905e43011ceb465ce11343a56e5b0421272f5bd54870e591c2) with no employment section or dedicated employment listing; its tablón https://www.lazagurria.es/es/tablon-anuncios.php returned HTTP 200 (SHA-256 d616f18edd9d9502a4fad099a0fa011b656f795862792e77f9baae9aa60b1d9f) and displays \"No hay anuncios en este momento.\", while older 2019 mancomunidad notices appear only inside HTML comments and are not active; robots.txt and sitemap.xml returned HTTP 404 (sampled SHA-256 d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3), and guessed /es/empleo.php and /es/empleo-publico.php returned HTTP 404. No dedicated reusable municipal employment listing was verified, so no municipal scraper is added. The electronic-office site https://lazagurria.sedelectronica.es/ redirects / to /info and /info to /info.0 in a loop; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and disallows /* except /, /info and /info.0, so board paths are not crawlable. A manual review snapshot of /board (HTTP 200; dynamic clock; sampled SHA-256 32769302188862e43104ab9b9b180f3703cfabf5905e72e729cc8b120f51471a) showed plenary-session convocation notices dated 22/12/2026, not a staff call; no board scraper is added. The prior 2026-12-01T09:10:00Z review is preserved in priorReview. Lazagurría becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "32fe7299804bcf0c0e54c68757adf459836e2c114a18d452843bee94c34a593b",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "17a6a3e62485c6bdb699b5047bdccacdb16463139e6125b503e5853cd9061327",
+      "ivapSearchVariants": [
+        {
+          "label": "LAZAGURRÍA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "32fe7299804bcf0c0e54c68757adf459836e2c114a18d452843bee94c34a593b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "17a6a3e62485c6bdb699b5047bdccacdb16463139e6125b503e5853cd9061327",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LAZAGURRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "735aa316e495117b88a33be268d4c17e38f2056733158511749129c138b0ccfa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "19c0ad4690bfef730e54b084d3e7038aa97be5c0563c68e1e3f9e8ed4772c834",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LAZAGURRÍA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9489ed6f64376eb728b407149e6770582f5c996cc20f2eaabb61d945eb6423d7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURR%C3%8DA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "56db0c75e4f84f32125022a8814eb86aa266bd226d21558eaaf94d2c8b0c5a8d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LAZAGURRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6240789b6c9f5b8cbcb5c666a2aa9dd2c432d543069e8ae6f84fd52527471fa1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e9a0d2e2c339bca834fb59076a12eb381cc341bf1765c597213e49e10bb37e04",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LAZAGURRÍAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3e1727634fc76b6646345a7cf7bff2cdf38b2c5fc44ada56c75c09fc84b09d14",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c1c6c51a481a39cfa0785aaeaa6922858addfc0be85b2a8d85d81cbb8ef833a8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LAZAGURRIAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURRIAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6ebec161b13ffa24689bf20d38a726b1be842ff1e7d72b7a287f817dc0249fdb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURRIAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f96c0f28a4976f14c5e7e20533ef2752a6ce59e310e17ae3f844df7a9a9fd0d5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LAZAGURRÍA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e4ff90c2b81e3886dbd77e100faccef311d40ee797578350be4308572eb38884",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LAZAGURR%C3%8DA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d0d554fc2c4f9042f355bc2fec87bc805e5a3b58d04dff0f5e5a5f18829668a5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LAZAGURRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LAZAGURRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6c8ad067f17b4a656c0216b8f44edbc07d32bf4797a6990f833f44ae7c2abdec",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LAZAGURRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bbd580e48bb25e7fc531796801af2f20f96fef798d672b63e73abc2d13778585",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LAZAGURRÍA / LAZAGURRÍA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA%20%2F%20LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "af3be91540ce46e68fff16244e4e04d249f4fa6eb1770eefd7e80b39c0eb8f8d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA%20%2F%20LAZAGURR%C3%8DA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "70e51ee33cf0ec1200bdaf0c0de02f32949b44cfb632aabc6de82ebc74e6dddb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LAZAGURRIA / LAZAGURRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURRIA%20%2F%20LAZAGURRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "aa21395438d126d62e289cfcb1ceb0407372bfab4ca0aa0d5a5cf033ae903a01",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURRIA%20%2F%20LAZAGURRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d385bad49b06849110f782d1c5b65270e4c2964cd34151744278088958d6038e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LAZAGURRÍA / LAZAGURRÍA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURR%C3%8DA%20%2F%20LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ff673a7f88f79e4fb4185baff8d08fae18b6ab4a34bc2d02e5e829b77b4c1dae",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURR%C3%8DA%20%2F%20LAZAGURR%C3%8DA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dd9d440423d809c2b42f101a55c06c8ef3da91aa2a8318c70ae9315351ef59db",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LAZAGURRIA / LAZAGURRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURRIA%20%2F%20LAZAGURRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ac57dc0ac47597b1dad283bf9866826b3f1152948a27cd073898abccb2a449ff",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LAZAGURRIA%20%2F%20LAZAGURRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a09d90ebfefacb551cbf0361036dd0df82431a70f525b581fe54b01223946df2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 1,
+      "officialDataCatalogSeparateRecords": [
+        {
+          "title": "Plaza de trabajador/a social en la Mancomunidad de Servicios Sociales de Base de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma",
+          "sponsor": "Mancomunidad de Servicios Sociales de Base de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma",
+          "startDate": "2022-02-25",
+          "endDate": "2022-03-27",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1645777306454/es_def/index.shtml",
+          "detailSha256": "951398ae663c6043f30ff29d0f7006e98e0842ced22898e9b41f867cdac84b42",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1645777306454/es_def/data/es_r01dtpd17f2ff8c3561a36b2759535cf7776d22570",
+          "dataSha256": "f25cfbc4b66bc8fe3bcf07ad10c5cb3a24e145c2702e68a36c606461a0fe4b85",
+          "note": "Separate Mancomunidad de Servicios Sociales de Base de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma employer; excluded from municipal coverage. The catalogue JSON title contains the typo \"Plaza de yrabajador/a social\"; the official data XML reads \"Plaza de trabajador/a social\"."
+        }
+      ],
+      "officialHistoricalCalls": [
+        {
+          "year": 2022,
+          "title": "Convocatoria para la provisión, mediante concurso de méritos, de vacantes de puestos correspondientes al proceso extraordinario de estabilización y consolidación de empleo temporal",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/17",
+          "bulletinSha256": "eeb78fa8981683343719302b05c961790481b1b7f43cf427700b159fd8028932",
+          "noticeCode": "L2215321",
+          "publishedDate": "2022-11-28",
+          "vacancy": {
+            "title": "Empleado de Servicios Múltiples",
+            "level": "E",
+            "regime": "Laboral fijo",
+            "workingDay": "Jornada parcial",
+            "destination": "Ayuntamiento de Lazagurría",
+            "requiredQualification": "Certificado de Escolaridad o Equivalente",
+            "mandatoryLanguages": "Ninguno",
+            "meritLanguages": "Ninguno",
+            "places": 1
+          },
+          "procedure": "Concurso de méritos; applications at the municipal registry within fifteen natural days from the day after BON publication; no fee; no examination syllabus; Annex II application form and Annex III merit self-assessment links published in BON.",
+          "appointment": {
+            "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/34/19",
+            "bulletinSha256": "767f7fd2f34691e7dfe2de24c9d42995aef7bb261b4e41661f0b8f6eb2cc98de",
+            "noticeCode": "L2302300",
+            "publishedDate": "2023-02-17",
+            "note": "Resolución de Alcaldía 07/2023 of 10 February 2023 names Soraya Baquedano Diaz as Empleado de Servicios Múltiples after the BON 2022/237/17 call."
+          },
+          "note": "Historical closed municipal call; verified from the full BON notice including bases and Annex I. The BON notice links Annex II and Annex III through navarra.es download URLs that returned an HTML access page rather than the documents, so their contents are not extracted. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 35,
+        "municipalTitleResults": 6,
+        "organoSearchSha256": "394518cf984150121024055fa5658bbfff29a3683c711cf5eca3ec3592905fd0",
+        "titleSearchSha256": "66ceb563346fba0f84274f70e442e2256e0f90e3e7591c15aa50640bcf6c5df5",
+        "unaccentedOrganoSearchSha256": "9f522344436575d29b101b6d50c9e4f96e21be61524bd0f0879d086ade77e4fe",
+        "contentSearchRawResults": 86,
+        "contentSearchSha256": "24f3580f58a42039f486830d8736530eba94a1937b38f728ef3dcbfee693034d",
+        "municipalOrganoNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/17",
+            "sha256": "eeb78fa8981683343719302b05c961790481b1b7f43cf427700b159fd8028932",
+            "noticeCode": "L2215321",
+            "note": "Historical closed 2022 stabilization merit-contest call: one part-time Empleado de Servicios Múltiples labour-fixed level E post at Ayuntamiento de Lazagurría, Certificado de Escolaridad or equivalent, no mandatory or merit languages, fifteen natural days from the day after BON publication at the municipal registry, no fee, no examination syllabus."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/34/19",
+            "sha256": "767f7fd2f34691e7dfe2de24c9d42995aef7bb261b4e41661f0b8f6eb2cc98de",
+            "noticeCode": "L2302300",
+            "note": "Appointment Resolution 07/2023 of 10 February 2023 naming Soraya Baquedano Diaz as Empleado de Servicios Múltiples after the BON 2022/237/17 stabilization call; not a new call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/92/61",
+            "sha256": "5ffeb9d760336a6403692c89d4f60b28b8779a18625f377989db52327c407df6",
+            "noticeCode": "L2206533",
+            "note": "2022 public employment offer (Resolución 17/2022 of 5 May 2022): one part-time Empleado de Servicios Múltiples labour-fixed level E post, to be filled by merit contest under DA sexta Ley 20/2021; not itself a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/80",
+            "sha256": "2320d74144f751427533cd756a049b9632b94f10ce75ef5611b173eca3031141",
+            "noticeCode": "L0806968",
+            "note": "2008 plantilla orgánica approval; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/86/38",
+            "sha256": "28c0f1c713d7dcaa6e33e20af2c93d5ed838a049552dc928ebdea6670cb74a40",
+            "noticeCode": "L0710021",
+            "note": "2007 plantilla orgánica approval; not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/94/33",
+            "sha256": "9d0b20f713eade7357486879c6746438b25bc566ffd5b50f2ae53f7063c94f45",
+            "noticeCode": "L0611988",
+            "note": "2006 plantilla orgánica approval; not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/100/69",
+            "sha256": "7d45806cf578825a670e623756ecc83c8c33bfcd90ccc7d65961a068433fd63b",
+            "noticeCode": "L0516592",
+            "note": "2005 plantilla orgánica approval; not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/70/40",
+            "sha256": "ec20b1fb60f8ed88e227f5b211b3930d0bcaa932442f597b30eb477d4e4ddf92",
+            "noticeCode": "L0407642",
+            "note": "2004 plantilla orgánica approval; not a selection call."
+          }
+        ],
+        "note": "No current municipal selection call is verified in BON. Organizer LAZAGURRÍA in the employment section returned 35 historical notices across two pages: eight issued by Ayuntamiento de Lazagurría and 27 by the separate Mancomunidad de Servicios Sociales de Lazagurría, Lodosa, Mendavia, Sartaguda y Sesma. The eight municipal notices are the 2022 OPE (BON 2022/92/61 L2206533), the closed 2022 stabilization call (BON 2022/237/17 L2215321), its Appointment (BON 2023/34/19 L2302300), and five 2004-2008 plantilla orgánica approvals. Title search LAZAGURRÍA returned six notices all for the separate Mancomunidad; broad content search returned 86 raw hits including separate Mancomunidad and other notices, not an employer filter. BON pages have dynamic page tokens; hashes are retrieval snapshots."
+      },
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2339",
+      "directorySha256": "1e0300234f10346aff210a1c8dffeec64f6a11ab86f24295075971f6c65217f6",
+      "municipalDirectoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2339",
+      "municipalDirectorySha256": "1e0300234f10346aff210a1c8dffeec64f6a11ab86f24295075971f6c65217f6",
+      "municipalHomepageUrl": "https://www.lazagurria.es/",
+      "municipalHomepageSha256": "067b18f1b0fc77905e43011ceb465ce11343a56e5b0421272f5bd54870e591c2",
+      "municipalHomepageNote": "Root https://www.lazagurria.es/ returns HTTP 301 to https://www.lazagurria.es/es/presentacion.php, which returned HTTP 200 with the listed SHA-256.",
+      "municipalRobotsUrl": "https://www.lazagurria.es/robots.txt",
+      "municipalRobotsSha256": "d5a89e26beae0bc03ad18a0b0d1d3d75f87c32047879d25da11970cb5c4662a3",
+      "municipalRobotsOutcome": "not-found-404",
+      "municipalSitemapUrl": "https://www.lazagurria.es/sitemap.xml",
+      "municipalSitemapOutcome": "not-found-404",
+      "municipalTablonUrl": "https://www.lazagurria.es/es/tablon-anuncios.php",
+      "municipalTablonSha256": "d616f18edd9d9502a4fad099a0fa011b656f795862792e77f9baae9aa60b1d9f",
+      "municipalEmploymentListingNote": "The municipal homepage and navigation have no employment section or dedicated listing; the tablón displays \"No hay anuncios en este momento.\" Older 2019 mancomunidad notices remain only in HTML comments and are not active. Guessed /es/empleo.php and /es/empleo-publico.php returned HTTP 404. No dedicated reusable municipal employment listing was verified and no municipal scraper is added.",
+      "electronicOfficeUrl": "https://lazagurria.sedelectronica.es/",
+      "electronicOfficeOutcome": "redirect-loop-and-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://lazagurria.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeBoardUrl": "https://lazagurria.sedelectronica.es/board",
+      "electronicOfficeBoardSha256": "32769302188862e43104ab9b9b180f3703cfabf5905e72e729cc8b120f51471a",
+      "electronicOfficeBoardNote": "Robots.txt disallows /* except /, /info and /info.0, so board paths are not crawlable. A manual review snapshot on 2026-12-24 showed plenary-session convocation notices dated 22/12/2026, not a staff call; no board scraper is added."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LAZAGURR%C3%8DA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-146",
