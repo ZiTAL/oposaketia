@@ -14279,16 +14279,17 @@
     "name": "IRAÑETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31127",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "iraneta"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Irañeta udalerrirako hamar babesle-izen zehatzekin (IRAÑETA, IRANETA, AYUNTAMIENTO DE IRAÑETA, AYUNTAMIENTO DE IRANETA, IRAÑETA / IRAÑETA, AYUNTAMIENTO DE IRAÑETA / IRAÑETA, IRAÑETAKO UDALA, IRANETAKO UDALA, UDALA DE IRAÑETA eta UDALA DE IRANETA); hamar kontsulta aktiboek eta hamar denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak zero erregistro ditu Irañeta aipatzen dutenak. BONeko ataleko erakunde-bilaketak bederatzi iragarki historiko itzuli zituen (eta lau izenburu-bilaketak), guztiak Uharte Arakil, Irañeta eta Arruazuko Udalen Agrupazioa erakunde bereiziarenak eta itxita: 2004ko Auxiliar Administratibo deialdia eta zerrendak, 2007ko Oficial Administratibo deialdi murriztua eta zerrenda, eta 2004-2009ko plantilla organikoko iragarkiak. Udal erregistroko 2025eko CSVak Irañeta euskalduntzat (1270000, P3112600F) eta www.uhartearakil.com webgunea ditu; egoitza elektronikoaren /info.0 bideak HTTP 200 itzuli du, Irañetako Udala identifikatzen du eta iragarki-taulan elementurik ez du erakusten, baina /board robots.txt fitxategiak baztertzen du eta ez zen arakatu. `iraneta` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Irañeta"
     ],
@@ -14302,10 +14303,262 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T04:06:18Z",
-      "url": "https://iraneta.egoitzaelektronikoa.eus/",
-      "outcome": "official-seat-inaccessible-directory-website-belongs-to-neighbouring-council",
-      "note": "The Navarra directory lists www.uhartearakil.com for Irañeta, but the live Uharte Arakil website's legal notice identifies the Ayuntamiento de Uharte Arakil as its owner; its employment pages cannot be attributed to Irañeta without call-specific evidence. Irañeta's own electronic seat is https://iraneta.egoitzaelektronikoa.eus/. Its robots.txt returned HTTP 200 and disallows /* except /, /info and /info.0, so its notice board was not crawled. The permitted /info request redirected to /info.0, which timed out; no selection notice or official bases were verified. A November 2026 BON notice concerns an initial staffing-plan amendment, not a selection call. Direct employment coverage remains pending; vacancy absence is not inferred."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "iraneta"
+      ],
+      "priorReview": "2026-12-01T04:06:18Z (official-seat-inaccessible-directory-website-belongs-to-neighbouring-council; url https://iraneta.egoitzaelektronikoa.eus/): The Navarra directory lists www.uhartearakil.com for Irañeta, but the live Uharte Arakil website's legal notice identifies the Ayuntamiento de Uharte Arakil as its owner; its employment pages cannot be attributed to Irañeta without call-specific evidence. Irañeta's own electronic seat is https://iraneta.egoitzaelektronikoa.eus/. Its robots.txt returned HTTP 200 and disallows /* except /, /info and /info.0, so its notice board was not crawled. The permitted /info request redirected to /info.0, which timed out; no selection notice or official bases were verified. A November 2026 BON notice concerns an initial staffing-plan amendment, not a selection call. Direct employment coverage remains pending; vacancy absence is not inferred.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by ten exact sponsor labels IRAÑETA, IRANETA, AYUNTAMIENTO DE IRAÑETA, AYUNTAMIENTO DE IRANETA, IRAÑETA / IRAÑETA, AYUNTAMIENTO DE IRAÑETA / IRAÑETA, IRAÑETAKO UDALA, IRANETAKO UDALA, UDALA DE IRAÑETA and UDALA DE IRANETA (the official Navarra 2025 municipal directory lists Irañeta as a Vascophone municipality, NIF P3112600F, with Basque Irañetako Udala). Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 6ea9a2d426f231572ba6a79b62e13c3a2f43758b60730a5934bd5878401d9ca0, main all-time SHA-256 86f0de3dbe4361c6b5abba605c954b134b23edcb931be53c11add3293a2ce6b7). They are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring iraneta source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Irañeta or Irañetako Udala identity, rejects the Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu, Ayuntamiento de Uharte Arakil, Ayuntamiento de Arruazu, Sakana Mankomunitatea, Mancomunidad de Servicios Sociales, concejos, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those ten exact sponsor labels, not calls published exclusively on the shared or neighbouring municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains zero rows mentioning Irañeta. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo; dynamic page tokens; sampled SHA-256 909a6ba5ffdcd2e8ad216ef2a2620585b477d111968b839083eeb864e36e480a for organizer, a04b1779286c8d3819071c749a0489b3926a68225884a316ecb621a6504734de for title) returned 9 historical notices for organizer IRAÑETA and 4 for title IRAÑETA, all for the separate Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu and all closed: the 2004 joint call and admission lists for one Auxiliar Administrativo post (BON 2004/96/31 L0411458, 2004/126/30 L0414738 and 2004/145/22 L0417240), the 2007 restricted Oficial Administrativo call and list (BON 2007/79/53 L0709069 and 2007/99/59 L0712091; 30 natural days from the day after BON publication, Bachillerato/FP2 and prior fixed Auxiliar Administrativo status), plus 2004-2009 plantilla orgánica notices (L0408959, L0504866, L0601288, L0704096, L0707502, L0719713 and L0819864) that are not separate municipal selection calls; all are historical and no catalogue fixture is added. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Irañeta as municipality 1270000, Vascophone, NIF P3112600F, website www.uhartearakil.com. The electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0; / redirects to /info and /info to /info.0, which returned HTTP 200 (SHA-256 ad1a0886bb244b23ba90f2eacdf5e289148246069debeaaf006cd26130a7d7ee), identifies Irañetako Udala and shows no notice-board items; its /board link is disallowed by robots and was not crawled. The prior 2026-12-01T04:06:18Z review is preserved in priorReview. Irañeta becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "6ea9a2d426f231572ba6a79b62e13c3a2f43758b60730a5934bd5878401d9ca0",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "86f0de3dbe4361c6b5abba605c954b134b23edcb931be53c11add3293a2ce6b7",
+      "ivapSearchVariants": [
+        {
+          "label": "IRAÑETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6ea9a2d426f231572ba6a79b62e13c3a2f43758b60730a5934bd5878401d9ca0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "86f0de3dbe4361c6b5abba605c954b134b23edcb931be53c11add3293a2ce6b7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IRANETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRANETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a03d562bd993843595d3bf584385bf83b1a867be354704464337e89661f1abaf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRANETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0986a6027bc0cd01d7670bae346cc150cf76e35373db8b921bb62f7a4ae424c8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IRAÑETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7a05305e20a69baae9fc5dc0910355b7dacf84b9250e53b84fe39e0c0860a002",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IRA%C3%91ETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "01b5eaab35080c67b463b6da32c3e6fffd001a383e303e48bf5ac08cd97d82da",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IRANETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IRANETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8b8639cf3b791d9012984dba9acc28ab917a42c86e51bae983b3f51f77ba7f3d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IRANETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "683f851270c6ed6f3b4df6fdc57df2ff407b8cb2a433fb52dfd86d354060c9d3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IRAÑETA / IRAÑETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA%20%2F%20IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9458f309be2a3d003ad03fcd4727c20f5c248a69d5aee49d02afaaa9b8b856d6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA%20%2F%20IRA%C3%91ETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eb1774b27e8b53052dab567d5433ad846e789e2843eeb48879e56fa5d50c8e15",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IRAÑETA / IRAÑETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IRA%C3%91ETA%20%2F%20IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bca2ca753674065b4b5d039d9734e0cc236a69fbcbabf8458bbae7578abec5cd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IRA%C3%91ETA%20%2F%20IRA%C3%91ETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6365998752a9d0be58b68566875007ca7e130a6f74c4919ef47ea9f70438fd20",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IRAÑETAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d1841dca0dc74c8c4347af1a87b9983a6a39d5a153e31e29b2f4cb74b2fcea97",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fedcf87ca8c9ca8f04f102c040a6f8bd968f07e556f00a2df92e7dbf9b9075aa",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IRANETAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRANETAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e79abf33b16edad203d43eb75af0ea932d6f4507d5394e3c61e863126c2aab7f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRANETAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bb2d67dc3a6309162ecf0bd8db8cccf4b587747a7325b9880160234a22aade60",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE IRAÑETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0bba1f223a6a23cad1069f1c7d2f83ea7bb9a7f4327a0b927aa67c06a493862c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IRA%C3%91ETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "29e908302a58aeba92846920fc0504038c18d7ff0251a369a2119235f4d33c45",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE IRANETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IRANETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "86f2b43ca5ef3ace2d98ce246183931ef8f9fde217ca998eb95cf1a602b8bfcd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IRANETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d56348e56202f15f7a5894b0ba79df808fbb083594f9dfc0df8c515586ba4f6a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 9,
+        "municipalTitleResults": 4,
+        "organoSearchSha256": "909a6ba5ffdcd2e8ad216ef2a2620585b477d111968b839083eeb864e36e480a",
+        "titleSearchSha256": "a04b1779286c8d3819071c749a0489b3926a68225884a316ecb621a6504734de",
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/9/48",
+            "sha256": "957c641705878dcfdbcb223aca9d63b6045fb067c861285c7d78787fd69725c3",
+            "noticeCode": "L0819864",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: initial approval of 2009 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/8/83",
+            "sha256": "be52a8b60f4d6e98540647e43aa9a061fa01f22dc5c070d6ed9e727716a17c1b",
+            "noticeCode": "L0719713",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: initial approval of 2008 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/99/59",
+            "sha256": "12e08a1def757d22426b0fe788636c9967fc781bd993848eb570a8cd62484e2b",
+            "noticeCode": "L0712091",
+            "note": "Agrupación de Ayuntamientos de Arruazu, Irañeta y Uharte Arakil: provisional and definitive list for the restricted Oficial Administrativo call published in BON 79; not a new call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/79/53",
+            "sha256": "f97d7f03f6b203f7f97bc9ef946a49f47a12bfefc8512794be9cb7718e083578",
+            "noticeCode": "L0709069",
+            "note": "Agrupación de Ayuntamientos de Arruazu, Irañeta y Uharte Arakil: restricted concurso-oposición for one Oficial Administrativo post, level C, 30 natural days from the day after BON publication, Bachillerato/FP2 and prior fixed Auxiliar Administrativo status; historical closed joint-body call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/64/56",
+            "sha256": "d35e4496dc3cccb64b96d287aa7c96e1c06e9354f4c0f60481b69e043dc452d0",
+            "noticeCode": "L0707502",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: definitive 2007 plantilla orgánica and Oferta de Empleo; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/61",
+            "sha256": "9b096765caa162a3d5ee2e0652fb2e56a97c29af29aae557e80ac90bb93bffae",
+            "noticeCode": "L0704096",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: initial approval of 2007 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/17/50",
+            "sha256": "c3cad26cef3aa8c49265a87c3eb52220b948b1dfa43e2ed92e085a74f6eb803f",
+            "noticeCode": "L0601288",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: approval of 2006 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/54/50",
+            "sha256": "4fd3a0c9fa160bf2e40dd6cff97e5614cdf36f09f0e8a1241d116703518b3727",
+            "noticeCode": "L0504866",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: approval of 2005 plantilla orgánica; not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/77/43",
+            "sha256": "87a38b3a82803bb8812e6b3b8dbfec6d79448c38d5764e5655ea0a6eee73e382",
+            "noticeCode": "L0408959",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: 2004 plantilla orgánica; not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/79/53",
+            "sha256": "f97d7f03f6b203f7f97bc9ef946a49f47a12bfefc8512794be9cb7718e083578",
+            "noticeCode": "L0709069",
+            "note": "Joint Agrupación restricted Oficial Administrativo call; also returned in organizer search."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/145/22",
+            "sha256": "cd0e8e2ccc74863533aca9ac5f9ff7748d599d1dda9e5ae2564b1dd4cb4ba252",
+            "noticeCode": "L0417240",
+            "note": "Joint Agrupación Auxiliar Administrativo definitive admission/exclusion list and exam schedule; not a new call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/126/30",
+            "sha256": "7d1d77752b7d2483a4d937891f706e5fb08f3a8838f49962166fde28e3d85498",
+            "noticeCode": "L0414738",
+            "note": "Joint Agrupación Auxiliar Administrativo provisional admission/exclusion list; not a new call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/96/31",
+            "sha256": "b8588d75eda0f00c649628e68677c6b18e4a62ea10748644a271dda7e96c1e9e",
+            "noticeCode": "L0411458",
+            "note": "Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu: concurso-oposición for one fixed Auxiliar Administrativo post, level D, Graduado Escolar/FP1 or equivalent, EGA or Basque test, 30 natural days from the day after BON publication, EUR 15 fee; historical closed joint-body call."
+          }
+        ],
+        "note": "All matching notices belong to the separate Agrupación de Ayuntamientos de Uharte Arakil, Irañeta y Arruazu (also published as Arruazu, Irañeta y Uharte Arakil), not to the Ayuntamiento de Irañeta alone. All are historical and closed; no current municipal selection call was found and no catalogue fixture is added."
+      },
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "electronicOfficeUrl": "https://iraneta.egoitzaelektronikoa.eus/",
+      "electronicOfficeOutcome": "info0-http-200-no-board-items-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://iraneta.egoitzaelektronikoa.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeInfoUrl": "https://iraneta.egoitzaelektronikoa.eus/info.0",
+      "electronicOfficeInfoSha256": "ad1a0886bb244b23ba90f2eacdf5e289148246069debeaaf006cd26130a7d7ee"
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -14319,8 +14572,11 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
-  },
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IRA%C3%91ETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
+  }
+,
   {
     "id": "municipality-navarra-128",
     "name": "ISABA / IZABA",
