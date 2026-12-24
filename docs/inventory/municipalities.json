@@ -15546,16 +15546,17 @@
     "name": "IZALZU / ITZALTZU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31133",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "izalzu"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Nafarroako toki-entitateen erregistroak ez du udal-webgunerik argitaratzen. BONeko 2026ko udal-iragarki egiaztatua herri-larreen esleipenari dagokio; mankomunitatearen plantilla ez da udal-deialdia. Zuzeneko enplegu-iturria eta hautaketa-deialdiak berrikusteko daude.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Izalzu / Itzaltzu udalerrirako hamabi babesle-izen zehatzekin (IZALZU/ITZALTZU eta aldaerak, AYUNTAMIENTO DE IZALZU/ITZALTZU eta aldaerak, IZALZUKO/ITZALTZUKO UDALA eta UDALA DE IZALZU/ITZALTZU); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Udal webgune ofizial berria (izalzuitzaltzu.com) HTTPS bidez eskuragarri dago WordPress jarioarekin, baina ez du enplegu-zerrenda propio errepikagarririk, enplegu-kategoririk edo uneko deialdirik; bertako bi PDFak obren adjudikazioa eta proiektuaren onespena dira, ez hautaketa-deialdiak, eta Sede Elektronikoa \"Próximamente\" gisa ageri da estekak gabe. BONen bi Izalzu Udalaren Juez de Paz izendapen-deialdi historiko eta itxi zeuden (BON 2024/75/51 L2404911 eta BON 2026/12/39 L2517257), eta 2006ko Esparza de Salazar/Izalzu langile-deialdi elkartu historiko bat; ez da katalogoko fitxarik gehitu. `izalzu` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Izalzu / Itzaltzu"
     ],
@@ -15563,12 +15564,357 @@
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T05:35:11Z",
-      "url": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2275",
-      "outcome": "no-direct-employment-source-or-municipal-selection-call-verified",
-      "municipalNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/193/15",
-      "separateEmployerNoticeUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/198/46",
-      "note": "The Navarra local-entity register (HTTP 200; SHA-256 b7b19cc9f4ce6bc19219653c8f5c8a0f3054fa0195c7ff41da7cc9a1f00d1038) identifies Izalzu / Itzaltzu as municipality 1330000 and provides no municipal website or employment portal. BON 2026/193/15 (HTTP 200; SHA-256 fa4b2f7ac490c92dc800c8d1fcd2925989d09dda18e62bbe138ee766a8c4353e) is an Izalzu council notice about communal pasture allocation; its application period is unrelated to employment. BON 2026/198/46 (HTTP 200; SHA-256 57bbd23be32d6e50ad778b53ccb27ebae409105df7e37581b0957d7fb1f29d83) is a 2026 staffing-plan modification published by the separate Mancomunidad de Servicios Sociales de Salazar y Navascués, not an Izalzu council selection call; it publishes no selection bases or job-application period. No municipal call and official selection documents were verified. The BON local-employment monitor covers only recent notices, so no match is not proof of no vacancies. No scraper or catalogue record was added; direct coverage remains pending."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "izalzu"
+      ],
+      "priorReview": "2026-12-01T05:35:11Z (no-direct-employment-source-or-municipal-selection-call-verified; url https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2275; municipalNoticeUrl https://bon.navarra.es/es/anuncio/-/texto/2026/193/15; separateEmployerNoticeUrl https://bon.navarra.es/es/anuncio/-/texto/2026/198/46): The Navarra local-entity register (HTTP 200; SHA-256 b7b19cc9f4ce6bc19219653c8f5c8a0f3054fa0195c7ff41da7cc9a1f00d1038) identifies Izalzu / Itzaltzu as municipality 1330000 and provides no municipal website or employment portal. BON 2026/193/15 (HTTP 200; SHA-256 fa4b2f7ac490c92dc800c8d1fcd2925989d09dda18e62bbe138ee766a8c4353e) is an Izalzu council notice about communal pasture allocation; its application period is unrelated to employment. BON 2026/198/46 (HTTP 200; SHA-256 57bbd23be32d6e50ad778b53ccb27ebae409105df7e37581b0957d7fb1f29d83) is a 2026 staffing-plan modification published by the separate Mancomunidad de Servicios Sociales de Salazar y Navascués, not an Izalzu council selection call; it publishes no selection bases or job-application period. No municipal call and official selection documents were verified. The BON local-employment monitor covers only recent notices, so no match is not proof of no vacancies. No scraper or catalogue record was added; direct coverage remains pending.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels IZALZU, ITZALTZU, IZALZU / ITZALTZU, IZALZU/ITZALTZU, AYUNTAMIENTO DE IZALZU, AYUNTAMIENTO DE ITZALTZU, AYUNTAMIENTO DE IZALZU / ITZALTZU, AYUNTAMIENTO DE IZALZU/ITZALTZU, IZALZUKO UDALA, ITZALTZUKO UDALA, UDALA DE IZALZU and UDALA DE ITZALTZU. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 2f5ffb68d9127cc14a92799c20bc65092da182fbc282e6c40522822224369569, main all-time SHA-256 42811e42c5ae7ad06e3f28d651b94e951b474d2af1ecd90bb78f2b6e909d408e); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring izalzu source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Izalzu / Itzaltzu or Izalzuko/Itzaltzuko Udala identity, rejects Ochagavía / Otsagabia, Ezcároz / Ezkaroze, Esparza de Salazar / Espartza Zaraitzu, Gallués / Galoze, Güesa / Gorza, Sarriés / Sartze, Jaurrieta, Oronz / Orontze, Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz, Junta General del Valle de Salazar, Universidad del Valle de Salazar, Mancomunidad de Aguas Arratoz, Mancomunidad de Residuos Sólidos Esca-Salazar / Eska-Zaraitzu Hondakin Solidoen Mankomunitatea, Mancomunidad de Servicios Sociales -Salazar y Navascués-, Mancomunidad de Servicios de la Comarca de Sangüesa, concejos, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains no row mentioning Izalzu or Itzaltzu. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Izalzu / Itzaltzu as municipality 1330000, mixed linguistic zone, Merindad de Sangüesa, NIF P3113200D, 38 inhabitants, phone 948890034, email ayuntamiento@izalzuitzaltzu.com and no Web field. The Navarra local-entity registry detail page https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2275 returned HTTP 200 (dynamic page tokens; sampled SHA-256 2c487c7c94e09cd73f1dcdb68980d66d532c6959e71c434e5136586ba80e61e7) and confirms municipality 1330000, NIF P3113200D, address San José 1, 31689 Izalzu / Itzaltzu, email ayuntamiento@izalzuitzaltzu.com, upper entities Universidad del Valle de Salazar (agrupación de carácter tradicional), Mancomunidad de Aguas Arratoz, Mancomunidad de Residuos Sólidos Esca-Salazar / Eska-Zaraitzu Hondakin Solidoen Mankomunitatea and Mancomunidad de Servicios Sociales -Salazar y Navascués-, and lower singular entity Izalzu / Itzaltzu; it still provides no municipal website or electronic-seat link. A municipal website is nevertheless now published at https://izalzuitzaltzu.com/ (matching the official municipal email domain and contact details): homepage returned HTTP 200 (dynamic page tokens; sampled SHA-256 f21271e3d08122209b2b2037b2e34bb8beda2bc766e7aacb9b69e144f457ea88), robots.txt returned HTTP 200 (SHA-256 4bc802a0fac817316f123e6deb6cf41dd2004bbdd7f88a0fabd073b38bda2cde; allows public paths except /wp-admin/ and points to sitemap_index.xml), sitemap.xml returned HTTP 200 (SHA-256 8fcc55cf762c187385b171c2bcbf73c7a8b1121b0ab2d6e8b795ef9432672aee), Ayuntamiento page returned HTTP 200 (dynamic page tokens; sampled SHA-256 ae38833e03c5b6b3bc1f7f17637605d8535917ae96bdfbc4d3088e086fc35e6a), WordPress posts API returned HTTP 200 (SHA-256 10dd98e7b8fbddfeb5507a38206094ea84c830fd3441189988968cff0d419e88; two general posts), pages API returned HTTP 200 (dynamic page tokens; sampled SHA-256 0f78332b934830616905b5d685684319c3dc7cbdaa5a3e5b51afeb79b05583b4; nine pages), categories API returned HTTP 200 (SHA-256 be75eb5e11f7d288970de961eec6bd36727cd7d2668d6324a076a7d6fea59ae6; three categories) and media API returned HTTP 200 (SHA-256 2f175a98438a951f5206b99e7f8abb52773998284e5aefa96b4347e214d268cf; 26 media items). The homepage 'Tablón de anuncios del Ayuntamiento' section shows only the two general posts; the Ayuntamiento page links two official PDFs, TRABAJOS FORESTALES (HTTP 200; SHA-256 24dbdb8e5f6f44203bfd8642ba09ed871667a7795ed7c5bc25f530a9680a6bbc), a minor-works contract award to Sergio Hernández Errea for 10,012.20 euros excluding VAT, not a staff selection call, and APROBACIÓN PROYECTO OBRAS DE REFORMA DE CASA CONSISTORIAL (HTTP 200; SHA-256 61545d93161d88d6067c5e7c9f6a7fc955dc689e6ddbe26aaffdd93f19fc606a), a works-project approval under the Navarra Local Investment Plan, not employment; the homepage marks Sede Electrónica as '(Próximamente)' without a link. No dedicated Izalzu-only reusable municipal employment listing was verified and no municipal scraper is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo; dynamic page tokens; sampled SHA-256 in bonSearch.organoQueries/titleQueries) returned 8 historical plantilla orgánica notices for organizer IZALZU and 0 for ITZALTZU, and 3 historical joint Esparza de Salazar / Izalzu notices for title IZALZU and 0 for ITZALTZU; the eight organizer notices are 2007-2009 staffing-plan approvals/modifications, not open selection calls, and the three title notices are the 2006 joint Esparza de Salazar / Izalzu employee call, its provisional list and its definitive list. Broader BON searches found two historical closed Izalzu council Juez de Paz designation calls: BON 2026/12/39 (L2517257; published 19 January 2026; Vacante de juez de paz sustituto; agreement of 29 December 2025; applications at municipal offices within fifteen business days from the day after BON publication; Reglamento número 3/1995 capacity and compatibility requirements; no titulación, language profile, syllabus or separate bases published) and BON 2024/75/51 (L2404911; published 15 April 2024; Vacantes de juez de paz y su sustituto; agreement of 7 March 2024; same fifteen-business-day relative period, municipal-office applications and Reglamento 3/1995 requirements; no titulación, language profile, syllabus or separate bases published), plus BON 2006/120/43 (L0615439), the 2006 joint Esparza de Salazar / Izalzu call for one permanent part-time Empleado de Servicios Múltiples, and its follow-up lists; BON 2005/50/84 (L0510251) is a works-contract tender for the municipal urban plan, not employment. All these calls are historical and closed, and no catalogue fixture is added. The prior 2026-12-01T05:35:11Z review is preserved in priorReview. Izalzu / Itzaltzu becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "2f5ffb68d9127cc14a92799c20bc65092da182fbc282e6c40522822224369569",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "42811e42c5ae7ad06e3f28d651b94e951b474d2af1ecd90bb78f2b6e909d408e",
+      "ivapSearchVariants": [
+        {
+          "label": "IZALZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2f5ffb68d9127cc14a92799c20bc65092da182fbc282e6c40522822224369569",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "42811e42c5ae7ad06e3f28d651b94e951b474d2af1ecd90bb78f2b6e909d408e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "662609d6a02607200147dec4614f98dbd19f67d84ec2928266c36900360db3ee",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7ffc31d711b8c19d3a7610ec469fd524519f2a909fe07ec100161a74c4a84f1c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZALZU / ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU%20%2F%20ITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2ebd93a8f822186b6a37ccd25cfc34602f3d22a4c4ba04d568de99faef0c9382",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU%20%2F%20ITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f5cd61e1263e899a185b5c9b61901a2f506d3ace2dfee2504c5a26df8f7d4a73",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZALZU/ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU%2FITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0742467aa193351c34e1024fa3f876ce5d70a98542e8f8328d59602fe3492a1d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU%2FITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "af88e02ce58b0c327de1baf30f95128b9d0de32b50121a3ae26bc1646c88a1ac",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZALZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0a83450e016912285a2e0bc9f6714f080b146e47ad8c93153b454f5940331b82",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZALZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "841adcf859949ea38621efe8c3f76b1ba9f81d64469408ef591c633c84c937dc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "16fc88cae06588ce2b7fcd7639490c25f5126c320624830f3dac3a88320b740c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1b5dd84f518aec8f8c688e056aaa6764ac14f2c1aee355e3471fc66f3582b195",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZALZU / ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZALZU%20%2F%20ITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "369e5cbdb5b5fe73ba71b1697595962f46cc353b6a5a802cee7a5adb42c33ce1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZALZU%20%2F%20ITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cdaf70e3f25ff6e2268e89019f8b322c6cde52938cf6b1a95dbe43293e17bd58",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE IZALZU/ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZALZU%2FITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b2ae060b7070700fce7b1d81d5381f3008eebeeefa2160ac31a7fa17b53a721c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20IZALZU%2FITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b09437d0c5e038a2d5ba12d60ee8c919c14774479a5f1046271d1cd6b1bf00c5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "IZALZUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d8f657653cbe1bcc8e841b33bb705163e36f2cf909ea251e5fe401da604c9cbe",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8173c313c5ac255e598520d9093593af626ad5293b1e62847205210d4f3dfd30",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ITZALTZUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZALTZUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1b8bae5d969786cad9dec1127d050242e16a8f22f9d2a304df4f0c145d65a61d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ITZALTZUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e9bda2bdbea90e8d64a76aff15db0ea3f23cedf38389b27cc719423f098cdf82",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE IZALZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "58feb2e6e577fba1717ed89ee179fa4583db792280d0a0dba14c5d7e57b7c357",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20IZALZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6f86fa6dbddca75e69a46943072b57c2c2e61bc8d64ddd6d53ad1169f30a0ae1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ITZALTZU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ITZALTZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0dd8d8b18d34df5cdbed9f7a9091fc8854af81a28e55fce9e6f920c1608615a7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ITZALTZU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c385a488feb8ed090662d2af711d478e3755a83959ccd3c54b6e7788bb177bd7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 0,
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2275",
+      "directorySha256": "2c487c7c94e09cd73f1dcdb68980d66d532c6959e71c434e5136586ba80e61e7",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalWebsiteUrl": "https://izalzuitzaltzu.com/",
+      "municipalWebsiteNote": "Official municipal website found at izalzuitzaltzu.com (matches the official municipal email domain and address/contact details); the Navarra registry detail page and 2025 municipal CSV still publish no Web field.",
+      "municipalHomepageUrl": "https://izalzuitzaltzu.com/",
+      "municipalHomepageSha256": "f21271e3d08122209b2b2037b2e34bb8beda2bc766e7aacb9b69e144f457ea88",
+      "municipalAyuntamientoUrl": "https://izalzuitzaltzu.com/ayuntamiento/",
+      "municipalAyuntamientoSha256": "ae38833e03c5b6b3bc1f7f17637605d8535917ae96bdfbc4d3088e086fc35e6a",
+      "municipalRobotsUrl": "https://izalzuitzaltzu.com/robots.txt",
+      "municipalRobotsSha256": "4bc802a0fac817316f123e6deb6cf41dd2004bbdd7f88a0fabd073b38bda2cde",
+      "municipalSitemapUrl": "https://izalzuitzaltzu.com/sitemap.xml",
+      "municipalSitemapSha256": "8fcc55cf762c187385b171c2bcbf73c7a8b1121b0ab2d6e8b795ef9432672aee",
+      "municipalPostsApiUrl": "https://izalzuitzaltzu.com/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "10dd98e7b8fbddfeb5507a38206094ea84c830fd3441189988968cff0d419e88",
+      "municipalPagesApiUrl": "https://izalzuitzaltzu.com/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "0f78332b934830616905b5d685684319c3dc7cbdaa5a3e5b51afeb79b05583b4",
+      "municipalCategoriesApiUrl": "https://izalzuitzaltzu.com/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "be75eb5e11f7d288970de961eec6bd36727cd7d2668d6324a076a7d6fea59ae6",
+      "municipalMediaApiUrl": "https://izalzuitzaltzu.com/wp-json/wp/v2/media?per_page=100",
+      "municipalMediaApiSha256": "2f175a98438a951f5206b99e7f8abb52773998284e5aefa96b4347e214d268cf",
+      "municipalNotices": [
+        {
+          "title": "TRABAJOS FORESTALES",
+          "url": "https://izalzuitzaltzu.com/wp-content/uploads/TRABAJOS-FORESTALES-AYTO.IZALZU.pdf",
+          "sha256": "24dbdb8e5f6f44203bfd8642ba09ed871667a7795ed7c5bc25f530a9680a6bbc",
+          "note": "Contract award notice (Resolución) awarding forestry works on Izalzu/Itzaltzu communal parcels to Sergio Hernández Errea for 10,012.20 euros excluding VAT through the minor-works procedure; not a staff selection call or job vacancy."
+        },
+        {
+          "title": "APROBACIÓN PROYECTO OBRAS DE REFORMA DE CASA CONSISTORIAL",
+          "url": "https://izalzuitzaltzu.com/wp-content/uploads/APROBACION-PROYECTO-OBRAS-DE-REFORMA-DE-CASA-CONSISTORIAL.pdf",
+          "sha256": "61545d93161d88d6067c5e7c9f6a7fc955dc689e6ddbe26aaffdd93f19fc606a",
+          "note": "Approval of the Casa Consistorial reform works project under the Navarra Local Investment Plan; works approval, not employment."
+        }
+      ],
+      "municipalSeatNote": "Homepage labels Sede Electrónica as '(Próximamente)' and provides no link; no municipal electronic seat was verified.",
+      "municipalEmploymentListingNote": "No dedicated Izalzu-only reusable municipal employment listing was verified; the site is a small WordPress municipal site with general posts and pages only, so no municipal scraper is added. Verified historical Juez de Paz notices are published in BON.",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 8,
+        "municipalTitleResults": 3,
+        "organoQueries": [
+          {
+            "label": "IZALZU",
+            "results": 8,
+            "sha256": "9c9d690b2343c7345723b896eae60b46f1022347eb9eca8bc9d0d14fc8f37db6"
+          },
+          {
+            "label": "ITZALTZU",
+            "results": 0,
+            "sha256": "d9db0cc4cf22c88ed64bdf5cd694ad72094d78cf6f51196fbb54653eeed97446"
+          }
+        ],
+        "titleQueries": [
+          {
+            "label": "IZALZU",
+            "results": 3,
+            "sha256": "c21b77e2b8bd84e24b8fcb10fe2d9b8608b899e9b24b59648d56c948c34a4318"
+          },
+          {
+            "label": "ITZALTZU",
+            "results": 0,
+            "sha256": "6c5b2f58276be64342d8b3641aaa7141a1bd9a462ff8abe536e8df327678fd84"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/76/51",
+            "sha256": "f295cfb401a7000352ab2985d24b3f584ec7202db358e63b691f89752be80bba",
+            "noticeCode": "L0916611",
+            "note": "Definitive approval of the 2009 plantilla orgánica (Pleno agreement of 6 March 2009); lists staffing posts and provision forms, including shared posts with Esparza de Salazar, but is an administrative staffing-plan notice, not an open selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/53/21",
+            "sha256": "3123e5ae4d816f15972b04210b1bd498c468379cb71d7a789958ad12ed49249d",
+            "noticeCode": "L0912908",
+            "note": "Initial approval of the 2009 plantilla orgánica; administrative staffing-plan notice, not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/123/30",
+            "sha256": "91e618295fa8c88122ad9f7eb6c9731395aacdd625254faa70e22259803fe8fb",
+            "noticeCode": "L0814152",
+            "note": "Definitive modification of the 2008 plantilla orgánica adapting complementary remuneration to Decreto Foral 19/2008; not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/106/15",
+            "sha256": "6bc30c37942fd2d14467c67f2b07a4dd331c5ba4825d7a65dcf941736d0fd911",
+            "noticeCode": "L0812509",
+            "note": "Initial public-information notice for modification of the 2008 plantilla orgánica; not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/103/44",
+            "sha256": "61b58d15e903b520e7344487f8ce5d8f0b5f64199d46195f662f84f033735e8c",
+            "noticeCode": "L0811473",
+            "note": "Initial approval of the 2008 plantilla orgánica modification; not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/71/44",
+            "sha256": "1a1e6ce08cfa612e94776f310d2457e9f3e3f8b57200b3ca17c518334be3a478",
+            "noticeCode": "L0807509",
+            "note": "Definitive 2008 plantilla orgánica; lists a shared part-time Empleado de Servicios Múltiples post and concurso-oposición as provision form in the staffing plan, not an open selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/46/59",
+            "sha256": "b435977c699d692b0ca9e8085498bbebc082bbf9082d914c6f01f341cdcbabc9",
+            "noticeCode": "L0804466",
+            "note": "Initial approval of the 2008 plantilla orgánica; administrative staffing-plan notice, not an open selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/75/83",
+            "sha256": "0da826375662145f0a068deb49ff63f9ceec1cf891f9827774b7d2d107b9e259",
+            "noticeCode": "L0708539",
+            "note": "Definitive 2007 plantilla orgánica; lists shared posts with Esparza de Salazar and concurso-oposición as provision form in the staffing plan, not an open selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/4/71",
+            "sha256": "a7b979c68614f7fca9dec55008a3f9b21a9f5d8a86b6bc8dd4e59789c1c5e991",
+            "noticeCode": "L0619869",
+            "note": "Definitive admitted list for the joint Esparza de Salazar / Izalzu 2006 call for one Empleado de Servicios Múltiples; follow-up list, not a new selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/140/52",
+            "sha256": "28eff985bb06ca3f1b29788d35f2fc262af23cb9fb5831fc4f837b75c44f6d10",
+            "noticeCode": "L0617828",
+            "note": "Provisional admitted and excluded list for the joint Esparza de Salazar / Izalzu 2006 call for one Empleado de Servicios Múltiples; follow-up list, not a new selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/120/43",
+            "sha256": "44a16774fb4fd6c22de7aabe8b3f4940ef6656b768ee4ed990e9672cfe62a446",
+            "noticeCode": "L0615439",
+            "note": "Joint Esparza de Salazar and Izalzu call approved 8 September 2006 for one permanent part-time Empleado de Servicios Múltiples (60% Esparza de Salazar / 40% Izalzu) by concurso-oposición; bases require Graduado Escolar or equivalent, B1 driving licence and vehicle, applications at the Esparza de Salazar Registro General within 30 natural days from the day after BON publication; a joint historical call, not solely an Izalzu council call."
+          }
+        ],
+        "note": "The eight publishing-entity results in the employment section are 2007-2009 plantilla orgánica approvals or modifications, not open selection calls; ITZALTZU searches returned zero. The three title results are the joint Esparza de Salazar / Izalzu 2006 call and its provisional and definitive lists, not a solely Izalzu council call. Broader all-announcement searches found the two Izalzu Juez de Paz designation calls BON 2024/75/51 (L2404911) and BON 2026/12/39 (L2517257), recorded in officialHistoricalCalls; BON 2005/50/84 (L0510251; SHA-256 4bde8c0d128c358086266b801fea495278d8224f1e6c025bd32bb832b8aa16cc) is a tender for drafting the municipal urban plan, not employment. No current Izalzu selection call was verified."
+      },
+      "officialHistoricalCalls": [
+        {
+          "year": 2024,
+          "title": "Vacantes de juez de paz y su sustituto de Izalzu / Itzaltzu",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/75/51",
+          "bulletinSha256": "9ac176c63236e39c9d722340a01339261104a74a12e99935f1841a20224fc544",
+          "noticeCode": "L2404911",
+          "publishedAt": "2024-04-15",
+          "applicationPeriodNote": "Fifteen business days from the day after publication in BON; applications at the municipal offices.",
+          "note": "Izalzu / Itzaltzu council notice published 15 April 2024 (municipal agreement of 7 March 2024) opening designation for Juez de Paz titular and sustituto under Reglamento número 3/1995 capacity and compatibility requirements; no titulación, language profile, syllabus or separate bases are published. Historical closed call; no catalogue fixture added."
+        },
+        {
+          "year": 2026,
+          "title": "Vacante de juez de paz sustituto de Izalzu / Itzaltzu",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/12/39",
+          "bulletinSha256": "1d0e0b1aebb5a1d34af23fda3f28547ac422fd45ba5618d014683f4cc1637303",
+          "noticeCode": "L2517257",
+          "publishedAt": "2026-01-19",
+          "applicationPeriodNote": "Fifteen business days from the day after publication in BON; applications at the municipal offices.",
+          "note": "Izalzu / Itzaltzu council notice published 19 January 2026 (municipal agreement of 29 December 2025) opening designation for Juez de Paz sustituto under Reglamento número 3/1995 capacity and compatibility requirements; no titulación, language profile, syllabus or separate bases are published. Historical closed call; no catalogue fixture added."
+        },
+        {
+          "year": 2006,
+          "title": "Convocatoria para la provisión, por concurso-oposición, de una plaza de Empleado de Servicios Múltiples, en régimen de media jornada, para el ayuntamiento de Esparza de Salazar y de Izalzu",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2006/120/43",
+          "bulletinSha256": "44a16774fb4fd6c22de7aabe8b3f4940ef6656b768ee4ed990e9672cfe62a446",
+          "noticeCode": "L0615439",
+          "publishedAt": "2006-10-06",
+          "applicationPeriodNote": "Thirty natural days from the day after publication in BON; applications at the Registro General of the Ayuntamiento de Esparza de Salazar.",
+          "jointEmployer": true,
+          "note": "Joint call by Esparza de Salazar and Izalzu for one permanent part-time Empleado de Servicios Múltiples (60% Esparza de Salazar / 40% Izalzu); bases require Graduado Escolar or equivalent, B1 driving licence and vehicle. Follow-up lists are BON 2006/140/52 (L0617828) and BON 2007/4/71 (L0619869). Joint historical closed call, not solely an Izalzu council call; no catalogue fixture added."
+        }
+      ]
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -15582,7 +15928,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.IZALZU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-134",
