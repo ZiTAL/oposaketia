@@ -19339,16 +19339,17 @@
     "name": "LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31156",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "lizoain-arriasgoiti"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti udalerrirako hamabi babesle-izen zehatzekin (LIZOAIN, LIZOAIN-ARRIASGOITI, LIZOAINIBAR-ARRIASGOITI, AYUNTAMIENTO DE LIZOAIN, AYUNTAMIENTO DE LIZOAIN-ARRIASGOITI, AYUNTAMIENTO DE LIZOAINIBAR-ARRIASGOITI, LIZOAIN-ARRIASGOITIKO UDALA, LIZOAINIBAR-ARRIASGOITIKO UDALA, UDALA DE LIZOAIN, UDALA DE LIZOAIN-ARRIASGOITI, LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI eta AYUNTAMIENTO DE LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2015eko Juez de Paz titular eta ordezkoaren deialdi itxia, bi plaza, 2015-08-08–2015-08-26), IVAPeko fitxan, datu-XMLean eta BON 2015/153/39 iragarkian (L1511093) egiaztatua, eta hiru erregistro bereizi Mancomunidad de Servicios Administrativos de Izaga erakundearentzat; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile LIZOAIN bilatuta 4 emaitza zeuden (2007–2008ko plantilla organikoko onarpen administratiboak), LIZOAIN izenburuaren bilaketak zero emaitza eman zuen eta LIZOAIN-ARRIASGOITI argitaratzailearen bilaketak ere zero; testu osoko LIZOAIN-ARRIASGOITI bilaketak 10 emaitza eman zituen (bederatzi Mancomunidad de Servicios Administrativos de Izaga erakundearenak eta 2019ko Berriozarreko euskara-tekniarien aldi baterako zerrenda partekatu bat, Lizoain sinatzaile gisa aipatzen duena). Udal webgune partekatua HTTP bidez eskuragarri dago (http://www.izaga.es/lizoain-arriasgoiti/), robots.txt fitxategiak dena baimentzen du eta sitemapean Lizoain-en iragarki-taula eta mankomunitatearen enplegu-orria daude, ez Lizoainentzat berezko enplegu-zerrendarik; maiatzeko 2026ko iragarkia Mancomunidad de Servicios Administrativos de Izaga erakundearen dekretu eta oinarriei lotzen zaie. Udal-egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du. Ez da berezko udal-enplegu zerrenda berrerabilgarririk edo gaur egungo udal-hautaketa deialdirik egiaztatu. `lizoain-arriasgoiti` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti"
     ],
@@ -19375,11 +19376,307 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T13:07:20Z",
-      "url": "http://www.izaga.es/lizoain-arriasgoiti/tablon/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry identifies Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti as municipality 1560000 and lists www.izaga.es. The shared Izaga site is reachable over HTTP (HTTPS reset the connection here); four pages of the Lizoain municipal notice board returned HTTP 200. Its May 2026 services-worker call is cross-posted on several municipal boards, but the linked official bases explicitly name the Izaga Administrative Services Mancomunidad as employer, not this municipality. The shared site's employment page likewise concerns the mancomunidad. The municipal electronic seat returned HTTP 200, but robots.txt disallows /tablondeanuncios, so its full board was not crawled. No Lizoain-issued staff call with official selection documents was verified in this bounded review. Keep direct coverage pending; this does not establish an absence of vacancies."
-    }
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "lizoain-arriasgoiti"
+      ],
+      "priorReview": "2026-12-01T13:07:20Z (no-municipal-call-verified; url http://www.izaga.es/lizoain-arriasgoiti/tablon/): The Navarra local-entity registry identifies Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti as municipality 1560000 and lists www.izaga.es. The shared Izaga site is reachable over HTTP (HTTPS reset the connection here); four pages of the Lizoain municipal notice board returned HTTP 200. Its May 2026 services-worker call is cross-posted on several municipal boards, but the linked official bases explicitly name the Izaga Administrative Services Mancomunidad as employer, not this municipality. The shared site's employment page likewise concerns the mancomunidad. The municipal electronic seat returned HTTP 200, but robots.txt disallows /tablondeanuncios, so its full board was not crawled. No Lizoain-issued staff call with official selection documents was verified in this bounded review. Keep direct coverage pending; this does not establish an absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels LIZOAIN, LIZOAIN-ARRIASGOITI, LIZOAINIBAR-ARRIASGOITI, AYUNTAMIENTO DE LIZOAIN, AYUNTAMIENTO DE LIZOAIN-ARRIASGOITI, AYUNTAMIENTO DE LIZOAINIBAR-ARRIASGOITI, LIZOAIN-ARRIASGOITIKO UDALA, LIZOAINIBAR-ARRIASGOITIKO UDALA, UDALA DE LIZOAIN, UDALA DE LIZOAIN-ARRIASGOITI, LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI and AYUNTAMIENTO DE LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 6afdda9ce4f58bc21658620728d8490b2b91279d7ba2cfc45f59380a00668d1b, main all-time SHA-256 d305f155afe497fb923e3bf86ac4242d57f1d9a2fae23d4a035623354ea03819); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring lizoain-arriasgoiti source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti or Lizoain-Arriasgoitiko/Lizoainibar-Arriasgoitiko Udala identity, rejects the Mancomunidad de Servicios Administrativos de Izaga, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/lizoain-arriasgoiti.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the shared municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 b7e8a63065657ff779258a83e2db8fa11849ed8f66fe5d2ffe8ae6d9af23f5c4) and contains one historical row naming Lizoain-Arriasgoiti as sponsor: \"Vacante de Juez de Paz titular y sustituto en Lizoain-Arriasgoiti\", catalog window 08/08/2015-26/08/2015, two vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 db8ededcb4fddd65212378788f4d26360d94ac4717fe0e4ea2997584ff1ef6da) and the official data XML returned HTTP 200 (SHA-256 282ebc32f30ce6aa8d028b67d459d117fb8396a997dec45351bb95eeb9d52cac): presencial application at municipal offices within fifteen business days from BON publication, empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2015/153/39 (7 August 2015; code L1511093; sampled SHA-256 f2e65dc183c06d9eab3553d84acbb3674fdc41283408de150aca74e8aaac35c9) publishes the call, invokes Reglamento 3/1995 and sets applications at Oficinas Municipales within fifteen business days from BON publication, signed 30 July 2015 by Alcaldesa-Presidenta Amaia Ekisoain Gorriz; this is a historical closed Juez de Paz call, not a municipal staff selection call. Three catalogue rows belong to the separate Mancomunidad de Servicios Administrativos de Izaga (19/12/2023-18/01/2024 official administrativo; 20/03/2026-19/04/2026, whose detail page describes two trabajador/a familiar posts; and 02/07/2026-01/08/2026, whose detail page describes one servicios múltiples post); they are excluded from municipal coverage and catalogued as separate records. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 4 results for organizer LIZOAIN (sampled SHA-256 c1fcb674b889d94a8918bd49e80bb3e07afd2f2d2a0216f57992771ad7c2228d), all 2007-2008 plantilla orgánica approvals, 0 results for title LIZOAIN (sampled SHA-256 f34b74f680838e0658f0e74bf7fe95f0e60d354f64e80d3fca008946e1bcbe4d) and 0 for organizer LIZOAIN-ARRIASGOITI (sampled SHA-256 5feb4e41d6e004dc330c865d4879a60d64a875f80bcee838d134e128e8941490); a full-text search for LIZOAIN-ARRIASGOITI returned 10 notices (sampled SHA-256 04c241b5b8581e9e8422626450b0dc2364dc3f4100f400ad39fca93b9112cdef), nine published by Mancomunidad de Servicios Administrativos de Izaga and one Berriozar 2019 shared temporary euskera technician list that lists Ayuntamiento de Lizoáin-Arriasgoiti among signatory local entities; no current municipal staff selection call is verified in BON. The Navarra local-entity IDECAL record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1560000 returned HTTP 200 (sampled SHA-256 28750b8ea0494b8b0613cd6e15bc54ada2bbc2a9239e5ef5cec8cf5304552227) and confirms Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti as a simple municipality, NIF P3115500E, 287 inhabitants, address C/San Miguel, s/n., 31482, phone 948338127, email lizoain@izaga.es and website www.izaga.es; the official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms municipality 1560000, NIF P3115500E and website www.izaga.es. The shared municipal WordPress website is reachable over HTTP at http://www.izaga.es/lizoain-arriasgoiti/ (HTTP 200; sampled SHA-256 0edc52e9f74d2b620d33b0c01bd7212614f93c3b9bd9eddfee15a34a5af973bd); its robots.txt allows crawling (SHA-256 2355f4148ddc15537e854fa9818d49d71e0f38f561e316f4bd9e0ef49f8df4c4) and the sitemap index (SHA-256 89f4e4393806342931c16ca8f880921e4d6901cc7b35c2170950ee371ed1b520) and page sitemap (SHA-256 150f5f926418804529fb0cac2caa52549b4e51a1c9f5d9326efa668be21db9fb) include the Lizoain tablón and the shared Mancomunidad employment page but no dedicated Lizoain municipal employment listing. The Lizoain tablón page http://www.izaga.es/actualidad/tablon-de-lizoain-arriasgoiti/ returned HTTP 200 (sampled SHA-256 81a7d91772052e9eb21b0f0a7d9603c22c07dae377786922fa80557b9eea0dd8) and its May 2026 call post links a Mancomunidad de Servicios Administrativos de Izaga decree and bases, not a Lizoain-issued staff call. The shared employment page http://www.izaga.es/mancomunidad/empleo-publico-mancomunidad/ returned HTTP 200 (sampled SHA-256 e64a5326025af1bf0f7c6b044239dd50febef76d5cf0dc7e14059485bb36959f) and concerns the Mancomunidad de Servicios Administrativos de Izaga. The electronic-seat home page https://sedeelectronica.lizoain.es/ returned HTTP 200 (SHA-256 6f614e22f351483196fa792a4030bc338d5088887f8678f129a46140a738bb44); its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board remains not crawlable. No dedicated reusable municipal employment listing or current municipal staff call is verified, so no municipal or board scraper is added. The prior 2026-12-01 review is preserved in priorReview. Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "6afdda9ce4f58bc21658620728d8490b2b91279d7ba2cfc45f59380a00668d1b",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "d305f155afe497fb923e3bf86ac4242d57f1d9a2fae23d4a035623354ea03819",
+      "ivapSearchVariants": [
+        {
+          "label": "LIZOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6afdda9ce4f58bc21658620728d8490b2b91279d7ba2cfc45f59380a00668d1b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d305f155afe497fb923e3bf86ac4242d57f1d9a2fae23d4a035623354ea03819",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LIZOAIN-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "07757a62ee68f815ed1c7bed7f6bd0cf018ea585ffe792083e2b1ef0b0ca475a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "28a0b9a91ed203ca0c529a3802fa530c96eadbb1c686d731f8eba62fcfe108cf",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LIZOAINIBAR-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAINIBAR-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0b876acab39dc0e03fc1a3a69399a4314afa754ca0f3ba54366e6e262370b4c4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAINIBAR-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "431157533cd9af82c270e185f0db4a04e0cdc5622d04144abbcb28ebf0670422",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LIZOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "14675b49ace34616d77be6293d391bf7a38b6af47c9519181dbc8a85740c9109",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0ef9970f92bdb2233ee3f81d5085bc0df3cf2bc47c5d6e0a4c26770f6f7d7c9d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LIZOAIN-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAIN-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a53bed871284b60af41c2ea603ae9689a16e6c2b224f0ebe73dbb8710838aba3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAIN-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5bd084e4905931636f946d7a2348e6af795bf767f2e591f438dc10e6fc6d474d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LIZOAINIBAR-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAINIBAR-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3a81d7ea45cc124f88204481f1130cd4acd9af7e7e75fb27e27248edee89f5f7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAINIBAR-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cc4be3bf2e5f78bf3eaff454999fd90b9dd85a941f963edf4bcc33f64594ce65",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LIZOAIN-ARRIASGOITIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN-ARRIASGOITIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "110f762609af1c4c1a1dbc1bff56d3121f15ccbe8f286c4f18a6290b2caa71f9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN-ARRIASGOITIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "53a3d39f9355fa88f6e72f60877bc8c9b29266167c62b54a75986646f65dc570",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LIZOAINIBAR-ARRIASGOITIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAINIBAR-ARRIASGOITIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1b5922fd98339ca5df674fb4f5a928f18696e778ebf5524d8f342c13b453792c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAINIBAR-ARRIASGOITIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c57b9d3d4802eccb74d6b6f052c1ff2eac3d7c94a852f6f83ea14c23c9357ae0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LIZOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "633500dcdd6a40ab27352a6e240de04d25dba526a98e547c166b7edcf736ea62",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LIZOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c6acf9bbde617348cc4136b76a10f01a669af53690aa4cadf7a164c71ff9bc1e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LIZOAIN-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LIZOAIN-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8caf6bea713654193e0002c9a42bfe1ca4fe88bd5c18c5a3418f497865e51768",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LIZOAIN-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "649f07807653136a58c1371a5ebff089c6d3984e66dd97cb4242af0a492a0936",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN-ARRIASGOITI%20%2F%20LIZOAINIBAR-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4ee0a24be85dd47ba247a7bdc5e8e16040785a60c3c9972ec4012055e0fa99d2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN-ARRIASGOITI%20%2F%20LIZOAINIBAR-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "59ec23cc8e8e0e4bc03dfa98910159c180ec2fdc9e2ee4c727c02637e3399bf4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LIZOAIN-ARRIASGOITI / LIZOAINIBAR-ARRIASGOITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAIN-ARRIASGOITI%20%2F%20LIZOAINIBAR-ARRIASGOITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8b735090a1b1e017a2fb76d67408eca39881d4594c5ec60ccb6dd78e28b5f558",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LIZOAIN-ARRIASGOITI%20%2F%20LIZOAINIBAR-ARRIASGOITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "103e3d6533a02c08ed7b5a8e74b3fa2ecc60297166120f3cff262950fbcd1df4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "b7e8a63065657ff779258a83e2db8fa11849ed8f66fe5d2ffe8ae6d9af23f5c4",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 3,
+      "officialDataCatalogSeparateRecords": [
+        {
+          "year": 2024,
+          "title": "1 plaza de oficial/ofiziala administrativo/a Mancomunidad de Servicios Administrativos de Izaga",
+          "sponsor": "Mancomunidad de Servicios Administrativos de Izaga",
+          "startDate": "2023-12-19",
+          "endDate": "2024-01-18",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1702975433020/es_def/index.shtml",
+          "detailSha256": "8c6e9099139ab4ead5d15b8f58fe237e71e241bd2c57b2bc1e5d70f437fa34ab",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1702975433020/es_def/data/es_r01dtpd18c813ee93c1b2dbabac339e2ae4826782c",
+          "dataSha256": "f30a84a4e226963615242f0f27b6c21e4cfd004a45cb8d0b15e255841733bf32",
+          "note": "Separate Mancomunidad de Servicios Administrativos de Izaga official administrativo call; not the municipality of Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti."
+        },
+        {
+          "year": 2026,
+          "title": "1 plaza de oficial/ofiziala administrativo/a Mancomunidad de Servicios Administrativos de Izaga",
+          "sponsor": "Mancomunidad de Servicios Administrativos de Izaga",
+          "startDate": "2026-03-20",
+          "endDate": "2026-04-19",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1773988610627/es_def/index.shtml",
+          "detailSha256": "3bd299872837e83b502d57f13c13cf409b9bceda29e40f606b2c4ef3d7366b2c",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1773988610627/es_def/data/es_r01dtpd19d09f602431be4ff3b35b5c3df2f7d35e0",
+          "dataSha256": "ec15d98dbe3e016d699d4570279bad1b2041378bd122fe537f3390aed5dfdda2",
+          "note": "Separate Mancomunidad de Servicios Administrativos de Izaga call; its detail page describes two trabajador/a familiar posts. Not the municipality of Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti."
+        },
+        {
+          "year": 2026,
+          "title": "1 plaza de oficial/ofiziala administrativo/a Mancomunidad de Servicios Administrativos de Izaga",
+          "sponsor": "Mancomunidad de Servicios Administrativos de Izaga",
+          "startDate": "2026-07-02",
+          "endDate": "2026-08-01",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1782983492165/es_def/index.shtml",
+          "detailSha256": "7ab9285a45c8a0de9bb8e88152e83a3e283aeacc5e0c2cd9d3497eb2dbf9c94e",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1782983492165/es_def/data/es_r01dtpd19f221902451bea531368685080c6931766",
+          "dataSha256": "baeb06d33b9461eb206b31529e17e721a4de09fe3dd18103045481e85717f024",
+          "note": "Separate Mancomunidad de Servicios Administrativos de Izaga call; its detail page describes one servicios múltiples post. Not the municipality of Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti."
+        }
+      ],
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante de Juez de Paz titular y sustituto en Lizoain-Arriasgoiti",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-titular-y-sustituto-en-lizoain-arriasgoiti/webivap00-a2enpleg/es/",
+          "detailSha256": "db8ededcb4fddd65212378788f4d26360d94ac4717fe0e4ea2997584ff1ef6da",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/lizoainarriazgoiti_juez/es_def/data/es_r01dtpd14f070c6ec81b33aed1e381486f6985e7ca",
+          "dataSha256": "282ebc32f30ce6aa8d028b67d459d117fb8396a997dec45351bb95eeb9d52cac",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/153/39",
+          "bulletinSha256": "f2e65dc183c06d9eab3553d84acbb3674fdc41283408de150aca74e8aaac35c9",
+          "noticeCode": "L1511093",
+          "publishedAt": "2015-08-07",
+          "startDate": "2015-08-08",
+          "endDate": "2015-08-26",
+          "note": "Historical closed Juez de Paz titular y sustituto call. Catalog window 08/08/2015-26/08/2015, sponsor LIZOAIN-ARRIASGOITI, two vacancies. IVAP detail and official data XML state presencial application at municipal offices within fifteen business days from BON publication and have empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2015/153/39 (7 August 2015; code L1511093; signed 30 July 2015 by Alcaldesa-Presidenta Amaia Ekisoain Gorriz) invokes Reglamento 3/1995 and sets applications at Oficinas Municipales within fifteen business days; not a municipal staff selection call. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "c1fcb674b889d94a8918bd49e80bb3e07afd2f2d2a0216f57992771ad7c2228d",
+        "titleSearchSha256": "f34b74f680838e0658f0e74bf7fe95f0e60d354f64e80d3fca008946e1bcbe4d",
+        "fullOrganizerLizoainArriasgoitiResults": 0,
+        "fullOrganizerSearchSha256": "5feb4e41d6e004dc330c865d4879a60d64a875f80bcee838d134e128e8941490",
+        "fullTextLizoainArriasgoitiResults": 10,
+        "fullTextSearchSha256": "04c241b5b8581e9e8422626450b0dc2364dc3f4100f400ad39fca93b9112cdef",
+        "municipalOrganoNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/140/46",
+            "sha256": "451f7b8b371ea37661afabaa0c566019cdc2b155f444c2e33d7351c0b2d5cc49",
+            "noticeCode": "L0816251",
+            "title": "Aprobación inicial de plantilla orgánica para 2009",
+            "note": "Plantilla orgánica initial approval, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/81",
+            "sha256": "57e99bc2a874966abfe5d37a7f2ace423e7da52cde645b22eda21754eaeeb1b7",
+            "noticeCode": "L0806936",
+            "title": "Plantilla Orgánica para 2008. Aprobación definitiva",
+            "note": "Plantilla orgánica definitive approval, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/11/45",
+            "sha256": "9c63618089d94d4b2811430146cbe6b37f5f682ec4eb10a744d10581b93d46e7",
+            "noticeCode": "L0800131",
+            "title": "Aprobación inicial de Plantilla Orgánica para 2008",
+            "note": "Plantilla orgánica initial approval, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/73/53",
+            "sha256": "b7cfeb77721083a9870fd27c3bdd5723075a40f7801e24e46aaac02b57100530",
+            "noticeCode": "L0707812",
+            "title": "Aprobación definitiva de Plantilla orgánica para 2007",
+            "note": "Plantilla orgánica definitive approval, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "In the employment classification, organizer LIZOAIN returned 4 results (all 2007-2008 plantilla orgánica approvals, not selection calls), title LIZOAIN returned 0, and organizer LIZOAIN-ARRIASGOITI returned 0, so no current municipal selection call is verified in BON. Full-text search for LIZOAIN-ARRIASGOITI returned 10 notices: nine Mancomunidad de Servicios Administrativos de Izaga notices (2014-2026) and one Berriozar 2019 shared temporary euskera technician list that includes Ayuntamiento de Lizoáin-Arriasgoiti among signatory local entities; these are separate entities or shared lists rather than a current Lizoain municipal staff selection call. The historical closed 2015 judge-of-peace notice BON 2015/153/39 (L1511093) is recorded from the official open-data catalogue and bulletin. BON pages have dynamic page tokens; hashes are retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1560000",
+      "directorySha256": "28750b8ea0494b8b0613cd6e15bc54ada2bbc2a9239e5ef5cec8cf5304552227",
+      "directoryShaNote": "IDECAL record page; hash is a sampled retrieval snapshot.",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.izaga.es/lizoain-arriasgoiti/",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalHomepageSha256": "0edc52e9f74d2b620d33b0c01bd7212614f93c3b9bd9eddfee15a34a5af973bd",
+      "municipalRobotsUrl": "http://www.izaga.es/robots.txt",
+      "municipalRobotsOutcome": "allowed-all",
+      "municipalRobotsSha256": "2355f4148ddc15537e854fa9818d49d71e0f38f561e316f4bd9e0ef49f8df4c4",
+      "municipalSitemapIndexUrl": "http://www.izaga.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "89f4e4393806342931c16ca8f880921e4d6901cc7b35c2170950ee371ed1b520",
+      "municipalPageSitemapUrl": "http://www.izaga.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "150f5f926418804529fb0cac2caa52549b4e51a1c9f5d9326efa668be21db9fb",
+      "municipalEmploymentListingNote": "HTTP reaches the shared Izaga WordPress site, but its sitemap has no dedicated Lizoain municipal employment listing; the Lizoain tablón is a general notice list whose May 2026 call post links Mancomunidad de Servicios Administrativos de Izaga decree/bases, and the shared employment page covers the Mancomunidad. No dedicated reusable municipal employment listing was verified, so no municipal scraper is added.",
+      "municipalNoticeBoardUrl": "http://www.izaga.es/actualidad/tablon-de-lizoain-arriasgoiti/",
+      "municipalNoticeBoardSha256": "81a7d91772052e9eb21b0f0a7d9603c22c07dae377786922fa80557b9eea0dd8",
+      "sharedEmploymentPageUrl": "http://www.izaga.es/mancomunidad/empleo-publico-mancomunidad/",
+      "sharedEmploymentPageSha256": "e64a5326025af1bf0f7c6b044239dd50febef76d5cf0dc7e14059485bb36959f",
+      "electronicOfficeUrl": "https://sedeelectronica.lizoain.es/",
+      "electronicOfficeOutcome": "board-disallowed-by-robots",
+      "electronicOfficeSha256": "6f614e22f351483196fa792a4030bc338d5088887f8678f129a46140a738bb44",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.lizoain.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "Robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board is not crawlable."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LIZOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-157",
