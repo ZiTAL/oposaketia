@@ -20002,16 +20002,17 @@
     "name": "MARAÑÓN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31162",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "maranon"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Marañón udalerrirako hamabi babesle-izen zehatzekin (MARAÑÓN, MARANON, AYUNTAMIENTO DE MARAÑÓN, AYUNTAMIENTO DE MARANON, MARAÑONGO UDALA, MARANONGO UDALA, UDALA DE MARAÑÓN, UDALA DE MARANON, MARAÑÓN / MARAÑÓN, MARANON / MARANON, AYUNTAMIENTO DE MARAÑÓN / MARAÑÓN eta AYUNTAMIENTO DE MARANON / MARANON); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Marañóni buruzko erregistrorik. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak 14 iragarki historiko itzuli zituen (2022ko enplegu-publikoko eskaintza bat, 2022ko garbiketa-postuaren deialdia eta 2024ko izendapena, eta hamaika 2004–2009ko plantilla organikoko onarpen administratibo; ez hautaketa-deialdiak), izenburuaren eremuak 2022ko deialdia bera; ez da gaur egungo deialdirik egiaztatu. Udal webgunea HTTP bidez eskuragarri dago, robots.txt-ek dena baimentzen du, baina ez du berezko enplegu-zerrenda berrerabilgarririk (38 orri, 2 post eta 21 multimedia-fitxategi; 2022ko egonkortze-orria hutsik dago eta 2019ko oinarriak Mancomunidad de Servicios Administrativos de la Sierra de Codés erakunde bereiziarenak dira). `maranon` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Marañón"
     ],
@@ -20025,10 +20026,317 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T06:52:00Z",
-      "url": "https://www.maranon.es/",
-      "outcome": "historical-bon-bases-and-appointment-verified-municipal-source-inaccessible",
-      "note": "The Navarra local-entity registry identifies Marañón (code 1620000) as a municipality and lists www.maranon.es. Direct HTTPS requests to that host's home page and robots.txt still reset the connection; the apex host still returned a proxy 502 on 2026-12-21. The municipal electronic office robots.txt allows only /, /info and /info.0 for general crawlers; /info.0 still redirects to itself. No notice-board path was crawled. BON 2022/247/38 contains the historical municipal cleaning-post selection call, bases, annex-I post details and seven annex-IV syllabus topics. Its application period was 15 calendar days after the 2022-12-12 publication. The official BON 2024/252/52 appointment notice was retrieved directly with verified TLS (HTTP 200; SHA-256 d21d1bc606150825e323d3238e581d9b6a5f97464de3aa20bc606ca6e06e7852). It explicitly refers to the 2022 call and appoints a person to its part-time cleaning post, with possession scheduled for 2024-12-16. This confirms the known process reached appointment; it is not an open call. No separate municipal call or usable current employment feed was verified in this follow-up. No scraper or catalogue call was added; direct coverage remains pending and no absence of vacancies is inferred."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "maranon"
+      ],
+      "priorReview": "2026-12-21T06:52:00Z (historical-bon-bases-and-appointment-verified-municipal-source-inaccessible; url https://www.maranon.es/): The Navarra local-entity registry identifies Marañón (code 1620000) as a municipality and lists www.maranon.es. Direct HTTPS requests to that host's home page and robots.txt still reset the connection; the apex host still returned a proxy 502 on 2026-12-21. The municipal electronic office robots.txt allows only /, /info and /info.0 for general crawlers; /info.0 still redirects to itself. No notice-board path was crawled. BON 2022/247/38 contains the historical municipal cleaning-post selection call, bases, annex-I post details and seven annex-IV syllabus topics. Its application period was 15 calendar days after the 2022-12-12 publication. The official BON 2024/252/52 appointment notice was retrieved directly with verified TLS (HTTP 200; SHA-256 d21d1bc606150825e323d3238e581d9b6a5f97464de3aa20bc606ca6e06e7852). It explicitly refers to the 2022 call and appoints a person to its part-time cleaning post, with possession scheduled for 2024-12-16. This confirms the known process reached appointment; it is not an open call. No separate municipal call or usable current employment feed was verified in this follow-up. No scraper or catalogue call was added; direct coverage remains pending and no absence of vacancies is inferred.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels MARAÑÓN, MARANON, AYUNTAMIENTO DE MARAÑÓN, AYUNTAMIENTO DE MARANON, MARAÑONGO UDALA, MARANONGO UDALA, UDALA DE MARAÑÓN, UDALA DE MARANON, MARAÑÓN / MARAÑÓN, MARANON / MARANON, AYUNTAMIENTO DE MARAÑÓN / MARAÑÓN and AYUNTAMIENTO DE MARANON / MARANON. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 9599f8d81315c2fd4efb3e66acd0ccfa2735834b2245cf25478f595e6a6cccd2, main all-time SHA-256 3b9e498728cd59ac2d584221c711e705654cded45f29ed0c5e5c5efa3e494714); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring maranon source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Marañón or Marañongo Udala identity, rejects the Mancomunidad de Servicios Administrativos de la Sierra de Codés, Aras, Aguilar de Codés, Cabredo, Genevilla, Lapoblación/Meano, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/maranon.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 b7e8a63065657ff779258a83e2db8fa11849ed8f66fe5d2ffe8ae6d9af23f5c4) and contains no row mentioning Marañón (match count 0); no IVAP historical call or catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 14 historical notices for organizer MARAÑÓN (sampled organizer SHA-256 3b7254db10b0f09a7db602a89f1836c50d797305586dd8688cd988b4a4e25f30) and 1 for title MARAÑÓN (sampled title SHA-256 1d8322efa00ebe0e69ff0df3e8301864efd9b1cc92a71643f736c1a12b91471d): BON 2022/247/38 (L2216156) is the 2022 cleaning-post selection call with bases, annex I post details and seven annex IV topics, BON 2022/100/43 (L2207183) is the 2022 public-employment-offer notice, BON 2024/252/52 (L2417366) is the appointment confirming the 2022 cleaning process reached appointment with possession on 2024-12-16, and the other eleven are 2004-2009 plantilla orgánica administrative approvals; none is a current open municipal selection call. BON pages carry dynamic page tokens and SHA-256 values are sampled snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Marañón as simple municipality 1620000, non-Vascophone, Estella merindad, NIF P3116100C, 50 inhabitants, address C/del Río, 6.31227, phone 948444030, email ayuntamiento@maranon.es, website www.maranon.es and separate singular population entity Marañón 1620001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 63c3297c82ebf69db09b55bde82db3f1f84677590f95548a08e3e12d26611a8c) and confirms Marañón as a simple municipality with the same NIF, phone, address, email and website. The municipal website is reachable over HTTP only (HTTPS resets the connection): http://www.maranon.es/ returned HTTP 200 (SHA-256 6445b008235017193a2da5435f89907ecce1fa7710a4b9e896f5066ec1adfd6d), its robots.txt returned HTTP 200 (SHA-256 7af004169db1314bf7cccab540a946810fed6fa2075e646be322c2ab451698d8) and allows all paths, the sitemap index returned HTTP 200 (SHA-256 08d1f55a0b94c2c040df966d39b90460c6d300d642b05b363a616c8865d53d31), the post sitemap returned HTTP 200 (SHA-256 8806e224221d0ab6cf4f9b9eb522e31a4b67aee2f6b2b3f53971cccceb0b520c) and the page sitemap returned HTTP 200 (SHA-256 1cb2e44eec57450ad0cd4a05f8d7a2a9a9ebff88534e07373ef19d05f9b13f5b). WordPress REST posts (X-WP-Total 2), pages (X-WP-Total 38) and media (X-WP-Total 21) expose no dedicated reusable municipal employment listing; the page 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (page id 7459, URL http://www.maranon.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/, HTTP 200 SHA-256 3217ce49630d6cab6f5b5bcee02580e36cedc549289cde1ce95b166921592e6a) has an empty body, and the media library's 2019 secretary-interventor bases and selection resolutions belong to the separate Mancomunidad de Servicios Administrativos de la Sierra de Codés, which names Marañón among its member municipalities, not to a Marañón municipal call. No dedicated reusable municipal employment listing or current municipal call is verified, so no municipal or notice-board scraper is added. The municipal electronic office https://maranon.sedelectronica.es/ still loops / to /info, /info to /info.0 and /info.0 to itself; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0 while disallowing the notice board, so the board was not crawled. The prior 2026-12-21 review is preserved in priorReview. Marañón becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "9599f8d81315c2fd4efb3e66acd0ccfa2735834b2245cf25478f595e6a6cccd2",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "3b9e498728cd59ac2d584221c711e705654cded45f29ed0c5e5c5efa3e494714",
+      "ivapSearchVariants": [
+        {
+          "label": "MARAÑÓN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9599f8d81315c2fd4efb3e66acd0ccfa2735834b2245cf25478f595e6a6cccd2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3b9e498728cd59ac2d584221c711e705654cded45f29ed0c5e5c5efa3e494714",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MARANON",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARANON,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ace2f99142c32415685d71e2f63d23697342ad7e5651816c7646f0d09cafc53f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARANON;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a9ed9230c9fbef7d2b374c6506f570851626adac5476752d13b1198b850b8fd6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MARAÑÓN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6dbbe67b949b68984ab5b9a1c06bb6b8c4aca4a00c57ded7c35e2b65807cd446",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARA%C3%91%C3%93N;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "63bfe003800901dceb24f5689e9289179183de9dc61451bd753d8f9bb3e7933e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MARANON",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARANON,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "201748100dc5cd8f9b8702af96e8555aa912c1c505fe2c6fea5409849a9e86d7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARANON;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5e6c91ffd3014de91eb90bdb20b3366cb76543bf64148e06a1c4372b5c00eae0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MARAÑONGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91ONGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "522cc2aa13db3177f63d4d06c221a051765de4574e7305ec9105f32f43501ef4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91ONGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "36895bd2c0d59bd73097c3b24bf37541a05ac313a05a867e0a268ce924c5f8f6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MARANONGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARANONGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "396923a54e766a2ff9490e3f1093ca4f3452e5079cf14ece188f2f2953adc4aa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARANONGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "68d77041b1fc4de5e757325ea11ed7cb52088bdee84897cf85c9fb439e105677",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MARAÑÓN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "580e22b08d92a89710a799bfcfc7da2c429963a61994e18c64ebb94d6f3593b7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MARA%C3%91%C3%93N;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c1d3bbe18231e94ae1760d0a308c28b9dfc4e3a138bb362d872c86ae1537535b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MARANON",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MARANON,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "26f65ab3babb1b6ce11831803d414a341bf1b4f1e4665399c51696d6a74ac9cf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MARANON;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cbd6864165b9a55bfa4c27d5fe74256325750841de9db9583b34ed182eececcf",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MARAÑÓN / MARAÑÓN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N%20%2F%20MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "686e4e8f4e54e3ffd33a3bd0dc4f049abc25af30ebf1ffaa005366071d0c778f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N%20%2F%20MARA%C3%91%C3%93N;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fdf6a0e71c55fbd249cb6eed9a2477e19a22fc2c96754e33b83f7961b8dbeff0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MARANON / MARANON",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARANON%20%2F%20MARANON,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c551b9f7999dc8dd2d6d039b851e8524e4edd2b37cabe6dd6134f249e5b52569",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARANON%20%2F%20MARANON;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "75fc8f66c654c6aab8379380f8aab7efe083af5a0ad5812bf40cf313572f11a1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MARAÑÓN / MARAÑÓN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARA%C3%91%C3%93N%20%2F%20MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "879e742ec6f85ea0ba1d230acf1df772c92621e0cce96d028e62ebce274b973f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARA%C3%91%C3%93N%20%2F%20MARA%C3%91%C3%93N;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c24a1770182c89f64c24fd5ef7b5aec247e1d88db8e14b8a08773ea70d93e2cf",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MARANON / MARANON",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARANON%20%2F%20MARANON,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9dd90437a3f7edce1e29629df4534567dcca41f3678d8129164724945401a328",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MARANON%20%2F%20MARANON;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "224971d2735f6dcf79e20e5fbf4990599cbeed52c18ab954cd5c73d5820420a4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "b7e8a63065657ff779258a83e2db8fa11849ed8f66fe5d2ffe8ae6d9af23f5c4",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 14,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "3b7254db10b0f09a7db602a89f1836c50d797305586dd8688cd988b4a4e25f30",
+        "titleSearchSha256": "1d8322efa00ebe0e69ff0df3e8301864efd9b1cc92a71643f736c1a12b91471d",
+        "municipalOrganoNotices": [
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/252/52",
+            "sha256": "73b0efa065d5ad371bba8eb6ba48518e5bdc5386fbc5e0a74b34de1b0c352795",
+            "noticeCode": "L2417366",
+            "note": "Published 13 December 2024; appointment notice for the historical 2022 extraordinary-stabilization cleaning post (part-time, level E), naming the appointed person and 16 December 2024 possession; it refers to the 2022 call and is not a new call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/38",
+            "sha256": "8b752e0f4063946c683bb787000d48c199b3c07d1e7917684279941d4853c8dc",
+            "noticeCode": "L2216156",
+            "note": "Published 12 December 2022; municipal cleaning-post selection call and bases for the extraordinary stabilization process, with annex I post details and seven annex IV topics; the bases set a 15-calendar-day application period following publication; historical closed call, not current."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/100/43",
+            "sha256": "33c6ca8717473b642047a5557e0dde11ce2f9ed72526eb0f76c3d58b94f287a0",
+            "noticeCode": "L2207183",
+            "note": "Published 24 May 2022; public employment offer for 2022 of the Ayuntamiento de Marañón; public-employment-offer notice, not an open selection call with bases."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/63/28",
+            "sha256": "e4f736c118512fcb42b6964453e05bc2e261021302b416e4936bcfa2e37198d0",
+            "noticeCode": "L0914817",
+            "note": "Published in bulletin 2009/63; definitive approval of the 2009 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/17/53",
+            "sha256": "2d3188a38f63834375d49024e5368c0089d9384ce7a889740ecc04ba3bebcb5b",
+            "noticeCode": "L0900627",
+            "note": "Published in bulletin 2009/17; initial approval of the 2009 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/74/106",
+            "sha256": "78f3ddb047a61339f6f8a776c213ce27ef159f37a48c68c5304f96d17bd70245",
+            "noticeCode": "L0808292",
+            "note": "Published in bulletin 2008/74; definitive approval of the 2008 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/14/80",
+            "sha256": "29be07be361ec3d87e3a692cc241618eb2fa379f16205d4e0a60dcd3871b6125",
+            "noticeCode": "L0800345",
+            "note": "Published in bulletin 2008/14; initial approval of the 2008 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/72/59",
+            "sha256": "421c088aa8e96cc1667358804837b5dc9a98b5d5e3a1064109a5d11ca0fb10fa",
+            "noticeCode": "L0708325",
+            "note": "Published in bulletin 2007/72; definitive approval of the 2007 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/39/72",
+            "sha256": "f8866b3c7cd9f43746202815385fd039482439b13ff7c89f433347e0c9b3cd20",
+            "noticeCode": "L0703931",
+            "note": "Published in bulletin 2007/39; initial approval of the 2007 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/128/31",
+            "sha256": "cb15978e0024960c71675939450a6f2a9981a4d7c7011cf1308fe2bd4dd9922c",
+            "noticeCode": "L0616107",
+            "note": "Published in bulletin 2006/128; definitive approval of the 2006 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/68/20",
+            "sha256": "b5e547047942fb561127181e7aed10c68eeafec4cbfe1cb0f626eb9a0b6cfe45",
+            "noticeCode": "L0608647",
+            "note": "Published in bulletin 2006/68; initial approval of the 2006 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/129/32",
+            "sha256": "099189c272ffa7e771b9f481cb9976903e5bcf950b5c0d50a94da162c586eee2",
+            "noticeCode": "L0520123",
+            "note": "Published in bulletin 2005/129; approval of the 2005 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/109/73",
+            "sha256": "c2756ce5f602e3328a474ad9d86966055f64aebf785d0443ccafaed2bc06a988",
+            "noticeCode": "L0517133",
+            "note": "Published in bulletin 2005/109; initial approval of the 2005 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/87/40",
+            "sha256": "eee4f95a50a28f692c8477a2e9668a9f6e00887f99c80414622c9680256bf1d4",
+            "noticeCode": "L0409823",
+            "note": "Published in bulletin 2004/87; approval of the 2004 plantilla orgánica; administrative staff-template notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/38",
+            "sha256": "8b752e0f4063946c683bb787000d48c199b3c07d1e7917684279941d4853c8dc",
+            "noticeCode": "L2216156",
+            "note": "Title search returned the same 2022 cleaning-post selection call already recorded from the organizer search."
+          }
+        ],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The 14 organizer results are the 2022 public-employment-offer notice, the 2022 cleaning-post selection call, the 2024 appointment confirming the 2022 process and eleven 2004-2009 plantilla orgánica administrative approvals, none a current open selection call; the title search returned the same 2022 cleaning-post call."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1620000",
+      "directorySha256": "63c3297c82ebf69db09b55bde82db3f1f84677590f95548a08e3e12d26611a8c",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.maranon.es/",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalHomepageSha256": "6445b008235017193a2da5435f89907ecce1fa7710a4b9e896f5066ec1adfd6d",
+      "municipalRobotsUrl": "http://www.maranon.es/robots.txt",
+      "municipalRobotsOutcome": "http-200-allows-all",
+      "municipalRobotsSha256": "7af004169db1314bf7cccab540a946810fed6fa2075e646be322c2ab451698d8",
+      "municipalSitemapIndexUrl": "http://www.maranon.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "08d1f55a0b94c2c040df966d39b90460c6d300d642b05b363a616c8865d53d31",
+      "municipalPostSitemapUrl": "http://www.maranon.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "8806e224221d0ab6cf4f9b9eb522e31a4b67aee2f6b2b3f53971cccceb0b520c",
+      "municipalPageSitemapUrl": "http://www.maranon.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "1cb2e44eec57450ad0cd4a05f8d7a2a9a9ebff88534e07373ef19d05f9b13f5b",
+      "municipalEmploymentPageUrl": "http://www.maranon.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "3217ce49630d6cab6f5b5bcee02580e36cedc549289cde1ce95b166921592e6a",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. The municipal site is reachable over HTTP only (HTTPS resets the connection) and robots.txt allows public pages: the home page, page/post sitemaps, WordPress REST posts (X-WP-Total 2) and pages (X-WP-Total 38) contain no municipal employment listing. The page 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (WordPress page id 7459) has an empty body. The media library (X-WP-Total 21) contains 2019 Mancomunidad de Servicios Administrativos de la Sierra de Codés secretary-interventor bases and selection resolutions, naming Marañón as one member municipality, not a Marañón municipal call, plus a 2021 ponencia de valoración notice; no separate municipal call or reusable feed is verified. No municipal scraper is added.",
+      "electronicOfficeUrl": "https://maranon.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "redirect-loop-and-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://maranon.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt allows only /, /info and /info.0 for general crawlers and disallows the notice board; / returned 302 to /info, /info to /info.0 and /info.0 to itself (redirect loop), so the board was not crawled."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -20042,7 +20350,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MARA%C3%91%C3%93N,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-163",
