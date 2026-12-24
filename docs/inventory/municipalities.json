@@ -18364,16 +18364,17 @@
     "name": "LEGARIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31148",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "legaria"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea berrikusi da, baina ez da langileen deialdirik edo zuzeneko enplegu-atalik egiaztatu; estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Legaria udalerrirako zortzi babesle-izen zehatzekin (LEGARIA, AYUNTAMIENTO DE LEGARIA, LEGARIAKO UDALA, UDALA DE LEGARIA, LEGARIA / LEGARIA, LEGARIA/LEGARIA, AYUNTAMIENTO DE LEGARIA / LEGARIA eta AYUNTAMIENTO DE LEGARIA/LEGARIA); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2014ko Juez de Paz titular eta sustitutoaren hautaketa, 2014-11-12–2014-11-28), IVAPeko fitxan, datu-XMLean eta BON 2014/221/19 iragarkian (L1414849) egiaztatua; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak bost iragarki historiko itzuli zituen: 2022ko enplegu-publikoko eskaintza bat Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua erakunde bereiziarena eta 2007-2009ko lau plantilla organikoko onarpen administratibo, ez hautaketa-deialdiak; izenburuaren eremuak zero. Udal webgunea ez zen eskuragarri 2026-12-24ko berrikuspenean (http eta https konexio-denborak gainditu ziren); aurreko 2026-12-01eko berrikuspenak ez zuen hautaketa-deialdirik eta zerrenda propio errepikagarririk egiaztatu. `legaria` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Legaria"
     ],
@@ -18386,10 +18387,203 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T09:37:31Z",
-      "url": "https://www.legaria.es/portal/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry identifies Legaria as a simple municipality (code 1480000) and links www.legaria.es. Its home page, news page, municipal-organization page and RSS feed returned HTTP 200. Visible navigation and 17 RSS items have no employment or staff-selection section or call. The site's robots.txt returned HTTP 404. Searches of the official BON did not verify a Legaria municipal staff call with selection bases; name matches include unrelated people and a cadastral valuation. No scraper or catalogue record was added. Direct coverage remains pending; this review does not prove absence of vacancies."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "legaria"
+      ],
+      "priorReview": "2026-12-01T09:37:31Z (no-municipal-call-verified; url https://www.legaria.es/portal/): The Navarra local-entity registry identifies Legaria as a simple municipality (code 1480000) and links www.legaria.es. Its home page, news page, municipal-organization page and RSS feed returned HTTP 200. Visible navigation and 17 RSS items have no employment or staff-selection section or call. The site's robots.txt returned HTTP 404. Searches of the official BON did not verify a Legaria municipal staff call with selection bases; name matches include unrelated people and a cadastral valuation. No scraper or catalogue record was added. Direct coverage remains pending; this review does not prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels LEGARIA, AYUNTAMIENTO DE LEGARIA, LEGARIAKO UDALA, UDALA DE LEGARIA, LEGARIA / LEGARIA, LEGARIA/LEGARIA, AYUNTAMIENTO DE LEGARIA / LEGARIA and AYUNTAMIENTO DE LEGARIA/LEGARIA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 2fd689fdf8f6197a357bc398b2b4c4bf102d4bd151d4a51dfb0c949f657fe2aa, main all-time SHA-256 f88eaaa9b77aa417a798bc2b84c5de5768a6baa4a6ab00e0bb5b3381ff29d765); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring legaria source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Legaria or Legariako Udala identity, rejects the Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua, Oco, Etayo, Olejua, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/legaria.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row naming Legaria: \"Elección de Juez de Paz titular y sustituto en Legaria.\", sponsor AYUNTAMIENTO DE LEGARIA, catalog window 12/11/2014-28/11/2014. Its IVAP detail page returned HTTP 200 (SHA-256 6151382a3a22d0c9177c70c1974fdcac495fb11bb3a4c77739447a9d12978a64) and the official data XML returned HTTP 200 (SHA-256 711be9e6b16427bcb2f1d3c319a7a084ea850a0940eec5a46012185f37e6f0fe): presencial application at the Registro General, place \"Juez de Paz titular y sustituto.\", and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2014/221/19 returned HTTP 200 (dynamic page tokens; sampled SHA-256 0c54241189f8a7d14702865d17d3fefa68f1165d1e1fb7b3b6f36f664c60e56f), published 11 November 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Vacante de Juez de Paz\", notice code L1414849, signed 4 November 2014 by Alcalde-Presidente José Javier Echeverría Martínez and invoking Ley Orgánica 6/1985 and Reglamento 3/1995; it sets a fifteen-business-day application period from publication at the municipal offices and publishes no selection syllabus or academic/linguistic requirements. This is a historical closed Juez de Paz call, not a municipal staff selection call, so no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 5 historical notices for organizer LEGARIA (sampled organizer SHA-256 4f0e7fcba0904000809fe32d4fc4d2819ec2d6a14873b271fa0c1cb3f72e886e): one 2022 public-employment-offer notice for the separate Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua and four 2007-2009 plantilla orgánica approval notices, none a selection call; 0 results for title LEGARIA (sampled title SHA-256 2985aa30649745e7b0ffa90e9b1a824dbbe54db827828b3c2bcf8b5088ce997a); no current municipal selection call is verified in BON. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and confirms Legaria as municipality 1480000, non-Vascophone, Estella merindad, NIF P3114700B, 117 inhabitants, address Barrio San Martín, 6, 31281, phone 948545052, email ayto.legaria@llanosmail.com, website www.legaria.es and a separate singular population entity Legaria 1480001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 59dc727ec785e6a3583c9ffc5383b020bab91fabdd5bab12f9db7796c5f9e3ef) and confirms Legaria as a simple municipality with the same NIF and www.legaria.es website (114 inhabitants in the IDECAL snapshot). The municipal website was unreachable on 2026-12-24: http://www.legaria.es/ returned a 301 redirect to https://www.legaria.es/ and both the redirected homepage and https://www.legaria.es/portal/ timed out (also without the proxy); the prior 2026-12-01 review retrieved the home, news, municipal-organization and RSS pages with no employment section or call and robots.txt returned HTTP 404, so no dedicated reusable municipal employment listing is verified and no municipal scraper is added. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, disallowing the notice board; the permitted /info.0 request entered a redirect loop (>5 redirects), so the board was not crawled. The prior 2026-12-01 review is preserved in priorReview. Legaria becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "2fd689fdf8f6197a357bc398b2b4c4bf102d4bd151d4a51dfb0c949f657fe2aa",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "f88eaaa9b77aa417a798bc2b84c5de5768a6baa4a6ab00e0bb5b3381ff29d765",
+      "ivapSearchVariants": [
+        {
+          "label": "LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2fd689fdf8f6197a357bc398b2b4c4bf102d4bd151d4a51dfb0c949f657fe2aa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f88eaaa9b77aa417a798bc2b84c5de5768a6baa4a6ab00e0bb5b3381ff29d765",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e59bbefa8132b0290e9cc9056050866f5bee1829ccb3d10cd85ec543a3bf6a79",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9c51eddadfb9bcb2c1a696a29ef2241c01345bf80e038ccf8ec8dda82e5657b8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEGARIAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6196787fb71333939f38e471ea2109a0a5ef0bf7f74b36fd5847d9eb1e07af4b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2a4251946fd2a6f0405e46f234476fcf93e0deeb773858032fb996efde9f68a6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d04f8c511a0eb3c10e221169688fd933e98076db20cb64ae9d9563a0248f34a7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20LEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ee5ccba5c1534c37955bea5aa5406b4cc10df13f65c0c97c1d8b1ff69b44001e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEGARIA / LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA%20%2F%20LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "23ecdcee16ccd77be7dc883ecfc655d3f0a83affcf17027633ef8d2d8b0dd8aa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA%20%2F%20LEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4813465d29e129c741d8aa40e2320c8387db76b7c7b34def0a14fcde2bd6f10d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "LEGARIA/LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA%2FLEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "eef801bf7ee2f4505896887f0343ce5379f72950cd6d621f75a7e063567cb0c2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA%2FLEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "686beb5ef8d98386db2cb50fe9cb54ab2e3effdea5577ccef49b8e143aafb544",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEGARIA / LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARIA%20%2F%20LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "84aa121446a1db5148b35be36dbed8dcd97521660981d9e541b11014005b20fa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARIA%20%2F%20LEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e2cc179dd04eb04d90f7bce18d0e8ef53f7f754dae660a9bf18a1b710a9c8ad6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE LEGARIA/LEGARIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARIA%2FLEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7dcd674f01f8db39e2e48cfa35f2c5b3fe89318e8e5f8ffb9f09009bc56ce98b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20LEGARIA%2FLEGARIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1220600542aa94fa73b015f4cb9029557de52e6ffc504e57bb65ecc1e122a51d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Elección de Juez de Paz titular y sustituto en Legaria.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/eleccion-de-juez-de-paz-titular-y-sustituto-en-legaria/webivap00-a2enpleg/es/",
+          "detailSha256": "6151382a3a22d0c9177c70c1974fdcac495fb11bb3a4c77739447a9d12978a64",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_legaria_jdepaz/es_def/data/es_r01d0pd001499db4e32514d98531e3277954ec32f3",
+          "dataSha256": "711be9e6b16427bcb2f1d3c319a7a084ea850a0940eec5a46012185f37e6f0fe",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/221/19",
+          "bulletinSha256": "0c54241189f8a7d14702865d17d3fefa68f1165d1e1fb7b3b6f36f664c60e56f",
+          "noticeCode": "L1414849",
+          "publishedAt": "2014-11-11",
+          "startDate": "2014-11-12",
+          "endDate": "2014-11-28",
+          "note": "Historical closed Juez de Paz titular and sustituto call, not a municipal staff selection call. BON 2014/221/19 (published 11 November 2014, signed 4 November 2014 by Alcalde-Presidente José Javier Echeverría Martínez) invokes Ley Orgánica 6/1985 and Reglamento 3/1995 and allows fifteen business days from publication to apply at the municipal offices; the IVAP data XML specifies presencial application at the Registro General, place \"Juez de Paz titular y sustituto.\", and has empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 5,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "4f0e7fcba0904000809fe32d4fc4d2819ec2d6a14873b271fa0c1cb3f72e886e",
+        "titleSearchSha256": "2985aa30649745e7b0ffa90e9b1a824dbbe54db827828b3c2bcf8b5088ce997a",
+        "municipalOrganoNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/92/62",
+            "sha256": "e4e81955290a68230d0e927caa679b5c2b199622c8347d7ce44e27062054b258",
+            "noticeCode": "L2206471",
+            "note": "Published 12 May 2022; Oferta pública de empleo para 2022 approved by Resolución 1/2022 of 5 May 2022 of the president of the Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua; one secretario/interventor post (group A) for that separate agrupación, provision by exceptional concurso de méritos under Ley 20/2021; public-employment-offer notice, not an open selection call with bases."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/22/59",
+            "sha256": "0cfa424b211beea354f051b0903da3ad215e54204d245956559f0e1d7b2c297b",
+            "noticeCode": "L0901602",
+            "note": "Published 20 February 2009; initial approval of the 2009 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/5/23",
+            "sha256": "4524d3ea8a854d2fa180aba8fdbc07a7d2903d642cf273eb86670339ebe6b5b1",
+            "noticeCode": "L0818957",
+            "note": "Published 12 January 2009; initial approval of the 2008 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/51/62",
+            "sha256": "39c767424514cac47dd135ef3c4c14ba3d2396245f643b24a53e49327a272b4d",
+            "noticeCode": "L0805130",
+            "note": "Published 23 April 2008; definitive approval of the 2007 plantilla orgánica; lists a covered Secretario post shared with Etayo, Oco and Olejua with access by oposición; administrative staff-template notice, not an open selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/136/39",
+            "sha256": "9ec3ba09a2048094bdcd6d9b131a7d0d6ec03db7f36507817e90e0f48d1b3a33",
+            "noticeCode": "L0715796",
+            "note": "Published 31 October 2007; initial approval of the 2007 plantilla orgánica; administrative staff-template notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The five organizer results are one 2022 public-employment-offer notice for the separate Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua and four historical 2007-2009 plantilla orgánica approval notices, not selection calls; the title search returned zero results. The historical 2014 Juez de Paz call recorded in officialHistoricalCalls is BON 2014/221/19 (L1414849)."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1480000",
+      "directorySha256": "59dc727ec785e6a3583c9ffc5383b020bab91fabdd5bab12f9db7796c5f9e3ef",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.legaria.es/portal/",
+      "municipalHomepageOutcome": "connection-timeout-2026-12-24-http-redirects-to-https-timeout",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. The official municipal site was unreachable on 2026-12-24 (http://www.legaria.es/ returned a 301 to https://www.legaria.es/ and both that homepage and https://www.legaria.es/portal/ timed out); the prior 2026-12-01 review retrieved the home, news, municipal-organization and RSS pages with no employment section or call and robots.txt returned HTTP 404. No municipal scraper is added.",
+      "electronicOfficeUrl": "https://legaria.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "redirect-loop-and-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://legaria.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt allows only /, /info and /info.0 and disallows the notice board; the permitted /info.0 request entered a redirect loop (>5 redirects), so the board was not crawled."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -18403,7 +18597,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.LEGARIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-149",
