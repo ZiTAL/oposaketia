@@ -11479,16 +11479,17 @@
     "name": "GARAIOA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31112",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "garaioa"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Erregistroak www.garaioa.es ematen du, baina zuzeneko kontsultan konexioa eten da; enplegu-deialdiak eta agiriak egiaztatzeko daude. Zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da GARAIOA, AYUNTAMIENTO DE GARAIOA, GARAIOAKO UDALA, UDALA DE GARAIOA, GARAIOA / GARAIOA eta AYUNTAMIENTO DE GARAIOA / GARAIOA babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak 2015eko Bake Epaileen hornidura-prozesu historiko itxi bat du (bi plaza, 2015-09-26–2015-10-14), IVAPeko fitxan, datu-XMLetan eta BON 2015/192/65 iragarkian egiaztatua; ez da katalogoko fitxarik gehitu. Udal WordPress webgunean (http://garaioa.animsa.es/) ez da berezko enplegu-deialdirik eta hautaketa-agiririk aurkitu: 2022ko egonkortze-orriaren gorputza hutsik dago, 10 albiste eta 38 orri aztertu dira, eta 61 media-fitxategitan ez dago enplegu-agiririk; HTTPS helbideak konexioa eteten du eta estekak tecsoluciones egoitzak Cloudflare 403 ematen du. `garaioa` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa frogatzen.",
     "aliases": [
       "Garaioa"
     ],
@@ -11509,18 +11510,148 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-20T23:15:42Z",
-      "url": "http://garaioa.animsa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry identifies Garaioa as a separate municipality (1120000, P3111100H) and lists www.garaioa.es (https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2142). The Valle de Aezkoa administrative-services page links http://garaioa.animsa.es/ as the Garaioa municipal website (https://aezkoa.org/valle-de-aezkoa/servicios-administrativos/?lang=eu). That HTTP site now returns 200, identifies itself as Ayuntamiento de Garaioa, and has a public page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10), but the page's article body is empty and links no call or selection documents. Its page and post sitemaps and public WordPress search reveal no other municipal employment call; WordPress media searches for bases, estabilizacion, plantilla, empleo and convocatoria returned no results. The directory-listed https://www.garaioa.es/ still resets connections, and the municipal site's linked tecsoluciones electronic office could not be read (HTTPS connection error; HTTP 403). The previously tested garaioa.sedelectronica.es host was generic and unauthenticated. BON 233/2024, page 38949, concerns a peace-judge appointment, not municipal staff recruitment. No Garaioa staff call with official selection documents was verified; direct coverage remains pending, and this bounded review does not prove that no vacancies exist.",
-      "error": "The accessible municipal employment page has an empty article body and no selection documents; the listed HTTPS website resets connections and the linked electronic office is inaccessible."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "garaioa"
+      ],
+      "priorReview": "2026-12-20T23:15:42Z (no-municipal-call-verified; url http://garaioa.animsa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/): The Navarra local-entity registry identifies Garaioa as a separate municipality (1120000, P3111100H) and lists www.garaioa.es (https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2142). The Valle de Aezkoa administrative-services page links http://garaioa.animsa.es/ as the Garaioa municipal website (https://aezkoa.org/valle-de-aezkoa/servicios-administrativos/?lang=eu). That HTTP site now returns 200, identifies itself as Ayuntamiento de Garaioa, and has a public page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10), but the page's article body is empty and links no call or selection documents. Its page and post sitemaps and public WordPress search reveal no other municipal employment call; WordPress media searches for bases, estabilizacion, plantilla, empleo and convocatoria returned no results. The directory-listed https://www.garaioa.es/ still resets connections, and the municipal site's linked tecsoluciones electronic office could not be read (HTTPS connection error; HTTP 403). The previously tested garaioa.sedelectronica.es host was generic and unauthenticated. BON 233/2024, page 38949, concerns a peace-judge appointment, not municipal staff recruitment. No Garaioa staff call with official selection documents was verified; direct coverage remains pending, and this bounded review does not prove that no vacancies exist. Error: The accessible municipal employment page has an empty article body and no selection documents; the listed HTTPS website resets connections and the linked electronic office is inaccessible.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels GARAIOA, AYUNTAMIENTO DE GARAIOA, GARAIOAKO UDALA, UDALA DE GARAIOA, GARAIOA / GARAIOA and AYUNTAMIENTO DE GARAIOA / GARAIOA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 d45544543a771fd258a644b060a39fa04e017db63ddc652b13a0d6017576f136, main all-time SHA-256 76857bf9afc4e8c2fb8428d614d0cef2f2babec435354c40357bc07103736b2b); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring garaioa source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Garaioa or Garaioako Udala identity, rejects the Junta General del Valle de Aezkoa, Mancomunidad de Residuos Sólidos Urbanos Bidausi, Mancomunidad de Servicios Sociales Auñamendi, mancomunidades, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row mentioning Garaioa: 'Provisión de los cargos de Juez de Paz titular y sustituto de Garaioa.', sponsor GARAIOA, application window 26/09/2015-14/10/2015, two vacancies. The IVAP detail page returned HTTP 200 (SHA-256 78bdfe0c60381bf44f6f1fc336d3342673775893fb17e2ce9bd0e6cdb232d288) and the catalog-listed official data XML returned HTTP 200 (SHA-256 52cb49fafa614c77215a8eab06febef26bba387f7b5626662d4b1844eed9a484); both specify presencial applications at Secretaría Municipal within fifteen business days from the day after BON publication and empty qualification, linguistic-profile, topics, syllabus and observations fields. BON 2015/192/65 returned HTTP 200 (dynamic page tokens; sampled snapshot SHA-256 17e18eac6c3874f6ce1364ca7fad2c08a07094ad9004e2af618fd4b7db4e8de1), published 25 September 2015, titles the notice 'Convocatoria para la provisión de los cargos de Juez de Paz titular y sustituto', is signed 21 September 2015 by mayor José Javier Eransus Elizagaray and carries code L1513051; it publishes no selection syllabus or academic/linguistic requirements. The process is historical and closed; no catalogue fixture is added. On 2026-12-24 the municipal WordPress site remained accessible over HTTP at http://garaioa.animsa.es/ (HTTP 200; SHA-256 9781e32bc053bed8734651cf73e5d8743a907bd0af9ef239aca5621a677fa1a6), and http://www.garaioa.es/ returned HTTP 200 while HTTPS still reset connections. Its page 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10) returned HTTP 200 (SHA-256 5ee1f1d802dd8004cd6d9dcaa7460628f9dfbff81ce4757d84eff88619551d28) with an empty article body and no linked call or selection documents. Its robots.txt (SHA-256 5f94883dba418a9a3358ac422c03f2d1c367b34a84a7561030097c250e2e7bad), sitemap index (SHA-256 7bccd3ae6dcf7ee71e2eaed7ad5c1293c70ec28add4a824f426c988ce6980bb7), post sitemap (SHA-256 85b88bf55af68709b45df8e3d0c83fc5481da86d84159879296ee2cd1f489bd0), page sitemap (SHA-256 717efb20c8a1781a6c2def6489d4fdbba43118672e7beb6e92c4efd705d23882), WordPress posts API (X-WP-Total 10; latest 2026-11-27 participación ciudadana) and pages API (X-WP-Total 38) reveal no other municipal employment call; 61 media items and searches for bases, estabilizacion, plantilla, empleo, convocatoria, oposicion and seleccion returned no employment documents. The linked electronic office https://garaioa.tecsoluciones.es/sede-portal/home returned Cloudflare HTTP 403, and https://garaioa.sedelectronica.es/ still returned the generic 'Sede Electrónica Indeterminada' page (SHA-256 d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f) without municipal identity, so neither is treated as an authenticated municipal source. The prior 2026-12-20T23:15:42Z review is preserved in priorReview. No municipal-website scraper or catalogue fixture is added; Garaioa becomes connected-partial, complete municipal employment coverage is not established and absence of vacancies is not inferred.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "d45544543a771fd258a644b060a39fa04e017db63ddc652b13a0d6017576f136",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "76857bf9afc4e8c2fb8428d614d0cef2f2babec435354c40357bc07103736b2b",
+      "ivapSearchVariants": [
+        {
+          "label": "GARAIOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d45544543a771fd258a644b060a39fa04e017db63ddc652b13a0d6017576f136",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "76857bf9afc4e8c2fb8428d614d0cef2f2babec435354c40357bc07103736b2b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GARAIOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "93da9ba2997c6eee8ca0462218afcd03b6141f588c13e4942cf742847ea8a7c5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARAIOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e225d1bd7f796f816e2ec35e2d79222cbb565fb6c20326fb1e7ca92203fea127",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GARAIOAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4ae155677cbb0cd9b7db4dde0e66b0edcaeb4ceb05c817d6786c266d531d8ef3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cdafd971ca33a13834ca5c13e087ced45d38df8f276474cc4abb6112f01bfd74",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE GARAIOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1fd105bb51cd2767bb06a0bacef7749d5ea32bbc3e2a17c8acd3c49622cfd998",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GARAIOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5693dbea51fd94eb995e3a8c1f514fc9868738021c4f6a5570c4fa3c8196a2a1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GARAIOA / GARAIOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA%20%2F%20GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7b2c62cd0d1eb8b3df6dd7d360eab717bad84d14344e64397f4569ce0bc54e8a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA%20%2F%20GARAIOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3658f7105764ca731f5920403b7e87b4c58cc099090a5a4cc275d23f9e26290c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GARAIOA / GARAIOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARAIOA%20%2F%20GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fe7a9079ba35fa28a68a745cd646de36475276404e56e23fbe987661c9646311",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARAIOA%20%2F%20GARAIOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "39c0e05b2de2ff3793836d24844f96bb4f08d3c03344a83143a1c35df262b3d3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Provisión de los cargos de Juez de Paz titular y sustituto de Garaioa.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/provision-de-los-cargos-de-juez-de-paz-titular-y-sustituto-de-garaioa/webivap00-a2enpleg/es/",
+          "detailSha256": "78bdfe0c60381bf44f6f1fc336d3342673775893fb17e2ce9bd0e6cdb232d288",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/garaioa_juez/es_def/data/es_r01dtpd15012ab83251a3df0c876349e6f94ffe8a0",
+          "dataSha256": "52cb49fafa614c77215a8eab06febef26bba387f7b5626662d4b1844eed9a484",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/192/65",
+          "bulletinSha256": "17e18eac6c3874f6ce1364ca7fad2c08a07094ad9004e2af618fd4b7db4e8de1",
+          "startDate": "2015-09-26",
+          "endDate": "2015-10-14",
+          "note": "BON 2015/192/65 (25 September 2015; dynamic page tokens; code L1513051) publishes the 21 September 2015 municipal call for Juez de Paz titular y sustituto, two vacancies, with fifteen business days from the day after BON publication to apply at Secretaría Municipal; no qualification, linguistic profile or selection syllabus is stated. The process is historical and closed."
+        }
+      ],
+      "municipalDirectoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2142",
+      "municipalServicesUrl": "https://aezkoa.org/valle-de-aezkoa/servicios-administrativos/?lang=eu",
+      "municipalHomepageUrl": "http://garaioa.animsa.es/",
+      "municipalHomepageSha256": "9781e32bc053bed8734651cf73e5d8743a907bd0af9ef239aca5621a677fa1a6",
+      "municipalEmploymentPageUrl": "http://garaioa.animsa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "5ee1f1d802dd8004cd6d9dcaa7460628f9dfbff81ce4757d84eff88619551d28",
+      "municipalRobotsUrl": "http://garaioa.animsa.es/robots.txt",
+      "municipalRobotsSha256": "5f94883dba418a9a3358ac422c03f2d1c367b34a84a7561030097c250e2e7bad",
+      "municipalSitemapUrl": "http://garaioa.animsa.es/wp-sitemap.xml",
+      "municipalSitemapSha256": "7bccd3ae6dcf7ee71e2eaed7ad5c1293c70ec28add4a824f426c988ce6980bb7",
+      "municipalPostSitemapUrl": "http://garaioa.animsa.es/wp-sitemap-posts-post-1.xml",
+      "municipalPostSitemapSha256": "85b88bf55af68709b45df8e3d0c83fc5481da86d84159879296ee2cd1f489bd0",
+      "municipalPageSitemapUrl": "http://garaioa.animsa.es/wp-sitemap-posts-page-1.xml",
+      "municipalPageSitemapSha256": "717efb20c8a1781a6c2def6489d4fdbba43118672e7beb6e92c4efd705d23882",
+      "municipalPostsApiUrl": "http://garaioa.animsa.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "4f5a4b4041f930fa13c314a865f62b589ac5048acfa410fccf85f5611b08f05f",
+      "municipalPagesApiUrl": "http://garaioa.animsa.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "6cd4d72599bbfc959bc1a5bf860314bc5485b27a709bc25e0c670c6ae5806664",
+      "electronicOfficeUrl": "https://garaioa.tecsoluciones.es/sede-portal/home",
+      "electronicOfficeOutcome": "cloudflare-403",
+      "guessedCouncilSeatUrl": "https://garaioa.sedelectronica.es/",
+      "guessedCouncilSeatOutcome": "generic-indeterminate-not-authenticated"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARAIOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-113",
