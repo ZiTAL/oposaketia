@@ -187,6 +187,7 @@ import {scrapeIza} from './scrapers/iza';
 import {scrapeIzagaondoa} from './scrapers/izagaondoa';
 import {scrapeIzalzu} from './scrapers/izalzu';
 import {scrapeJuslapena} from './scrapers/juslapena';
+import {scrapeBeintzaLabaien} from './scrapers/beintza-labaien';
 import {scrapeGaraioa} from './scrapers/garaioa';
 import {scrapeGarde} from './scrapers/garde';
 import {scrapeGarinoain} from './scrapers/garinoain';
@@ -996,6 +997,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           izagaondoa:()=>scrapeIzagaondoa(client,now,warn),
           izalzu:()=>scrapeIzalzu(client,now,warn),
           juslapena:()=>scrapeJuslapena(client,now,warn),
+          'beintza-labaien':()=>scrapeBeintzaLabaien(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
           garde:()=>scrapeGarde(client,now,warn),
           garinoain:()=>scrapeGarinoain(client,now,warn),

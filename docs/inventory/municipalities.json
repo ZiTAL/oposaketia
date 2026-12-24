@@ -16581,16 +16581,17 @@
     "name": "BEINTZA-LABAIEN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31137",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "beintza-labaien"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Beintza-Labaien udalerrirako hamabi babesle-izen zehatzekin (BEINTZA-LABAIEN, BEINTZA LABAIEN, AYUNTAMIENTO DE eta UDALA DE aldaerak, -LABAIENGO/-LABAIENKO UDALA formak eta izen bikoiztuak); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2015eko Juez de Paz titular eta ordezkoaren deialdi itxia, bi plaza, 2015-02-25–2015-03-13), IVAPeko fitxan, datu-XMLean eta BON 2015/37/7 iragarkian egiaztatua; ez da katalogoko fitxarik gehitu. BONeko 1.2.2/2.1 atalean argitaratzailearen eremuak `BEINTZA` bilatuta 2004-2009ko zortzi plantilla organikoko iragarki historiko itzuli zituen, hautaketa-deialdiak ez direnak; izenburuan `juez de paz` bilatuta bost Juez de Paz deialdi historiko eta itxi (2006, 2011, 2015, 2019 eta 2023). Udal webgunea HTTP bidez soilik dago eskuragarri (HTTPSak konexioa eteten du): 71 post eta 40 orri aztertu dira eta ez dago berezko enplegu-zerrendarik edo gaur egungo deialdirik; 2023ko uztaileko oharrak iragarkiak egoitza elektronikoko udal taulara mugitzen dituela adierazten du. Egoitza elektronikoaren robots.txt fitxategiak `/tablondeanuncios`, `/firma`, `/portafirmas` eta `/tsa` baztertzen ditu, beraz iragarki-taula ez da arakatu; aurreko 2026-12-21eko berrikuspenak 2026ko maiatz/ekaineko bi peoi-deialdi historiko eta haien oinarri sinatuak egiaztatu zituen, `priorReview` eremuan gordeta. `beintza-labaien` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Beintza-Labaien"
     ],
@@ -16617,22 +16618,317 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
-      "url": "https://www.labaien.eus/",
-      "outcome": "municipal-calls-verified-board-robots-blocked",
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "beintza-labaien"
+      ],
+      "priorReview": "2026-12-21 (municipal-calls-verified-board-robots-blocked; url https://www.labaien.eus/): Coverage follow-up: the municipal electronic office and published-announcements listing were reachable with checked TLS (HTTP 200). The board lists a 29 May 2026 six-month and a 5 June 2026 two-month temporary peón de servicios múltiples call. Each notice links an official signed bases PDF, retrieved directly (HTTP 200), naming Ayuntamiento de Beintza-Labaien (P3113600E) as employer and one peón post; the stated contract periods are 1 July–31 December and 1 July–31 August 2026 respectively. The board also lists June admission and provisional-result notices, so these are historical processes, not current openings. The electronic office's robots.txt disallows /tablondeanuncios and /firma, including the notices and signed PDFs; the repository HTTP client cannot monitor them, so no scraper or catalogue record was added. The earlier Leurtza Naturgunea S.L. selection remains a different employer. Board listings expire and the municipal website was not verified; direct employment coverage remains pending and no absence of other calls is inferred. Verified call URLs: https://sedeelectronica.labaien.org/tablondeanuncios/anuncio.aspx?id=23887, https://sedeelectronica.labaien.org/tablondeanuncios/anuncio.aspx?id=24120. Verified signed bases URLs: https://sedeelectronica.labaien.org/tablondeanuncios/documento.aspx?id=57167&modo=abrir, https://sedeelectronica.labaien.org/tablondeanuncios/documento.aspx?id=57872&modo=abrir.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels BEINTZA-LABAIEN, BEINTZA LABAIEN, AYUNTAMIENTO DE BEINTZA-LABAIEN, AYUNTAMIENTO DE BEINTZA LABAIEN, BEINTZA-LABAIENGO UDALA, BEINTZA-LABAIENKO UDALA, BEINTZA LABAIENGO UDALA, BEINTZA LABAIENKO UDALA, UDALA DE BEINTZA-LABAIEN, UDALA DE BEINTZA LABAIEN, BEINTZA-LABAIEN / BEINTZA-LABAIEN and AYUNTAMIENTO DE BEINTZA-LABAIEN / BEINTZA-LABAIEN. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1f8d2085b5ec6ad868f1fbdf0655d8bb4a8ae242dad6be698a2c58103080dbd1, main all-time SHA-256 ed44c7ff5ab3ac2779d59510e20ec78482e68ff3f73c836418c36c848102d313); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring beintza-labaien source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Beintza-Labaien or Beintza-Labaiengo/Labaienko Udala identity, rejects Leurtza Naturgunea S.L., Mancomunidad de Servicios Sociales de Base de Ansoáin, Berrioplano, Berriozar, Iza y Juslapeña, Mancomunidad de la Comarca de Pamplona, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/beintza-labaien.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row naming Beintza-Labaien as sponsor: \"Vacante de juez de paz titular y su sustituto en Beintza-Labaien.\", catalog window 25/02/2015-13/03/2015, two vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 1e6ff427a7b2e28ca79c98ed222770b3dc73fab46f7da7b554844b3efbf8c739) and the catalog-listed official data XML returned HTTP 200 (SHA-256 149dbc724a3e536de1784c1a8bc58da68dfeef3f6f733d6a93aed5ca57cf14ca) agreeing on the 25/02/2015-13/03/2015 window, two vacancies, presencial admission at municipal offices and no qualification, linguistic-profile, topics or syllabus fields. BON 2015/37/7 returned HTTP 200 (dynamic page tokens; sampled snapshot SHA-256 6c994cefee7ef6f33f35843de0f253b503059dbd3775b0695b54aeae6eb0ef2f), published 24 February 2015, section 2.2, titles the notice \"Vacante de juez de paz titular y su sustituto\", states fifteen business days from BON publication to apply at the municipal offices, is signed 16 February 2015 by President of the Comisión Gestora Jon Telletxea Juanenea and carries code L1502498; it is a historical closed call, so no catalogue fixture is added. BON search for section \"1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo\" with publisher BEINTZA returned eight 2004-2009 plantilla orgánica notices (codes L0409125, L0608445, L0702539, L0709296, L0803126, L0807251, L0910862 and L0916047), none a selection call; title search \"juez de paz\" with publisher BEINTZA returned five historical closed Juez de Paz calls (codes L0615484, L1020830, L1502498, L1907691 and L2314121); no current municipal selection call is verified in BON. The official Navarra 2025 local-entity CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Beintza-Labaien as municipality 1370000, Vascófona, Pamplona merindad, simple entity, NIF P3113600E, 219 inhabitants, website www.labaien.eus, and also lists singular population entity Beintza-Labaien 1370001. The municipal site www.labaien.eus is accessible only over HTTP (HTTPS resets/errors): homepage HTTP 200 (SHA-256 90017ae0fb163befa6c0f7b2e9276d6737928bcf36072c2a1c3ac642a7124446), robots.txt HTTP 200 (SHA-256 4b77e58364a06bbc979ab2286e02c6bf564f16ea79d721c057e7d01c96da82bc; allows crawling), sitemap index HTTP 200 (SHA-256 e7de86a4555d2fc32183f21334ecaf6cd2a015aa80dd65156c005716f07732fa), WordPress posts API HTTP 200 (SHA-256 1106d66fbcecb97e22b5fff9b2cacf18967a7a54c4f3625e3e55508702067ce2; 71 posts), pages API HTTP 200 (SHA-256 442a7a6dad64100a9c7ad9850336e2e0fe3a5f6dfbdd0d8d058eb1f1877ae8f6; 40 pages) and categories API HTTP 200 (SHA-256 2fe73c24b16d9ccd7eba2480246b921b731963c37d5b090f3c220955941b64e4; one category). Its July 2023 post \"Aurrerantzean iragarkiak egoitza elektronikoko udal taulan iragarriko dira\" (HTTP 200; SHA-256 acd1669d5925bcccfd17cedce84b8bb85ddd0e4da9e2702a7fb9486439a8b6f7) says announcements are henceforth published on the electronic-office board; no dedicated municipal employment listing or current municipal call is verified on the website, so no municipal scraper is added. The electronic office homepage returned HTTP 200 (dynamic tokens; SHA-256 c15a812e349a02de0409ffeb5d3ac99a6849d89abe6ed2a3e380cc7d31bcedd1) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, including notices and signed PDFs, so the board is not crawled; the earlier 2026-12-21 review verified two closed May/June 2026 temporary peón de servicios múltiples calls and their signed bases, preserved in priorReview. Beintza-Labaien becomes connected-partial; complete municipal employment coverage and absence of other calls are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1f8d2085b5ec6ad868f1fbdf0655d8bb4a8ae242dad6be698a2c58103080dbd1",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ed44c7ff5ab3ac2779d59510e20ec78482e68ff3f73c836418c36c848102d313",
+      "ivapSearchVariants": [
+        {
+          "label": "BEINTZA-LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1f8d2085b5ec6ad868f1fbdf0655d8bb4a8ae242dad6be698a2c58103080dbd1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ed44c7ff5ab3ac2779d59510e20ec78482e68ff3f73c836418c36c848102d313",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEINTZA LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA%20LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "34e317f2b252d70eaa83178595d4bf082aca9433d02b534af93dd949c9be6d58",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA%20LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b5e8c169a93ada4723854a01a3d2c22d7253e99e51c8d54960293c364810e9b0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BEINTZA-LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ca9cd0e35631a691c14dfa48d2f7e0cc7fef00840a8ece48c92832a17a3f43fb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEINTZA-LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7aece610d67bd855a4932abe209b0978ba6ba8432fc4bff1b9bd6d2be1c58946",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BEINTZA LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEINTZA%20LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "14199d5e32e23c3b682f9a7684e89c8d9991a7100314dd88751d58046cd38b4b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEINTZA%20LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b0992344ce22990a97cf1b737c32c2652a727edcbf8efbe6b1b92f1743e1189d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEINTZA-LABAIENGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIENGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e0abfdaec655528fa5c647a55b6e53549200db755e957110c7cf8652271ac282",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIENGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d0fe09d3251b267441d5cd3d90434b96762cc29d007721c2cf3e68dca288768b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEINTZA-LABAIENKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIENKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8dbb03a0a64396c56f7c81bf0d69100c290434cb5f82d691bcca1c83917bc1ca",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIENKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c86196a36fee1e2a0000f80cce99248b202e0b6b33ffb0d0adbe42533468d11a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEINTZA LABAIENGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA%20LABAIENGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "65fd939974d289c3a2f13dc6fe48b8550999f680ad49465a2557b6511cdd559a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA%20LABAIENGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "62da9cb34faaa832cfccf10929110e3da881bcbbf8f0005079bbbf62fd410669",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEINTZA LABAIENKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA%20LABAIENKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "873dc7f85aaa745d204eab44eefe16438a72e38aecc97b9f7eee9fb8b3324c48",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA%20LABAIENKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6c5c9a2dc350befe75c199c1016a26a8f0e2edda56b1b2630f53ca920c4b1b04",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BEINTZA-LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "120d34d23276c0b2ad5b74bde6670bafa322ab21754d0bf8e638e97b03872b4a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BEINTZA-LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c067760575f60cc276bb33b895ddfc280c9c1dc6a7b36559ca93d1d1c1ed4afe",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BEINTZA LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BEINTZA%20LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6bbb6df9e077354cfcf6247adf8563ce19780456974e2e0ea8d166d2b2b40ef4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BEINTZA%20LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0ed20a1e2676dd32896d9c98b9d9593aa01987a215577b88deaedf8c0fe1f19a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BEINTZA-LABAIEN / BEINTZA-LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN%20%2F%20BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f2cdf29db8861c5347bc963aa0cb89672fe0e54b9115ab4a97f72a0e795deb40",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN%20%2F%20BEINTZA-LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ccf42d50abc3e50095b96ee26c59c7ee2c59d7c78ef1abc473793f323b401dfc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BEINTZA-LABAIEN / BEINTZA-LABAIEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEINTZA-LABAIEN%20%2F%20BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b4b98b6f77de0e8212eefb04e195722ec51c24590c145d6a5d394376f5456bdf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BEINTZA-LABAIEN%20%2F%20BEINTZA-LABAIEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0c96156c069ce8156e17383827f600096a14ad13d62935d3065a987a8db595b6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante de juez de paz titular y su sustituto en Beintza-Labaien.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-titular-y-su-sustituto-en-beintza-labaien/webivap00-a2enpleg/es/",
+          "detailSha256": "1e6ff427a7b2e28ca79c98ed222770b3dc73fab46f7da7b554844b3efbf8c739",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/beintza_juez/es_def/data/es_r01dtpd14bba76d02719af53fe74d6d19ed14c0bc8",
+          "dataSha256": "149dbc724a3e536de1784c1a8bc58da68dfeef3f6f733d6a93aed5ca57cf14ca",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/37/7",
+          "bulletinSha256": "6c994cefee7ef6f33f35843de0f253b503059dbd3775b0695b54aeae6eb0ef2f",
+          "startDate": "2015-02-25",
+          "endDate": "2015-03-13",
+          "note": "Historical closed Juez de Paz titular and sustituto call; catalog window 25/02/2015-13/03/2015, sponsor BEINTZA-LABAIEN, two vacancies. IVAP detail says applications at municipal offices (presencial) within fifteen business days from BON publication; no qualification, linguistic-profile, topics or syllabus fields. BON 2015/37/7 (24 February 2015; code L1502498) is signed 16 February 2015 by President of the Comisión Gestora Jon Telletxea Juanenea and allows fifteen business days from BON publication at the municipal offices. No catalogue fixture added."
+        }
+      ],
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.labaien.eus/",
+      "municipalHomepageSha256": "90017ae0fb163befa6c0f7b2e9276d6737928bcf36072c2a1c3ac642a7124446",
+      "municipalRobotsUrl": "http://www.labaien.eus/robots.txt",
+      "municipalRobotsSha256": "4b77e58364a06bbc979ab2286e02c6bf564f16ea79d721c057e7d01c96da82bc",
+      "municipalSitemapUrl": "http://www.labaien.org/wp-sitemap.xml",
+      "municipalSitemapSha256": "e7de86a4555d2fc32183f21334ecaf6cd2a015aa80dd65156c005716f07732fa",
+      "municipalPostsApiUrl": "http://www.labaien.eus/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "1106d66fbcecb97e22b5fff9b2cacf18967a7a54c4f3625e3e55508702067ce2",
+      "municipalPagesApiUrl": "http://www.labaien.eus/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "442a7a6dad64100a9c7ad9850336e2e0fe3a5f6dfbdd0d8d058eb1f1877ae8f6",
+      "municipalCategoriesApiUrl": "http://www.labaien.eus/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "2fe73c24b16d9ccd7eba2480246b921b731963c37d5b090f3c220955941b64e4",
+      "municipalNoticePostUrl": "http://www.labaien.org/aurrerantzean-iragarkiak-egoitza-elektronikoko-udal-taulan-iragarriko-dira/",
+      "municipalNoticePostSha256": "acd1669d5925bcccfd17cedce84b8bb85ddd0e4da9e2702a7fb9486439a8b6f7",
+      "municipalEmploymentListingNote": "The HTTP-only WordPress site publishes general municipal news, budgets, plantilla orgánica approvals, local taxes and cultural notices. Its post API has 71 posts and page API 40 pages, with no dedicated municipal employment listing or current selection call. The 11 July 2023 post says announcements are henceforth published on the electronic-office board. The site has no reusable municipal employment listing; no municipal scraper is added.",
       "electronicOfficeUrl": "https://sedeelectronica.labaien.org/default.aspx",
-      "noticeBoardUrl": "https://sedeelectronica.labaien.org/tablondeanuncios/",
-      "verifiedCallUrls": [
-        "https://sedeelectronica.labaien.org/tablondeanuncios/anuncio.aspx?id=23887",
-        "https://sedeelectronica.labaien.org/tablondeanuncios/anuncio.aspx?id=24120"
-      ],
-      "verifiedBasesUrls": [
-        "https://sedeelectronica.labaien.org/tablondeanuncios/documento.aspx?id=57167&modo=abrir",
-        "https://sedeelectronica.labaien.org/tablondeanuncios/documento.aspx?id=57872&modo=abrir"
-      ],
-      "relatedDocumentUrl": "https://leurtza.es/wp-content/uploads/2025/05/Contratacion.pdf",
-      "note": "Coverage follow-up: the municipal electronic office and published-announcements listing were reachable with checked TLS (HTTP 200). The board lists a 29 May 2026 six-month and a 5 June 2026 two-month temporary peón de servicios múltiples call. Each notice links an official signed bases PDF, retrieved directly (HTTP 200), naming Ayuntamiento de Beintza-Labaien (P3113600E) as employer and one peón post; the stated contract periods are 1 July–31 December and 1 July–31 August 2026 respectively. The board also lists June admission and provisional-result notices, so these are historical processes, not current openings. The electronic office's robots.txt disallows /tablondeanuncios and /firma, including the notices and signed PDFs; the repository HTTP client cannot monitor them, so no scraper or catalogue record was added. The earlier Leurtza Naturgunea S.L. selection remains a different employer. Board listings expire and the municipal website was not verified; direct employment coverage remains pending and no absence of other calls is inferred."
-    }
+      "electronicOfficeOutcome": "homepage-http-200-dynamic-tokens-notice-board-disallowed",
+      "electronicOfficeSha256": "c15a812e349a02de0409ffeb5d3ac99a6849d89abe6ed2a3e380cc7d31bcedd1",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.labaien.org/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 8,
+        "municipalTitleResults": 5,
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/72/61",
+            "sha256": "92cd258378c310126a7b318675f96d0fb944a24b97031408efa7baaa0f9d8f1b",
+            "noticeCode": "L0916047",
+            "note": "Final approval of the 2009 plantilla orgánica; lists existing occupied posts, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/43/32",
+            "sha256": "c583f1feb94b2392569b99a9e390f2d6c7066b36c62443bd01e77e7b2b018e7f",
+            "noticeCode": "L0910862",
+            "note": "Initial approval of the 2009 plantilla orgánica for public review, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/67/57",
+            "sha256": "adefa203b17226850a1d0f71f05c3d3f1f34dffa3ac9a5f2f27c08261a14de21",
+            "noticeCode": "L0807251",
+            "note": "Final approval of the 2008 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/38/18",
+            "sha256": "f69f5a55c724357e44f2274cf65d55a01c462e401e60c6a634e59c288fae0c62",
+            "noticeCode": "L0803126",
+            "note": "Initial approval of the 2008 plantilla orgánica for public review, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/80/55",
+            "sha256": "ad35b5fa63bf9bf82dd15a80add954d75d80858e88a582be1b3f944c7f67a148",
+            "noticeCode": "L0709296",
+            "note": "Final approval of the 2007 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/31/67",
+            "sha256": "e6cd941ea164bfd01457f5517b41ca583418bbdb8ab26214d856f9bf5157b209",
+            "noticeCode": "L0702539",
+            "note": "Initial approval of the 2007 plantilla orgánica for public review, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/69/28",
+            "sha256": "8638f37cd643cf480815e73930fd9212af2a702c8263a690f98cdbc1c8f896d7",
+            "noticeCode": "L0608445",
+            "note": "2006 plantilla orgánica listing existing officials and labour staff, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/78/40",
+            "sha256": "ecc0c630ce1b6b48e1c58bc0ce463a2874ae1436802b49f0dc6f261d6726908a",
+            "noticeCode": "L0409125",
+            "note": "2004 plantilla orgánica listing existing officials and labour staff, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/211/29",
+            "sha256": "618a65cc014736ab5d6ec9a4038c508d993fcfab4c74385f364e185f94886036",
+            "noticeCode": "L2314121",
+            "note": "Historical closed Juez de Paz titular and sustituto call published 10 October 2023; fifteen business days from BON publication at municipal offices; signed 2 October 2023 by mayor Jon Telletxea Juanenea; no qualification or syllabus stated."
+          },
+          {
+            "year": 2019,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2019/117/16",
+            "sha256": "09022e233f53aece5da57c7783878f2fd4168d67cf21e0974330f5e1802612ea",
+            "noticeCode": "L1907691",
+            "note": "Historical closed Juez de Paz titular and sustituto call published 18 June 2019; fifteen business days from BON publication at municipal offices; signed 3 June 2019 by mayor Jon Telletxea Juanenea; no qualification or syllabus stated."
+          },
+          {
+            "year": 2015,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2015/37/7",
+            "sha256": "6c994cefee7ef6f33f35843de0f253b503059dbd3775b0695b54aeae6eb0ef2f",
+            "noticeCode": "L1502498",
+            "note": "Historical closed Juez de Paz titular and sustituto call published 24 February 2015; fifteen business days from BON publication at municipal offices; signed 16 February 2015 by President of the Comisión Gestora Jon Telletxea Juanenea; no qualification or syllabus stated; also present in the official Euskadi open-data catalogue."
+          },
+          {
+            "year": 2011,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2011/4/48",
+            "sha256": "875e33426cd7c07e0f29e70a1f0257e3dbaf37314936c372f68de31b7593677e",
+            "noticeCode": "L1020830",
+            "note": "Historical closed Juez de Paz titular and sustituto call published 7 January 2011; fifteen business days from BON publication at municipal offices; signed 17 December 2010 by mayor Francisco Javier Otxandorena Juanotena; no qualification or syllabus stated."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/121/62",
+            "sha256": "5f0dec3c53713554444dd58a291659c07d3373088d19e2ae4dd20c2c9f6c3fbc",
+            "noticeCode": "L0615484",
+            "note": "Historical closed Juez de Paz and sustituto call published 9 October 2006; fifteen business days from BON publication at municipal offices; signed 25 September 2006 by mayor Francisco Javier Otxandorena Juanotena; no qualification or syllabus stated."
+          }
+        ],
+        "note": "Section 1.2.2/2.1 search filtered by publisher BEINTZA returned eight historical 2004-2009 plantilla orgánica approval notices, none a selection call. Title search \"juez de paz\" filtered by publisher BEINTZA returned five historical closed Juez de Paz titular/sustituto calls (2006, 2011, 2015, 2019 and 2023), each allowing fifteen business days from BON publication at the municipal offices with no qualification, linguistic-profile or syllabus published. No current municipal selection call was verified in BON. BON article pages carry dynamic page tokens, so their SHA-256 values are sampled snapshots."
+      }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BEINTZA-LABAIEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-138",
