@@ -12044,16 +12044,17 @@
     "name": "GARRALDA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31115",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "garralda"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Garralda–Aria elkartearen 2026ko idazkaritza-kontuhartzailetzako aldi baterako deialdia eta udaleko oinarri ofizialak egiaztatu dira; 2026-03-26ko epea itxita dago. Udal-webgunea HTTPz bakarrik eskuratu da, eta HTTPS bidezko bilketa ezinezkoa da; zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-24ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da GARRALDA, AYUNTAMIENTO DE GARRALDA, GARRALDAKO UDALA, UDALA DE GARRALDA, GARRALDA / GARRALDA eta AYUNTAMIENTO DE GARRALDA / GARRALDA babesle-izen zehatzekin; sei kontsulta aktiboek eta sei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak 2014ko Bake Epaileen deialdi historiko itxi bat du (2014-10-23–2014-11-10), IVAPeko fitxan, datu-XMLetan eta BON 2014/207/8 iragarkian egiaztatua; ez da katalogoko fitxarik gehitu. Udal HTTP webgunea, albiste-ataria, robots.txt, 49 albiste-sarrera dituen noticias sitemapa, 64 orriko orri-APIa, post-APIa (1 post) eta mota-APIa eskuragarri daude, baina HTTPSak konexioa eteten du eta ez da udal-enplegu atari berrerabilgarririk edo gaur egungo deialdi irekirik aurkitu; 2026ko Garralda–Aria elkarteko idazkaritza-kontuhartzailetzako deialdia itxita dago eta egoitzako robots.txt fitxategiak /tablondeanuncios baztertzen du. `garralda` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Garralda"
     ],
@@ -12074,18 +12075,155 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-11-30T23:34:18Z",
-      "url": "http://www.garralda.es/noticias/condicionado-para-cubrir-temporalmente-y-en-regimen-administrativo-la-plaza-de-secretaria/",
-      "outcome": "verified-closed-joint-call-http-only",
-      "note": "The Navarra local-entity registry identifies Garralda as a separate municipality (1150000, NIF P3111400B) and lists www.garralda.es. The municipal HTTP homepage and robots.txt returned 200; robots.txt disallows only /wp-admin/. Its 2026-03-17 notice links the municipality-hosted resolution and selection bases for the Garralda–Aria joint body's temporary Secretaría/Intervención post and reserve list. Both PDFs returned 200 and were readable. The bases establish concurso-oposición, level A, Derecho or Ciencias Políticas y de la Administración or Sociología/Ciencias Políticas y Sociología degree or equivalent, and mandatory Euskera C1/EGA; applications closed at 14:00 on 2026-03-26. A 2026-03-27 definitive-list resolution confirms the application phase ended, and the municipal 2026-04-10 page links the selection act. The 2024 Garralda–Aria process is a distinct historical call. The same municipal HTTPS host reset direct connections and web fetch returned 502; the existing OfficialClient requires HTTPS, so no reliable automated scraper was added or joint-body call attributed solely to Garralda. Direct coverage remains pending; zero catalogue matches and limited BON monitoring do not establish absence of other calls. Bases PDF SHA-256: 937d5f35e65d284d79d98be422de8cc21faedd87b675bda2ae7b7eda178c7bda; approving resolution PDF SHA-256: 36012b1446fab6ec49bd0ece88e8629678013fbff631db2ac9db4eb16084d1da; definitive-list PDF SHA-256: 8ff65bd49791b5575c2f67fdc52b14aad32964922d7b2679529bce5ee6d92690.",
-      "error": "The official municipal host serves the verified documents over HTTP, but its HTTPS endpoint reset the connection; the scraper client accepts HTTPS URLs only."
+      "reviewedAt": "2026-12-24",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "garralda"
+      ],
+      "priorReview": "2026-11-30T23:34:18Z (verified-closed-joint-call-http-only; url http://www.garralda.es/noticias/condicionado-para-cubrir-temporalmente-y-en-regimen-administrativo-la-plaza-de-secretaria/): The Navarra local-entity registry identifies Garralda as a separate municipality (1150000, NIF P3111400B) and lists www.garralda.es. The municipal HTTP homepage and robots.txt returned 200; robots.txt disallows only /wp-admin/. Its 2026-03-17 notice links the municipality-hosted resolution and selection bases for the Garralda–Aria joint body's temporary Secretaría/Intervención post and reserve list. Both PDFs returned 200 and were readable. The bases establish concurso-oposición, level A, Derecho or Ciencias Políticas y de la Administración or Sociología/Ciencias Políticas y Sociología degree or equivalent, and mandatory Euskera C1/EGA; applications closed at 14:00 on 2026-03-26. A 2026-03-27 definitive-list resolution confirms the application phase ended, and the municipal 2026-04-10 page links the selection act. The 2024 Garralda–Aria process is a distinct historical call. The same municipal HTTPS host reset direct connections and web fetch returned 502; the existing OfficialClient requires HTTPS, so no reliable automated scraper was added or joint-body call attributed solely to Garralda. Direct coverage remains pending; zero catalogue matches and limited BON monitoring do not establish absence of other calls. Bases PDF SHA-256: 937d5f35e65d284d79d98be422de8cc21faedd87b675bda2ae7b7eda178c7bda; approving resolution PDF SHA-256: 36012b1446fab6ec49bd0ece88e8629678013fbff631db2ac9db4eb16084d1da; definitive-list PDF SHA-256: 8ff65bd49791b5575c2f67fdc52b14aad32964922d7b2679529bce5ee6d92690. Error: The official municipal host serves the verified documents over HTTP, but its HTTPS endpoint reset the connection; the scraper client accepts HTTPS URLs only.",
+      "note": "Coverage follow-up on 2026-12-24. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by six exact sponsor labels GARRALDA, AYUNTAMIENTO DE GARRALDA, GARRALDAKO UDALA, UDALA DE GARRALDA, GARRALDA / GARRALDA and AYUNTAMIENTO DE GARRALDA / GARRALDA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 6c9a2e3697f4cf4d4ec3244599e7c77e6dc3db0b3ab03b6b8ff304c51bec1fa9, main all-time SHA-256 4aff0209cf47f1c312f87de541ecb0b3532d02acde3b7a0779f91952183498d5); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429) and disallows pagination commands; the recurring garralda source reads only the permitted first public results page per active query, requires an explicit no-results message or real records, validates Ayuntamiento de Garralda or Garraldako Udala identity, rejects the separate Agrupación de Ayuntamientos Garralda-Aria, Aria, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those six exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c) and contains one historical row mentioning Garralda: 'Elección de Juez de Paz titular y sustituto en Garralda.', sponsor AYUNTAMIENTO DE GARRALDA, application window 23/10/2014-10/11/2014. The IVAP detail page returned HTTP 200 (SHA-256 b415816a878ed9b76bd91fb2ac88b5d64d21a7c30960e4903a4d21a8403db00d) and the catalog-listed official data XML returned HTTP 200 (SHA-256 2761ea2c4ee0c781105aed9618747302e857cc6da0ef9ac93a2753d1abcbc7cf); both specify presencial applications at the Registro General del Ayuntamiento and empty qualification, linguistic-profile, topics, syllabus and observations fields. BON 2014/207/8 returned HTTP 200 (dynamic page tokens; sampled snapshot SHA-256 f18183ec4924149f18511c355f55dcc8e3237435cd7e6df9629c567ba975deba), published 22 October 2014, titles the notice 'Vacante Juez de Paz', is signed 15 October 2014 by mayor Edurne Pedroarena Galdeano and carries code L1413862; it establishes fifteen business days from BON publication to apply at municipal offices and publishes no selection syllabus or academic/linguistic requirements. The process is historical and closed; no catalogue fixture is added. The Navarra local-entity registry detail page confirms Garralda as local entity 1150000, NIF P3111400B, municipality in Sangüesa, Basque-speaking zone, with website www.garralda.es (HTTP 200; SHA-256 798a4d399c653c2db766aa79e6de2339ab005177308d442c6321cdca511f3f04). The municipal HTTP site and robots.txt returned HTTP 200 (home page SHA-256 fd2931d17437ec355eee98b8b8e85039d202ddf8a70e5a507fc32685015a8307; robots.txt SHA-256 11dc139e447d721a17d4564f3263f17cfa01e4c3d7c7d4a2437d1e72400a0d23, disallows only /wp-admin/), while municipal HTTPS connections still reset. The news index returned HTTP 200 (SHA-256 b825f2e228a28f1b19d5632ce167b9f55994aeafa69abc9cfe8027105c9b3587), the noticias sitemap enumerates 49 news URLs (SHA-256 295a4dd1fd7855dc7a3db00a0cc2092b3d88e6c294892196052b567bd086967a), the pages API returned 64 pages (SHA-256 3139927190e125c3b2cef6c62175620490aedeff95ce38e405bf52fa79f83184), the posts API returned 1 post (SHA-256 2543f6c3bad170f6c509f46a9a60637804f1ad4f3c2e227d60f9962908cccd1f), the types API lists no noticias REST route (SHA-256 0c9c8cdb74a0e537cd4f4a92481796198eda16d6f3323c1f7c3f9c1b40193e85), and /wp-json/wp/v2/noticias returned HTTP 404; the latest news entries are the 2026-10-26 paving work and the closed 2026-03/04 Garralda-Aria Secretaría-Intervención process, and media searches found no newer municipal staff call. A 2025-11-25 municipal Juez de Paz notice PDF (HTTP 200; SHA-256 42f9f58c5503eb3cb84f864be2dcf310ada481062e50bd950f1bb0c782740476) is a public-office call, not staff employment, and does not support an employment scraper. The prior 2026-11-30T23:34:18Z review is preserved in priorReview; its verified closed joint-body call bases and resolutions remain historical evidence, and no joint-body call is attributed solely to Garralda. The electronic office https://sedeelectronica.garralda.es/ returned HTTP 200 (SHA-256 0525ff7d40ab8a5935b872b17af3f9a34072d31ca41ccd347f3c7d25a8831745) and its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board and signed documents were not crawled. No municipal-website scraper or catalogue fixture is added; Garralda becomes connected-partial, and complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "6c9a2e3697f4cf4d4ec3244599e7c77e6dc3db0b3ab03b6b8ff304c51bec1fa9",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "4aff0209cf47f1c312f87de541ecb0b3532d02acde3b7a0779f91952183498d5",
+      "ivapSearchVariants": [
+        {
+          "label": "GARRALDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6c9a2e3697f4cf4d4ec3244599e7c77e6dc3db0b3ab03b6b8ff304c51bec1fa9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4aff0209cf47f1c312f87de541ecb0b3532d02acde3b7a0779f91952183498d5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GARRALDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "52977592aa372ab4ef216a275d6cc76d0b2f0c51842c79c21876d3586a7b24a9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARRALDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "29a1805681ec1e1004170f72d242bce94b9da2f46ad907627a663a99d276b2b4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GARRALDAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0059342155740ac34c0f57e16663d1166318a9e08cbece5d996cb6e5a9c85c96",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0eb4e455974e48afc09c917e754f197ed0bdff9e787634302a7ee6049a9848f2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE GARRALDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e4792aa3885990380418fdbd77f7ed7abacce591e96c564679798f9f30e18f73",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20GARRALDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4c9fedd69c4122476d12f2558ca2a79a2d68afbe8ae4dcbf134651d76a135390",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "GARRALDA / GARRALDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA%20%2F%20GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ad2492d1631e091dacc5ca2842b6f68d3f6ba739e999f8cbe539a0fde22dece8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA%20%2F%20GARRALDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2772ed3a64aea106805e8281b729541a0484a4e54adfdf69924e74935d0f40ad",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE GARRALDA / GARRALDA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARRALDA%20%2F%20GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1967939a7d44f589113d1123f094be5bc713d78e868ac0a4342c19bd2f73d415",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20GARRALDA%20%2F%20GARRALDA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7a2590a29b01dc5229a2c88554b0268560158667bf4ea2f82d13abfbeef42503",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "5aabe932141b62afb6a5d5f97a08b9dd9278f7060d31284075d20bf52532d429",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "f7d14b2992542127d4423cc7ed68e7ee286e5c9d604b04d0e8ec20ec7e3c088c",
+      "officialDataCatalogMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Elección de Juez de Paz titular y sustituto en Garralda.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/eleccion-de-juez-de-paz-titular-y-sustituto-en-garralda/webivap00-a2enpleg/es/",
+          "detailSha256": "b415816a878ed9b76bd91fb2ac88b5d64d21a7c30960e4903a4d21a8403db00d",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_garralada_jdepaz/es_def/data/es_r01d0pd0149368cc4fb4133572960cc16dcf2908d5",
+          "dataSha256": "2761ea2c4ee0c781105aed9618747302e857cc6da0ef9ac93a2753d1abcbc7cf",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/207/8",
+          "bulletinSha256": "f18183ec4924149f18511c355f55dcc8e3237435cd7e6df9629c567ba975deba",
+          "startDate": "2014-10-23",
+          "endDate": "2014-11-10",
+          "note": "BON 2014/207/8 (22 October 2014; dynamic tokens; code L1413862) publishes the 15 October 2014 municipal call for Juez de Paz titular y sustituto, with fifteen business days from BON publication to apply at municipal offices; the IVAP record lists a 23 October-10 November 2014 window and no qualification, linguistic profile, topics or selection syllabus is stated. The process is historical and closed, concerns a Juez de Paz public office rather than staff employment, and no catalogue fixture is added."
+        }
+      ],
+      "directoryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2148",
+      "directorySha256": "798a4d399c653c2db766aa79e6de2339ab005177308d442c6321cdca511f3f04",
+      "municipalHomepageUrl": "http://www.garralda.es/",
+      "municipalHomepageSha256": "fd2931d17437ec355eee98b8b8e85039d202ddf8a70e5a507fc32685015a8307",
+      "municipalRobotsUrl": "http://www.garralda.es/robots.txt",
+      "municipalRobotsSha256": "11dc139e447d721a17d4564f3263f17cfa01e4c3d7c7d4a2437d1e72400a0d23",
+      "municipalNewsUrl": "http://www.garralda.es/noticias/",
+      "municipalNewsSha256": "b825f2e228a28f1b19d5632ce167b9f55994aeafa69abc9cfe8027105c9b3587",
+      "municipalSitemapUrl": "http://www.garralda.es/wp-sitemap.xml",
+      "municipalSitemapSha256": "7f624d189d2c4e804260d232f9b354e3b584d58b5868151c6fb3d3313d59a0bf",
+      "municipalNoticiasSitemapUrl": "http://www.garralda.es/wp-sitemap-posts-noticias-1.xml",
+      "municipalNoticiasSitemapSha256": "295a4dd1fd7855dc7a3db00a0cc2092b3d88e6c294892196052b567bd086967a",
+      "municipalNoticiasCount": 49,
+      "municipalTypesApiUrl": "http://www.garralda.es/wp-json/wp/v2/types",
+      "municipalTypesApiSha256": "0c9c8cdb74a0e537cd4f4a92481796198eda16d6f3323c1f7c3f9c1b40193e85",
+      "municipalPostsApiUrl": "http://www.garralda.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "2543f6c3bad170f6c509f46a9a60637804f1ad4f3c2e227d60f9962908cccd1f",
+      "municipalPostsCount": 1,
+      "municipalPagesApiUrl": "http://www.garralda.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "3139927190e125c3b2cef6c62175620490aedeff95ce38e405bf52fa79f83184",
+      "municipalPagesCount": 64,
+      "municipalHttpsOutcome": "connection-reset",
+      "municipalEmploymentPageUrl": "http://www.garralda.es/noticias/condicionado-para-cubrir-temporalmente-y-en-regimen-administrativo-la-plaza-de-secretaria/",
+      "municipalEmploymentPageSha256": "4cdd524be1765a26d6f5d2c367fa96653265701c2ed72bcc105c47da2151fa8a",
+      "electronicOfficeUrl": "https://sedeelectronica.garralda.es/",
+      "electronicOfficeOutcome": "public-sede-board-disallowed-by-robots",
+      "electronicOfficeSha256": "0525ff7d40ab8a5935b872b17af3f9a34072d31ca41ccd347f3c7d25a8831745",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.garralda.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GARRALDA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-24"
   },
   {
     "id": "municipality-navarra-116",
