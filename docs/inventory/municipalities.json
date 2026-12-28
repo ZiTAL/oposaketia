@@ -25294,16 +25294,17 @@
     "name": "ODIETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31186",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "odieta"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Odieta udalerrirako zortzi babesle-izen zehatzekin (ODIETA, AYUNTAMIENTO DE ODIETA, ODIETAKO UDALA, UDALA DE ODIETA, ODIETA / ODIETA, ODIETA/ODIETA, AYUNTAMIENTO DE ODIETA / ODIETA eta AYUNTAMIENTO DE ODIETA/ODIETA); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. BONen 1.2.2/2.1 atalean argitaratzaile ODIETA bilatzeak 16 iragarki historiko eman zituen, tartean 2022ko udal langileen stabilizazio-deialdi itxia (BON 2022/225/17, L2214663) eta 2023ko izendapena (BON 2023/161/23, L2311058); izenburuan ODIETA bilatzeak 1 emaitza eman zuen (2022ko deialdi bera). Euskadiko enplegu publikoko datu irekien katalogoak ez du Odietako udal-erregistrorik. `odieta` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Odieta"
     ],
@@ -25329,11 +25330,217 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
-      "url": "https://www.odieta.es/noticias/convocatoria-para-la-provision-de-un-puesto-de-oficial-administrativo-a-resolucion-y-cuadro-valoracion-entrevista/",
-      "outcome": "official-result-documents-remain-post-removed-original-bases-not-verified",
-      "note": "The Navarra local-entity registry identifies Odieta as a compound municipality (1860000) and publishes www.odieta.es (HTTP 200; SHA-256 607f62d858a739d628f5d98901510b0925c2ee9845a46092643ac6b2c3d4dd1d). Municipal robots.txt permits reading public pages (HTTP 200; SHA-256 eb00179e6763abc7c79b162d4ebd055e7fcef701a1db13fcb865562ae2a714fd). On 2 December 2026, the municipal news sitemap listed a 27 March 2026 administrative-officer result post; both language versions were directly checked (HTTP 200). They linked the council's scanned Resolution 13/2026 and interview score sheet. The resolution's first page confirms a real temporary 70%-time municipal administrative-officer replacement and reserve list; it states that mayoral Resolution 11/2026 approved the original bases on 16 March. On 21 December 2026, both result-post URLs returned HTTP 404 and the live news sitemap no longer listed them, but the two official PDFs still returned HTTP 200 at https://www.odieta.es/wp-content/uploads/2026/03/RESOLUCION-EBAZPENA.pdf and https://www.odieta.es/wp-content/uploads/2026/03/CUADRO-KUADROA.pdf. The current news sitemap, municipal search, public stabilization page and targeted bulletin search did not expose the original bases or a newer qualifying call. Candidate names and scores are not imported. No scraper or catalogue record was added because the original selection bases and their requirements, application period, and syllabus could not be verified. Direct coverage remains pending; this review does not prove that there are no other calls. HTTPS requests verified the configured CA certificate."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "odieta"
+      ],
+      "priorReview": "2026-12-21 (official-result-documents-remain-post-removed-original-bases-not-verified; url https://www.odieta.es/noticias/convocatoria-para-la-provision-de-un-puesto-de-oficial-administrativo-a-resolucion-y-cuadro-valoracion-entrevista/): The Navarra local-entity registry identifies Odieta as a compound municipality (1860000) and publishes www.odieta.es (HTTP 200; SHA-256 607f62d858a739d628f5d98901510b0925c2ee9845a46092643ac6b2c3d4dd1d). Municipal robots.txt permits reading public pages (HTTP 200; SHA-256 eb00179e6763abc7c79b162d4ebd055e7fcef701a1db13fcb865562ae2a714fd). On 2 December 2026, the municipal news sitemap listed a 27 March 2026 administrative-officer result post; both language versions were directly checked (HTTP 200). They linked the council's scanned Resolution 13/2026 and interview score sheet. The resolution's first page confirms a real temporary 70%-time municipal administrative-officer replacement and reserve list; it states that mayoral Resolution 11/2026 approved the original bases on 16 March. On 21 December 2026, both result-post URLs returned HTTP 404 and the live news sitemap no longer listed them, but the two official PDFs still returned HTTP 200 at https://www.odieta.es/wp-content/uploads/2026/03/RESOLUCION-EBAZPENA.pdf and https://www.odieta.es/wp-content/uploads/2026/03/CUADRO-KUADROA.pdf. The current news sitemap, municipal search, public stabilization page and targeted bulletin search did not expose the original bases or a newer qualifying call. Candidate names and scores are not imported. No scraper or catalogue record was added because the original selection bases and their requirements, application period, and syllabus could not be verified. Direct coverage remains pending; this review does not prove that there are no other calls. HTTPS requests verified the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels ODIETA, AYUNTAMIENTO DE ODIETA, ODIETAKO UDALA, UDALA DE ODIETA, ODIETA / ODIETA, ODIETA/ODIETA, AYUNTAMIENTO DE ODIETA / ODIETA and AYUNTAMIENTO DE ODIETA/ODIETA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 f73c12f80467a9bdee7bb8e62c7028abcd6b76567b9773d4264337cba041477e, main all-time SHA-256 ad9ba0b5e10464302aa621b0c21e5911981095c256826bf0540ef575af03f383); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring odieta source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Odieta or Odietako Udala identity, rejects the separate concejos of Anocíbar / Anotzibar, Ciáurriz / Ziaurritz, Gascue / Gaskue, Guelbenzu / Gelbentzu, Guenduláin / Gendulain, Latasa, Ostiz / Ostitz and Ripa / Erripa, the Mancomunidad de Servicios Sociales de Base de Irurtzun, the Mancomunidad de Servicios Ultzanueta / Ultzanueta Zerbitzu Mankomunitatea, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/odieta.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains no municipal Odieta record (0 matching rows; 0 separate-entity rows). The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 16 historical notices for organizer ODIETA on one page (sampled organizer SHA-256 5c4b68bf73b29b5c956c4b887234c11de36b534ecb8055a7fe00591c9fe02756) and 1 title result (sampled title SHA-256 6486ad659d37a2bc69154fc8cfad72e23d7ca897df22d251c8a09d71a648b08a). The 16 organizer notices comprise the historical closed municipal stabilization call BON 2022/225/17 (L2214663; 14 November 2022 extraordinary; Resolución de Alcaldía 45/2022 of 13 October 2022; one permanent labour Oficial Administrativa level C post, 81.82% jornada, Servicios generales, Bachiller Superior/FP2 or equivalent, preceptive Euskera B2 or equivalent, Spanish nationality required; concurso de méritos, fifteen natural days from the day after BON publication, electronic application through the municipal convocatoria page, no fee, no examination syllabus; full bases and Annex I in BON), its 2023 appointment result BON 2023/161/23 (L2311058; 4 August 2023; Resolución 57/2023 of 21 July 2023; possession 1 September 2023; candidate identity not imported), the 2022 public employment offer BON 2022/92/72 (L2206065; 12 May 2022; Resolución 23/2022 of 27 April 2022; one permanent labour Oficial Administrativa level C post, 81.82% jornada, Euskera B2, concurso under DA6 Ley 20/2021, planned provision 2023-2024; not itself a selection call), plus 13 initial or definitive plantilla orgánica approvals from 2004-2009 (BON 2004/40/27 L0402526, 2004/137/29 L0415862, 2005/106/18 L0516984, 2005/139/74 L0521524, 2006/5/73 L0524622, 2006/76/22 L0609390, 2006/109/31 L0614194, 2007/63/48 L0706374, 2007/87/18 L0709776, 2008/35/19 L0802566, 2008/58/63 L0806293, 2009/17/56 L0900660 and 2009/49/65 L0911532) that are not selection calls. The single title result is the same BON 2022/225/17 call. All are historical and no single-call catalogue fixture is added; the verified 2022 call is recorded in officialHistoricalCalls and selected notices in bonSearch. BON pages carry dynamic page tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Odieta as compound municipality 1860000 in the Mixta linguistic zone, Pamplona merindad, NIF P3118600J, 377 inhabitants, 24 extension, address C/ San Sebastián, 107, 31799, phone and fax 948307258, email odieta@odieta.es and website www.odieta.es, and separately lists the concejos Anocíbar / Anotzibar 1860100, Ciáurriz / Ziaurritz 1860200, Gascue / Gaskue 1860300, Guelbenzu / Gelbentzu 1860400, Guenduláin / Gendulain 1860500, Latasa 1860600, Ostiz / Ostitz 1860700 and Ripa / Erripa 1860800, plus the separate Mancomunidad de Servicios Sociales de Base de Irurtzun 3051700 and Mancomunidad de Servicios Ultzanueta 3063600. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 06ddf681d12bb4abf9f2ef8afd70dfdecbf68ef8f332286ad7b98a975def7fa9) and confirms Odieta as a compound municipality with NIF P3118600J, address C/ San Sebastián, 107, 31799, phone 948307258, email odieta@odieta.es, website www.odieta.es and 366 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal homepage https://www.odieta.es/ returned HTTP 200 (sampled SHA-256 15ebba4d440c8737a16ee5b01260240b5bf8ad842a635e2cef3666e8305ff1e9), robots.txt returned HTTP 200 (SHA-256 eb00179e6763abc7c79b162d4ebd055e7fcef701a1db13fcb865562ae2a714fd) and permits public pages, the news sitemap returned HTTP 200 (SHA-256 eeeafc122c3a0c5f5246971a46afa5ce04b4d4786000309545f8c5ebed930070), the public WordPress posts API returned HTTP 200 (SHA-256 fefcdf9f139ab4d9c97d5c4a3ad81eff80c7eea8c09e5a2e275cf2f4ff551cb0), and the public stabilization page returned HTTP 200 (SHA-256 e7984f670addd747c15408426be28165e9c45df5401edd9dfbcf777b204cd8ba) without exposing the missing original bases. The prior 2026-12-21 review already verified that the 27 March 2026 administrative-officer result post URLs returned HTTP 404, that its two official PDFs Resolution 13/2026 and the interview score sheet remained at HTTP 200, and that the original selection bases were not exposed; no current qualifying call or original bases were verified on this follow-up. The municipal site has no dedicated employment category or employment listing, only general news and institutional pages, so no municipal-website scraper is added. The electronic-seat host https://sedeelectronica.odieta.es/ returned HTTP 200 (sampled SHA-256 4ae1c6d265c8172614ce21e215710231916ef76e39384f5829f2f61c986759ff) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), disallowing /tablondeanuncios, /firma, /portafirmas, /tsa and their child paths, so the notice board was not crawled and no board scraper is added. The prior 2026-12-21 review is preserved in priorReview. Odieta becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "f73c12f80467a9bdee7bb8e62c7028abcd6b76567b9773d4264337cba041477e",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ad9ba0b5e10464302aa621b0c21e5911981095c256826bf0540ef575af03f383",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f73c12f80467a9bdee7bb8e62c7028abcd6b76567b9773d4264337cba041477e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ad9ba0b5e10464302aa621b0c21e5911981095c256826bf0540ef575af03f383",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6be676e9b9747687e6cffd57780f8bb48080974d3b6b48a4a5217a79e37e90c9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c7afd3a566912a22245de765251c3bc6b9056cddcfed5c49a1e63e353a751a01",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ODIETAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d089835a9ea7a676b13a7d66e10ed79e82c84b0e409b4521bc8abd3557d9c02b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e5f23d889775dbd562cbd9175c063841e1af23e9121ccee85a40631cf36b14d3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "edbb2e4350a0def270d9f358e62f8fb4962c3c057580f2e7e5f8db9c5789b247",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "500b0cb4ec3b445de5ceddd37845c8523d70e65492839aa047a1d09e917a9e16",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ODIETA / ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA%20%2F%20ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "04088dd61796ffc8fcb0fdf26039e0d1d0639e64bbbc0708dca06c90ba15592d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA%20%2F%20ODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "327f36ca36771eb1ffb64322bafaade3388acc65528db2c15f4b48bb7819fb55",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ODIETA/ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA%2FODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5da7ba807dce9214871ada129bfa0c70eeaf363d116078c689de48f838862303",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA%2FODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "01c1a62f2457429d795a1cf37a03e3dbe5427db5cf1b1374068c08d843909030",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ODIETA / ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ODIETA%20%2F%20ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0de14492fe1f765b10d379fc8b5fc580d4bd83bdf8586d0f3672b76de1eb5a41",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ODIETA%20%2F%20ODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c1153bc97274a47acaf44bc277daa8375dbbfbd328f495a82950d3a52c781e28",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ODIETA/ODIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ODIETA%2FODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a2bbd2e19e5b2f302bde5adbb67dc50466fce2ec7522d95936f24958cc65d469",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ODIETA%2FODIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a0e30a807c88b024c97bbdc856937d89c9ac6e6684393d1d36376e1999065917",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2022,
+          "title": "Oficial administrativa · concurso de méritos de estabilización",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/17",
+          "bulletinSha256": "594c6318722125436a16c050d1f1dc00c5044a7ef125054a752227e8254b87b4",
+          "noticeCode": "L2214663",
+          "publishedAt": "2022-11-14",
+          "vacancy": {
+            "title": "Oficial administrativa",
+            "level": "C",
+            "regime": "Laboral fijo",
+            "workingDay": "81,82%",
+            "destination": "Servicios generales",
+            "requiredQualification": "Bachiller Superior, FP2 o equivalente",
+            "mandatoryLanguages": "Euskera nivel B2 o equivalente",
+            "places": 1
+          },
+          "procedure": "Concurso de méritos; applications telematically through the municipal convocatoria web page within fifteen natural days from the day after BON publication; no fee; no examination syllabus; Annex I characteristics, Annex II application form and Annex III merit self-assessment links published in BON.",
+          "appointment": {
+            "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/161/23",
+            "bulletinSha256": "5bdf8889bf788e341693a75a05596e29346ad746319581774bcdab1beda6d817",
+            "noticeCode": "L2311058",
+            "publishedDate": "2023-08-04",
+            "note": "Resolución 57/2023 of 21 July 2023 appoints the successful candidate as permanent labour Oficial Administrativa (82.81% jornada) after the BON 2022/225/17 call; possession takes place on 1 September 2023. Candidate identity is not imported."
+          },
+          "note": "Historical closed municipal staff selection call verified from the full BON notice including bases and Annex I. BON 2022/225/17 (published 14 November 2022, extraordinary issue, code L2214663) publishes Resolución de Alcaldía 45/2022 of 13 October 2022, signed by alcalde Alberto Urdaniz Elizondo, for one permanent labour Oficial Administrativa post (level C, 81.82% jornada, Servicios generales), requiring Bachiller Superior/FP2 or equivalent and preceptive Euskera B2 or equivalent, with Spanish nationality required; fifteen natural days from the day after BON publication, electronic application through the municipal web page, no fee, and no examination syllabus. Annex II and Annex III links point to the municipal convocatoria page and their documents are not extracted. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 16,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "5c4b68bf73b29b5c956c4b887234c11de36b534ecb8055a7fe00591c9fe02756",
+        "titleSearchSha256": "6486ad659d37a2bc69154fc8cfad72e23d7ca897df22d251c8a09d71a648b08a",
+        "municipalOrganoNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/17",
+            "sha256": "594c6318722125436a16c050d1f1dc00c5044a7ef125054a752227e8254b87b4",
+            "noticeCode": "L2214663",
+            "organizer": "ODIETA",
+            "note": "Historical closed stabilization call with full bases and Annex I: one permanent labour Oficial Administrativa post, level C, 81.82% jornada; fifteen natural days from the day after BON publication; no examination syllabus."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/161/23",
+            "sha256": "5bdf8889bf788e341693a75a05596e29346ad746319581774bcdab1beda6d817",
+            "noticeCode": "L2311058",
+            "organizer": "ODIETA",
+            "note": "Appointment result of the 2022 Oficial Administrativa stabilization call (Resolución 57/2023 of 21 July 2023; possession 1 September 2023), not a new call; candidate identity is not imported."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/92/72",
+            "sha256": "46f4d4b480ce3a1a4b6b2d663b66fd4769f47cc90955f5a39e54ad374f68af2f",
+            "noticeCode": "L2206065",
+            "organizer": "ODIETA",
+            "note": "Public employment offer for 2022 approved by Resolución 23/2022 of 27 April 2022: one permanent labour Oficial Administrativa post, level C, 81.82% jornada, Euskera B2, concurso under DA6 Ley 20/2021, planned provision 2023-2024; not itself a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/225/17",
+            "sha256": "594c6318722125436a16c050d1f1dc00c5044a7ef125054a752227e8254b87b4",
+            "noticeCode": "L2214663",
+            "organizer": "ODIETA",
+            "note": "Single title-search result; the same historical stabilization call."
+          }
+        ],
+        "note": "Organizer ODIETA returned 16 historical notices on one page and title ODIETA returned 1 result, the same BON 2022/225/17 call; remaining organizer notices are 2004-2009 plantilla orgánica approvals. BON pages carry dynamic page tokens, so SHA-256 values are sampled retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1860000",
+      "directorySha256": "06ddf681d12bb4abf9f2ef8afd70dfdecbf68ef8f332286ad7b98a975def7fa9",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.odieta.es/",
+      "municipalHomepageOutcome": "http-200-no-dedicated-reusable-employment-listing-general-news-only",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. The municipal site www.odieta.es exposes general news, sitemaps and a public WordPress posts API, but no employment category or employment feed. The prior review found the 27 March 2026 administrative-officer result post removed (HTTP 404) and its original selection bases unexposed; current checks found no newer qualifying call or original bases. No municipal-website scraper is added.",
+      "electronicOfficeUrl": "https://sedeelectronica.odieta.es/",
+      "electronicOfficeOutcome": "sede-electronica-de-odieta-page-board-disallowed-by-robots",
+      "electronicOfficeSha256": "4ae1c6d265c8172614ce21e215710231916ef76e39384f5829f2f61c986759ff",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.odieta.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas, /tsa and their child paths; the notice board was not crawled."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ODIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-187",

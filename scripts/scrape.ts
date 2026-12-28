@@ -209,6 +209,7 @@ import {scrapeMuruzabal} from './scrapers/muruzabal';
 import {scrapeNavascues} from './scrapers/navascues';
 import {scrapeNazar} from './scrapers/nazar';
 import {scrapeOco} from './scrapers/oco';
+import {scrapeOdieta} from './scrapers/odieta';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1042,6 +1043,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           navascues:()=>scrapeNavascues(client,now,warn),
           nazar:()=>scrapeNazar(client,now,warn),
           oco:()=>scrapeOco(client,now,warn),
+          odieta:()=>scrapeOdieta(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
