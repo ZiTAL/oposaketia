@@ -37076,16 +37076,17 @@
     "name": "VIDÁNGOZ / BIDANKOZE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31252",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "vidangoz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Vidángoz / Bidankoze udalerrirako hogeita zortzi babesle-izen zehatzekin: VIDÁNGOZ, VIDANGOZ, BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ, AYUNTAMIENTO DE VIDANGOZ, AYUNTAMIENTO DE BIDANKOZE, UDALA DE VIDÁNGOZ, UDALA DE VIDANGOZ, UDALA DE BIDANKOZE, VIDÁNGOZKO UDALA, VIDANGOZKO UDALA, BIDANKOZEKO UDALA, VIDÁNGOZ / BIDANKOZE, VIDÁNGOZ/BIDANKOZE, VIDANGOZ / BIDANKOZE, VIDANGOZ/BIDANKOZE, BIDANKOZE / VIDÁNGOZ, BIDANKOZE/VIDÁNGOZ, BIDANKOZE / VIDANGOZ, BIDANKOZE/VIDANGOZ, AYUNTAMIENTO DE VIDÁNGOZ / BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ/BIDANKOZE, AYUNTAMIENTO DE VIDANGOZ / BIDANKOZE, AYUNTAMIENTO DE VIDANGOZ/BIDANKOZE, AYUNTAMIENTO DE BIDANKOZE / VIDÁNGOZ, AYUNTAMIENTO DE BIDANKOZE/VIDÁNGOZ, AYUNTAMIENTO DE BIDANKOZE / VIDANGOZ eta AYUNTAMIENTO DE BIDANKOZE/VIDANGOZ. Hogeita zortzi kontsulta aktiboek eta hogeita zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerri honen erregistro historiko bat du (2014ko Juez de Paz titular eta suplentearen deialdia); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile VIDÁNGOZ bilatzeak 13 ohar eman zituen, guztiak 2004-2009ko plantilla organikoko onarpenak (ez hautaketa-deialdiak), eta VIDANGOZ, BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ edo AYUNTAMIENTO DE VIDANGOZ argitaratzaile-bilaketek eta izenburuko VIDÁNGOZ bilaketak ez zuten hautaketa-deialdirik eman. Udal webguneak eta egoitza elektronikoak ez dute enplegu-zerrenda bereizi errepikagarririk eta egoitzako robots.txt-ak iragarki-taula baztertzen du; aurreko 2026-12-04ko berrikuspena priorReview eremuan gordetzen da. `vidangoz` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Vidángoz / Bidankoze"
     ],
@@ -37098,10 +37099,506 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04T12:45:58Z",
-      "url": "https://ayuntamientodevidangoz.es/",
-      "outcome": "official-site-reviewed-no-municipal-call-verified",
-      "note": "The site identifies itself as the official Vidángoz/Bidankoze municipal website and links its electronic office. Its homepage (HTTP 200; SHA-256 a1013b32405f00c726e08eb1a8d9b8bf92ef8b5b777dcfa207e533f75987eecd), Bandos page (HTTP 200; SHA-256 b8500418563204c0a3d63ae017f0ac9ddf85330899add128976e89006307d356), Boletines page (HTTP 200; SHA-256 7dc3fd4871c56cdff960a7c78f4ea9e12c2b01d03c2a843df68ef77436550136) and public page sitemap (HTTP 200; SHA-256 524abb09675569c688455268a40dcf053a0f2158089426049c4c61eea3e5b1f0) were retrieved directly with HTTPS certificate validation. The visible Bandos page has no staff-selection call, Boletines says it is under construction, and the sitemap lists 26 static pages without an employment section. The municipal robots.txt (HTTP 200; SHA-256 cbbd70e80c866d15e8f3d7c30bb3dfe75ddb95a0f2960b204dc1401c88f83dc8) permits these public paths. The linked electronic office at https://vidangoz-bidankoze.sedelectronica.es/info.0 has robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) that disallows the notice board, which was not crawled. The official BON staffing-plan notice https://bon.navarra.es/es/anuncio/-/texto/2026/28/76 documents a vacancy, not a selection call with application bases. No municipal staff call paired with its official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this bounded review does not establish absence of vacancies or complete coverage."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "vidangoz"
+      ],
+      "priorReview": "2026-12-04T12:45:58Z (official-site-reviewed-no-municipal-call-verified; url https://ayuntamientodevidangoz.es/): The site identifies itself as the official Vidángoz/Bidankoze municipal website and links its electronic office. Its homepage (HTTP 200; SHA-256 a1013b32405f00c726e08eb1a8d9b8bf92ef8b5b777dcfa207e533f75987eecd), Bandos page (HTTP 200; SHA-256 b8500418563204c0a3d63ae017f0ac9ddf85330899add128976e89006307d356), Boletines page (HTTP 200; SHA-256 7dc3fd4871c56cdff960a7c78f4ea9e12c2b01d03c2a843df68ef77436550136) and public page sitemap (HTTP 200; SHA-256 524abb09675569c688455268a40dcf053a0f2158089426049c4c61eea3e5b1f0) were retrieved directly with HTTPS certificate validation. The visible Bandos page has no staff-selection call, Boletines says it is under construction, and the sitemap lists 26 static pages without an employment section. The municipal robots.txt (HTTP 200; SHA-256 cbbd70e80c866d15e8f3d7c30bb3dfe75ddb95a0f2960b204dc1401c88f83dc8) permits these public paths. The linked electronic office at https://vidangoz-bidankoze.sedelectronica.es/info.0 has robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) that disallows the notice board, which was not crawled. The official BON staffing-plan notice https://bon.navarra.es/es/anuncio/-/texto/2026/28/76 documents a vacancy, not a selection call with application bases. No municipal staff call paired with its official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this bounded review does not establish absence of vacancies or complete coverage.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twenty-eight exact sponsor labels VIDÁNGOZ, VIDANGOZ, BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ, AYUNTAMIENTO DE VIDANGOZ, AYUNTAMIENTO DE BIDANKOZE, UDALA DE VIDÁNGOZ, UDALA DE VIDANGOZ, UDALA DE BIDANKOZE, VIDÁNGOZKO UDALA, VIDANGOZKO UDALA, BIDANKOZEKO UDALA, VIDÁNGOZ / BIDANKOZE, VIDÁNGOZ/BIDANKOZE, VIDANGOZ / BIDANKOZE, VIDANGOZ/BIDANKOZE, BIDANKOZE / VIDÁNGOZ, BIDANKOZE/VIDÁNGOZ, BIDANKOZE / VIDANGOZ, BIDANKOZE/VIDANGOZ, AYUNTAMIENTO DE VIDÁNGOZ / BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ/BIDANKOZE, AYUNTAMIENTO DE VIDANGOZ / BIDANKOZE, AYUNTAMIENTO DE VIDANGOZ/BIDANKOZE, AYUNTAMIENTO DE BIDANKOZE / VIDÁNGOZ, AYUNTAMIENTO DE BIDANKOZE/VIDÁNGOZ, AYUNTAMIENTO DE BIDANKOZE / VIDANGOZ and AYUNTAMIENTO DE BIDANKOZE/VIDANGOZ. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 121b68e1c61d81ed291c9349f37d8fdb126cd7be602d01fa8322ef7b4aab9d08 and main all-time SHA-256 32e5d99ffa06cdd08aa55bff435654c56d97bf59af5eadacd127173f52e07a87); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring vidangoz source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Vidángoz / Bidankoze or Vidángozko/Bidankozeko Udala identity, rejects the Junta General del Valle de Roncal, Mancomunidad de Residuos Sólidos Esca-Salazar, Burgui/Burgi, Garde, Isaba/Izaba, Ezcároz/Ezkaroze, Urzainqui/Urzainki, Navascués/Nabaskoze, other municipalities, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/vidangoz.test.ts, and covers only future IVAP-published calls under those twenty-eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row for this municipality: \"Convocatoria elección Juez Paz titular y sustituto en Vidangoz.\" sponsored by \"AYUNTAMIENTO DE VIDANGOZ\" with catalog window 04/07/2014-21/07/2014. Its IVAP detail page returned HTTP 200 (SHA-256 8def492946563289361d46f369ed0bf0d426be7d8906e9bd376cf547fd7edb3e) and official data XML returned HTTP 200 (SHA-256 d04ea8967d0fcdb91a262998c78a8bea96175d4528525fb97187a08866939504): presencial applications at municipal offices, place \"Juez Paz titular y sustituto.\", empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and calendar fields, and a blank vacancy-count field. BON 2014/129/74 (published 3 July 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad; sampled SHA-256 73a11a6b0df311e7d8ce603173613c8b043b19573b757512a3df7d04f92e0c49; code L1409416) is titled \"Vacante de Juez de Paz\", signed 25 June 2014 by Alcalde Alberto Mainz Urzainqui and establishes fifteen business days from BON publication to apply at the municipal offices; it publishes no selection syllabus or academic/linguistic requirements. It is a historical closed public-office call, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned thirteen notices for organizer VIDÁNGOZ (sampled SHA-256 71004dcf481e42baf1f4462458e65ead1b0da5418fa3db21ed681dcbebc7cc45): all historical 2004-2009 plantilla orgánica approval notices, not selection calls (notice details in bonSearch). Organizer VIDANGOZ without the accent also returned thirteen plantilla orgánica notices (sampled SHA-256 15e1eb24eb7aee4612a3d66482d073ea5995ad8837a0bfcfecf23a271349ee95), while organizer BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ and AYUNTAMIENTO DE VIDANGOZ returned zero (sampled SHA-256 c6a0000c768fe6ab69e8e27b000d0136e2ec1a56c01902f96ff8ad29931637b7, fa211667eefb9552071f2938ec9fc24441cfbf5ab997688190771976a99eb8d7 and abbb2ff723564832067aecf928dc0fc2fb807d07d9e7ceb2d65d714063dee113), and title VIDÁNGOZ returned zero (sampled SHA-256 08a73e6bdd909b4d8dd1dc7ea67feb802506b7ad616ee912eee7643c2ec3c0a5). BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. No current or open municipal staff selection call was found. The prior 2026-12-04T12:45:58Z review is preserved in priorReview: the municipal site https://ayuntamientodevidangoz.es/ (homepage SHA-256 a1013b32405f00c726e08eb1a8d9b8bf92ef8b5b777dcfa207e533f75987eecd; Bandos SHA-256 b8500418563204c0a3d63ae017f0ac9ddf85330899add128976e89006307d356; Boletines under construction SHA-256 7dc3fd4871c56cdff960a7c78f4ea9e12c2b01d03c2a843df68ef77436550136; page sitemap SHA-256 524abb09675569c688455268a40dcf053a0f2158089426049c4c61eea3e5b1f0; robots.txt SHA-256 cbbd70e80c866d15e8f3d7c30bb3dfe75ddb95a0f2960b204dc1401c88f83dc8) has no separate employment listing, and the linked electronic office https://vidangoz-bidankoze.sedelectronica.es/info.0 has robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) that disallows the notice board, which was not crawled; the prior BON 2026/28/76 staffing-plan notice documents a vacancy, not a selection call with application bases. Vidángoz / Bidankoze becomes connected-partial and this review does not establish complete municipal employment coverage or the absence of municipal vacancies.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "121b68e1c61d81ed291c9349f37d8fdb126cd7be602d01fa8322ef7b4aab9d08",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "32e5d99ffa06cdd08aa55bff435654c56d97bf59af5eadacd127173f52e07a87",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "121b68e1c61d81ed291c9349f37d8fdb126cd7be602d01fa8322ef7b4aab9d08",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "32e5d99ffa06cdd08aa55bff435654c56d97bf59af5eadacd127173f52e07a87",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c896c2173bdc4b879a7ae6cce1b42c0b66a7c53275ea8390441f06e27e41b85f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "baebd18b5c6734df5846103cb31b50068fa229a091d477ea538239a91e73f647",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a2156abcb84e9bfd46beb8f9fcc1dfb547d531f10b1cc2d2378398c101d38a98",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "396790631ac0fbb86566f9b62790b2cde9ef30e649c2811f6d0d6eedbd059b56",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "668a85f417c8e4948f8f99699be272acaa0d9df7c023a47d3c132da5c4931432",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "827c61c25e8760f9681c7d7e34be64d674f32c4dbe41b066cde777414f8c86fe",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b56915110d360c0ed7a457b797813efcc126cb7c53d5a27b3c454d5fceb0a2bd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a9231eda2c0e1164ac96813091c72a20bd4b48ce96acb1f30e1dde59c8fee475",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "14330a366af928bff123e7bd92c4b0775aa62b9f315cbf0b6d08828749f74abf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "85fd4f459c2ce0af0965590849c15399df7d55b9693b7d01998c9c8efecbef6d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "dde6ab2ebb0baba6a13c28771f0999aab1f178ffaa6bec2ea7c11ce5746189fa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b6b197c6cef2c67a70239d4624e07f8fc64eb54f82055d8e7e858000970e8776",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0a27656d88f93b07b999f1cd2b6781b3d9e2828cc49d5ba8837dd3829ab37d98",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b4bf8bb765066bab3d0a610595c95b4ae9663f1bcd41a30862b4ce164d5c7d05",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cf5eee52290bc4b26ad90e50ca3a2fe73a453b6eb5b0ba5b281c4b72b9e1447a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "96b468f4cbaddc91a8f21c039bfbfd2cf8ae1306efc4f14021783ab1ddd08d34",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDÁNGOZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "256ccdd97d084e7470a1f776ed7a608f127964d7309f39ef7b140c844279256b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ef77387b52efe5ecebd98c8d43def9adb3f20cf0edefcc6d798da20e733adf79",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDANGOZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "001c4b620e520ea27a49c21d5292f624b35fd9a58364c8667ab0ed9162ac42cc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "562f04590cfd25536d526e22eaf8da8abd03e32f871b7d8ae55bd50d5bacbb4a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDANKOZEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "73c3aed32561b83668f07379af9aa89ee27f5259b6f987298cd45a7965040921",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "49d7fe340bf80489e519cbc2234685a91541813bc3b137996ee0ffa69f05645e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDÁNGOZ / BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ%20%2F%20BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "089fccf58298a47529c8673d254da22a6752f6aa5c6ef34187a0ca4cca2b098d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ%20%2F%20BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a128c31b1902432f727a5aa4196176ad772ecaab46d56eb98fe3e10aa24e9d5e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDÁNGOZ/BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ%2FBIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6e7707aa7daf688dff556c4edcbfa2ca91fdfc6379a20f2daf201f9b242b650d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ%2FBIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f4e4b79b57b38ee72ae64da9b67c91e6f248e7fb5b64ac5453e0a8e640b0f769",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDANGOZ / BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZ%20%2F%20BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "092e8e759fade2d5adc5abf3722c6d9e00d1137dba275993216c3a3a49c433de",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZ%20%2F%20BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9478569063b75988a1fb110339be8a74b7f7b64c6d4bab018f7201cae7ba6297",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VIDANGOZ/BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZ%2FBIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "26ad108c99b2315415fa903a029e3b7b7aa50c412b248d16084b66329ec422cc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VIDANGOZ%2FBIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7e2d9396b4b23e932b2cd0ae6bf048154070682b98c37db77fa90d8810a21d98",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDANKOZE / VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%20%2F%20VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "934e570cbee139e13379264b3ecbc9240fc6745427b60019f09f274655f84b98",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%20%2F%20VID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "66baec83fee52d83d741419b2c4e8935a9ba7660fd975cc342f8f10edd4bc4b6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDANKOZE/VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%2FVID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e9283d18f41b04179f7349f295a3aa9ee130d87a3539fbcbc76aa4c50a039f00",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%2FVID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "103aec056a3e36992fff87b63daf77b568bbd57f119305c6cfbbc06378783d0d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDANKOZE / VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%20%2F%20VIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6e22d317c2f760d8d30f79ffc8132292ae24d288f516fa98cef4a5d6ad492406",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%20%2F%20VIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "20fbca19f4277982f1125a468da2c866e22a2839f95a9e084b189a3f5bf4d6cc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDANKOZE/VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%2FVIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6317beb2c9a41f7b00651b9348d4507d5ebe752d2db0d9917c40efd1412c4aa1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDANKOZE%2FVIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5dea4de749293c8c69b71f4672433bbe484afc1483c5485ffa1b5655c47467a7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VIDÁNGOZ / BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VID%C3%81NGOZ%20%2F%20BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3bf4b7b9e16c00c3d1e5fc12394f0bdb75d494d6e2a4401f4dacb234f99c5c8e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VID%C3%81NGOZ%20%2F%20BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2e424e8243edf8b9d6d2ee1d9f39412d5121ffb955f220c9191ff649feed7ca9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VIDÁNGOZ/BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VID%C3%81NGOZ%2FBIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "33899aeabed35c2eff16f019b8c8215b7177b874369bb3e7efd9f75eb19bef88",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VID%C3%81NGOZ%2FBIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "75b5e1f5a50876cfbba41ab8cc8e057ea5bf4ee4fa645e620a4096e7b0787f4c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VIDANGOZ / BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VIDANGOZ%20%2F%20BIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bfa24301acd6d82cbe4e9d62e6ed591b0986617e512caed7384ce821cb14ba72",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VIDANGOZ%20%2F%20BIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "333108d828dcefce473dd59ad747fab67e4cc40e076b00e67a31c4ba51378c2d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VIDANGOZ/BIDANKOZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VIDANGOZ%2FBIDANKOZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fb7d8b61023117e34e78b65c991d39b3ff109a73228d64920efda6f09e0ddfbb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VIDANGOZ%2FBIDANKOZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dfc64f736baaded2eb3fedde211bb1f7969002de1c0723ab877863ea1c90d1d2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDANKOZE / VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%20%2F%20VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "97a0b21907455136acbcda71598ab67b3be1070858cda06b6abc39fa7fc60f81",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%20%2F%20VID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f4269220999b6f22f65ee611c48d401306e34955c2ec1b1e6b17e2cfd469b044",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDANKOZE/VIDÁNGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%2FVID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "df5799bb9d61841898a954cb2c40b47d2eced0b42eaec2b803c10d8cf892ab43",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%2FVID%C3%81NGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "51517cae4235d0360486ea3ba7943f7038312f055fdf764c390d52adb00e6504",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDANKOZE / VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%20%2F%20VIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a9f5239d2ec327d39c7b5dfa6abc8b610ae73743b24533e8070d091291008068",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%20%2F%20VIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b7f8a8e69f5e6061599608b5bf53ad523bca3e46529027322097f1dff4f28c1c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDANKOZE/VIDANGOZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%2FVIDANGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0ed271f62c640385a629bc931fb1660c5a81c6701d73face5f50d1a811c45e4c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDANKOZE%2FVIDANGOZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c9df39e4c2ef9458e2c3c76141039887e073c8aec44220ce76cff26fcc400197",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Convocatoria elección Juez Paz titular y sustituto en Vidangoz.",
+          "sponsor": "AYUNTAMIENTO DE VIDANGOZ",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-eleccion-juez-paz-titular-y-sustituto-en-vidangoz/webivap00-a2enpleg/es/",
+          "detailSha256": "8def492946563289361d46f369ed0bf0d426be7d8906e9bd376cf547fd7edb3e",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_vidangoz_jdepaz/es_def/data/es_r01dpd0146faee3a2a15862e2419b54bd97e49919",
+          "dataSha256": "d04ea8967d0fcdb91a262998c78a8bea96175d4528525fb97187a08866939504",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/129/74",
+          "bulletinSha256": "73a11a6b0df311e7d8ce603173613c8b043b19573b757512a3df7d04f92e0c49",
+          "noticeCode": "L1409416",
+          "publishedAt": "2014-07-03",
+          "startDate": "2014-07-04",
+          "endDate": "2014-07-21",
+          "note": "Historical closed Juez de Paz titular and sustituto public-office call, not a municipal staff selection call. Open-data catalog window 04/07/2014-21/07/2014 with a blank vacancies field; BON 2014/129/74 was published 3 July 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Vacante de Juez de Paz\", signed 25 June 2014 by Alcalde Alberto Mainz Urzainqui and invoking Ley Orgánica 6/1985 del Poder Judicial and Reglamento 3/1995 de los Jueces de Paz; it allows fifteen business days from BON publication to apply at the municipal offices and publishes no selection syllabus or academic/linguistic requirements. The IVAP data XML specifies presencial application at municipal offices, place \"Juez Paz titular y sustituto.\", and empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and calendar fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 13,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "71004dcf481e42baf1f4462458e65ead1b0da5418fa3db21ed681dcbebc7cc45",
+        "titleSearchSha256": "08a73e6bdd909b4d8dd1dc7ea67feb802506b7ad616ee912eee7643c2ec3c0a5",
+        "plainOrganoResults": 13,
+        "plainOrganoSearchSha256": "15e1eb24eb7aee4612a3d66482d073ea5995ad8837a0bfcfecf23a271349ee95",
+        "bidankozeOrganoResults": 0,
+        "bidankozeOrganoSearchSha256": "c6a0000c768fe6ab69e8e27b000d0136e2ec1a56c01902f96ff8ad29931637b7",
+        "ayuntamientoOrganoResults": 0,
+        "ayuntamientoOrganoSearchSha256": "fa211667eefb9552071f2938ec9fc24441cfbf5ab997688190771976a99eb8d7",
+        "ayuntamientoPlainOrganoResults": 0,
+        "ayuntamientoPlainOrganoSearchSha256": "abbb2ff723564832067aecf928dc0fc2fb807d07d9e7ceb2d65d714063dee113",
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/72/74",
+            "sha256": "fdac8c21f26943cf7f5d3f2e2345634c107f3582671a8c5af5f7ca60f1b48052",
+            "noticeCode": "L0916075",
+            "note": "Published 12 June 2009; definitive approval of the 2009 plantilla orgánica; lists a shared Secretary post for the Agrupación de Burgui, Garde y Vidángoz with provision by concurso oposición; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/19/97",
+            "sha256": "79831dd4112a0e69e0867cbcc994d7cad4dd0d007093f6f8c504b991f6a8230b",
+            "noticeCode": "L0901166",
+            "note": "Published 13 February 2009; initial approval of the 2009 plantilla orgánica, exposed for fifteen days; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/121/122",
+            "sha256": "706a794efc26b421dfc76b146d4ec97727bd57a76d30baea085e3769e29c5f91",
+            "noticeCode": "L0813480",
+            "note": "Published 3 October 2008; definitive approval of the 2008 plantilla orgánica modification; lists a shared Secretary post for the Agrupación de Ayuntamientos de Burgui-Garde y Vidángoz; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/92/45",
+            "sha256": "2dc1fa77610891ebc52966ca409b1803b48dcdff51708144776146f7f63d09d6",
+            "noticeCode": "L0810352",
+            "note": "Published 28 July 2008; initial approval of the 2008 plantilla orgánica modification; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/46/66",
+            "sha256": "22b48900699bbc4b791df8217504251257d6e5211a66ca511a2f1db377cb6dd1",
+            "noticeCode": "L0804404",
+            "note": "Published 11 April 2008; approval of the 2008 plantilla orgánica; lists a shared Secretary post for the Agrupación de Burgui, Garde y Vidángoz; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/15/60",
+            "sha256": "508efe76b00c2fb7d839539a4f316476eede36dec94c7e2c3fa7db4749590365",
+            "noticeCode": "L0800791",
+            "note": "Published 1 February 2008; initial approval of the 2008 plantilla orgánica; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/73/56",
+            "sha256": "5b4f71f294f7ca214e14bb28a96d35312a081d9f588e498eec8a2926bd7a03c9",
+            "noticeCode": "L0707890",
+            "note": "Published 13 June 2007; approval of the 2007 plantilla orgánica; lists a shared Secretary post for the Agrupación de Ayuntamientos de Burgui, Garde y Vidángoz; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/38/40",
+            "sha256": "fa0039ed900c6aadbdbfe51f06384556c407b0665abee316a4e2e88914f77635",
+            "noticeCode": "L0702669",
+            "note": "Published 28 March 2007; initial approval of the 2007 plantilla orgánica; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/56/46",
+            "sha256": "4b8756d6623e5e8735984a9434e81a9eb06d73adfaf9900b0debe04daf45cd3c",
+            "noticeCode": "L0606211",
+            "note": "Published 10 May 2006; approval of the 2006 plantilla orgánica; lists a shared Secretary post grouped with Burgui and Garde; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/18/43",
+            "sha256": "f8e3ce82822bda8bfa598b8c7591288ab9351b1e0ce15fefe4cafed1a6c18348",
+            "noticeCode": "L0601449",
+            "note": "Published 10 February 2006; initial approval of the 2006 plantilla orgánica; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/89/27",
+            "sha256": "11eb654b5a21d0a899f041948e492ecbc1c4f61e0ab9d030bfb451c186d07c2c",
+            "noticeCode": "L0515107",
+            "note": "Published 27 July 2005; approval of the 2005 plantilla orgánica; lists a shared Secretary post grouped with Burgui and Garde; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/65/36",
+            "sha256": "7bb2b61c59dd6a971d9c008ae62ab9d929d9e9ce3d584054563fa36a2bb94148",
+            "noticeCode": "L0512167",
+            "note": "Published 1 June 2005; initial approval of the 2005 plantilla orgánica; staff-template notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/85/21",
+            "sha256": "e840075aa07a20ac52edd16aa3abdcd611f4322416ba530f753c47d9f0e44a9c",
+            "noticeCode": "L0409724",
+            "note": "Published 16 July 2004; approval of the 2004 plantilla orgánica; lists a shared Secretary post grouped with Burgui and Garde; staff-template notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens; SHA-256 values are sampled snapshots. Organizer VIDÁNGOZ returned 13 historical 2004-2009 plantilla orgánica approval notices, not selection calls, and organizer VIDANGOZ without the accent returned the same 13 notices; organizer BIDANKOZE, AYUNTAMIENTO DE VIDÁNGOZ and AYUNTAMIENTO DE VIDANGOZ returned zero, and title VIDÁNGOZ returned zero. The historical 2014 Juez de Paz call recorded in officialHistoricalCalls is BON 2014/129/74 (L1409416) in section 2.2, outside the 1.2.2/2.1 classification. The prior review recorded BON 2026/28/76 as a staffing-plan notice documenting a vacancy, not a selection call with bases."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2520000",
+      "directorySha256": "fba8aea3f0152693ee44bc8a79d03216db1de6926ed5eb6d4ed988d64ce9e5de",
+      "municipalHomepageUrl": "https://ayuntamientodevidangoz.es/",
+      "municipalHomepageSha256": "a1013b32405f00c726e08eb1a8d9b8bf92ef8b5b777dcfa207e533f75987eecd",
+      "municipalRobotsUrl": "https://ayuntamientodevidangoz.es/robots.txt",
+      "municipalRobotsSha256": "cbbd70e80c866d15e8f3d7c30bb3dfe75ddb95a0f2960b204dc1401c88f83dc8",
+      "electronicOfficeUrl": "https://vidangoz-bidankoze.sedelectronica.es/info.0",
+      "electronicOfficeRobotsUrl": "https://vidangoz-bidankoze.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt disallows the notice board and linked-document paths; the notice board was not requested. The prior 2026-12-04 review recorded no municipal staff call verified and the 2026 BON staffing-plan notice https://bon.navarra.es/es/anuncio/-/texto/2026/28/76 (SHA-256 45d7474b18baad4b85f81b0d6d139b747827da20dc37c9fbd7ec0854023ef9cf) as a vacancy notice, not a selection call with application bases."
     },
     "employmentSourceReview": {
       "checkedAt": "2026-12-03",
@@ -37129,7 +37626,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Live audit of 2559 catalogue calls against all 895 inventory entities found no Vidángoz match. Name matching can miss calls or confuse publishers with employers; zero matches do not prove absence of municipal vacancies."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VID%C3%81NGOZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-253",
