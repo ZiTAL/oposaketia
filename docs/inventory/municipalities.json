@@ -27580,16 +27580,17 @@
     "name": "ORONZ / ORONTZE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31198",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "oronz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Oronz / Orontze udalerrirako hamabi babesle-izen zehatzekin: ORONZ, ORONTZE, ORONZ / ORONTZE, ORONZ/ORONTZE, AYUNTAMIENTO DE ORONZ, AYUNTAMIENTO DE ORONTZE, AYUNTAMIENTO DE ORONZ / ORONTZE, AYUNTAMIENTO DE ORONZ/ORONTZE, ORONTZEKO UDALA, ORONZKO UDALA, UDALA DE ORONZ eta UDALA DE ORONTZE. Hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Oronz aipatzen duen erregistro historiko bat du: 2016ko Juez de Paz titular deialdi itxia (AYUNTAMIENTO DE ORONZ, 2016-01-23tik 2016-02-09ra, BON 2016/14/86, L1600018); ez da udal-langileen hautaketa-deialdia eta ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile ORONZ eta ORONTZE bilatuta 9 plantilla organikoko ohar udalerrikoak daude (2006-2009, ez hautaketa-deialdiak) eta Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz erakunde bereiziaren 5 ohar (tartean 2022/247/80 egonkortze-deialdia); ez dira udalerrikoak. Udal webguneak (www.oronz.com) ez du enplegu-zerrenda bereizi errepikagarririk eta webgune partekatua (www.valledesalazar.com) Junta General del Valle de Salazar erakundearena da; egoitza elektronikoak Cloudflare 403 itzultzen du. `oronz` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Oronz / Orontze"
     ],
@@ -27602,10 +27603,327 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T06:39:26Z",
-      "url": "https://www.oronz.com/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry confirms Oronz / Orontze (code 1980000) and lists the shared www.valledesalazar.com website (HTTP 200). The municipal site's legal notice identifies the Ayuntamiento de Oronz as owner. Its home, Ayuntamiento page, and WordPress page and news sitemaps returned HTTP 200; no municipal employment or selection page was found in those published links. The site's electronic-office link, oronz.tecsoluciones.es/sede-portal/home, returned HTTP 403, so its notice board and selection documents were not inspected. HTTPS requests to the shared Salazar Valley site failed at the proxy. BON 2022/247/80 publishes selection bases for the Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz, a distinct calling entity, not an Oronz municipal call. No separate Oronz staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review neither proves an absence of vacancies nor exhausts the BON archive."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "oronz"
+      ],
+      "priorReview": "2026-12-02T06:39:26Z (no-municipal-call-verified; url https://www.oronz.com/): The Navarra local-entity registry confirms Oronz / Orontze (code 1980000) and lists the shared www.valledesalazar.com website (HTTP 200). The municipal site's legal notice identifies the Ayuntamiento de Oronz as owner. Its home, Ayuntamiento page, and WordPress page and news sitemaps returned HTTP 200; no municipal employment or selection page was found in those published links. The site's electronic-office link, oronz.tecsoluciones.es/sede-portal/home, returned HTTP 403, so its notice board and selection documents were not inspected. HTTPS requests to the shared Salazar Valley site failed at the proxy. BON 2022/247/80 publishes selection bases for the Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz, a distinct calling entity, not an Oronz municipal call. No separate Oronz staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review neither proves an absence of vacancies nor exhausts the BON archive.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels ORONZ, ORONTZE, ORONZ / ORONTZE, ORONZ/ORONTZE, AYUNTAMIENTO DE ORONZ, AYUNTAMIENTO DE ORONTZE, AYUNTAMIENTO DE ORONZ / ORONTZE, AYUNTAMIENTO DE ORONZ/ORONTZE, ORONTZEKO UDALA, ORONZKO UDALA, UDALA DE ORONZ and UDALA DE ORONTZE. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 79481b97e0f543ecb8c07691d42fc79eb237ea84c1d6b132838497ef2713db2e, main all-time SHA-256 a8b45d08d6d4a47159ee7bfd2b4fda561e1efeff3661a08e92136d89d587f856); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring oronz source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Oronz or Orontzeko/Oronzko Udala identity, rejects the Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz, Ezcároz / Ezkaroze, Jaurrieta, Junta General del Valle de Salazar, Mancomunidad de Servicios Sociales Salazar-Navascués, Mancomunidad de Residuos Sólidos Esca-Salazar, Mancomunidad de Aguas Arratoz, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/oronz.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal/shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one row mentioning Oronz: the historical closed 2016 Juez de Paz titular call (AYUNTAMIENTO DE ORONZ, 23 January to 9 February 2016; IVAP detail SHA-256 7ef1c1f82bcf6484ae18b7db29d1c3098cbad41664b4f2b2bdfd385267b587a8, data XML SHA-256 b6a2acf7244901788d82198471161e83464845f079178d444fc522721394960f, BON 2016/14/86 code L1600018 with dynamic page SHA-256 b57458756e37e2c11fb5cbe5c622d6615afc3fc6cdcf541c84d5539f690deb40; 1 vacancy, presencial applications at municipal offices within fifteen business days from BON publication, no academic/language/syllabus requirements). It is historical and closed, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 11 organizer results for ORONZ (sampled SHA-256 bd2790eba8d101699c97a60ef08ffd1ae67648c99434a5a80018994ac8dfb376) and 4 for ORONTZE (sampled SHA-256 3fba7b81a61f609fa3f3e1617364d3bfdc59278b18c933c10efc21d0215fb13a), yielding 9 distinct municipal plantilla orgánica notices from 2006-2009 (none a selection call) plus 5 notices of the separate Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz (including 2022/92/99 public employment offer, 2022/247/80 stabilization call and 2023/213/63 appointment); title searches returned 1 result for ORONZ (the separate Agrupación 2022/247/80, sampled SHA-256 d323f1b66bb2900bd18110a109e76ce0ab9438b1727a023bbb8e8d71ff7f6fda) and 0 for ORONTZE (sampled SHA-256 d2f3e9ab3f4f6309f48af47e8a0e7f4b7f979a206d83bfae7cd3784f15259031), so municipal title results are 0. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Oronz / Orontze as simple municipality 1980000, mixed language zone, Sangüesa merindad, NIF P3119800E, 51 inhabitants, address C/Mayor 6 31451, phone 948890176, email ayuntamiento@oronz.com, website www.valledesalazar.com, titular Amaia Andueza Gastesi, secretary Maider Ureta Aizcorbe, attention in Ezcároz / Ezkaroze or Jaurrieta, and singular entity Oronz / Orontze 1980001. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 0364e55e9a51c7d760f637b030aa3cab642d1815add16904f2c03346742e5ee2) and confirms Oronz / Orontze as a simple municipality with NIF P3119800E, phone 948890176, address C/Mayor 6, postal code 31451, email ayuntamiento@oronz.com, website www.valledesalazar.com and 51 inhabitants. The municipal website https://www.oronz.com/ returned HTTP 200 (SHA-256 eca26e7720e50c367bf3eec22492764712066cb8cb6552b9c50162f5ae239289), its robots.txt returned HTTP 200 (SHA-256 bd3fd579f9a492c3eb60030674d37eadb744536c9f90394f323e1a7f5ef91c9b) and allows public crawling, its WordPress sitemap returned HTTP 200 (SHA-256 ad5890f7813dd68f2b0ae2557ac99f1131751b7e470b3d1d0f88cdbe7f69354e), pages API returned 26 pages (SHA-256 7cc0162af80fb6425d1d5c6737fda84bef6f6fd5705cb564b35997827d61d447), posts API returned 3 posts (SHA-256 391ed79b688ad9a6c03bdb61b04abd6e80fa6bdeeb07bc668b88b9f01076c670) and the noticias sitemap listed 4 news items (SHA-256 a8d34d82be74da5948b4c90e3f724ba4806dde69a123c0f17b46c17fc323fffc), none a municipal employment or selection page; WordPress searches for convocatoria, seleccion, oposicion and bolsa returned no results and empleo returned only the separate Mancomunidad de Servicios Sociales Salazar-Navascués page, so no municipal-website scraper is added. The shared Salazar Valley site https://www.valledesalazar.com/ now returned HTTP 200 over both HTTP and HTTPS (SHA-256 c22923d960d25ae84874945def84f84ce6d70062f61e7f572fccf031511470f0) and belongs to the valley/Junta General del Valle de Salazar; its Proceso de estabilización and Oficial Administrativo/a pages concern separate Junta General calls and its Oronz page is tourist information, not a municipal employment listing. The electronic office https://oronz.tecsoluciones.es/sede-portal/home returned HTTP 403 with a Cloudflare challenge, so its notice board and selection documents were not inspected; its robots.txt returned HTTP 200 (SHA-256 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add) and allows general crawling while disallowing AI training bots, and no board scraper is added. The prior 2026-12-02 review is preserved in priorReview. Oronz / Orontze becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "79481b97e0f543ecb8c07691d42fc79eb237ea84c1d6b132838497ef2713db2e",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "a8b45d08d6d4a47159ee7bfd2b4fda561e1efeff3661a08e92136d89d587f856",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ORONZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "79481b97e0f543ecb8c07691d42fc79eb237ea84c1d6b132838497ef2713db2e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a8b45d08d6d4a47159ee7bfd2b4fda561e1efeff3661a08e92136d89d587f856",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3bb2c4640ab442b263da9044b970075c1e39016fe5a1d2d8b7d534691373c87b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6fb8450455839aa0e7e27e0d5394d721a5af590d74564fff47860aa64e1e1404",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORONZ / ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ%20%2F%20ORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ffbf5ed6c3c6ead57750bfd8c983da65d28e716f4802a874f603503f982a22a1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ%20%2F%20ORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e408f9242111c2b053f7f52f79ba753343428e4876d392830b95f663fa21161f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORONZ/ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ%2FORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "580e765acea8f82521b978192e804657101794fb707d1784ac42db62a1f83c7a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ%2FORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d99835fc72b382cfa569d04470d7337327204b597055dc443cbb87d0035a2991",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORONZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2611626a3d6956110bf2a11fe0789901ea2fd9fbe2cc1f65ff79ce2c4a2e8014",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7689a3546bfcfe4567741085100d38d7723687b6f1d637ff2f3a6dcd2a3bafc8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "37c8bb9f3c141e7b187a7e1e24379549c5ae3f24139cbd3261a33fbdcf0fae42",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "84f97475d0f647ee24d6ee5983d3ac129102d73fb1f08c5f2d7c8a74894c65a8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORONZ / ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONZ%20%2F%20ORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "639673169bcb3b7d63ad7786c67bcd45d8e2db4e59a88b4cb2caade826794a79",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONZ%20%2F%20ORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "db4b6de5165a5947654b11809224484b2f69ccce231b61ab5c69bc6976959add",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORONZ/ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONZ%2FORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "70a5aca0621309c01d4a0b1d2478b7f5bd6ca02a0250e32d5a7bd6dad1b66530",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORONZ%2FORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "beff6372203138c6c5bce14c3588b678ee6de17835042b40193b4d4240b28722",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORONTZEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONTZEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e386cf7c9e45b6f86e90fc29f81cbeb6b45a5a3b5a18e319779a028b89eedd40",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONTZEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "03203cb3bf675d99bcddf1d27d316b940eebc3b9475f10f4c6562381c720bce3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORONZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b7da820ec8658f634309950796bf2cafd84c4e11eb375549ab7d716bc270c6b5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0c4f015cdd9d35fbcf7af1faefafba554090a3e2d84b33b55535bafa5317680b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ORONZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "218ce6930bd77410bd517ef32e9fa67ebbd19492577cde9b3e1e1dfaf1ea924d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORONZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "16624800984bb989fab37554e82599d2a1d821ff73e05c8b390ec87a2936ebd3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ORONTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORONTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5ee26980f95cd55e5e5f7e7e312020e725b1fb02506644fc7ca42c7fac68c981",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORONTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4c4fa7170686f2057709cd755e4330020735270d6f73f53277d30d50299db3ab",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular en Oronz",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-en-oronz/webivap00-a2enpleg/es/",
+          "detailSha256": "7ef1c1f82bcf6484ae18b7db29d1c3098cbad41664b4f2b2bdfd385267b587a8",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/oronz_juez_paz/es_def/data/es_r01dtpd152691edd61191b3384555992d9aa1b29d8",
+          "dataSha256": "b6a2acf7244901788d82198471161e83464845f079178d444fc522721394960f",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/14/86",
+          "bulletinSha256": "b57458756e37e2c11fb5cbe5c622d6615afc3fc6cdcf541c84d5539f690deb40",
+          "noticeCode": "L1600018",
+          "publishedAt": "2016-01-22",
+          "startDate": "2016-01-23",
+          "endDate": "2016-02-09",
+          "note": "Historical closed Juez de Paz titular call; the official Euskadi open-data row names AYUNTAMIENTO DE ORONZ as sponsor, 1 vacancy and a 2016-01-23 to 2016-02-09 window. IVAP data records presencial application at municipal offices within fifteen business days from the day after BON publication and empty qualification, other-requirements, linguistic-profile, topics and syllabus fields; the IVAP detail location label reads Oronoz while its title names Oronz and its sponsor is AYUNTAMIENTO DE ORONZ. The linked BON notice 2016/14/86 (code L1600018; published 22 January 2016; signed 31 December 2015 by Mayor Cecilia Pena Aznarez; dynamic page snapshot) announces the public call for Juez de Paz Titular under Ley Orgánica del Poder Judicial article 101 and Reglamento 3/1995 articles 5-7, with fifteen business days from the day after publication at municipal offices and no academic, language or exam-syllabus requirements. It is not a municipal staff selection call and no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 9,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "bd2790eba8d101699c97a60ef08ffd1ae67648c99434a5a80018994ac8dfb376",
+        "titleSearchSha256": "d323f1b66bb2900bd18110a109e76ce0ab9438b1727a023bbb8e8d71ff7f6fda",
+        "organizerQueries": [
+          {
+            "query": "ORONZ",
+            "results": 11,
+            "sha256": "bd2790eba8d101699c97a60ef08ffd1ae67648c99434a5a80018994ac8dfb376",
+            "separateEntityResults": 5
+          },
+          {
+            "query": "ORONTZE",
+            "results": 4,
+            "sha256": "3fba7b81a61f609fa3f3e1617364d3bfdc59278b18c933c10efc21d0215fb13a"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "ORONZ",
+            "results": 1,
+            "sha256": "d323f1b66bb2900bd18110a109e76ce0ab9438b1727a023bbb8e8d71ff7f6fda",
+            "separateEntityResults": 1
+          },
+          {
+            "query": "ORONTZE",
+            "results": 0,
+            "sha256": "d2f3e9ab3f4f6309f48af47e8a0e7f4b7f979a206d83bfae7cd3784f15259031"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/24/53",
+            "sha256": "b8671679b5c7b828ccaffefb4f64b91acce3dcd3166a46daed9f099142946080",
+            "noticeCode": "L0901779",
+            "organizer": "ORONZ/ORONTZE",
+            "note": "Definitive approval of the 2009 plantilla orgánica (initial approval published in bulletin 6 of 14 January 2009); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/6/46",
+            "sha256": "4568d7e5583cdd5c2504dc8a8c850264d770f904678831ac690d5308f80c7e7e",
+            "noticeCode": "L0819203",
+            "organizer": "ORONZ",
+            "note": "Initial approval of the 2009 plantilla orgánica (11 December 2008 session), exposed in Secretaría for fifteen business days; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/72/52",
+            "sha256": "fa7f2bdcf37cdc01f73b4133052e236f0851caeb26938aba60fae7b2de41d4a0",
+            "noticeCode": "L0808096",
+            "organizer": "ORONZ",
+            "note": "Definitive approval of the 2008 plantilla orgánica modification (initial approval published in bulletin 56 of 5 May 2008); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/56/44",
+            "sha256": "9740967eefe39812c573de9c540cc1e998cba6396f838de3a9cc58eb1b1c0b0a",
+            "noticeCode": "L0805695",
+            "organizer": "ORONZ",
+            "note": "Initial approval of the 2008 plantilla orgánica modification (10 April 2008 session), exposed for fifteen business days; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/27/65",
+            "sha256": "d38e9117a8612a2719f2a95877dc5bee0b7daeef14a807fbc75b592b0b4e63af",
+            "noticeCode": "L0802202",
+            "organizer": "ORONZ",
+            "note": "Definitive approval of the 2008 plantilla orgánica (initial approval published in bulletin 9 of 21 January 2008); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/9/59",
+            "sha256": "6ce6e6a0bd9b3772c79df02331d2f0de1f3c83dc18e63a4169619354d050a2fd",
+            "noticeCode": "L0719992",
+            "organizer": "ORONZ",
+            "note": "Initial approval of the 2008 plantilla orgánica (19 December 2007 session), exposed for fifteen business days; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/53/20",
+            "sha256": "bbefa226747e8b36428431750af85489ff964ac21eefd9b3fa23683ff2b48b5f",
+            "noticeCode": "L0705744",
+            "organizer": "ORONTZE",
+            "note": "Definitive approval of the 2007 plantilla orgánica following the initial approval published on 12 March 2007; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/31/52",
+            "sha256": "b81c438dff18ad2443d91162110076f21e4d5866f8b0db08b684d055628f6de7",
+            "noticeCode": "L0702088",
+            "organizer": "ORONTZE",
+            "note": "Initial approval of the 2007 plantilla orgánica (14 December 2006 session, modified 1 February 2007), exposed for fifteen business days; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/14/35",
+            "sha256": "d60f20934af324732b518c500cf84742849bce5e50c5f466be377ad95beb2d92",
+            "noticeCode": "L0600890",
+            "organizer": "ORONTZE",
+            "note": "Plantilla orgánica for 2006 approved by the Pleno on 19 December 2005; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer ORONZ returned 11 results: 6 municipal plantilla orgánica notices and 5 notices of the separate Agrupación de Ayuntamientos de Ezcároz, Jaurrieta y Oronz (2022/92/99 public employment offer for one 80% auxiliary administrative post, 2022/247/80 extraordinary stabilization concurso de méritos call, 2023/213/63 appointment of the successful auxiliary administrative candidate, and 2007/31/50 and 2005/61/43 plantilla orgánica approvals). Organizer ORONTZE returned 4 results: the shared 2009/24/53 notice plus 3 additional municipal plantilla orgánica notices, making 9 distinct municipal administrative staffing notices across both queries; none is a selection call. Title search ORONZ returned 1 result, the separate Agrupación 2022/247/80 stabilization call, and title search ORONTZE returned 0, so municipal title results are 0. The 2016 Juez de Paz notice is in BON section 2.2 outside this classification search and is recorded separately from the official open-data catalogue."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1980000",
+      "directorySha256": "0364e55e9a51c7d760f637b030aa3cab642d1815add16904f2c03346742e5ee2",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.oronz.com/",
+      "municipalHomepageSha256": "eca26e7720e50c367bf3eec22492764712066cb8cb6552b9c50162f5ae239289",
+      "municipalRobotsUrl": "https://www.oronz.com/robots.txt",
+      "municipalRobotsSha256": "bd3fd579f9a492c3eb60030674d37eadb744536c9f90394f323e1a7f5ef91c9b",
+      "municipalSitemapUrl": "https://www.oronz.com/wp-sitemap.xml",
+      "municipalSitemapSha256": "ad5890f7813dd68f2b0ae2557ac99f1131751b7e470b3d1d0f88cdbe7f69354e",
+      "municipalPagesApiUrl": "https://www.oronz.com/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "7cc0162af80fb6425d1d5c6737fda84bef6f6fd5705cb564b35997827d61d447",
+      "municipalPostsApiUrl": "https://www.oronz.com/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "391ed79b688ad9a6c03bdb61b04abd6e80fa6bdeeb07bc668b88b9f01076c670",
+      "municipalNoticiasSitemapUrl": "https://www.oronz.com/wp-sitemap-posts-noticias-1.xml",
+      "municipalNoticiasSitemapSha256": "a8d34d82be74da5948b4c90e3f724ba4806dde69a123c0f17b46c17fc323fffc",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was found on www.oronz.com: 26 published pages, 3 posts and 4 noticias sitemap items contain no employment or selection call; WordPress searches for convocatoria, seleccion, oposicion and bolsa returned no results and empleo only the separate Mancomunidad de Servicios Sociales Salazar-Navascués page. No municipal-website scraper is added.",
+      "sharedValleySiteUrl": "https://www.valledesalazar.com/",
+      "sharedValleySiteSha256": "c22923d960d25ae84874945def84f84ce6d70062f61e7f572fccf031511470f0",
+      "sharedValleySiteOutcome": "http-200-separate-junta-general-site-no-municipal-employment-listing",
+      "sharedValleySiteNote": "The shared site now responds over both HTTP and HTTPS and belongs to the valley/Junta General del Valle de Salazar. Its Proceso de estabilización and Oficial Administrativo/a pages are calls of the separate Junta General, not Oronz council; its Oronz page is tourist information. No valley-site scraper is added.",
+      "electronicOfficeUrl": "https://oronz.tecsoluciones.es/sede-portal/home",
+      "electronicOfficeOutcome": "http-403-cloudflare-challenge-not-inspected",
+      "electronicOfficeRobotsUrl": "https://oronz.tecsoluciones.es/robots.txt",
+      "electronicOfficeRobotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "electronicOfficeRobotsNote": "robots.txt allows general crawling (Content-Signal search=yes) and disallows AI training/agent crawlers; the portal home returned Cloudflare HTTP 403, so the notice board and selection documents were not inspected and no board scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -27619,7 +27937,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORONZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-199",
