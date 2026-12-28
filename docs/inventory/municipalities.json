@@ -59713,15 +59713,53 @@
     "employmentPageReview": {
       "checkedAt": "2026-12-03",
       "status": "official-municipal-recruitment-page-unavailable",
+      "reviewedAt": "2026-12-28T20:40:00Z",
+      "outcome": "official-employer-listing-verified-no-current-call",
       "municipalPageUrl": "https://www.ustaritz.fr/fr/actualite/la-mairie-duztaritze-recrute.html",
       "municipalPageSha256": "66488020c58d42d4d3c3d75dc2cffec0adef7209f0c900c98a126c728e8b8b61",
+      "municipalHomepageSha256": "98fef473316e69d75945b5ab6e69178f4d3d7c58d9d92ff7aa664e2a7a79dafc",
+      "municipalNewsArchiveUrl": "https://www.ustaritz.fr/fr/les-actualites.html",
+      "municipalNewsArchiveSha256": "7c39e4031e57cff6c615848cf500ff4dcd44069b855509ef326c75c5e0a7cfad",
+      "municipalNewsFeedUrl": "https://www.ustaritz.fr/fr/rss/flux-rss/rss.xml",
+      "municipalNewsFeedSha256": "4a980c5ddf5fc73f8d3559475ee76320708038033e16e70ed6df3bbbb4982b42",
       "robotsUrl": "https://www.ustaritz.fr/robots.txt",
       "robotsSha256": "e4d976d1abd772896ebd6f22fa40cf83ee4376fb32490a4299ffc3cb42f8a826",
+      "officialEmployerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39701",
+      "officialEmployerListingSha256": "7771a03e9000dadbc32912db332dd758aef2cd8c9066ba6ffc9833b7ba6e37d5",
+      "officialEmployerFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39701",
+      "officialEmployerFeedSha256": "a70f32bd43c90a891131715bb6c3d47f0e9401283d42555b7d3cf0c281055e25",
+      "historicalOffers": [
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064260911000105-agent-entretien-batiments",
+          "title": "Agent d’entretien des bâtiments",
+          "employer": "Commune d'ustaritz",
+          "publishedAt": "2026-09-11",
+          "deadline": "2026-10-05",
+          "offerPageSha256": "83084725720011905e08ab5b6aeaa3a77fbdbe71c96d6a06b70e3e1897b39ab7",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260911000105-agent-entretien-batiments",
+          "pdfSha256": "2dafc7aabeb0c8f13e5dd99b8c7b648eaee5d107292e4cf63190c01714671f94"
+        },
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261007001079-ludothecaire-mediateur-rice-numerique",
+          "title": "Ludothécaire - Médiateur-rice numérique",
+          "employer": "Commune d'ustaritz",
+          "publishedAt": "2026-10-07",
+          "deadline": "2026-10-31",
+          "offerPageSha256": "00e532f3cd7a390a2dd7f759ab262b1ff4e194a217cf3a58d8ec07ad22e0f60c",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261007001079-ludothecaire-mediateur-rice-numerique",
+          "pdfSha256": "c84517de0ab7bd24de06ddce8705b02c2ad778955d0601feda8f9c16f419c9df"
+        }
+      ],
       "publicPortalExamples": [
         "https://www.emploi-territorial.fr/offre/o064260911000105-agent-entretien-batiments",
         "https://www.emploi-territorial.fr/offre/o064261007001079-ludothecaire-mediateur-rice-numerique"
       ],
-      "note": "The municipality directory points to ustaritz.fr. A search index retains a 19 August 2026 municipal green-spaces recruitment announcement, but a direct request to that URL now returns HTTP 200 with “Erreur : Les paramètres pour afficher la nouvelle sont incorrects ou absents” instead of the announcement; no document links are present in the returned page. The site robots.txt returned HTTP 200 and permits the reviewed path. HTTPS certificate verification failed in this environment; the municipal responses and hashes were obtained with certificate checking disabled, limiting independent origin assurance. The public Emploi Territorial portal displays two identified Commune d’Ustaritz offers, for building cleaning and a ludothécaire/digital mediator, both with expired application periods. These are leads for partial aggregate coverage, not proof of a functioning municipal recruitment feed or complete coverage. No live municipal call paired with selection documents was verified, so no scraper or catalogue record was added. No current vacancy absence, deadline, requirement or syllabus is inferred from the inaccessible municipal announcement."
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "capbEmploymentListingUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "priorReview": "2026-12-03 (official-municipal-recruitment-page-unavailable): The municipality directory points to ustaritz.fr. A search index retains a 19 August 2026 municipal green-spaces recruitment announcement, but a direct request to that URL now returns HTTP 200 with “Erreur : Les paramètres pour afficher la nouvelle sont incorrects ou absents” instead of the announcement; no document links are present in the returned page. The site robots.txt returned HTTP 200 and permits the reviewed path. HTTPS certificate verification failed in this environment; the municipal responses and hashes were obtained with certificate checking disabled, limiting independent origin assurance. The public Emploi Territorial portal displays two identified Commune d’Ustaritz offers, for building cleaning and a ludothécaire/digital mediator, both with expired application periods. These are leads for partial aggregate coverage, not proof of a functioning municipal recruitment feed or complete coverage. No live municipal call paired with selection documents was verified, so no scraper or catalogue record was added. No current vacancy absence, deadline, requirement or syllabus is inferred from the inaccessible municipal announcement.",
+      "note": "Coverage follow-up on 28 December 2026: the official municipal site now validates over standard HTTPS; the earlier certificate-verification limitation is historical. The homepage, 56-item news archive and official news RSS feed returned HTTP 200 and displayed no current recruitment notice; the formerly indexed 19 August 2026 announcement URL still returned HTTP 200 with “Erreur : Les paramètres pour afficher la nouvelle sont incorrects ou absents” and no document links, and the municipal site search exposed no recruitment call. The general news feed is not a verified recruitment listing, so no municipal scraper was added. A previously missed reusable official employer listing was verified on Emploi Territorial: https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39701 (the employer link on both known Commune d'ustaritz offers) returned HTTP 200 with 0 résultat, and its RSS feed https://www.emploi-territorial.fr/rss?search-col=39701 returned HTTP 200 as an empty channel. The two known Commune d'Ustaritz offers remain public as expired advertisements: O064260911000105, Agent d’entretien des bâtiments, published 11 September 2026, deadline 5 October 2026, post to fill 1 January 2027, permanent C-category vacancy at the Centre Technique Municipal (adjoint technique/agent de maîtrise grades), official PDF export SHA-256 2dafc7aabeb0c8f13e5dd99b8c7b648eaee5d107292e4cf63190c01714671f94; and O064261007001079, Ludothécaire - Médiateur-rice numérique, published 7 October 2026, deadline 31 October 2026, post to fill 1 November 2026, permanent cultural post with adjoint du patrimoine/assistant de conservation grades, official PDF export SHA-256 c84517de0ab7bd24de06ddce8705b02c2ad778955d0601feda8f9c16f419c9df. Both PDF exports were publicly reachable during review although emploi-territorial robots.txt disallows /exportoffres/ for scheduled fetching; both are job advertisements with no separate selection bases or syllabus and are closed historical calls, not current vacancies. The official Choisir le Service Public department 64 search returned 214 current offers across 11 pages with no Ustaritz entry; the CDG 64 assisted-recruitment list returned HTTP 200 with 7 current offers, none from Ustaritz; CAPB's official employment page listed five entries including spontaneous application, none naming Ustaritz. The existing registered emploi-territorial and choisir-public departmental scrapers already discover future live department 64 offers with an Ustaritz workplace, so no duplicate employer-search or municipal scraper and no catalogue record were added. No current Ustaritz public call, deadline, requirement or syllabus was verified. These checks do not establish complete historical coverage or prove absence of other vacancies."
     }
   },
   {
