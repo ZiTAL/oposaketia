@@ -59942,11 +59942,18 @@
     },
     "employmentPageReview": {
       "checkedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28T20:50:44Z",
       "status": "official-historical-offers-no-municipal-documents",
+      "outcome": "official-employer-listing-verified-no-current-call",
       "url": "https://itxassou.fr/plan-du-site",
       "siteMapSha256": "fd7eb6018f2d65427ef4816cb16e8ec59ac2fe7c9e0c5d937ffaf23fa43c581b",
       "robotsUrl": "https://itxassou.fr/robots.txt",
       "robotsSha256": "44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a",
+      "municipalHomepageSha256": "6b8abf7ed1b2662419a4fa92d8c2de62af48bd4406cc31b65ad11879ee01c42b",
+      "municipalNewsArchiveUrl": "https://itxassou.fr/actualites",
+      "municipalNewsArchiveSha256": "c7f83d08a4e29b90578e5a1a9c2f5369d3b9ea5d5358ce46a90c3a25c4117439",
+      "basqueNewsArchiveUrl": "https://itsasu.eus/berriak",
+      "basqueNewsArchiveSha256": "b52b883ce51aafcbceb2b27da1d256af68d7a0d7ff7e3823bc5497eae282159b",
       "officialOfferUrls": [
         "https://www.emploi-territorial.fr/offre/o064261006001442-agent-accueil-polyvalent",
         "https://www.emploi-territorial.fr/offre/o064260728000054-agent-polyvalent-restauration-entretien-locaux-communaux"
@@ -59955,7 +59962,38 @@
         "358de4b7bf42807b214de0ea184bcd7b48ce90195f6c008cecdbfbf0f64a9390",
         "b3c483b3d129ba7a3b833d049f327501dc3661df7406f6d9beeb6b92446a5d2e"
       ],
-      "note": "The CAPB official commune directory links to itxassou.fr. On 15 December 2026 its site map and robots.txt returned HTTP 200 over certificate-verified HTTPS; the site map contains no municipal recruitment page and robots.txt allows crawling. Direct searches of the municipal site for emploi, recrutement and candidature found no staff call; the candidature result concerns operation of a restaurant premises, not a public employment post. Emploi Territorial returned HTTP 200 for two offers explicitly naming Commune d'Itxassou: administrative reception (O064261006001442, published 6 October 2026) and school catering/premises upkeep (O064260728000054, published 28 July 2026). Both are marked expired. The former Choisir le service public page for the reception offer now redirects to an unpublished-offer page. No municipal recruitment documents, selection rules or syllabus were verified for either offer. The shared Emploi Territorial scraper already covers the departmental source; no new municipal scraper or catalogue record was added. This review does not prove absence of current vacancies or complete coverage."
+      "historicalOffers": [
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261006001442-agent-accueil-polyvalent",
+          "title": "Agent d'accueil polyvalent",
+          "employer": "Commune d'Itxassou",
+          "publishedAt": "2026-10-06",
+          "deadline": null,
+          "offerPageSha256": "ea4a36e63037bd41d40b7bb93ac23a2386baed026b1ea3b4bc70d1e86b809344",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261006001442-agent-accueil-polyvalent",
+          "pdfSha256": "748f880ffbf84859f532b9604c87f2869aa6c6cf7236feb50469376cbf1a762d"
+        },
+        {
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064260728000054-agent-polyvalent-restauration-entretien-locaux-communaux",
+          "title": "Agent polyvalent de restauration et d'entretien de locaux communaux",
+          "employer": "Commune d'Itxassou",
+          "publishedAt": "2026-07-28",
+          "deadline": "2026-08-27",
+          "offerPageSha256": "7277cf6258cc61471f3a81326ec9782000ddde80c9a2e2487f9c362d71f9d0ca",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260728000054-agent-polyvalent-restauration-entretien-locaux-communaux",
+          "pdfSha256": "9c2e296fffb413a6314c9329f6828dc8da2ec261a5e81f2f874ebe93f5d90142"
+        }
+      ],
+      "officialEmployerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39153",
+      "officialEmployerListingSha256": "0f4e7b9277289ed6fb79e973a97128db789b2fe37c6f2bc380d5437559672fe2",
+      "officialEmployerFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39153",
+      "officialEmployerFeedSha256": "97904387bfb8238ab64f1a7433950a76c2345e3fb29b94bd2755b07f81a01734",
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "capbEmploymentListingUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "priorReview": "2026-12-15 (official-historical-offers-no-municipal-documents): The CAPB official commune directory links to itxassou.fr. On 15 December 2026 its site map and robots.txt returned HTTP 200 over certificate-verified HTTPS; the site map contains no municipal recruitment page and robots.txt allows crawling. Direct searches of the municipal site for emploi, recrutement and candidature found no staff call; the candidature result concerns operation of a restaurant premises, not a public employment post. Emploi Territorial returned HTTP 200 for two offers explicitly naming Commune d'Itxassou: administrative reception (O064261006001442, published 6 October 2026) and school catering/premises upkeep (O064260728000054, published 28 July 2026). Both are marked expired. The former Choisir le service public page for the reception offer now redirects to an unpublished-offer page. No municipal recruitment documents, selection rules or syllabus were verified for either offer. The shared Emploi Territorial scraper already covers the departmental source; no new municipal scraper or catalogue record was added. This review does not prove absence of current vacancies or complete coverage.",
+      "note": "Coverage follow-up on 28 December 2026: the official municipal site and robots.txt still returned HTTP 200 over HTTPS and robots.txt allows crawling. The plan du site still has no municipal recruitment page. The French Actualités archive (four pages) and Basque Berriak archive (three pages) contain general municipal news and no staff recruitment notice; site searches for recrutement returned 0 results and the food-premises call for candidature is not a public employment post. No reusable municipal recruitment listing was found. The official Emploi Territorial employer search for Commune d'itxassou (https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39153) returned HTTP 200 with 0 current offers (nb-offres 0) and its RSS feed returned HTTP 200 as an empty channel. Two historical Commune d'Itxassou offers remain public as expired job advertisements: O064261006001442, Agent d'accueil polyvalent, published 6 October 2026, permanent full-time administrative reception post (adjoint administratif grade), no deadline displayed on the expired page, official PDF export SHA-256 748f880ffbf84859f532b9604c87f2869aa6c6cf7236feb50469376cbf1a762d; and O064260728000054, Agent polyvalent de restauration et d'entretien de locaux communaux, published 28 July 2026, deadline 27 August 2026, post to fill 1 September 2026, permanent non-complete 25h42 school-catering and premises-upkeep post (adjoint technique grade), official PDF export SHA-256 9c2e296fffb413a6314c9329f6828dc8da2ec261a5e81f2f874ebe93f5d90142. The PDF exports are job advertisements with no separate selection bases or syllabus. The official Emploi Territorial department 64 search reported 120 current offers; the official Choisir le Service Public department 64 search showed 180 current offers across nine pages with no Itxassou entry; the CDG 64 assisted-recruitment list showed 7 current offers none from Itxassou; and CAPB's official employment page showed 5 current offers none from Itxassou. The registered emploi-territorial and choisir-public departmental scrapers already discover future live department 64 offers, including any with an Itxassou workplace, so no duplicate employer-search or municipal scraper and no catalogue record were added. No municipal recruitment documents, selection rules, current call or syllabus were verified. These checks do not establish complete historical coverage or prove absence of other vacancies."
     },
     "provinceNameInSource": "Itxassou",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
