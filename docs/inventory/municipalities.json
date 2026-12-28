@@ -25020,16 +25020,17 @@
     "name": "OCO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31184",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "oco"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneko hasierako orrian eta albisteen aurkibidean ez da enplegu-atalik edo udal-langileen deialdirik identifikatu; zuzeneko estaldura pending dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Oco udalerrirako zortzi babesle-izen zehatzekin (OCO, AYUNTAMIENTO DE OCO, OCOKO UDALA, UDALA DE OCO, OCO / OCO, OCO/OCO, AYUNTAMIENTO DE OCO / OCO eta AYUNTAMIENTO DE OCO/OCO); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2014ko Juez de Paz titular eta sustitutoaren deialdia, BON 2014/222/23, L1414900); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile OCO bilatzeak iragarki historiko bat eman zuen (2009ko plantilla organikoaren hasierako onarpena) eta izenburuaren bilaketak zero; ez da hautaketa-deialdirik egiaztatu. Udal webgunea ez zen eskuragarri 2026-12-28an (HTTP eta HTTPS denborak gainditu ziren), eta egoitza elektronikoaren robots.txtak iragarki-taula baztertzen du. `oco` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Oco"
     ],
@@ -25042,10 +25043,177 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://www.oco.es/",
-      "outcome": "no-municipal-employment-call-verified",
-      "note": "The Navarra local-entity registry identifies Oco as a simple municipality and lists www.oco.es (HTTP 200; SHA-256 967883b593dbd5ae0f82b96f3ba691d78378ae2faace74782109ea65124b6f97). The municipal homepage (HTTP 200; SHA-256 4a54f6df3af267e385f4401f91379b54dedb8c8d3f750c3f73a9f0b1c89586ce) and news index at https://www.oco.es/portal/seccion.aspx?S=9 (HTTP 200; SHA-256 4ba4d0712d973a88195490403336d34015c6d89657d891e60a9d71f5836edbee) show no employment section or municipal staff call. The homepage's 2024 valuation-project notice concerns land valuation, not recruitment. The site robots.txt returns HTTP 404 and no sitemap was found at /sitemap_index.xml or /page-sitemap.xml. No municipal public-employment call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review does not prove that no vacancies exist or cover every bulletin notice. The existing BON local section monitoring covers only a recent 90-day window. HTTPS requests used the configured CA certificate."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "oco"
+      ],
+      "priorReview": "2026-12-02 (no-municipal-employment-call-verified; url https://www.oco.es/): The Navarra local-entity registry identifies Oco as a simple municipality and lists www.oco.es (HTTP 200; SHA-256 967883b593dbd5ae0f82b96f3ba691d78378ae2faace74782109ea65124b6f97). The municipal homepage (HTTP 200; SHA-256 4a54f6df3af267e385f4401f91379b54dedb8c8d3f750c3f73a9f0b1c89586ce) and news index at https://www.oco.es/portal/seccion.aspx?S=9 (HTTP 200; SHA-256 4ba4d0712d973a88195490403336d34015c6d89657d891e60a9d71f5836edbee) show no employment section or municipal staff call. The homepage's 2024 valuation-project notice concerns land valuation, not recruitment. The site robots.txt returns HTTP 404 and no sitemap was found at /sitemap_index.xml or /page-sitemap.xml. No municipal public-employment call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review does not prove that no vacancies exist or cover every bulletin notice. The existing BON local section monitoring covers only a recent 90-day window. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels OCO, AYUNTAMIENTO DE OCO, OCOKO UDALA, UDALA DE OCO, OCO / OCO, OCO/OCO, AYUNTAMIENTO DE OCO / OCO and AYUNTAMIENTO DE OCO/OCO. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 695dcf3122043a272eb576da87a60cc6c0420100413744db03bba34467012458, main all-time SHA-256 881014503e003720c81f78a567767b749fd121d87b1af7344d40792cf722726c); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring oco source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Oco or Ocoko Udala identity, rejects the Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua, Ayuntamiento de Legaria, Ayuntamiento de Etayo, Ayuntamiento de Olejua, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/oco.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical record for the municipality: \"Vacante Juez de Paz y sustituto en Oco\" (catalog window 13/11/2014-29/11/2014, sponsor OCO, 2 vacancies, BON 2014/222/23, L1414900). Its IVAP detail page returned HTTP 200 (SHA-256 cbe364a143bdd377e6242c4d09d88039b8ad40cd44260ea15dfb0585795bc503) and the official data XML returned HTTP 200 (SHA-256 ee55a5fc1f2885a5bf6f61cbb46850d9f6889848927666718aab37d903b0ebea): presencial application at the municipal offices for the office of Juez de Paz, two vacancies, with empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and syllabus fields. BON 2014/222/23 returned HTTP 200 (dynamic page tokens; sampled SHA-256 02e6b4306759b6f9f5c57e4220feb088d9272b61904465669efcddc48c0fc3b3), published 12 November 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad under OCO, titled \"Vacante de Juez de Paz\", notice code L1414900, signed 4 November 2014 by Alcalde-Presidente Francisco Javier Bujanda Martínez and invoking Ley Orgánica 6/1985 and Reglamento 3/1995; it allows fifteen business days from BON publication to apply at municipal offices and publishes no selection syllabus or academic/linguistic requirements. This is a historical closed Juez de Paz call, not a municipal staff selection call, so no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 1 historical notice for organizer OCO (sampled organizer SHA-256 4a8547a6d64e3515ac296b0876acd09e4d4439cb844698d1495ac9db117136d1): BON 2009/27/55 (L0901964, published 4 March 2009, initial approval by the Pleno of 17 December 2008 of the 2009 plantilla orgánica, exposed in Secretaría for fifteen business days for claims), an administrative staff-template notice, not a selection call; the title search returned 0 results (sampled SHA-256 04ee40043f08549d41fed18014dc95f1e30dd88d62bc4330ae740d331c58a123). The historical 2014 Juez de Paz notice is in BON section 2.2 and outside that classification search. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Oco as simple municipality 1840000, non-Vascophone, Estella merindad, NIF P3118400E, 63 inhabitants, address C/ Mayor, 1, 31281, phone 948537033, fax 948545052, email ayto.oco@llanosmail.com and website www.oco.es, and separately lists the Oco singular population entity 1840001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 8c4a34e3de4ca61a6c06c3ebb9611246f14a206cc093871469e012e31e01bbb2) and confirms Oco as a simple municipality with NIF P3118400E, address C/ Mayor, 1, 31281, phone 948537033, email ayto.oco@llanosmail.com, website www.oco.es and 64 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal site www.oco.es and its robots.txt could not be retrieved: HTTP and HTTPS requests, bare and www hosts, and a direct request without the proxy timed out on connection. The prior 2026-12-02 review retrieved the homepage (HTTP 200; SHA-256 4a54f6df3af267e385f4401f91379b54dedb8c8d3f750c3f73a9f0b1c89586ce) and news index (HTTP 200; SHA-256 4ba4d0712d973a88195490403336d34015c6d89657d891e60a9d71f5836edbee), found no municipal employment section or call, robots.txt HTTP 404 and no sitemap at /sitemap_index.xml or /page-sitemap.xml. No municipal-website or notice-board scraper is added. The electronic-office host https://oco.sedelectronica.es/ returned its robots.txt with HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0 while disallowing the notice board and all other paths; the permitted /info.0 returned HTTP 200 with the Sede Electrónica de Oco home page (dynamic timestamp; sampled SHA-256 26cf641a07498fffbdf657ef8be538e2eb6f8740fbf3b109a772a731ed73f029), so the board was not crawled. The prior 2026-12-02 review is preserved in priorReview. Oco becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "695dcf3122043a272eb576da87a60cc6c0420100413744db03bba34467012458",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "881014503e003720c81f78a567767b749fd121d87b1af7344d40792cf722726c",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "695dcf3122043a272eb576da87a60cc6c0420100413744db03bba34467012458",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "881014503e003720c81f78a567767b749fd121d87b1af7344d40792cf722726c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "93b7ff246c320231492481034879b719729d3f6c001a9950f708c29dccf1d4e4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7aac1104a6d43843c6227861aee1e6624a49ebaaac88d2a58f8439890cccc21f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OCOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4357799eab03a3bf78a709d29df550f755c899788a8f4ad5514564865552e407",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "92e65dc13ab20334b5025b1121211921e96cd784d16116c1dfbd653ef332ff16",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "15a7fbfb3673be215828ccb3fd3f82bf5954e475960cee610699aa1bdfba39fc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f4fb233a7182347e9da13de6f68e9e86e76aeea30f4524e1054059630d9ad7eb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OCO / OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO%20%2F%20OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6398b31b7d1ac8001707a9fca3add039879dafe24549596977201fbae1718d5d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO%20%2F%20OCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2617cc2dc2fed097947810e57c48d2c0483755ce4602cd03782d08701f6c750a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OCO/OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO%2FOCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "94c9a57289a450e04c9d223c23a591253521349e27e418b6ef8f87bd62415f2b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO%2FOCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1e6c0317b58985876a0b747a031860fb36f987ccf8bc3e48b018c9a46d32fb73",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OCO / OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OCO%20%2F%20OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "70b6035cf9e1d38e94dc224edfedf49898f6aac1574d8e01dc20b3de2e916ecb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OCO%20%2F%20OCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0399f068c07a8ccac1a0a710cc9e37c1f3f4d3c3329c3e9a79d0b4168d852858",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OCO/OCO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OCO%2FOCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e6b0b83504fd7e729683c5fc2adb3807930646efa52fa39c11f53846bb97ebd1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OCO%2FOCO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0efb9d2eb2d47294e903f85e53e0f89408b26331fbf6a533bf5c5f3fe769fc24",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Vacante Juez de Paz y sustituto en Oco",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-juez-de-paz-y-sustituto-en-oco/webivap00-a2enpleg/es/",
+          "detailSha256": "cbe364a143bdd377e6242c4d09d88039b8ad40cd44260ea15dfb0585795bc503",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/oco_juez/es_def/data/es_r01d0pd149a2e131ad1a12ddfe6f5c0b70677d6d96",
+          "dataSha256": "ee55a5fc1f2885a5bf6f61cbb46850d9f6889848927666718aab37d903b0ebea",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/222/23",
+          "bulletinSha256": "02e6b4306759b6f9f5c57e4220feb088d9272b61904465669efcddc48c0fc3b3",
+          "noticeCode": "L1414900",
+          "publishedAt": "2014-11-12",
+          "startDate": "2014-11-13",
+          "endDate": "2014-11-29",
+          "note": "Historical closed Juez de Paz titular y sustituto election call, not a municipal staff selection call. The official catalogue lists sponsor OCO, two vacancies and window 13/11/2014-29/11/2014; IVAP detail and data XML list sponsor OCO, place \"Juez de Paz\", presencial application at the municipal offices and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2014/222/23 was published 12 November 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad under OCO, titled \"Vacante de Juez de Paz\", notice code L1414900, signed 4 November 2014 by Alcalde-Presidente Francisco Javier Bujanda Martínez, invokes Ley Orgánica 6/1985 and Reglamento 3/1995, and opens fifteen business days from BON publication to apply at municipal offices without publishing a selection syllabus or academic/linguistic requirements."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 1,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "4a8547a6d64e3515ac296b0876acd09e4d4439cb844698d1495ac9db117136d1",
+        "titleSearchSha256": "04ee40043f08549d41fed18014dc95f1e30dd88d62bc4330ae740d331c58a123",
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/27/55",
+            "sha256": "440c3ad501fbbe0fd9cc2b1c18437e3777ace0bec53ca0a025f89c01bfe183b2",
+            "noticeCode": "L0901964",
+            "organizer": "OCO",
+            "note": "Published 4 March 2009; initial approval by the Pleno of 17 December 2008 of the 2009 plantilla orgánica, exposed in Secretaría for fifteen business days for claims; administrative staff-template notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "No current municipal selection call is verified in BON. Classification 1.2.2/2.1 with organizer OCO returned 1 historical notice, the 2009 initial approval of the plantilla orgánica (BON 2009/27/55, L0901964), not a selection call; the title search returned 0. The historical 2014 Juez de Paz notice is in BON section 2.2 (BON 2014/222/23, L1414900) and outside that classification search. BON pages carry dynamic tokens; hashes are sampled snapshots of the notice pages and search result pages."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1840000",
+      "directorySha256": "8c4a34e3de4ca61a6c06c3ebb9611246f14a206cc093871469e012e31e01bbb2",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.oco.es/",
+      "municipalHomepageOutcome": "connection-timeout-2026-12-28-http-and-https-timeout",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. On 2026-12-28 https://www.oco.es/, http://www.oco.es/, the bare host and a direct request without the proxy timed out on connection. The prior 2026-12-02 review retrieved the municipal homepage (HTTP 200; SHA-256 4a54f6df3af267e385f4401f91379b54dedb8c8d3f750c3f73a9f0b1c89586ce) and news index at https://www.oco.es/portal/seccion.aspx?S=9 (HTTP 200; SHA-256 4ba4d0712d973a88195490403336d34015c6d89657d891e60a9d71f5836edbee) with no employment section or municipal staff call, robots.txt HTTP 404 and no sitemap at /sitemap_index.xml or /page-sitemap.xml; the homepage's 2024 valuation-project notice concerned land valuation, not recruitment. No municipal-website or notice-board scraper is added.",
+      "electronicOfficeUrl": "https://oco.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "sede-electronica-de-oco-page-board-disallowed-by-robots",
+      "electronicOfficeSha256": "26cf641a07498fffbdf657ef8be538e2eb6f8740fbf3b109a772a731ed73f029",
+      "electronicOfficeRobotsUrl": "https://oco.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt returns HTTP 200 and allows only /, /info and /info.0 while disallowing all other paths including the notice board (/board); the permitted /info.0 returned HTTP 200 with the Sede Electrónica de Oco home page (dynamic timestamp; sampled SHA-256 26cf641a07498fffbdf657ef8be538e2eb6f8740fbf3b109a772a731ed73f029), so the board was not crawled."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -25059,7 +25227,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OCO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-185",
