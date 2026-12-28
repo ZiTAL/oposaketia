@@ -206,6 +206,7 @@ import {scrapeMorentinIvap} from './scrapers/morentin-ivap';
 import {scrapeMurieta} from './scrapers/murieta';
 import {scrapeMurilloElCuende} from './scrapers/murillo-el-cuende';
 import {scrapeMuruzabal} from './scrapers/muruzabal';
+import {scrapeNavascues} from './scrapers/navascues';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1036,6 +1037,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           murieta:()=>scrapeMurieta(client,now,warn),
           'murillo-el-cuende':()=>scrapeMurilloElCuende(client,now,warn),
           muruzabal:()=>scrapeMuruzabal(client,now,warn),
+          navascues:()=>scrapeNavascues(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
