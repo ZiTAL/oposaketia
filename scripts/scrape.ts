@@ -36,6 +36,7 @@ import {scrapeMouguerre} from './scrapers/mouguerre';
 import {scrapeBriscous} from './scrapers/briscous';
 import {scrapeAinhoa} from './scrapers/ainhoa';
 import {scrapeArcangues} from './scrapers/arcangues';
+import {scrapeAhetze} from './scrapers/ahetze';
 import {scrapeHasparren} from './scrapers/hasparren';
 import {scrapeSouraide} from './scrapers/souraide';
 import {scrapeSaintJeanDeLuz} from './scrapers/saint-jean-de-luz';
@@ -813,6 +814,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           briscous:()=>scrapeBriscous(client,now,warn),
           ainhoa:()=>scrapeAinhoa(client,now,warn),
           arcangues:()=>scrapeArcangues(client,now,warn),
+          ahetze:()=>scrapeAhetze(client,now,warn),
           hasparren:()=>scrapeHasparren(client,now,warn),
           souraide:()=>scrapeSouraide(client,now,warn),
           'saint-jean-de-luz':()=>scrapeSaintJeanDeLuz(client,now,warn),

@@ -59872,7 +59872,9 @@
     "officialCode": "64009",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": [
+      "ahetze"
+    ],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -59896,10 +59898,18 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-11-26T23:18:02Z",
+      "reviewedAt": "2026-12-28T20:44:17Z",
       "url": "https://www.ahetze.fr/vie-municipale/offres-demploi/",
-      "outcome": "unavailable",
-      "note": "The CAPB official commune directory links to ahetze.fr. A previously indexed copy of its official Offres d'emploi page describes summer 2026 seasonal technical-service contracts, with applications due 26 May 2026 and no linked recruitment document. Direct HTTPS requests to the employment page, homepage and robots.txt returned HTTP 403 on the initial review. Follow-up on 21 December 2026: robots.txt and the employment page returned HTTP 200 through the local proxy with TLS verification disabled (SHA-256 fd89345af6aca5dab85f2aa6a830e270a362b1fa6b5f19607ddd773a081ed651 and 702eece7401f65ca18d6522b5c3eaa6028fc08a2da0fb6d14276057aab630220). The page still shows only the expired seasonal notice and no linked recruitment document. The official Actualites archive contains a 6 June 2025 DGS recruitment post linking to Emploi Territorial and stating a 25 June deadline; the post was fetched with HTTP 200 (SHA-256 fdf581c9b06df9c02050eaeb4b6c4480efa0e00fdc56f517aec1409e392e56f2). This confirms another municipal publication channel but not complete coverage. The sole expired notice on the employment page does not justify a recurring municipal scraper, and the linked external offer is a separate portal. No current call with municipal documents was verified; pending remains appropriate."
+      "outcome": "reusable-official-news-feed-connected-expired-ahetze-notices",
+      "note": "Coverage follow-up on 28 December 2026: the municipal site, robots.txt, dedicated French Offres d’emploi page, Basque Lan eskaintzak page and public WordPress posts API returned HTTP 200 with the scheduled undici client; the earlier 403 limitation is no longer present. The public feed https://www.ahetze.fr/wp-json/wp/v2/posts reported 279 published posts across 3 pages (143 French Actualités and 136 Basque posts including the Basque-language articles) and contains the municipal recruitment notices alongside ordinary news. Historical posts verified in the feed include a 17 February 2025 Basque-only accounting agent notice (LANGILE BATEN BEHARRA, Emploi Territorial link), the 6 June 2025 DGS offer in French and Basque (25 June deadline, Emploi Territorial link), three 1 August 2025 notices for two ALSH/ludothèque animators, a technical services agent and a seasonal technical agent (22 August and 7 August deadlines, with the two non-seasonal posts linking Emploi Territorial), plus their Basque versions; the seasonal 1 August 2025 pair has no linked recruitment PDF and states 7 August without a year in the post text. The linked Emploi Territorial offers already belong to the departmental shared scraper and are excluded. The dedicated French and Basque employment pages still show only the expired 2026 seasonal technical-service notice with applications due 26 May 2026 and no linked document; direct edits to those mutable pages are not treated as an archived feed. A new recurring ahetze scraper now pages through the official WordPress posts feed, filters French and Basque recruitment titles, verifies a municipal recruiter (commune/mairie/ville d’Ahetze or Ahetzeko Herriko Etxea/Udala), extracts only fully dated explicit deadlines, attaches same-site PDF documents with SHA-256 and excludes CAPB or other-employer posts and offers linked to Emploi Territorial. Future municipal notice posts published in WordPress can be discovered without code changes, but notices posted only by editing the dedicated pages, notices with titles lacking recruitment terms, or more than 1000 posts are outside automatic coverage; no current Ahetze call, separate selection bases or syllabus was verified. Coverage remains partial.",
+      "priorReview": "2026-11-26T23:18:02Z (unavailable): The CAPB official commune directory links to ahetze.fr. A previously indexed copy of its official Offres d'emploi page describes summer 2026 seasonal technical-service contracts, with applications due 26 May 2026 and no linked recruitment document. Direct HTTPS requests to the employment page, homepage and robots.txt returned HTTP 403 on the initial review. Follow-up on 21 December 2026: robots.txt and the employment page returned HTTP 200 through the local proxy with TLS verification disabled (SHA-256 fd89345af6aca5dab85f2aa6a830e270a362b1fa6b5f19607ddd773a081ed651 and 702eece7401f65ca18d6522b5c3eaa6028fc08a2da0fb6d14276057aab630220). The page still shows only the expired seasonal notice and no linked recruitment document. The official Actualites archive contains a 6 June 2025 DGS recruitment post linking to Emploi Territorial and stating a 25 June deadline; the post was fetched with HTTP 200 (SHA-256 fdf581c9b06df9c02050eaeb4b6c4480efa0e00fdc56f517aec1409e392e56f2). This confirms another municipal publication channel but not complete coverage. The sole expired notice on the employment page does not justify a recurring municipal scraper, and the linked external offer is a separate portal. No current call with municipal documents was verified; pending remains appropriate.",
+      "officialPostsFeedUrl": "https://www.ahetze.fr/wp-json/wp/v2/posts",
+      "robotsUrl": "https://www.ahetze.fr/robots.txt",
+      "robotsSha256": "fd89345af6aca5dab85f2aa6a830e270a362b1fa6b5f19607ddd773a081ed651",
+      "basqueEmploymentPageUrl": "https://www.ahetze.fr/eu/herriko-bizia/lan-eskaintzak/",
+      "seasonalNoticeUrl": "https://www.ahetze.fr/la-mairie-recrute-4/",
+      "basqueSeasonalNoticeUrl": "https://www.ahetze.fr/eu/lan-eskaintza-4/",
+      "historicalDgsNoticeUrl": "https://www.ahetze.fr/offre-de-poste/"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
