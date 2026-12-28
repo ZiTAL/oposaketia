@@ -39909,16 +39909,17 @@
     "name": "ZIZUR MAYOR / ZIZUR NAGUSIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31907",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "zizur-mayor"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Zizur Mayor / Zizur Nagusia udalerrirako hamabost babesle-izen zehatzekin: ZIZUR MAYOR, ZIZUR NAGUSIA, AYUNTAMIENTO DE ZIZUR MAYOR, AYUNTAMIENTO DE ZIZUR NAGUSIA, ZIZUR MAYOR / ZIZUR NAGUSIA, ZIZUR MAYOR/ZIZUR NAGUSIA, ZIZUR NAGUSIA / ZIZUR MAYOR, ZIZUR NAGUSIA/ZIZUR MAYOR, AYUNTAMIENTO DE ZIZUR MAYOR / ZIZUR NAGUSIA, AYUNTAMIENTO DE ZIZUR MAYOR/ZIZUR NAGUSIA, AYUNTAMIENTO DE ZIZUR NAGUSIA / ZIZUR MAYOR, AYUNTAMIENTO DE ZIZUR NAGUSIA/ZIZUR MAYOR, ZIZUR NAGUSIKO UDALA, UDALA DE ZIZUR MAYOR eta UDALA DE ZIZUR NAGUSIA. Hamabost kontsulta aktiboek eta hamabost denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe. Euskadiko enplegu publikoko datu irekien katalogoak 20 erregistro ditu Ayuntamiento de Zizur Mayor babeslearekin; tartean 2026ko abenduaren 17tik aurrera zabalik dagoen \"1 plaza de técnico/a de juventud, en el Ayuntamiento de Zizur Mayor\" deialdia (2027ko urtarrilaren 6a arte, BON 2026/251/22) eta 2026ko azaroaren 19ko \"profesor/a de Violín\" deialdi itxia (BON 2026/231/22). Katalogoaren zenbait izenburuk ez datoz fitxarekin (azken bietan Piano/Violín eta Violín/técnico de juventud), baina fitxak, XMLak eta BONek benetako izenburua baieztatzen dute. Udal webgunearen Oferta de Empleo eta Bolsa de Empleo kategoriek ez dute dokumentu hautagarririk; loturak robots.txt-ak debekatutako iragarki-taulakoak dira edo izenburua baino ez dute. `zizur-mayor` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Zizur Mayor / Zizur Nagusia"
     ],
@@ -39949,30 +39950,256 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04T01:09:06Z",
-      "url": "https://www.zizurmayor.es/desarrollolocal/ofertas-de-empleo/",
-      "outcome": "official-notice-board-robots-disallowed",
-      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=9070000",
-      "officialRegistrySha256": "85424948057d92de7caaaa123be04248f164bdf206bc9e12edd6e8e69fa628c3",
-      "municipalEmploymentPageSha256": "d800bccbc2b4970f67fbb9c6dc386ffff052c954b851718ce6e1b6553cd7d397",
-      "municipalRobotsUrl": "https://www.zizurmayor.es/robots.txt",
-      "municipalRobotsSha256": "c13abb3123dbbb85748d0d031fda2bd9cf645e408b11f540ab23bc76b70d265a",
-      "electronicOfficeUrl": "https://sedeelectronica.zizurmayor.es/tablondeanuncios/",
-      "electronicOfficeRobotsUrl": "https://sedeelectronica.zizurmayor.es/robots.txt",
-      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
-      "archiveFollowup": {
-        "reviewedAt": "2026-12-21T14:06:00Z",
-        "url": "https://www.zizurmayor.es/category/oferta-de-empleo/",
-        "outcome": "historical-call-verified-no-recurring-scraper",
-        "verifiedHistoricalCall": {
-          "title": "Provisión mediante concurso-oposición de cuatro plazas de agente de policía",
-          "municipalUrl": "https://www.zizurmayor.es/convocatoria-para-la-provision-mediante-concurso-oposicion-de-4-de-plazas-de-agente-de-policia/",
-          "officialBasesUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/119/17",
-          "municipalDocumentUrl": "https://www.zizurmayor.es/wp-content/uploads/2022/06/instancia.pdf"
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "zizur-mayor"
+      ],
+      "priorReview": "2026-12-04T01:09:06Z (official-notice-board-robots-disallowed; url https://www.zizurmayor.es/desarrollolocal/ofertas-de-empleo/; official registry https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=9070000 SHA-256 85424948057d92de7caaaa123be04248f164bdf206bc9e12edd6e8e69fa628c3; municipal page SHA-256 d800bccbc2b4970f67fbb9c6dc386ffff052c954b851718ce6e1b6553cd7d397; municipal robots.txt SHA-256 c13abb3123dbbb85748d0d031fda2bd9cf645e408b11f540ab23bc76b70d265a; electronic office robots.txt SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600): The Navarra Local Entities Register identifies Zizur Mayor / Zizur Nagusia as a municipality and lists www.zizurmayor.es (HTTP 200). The municipal employment page and municipal robots.txt returned HTTP 200 over verified HTTPS. The page linked three selection-related pages and an 'Oferta de Empleo' link which redirects to the electronic office notice board. The electronic office robots.txt disallows /tablondeanuncios and its children; the notice board and selection documents were not used as evidence. The linked municipal page for a temporary urban-services position provided only a title, without selection documents. No direct municipal call with official selection documents was verified for a scraper. Existing euskadi and bon-local matches are partial aggregate presence, not direct municipal coverage. Keep the status pending; this review did not prove no vacancies or cover the full bulletin archive. | 2026-12-21T14:06:00Z (historical-call-verified-no-recurring-scraper; url https://www.zizurmayor.es/category/oferta-de-empleo/): The municipal Oferta de Empleo category archive is accessible and lists two call links. One leads to the documented 2022 police selection process ('Provisión mediante concurso-oposición de cuatro plazas de agente de policía', https://www.zizurmayor.es/convocatoria-para-la-provision-mediante-concurso-oposicion-de-4-de-plazas-de-agente-de-policia/; official BON bases https://bon.navarra.es/es/anuncio/-/texto/2022/119/17; municipal application form https://www.zizurmayor.es/wp-content/uploads/2022/06/instancia.pdf). The other redirects to the electronic office notice board, whose robots.txt disallows /tablondeanuncios and its children. The archive offered no verified accessible current selection documents or demonstrated flow of new calls; the 2022 call is historical inventory evidence, not a basis for a recurring scraper.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by fifteen exact sponsor labels ZIZUR MAYOR, ZIZUR NAGUSIA, AYUNTAMIENTO DE ZIZUR MAYOR, AYUNTAMIENTO DE ZIZUR NAGUSIA, ZIZUR MAYOR / ZIZUR NAGUSIA, ZIZUR MAYOR/ZIZUR NAGUSIA, ZIZUR NAGUSIA / ZIZUR MAYOR, ZIZUR NAGUSIA/ZIZUR MAYOR, AYUNTAMIENTO DE ZIZUR MAYOR / ZIZUR NAGUSIA, AYUNTAMIENTO DE ZIZUR MAYOR/ZIZUR NAGUSIA, AYUNTAMIENTO DE ZIZUR NAGUSIA / ZIZUR MAYOR, AYUNTAMIENTO DE ZIZUR NAGUSIA/ZIZUR MAYOR, ZIZUR NAGUSIKO UDALA, UDALA DE ZIZUR MAYOR and UDALA DE ZIZUR NAGUSIA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 a9fc5c68f2854147c2a82bb36e84df4955c724cace46e14b2974af9be3a358c9 and main all-time SHA-256 550cafa2396739a9580f49e3ede16e67d8fc4a1e9665720180c61c79e1b81d30); they are not counted as empty results, so no current IVAP search call or current search deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring zizur-mayor source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Zizur Mayor / Zizur Nagusia or Zizur Nagusiko Udala identity, rejects Cizur / Zizur Zendea, Cendea de Cizur, Zizurkil, mancomunidades, agrupaciones, concejos, other municipalities and other separate entities, preserves card data and drops mismatched detail requirements/documents, and is registered in scripts/recurring-sources.ts with focused tests in tests/zizur-mayor.test.ts; it covers only future IVAP-published calls under those fifteen exact sponsor labels, not calls published exclusively on the municipal website, electronic office or notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains 20 rows whose rrhhSponsor is Ayuntamiento de Zizur Mayor. One of those rows is a separate-employer mismatch: the 2023-02-17 row titled 'Bolsa de empleo: trabajador/a familiar: Ayuntamiento de Zizurkil' has sponsor Ayuntamiento de Zizur Mayor but its detail title names Zizurkil while its content names Zizur Mayor; it is not counted as a current municipal call. The two latest rows also have title/detail mismatches that matter for discovery: the row starting 19/11/2026 is titled '1 plaza de profesor/a de Piano en régimen laboral fijo mediante contrato de relevo', but its Gazteaukera detail and BON 2026/231/22 identify profesor/a de Violín (published 19 November 2026, notice code L2614088, sampled BON SHA-256 f7ad8ad2359ca35b8965a62dff6a217b6fb61b4302afd0cf2a97505553bd4e9a, deadline 9 December 2026; historical and closed, recorded in officialVerifiedCalls). The row starting 17/12/2026 is titled '1 plaza de profesor/a de Violín en régimen laboral fijo mediante contrato de relevo', but its Gazteaukera detail (https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1797495495453/es_def/index.shtml, HTTP 200, SHA-256 56e63a971760b491133717161afda57dc00cf9720530a7b17e361aadd132deff), official data XML (https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1797495495453/es_def/data/es_r01dtpd1a283149b3c1cd0f4684231f07dd56b8651, HTTP 200, SHA-256 2d52be3268cd36346520238f5b4df449dcaf3c05238d7687530c0e3f2d4ee0cf) and BON 2026/251/22 (https://bon.navarra.es/es/anuncio/-/texto/2026/251/22, HTTP 200, SHA-256 099e3537879331c7aed7de8c8b7566ae005530cb308b9813f9bc8a16be263c65, notice code L2615130, published 17 December 2026) identify the actual current call 'Concurso-oposición de una plaza de técnico/a de juventud y participación ciudadana'. It is one funcionarial level B post (plantilla post 28000), turno libre, concurso-oposición; requires grado, diplomatura universitaria, ingeniería técnica, arquitectura técnica or equivalent qualification and preceptive euskera C1, charges a 20 euro fee, requires telematic application through the municipal electronic office, and includes an annex III temario; the BON sets twenty natural days from the day after publication, making the deadline 6 January 2027 (open on 2026-12-28), with the opposition phase starting from March 2027. This current call is recorded in officialVerifiedCalls and is discoverable by the existing recurring euskadi catalogue connector as well as by future IVAP search results. The municipal employment page https://www.zizurmayor.es/desarrollolocal/ofertas-de-empleo/ returned HTTP 200 (SHA-256 48334c83343f224026a039a4e4b56f518ad78d539dedf2fe65823a5492ae91ba) and lists three selection-related items; its robots.txt returned HTTP 200 (SHA-256 c13abb3123dbbb85748d0d031fda2bd9cf645e408b11f540ab23bc76b70d265a) and permits crawling. The Oferta de Empleo category and RSS feed are accessible (category SHA-256 b0951e959543fb96d8224f6c4cee449118cfe089f615fb774ec2da7088dba64c; feed SHA-256 635b2fecacf82a42b23a4e4a39f2168447aa006ebad028fa6ee822998a329092; feed lastBuildDate 2023-12-21T10:00:51Z) with only the two historical posts already reviewed above, including the 2022 police call and a 2023 post redirecting to electronic board notice 264. The previously missed Bolsa de Empleo category and RSS feed are accessible (category SHA-256 2e842d3e997f41fb7a9aa8cc2d4f130f4f29a68191fdd641a6ba918a02d73a90; feed SHA-256 d1f823b66a54988a8199610d425313d9599f8a50cb1d42d57bf3522afde175a3; feed lastBuildDate 2024-10-11T10:54:13Z) with three posts from 11 October 2024: two stabilization processes redirect to electronic board notices 8714 and 8715, and the third is a title-only municipal page for a temporary Jefe/a de Servicios Urbanísticos (aparejador/a técnico/a) with no selection documents. Those board links are under /tablondeanuncios, disallowed by the electronic-office robots.txt (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), so board notices and documents were not requested. No additional accessible current municipal selection documents or reliable flow of accessible municipal calls was found; no municipal website scraper was added. Zizur Mayor / Zizur Nagusia becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "a9fc5c68f2854147c2a82bb36e84df4955c724cace46e14b2974af9be3a358c9",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "550cafa2396739a9580f49e3ede16e67d8fc4a1e9665720180c61c79e1b81d30",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a9fc5c68f2854147c2a82bb36e84df4955c724cace46e14b2974af9be3a358c9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "550cafa2396739a9580f49e3ede16e67d8fc4a1e9665720180c61c79e1b81d30",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
         },
-        "note": "The municipal Oferta de Empleo category archive is accessible and lists two call links. One leads to the documented 2022 police selection process; its official BON bases and municipal application form were verified. The other redirects to the electronic office notice board, whose robots.txt disallows /tablondeanuncios and its children. The archive offers no verified accessible current selection documents or demonstrated flow of new calls; the 2022 call is historical inventory evidence, not a basis for a recurring scraper."
-      },
-      "note": "The Navarra Local Entities Register identifies Zizur Mayor / Zizur Nagusia as a municipality and lists www.zizurmayor.es (HTTP 200). The municipal employment page and municipal robots.txt returned HTTP 200 over verified HTTPS. The page links three selection-related pages and an 'Oferta de Empleo' link which redirects to the electronic office notice board. The electronic office robots.txt disallows /tablondeanuncios and its children; the notice board and selection documents were not used as evidence. The linked municipal page for a temporary urban-services position provides only a title, without selection documents. No direct municipal call with official selection documents was verified for a scraper. Existing euskadi and bon-local matches are partial aggregate presence, not direct municipal coverage. Keep the status pending; this review does not prove no vacancies or cover the full bulletin archive."
+        {
+          "label": "ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b2dd553a851b9afcb33f5d959f238245c49c700d16f8aa9c4dcb1da661e2605c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1056528d66a6f8324e40be14b8836d135329245f69d365c4242889c0b9cff2c8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9d065b33405092f7161ae9878c13a234fc404e8c60a36686a49cca11e89ee525",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7bb4c78a48ab6bfc877892b33df40f590581fc57e4eb4d093079050e6d925764",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "80f62046db887e212aaa79a93823832cec7c78e5a7fa0b47a056504d1202ecb3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9990e0ad9588af2d12c10d2373cbea9b1d216d0373c385659f3470967effeee4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZIZUR MAYOR / ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR%20%2F%20ZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f4a8bff7a7d6507cfa5a8f7924e692d5a5c7243172a40a01874096d203187523",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR%20%2F%20ZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4168fd5da640d3c849faed85f40523bbf121101d633130b6cc7334fdb9624c95",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZIZUR MAYOR/ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR%2FZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5647f35a1d7bb77ae8d21e53527a4c73143f849ee627f1366af12e75c32d199a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR%2FZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0c0483639af6a47d546d7717888f3c8ccfbc572c912876915beb2c3a555eb2bf",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZIZUR NAGUSIA / ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIA%20%2F%20ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7406ce802bf4e0a10d4d83018577cdbd7bb558128e9720f525ee2444afe50e64",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIA%20%2F%20ZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a49cd04e7be6c685e30912cc931642fc7c26afb297a7cb1f9cfea4508601c258",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZIZUR NAGUSIA/ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIA%2FZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "40b51d22d83715a2e076a263c2ceb3de7478c695ffeaf038fa445d348a9c3d93",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIA%2FZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3f1086e7e9a347908ad37ea93c072e2dc17fa4507892724c96dee5e35c8b2428",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZIZUR MAYOR / ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20MAYOR%20%2F%20ZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8998bfc79f9d66805917d269be14c51bdf52ddec7e60dbbef5b534280cdd5b24",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20MAYOR%20%2F%20ZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f9d7d54d56b09e843b9f43b06b34e63840f19acc37b5e4ee3eb6ae0f369d4b80",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZIZUR MAYOR/ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20MAYOR%2FZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1f41a1670e04a73fe8c1fdbe187dd5a8fdd8b3cd5e8ca481ebd275e78f86de76",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20MAYOR%2FZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d8ec028672c18b59880935ac2a552f2ea2c3a190d415ea91ed879c1ca5fe5bfb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZIZUR NAGUSIA / ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20NAGUSIA%20%2F%20ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fd22d874a582e82c03063d0276298a8650d4214096632109736079dad1aadd10",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20NAGUSIA%20%2F%20ZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3533120b6fb2d96255f8ef0ccdaf1e430f9e104a013cf87b6c02efed0b7b679f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZIZUR NAGUSIA/ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20NAGUSIA%2FZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3dda346b11efd820054f4a01406ff2c91d04ecba1569327c75017ba43f63b949",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZIZUR%20NAGUSIA%2FZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bb169083f24c4820c2623be3835efa07f49e5c9696d5f3625e2ae314b9e0d6fd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZIZUR NAGUSIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "100ccee034b9c59b3a38a2493abb5c64f53e5e1dea3178de0ead4555ff2604f3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20NAGUSIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a55723f9573ba0a7f914264f3492f05113054354f1cc08023d2a466e7b038a63",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ZIZUR MAYOR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e36c9d305e0f114177e163a9298011489416e51600d8e379f29d2b7f8c08faf5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZIZUR%20MAYOR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "43146d6089980ac063d5d57c4085db4f05c65b8bd8816588af925b51a2d7323e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ZIZUR NAGUSIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZIZUR%20NAGUSIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c2f4981ea565e1453e088d6e89fdbbe20535537c4645c7189e19bff502855324",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZIZUR%20NAGUSIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4446192e5ab1e4b2b398a0e178906b300ea158c4783c53b83aee77012aabab14",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 20,
+      "officialDataCatalogSeparateMatches": 1,
+      "officialVerifiedCalls": [
+        {
+          "title": "1 plaza de técnico/a de juventud, en el Ayuntamiento de Zizur Mayor",
+          "status": "Abierta",
+          "publishedAt": "2026-12-17",
+          "startDate": "2026-12-17",
+          "deadline": "2027-01-06",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1797495495453/es_def/index.shtml",
+          "detailSha256": "56e63a971760b491133717161afda57dc00cf9720530a7b17e361aadd132deff",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1797495495453/es_def/data/es_r01dtpd1a283149b3c1cd0f4684231f07dd56b8651",
+          "dataSha256": "2d52be3268cd36346520238f5b4df449dcaf3c05238d7687530c0e3f2d4ee0cf",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/251/22",
+          "bulletinSha256": "099e3537879331c7aed7de8c8b7566ae005530cb308b9813f9bc8a16be263c65",
+          "noticeCode": "L2615130",
+          "note": "Current open municipal call verified on 2026-12-28: one funcionarial level B post (plantilla 28000), turno libre, concurso-oposición, technical youth and citizen participation; degree/diploma/technical engineering/technical architecture or equivalent and preceptive euskera C1; 20 euro fee; telematic application via the municipal electronic office; annex III temario; BON 2026/251/22 published 2026-12-17 sets twenty natural days from the day after publication, so deadline is 2027-01-06 and opposition starts from March 2027. The catalogue row documentName says profesor/a de Violín, but the Gazteaukera detail heading, official data XML title, and BON 2026/251/22 all identify técnico/a de juventud y participación ciudadana. Requirements, deadline and temario are not inferred from the mismatched catalogue title."
+        },
+        {
+          "title": "Concurso-oposición de un puesto de trabajo de profesor/a de Violín en régimen laboral fijo mediante contrato de relevo",
+          "status": "Cerrada",
+          "publishedAt": "2026-11-19",
+          "startDate": "2026-11-19",
+          "deadline": "2026-12-09",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/231/22",
+          "bulletinSha256": "f7ad8ad2359ca35b8965a62dff6a217b6fb61b4302afd0cf2a97505553bd4e9a",
+          "noticeCode": "L2614088",
+          "note": "Historical closed municipal call verified from BON 2026/231/22 (published 2026-11-19): one fixed-labour professor/a de Violín post through contrato de relevo at the Patronato de la Escuela de Música de Zizur Mayor / Zizur Nagusia, twenty natural days from the day after publication giving deadline 2026-12-09. The catalogue row starting 2026-11-19 says profesor/a de Piano, but its detail and BON notice identify Violín. Included as evidence of catalogue title mismatch; not a current opening."
+        }
+      ],
+      "municipalListingReview": {
+        "reviewedAt": "2026-12-28",
+        "employmentPageUrl": "https://www.zizurmayor.es/desarrollolocal/ofertas-de-empleo/",
+        "employmentPageSha256": "48334c83343f224026a039a4e4b56f518ad78d539dedf2fe65823a5492ae91ba",
+        "ofertaCategoryUrl": "https://www.zizurmayor.es/category/oferta-de-empleo/",
+        "ofertaCategorySha256": "b0951e959543fb96d8224f6c4cee449118cfe089f615fb774ec2da7088dba64c",
+        "ofertaCategoryFeedUrl": "https://www.zizurmayor.es/category/oferta-de-empleo/feed/",
+        "ofertaCategoryFeedSha256": "635b2fecacf82a42b23a4e4a39f2168447aa006ebad028fa6ee822998a329092",
+        "ofertaCategoryFeedLastBuildDate": "2023-12-21T10:00:51Z",
+        "bolsaCategoryUrl": "https://www.zizurmayor.es/category/bolsa-de-empleo/",
+        "bolsaCategorySha256": "2e842d3e997f41fb7a9aa8cc2d4f130f4f29a68191fdd641a6ba918a02d73a90",
+        "bolsaCategoryFeedUrl": "https://www.zizurmayor.es/category/bolsa-de-empleo/feed/",
+        "bolsaCategoryFeedSha256": "d1f823b66a54988a8199610d425313d9599f8a50cb1d42d57bf3522afde175a3",
+        "bolsaCategoryFeedLastBuildDate": "2024-10-11T10:54:13Z",
+        "outcome": "no-accessible-current-selection-documents",
+        "note": "The Oferta de Empleo category/feed has only two historical posts; the 2022 police call was already verified and the 2023 post redirects to electronic board notice 264. The Bolsa de Empleo category/feed has three posts from 2024-10-11: two stabilization processes redirect to electronic board notices 8714 and 8715, and the third is a title-only municipal page for a temporary Jefe/a de Servicios Urbanísticos (aparejador/a técnico/a) without selection documents. The electronic office robots.txt disallows /tablondeanuncios and children, so the board notices and documents were not requested. No accessible current municipal selection documents or reliable flow of accessible calls was found; no municipal website scraper was added."
+      }
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -39980,7 +40207,9 @@
       "checkedAt": "2026-11-20T10:07:32.324Z",
       "windowDays": 90,
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIZUR%20MAYOR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-908",
