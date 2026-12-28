@@ -2,6 +2,7 @@
 
 import importlib.util
 from pathlib import Path
+import tempfile
 import unittest
 from unittest import mock
 
@@ -149,6 +150,31 @@ class CandidateSelectionTests(unittest.TestCase):
         git_run.assert_called_once_with(
             "git", "diff", "--name-only", "570bf6b^", "570bf6b"
         )
+
+    def test_default_scheduler_clears_old_local_deploy_without_deploying(self):
+        with tempfile.TemporaryDirectory() as directory:
+            pending_deploy = Path(directory) / "pending-deploy"
+            pending_deploy.write_text("570bf6b\n")
+
+            def git_run(*args, **kwargs):
+                if args == ("git", "branch", "--show-current"):
+                    return "main"
+                if args == ("git", "status", "--porcelain=v1"):
+                    return ""
+                if args == ("git", "rev-parse", "HEAD"):
+                    return "head"
+                if args == ("git", "rev-parse", "origin/main"):
+                    return "head"
+                if args == ("git", "fetch", "origin", "main"):
+                    return ""
+                self.fail(f"Unexpected git command: {args}")
+
+            with (mock.patch.object(inventory, "PENDING_DEPLOY", pending_deploy),
+                  mock.patch.object(inventory, "run", side_effect=git_run),
+                  mock.patch.object(inventory, "deploy_containers") as deploy):
+                self.assertTrue(inventory.continue_inventory())
+            self.assertFalse(pending_deploy.exists())
+            deploy.assert_not_called()
 
 
 if __name__ == "__main__":

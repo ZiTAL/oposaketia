@@ -40,32 +40,21 @@ ziklo berriko hautaketa blokeatzen.
 Esku-hartze bakoitzean inbentarioko iturri ofizial **bakarra** aztertzen da.
 OpenCodek aldi baterako worktree batean lan egiten du. Berrikusitako gehikuntza
 osoa eta commit bakarra badaude, scriptak `main` adarrera bidaltzen du eta
-tokiko checkout-a eguneratzen du. Ondoren, Podmanen `app` eta `scraper` irudiak
-behar denean berreraikitzen ditu, aldatutako zerbitzuak birsortzen ditu,
-eta `/health` erantzuna egiaztatzen du. Datu-basea eta bolumen iraunkorrak ez
-ditu birsortzen. Scraper berriak abioan hasten du lehen bilketa; fitxak bilketa
-amaitutakoan agertzen dira. Akatsa edo saio erdiko muga gertatuz gero, ez da
-push egiten. `codex.sh` fitxategi lokala ukitu gabe mantentzen da.
+tokiko checkout-a eguneratzen du. Loopak ez du makina honetako edukiontzirik
+deployatzen; zerbitzaria beste makina batean kudeatzen da. Akatsa edo saio
+erdiko muga gertatuz gero, ez da push egiten. `codex.sh` fitxategi lokala ukitu
+gabe mantentzen da.
 Hosteko `scripts/continue-inventory.py` schedulerra aldatzeak ez du edukiontzirik
 berreraikitzea eskatzen; crontabeko hurrengo exekuzioak eguneratutako kodea
 erabiltzen du.
 
-Dokumentazio hutseko berrikuspenek ez dute exekutatzen ari den kodea aldatzen,
-eta ez dute edukiontzirik berreraikitzen. Scraper-aren kodea soilik aldatu bada,
-`scraper` edukiontzia bakarrik berreraikitzen da. Web-kodea aldatu bada,
-`app`, `scraper` eta `web` berreraikitzen dira. Lehenik `scraper`-aren uneko
-bilketa amaitzeko itxaroten da, webgunea martxan dela; ondoren bakarrik
-birsortzen dira behar diren zerbitzuak.
+`pending-deploy` marka zahar bat badago, logean adierazi eta garbitzen da; ez da
+zerbitzurik geldiarazten edo birsortzen. Makina honetako deploya esplizituki
+bakarrik egiten da: inbentarioarekin batera `--deploy-local` erabiliz edo
+eskuzko `--deploy-only` moduarekin.
 
-Podman Compose 1.3.0 bertsioan `--force-recreate` aukerak menpekotasunak ere
-ukitu ditzake. Scriptak Compose konfigurazioaren aldi baterako kopia pribatu
-bat sortzen du, `db` berrabiaraztea saihesteko; datu-basearen edukiontzia eta
-bolumena martxan mantentzen dira.
-
-Push egin eta hedapenak huts egiten badu, commit-a `pending-deploy` fitxategian
-markatzen da. Hurrengo exekuzioan hedapena berriro saiatzen da beste iturri bat
-landu aurretik. OpenCode CLIa ez badago erabilgarri edo saioak huts egiten badu,
-exekuzio horrek ere ez du ezer egiten.
+OpenCode CLIa ez badago erabilgarri edo saioak huts egiten badu, exekuzio horrek
+ez du entitatea osatutzat markatzen.
 
 Makina honetako erabiltzailearen cron-ak orduro, `:00` minutuan, exekutatzen du:
 
@@ -81,7 +70,7 @@ crontab -l
 tail -n 80 ~/.local/state/oposaketia/inventory.log
 ```
 
-Huts egindako hedapena eskuz errepikatzeko, OpenCode saioa abiatu gabe:
+Makina honetako deploy esplizitua eskuz egiteko, OpenCode saioa abiatu gabe:
 
 ```sh
 python3 scripts/continue-inventory.py --deploy-only

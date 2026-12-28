@@ -447,7 +447,7 @@ def deploy_containers(services=("app", "scraper", "web")):
     print(f"[deploy] healthy at {health_url}; scraper is running", flush=True)
 
 
-def continue_inventory():
+def continue_inventory(deploy_local=False):
     if run("git", "branch", "--show-current") != "main":
         print("Skipped: main checkout is not on main")
         return False
@@ -464,10 +464,13 @@ def continue_inventory():
         return False
     if PENDING_DEPLOY.exists():
         pending_commit = PENDING_DEPLOY.read_text().strip()
+        if not deploy_local:
+            print(f"Clearing pending local deployment {pending_commit[:12]}: "
+                  "local deploy disabled; server is managed separately", flush=True)
+            PENDING_DEPLOY.unlink()
+            return True
         print(f"Retrying deployment of {pending_commit[:12]}", flush=True)
-        paths = run("git", "diff", "--name-only",
-                    f"{pending_commit}^", pending_commit).splitlines()
-        services = services_for_changes(paths)
+        services = services_for_commit(pending_commit)
         print(f"Pending deployment services: {', '.join(services) or 'none'}",
               flush=True)
         if services:
@@ -544,15 +547,18 @@ def continue_inventory():
                             cwd=worktree).splitlines()
         services = services_for_changes(changed_paths)
         run("git", "push", "origin", "HEAD:refs/heads/main", cwd=worktree)
-        if services:
+        if services and deploy_local:
             PENDING_DEPLOY.write_text(run("git", "rev-parse", "HEAD", cwd=worktree) + "\n")
         run("git", "fetch", "origin", "main")
         run("git", "merge", "--ff-only", "origin/main")
         record_pending_cycle(candidate["id"])
         print(f"Pushed {run('git', 'rev-parse', '--short', 'HEAD')}")
-        if services:
+        if services and deploy_local:
             deploy_containers(services)
             PENDING_DEPLOY.unlink()
+        elif services:
+            print("Skipping local container deployment; the server is managed separately",
+                  flush=True)
         else:
             print("Documentation-only increment; no container rebuild needed")
         return True
@@ -571,7 +577,9 @@ def main():
     modes.add_argument("--deploy-only", action="store_true",
                        help="Deploy the current checkout without starting OpenCode")
     modes.add_argument("--loop", action="store_true",
-                       help="Keep processing increments while OpenCode can work")
+                       help="Keep processing increments without local deployment")
+    parser.add_argument("--deploy-local", action="store_true",
+                        help="Also deploy changes to this machine's containers")
     args = parser.parse_args()
     network_config = Path.home() / ".config" / "oposaketia" / "inventory-env.json"
     if network_config.exists():
@@ -597,7 +605,7 @@ def main():
                   flush=True)
             if not available or args.check_only:
                 return
-            completed = continue_inventory()
+            completed = continue_inventory(deploy_local=args.deploy_local)
             if not args.loop or not completed:
                 return
 
