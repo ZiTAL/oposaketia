@@ -35650,16 +35650,17 @@
     "name": "URROZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31244",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "urroz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Urroz / Urrotz udalerrirako hamasei babesle-izen zehatzekin: URROZ, URROTZ, AYUNTAMIENTO DE URROZ, AYUNTAMIENTO DE URROTZ, UDALA DE URROZ, UDALA DE URROTZ, URROZKO UDALA, URROTZKO UDALA, URROZ / URROTZ, URROZ/URROTZ, URROTZ / URROZ, URROTZ/URROZ, AYUNTAMIENTO DE URROZ / URROTZ, AYUNTAMIENTO DE URROZ/URROTZ, AYUNTAMIENTO DE URROTZ / URROZ eta AYUNTAMIENTO DE URROTZ/URROZ. Hamasei kontsulta aktiboek eta hamasei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Urroz edo Urrotz aipatzen duten bost erregistro ditu: udalerri honen 2014ko AYUNTAMIENTO DE URROZ erregistro historikoa (Juez de Paz titular eta sustituto, 2014-06-18–2014-07-04), Mancomunidad de Servicios Administrativos de Izaga erakunde bereiziaren hiru erregistro (ofizial administratibo plaza bat, 2023-12-19–2024-01-18, 2026-03-20–2026-04-19 eta 2026-07-02–2026-08-01; NIF P3176917G) eta Urroz-Villa / Urrotz udalerri bereiziaren 2015eko Juez de Paz erregistroa. Erregistro historikoa IVAPeko fitxan, datu-XMLean eta BON 2014/117/22 iragarkian (L1408555) egiaztatu da; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile URROTZ bilatzeak 9 ohar eman zituen (2004-2009ko plantilla organikoko onarpenak, ez hautaketa-deialdiak), URROZ bilatzeak 4 (Urroz-Villa udalerri bereiziarenak), AYUNTAMIENTO DE URROZ 0 eta URROZ-VILLA 4; izenburuko URROZ eta URROTZ bilaketek 0 eman zuten. Udal webgunea http://www.urrotz.eus/ HTTP bidez bakarrik dago eskuragarri (HTTPSak konexioa berrezartzen du); WordPress APIak kategoria 1, 66 post (azkena 2023-10-07), 38 orri eta 38 URLko orri-sitemapa ditu, enplegu-kategoria dedikatirik gabe, eta 2023ko uztaileko ohar batek iragarriak egoitza elektronikoko udal-oholera pasatu direla adierazten du. Ez da udalerriko enplegu-zerrenda bereizi errepikagarririk egiaztatu, beraz ez da udal-webgune scraperrik gehitzen. `urroz` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Urroz"
     ],
@@ -35686,11 +35687,374 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://sedeelectronica.urrotz.org/",
-      "outcome": "source-access-limited",
-      "note": "The Navarra local-entity registry identifies Urroz (code 2440000, NIF P3124400G) and publishes www.urrotz.eus (HTTP 200; SHA-256 cd2b308dee3a2c2ce8f33effaf67eb018425a4152931228d3b5f167f1d7c9ebb). The www website reset its HTTPS connection (curl 35), and the apex HTTPS request returned proxy HTTP 502 (curl 56). The municipal electronic-office home returned HTTP 200 (SHA-256 83e1df3b529e1622389dcdf916ffa88530a3db8dc7829262422d951d416a005b), identifies Urroz with NIF P3124400G, and links to its notice board. Its visible notice summary showed no identifiable staff call. The office robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the full board and documents were not crawled. Searches of the official BON did not identify a municipal call with directly verifiable selection documents. Direct employment coverage remains pending; this does not establish an absence of vacancies. Urroz Villa / Urrotz is a separate municipality (code 2430000, NIF P3124300I)."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "urroz"
+      ],
+      "priorReview": "2026-12-02 (source-access-limited; url https://sedeelectronica.urrotz.org/): The Navarra local-entity registry identifies Urroz (code 2440000, NIF P3124400G) and publishes www.urrotz.eus (HTTP 200; SHA-256 cd2b308dee3a2c2ce8f33effaf67eb018425a4152931228d3b5f167f1d7c9ebb). The www website reset its HTTPS connection (curl 35), and the apex HTTPS request returned proxy HTTP 502 (curl 56). The municipal electronic-office home returned HTTP 200 (SHA-256 83e1df3b529e1622389dcdf916ffa88530a3db8dc7829262422d951d416a005b), identifies Urroz with NIF P3124400G, and links to its notice board. Its visible notice summary showed no identifiable staff call. The office robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the full board and documents were not crawled. Searches of the official BON did not identify a municipal call with directly verifiable selection documents. Direct employment coverage remains pending; this does not establish an absence of vacancies. Urroz Villa / Urrotz is a separate municipality (code 2430000, NIF P3124300I).",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by sixteen exact sponsor labels URROZ, URROTZ, AYUNTAMIENTO DE URROZ, AYUNTAMIENTO DE URROTZ, UDALA DE URROZ, UDALA DE URROTZ, URROZKO UDALA, URROTZKO UDALA, URROZ / URROTZ, URROZ/URROTZ, URROTZ / URROZ, URROTZ/URROZ, AYUNTAMIENTO DE URROZ / URROTZ, AYUNTAMIENTO DE URROZ/URROTZ, AYUNTAMIENTO DE URROTZ / URROZ and AYUNTAMIENTO DE URROTZ/URROZ. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 7cfbb1926ca72375fe9d710eab631921ed6b1f1f93f4cc8cd66887bad91c0c3c and main all-time SHA-256 1567b975c350b2022f4b7435341d72447cf319de63bee550ba5c9b611a979252); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring urroz source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Urroz / Urrotz identity, rejects Urroz-Villa / Urrotz (2430000, NIF P3124300I), the Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien, Ayuntamiento de Oiz / Oitz, Donamaria, Beintza-Labaien, Mancomunidad de Servicios Administrativos de Izaga, Mancomunidad de Servicios Sociales -Izaga-, Mancomunidad de Residuos Sólidos Urbanos Irati, Mancomunidad de la Comarca de Pamplona, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/urroz.test.ts, and covers only future IVAP-published calls under those sixteen exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains five rows mentioning Urroz or Urrotz: one historical AYUNTAMIENTO DE URROZ row for this municipality, three rows sponsored by the separate Mancomunidad de Servicios Administrativos de Izaga for one official administrative post with catalog windows 19/12/2023-18/01/2024, 20/03/2026-19/04/2026 and 02/07/2026-01/08/2026 (municipality field Urroz-Villa but different entity and NIF P3176917G), and one 2015 Urroz-Villa Juez de Paz row for the separate Urroz-Villa / Urrotz municipality (2430000, NIF P3124300I). The single target-municipality row is the historical 2014 Juez de Paz titular and sustituto election for AYUNTAMIENTO DE URROZ, catalog window 18/06/2014-04/07/2014. Its IVAP detail page returned HTTP 200 (SHA-256 e0755e8f4d539bd54a61211a589b6e1a3a9a6dbdae29883258ebd86423b9fffe) and official data XML returned HTTP 200 (SHA-256 04d5a4ff89768876ff3d4ba31e8b839a70ff3b7b3de4b86e4db86d4fd4f80186): presencial applications at municipal offices, no qualification, other-requirements, linguistic-profile, topics, observations or syllabus fields. BON 2014/117/22 (published 17 June 2014; sampled SHA-256 90f8dbe683b487d7108fe4e616ed7f371a26dc064c5f2b6dea6eb695d554cc84; code L1408555) confirms the same titular and sustituto Juez de Paz vacancies and establishes fifteen business days from BON publication to apply at municipal offices; this is a historical closed public-office call, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned nine notices for organizer URROTZ (sampled SHA-256 036bb1230d664c175ee4bba33d9b2db26cce25cec533404d7532e2f02e42800d), four for organizer URROZ (sampled SHA-256 1f3463b690d0edb7a1935518b91264962f93bf58f45f65e950eff3c2beb25eae; all Urroz-Villa staffing-plan notices, not this municipality), zero for organizer AYUNTAMIENTO DE URROZ (sampled SHA-256 a7fc12f819aa427de0ea68dd5a767c2c4db85cf5f1351c205b3cf6ac1cf65f77) and four for URROZ-VILLA (sampled SHA-256 2f9c6e63b5efcbbc76b44137096a02ff12075b0476ffda5324f1a92733c82fd8). Title searches URROZ and URROTZ returned zero (sampled SHA-256 7ab0e66adfc1cfb195afa0080a90701b0c130e26364083e9a48fe71367e9be6b and a32fff510f8fc292965f419af17d120e55634366d8e7429c5f91e7e294f93315). The nine URROTZ notices are 2004-2009 staffing-plan approvals or draft approvals (L0916921, L0910593, L0809547, L0803128, L0709736, L0702644, L0608610, L0604192 and L0409651), not selection calls. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. No current or historical Urroz / Urrotz municipal staff selection call was found. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Urroz as simple municipality 2440000, Vascófona language area, Pamplona merindad, NIF P3124400G, 174 inhabitants, address San Miguel Karrika, 1 - 1º, 31752, phone 948450013, email udala@urrotz.eus, website www.urrotz.eus, mayor Josu Zozaya Ubiria and secretary Leire Iragorri Litago. The IDECAL record returned HTTP 200 (sampled SHA-256 140aec9c7cf7d5091ba52fcff2712d3f73e6d27ac2c1a5feaed6b7db6e6d5995) and confirms simple municipality, NIF P3124400G, phone, address, email, website and 175 inhabitants. The municipal website http://www.urrotz.eus/ is HTTP-only in this review: HTTP home returned HTTP 200 (SHA-256 0995f51abb446db2ab9076345f6b1e7c98a9f1295845ff84019e7ad1971901bd) and HTTP robots.txt returned HTTP 200 (SHA-256 1c728a924cb78ed9da0d7f081b65d9353d9975332ff45e579fbf3e900c0c8f88) permitting public paths; HTTPS requests reset the connection. Its WordPress categories API returned 1 category (SHA-256 5f13e825671d0b07c108ff16d97539a36c0d8008c0531fc70c4e73bad293577c), posts API 66 posts (all-posts page SHA-256 02bf140ba890b53f1a16e4444fe33b68d2e0767d7a38028a9f4d7af0df1204c8; latest post 7 October 2023), pages API 38 pages (SHA-256 2425397cc9b76c3b4041173f43e06610ab201f4a57287968130a62876754f5c3), page sitemap 38 URLs (SHA-256 515e673afdfa8a588b6e4acca6782a1886810bc97858c61a2f2a137808779ca7), with no dedicated employment category or employment call; a July 2023 post announces that notices are published on the electronic-office board. Because the site is HTTP-only while OfficialClient enforces HTTPS and it has no dedicated reusable employment listing, no municipal-site scraper is added. The electronic office https://sedeelectronica.urrotz.org/ returned HTTP 200 (sampled SHA-256 7756e25608810ec6a1df9e5939723df4c4f018ae58702d2e96749c29a4daf316); its permitted landing preview shows December 2026 notices/edicts (plenary call, edicts, tax/water notices and electoral census communications), not an employment call; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas, /tsa, so the board and documents were not requested. The prior 2026-12-02 review is preserved in priorReview. Urroz becomes connected-partial and this review does not establish the absence of municipal vacancies or complete direct coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "7cfbb1926ca72375fe9d710eab631921ed6b1f1f93f4cc8cd66887bad91c0c3c",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "1567b975c350b2022f4b7435341d72447cf319de63bee550ba5c9b611a979252",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7cfbb1926ca72375fe9d710eab631921ed6b1f1f93f4cc8cd66887bad91c0c3c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1567b975c350b2022f4b7435341d72447cf319de63bee550ba5c9b611a979252",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "673024e0bbc32443e73e7a7ba3e147f35fe8f571a9ccad1ea4a198301897936f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "56b8eba154f4c8fcd89f050a4a48d2866f235f8dae60b1e079f4756b3ca04431",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "94b66d05c67d61dbdb6f309ad8a72a918dbefc619af32958034618dc71106d9c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cc1d1d81be2ef9c1981fee39cf80c8203832cbd6e71ddc69971b4c9c51da9dd3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "86234c4e146c2539ca1697d46e187619ffcc1a299933b2a5d13aaf32d7896564",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4ebfbf22a24d898fb0e89889cd92608b6cd69cdba68996b8b2d877db0f029aa3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "18239b757af34f8affaaebe783748b72888c76c2a501f997a4085f696658ca61",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "10fa5257c0e81faf013a89dbd71860d364ccf762a34e8786b56b664f1cee4d8b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6a4721243162ac810861cdbaf8aa84543e6e8efa7f97412576276a5258aea344",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "078ad56439b89c29ad1687382587a09bdf5605aa3fb3b92e54d357bc6b762be8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "593e270bf0b0773e2a8b5fc64e4b2adb253dba926c8a7b7d4b5c898836b1bd9e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9a59d0c890a4408a6c73e338a343d85bd801453322be752fa48d9fbff295feb3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROTZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b66967542e22a29f49d99cb715ad3c5edf976572ea829b1d3a7f3ba3dde70ef3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cdc9a60036ae3563c52ea0c4662cb1edbb1d7a87c03651ac6ffcd1496b79beb9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROZ / URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ%20%2F%20URROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "87cf7c96d9c4d21d948df3501ef22d3891261e5b663089c391fdfc6b2c813833",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ%20%2F%20URROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2a3cb9c1141a10007decd0a3dc89f6fe59a0e98c7601a837f9010797d60a6d8e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROZ/URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ%2FURROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "baba7260a2d626d38f2d83c23e8f810baabdfeb56f0499a79476dbfac8e33e4b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ%2FURROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eec96137ab4e29412a262ccd28dd6bfb3e6760a216271e8da11a4c06445f6dc9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROTZ / URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZ%20%2F%20URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "31e6557d283ab4419e297ea90b9a095b0506eadb78ec482771fa9c731c1ef8d6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZ%20%2F%20URROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a25d1aeab71b599ec63b6eb67d67fde0e44d042df89a232f773c25475c080fb4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URROTZ/URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZ%2FURROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5c28a9d778f2c106d4b79fbb36d39769caf1558ceb227aae72fff10e88df5fa5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROTZ%2FURROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5d216032585a53bf02d1279974103cb7dfcafe86d3e24d538b8cf7e02483637a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URROZ / URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROZ%20%2F%20URROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "921ecd6b6b83a32754b522b5229c4f4fd6424216cf4c3fd3806a02ca194a3a2c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROZ%20%2F%20URROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a4348e8992634bc5d220174a0bca9645da3db9bd7b001e485333f39b2e2f8018",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URROZ/URROTZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROZ%2FURROTZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "adccf824285fd5162f81bf6ee1dc11fb64a75534098cfaea0ebd4e2d9b4fbdfd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROZ%2FURROTZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ab9c1f2925a3b48345583439b90e7d80ba8c3c96b51f4c8950eb252b68f78524",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URROTZ / URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROTZ%20%2F%20URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f2b40ffa17eefffa9b820619dfcffa9382380085df9f5f415682ce1f0de4cec2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROTZ%20%2F%20URROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "15b9cc2ebb792fb72240b6b76fc23c6ce3a8699c24f7adceb25478a064125655",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URROTZ/URROZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROTZ%2FURROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ca0843bd322d0d86fea82c631d30f7b6450a9c516b928a4c3d115e5c8ac888f3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URROTZ%2FURROZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9efc27a68e3c6d40dc77fcdce6f33e8425a504935ed833dfe564a4b93620e71d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 5,
+      "officialDataCatalogMunicipalMatchCount": 1,
+      "officialDataCatalogSeparateEntityMatchCount": 3,
+      "officialDataCatalogSeparateMunicipalityMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Vacante de Juez de Paz titular y sustituto en Urroz.",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/2014_urroz_jdepaz/es_def/index.shtml",
+          "detailSha256": "e0755e8f4d539bd54a61211a589b6e1a3a9a6dbdae29883258ebd86423b9fffe",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_urroz_jdepaz/es_def/data/es_r01dpd146a882ec8518cd5b9ada46a6a261e37c8f",
+          "dataSha256": "04d5a4ff89768876ff3d4ba31e8b839a70ff3b7b3de4b86e4db86d4fd4f80186",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/117/22",
+          "bulletinSha256": "90f8dbe683b487d7108fe4e616ed7f371a26dc064c5f2b6dea6eb695d554cc84",
+          "noticeCode": "L1408555",
+          "publishedAt": "2014-06-17",
+          "startDate": "2014-06-18",
+          "endDate": "2014-07-04",
+          "note": "Historical closed Juez de Paz titular and sustituto public-office call, not a municipal staff selection call; IVAP and data XML contain no qualification, other-requirement, linguistic-profile, topic, observation or syllabus fields; no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 9,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "036bb1230d664c175ee4bba33d9b2db26cce25cec533404d7532e2f02e42800d",
+        "titleSearchSha256": "7ab0e66adfc1cfb195afa0080a90701b0c130e26364083e9a48fe71367e9be6b",
+        "urrozOrganoResults": 4,
+        "urrozOrganoSearchSha256": "1f3463b690d0edb7a1935518b91264962f93bf58f45f65e950eff3c2beb25eae",
+        "organizerQueries": [
+          {
+            "query": "URROTZ",
+            "results": 9,
+            "sha256": "036bb1230d664c175ee4bba33d9b2db26cce25cec533404d7532e2f02e42800d"
+          },
+          {
+            "query": "URROZ",
+            "results": 4,
+            "sha256": "1f3463b690d0edb7a1935518b91264962f93bf58f45f65e950eff3c2beb25eae"
+          },
+          {
+            "query": "AYUNTAMIENTO DE URROZ",
+            "results": 0,
+            "sha256": "a7fc12f819aa427de0ea68dd5a767c2c4db85cf5f1351c205b3cf6ac1cf65f77"
+          },
+          {
+            "query": "URROZ-VILLA",
+            "results": 4,
+            "sha256": "2f9c6e63b5efcbbc76b44137096a02ff12075b0476ffda5324f1a92733c82fd8"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "URROZ",
+            "results": 0,
+            "sha256": "7ab0e66adfc1cfb195afa0080a90701b0c130e26364083e9a48fe71367e9be6b"
+          },
+          {
+            "query": "URROTZ",
+            "results": 0,
+            "sha256": "a32fff510f8fc292965f419af17d120e55634366d8e7429c5f91e7e294f93315"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/76/55",
+            "sha256": "b45dc5adb265ccfb487f16cae9d6efcb7de3e1fed18d067422da2b021e20e131",
+            "noticeCode": "L0916921",
+            "note": "Definitive 2009 staffing plan; not a selection call"
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/39/70",
+            "sha256": "226ea79d1a24b2924fa81e808b8d8b99e35482e139fc81c89d1f569c71bd2b2e",
+            "noticeCode": "L0910593",
+            "note": "Initial 2009 staffing plan; not a selection call"
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/86/31",
+            "sha256": "6210b19d5cf24089abe1eed24463d1b59dbf0861240828858ebbcbed3e869d04",
+            "noticeCode": "L0809547",
+            "note": "Definitive 2008 staffing plan; not a selection call"
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/38/21",
+            "sha256": "2ab479f5b28a70347268080645d50ca16b88eefeeac94a6c0aa8962a8d9bea05",
+            "noticeCode": "L0803128",
+            "note": "Initial 2008 staffing plan; not a selection call"
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/80/59",
+            "sha256": "397f0087e5f8065ed05ae183c8ef065c6d68b61627171b546a4f36d5a2cb50f7",
+            "noticeCode": "L0709736",
+            "note": "Definitive 2007 staffing plan; not a selection call"
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/31/71",
+            "sha256": "22b78e201961afe1a531e6a0ea591d4322e901ce80aab6db7e1dd7675fd5984f",
+            "noticeCode": "L0702644",
+            "note": "Initial 2007 staffing plan; not a selection call"
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/68/19",
+            "sha256": "2067109d550ecc16882118525351a102cc23c377a7b60db1de35d4f6997e0f75",
+            "noticeCode": "L0608610",
+            "note": "Definitive 2006 staffing plan; not a selection call"
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/40/27",
+            "sha256": "99adb2f0df90bc1ca0e49e145c0161374917ae38d4e6de7018e794c0eae9b5d2",
+            "noticeCode": "L0604192",
+            "note": "Initial 2006 staffing plan; not a selection call"
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/82/11",
+            "sha256": "e547d98af204b3d3ed42e96f3f046526f71f1004ff85f85e44ea1835c5b680ae",
+            "noticeCode": "L0409651",
+            "note": "2004 staffing plan; not a selection call"
+          }
+        ],
+        "note": "The URROTZ organizer search returns nine 2004-2009 staffing-plan notices of Ayuntamiento de Urroz / Urrotz, not selection calls. The URROZ organizer search returns only four Urroz-Villa staffing-plan notices of the separate Urroz-Villa municipality. Search pages carry dynamic tokens; hashes are sampled retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2440000",
+      "directorySha256": "140aec9c7cf7d5091ba52fcff2712d3f73e6d27ac2c1a5feaed6b7db6e6d5995",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.urrotz.eus/",
+      "municipalHomepageSha256": "0995f51abb446db2ab9076345f6b1e7c98a9f1295845ff84019e7ad1971901bd",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalRobotsUrl": "http://www.urrotz.eus/robots.txt",
+      "municipalRobotsSha256": "1c728a924cb78ed9da0d7f081b65d9353d9975332ff45e579fbf3e900c0c8f88",
+      "municipalCategoriesApiCount": 1,
+      "municipalPostsApiCount": 66,
+      "municipalPagesApiCount": 38,
+      "municipalLatestPostDate": "2023-10-07",
+      "municipalEmploymentListingNote": "WordPress site has only the general Albisteak category (66 posts, latest 7 October 2023), 38 pages and no dedicated employment category or employment call; a July 2023 notice states that announcements are published on the electronic-office board. HTTP-only site while OfficialClient enforces HTTPS; no municipal-site scraper is added.",
+      "electronicOfficeUrl": "https://sedeelectronica.urrotz.org/",
+      "electronicOfficeSha256": "7756e25608810ec6a1df9e5939723df4c4f018ae58702d2e96749c29a4daf316",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.urrotz.org/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board and documents were not requested. The permitted landing preview shows December 2026 notices/edicts (plenary call, edicts, tax/water notices and electoral census communications), not an employment call."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URROZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-245",
