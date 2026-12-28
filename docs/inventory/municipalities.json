@@ -31110,16 +31110,17 @@
     "name": "SAN MARTÍN DE UNX",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31217",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "san-martin-de-unx"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-webgunea berrikusia, baina hautaketa-deialdi eta oinarri ofizialen bikoterik egiaztatu gabe.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da San Martín de Unx udalerrirako hamar babesle-izen zehatzekin: SAN MARTIN DE UNX, SAN MARTÍN DE UNX, SAN MARTIN UNX, SAN MARTÍN UNX, AYUNTAMIENTO DE SAN MARTIN DE UNX, AYUNTAMIENTO DE SAN MARTÍN DE UNX, AYUNTAMIENTO DE SAN MARTIN UNX, AYUNTAMIENTO DE SAN MARTÍN UNX, UDALA DE SAN MARTIN DE UNX eta UDALA DE SAN MARTÍN DE UNX. Hamar kontsulta aktiboek eta hamar denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du San Martín de Unx aipatzen duen erregistrorik. BONen 1.2.2/2.1 atalean argitaratzaile SAN MARTÍN DE UNX bilatzeak 3 ohar eman zituen (2022ko enplegu-publikoko eskaintza, Ujuérekin partekatutako idazkaritza-plaza barne, ez hautaketa-deialdia; eta 2004/2006ko plantilla organikoko onarpenak) eta izenburuan 0; gainera 2018-2024ko lau Juez de Paz kargu publikoko ohar historiko daude, ez udal langileen hautaketa-deialdiak. Udal webgunean ez da enplegu-zerrenda bereizi errepikagarririk aurkitu; Sede Electrónica menuko estekak # du eta hosted azpidomeinuek \"Sede Electrónica Indeterminada\" orria itzultzen dute. `san-martin-de-unx` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "San Martín de Unx"
     ],
@@ -31132,10 +31133,234 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T12:26:50Z",
-      "url": "https://sanmartindeunx.es/",
-      "outcome": "no-verified-call",
-      "note": "The Navarra local-entity record for code 2170000 identifies this municipal website (HTTP 200; SHA-256 1cbdfc803602db3025cd2a55bc87d6f5ff6223416f3397b9c0e7d864b6d17145). The HTTPS homepage (HTTP 200; SHA-256 847e31a5b5387ea857d03d80fc8801c92768b4dc17045917eea2313cac5c0684) and news page (HTTP 200; SHA-256 0ff73ac6f2263af338e985639e4f9216731e3ac6c8dbef5b2bc533ba04b4b013) were retrieved with certificate verification. The published page sitemap (HTTP 200; SHA-256 aa0cda15397993d2ada2d73a740ef26bee8e6800d4970ce0f50f77b0c85d2d05) lists no employment page; the Sede Electrónica menu item points to #. robots.txt (HTTP 200; SHA-256 d970c04749bb57a2daf03b210be4dba6e574ff964a74b3f1a00171bf9eb547b8) permits these pages. No municipal call paired with complete official selection bases was verified, so no scraper or catalogue record was added. The website review and prior zero catalogue matches do not establish that no vacancies exist. Direct employment coverage remains pending."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "san-martin-de-unx"
+      ],
+      "priorReview": "2026-12-02T12:26:50Z (no-verified-call; url https://sanmartindeunx.es/): The Navarra local-entity record for code 2170000 identifies this municipal website (HTTP 200; SHA-256 1cbdfc803602db3025cd2a55bc87d6f5ff6223416f3397b9c0e7d864b6d17145). The HTTPS homepage (HTTP 200; SHA-256 847e31a5b5387ea857d03d80fc8801c92768b4dc17045917eea2313cac5c0684) and news page (HTTP 200; SHA-256 0ff73ac6f2263af338e985639e4f9216731e3ac6c8dbef5b2bc533ba04b4b013) were retrieved with certificate verification. The published page sitemap (HTTP 200; SHA-256 aa0cda15397993d2ada2d73a740ef26bee8e6800d4970ce0f50f77b0c85d2d05) lists no employment page; the Sede Electrónica menu item points to #. robots.txt (HTTP 200; SHA-256 d970c04749bb57a2daf03b210be4dba6e574ff964a74b3f1a00171bf9eb547b8) permits these pages. No municipal call paired with complete official selection bases was verified, so no scraper or catalogue record was added. The website review and prior zero catalogue matches do not establish that no vacancies exist. Direct employment coverage remains pending.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by ten exact sponsor labels SAN MARTIN DE UNX, SAN MARTÍN DE UNX, SAN MARTIN UNX, SAN MARTÍN UNX, AYUNTAMIENTO DE SAN MARTIN DE UNX, AYUNTAMIENTO DE SAN MARTÍN DE UNX, AYUNTAMIENTO DE SAN MARTIN UNX, AYUNTAMIENTO DE SAN MARTÍN UNX, UDALA DE SAN MARTIN DE UNX and UDALA DE SAN MARTÍN DE UNX. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 50a7dd40652fd2ca95d1542745c2de0363a7618c647f5b9bcd124d7815648ae6 and main all-time SHA-256 ece4b73b64e502b89e6d4c14548b0f31c314b2a9558b1b17784371f80c197370); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring san-martin-de-unx source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de San Martín de Unx identity, rejects Mancomunidad de Mairaga-Zona Media<>Erdi Aldea, Mancomunidad de Servicios Deportivos y Socioculturales de la Zona Media de Navarra, Mancomunidad de Servicios Sociales de Base de la Zona de Olite, Ayuntamiento de Ujué / Uxue, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/san-martin-de-unx.test.ts, and covers only future IVAP-published calls under those ten exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains zero rows mentioning San Martín de Unx or Unx. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 3 results for organizer SAN MARTÍN DE UNX (sampled SHA-256 1e0ad4d6e58f3778b74ac31fd4e94a8ba969f45d5d76dd617ed512670061b7dc) and 0 for title SAN MARTÍN DE UNX (sampled SHA-256 278dd2e68bd679caaf9eb92c7173b7e0921aec92bb1211cc58d6f65b95d25602): BON 2022/106/21 (31 May 2022; sampled SHA-256 c526026b576e1b13b459d103f15bb7291686ce79b2d5f4f9c2fe28adc2825d32; code L2207657) publishes the 2022 public employment offer, including one secretary post shared with Ujué, to be filled by a one-off exceptional merit contest under Ley 20/2021 and competence of the Government of Navarra; BON 2006/55/36 (8 May 2006; sampled SHA-256 37c9850af081d0a0794700523b78a5b277e907be322e3fbc408375e149551c72; code L0605919) and BON 2004/65/43 (31 May 2004; sampled SHA-256 0f5faa393c9b13282c9989a92d6417f8e97e3e66e8e88617d25a67c77a94c5e8; code L0407199) are staffing-plan approvals/modifications, not selection calls. An all-announcement organizer search also returned four historical Juez de Paz public-office notices (BON 2018/198/30 L1811736, 2019/192/29 L1911967, 2023/4/42 L2216735 and 2024/159/29 L2410959), not municipal staff selection calls, plus budgets, tax ordinances, licences and enforcement notices. No current municipal call or complete selection bases were verified. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies San Martín de Unx as municipality 2170000, non-Vascophone zone, Olite merindad, NIF P3121700C, 368 inhabitants, Plaza de don Miguel Sanz de la Fuente 1, 31495, phone 948738006, email secretaria@sanmartindeunx.es, website www.sanmartindeunx.es, plus singular population entity 2170001. The Navarra local-entity registry detail page https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2688 returned HTTP 200 (sampled SHA-256 b6c49fe66ab70bc08d7403a2db1cb30256456b80341b5639210fadc5ba496252) and confirms municipality 2170000 with NIF P3121700C, website www.sanmartindeunx.es, upper entities Mancomunidad de Mairaga-Zona Media<>Erdi Aldea and Mancomunidad de Servicios Sociales de Base de la Zona de Olite, and lower entity San Martín de Unx. The IDECAL local-entity detail page https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2170000 returned HTTP 200 (sampled SHA-256 f5052fb64c135d0b6beedc424d7e33b0d09ffb95e239870e2a538ddf2dce88a) and confirms municipality 2170000 with NIF P3121700C, phone 948738006, Plaza de don Miguel Sanz de la Fuente 1, 31495, email secretaria@sanmartindeunx.es, website www.sanmartindeunx.es and 352 inhabitants. The municipal website https://sanmartindeunx.es/ returned HTTP 200 (SHA-256 adb820397b6f1d742fdb52fff03f56185bb822806c3f9752788953abe811e3f9); its robots.txt returned HTTP 200 (SHA-256 d970c04749bb57a2daf03b210be4dba6e574ff964a74b3f1a00171bf9eb547b8) and allows the reviewed pages; the sitemap index returned HTTP 200 (SHA-256 37a9204a46eba936e9a6b941d65e86c0466956448bfa1582b0383267e338137f) and points only to page-sitemap.xml (HTTP 200; SHA-256 aa0cda15397993d2ada2d73a740ef26bee8e6800d4970ce0f50f77b0c85d2d05) with no employment page; the news page returned HTTP 200 (SHA-256 abef4ab7dddc063084fb07b2fb306a93240a2d4a0d41b86e3bb055408971459a); the WordPress types API returned HTTP 200 (SHA-256 da410b4b5253fed2e63f049fa11cfba2d2b715904283c091d5963a4c28696ddc) with posts, pages, media, project and events, while pages API returned 8 pages (HTTP 200; SHA-256 363b3ba4a84052951db97d9ee1c19dab9314ea0943e270570c5b3a9a1fc4fc80), posts API returned 15 reposted news items (HTTP 200; SHA-256 1c59ebab5f20ec2f816225a3bb25fdcdcd6963dcc9bb3cca96d1bf69cf79c17b), project and events APIs returned empty arrays, and searches for empleo, convocatoria, trabajo, bolsa, plaza and contratacion returned no employment listing; the Sede Electrónica menu item still points to # and the hosted subdomains sanmartindeunx.sedelectronica.es and sanmartindeunx.egoitzaelektronikoa.eus both return the 413-byte \"Sede Electrónica Indeterminada\" page (HTTP 200; SHA-256 d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f), while sedeelectronica.sanmartindeunx.es does not resolve; no dedicated reusable municipal employment listing was verified, so no municipal-site scraper is added. The prior 2026-12-02 review is preserved in priorReview. San Martín de Unx becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "50a7dd40652fd2ca95d1542745c2de0363a7618c647f5b9bcd124d7815648ae6",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ece4b73b64e502b89e6d4c14548b0f31c314b2a9558b1b17784371f80c197370",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "SAN MARTIN DE UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "50a7dd40652fd2ca95d1542745c2de0363a7618c647f5b9bcd124d7815648ae6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ece4b73b64e502b89e6d4c14548b0f31c314b2a9558b1b17784371f80c197370",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SAN MARTÍN DE UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MART%C3%8DN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e03b685d488cc035a91cf4f305c9100d27f5c59358d51e430141c586289b5ba7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MART%C3%8DN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e31a6066f069f057818658956555a8530f2747b88e49e380b3a500354dda878a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SAN MARTIN UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f5b131ef75a3e9e5055e23e659b0b67478d5a9fa8c6ff665d266c0cc129fa485",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c24ac0c03ca5152cf8339a08558524b2887caff31a9ce5756a13945c7cd9728c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SAN MARTÍN UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MART%C3%8DN%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b5bd634a7b7ce18607ec1891f1b53e7f09766cb125c56535a277dbdc7b20e841",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MART%C3%8DN%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c9b4b8a0c213d755cde764f30c9f235b09f415220dd09d2aea3ecad3cd45a9f0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SAN MARTIN DE UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bb21570aa823074c8896d88a5038a3f425335f6759db550067209c61cda97a81",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MARTIN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bb3985dd2291290aac3afaa48644e010fd62ae8c37927d2420b63b5dee3eb89d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SAN MARTÍN DE UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MART%C3%8DN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4d5538c35b7d6d65d435b59331c9bb11e07fe6b2be0fe6e76557c996092ad4da",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MART%C3%8DN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "240c9e3145cc1233703dd84dcb3d5c7c695591437328964635cf43e2407bb5aa",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SAN MARTIN UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MARTIN%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "251e5972f83565ba478e363e64e13fecd3dd21b419108b32b30839b64951b135",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MARTIN%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5fbc39ac6c288685110b3e4e6da9229ea1025e47c686544fd14bba802c85a475",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SAN MARTÍN UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MART%C3%8DN%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6acb1e09c252a3821cf37a6730e1a44470b1035df38db2812364c64748d88cfd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SAN%20MART%C3%8DN%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eb2a127206a538e403eed3f305ab7942892988041f214489d1acfddcad0c4739",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SAN MARTIN DE UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "69511f0750ff1fb56cee4d799a045a891252b22c989143b82b789d1874ecbcbc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SAN%20MARTIN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "55058f836f689aefe19980ed7c0e2067a8116d5c4c472e404728ad5bd447b569",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SAN MARTÍN DE UNX",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SAN%20MART%C3%8DN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d2ca30cc6f082a53ff543896666c0e47ae1c4761927a7ed95b767f584dcc676f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SAN%20MART%C3%8DN%20DE%20UNX;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "88f0215904e7fb57968237f74e7dfe52f62b638674e9ef8264a17a426e33da51",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 3,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "1e0ad4d6e58f3778b74ac31fd4e94a8ba969f45d5d76dd617ed512670061b7dc",
+        "titleSearchSha256": "278dd2e68bd679caaf9eb92c7173b7e0921aec92bb1211cc58d6f65b95d25602",
+        "municipalOrganoNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/106/21",
+            "sha256": "c526026b576e1b13b459d103f15bb7291686ce79b2d5f4f9c2fe28adc2825d32",
+            "noticeCode": "L2207657",
+            "note": "2022 public employment offer including one secretary post shared with Ujué, to be filled by a one-off exceptional merit contest under Ley 20/2021 and competence of the Government of Navarra; not a selection call with an application deadline."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/55/36",
+            "sha256": "37c9850af081d0a0794700523b78a5b277e907be322e3fbc408375e149551c72",
+            "noticeCode": "L0605919",
+            "note": "Initial approval of the 2006 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/65/43",
+            "sha256": "0f5faa393c9b13282c9989a92d6417f8e97e3e66e8e88617d25a67c77a94c5e8",
+            "noticeCode": "L0407199",
+            "note": "Modification of the staffing plan (Plantilla Orgánica), not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "historicalJuezDePazNotices": [
+          {
+            "year": 2018,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2018/198/30",
+            "sha256": "c80071238c97cfea461c53ef2153e79771660b9eb63ef654b81c0172aec0c0af",
+            "noticeCode": "L1811736",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2019,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2019/192/29",
+            "sha256": "3cfb1224a3fedfb117b3d2a4aa91bbc5528595254401a01b8cf729dfc2077a25",
+            "noticeCode": "L1911967",
+            "note": "Historical Juez de Paz sustituto public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/4/42",
+            "sha256": "1af4095cca504eea313a808454cbd75333be6851594dbd319d373db150f30716",
+            "noticeCode": "L2216735",
+            "note": "Historical Juez de Paz titular public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/159/29",
+            "sha256": "110e11125d894cf4785e4bf70151313fb3fd2a77c6203713a70b81c328d29a48",
+            "noticeCode": "L2410959",
+            "note": "Historical Juez de Paz sustituto public-office notice; not municipal staff selection."
+          }
+        ],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer SAN MARTÍN DE UNX returned 3 notices: the 2022 public employment offer (secretary post shared with Ujué, one-off exceptional merit contest, Government of Navarra competence) and 2004/2006 staffing-plan approvals/modifications, not selection calls; title search returned 0. An all-announcement organizer search also returned four historical Juez de Paz public-office notices (2018/198/30 L1811736, 2019/192/29 L1911967, 2023/4/42 L2216735 and 2024/159/29 L2410959), not municipal staff selection calls, plus budgets, tax ordinances, licences and enforcement notices."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2170000",
+      "directorySha256": "f5052fb64c135d0b6beedc424d7e33b0d09ffb95e239870e2a538ddf2dce88a",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "navarraEntityRegistryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2688",
+      "navarraEntityRegistrySha256": "b6c49fe66ab70bc08d7403a2db1cb30256456b80341b5639210fadc5ba496252",
+      "electronicOfficeUrl": "https://sanmartindeunx.sedelectronica.es/",
+      "electronicOfficeOutcome": "hosted-sede-indeterminada-not-municipal",
+      "electronicOfficeSha256": "d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f",
+      "electronicOfficeRobotsUrl": "https://sanmartindeunx.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt disallows /* except /, /info and /info.0; the host returns a 413-byte \"Sede Electrónica Indeterminada\" page and does not identify a municipal electronic office, so no notice board was crawled.",
+      "municipalSitemapIndexUrl": "https://sanmartindeunx.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "37a9204a46eba936e9a6b941d65e86c0466956448bfa1582b0383267e338137f",
+      "municipalPageSitemapUrl": "https://sanmartindeunx.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "aa0cda15397993d2ada2d73a740ef26bee8e6800d4970ce0f50f77b0c85d2d05",
+      "municipalRobotsUrl": "https://sanmartindeunx.es/robots.txt",
+      "municipalRobotsSha256": "d970c04749bb57a2daf03b210be4dba6e574ff964a74b3f1a00171bf9eb547b8",
+      "municipalEmploymentListingNote": "No dedicated reusable San Martín de Unx municipal employment listing was verified: the HTTPS WordPress site has only 8 pages and 15 reposted news items, its sitemap lists no employment page, project/events APIs are empty, and searches for empleo, convocatoria, trabajo, bolsa, plaza and contratacion returned no employment listing; Sede Electrónica menu points to #; hosted subdomains sanmartindeunx.sedelectronica.es and sanmartindeunx.egoitzaelektronikoa.eus return the 413-byte indeterminate-host page and sedeelectronica.sanmartindeunx.es does not resolve. No municipal-site scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -31149,7 +31374,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "siteCheckedAt": "2026-12-28",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SAN%20MARTIN%20DE%20UNX,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;"
   },
   {
     "id": "municipality-navarra-219",
