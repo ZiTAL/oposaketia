@@ -28854,16 +28854,17 @@
     "name": "PIEDRAMILLERA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31204",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "piedramillera"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Piedramillera udalerrirako zortzi babesle-izen zehatzekin: PIEDRAMILLERA, AYUNTAMIENTO DE PIEDRAMILLERA, PIEDRAMILLERAKO UDALA, UDALA DE PIEDRAMILLERA, PIEDRAMILLERA / PIEDRAMILLERA, PIEDRAMILLERA/PIEDRAMILLERA, AYUNTAMIENTO DE PIEDRAMILLERA / PIEDRAMILLERA eta AYUNTAMIENTO DE PIEDRAMILLERA/PIEDRAMILLERA. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du: 2025eko administrari laguntzaile/aren plaza bat, Lana, Piedramillera, Mues eta Sorladako udalek partekatua, Ayuntamiento del Valle de Lana enplegatzailea eta Lana buru; BON 2025/26/35 (L2500562) deialdi partekatu historikoa da eta sorlada-shared-admin-2025 scraperrak estaltzen du, ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile PIEDRAMILLERA bilatzeak 5 iragarki historiko eman zituen (2005-2007), plantilla organikoko onarpen/modifikazioak guztiak, ez hautaketa-deialdiak; izenburuan PIEDRAMILLERA bilatzeak 3 emaitza eman zituen, Lana udalerriko 2025eko deialdi partekatuaren oharrak, ez udalerriko deialdi propioak. Udal webgunea (www.piedramillera.es) HTTP bidez bakarrik dago eskuragarri eta HTTPSak konexioa berrezartzen du; WordPress APIak 5 post (azkena 2020-10-03) eta 37 orri zerrendatzen ditu, eta 2022ko egonkortze-orriak ez du deialdi-testurik edo oinarririk, bi PDF estekatu soilik (LEADER areto-txostena eta arte-historia artikulua). Ez dago enplegu-zerrenda bereizi errepikagarririk eta ez da udal-webgune scraperrik gehitzen. `piedramillera` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Piedramillera"
     ],
@@ -28871,10 +28872,253 @@
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
-      "url": "http://www.piedramillera.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "no-municipal-staff-call-verified",
-      "note": "The Navarra local-entity registry confirms Piedramillera (code 2040000) as a simple municipality but lists no website. A Pamplona municipal directory lists http://www.piedramillera.es, and that site identifies itself as Ayuntamiento de Piedramillera (HTTP 200 on 2026-12-21; HTTPS connection failed). Its page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' is accessible (HTTP 200; SHA-256 fb08f26514dd5a8906aa852a20afd51cf05a6221525aea77ab772102663fd77e), but has no call text or bases. Its two PDF links lead to a LEADER-funded municipal room report and an art-history journal article, neither a staff call. The site's WordPress API lists 5 posts (latest 2020) and 37 pages; no other employment call was found there. BON 2025/26/35 is a Lana auxiliary-administrator call shared with Piedramillera and already covered by the Sorlada shared-call scraper; Lana remains the employer. The previously reviewed BON 2026/40/46 staffing plan is not a selection call. No direct Piedramillera call with official bases was verified, so direct coverage remains pending. The site review and web search do not exhaust the BON archive or prove absence of vacancies."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "piedramillera"
+      ],
+      "priorReview": "2026-12-21 (no-municipal-staff-call-verified; url http://www.piedramillera.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/): The Navarra local-entity registry confirms Piedramillera (code 2040000) as a simple municipality but lists no website. A Pamplona municipal directory lists http://www.piedramillera.es, and that site identifies itself as Ayuntamiento de Piedramillera (HTTP 200 on 2026-12-21; HTTPS connection failed). Its page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' is accessible (HTTP 200; SHA-256 fb08f26514dd5a8906aa852a20afd51cf05a6221525aea77ab772102663fd77e), but has no call text or bases. Its two PDF links lead to a LEADER-funded municipal room report and an art-history journal article, neither a staff call. The site's WordPress API lists 5 posts (latest 2020) and 37 pages; no other employment call was found there. BON 2025/26/35 is a Lana auxiliary-administrator call shared with Piedramillera and already covered by the Sorlada shared-call scraper; Lana remains the employer. The previously reviewed BON 2026/40/46 staffing plan is not a selection call. No direct Piedramillera call with official bases was verified, so direct coverage remains pending. The site review and web search do not exhaust the BON archive or prove absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels PIEDRAMILLERA, AYUNTAMIENTO DE PIEDRAMILLERA, PIEDRAMILLERAKO UDALA, UDALA DE PIEDRAMILLERA, PIEDRAMILLERA / PIEDRAMILLERA, PIEDRAMILLERA/PIEDRAMILLERA, AYUNTAMIENTO DE PIEDRAMILLERA / PIEDRAMILLERA and AYUNTAMIENTO DE PIEDRAMILLERA/PIEDRAMILLERA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1a2efc50b06301786289d9615f5207c9d3888b2b2442e32916408639f787bba7, main all-time SHA-256 4ab690341deab4e1778a2cbd1da9d163c133d5b9a647e6b14caecaf60690fa3a); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring piedramillera source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Piedramillera or Piedramillerako Udala identity, rejects the Agrupación de Ayuntamientos de Valle de Lana, Mues, Sorlada y Zúñiga / Ayuntamiento del Valle de Lana, Lana, Mues, Sorlada, Zúñiga, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/piedramillera.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row mentioning Piedramillera: \"1 plaza de auxiliar administrativo/a en los ayuntamientos de Lana, Piedramillera, Mues y Sorlada\" (catalog window 12/02/2025-09/03/2025, sponsor \"Ayuntamientos de Lana, Piedramillera y Mues y Sorlada\"). Its Gazteaukera detail page returned HTTP 200 (SHA-256 f7a6638716ad1cf7af5589a81a38840f3f313060bf45ccbd0354c617bc8faece) and official data XML returned HTTP 200 (SHA-256 e4a46911c4654b0fbec4127003f8bf84a0d55706dc1b6d6135346b0a27b5a0e9), confirming the joint employer, one funcionarial auxiliary administrative post, level D, with destination at the Ayuntamiento del Valle de Lana shared with Piedramillera, Mues and Sorlada, minimum Graduado Escolar or first-degree vocational training or equivalent, deadline 09/03/2025 and source BON 26 of 7 February 2025. BON 2025/26/35 (HTTP 200; SHA-256 b74af8fa4918981def5511e9885ee3c1cc523158d01ddb175acabcc123c88a2c; notice code L2500562) publishes the Lana council's call and bases for that shared post; Lana remains the employer, the call is already covered by the Sorlada shared-call scraper sorlada-shared-admin-2025, and no separate Piedramillera-owned call or catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 5 historical notices on one page for organizer PIEDRAMILLERA (sampled SHA-256 96168e9836edac941876646105270fe4b9053ef1f895a90dc22834a5f11a26fc), all 2005-2007 plantilla orgánica approvals/modifications, not selection calls: BON 2007/7/29 (L0620104; SHA-256 b4e55ccf03ad5a4d761da6a0e0dac32caff6b32569acd9ed6265c2bfba23b45f), BON 2006/141/32 (L0617977; SHA-256 0ea1f27b8c09c771a7db46492c21424af8fe4fa00a411b61552a7fcfa81c24cb), BON 2006/62/45 (L0607230; SHA-256 8b48bdebc4cf54401039c634cfa41c95937495607f20b68686abda8b59cb19e2; shared secretary post with Valle de Lana, Mués, Sorlada, Piedramillera and Zúñiga, with Lana as head), BON 2006/36/37 (L0603654; SHA-256 6bdc162d82801a6eb30ab51316b24392fa909a639d054bf4f45371125e8830a3) and BON 2005/48/64 (L0505039; SHA-256 9f3d2930c7c6769172f326ada22e4ee223bd233bd95ec65eeb680ad850cfa0d1; Agrupación de Ayuntamientos de Valle de Lana, Mues, Sorlada, Piedramillera y Zúñiga staffing plan). A title search PIEDRAMILLERA returned 3 notices (sampled SHA-256 5769e4d5b9af1731a31cbe010ab7722669b8b4d700a0f56528a3edb319699f49), all from the separate Lana employer's shared 2025 call: BON 2025/26/35 (L2500562; bases), BON 2025/73/28 (L2504958; SHA-256 882746a2669f7c4180ed45d8b3793181f00a200f1f1fb2884efe306898f98cf4; definitive admitted and excluded list) and BON 2025/122/27 (L2508373; SHA-256 5104fd9d2a477a5bebe46cc184c355b4640d033dd8f3951089d8da0492a8167c; appointment result); these are not separate Piedramillera-owned selection calls. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Piedramillera as simple municipality 2040000, non-Vascophone, Estella merindad, NIF P3120400A, 45 inhabitants, address C/Mayor, s/n. 31219, phone and fax 948545004, email aytopiedramiller@gmail.com, no website field, titular María Inés Acedo Acedo and secretary José Miguel Corres Botella, and separately lists singular population entity Piedramillera 2040001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 b150c6b9b24c3ab3ec5e4e5db3a00ffe4d0bc46f8d3d1dc0c1a65150981a99f4) and confirms Piedramillera as simple municipality with NIF P3120400A, phone 948545004, address C/Mayor, s/n., postal code 31219, email aytopiedramiller@gmail.com, 47 inhabitants and no website field. The municipal site remains HTTP-only: on 2026-12-28 http://www.piedramillera.es/ returned HTTP 200 (SHA-256 cad1f7e95bfa94ab58f10c69ef88487117c5208b39be0504c0ec7f7bf656d749) and identifies itself as Ayuntamiento de Piedramillera, while HTTPS requests to the homepage and robots.txt reset the connection. The HTTP robots.txt returned HTTP 200 (SHA-256 884450bced74baf01accbcc12fbc0bf2d51066401faf9b175243b5b8d38d8458) and allows public paths. The WordPress posts API returned 5 posts, latest 3 October 2020 (HTTP 200; SHA-256 aaebe3d18d3b5f31d85c839419f3b0ed0b2a9e648854152d9f17dbe393705804), and the pages API returned 37 pages (HTTP 200; SHA-256 e546dffbbf522363269b9bc4efcc01c3087b4ed54df53760eb6515d74cc0e34a). The page titled \"Proceso extraordinario de estabilización y consolidación de empleo temporal\" (page 7484; created and modified 10 November 2022; current HTTP 200 SHA-256 212be79aae63970e70301cb4a5df276393bc3fd1f82833b153ea6f66a2e3d6d6) has no call text or bases; its two linked PDFs are a LEADER-funded municipal multipurpose-room report (HTTP 200; SHA-256 f015b0aea03437d6c3b8bd021e0cd8346b803b7cc5b20ec56736e523afabe563) and a Príncipe de Viana art-history journal article (HTTP 200; SHA-256 ef0e4c926cf904ee663fe84f861e345ab897f6bda088c6051371a4b46f0dea8f), neither a staff call. WordPress searches for empleo, convocatoria, seleccion, oposicion, bolsa and contratacion on 2026-12-28 returned only that stabilization page and unrelated pages, so no new call or dedicated reusable municipal employment listing was verified; because the site is HTTP-only and resets HTTPS connections, no municipal-website or notice-board scraper is added. The prior 2026-12-21 review is preserved in priorReview. Piedramillera becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1a2efc50b06301786289d9615f5207c9d3888b2b2442e32916408639f787bba7",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "4ab690341deab4e1778a2cbd1da9d163c133d5b9a647e6b14caecaf60690fa3a",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1a2efc50b06301786289d9615f5207c9d3888b2b2442e32916408639f787bba7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4ab690341deab4e1778a2cbd1da9d163c133d5b9a647e6b14caecaf60690fa3a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6b70cfcef4e13129f2d89bbe677285ac72bacc858379f222a3213d46281223e0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f9f79d13d3ac8a6c41af6fb3a9b24308fe53da61e90c155a1cf395522f2226b2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PIEDRAMILLERAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ed264bc88e575b248653307cfeae24b97ee2e542b92b88db1e58a33509523ea5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ce1e65809f260eef15cf74455520bddcfd8fc83c84db31e3dd4220cd526cd0ab",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7fddc78d8640edae3308aced2fedd91fe908f43a0cbdc817b98146115353b0ae",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20PIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c23fce1af37e5b02389df5189469a6e1ed15f9e6e12623c567c5e214c78740f7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PIEDRAMILLERA / PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA%20%2F%20PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3a619ea424c21b1213acc2e335e61a5887c8b4b982d830eeee47d8d5d2b224ef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA%20%2F%20PIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a0d7140a8df099c3db0c5218127e04d2efc40d4a59d3cb52f9cd6b6a0df7165f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PIEDRAMILLERA/PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA%2FPIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "06c760c9b4ad394cd461dae29d0b2be8cb6aa0bbb2b139e38092393ad45c5d48",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA%2FPIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b468f351320aee2941b06a9cb76faf2a772f143f7f4c1519e875e8324fe6008c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PIEDRAMILLERA / PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PIEDRAMILLERA%20%2F%20PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "56a532f987edfecc8a60bacd9ab2cc657dc6e101319197707a671edac385cc8a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PIEDRAMILLERA%20%2F%20PIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0a20e4965696a6ae46e4734af084bbba9d44c3d8f5ffcb393209ed52edae7f18",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PIEDRAMILLERA/PIEDRAMILLERA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PIEDRAMILLERA%2FPIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0496c9feb3ebb1021c857a0b4942cce8f51b7ff9847e28cc4d6ade33677c8112",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PIEDRAMILLERA%2FPIEDRAMILLERA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e7de52cb89f2802ecfdb5656731ab6b75acd17d980feba7d75aa91d0386c608d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2025,
+          "title": "1 plaza de auxiliar administrativo/a en los ayuntamientos de Lana, Piedramillera, Mues y Sorlada",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1739346683490/es_def/index.shtml",
+          "detailSha256": "f7a6638716ad1cf7af5589a81a38840f3f313060bf45ccbd0354c617bc8faece",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1739346683490/es_def/data/es_r01dtpd194f92426621a853b8f8b9f0707c547857f",
+          "dataSha256": "e4a46911c4654b0fbec4127003f8bf84a0d55706dc1b6d6135346b0a27b5a0e9",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/26/35",
+          "bulletinSha256": "b74af8fa4918981def5511e9885ee3c1cc523158d01ddb175acabcc123c88a2c",
+          "noticeCode": "L2500562",
+          "publishedAt": "2025-02-07",
+          "startDate": "2025-02-12",
+          "endDate": "2025-03-09",
+          "note": "Historical closed shared post: the official Euskadi catalogue row and Gazteaukera detail name Ayuntamientos de Lana, Piedramillera y Mues y Sorlada as joint employer for one funcionarial auxiliary administrative post, level D, with destination at the Ayuntamiento del Valle de Lana shared with Piedramillera, Mues and Sorlada; minimum Graduado Escolar or first-degree vocational training or equivalent, deadline 09/03/2025, source BON 26 of 7 February 2025. BON 2025/26/35 (L2500562) publishes the Lana council bases and the successful candidate belongs to Lana payroll and staffing plan; the call is already covered by sorlada-shared-admin-2025 and is not a separate Piedramillera-owned selection call. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 5,
+        "municipalTitleResults": 3,
+        "organoSearchSha256": "96168e9836edac941876646105270fe4b9053ef1f895a90dc22834a5f11a26fc",
+        "titleSearchSha256": "5769e4d5b9af1731a31cbe010ab7722669b8b4d700a0f56528a3edb319699f49",
+        "organizerQueries": [
+          {
+            "query": "PIEDRAMILLERA",
+            "results": 5,
+            "sha256": "96168e9836edac941876646105270fe4b9053ef1f895a90dc22834a5f11a26fc"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "PIEDRAMILLERA",
+            "results": 3,
+            "sha256": "5769e4d5b9af1731a31cbe010ab7722669b8b4d700a0f56528a3edb319699f49"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/7/29",
+            "sha256": "b4e55ccf03ad5a4d761da6a0e0dac32caff6b32569acd9ed6265c2bfba23b45f",
+            "noticeCode": "L0620104",
+            "organizer": "PIEDRAMILLERA",
+            "note": "Definitive approval of the 2007 staffing plan: shared secretary post at level A, 35% post complement, vacant, shared with Valle de Lana, Mues, Sorlada, Piedramillera and Zúñiga with Lana as head; not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/141/32",
+            "sha256": "0ea1f27b8c09c771a7db46492c21424af8fe4fa00a411b61552a7fcfa81c24cb",
+            "noticeCode": "L0617977",
+            "organizer": "PIEDRAMILLERA",
+            "note": "Initial approval of the 2007 staffing plan exposed for 15 business days; not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/62/45",
+            "sha256": "8b48bdebc4cf54401039c634cfa41c95937495607f20b68686abda8b59cb19e2",
+            "noticeCode": "L0607230",
+            "organizer": "PIEDRAMILLERA",
+            "note": "Definitive approval of the 2006 staffing plan: shared secretary post at level A, 35% complement, vacant, shared with Valle de Lana, Mués, Sorlada, Piedramillera and Zúñiga and headed by Lana; not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/36/37",
+            "sha256": "6bdc162d82801a6eb30ab51316b24392fa909a639d054bf4f45371125e8830a3",
+            "noticeCode": "L0603654",
+            "organizer": "PIEDRAMILLERA",
+            "note": "Initial approval of the 2006 staffing plan exposed for 15 business days; not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/48/64",
+            "sha256": "9f3d2930c7c6769172f326ada22e4ee223bd233bd95ec65eeb680ad850cfa0d1",
+            "noticeCode": "L0505039",
+            "organizer": "AGRUPACION DE AYUNTAMIENTOS DE VALLE DE LANA, MUES, SORLADA, PIEDRAMILLERA Y ZUÑIGA",
+            "note": "Staffing plan approval of the separate Agrupación de Ayuntamientos de Valle de Lana, Mues, Sorlada, Piedramillera y Zúñiga: one vacant shared secretary post at 35% complement and the nominal list of administrative staff; not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/26/35",
+            "sha256": "b74af8fa4918981def5511e9885ee3c1cc523158d01ddb175acabcc123c88a2c",
+            "noticeCode": "L2500562",
+            "organizer": "LANA",
+            "note": "Bases of the separate Ayuntamiento del Valle de Lana call for one funcionarial auxiliary administrative post shared with Piedramillera, Mues and Sorlada; historical closed call already covered by sorlada-shared-admin-2025."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/73/28",
+            "sha256": "882746a2669f7c4180ed45d8b3793181f00a200f1f1fb2884efe306898f98cf4",
+            "noticeCode": "L2504958",
+            "organizer": "LANA",
+            "note": "Definitive admitted and excluded candidates list and tribunal composition for the separate Lana shared auxiliary administrative call; process list, not a new call; candidate identities are not imported."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/122/27",
+            "sha256": "5104fd9d2a477a5bebe46cc184c355b4640d033dd8f3951089d8da0492a8167c",
+            "noticeCode": "L2508373",
+            "organizer": "LANA",
+            "note": "Appointment result of 10 June 2025 for the separate Lana shared auxiliary administrative call; confirms closure and Lana remains the employer; not a new call and candidate identity is not imported."
+          }
+        ],
+        "note": "BON search pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification 1.2.2/2.1 with organizer PIEDRAMILLERA returned 5 historical notices on one page (2005-2007), all plantilla orgánica approvals or modifications and none a selection call; the 2006 definitive plan and 2005 Agrupación notice cover a shared secretary post with Lana as head. Title PIEDRAMILLERA returned 3 notices, all from the separate Ayuntamiento del Valle de Lana 2025 shared auxiliary administrative call and its process lists/appointment; that managed post belongs to Lana and is already covered by sorlada-shared-admin-2025. The previously reviewed BON 2026/40/46 staffing plan is not a selection call."
+      },
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2040000",
+      "directorySha256": "b150c6b9b24c3ab3ec5e4e5db3a00ffe4d0bc46f8d3d1dc0c1a65150981a99f4",
+      "municipalHomepageUrl": "http://www.piedramillera.es/",
+      "municipalHomepageSha256": "cad1f7e95bfa94ab58f10c69ef88487117c5208b39be0504c0ec7f7bf656d749",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalRobotsUrl": "http://www.piedramillera.es/robots.txt",
+      "municipalRobotsSha256": "884450bced74baf01accbcc12fbc0bf2d51066401faf9b175243b5b8d38d8458",
+      "municipalPostsApiUrl": "http://www.piedramillera.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "aaebe3d18d3b5f31d85c839419f3b0ed0b2a9e648854152d9f17dbe393705804",
+      "municipalPostsCount": 5,
+      "municipalPagesApiUrl": "http://www.piedramillera.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "e546dffbbf522363269b9bc4efcc01c3087b4ed54df53760eb6515d74cc0e34a",
+      "municipalPagesCount": 37,
+      "municipalEmploymentPageUrl": "http://www.piedramillera.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "212be79aae63970e70301cb4a5df276393bc3fd1f82833b153ea6f66a2e3d6d6",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. On 2026-12-28 the HTTP site returned HTTP 200 with the Ayuntamiento de Piedramillera title and robots.txt allows public paths; HTTPS for the homepage and robots.txt resets the connection. The WordPress posts API listed 5 posts (latest 3 October 2020) and the pages API listed 37 pages. WordPress searches for empleo, convocatoria, seleccion, oposicion, bolsa and contratacion returned only the 2022 stabilization page 7484 and unrelated pages, with no call text, bases or new employment notice; the stabilization page only links a LEADER-funded multipurpose-room report and an art-history journal article. No municipal-website or notice-board scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -28888,7 +29132,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PIEDRAMILLERA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-205",
