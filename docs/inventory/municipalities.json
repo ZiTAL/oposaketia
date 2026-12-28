@@ -33701,16 +33701,17 @@
     "name": "UNCITI",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31237",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "unciti"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Unciti udalerrirako hamalau babesle-izen zehatzekin: UNCITI, UNTZITI, AYUNTAMIENTO DE UNCITI, AYUNTAMIENTO DE UNTZITI, UNCITI / UNTZITI, UNCITI/UNTZITI, AYUNTAMIENTO DE UNCITI / UNTZITI, AYUNTAMIENTO DE UNCITI/UNTZITI, UDALA DE UNCITI, UDALA DE UNTZITI, UNTZITIKO UDALA, UNCITIKO UDALA, AYUNTAMIENTO DE UNTZITI / UNCITI eta AYUNTAMIENTO DE UNTZITI/UNCITI. Hamalau kontsulta aktiboek eta hamalau denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Unciti edo Untziti aipatzen duen erregistrorik. BONen 1.2.2/2.1 atalean argitaratzaile UNCITI bilatzeak 4 plantilla organikoko ohar eman zituen (2007-2009, ez hautaketa-deialdirik) eta izenburuan 0; iragarki guztietan argitaratzailearen eta 'Juez' izenburuaren bilaketak 6 Bake Epaileen ohar eman zituen, tartean 2026/258/105 L2615553 (2026-12-24, epe erlatiboaren barruan 2026-12-28an, ez udal-langileen hautaketa-deialdia), eta 2026/128/31 L2608672 (Mancomunidad de Servicios Administrativos de Izaga, enplegatzaile bereizia). Udal egoitzaren hasierako orri baimenduak 2026/258/105 oharraren izenburua erakusten du baina ez du udal-langileen hautaketa-deialdirik; robots.txt-ek /tablondeanuncios eta dokumentu-bideak baztertzen ditu. Webgune partekatua (www.izaga.es) HTTP bidez baino ez dago eskuragarri eta Unciti - Tablon kategorian ez du udal-deialdirik. `unciti` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Unciti"
     ],
@@ -33737,14 +33738,351 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://sedeelectronica.unciti.es/",
-      "outcome": "official-notice-board-robots-disallowed-no-call-verified",
-      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2370000",
-      "officialSedePublicationUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/118/54",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "unciti"
+      ],
+      "priorReview": "2026-12-02 (official-notice-board-robots-disallowed-no-call-verified; url https://sedeelectronica.unciti.es/): The Navarra local-entity registry identified Unciti, NIF P3123700A, with www.izaga.es as its published website. That host reset HTTPS connections (curl error 35, HTTP 000); BON 2023/118/54 identified sedeelectronica.unciti.es as the municipal electronic office. Its permitted home page showed no identifiable employment call in the preview, while robots.txt disallowed /tablondeanuncios for all crawlers, so the board and documents were not requested. No municipal call with official selection documents was verified.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by fourteen exact sponsor labels UNCITI, UNTZITI, AYUNTAMIENTO DE UNCITI, AYUNTAMIENTO DE UNTZITI, UNCITI / UNTZITI, UNCITI/UNTZITI, AYUNTAMIENTO DE UNCITI / UNTZITI, AYUNTAMIENTO DE UNCITI/UNTZITI, UDALA DE UNCITI, UDALA DE UNTZITI, UNTZITIKO UDALA, UNCITIKO UDALA, AYUNTAMIENTO DE UNTZITI / UNCITI and AYUNTAMIENTO DE UNTZITI/UNCITI. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 343bbf91a770d1251e4333849efb1244146b0a73d1f24d19b9dd8eb415af70fa and main all-time SHA-256 803f6318f942a95d132c2dc22d5312e87fd0b3543751672d06b36d7407e9d6f8); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring unciti source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Unciti or Uncitiko/Untzitiko Udala identity, rejects the separate Mancomunidad de Servicios Administrativos de Izaga, Mancomunidad de Servicios Sociales -Izaga-, Mancomunidad de Residuos Sólidos Urbanos Irati, Mancomunidad de la Comarca de Pamplona, Ayuntamiento de Monreal / Elo, Ibargoiti, Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti, Urroz-Villa / Urrotz, Izagaondoa, the concejos of Alzórriz, Artaiz, Cemboráin, Unciti and Zabalceta, other mancomunidades, concejos and agrupaciones, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/unciti.test.ts, and covers only future IVAP-published calls under those fourteen exact sponsor labels, not calls published exclusively on the municipal or shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains no row mentioning Unciti or Untziti. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned four notices for organizer UNCITI and none for UNTZITI (sampled SHA-256 1bd4d92075d74007bf3764ed9a26fbe9db238be73cdb245d239eb95bbf9d0151 and 0c25cdf966535599ea1619c0cebdb9542f8874f707fe5ce41360d7b46a467848); all four are 2007-2009 plantilla orgánica approvals (BON 2009/11/48 L0819995, 2008/65/86 L0806941, 2008/13/29 L0800134 and 2007/73/55 L0707811), administrative staffing notices rather than selection calls, and title searches UNCITI and UNTZITI returned zero (sampled SHA-256 c50161728538032313da019d7b9a17a7b94d1974484392f8d783bdb2d93b1ea and 6c2ecf01fbc32583bf5393ae485b57316b3a0697d01c23281ed8b224fde7bf17). An all-announcement organizer UNCITI search returned the 200-result cap while UNTZITI returned zero (sampled SHA-256 cbeae3c9fafdae47d4c80ddb9b5ec4f7cf35db47d9f601bc3f12814e4287977b and b3af182f3fca5cdb4fa73fd0cd9b196c0b591e96412b28aa215d809d068902d7). An all-announcement organizer UNCITI plus title Juez search returned six Juez de Paz public-office notices (sampled SHA-256 681a913f247568a26675ed46323f5d5e0d3d9bae4e8764ae8e323d9f8cf01e4d; UNTZITI returned zero, sampled SHA-256 4933add28426a37f16e2d95c71713e85705186b70e4cad2289a8b426615da25f): BON 2005/15/94 L0500294, 2009/48/165 L0912046, 2013/205/49 L1314431, 2018/22/17 L1800634, 2022/75/30 L2205018 and 2026/258/105 L2615553. The first five are closed historical public-office notices; the 24 December 2026 notice calls for Juez/a de Paz titular and sustituto/a with a fifteen-business-day relative period from BON publication that remained open on 28 December 2026 and applications at the Ayuntamiento de Unciti, but publishes no selection syllabus or academic/linguistic requirements and is a Juez de Paz public-office call, not a municipal staff selection call, so no catalogue fixture is added. The permitted electronic-office landing preview independently shows the 24/12/2026 Vacantes de juez/a de paz y su sustituto/a title. A BON content search for UNCITI also surfaced BON 2026/128/31 L2608672 of 2 July 2026 for the separate Mancomunidad de Servicios Administrativos de Izaga (one empleado/a de servicios múltiples post and temporary pool). BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Unciti as composite municipality 2370000 in the non-Basque-speaking zone, Sangüesa merindad, NIF P3123700A, 241 inhabitants, C/San Pedro 6, 31422, phone 948362057, fax 948362229, email unciti@izaga.es, website www.izaga.es, mayor Francisco Javier Ibiricu Astráin, with empty Basque denomination, and also lists the concejos Alzórriz 2370100, Artaiz 2370200, Cemboráin 2370300, Unciti 2370500 and Zabalceta 2370600. The IDECAL record returned HTTP 200 (sampled SHA-256 74944e634ca650c12d4bbb8d6162e37ca566c5f669e641ad6d03e901fda1a935) and confirms Unciti as a composite municipality with NIF P3123700A, phone 948362057, address C/San Pedro 6, 31422, email unciti@izaga.es, website www.izaga.es and 257 inhabitants. The official shared site www.izaga.es is the Mancomunidad de Izaga site and resets HTTPS connections (curl error 35, HTTP 000) on 2026-12-28; HTTP home returned HTTP 200 (SHA-256 0470b4248c6bf6901d6ec35b9b6caa70ee23eed92b18501cc8bcbdc5c1be2335) and robots.txt returned HTTP 200 (SHA-256 f1dafafbffd5744e983d7ac8025625e2fae54bea06dc50565e721d982ed86fc0), allowing public pages and sitemaps. The Unciti page returned HTTP 200 (SHA-256 3dd675fa00fd8c97af0b912381476b5fc62bf047fa8e510edf4101faa5342c0a); the Unciti - Tablon category page returned HTTP 200 (SHA-256 16035a55bdfa1c7606ee844231e117cf7b3fa669732f3f98e4cc828bdb2125a9; WordPress categories API SHA-256 57c473383a17283d9e54774112b4568bf08991b883d37786b91f0195430f0703, category 13 with 16 posts) and its WordPress posts API returned HTTP 200 (SHA-256 aade9a16500f037442e4dd523658d2b6010e8634a3166d6214a0cf8bc9e55f05) with 16 posts. The only employment post in that category is the 20 May 2026 announcement (HTTP 200; SHA-256 92cc5353d3b4fc3e97a2947c3e79df464dab651b8551747eebe814548c839ced) for a three-month empleado/a de servicios múltiples brigade post and temporary pool whose own title names the Mancomunidad de Servicios Administrativos de Izaga as employer, not the Ayuntamiento de Unciti; the other posts are planning, subsidy, session and participation notices. Because the shared site is reachable only over HTTP while the scraper client enforces HTTPS and no Unciti council staff call was verified there, no shared-site scraper is added. The electronic office at https://sedeelectronica.unciti.es/ returned HTTP 200 (sampled SHA-256 061ecf638e9343d3d23e313ded2ee0fba3943d470322386a37acaa8b7b83e6d2) and its permitted notice preview shows the 24/12/2026 Juez de Paz title but no municipal staff selection call; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa and their descendants, which were not requested. Unciti remains connected-partial and this review does not establish the absence of municipal vacancies or complete direct coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "343bbf91a770d1251e4333849efb1244146b0a73d1f24d19b9dd8eb415af70fa",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "803f6318f942a95d132c2dc22d5312e87fd0b3543751672d06b36d7407e9d6f8",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "UNCITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "343bbf91a770d1251e4333849efb1244146b0a73d1f24d19b9dd8eb415af70fa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "803f6318f942a95d132c2dc22d5312e87fd0b3543751672d06b36d7407e9d6f8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "42387ce84e42a96444b317e4bae1f4d6eb66468cab71878ea75e825e58b68289",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d20a738a4bb0def4986a48a35a9c3c5d1453046224c6049a540832b02cd64abc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNCITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0ff2ff15aa07cdc8236997416c4fe4f4e82a871872cecad7bdc06a88c8fca1c6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNCITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8a38527d88852d3bdf9e4d637071680dcfe64b1dbfa2d4897a2b81434f53d5b0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b3ad6aff29a6bf88ed532513c8639bc8c73cfbcf3d71dfd60a37f06351b9cb48",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cb2872abffd6debc863629bb8e82c0b1768f52e4624ab4345181353ca4338171",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNCITI / UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI%20%2F%20UNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0e8215c74b9e9b923bacdc49bfae9249841f4df6f49ad950dd2ae2fb9c5a3ae5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI%20%2F%20UNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8f5f372b150c3cd5242b26b5c0c053792fe2aafe353f3ca0290f99d082ae8cb1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNCITI/UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI%2FUNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0c8923edd1d2fb7899b8b7f0e1618b7bfd2391cc1f51f9cc85add4ebb1f1016c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI%2FUNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1222d5ed1d1c778906475c15ca734c805ad0a550ceab07031a71b9acae23ad0c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNCITI / UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNCITI%20%2F%20UNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c7975f0e8074c2964bc3ad00f4e24710d2edbfec93b12e93c69e208d16a66f1e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNCITI%20%2F%20UNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c4706729fc75259c02c5e23085898f59d7b098115b4fce3a499bc266fd86689d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNCITI/UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNCITI%2FUNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fe2d1afbfd5e5b7b7043be076c4db7a368b2f55e98e772d9d2a805c81396204a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNCITI%2FUNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1bb651f987c3efb830fe5df6d74501074b954a45dd1cfdbcf7c1dba8646d0306",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE UNCITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3a34bfd209c92574b74b0052b383c6866742d9eb309374fbff2a5cd792a0d13c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNCITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c99ed90d5cd4f9879c72721db7d5f211e3a05ef054fe92e8163ddef5fdfb4aa4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE UNTZITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNTZITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7b06454086441fa7dbcf3b93e7750048b33d648c29c01f804958cde75eadcb74",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNTZITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "49a4a7576a38af8007a749ac84b7ee499be33685763cb04ac68a50578bce285a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNTZITIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZITIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "247e2685a825379a111550c5a5037625b3bf878b316f610c67102ff285262dd1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZITIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "acb430ae8b89ce7f83e9f28a8465dda50b5d4537c043a115a4301a4eeb353b88",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNCITIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4edd32a6754cf10f1010e74385bf78570d81e6da28a23007824b2dd88513cbc6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ff7627a87a84b07679cd041c3a2546957671373ee96ef2cd3eeacfaf84207f70",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNTZITI / UNCITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZITI%20%2F%20UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1924ee871969dac5bfed195bbbf1c96d1092a569e93eb059b5a85b2508c49949",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZITI%20%2F%20UNCITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "07e9f1fd2ff8138791bc42cb42cefe264ee14e23e0b5262cfcda2739be894b29",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNTZITI/UNCITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZITI%2FUNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "91d4c310b6874dde407125546e9cb5dfe45a04fc703db6b044b857f2b197b8bd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZITI%2FUNCITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e26222c1b5449094d3fe69c67489a78a928432040972b43c5452988f6db63388",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "1bd4d92075d74007bf3764ed9a26fbe9db238be73cdb245d239eb95bbf9d0151",
+        "titleSearchSha256": "c50161728538032313da019d7b9a17a7b94d1974484392f8d783bdb2d93b1ea",
+        "organizerQueries": [
+          {
+            "query": "UNCITI",
+            "results": 4,
+            "sha256": "1bd4d92075d74007bf3764ed9a26fbe9db238be73cdb245d239eb95bbf9d0151"
+          },
+          {
+            "query": "UNTZITI",
+            "results": 0,
+            "sha256": "0c25cdf966535599ea1619c0cebdb9542f8874f707fe5ce41360d7b46a467848"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "UNCITI",
+            "results": 0,
+            "sha256": "c50161728538032313da019d7b9a17a7b94d1974484392f8d783bdb2d93b1ea"
+          },
+          {
+            "query": "UNTZITI",
+            "results": 0,
+            "sha256": "6c2ecf01fbc32583bf5393ae485b57316b3a0697d01c23281ed8b224fde7bf17"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/11/48",
+            "sha256": "6d71d7619a9474324f13ee232b4a496fd17d19dbecda93bc6cddc6d7d1de2c2c",
+            "noticeCode": "L0819995",
+            "note": "Published 26 January 2009; initial approval of the 2009 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/86",
+            "sha256": "9f71963cb4cdaaa5695a43b55a92b99bc6499ab090b2e776f953385c7c64ba28",
+            "noticeCode": "L0806941",
+            "note": "Published 26 May 2008; definitive approval of the 2008 plantilla orgánica; records the shared secretary post transferred to the Mancomunidad de Servicios Administrativos de Izaga; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/13/29",
+            "sha256": "4383cb7196f60f6a36ec5af28ed4dcb6706cf5a44d6f75b85144b1494f7fa034",
+            "noticeCode": "L0800134",
+            "note": "Published 28 January 2008; initial approval of the 2008 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/73/55",
+            "sha256": "b1f07e39416e2ddff2ae07d41f97ea9829490d0aa436417f1bd296751bef96fb",
+            "noticeCode": "L0707811",
+            "note": "Published 13 June 2007; definitive approval of the 2007 plantilla orgánica; records the shared secretary post transferred to the Mancomunidad de Servicios Administrativos de Izaga; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "historicalJuezDePazNotices": [
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/15/94",
+            "sha256": "82ce7501898e64af0638b551264b5eb0e358a8c7ce1f508863a287777d3741ec",
+            "noticeCode": "L0500294",
+            "note": "Published 4 February 2005 in section 2.3.5; call to elect Juez de Paz titular and substitute with a fifteen-business-day period counted from BON publication and applications at the Ayuntamiento; publishes no selection syllabus or academic/linguistic requirements; closed historic public-office call, not a municipal staff selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/48/165",
+            "sha256": "f0c0795bc63b930c1950c0d03a00c3cbb3a52db5dbb57fcab14b27da702f7208",
+            "noticeCode": "L0912046",
+            "note": "Published 22 April 2009 in section 2.3.5; call for Juez de Paz and substitute with a fifteen-business-day period from the day after BON publication and applications at the municipal offices; publishes no selection syllabus or academic/linguistic requirements; closed historic public-office call, not a municipal staff selection call."
+          },
+          {
+            "year": 2013,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2013/205/49",
+            "sha256": "912f6ef9d9c47628d94c75d215a74e906249fd5a92262fd1fb6126687bed2c8a",
+            "noticeCode": "L1314431",
+            "note": "Published 23 October 2013 in section 2.2; call for Juez de Paz and substitute with a fifteen-business-day period from the day after BON publication and applications at the municipal offices; publishes no selection syllabus or academic/linguistic requirements; closed historic public-office call, not a municipal staff selection call."
+          },
+          {
+            "year": 2018,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2018/22/17",
+            "sha256": "19a2da92666c70fc872588d8814c8681a6940f5d816ba672aaf99b6e54007abd",
+            "noticeCode": "L1800634",
+            "note": "Published 31 January 2018 in section 2.2; call for Juez de Paz and substitute with a fifteen-business-day period from the day after BON publication and applications at the municipal offices; publishes no selection syllabus or academic/linguistic requirements; closed historic public-office call, not a municipal staff selection call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/75/30",
+            "sha256": "6ce2a0990f0ec68a547d451ee0a16bc7377af13a1f85bb01b8dfe574a320d449",
+            "noticeCode": "L2205018",
+            "note": "Published 19 April 2022 in section 2.2; call for Juez de Paz vacancy with a fifteen-business-day period from the day after BON publication and applications at the Registro General del Ayuntamiento de Unciti; cites LOPJ articles 302-303 but publishes no selection syllabus; closed historic public-office call, not a municipal staff selection call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/258/105",
+            "sha256": "858dabf120245e6536c615028c97c6f768f6bc2f1bbee2392f3c99e5fb727681",
+            "noticeCode": "L2615553",
+            "note": "Published 24 December 2026 in section 2.2; public call for Juez/a de Paz titular and sustituto/a of Unciti with a fifteen-business-day period counted from BON publication and applications at the Ayuntamiento de Unciti; publishes no selection syllabus or academic/linguistic requirements. The relative period remained open on 28 December 2026; it is a Juez de Paz public-office call, not a municipal staff selection call, so no catalogue fixture is added. The permitted electronic-office landing preview shows the same 24/12/2026 title."
+          }
+        ],
+        "allAnnouncementOrganoResults": 200,
+        "allAnnouncementOrganoSearchSha256": "cbeae3c9fafdae47d4c80ddb9b5ec4f7cf35db47d9f601bc3f12814e4287977b",
+        "allAnnouncementUntzitiOrganoSearchSha256": "b3af182f3fca5cdb4fa73fd0cd9b196c0b591e96412b28aa215d809d068902d7",
+        "historicalJuezDePazSearchSha256": "681a913f247568a26675ed46323f5d5e0d3d9bae4e8764ae8e323d9f8cf01e4d",
+        "historicalJuezDePazUntzitiSearchSha256": "4933add28426a37f16e2d95c71713e85705186b70e4cad2289a8b426615da25f",
+        "separateEntityNotices": [
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/128/31",
+            "sha256": "12b4e726f09750dc43459c0a5ab5b7750a4e96d3283aaab66c8f4a215d779e28",
+            "noticeCode": "L2608672",
+            "note": "Published 2 July 2026; Mancomunidad de Servicios Administrativos de Izaga concurso-oposición for one empleado/a de servicios múltiples fixed post and a temporary employment pool; separate employer, not an Unciti municipal call."
+          }
+        ],
+        "note": "The classification-scoped organizer search returned four 2005-2009 plantilla orgánica staffing notices for UNCITI and none for UNTZITI; title searches returned none for either name. The all-announcement organizer UNCITI search returned the 200-result cap and the UNTZITI organizer search returned none. All-announcement organizer UNCITI plus title Juez returned six Juez de Paz public-office notices, including the 24 December 2026 notice BON 2026/258/105 L2615553 whose fifteen-business-day relative period remained open on the review date; these are not municipal staff selection calls. An organizer UNCITI content search for UNCITI also surfaced BON 2026/128/31 L2608672, a separate Mancomunidad de Servicios Administrativos de Izaga call. BON pages carry dynamic tokens; hashes are sampled retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2370000",
+      "directorySha256": "74944e634ca650c12d4bbb8d6162e37ca566c5f669e641ad6d03e901fda1a935",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "sharedSiteUrl": "http://www.izaga.es/",
+      "sharedSiteHttpsOutcome": "connection-reset (curl error 35, HTTP 000)",
+      "sharedSiteHomepageSha256": "0470b4248c6bf6901d6ec35b9b6caa70ee23eed92b18501cc8bcbdc5c1be2335",
+      "sharedSiteRobotsUrl": "http://www.izaga.es/robots.txt",
+      "sharedSiteRobotsSha256": "f1dafafbffd5744e983d7ac8025625e2fae54bea06dc50565e721d982ed86fc0",
+      "sharedSiteUncitiPageUrl": "http://www.izaga.es/unciti-2/",
+      "sharedSiteUncitiPageSha256": "3dd675fa00fd8c97af0b912381476b5fc62bf047fa8e510edf4101faa5342c0a",
+      "sharedSiteUncitiTablonUrl": "http://www.izaga.es/category/unciti-tablon/",
+      "sharedSiteUncitiTablonSha256": "16035a55bdfa1c7606ee844231e117cf7b3fa669732f3f98e4cc828bdb2125a9",
+      "sharedSiteUncitiTablonPostCount": 16,
+      "sharedSiteCategoriesApiSha256": "57c473383a17283d9e54774112b4568bf08991b883d37786b91f0195430f0703",
+      "sharedSiteUncitiPostsApiUrl": "http://www.izaga.es/wp-json/wp/v2/posts?categories=13&per_page=100&_fields=id,link,title,date",
+      "sharedSiteUncitiPostsApiSha256": "aade9a16500f037442e4dd523658d2b6010e8634a3166d6214a0cf8bc9e55f05",
+      "sharedSiteEmploymentPostUrl": "http://www.izaga.es/anuncio-aprobacion-de-convocatoria-provision-temporal-por-tres-meses-de-empleado-para-brigada-de-servicios-multiples-y-bases-para-la-eleboracion-de-bolsa-de-empleo-de-contrataciones-temporales-para-m/",
+      "sharedSiteEmploymentPostSha256": "92cc5353d3b4fc3e97a2947c3e79df464dab651b8551747eebe814548c839ced",
+      "sharedSiteNote": "The shared site is reachable only over HTTP while OfficialClient enforces HTTPS. The Unciti - Tablon category has 16 posts and its only employment post is the 20 May 2026 Mancomunidad de Servicios Administrativos de Izaga temporary brigade call and pool, a separate employer, not an Unciti council staff call. No shared-site scraper is added.",
+      "electronicOfficeUrl": "https://sedeelectronica.unciti.es/",
+      "electronicOfficeOutcome": "permitted-landing-page-accessible-preview-shows-juez-de-paz-title-no-municipal-staff-call",
+      "electronicOfficeSha256": "061ecf638e9343d3d23e313ded2ee0fba3943d470322386a37acaa8b7b83e6d2",
       "electronicOfficeRobotsUrl": "https://sedeelectronica.unciti.es/robots.txt",
-      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 ce51e42993eb9e1ea7e9dc94bb47814d5597ab93dd822f9bee57c8f76a0b8d5d) and identifies Unciti, NIF P3123700A, with www.izaga.es as its published website. That host reset the HTTPS connection (curl error 35, HTTP 000); the apex host's CONNECT tunnel returned 502. The indexed site identifies itself as Mancomunidad de Izaga, so its employment section cannot be attributed to the municipality. BON 2023/118/54 returned HTTP 200 (SHA-256 dbf055f69090b003f472ea27522c667c6aa0072b5be7113ef94513de79c4d19b) and identifies sedeelectronica.unciti.es as Unciti's municipal electronic office. Its home returned HTTP 200 (SHA-256 69e356379ef1a1d4956633c88a7595ec3f56bb22d7b551c675d49919b30a31a3) and links the notice board at /tablondeanuncios/, but the visible notice preview showed no identifiable employment call. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios for all crawlers; the board and its documents were not requested. No municipal call with official selection documents was verified. The permitted electronic-office home updates the earlier generic discovery failure, but direct employment coverage remains pending; aggregate monitoring and zero matching records do not establish vacancy absence."
-    }
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas, /tsa and descendants; only the permitted landing page and its notice-title preview were read and the board and documents were not requested.",
+      "municipalEmploymentListingNote": "No dedicated reusable Unciti municipal employment listing was verified. The official shared www.izaga.es site is HTTP-only and its Unciti - Tablon category contains no Unciti council staff selection call; its only employment post belongs to the separate Mancomunidad de Servicios Administrativos de Izaga. The electronic-office notice board is disallowed by robots.txt, and its permitted landing preview shows the 24 December 2026 Juez de Paz notice title but no municipal staff selection call. The Mancomunidad de Servicios Administrativos de Izaga is a separate employer."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNCITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-238",
