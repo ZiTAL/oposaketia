@@ -25976,16 +25976,17 @@
     "name": "OLÁIBAR",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31188",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "olaibar"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Oláibarrerako hamabost babesle-izen zehatzekin: OLÁIBAR, OLAIBAR, AYUNTAMIENTO DE OLÁIBAR, AYUNTAMIENTO DE OLAIBAR, OLAIBARKO UDALA, UDALA DE OLÁIBAR, UDALA DE OLAIBAR, OLÁIBAR / OLAIBAR, OLÁIBAR/OLAIBAR, OLAIBAR / OLAIBAR, OLAIBAR/OLAIBAR, AYUNTAMIENTO DE OLÁIBAR / OLAIBAR, AYUNTAMIENTO DE OLÁIBAR/OLAIBAR, AYUNTAMIENTO DE OLAIBAR / OLAIBAR eta AYUNTAMIENTO DE OLAIBAR/OLAIBAR. Hamabost kontsulta aktiboek eta hamabost denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2016ko Juez de Paz titularrarena, babeslea AYUNTAMIENTO DE OLÁIBAR, BON 2016/98/43, L1605920); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile OLÁIBAR bilatzeak hiru iragarki historiko eman zituen (2022ko enplegu-publikoko eskaintza L2206923, 2022ko egonkortze-deialdi historikoa L2215460 eta 2023ko izendapena L2317047), ez gaur egungo udal-hautaketa deialdi bat. Udal webgunea HTTP bidez soilik dago eskuragarri (http://www.olaibar.es/); WordPress guneak 100 post eta Noticias kategoria bakarra ditu, enplegu-zerrenda bereizirik gabe, eta artxiboan dagoen 2025eko deialdi bakarra Agrupación de Ayuntamientos de Ezcabarte y Oláibar erakunde bereiziaren aldi baterako Secretaría-Intervención plaza historikoa da (Resolución 184/2025 eta 196/2025, eskaera-epea 2025-11-24an amaituta). Ez da udal-webgune edo taula-scraperrik gehitzen; iragarki-taula robots.txt bidez baztertuta dago. `olaibar` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Oláibar"
     ],
@@ -25999,11 +26000,323 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://sedeelectronica.olaibar.es/",
-      "outcome": "official-notice-board-robots-excluded-municipal-site-unavailable",
-      "note": "The Navarra local-entity registry identifies Oláibar as municipality 1880000 and publishes www.olaibar.es (HTTP 200; SHA-256 a4767cde0887ea0910c5abaec8e292b201d50c6dbc6d5077ccddabc3ece39f2c). HTTPS requests to www.olaibar.es/ and its robots.txt were reset by the connection; olaibar.es/ returned a proxy HTTP 502. The legal notice identifies Oláibar as the owner of sedeelectronica.olaibar.es (HTTP 200; SHA-256 d8dd51287fdc51168eb5ff46c0955b1a45c42871024a46bc14a4fcab972518c9). The electronic-office home page is reachable (HTTP 200; SHA-256 66675776e1c271c61bdd1548481129b99e388ae558fd87b7f1ceeeab89d8c828) and links its notice board, but robots.txt explicitly disallows /tablondeanuncios (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600). The board was not fetched. No municipal employment call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; neither the inaccessible site nor the 90-day BON aggregate window proves that no vacancies exist. HTTPS requests used the configured CA certificate.",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "olaibar"
+      ],
+      "priorReview": "2026-12-02 (official-notice-board-robots-excluded-municipal-site-unavailable; url https://sedeelectronica.olaibar.es/): The Navarra local-entity registry identifies Oláibar as municipality 1880000 and publishes www.olaibar.es (HTTP 200; SHA-256 a4767cde0887ea0910c5abaec8e292b201d50c6dbc6d5077ccddabc3ece39f2c). HTTPS requests to www.olaibar.es/ and its robots.txt were reset by the connection; olaibar.es/ returned a proxy HTTP 502. The legal notice identifies Oláibar as the owner of sedeelectronica.olaibar.es (HTTP 200; SHA-256 d8dd51287fdc51168eb5ff46c0955b1a45c42871024a46bc14a4fcab972518c9). The electronic-office home page is reachable (HTTP 200; SHA-256 66675776e1c271c61bdd1548481129b99e388ae558fd87b7f1ceeeab89d8c828) and links its notice board, but robots.txt explicitly disallows /tablondeanuncios (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600). The board was not fetched. No municipal employment call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; neither the inaccessible site nor the 90-day BON aggregate window proves that no vacancies exist. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by fifteen exact sponsor labels OLÁIBAR, OLAIBAR, AYUNTAMIENTO DE OLÁIBAR, AYUNTAMIENTO DE OLAIBAR, OLAIBARKO UDALA, UDALA DE OLÁIBAR, UDALA DE OLAIBAR, OLÁIBAR / OLAIBAR, OLÁIBAR/OLAIBAR, OLAIBAR / OLAIBAR, OLAIBAR/OLAIBAR, AYUNTAMIENTO DE OLÁIBAR / OLAIBAR, AYUNTAMIENTO DE OLÁIBAR/OLAIBAR, AYUNTAMIENTO DE OLAIBAR / OLAIBAR and AYUNTAMIENTO DE OLAIBAR/OLAIBAR. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 39f0826fedb401c936a042643e7e68d0fcb9ef8f2f149ce9426cd18a970dc6da, main all-time SHA-256 342dda5d9619d8b2e24ee90aa191dd78d3d51a658092a770640fcc1649f2c454); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring olaibar source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Oláibar or Olaibarko Udala identity, rejects the Agrupación de Ayuntamientos de Ezcabarte y Oláibar, Ayuntamiento de Ezcabarte, the concejos of Endériz, Olaiz, Olave / Olabe and Osacáin, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/olaibar.test.ts, and covers only future IVAP-published calls under those fifteen exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical record mentioning Oláibar: \"Juez de Paz titular en Oláibar\" (catalogue window 24/05/2016-09/06/2016, sponsor AYUNTAMIENTO DE OLÁIBAR, 1 vacancy; IVAP detail HTTP 200 SHA-256 a5c44ae7934ee5d7bc99624faf2a009b0755ca7bf105a5b74988a0db23ae017e; official data XML HTTP 200 SHA-256 2359156f12d54ea914adf295420234d5c88d033223f1529238f59d671a520ca9; presencial application at municipal offices for fifteen business days from BON publication, empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields). The linked BON 2016/98/43 (published 23 May 2016, notice code L1605920, signed 12 May 2016 by Alcaldesa María Carmen Lizoain Osinaga; sampled HTTP 200 SHA-256 fa03d2369d27d0b472f9043184c6d47ce8be2ceb695426a547dfaebe0271f4a6) announces titular and sustituto justice-of-the-peace vacancies with fifteen business days from BON publication at municipal offices and states no academic, language or syllabus requirements; it is not a municipal staff selection call and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 3 historical notices for organizer OLÁIBAR (accented and unaccented queries, sampled SHA-256 a056113393e7bf7c247c0849c74206667000f2ce6db1d745d71fff82031ec843 and 8097d546948f4eb3c8311b42538d3f701d1e12cdec67bc073a9853bddac1bcd8) and 1 for title OLÁIBAR (sampled SHA-256 1365b72f047704f211e5d459f6f275171a7efc16cf145496cceb0e96cc6635d0): BON 2023/258/25 (L2317047, 14 December 2023; sampled SHA-256 1c19180d4d998978084701077da0a1936b2fb1df2768a2451944342c40a0524a), an appointment result naming the successful candidate for official administrativo after the completed stabilization process, not a new call; BON 2022/237/22 (L2215460, 28 November 2022 extraordinary issue; sampled SHA-256 e8f51f851592aa47430e806975b012405c3e2f9d11a560e8e5c1723ff5287961), the historical closed stabilization concurso de méritos call approved by Resolución 13/2022 of 18 November 2022 for one Oficial administrativo post (level C, permanent labour, 81.81% working day, Servicios Generales, Bachiller Superior/FP2 or equivalent, no mandatory Basque language, mandatory electronic application, fifteen natural days from the day after BON publication, no fees, no exam syllabus); and BON 2022/95/24 (L2206923, 17 May 2022; sampled SHA-256 d386d838fddbf95a11b8d82f7a3dfa31b5c20e73a17cefc3b33e4d6211a2b31c), the 2022 public employment offer approved by Resolución 7/2022 describing one part-time official administrativo post, not a selection call. None is a current staff call. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The historical 2016 Juez de Paz notice is in BON section 2.2 and outside that classification search. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Oláibar as composite municipality 1880000, mixed language zone, Pamplona merindad, NIF P3118800F, 409 inhabitants, 10 extension, C/ San Pedro, 31799, phone and fax 948330371, email ayuntamiento@olaibar.es, website www.olaibar.es, and separately lists concejos Endériz 1880100, Olaiz 1880200, Olave / Olabe 1880300 and Osacáin 1880400. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 90bc2a7488e8d151e92d4b79a57060e4dbb0ce5a74321f1615d90abb65fef95a) and confirms Oláibar as a composite municipality with NIF P3118800F, phone 948330371, address C/ San Pedro, email ayuntamiento@olaibar.es, website www.olaibar.es and 400 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal website is reachable over HTTP only: http://www.olaibar.es/ returned HTTP 200 (SHA-256 53489e2fedb10b28b27f6dedd2300c92e1316e489e2a9e515722b870b616ece5) while HTTPS requests reset the connection. Its robots.txt returned HTTP 200 (SHA-256 fab33e76bfd18904101d87da91a27d16a7163950fa2e20a48204dbfd113e564f) and allows public pages; the sitemap index (HTTP 200 SHA-256 c5fab2103e3f4aa6ef251a1de75b6cf3bf0db96ab804189ff0764eda9a86253b), post sitemap (HTTP 200 SHA-256 a5e443235b9d836164ab107fe9824227001ae852a51d12d330382579a41dbc06; 100 posts), page sitemap (HTTP 200 SHA-256 6241331883fdeeeb909f30cdf7f22ffab4557980fbcbafb7b57b2d08e8231490), WordPress posts API (HTTP 200 SHA-256 51f2ab4abe5674c713b4bfbaf3308bb0cfdc580be952f82b0fa4995c74afa080; X-WP-Total 100, one page) and categories API (HTTP 200 SHA-256 efcaae43ffba62b536e16e217baf13a6e4e6bd8a12b5469bb8083dfd76ccab1e; only Noticias) were retrieved. No dedicated reusable municipal employment listing or employment category was verified; the general news archive mixes non-employment posts. The only employment call in the public archive is a historical closed 2025 call of the separate Agrupación de Ayuntamientos de Ezcabarte y Oláibar for a temporary Secretaría-Intervención post: the 20 November 2025 post (HTTP 200 SHA-256 ebd90685f5942eeb633ed68b3cd8fb5febc189d970379fbbf50830cbe6200701) links official Resolución 184/2025 (HTTP 200 SHA-256 e09111b4c81ca89180e2912094155d2b2a3e183b605040018e0cf4e26fff3205), bases PDF (HTTP 200 SHA-256 bafa70f32017c3e35985f2617674b27bdf64eee33193224b99271421e0d72c56) and application form (HTTP 200 SHA-256 f2672213a0a3f0cba1f59f4f2fae276b438f26f630e7aec60909c0f061b3f9), with an application period of 12-24 November 2025 per the linked 2 December 2025 post (HTTP 200 SHA-256 72b5422f6b6f20c3f6eb26a5606fee5d9a0cdb5539be0ac937c7f339196f6ed1) and provisional list Resolución 196/2025 PDF (HTTP 200 SHA-256 436b57613cb3b76ba225ee94a10053f831a8ce50cc5565c4049cfcc23a1890dc). This is not an Ayuntamiento de Oláibar-only call and the general news archive has no dedicated employment listing, so no municipal-website scraper is added. The transparency pages retrieved (HTTP 200; SHA-256 3b271dd42285e9f111c579f117042bd4c230f6a2d830146ef7b06a05b0c6017d, 7b4445bbd1aa523ced70ea2327b03c008146487bd951518368bda9c59363e5da and 92f8ecc6f9734667a7893f474e0e53437fc99008c81a28b5048f5c59920516a4) contain no employment listing. The electronic-office root https://sedeelectronica.olaibar.es/ returned HTTP 200 (SHA-256 322bc321f697f6194b2c18000d68541a6f1d430cc10bd6b352a368821ea6e5db) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), disallowing /tablondeanuncios, /firma, /portafirmas, /tsa and their child paths, so no notice-board content was used and no board scraper is added. The prior 2026-12-02 review is preserved in priorReview. Oláibar becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "39f0826fedb401c936a042643e7e68d0fcb9ef8f2f149ce9426cd18a970dc6da",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "342dda5d9619d8b2e24ee90aa191dd78d3d51a658092a770640fcc1649f2c454",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OLÁIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "39f0826fedb401c936a042643e7e68d0fcb9ef8f2f149ce9426cd18a970dc6da",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "342dda5d9619d8b2e24ee90aa191dd78d3d51a658092a770640fcc1649f2c454",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8d551bb9eb818888e44cd37bb216224cb62b9be7a3bbefe7755ffeaaed390120",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b367df332224bd71d55049e0bd9f8d769647c78fe3b652c7510ce21f34bcb24d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLÁIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "133735e22e833628a026ec9e5738f6e800241b20c82dd181ec4a81b241d2dd54",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%81IBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3b8d73acff1a87cb87a0fdfa3dda2804303664e7e63d0f41fe428a97cf158ff2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ffa29fd3304f3f376e3d6ca8a5be98c1906bd82fa0ee2f8c4c4dcfde15e303cf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "85a3fcb44ca31334e633f1f98735def00f1c351db4f9d3c0ffd72e426d9ca89f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLAIBARKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBARKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "746323baab91ff1a04e63bb94595f2b14a88c9cfdd2c897197703eca81f62586",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBARKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dad19cc5ae1d2a24eee07ebe347a1b2ed23077b4df91111038c22a2efe5af358",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OLÁIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "620ea1505135c469e2b1d4a975b02d034484aefb7a4c7c544e886dea2b5116fb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OL%C3%81IBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "29437404ee2516f78c79769db43042671580fef5ba4adf0a78802f9fee3fe6e2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f8c873f37194fa1f47189fe6bc557a71028cc8b70acab4ec8174d706121c56a2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7144a4a3ee3db2b16d4999a7e9a7101e1096f4a898c0978b3607373317e2ee06",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLÁIBAR / OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR%20%2F%20OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d193b3a78233ff0ac24a16da1ee7b77d86b905d7b30dd442f916dbb66ab7bd06",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR%20%2F%20OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "76f104805b0532fbd031016f9047b4847947c84892700208025e3de7c8313b9c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLÁIBAR/OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR%2FOLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "00680a3db2307259d9c90a21a4392fcf9ce11ce93b0c39129b4058e05a659ae0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR%2FOLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "87732480b71aaf37abb0625fe5e40a0fd244146d3ebaeb6dd0665bf40587eb5a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLAIBAR / OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBAR%20%2F%20OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "24f29c003faf6bcb34f780a73f769964131be0b48028b5c775bdef374a85635a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBAR%20%2F%20OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5f90f914f5265a6e5b949dab759481b59538b9cf369cc9b57352ce1828b1a117",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLAIBAR/OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBAR%2FOLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8b63d949716c83e138c8b9207e4eac19eb91bdd93e062bcab29587a563ba7513",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLAIBAR%2FOLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c714ffc6a7357b6d83484a0834502c7e8e2b33028af94d36213dc63e86e030a9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLÁIBAR / OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%81IBAR%20%2F%20OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c27bb57abf50ad142d8f258cdb1beeea46bc4896cdd7fa9637031bf78061dcf0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%81IBAR%20%2F%20OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e8baede04db06600052f8c06b8fc6ad1f8aaa6018b4f1238074b405274046d8b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLÁIBAR/OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%81IBAR%2FOLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d0d684a761ddfd8a3d1c2b73212f70cfdcfd9bc8e1fa2f4a48cbfd083b591dab",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OL%C3%81IBAR%2FOLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8477d3b1b62686c34d77dd82cd262d8d58ed419ab9899ef63a07e0b91f60f42d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLAIBAR / OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLAIBAR%20%2F%20OLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3163bfa2eaaab7dc5e1d8abc35c5eb880763303803c12a9bdc765cc347b832e0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLAIBAR%20%2F%20OLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2dded876ac6af4d555b322d29a666505e692456c949f67b2ebfe090c64face7b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLAIBAR/OLAIBAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLAIBAR%2FOLAIBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4637e9a1e4b075a3a01c6b7345b43137632de93763c6384e09077616cf5e7f25",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLAIBAR%2FOLAIBAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "340f2b2745fca54460ce2edde03f0fecfad47e306e8cf565c61ec0f3f5398d2a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular en Oláibar",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-en-olaibar/webivap00-a2enpleg/es/",
+          "detailSha256": "a5c44ae7934ee5d7bc99624faf2a009b0755ca7bf105a5b74988a0db23ae017e",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titula_aloibar/es_def/data/es_r01dtpd154e18ccfd81b9a9b065f55708bb349c0a2",
+          "dataSha256": "2359156f12d54ea914adf295420234d5c88d033223f1529238f59d671a520ca9",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/98/43",
+          "bulletinSha256": "fa03d2369d27d0b472f9043184c6d47ce8be2ceb695426a547dfaebe0271f4a6",
+          "noticeCode": "L1605920",
+          "publishedAt": "2016-05-23",
+          "startDate": "2016-05-24",
+          "endDate": "2016-06-09",
+          "note": "Historical closed Juez de Paz titular call; IVAP data records 1 vacancy, presencial application at municipal offices for fifteen business days from BON publication, and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields; the linked BON notice announces titular and sustituto vacancies. It is not a municipal staff selection call and no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 3,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "a056113393e7bf7c247c0849c74206667000f2ce6db1d745d71fff82031ec843",
+        "titleSearchSha256": "1365b72f047704f211e5d459f6f275171a7efc16cf145496cceb0e96cc6635d0",
+        "organizerQueries": [
+          {
+            "query": "OLÁIBAR",
+            "results": 3,
+            "sha256": "a056113393e7bf7c247c0849c74206667000f2ce6db1d745d71fff82031ec843"
+          },
+          {
+            "query": "OLAIBAR",
+            "results": 3,
+            "sha256": "8097d546948f4eb3c8311b42538d3f701d1e12cdec67bc073a9853bddac1bcd8"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "OLÁIBAR",
+            "results": 1,
+            "sha256": "1365b72f047704f211e5d459f6f275171a7efc16cf145496cceb0e96cc6635d0"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/258/25",
+            "sha256": "1c19180d4d998978084701077da0a1936b2fb1df2768a2451944342c40a0524a",
+            "noticeCode": "L2317047",
+            "organizer": "OLÁIBAR",
+            "note": "Historical appointment result of 14 December 2023 (Resolución 17/2023 of 22 November 2023) naming the successful candidate for permanent labour official administrativo after the completed 2022 stabilization concurso de méritos; not a new selection call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/22",
+            "sha256": "e8f51f851592aa47430e806975b012405c3e2f9d11a560e8e5c1723ff5287961",
+            "noticeCode": "L2215460",
+            "organizer": "OLÁIBAR",
+            "note": "Historical closed stabilization concurso de méritos call published 28 November 2022 (extraordinary issue), approved by Resolución 13/2022 of 18 November 2022: one Oficial administrativo post, level C, permanent labour, 81.81% working day, Servicios Generales, Bachiller Superior/FP2 or equivalent, no mandatory Basque language, mandatory electronic application through the municipal portal, fifteen natural days from the day after BON publication, no fees, no exam syllabus; the 2023 appointment was published in BON 2023/258/25 (L2317047)."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/95/24",
+            "sha256": "d386d838fddbf95a11b8d82f7a3dfa31b5c20e73a17cefc3b33e4d6211a2b31c",
+            "noticeCode": "L2206923",
+            "organizer": "OLÁIBAR",
+            "note": "2022 public employment offer published 17 May 2022 (Resolución 7/2022 of 10 May 2022): one part-time official administrativo post (50% working day), level C, concurso de méritos under Ley 20/2021; an employment offer, not itself a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/22",
+            "sha256": "e8f51f851592aa47430e806975b012405c3e2f9d11a560e8e5c1723ff5287961",
+            "noticeCode": "L2215460",
+            "note": "Title search OLÁIBAR returned the same historical closed 2022 stabilization call; not a current call."
+          }
+        ],
+        "note": "BON search pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. The three organizer results are historical 2022-2023 notices of the Ayuntamiento de Oláibar; no current municipal staff call is verified. The 2016 Juez de Paz notice is in BON section 2.2 and outside this classification search."
+      },
       "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1880000",
+      "directorySha256": "90bc2a7488e8d151e92d4b79a57060e4dbb0ce5a74321f1615d90abb65fef95a",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.olaibar.es/",
+      "municipalHomepageOutcome": "http-200-no-dedicated-reusable-employment-listing-general-news-only",
+      "municipalHomepageSha256": "53489e2fedb10b28b27f6dedd2300c92e1316e489e2a9e515722b870b616ece5",
+      "municipalRobotsUrl": "http://www.olaibar.es/robots.txt",
+      "municipalRobotsSha256": "fab33e76bfd18904101d87da91a27d16a7163950fa2e20a48204dbfd113e564f",
+      "municipalPostsApiUrl": "http://www.olaibar.es/wp-json/wp/v2/posts",
+      "municipalPostsApiSha256": "51f2ab4abe5674c713b4bfbaf3308bb0cfdc580be952f82b0fa4995c74afa080",
+      "municipalPostsCount": 100,
+      "municipalCategoriesApiUrl": "http://www.olaibar.es/wp-json/wp/v2/categories",
+      "municipalCategoriesApiSha256": "efcaae43ffba62b536e16e217baf13a6e4e6bd8a12b5469bb8083dfd76ccab1e",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing or employment category was verified. The HTTP-only WordPress site is served over HTTP; HTTPS requests reset the connection. robots.txt allows public crawling and lists the municipal sitemap; the sitemap index, post sitemap (100 posts), page sitemap, WordPress posts API (X-WP-Total 100, one page) and categories API (only Noticias) were retrieved. The archive mixes general news and employment notices. Historical posts include a 20 November 2025 notice for a temporary Secretaría-Intervención post by the separate Agrupación de Ayuntamientos de Ezcabarte y Oláibar (official Resolución 184/2025, bases and application form in the municipal uploads directory, application period 12-24 November 2025 per the 2 December 2025 provisional-list post) and its 2 December 2025 provisional admitted/excluded list (Resolución 196/2025). This is not an Ayuntamiento de Oláibar-only call. The transparency pages contain no employment listing. Because there is no dedicated reusable employment listing and the only verified call belongs to a separate agrupación, no municipal-website scraper is added.",
+      "municipalHistoricalCalls": [
+        {
+          "year": 2025,
+          "title": "Convocatoria para la contratación temporal, en régimen administrativo, para el puesto de Secretaría-Intervención de la Agrupación de Ayuntamientos de Ezcabarte y Olaibar",
+          "sourcePageUrl": "http://www.olaibar.es/convocatoria-para-la-contratacion-temporal-en-regimen-administrativo-para-el-puesto-de-secretaria-intervencion-de-la-agrupacion-de-ayuntamientos-de-ezcabarte-y-olaibar/",
+          "sourcePageSha256": "ebd90685f5942eeb633ed68b3cd8fb5febc189d970379fbbf50830cbe6200701",
+          "documentUrl": "http://www.olaibar.es/wp-content/uploads/sites/144/2025/11/Bases_reguladoras_proceso_selectivo_contratacion_temporal_plaza_Secretaria-Intervencion_-_SEFYCU_241.pdf",
+          "documentSha256": "bafa70f32017c3e35985f2617674b27bdf64eee33193224b99271421e0d72c56",
+          "note": "Historical closed temporary Secretaría-Intervención call of the separate Agrupación de Ayuntamientos de Ezcabarte y Oláibar, not Ayuntamiento de Oláibar-only; Resolución 184/2025 of 12 November 2025 and bases require Grado en Derecho or Grado en Ciencias Políticas y de la Administración / Licenciatura en Sociología or Ciencias Políticas y Sociología, and the linked 2 December 2025 provisional-list Resolution 196/2025 states the application period ran from 12 to 24 November 2025; no municipal scraper is added."
+        }
+      ],
+      "electronicOfficeUrl": "https://sedeelectronica.olaibar.es/",
+      "electronicOfficeOutcome": "sede-electronica-de-olaibar-root-board-disallowed-by-robots",
+      "electronicOfficeSha256": "322bc321f697f6194b2c18000d68541a6f1d430cc10bd6b352a368821ea6e5db",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.olaibar.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt allows the home page but disallows /tablondeanuncios /firma /portafirmas /tsa and their child paths; no notice-board content was used and no board scraper is added.",
       "legalNoticeUrl": "https://sedeelectronica.olaibar.es/aviso-legal.aspx",
       "robotsUrl": "https://sedeelectronica.olaibar.es/robots.txt"
     },
@@ -26019,7 +26332,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OL%C3%81IBAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-189",
