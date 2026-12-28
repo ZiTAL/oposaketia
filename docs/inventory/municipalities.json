@@ -28346,16 +28346,17 @@
     "name": "OTEIZA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31200",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "oteiza"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Oteiza udalerrirako zortzi babesle-izen zehatzekin: OTEIZA, AYUNTAMIENTO DE OTEIZA, OTEIZAKO UDALA, UDALA DE OTEIZA, OTEIZA / OTEIZA, OTEIZA/OTEIZA, AYUNTAMIENTO DE OTEIZA / OTEIZA eta AYUNTAMIENTO DE OTEIZA/OTEIZA. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du: 2024ko peoi/peona zerbitzu anitzetako plaza bat (Ayuntamiento de Oteiza, 2024-03-26tik 2024-04-05era, BON 2024/61/33, L2403936), Gazteaukera fitxan eta datu XMLan egiaztatua; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile OTEIZA bilatzeak 18 iragarki historiko eman zituen (2004-2024), ez gaur egungo hautaketa-deialdi irekirik: tartean 2024ko peoi deialdia eta haren izendapena, 2024 eta 2022ko enplegu-eskaintzak, 2022ko egonkortze-deialdi historikoa (encargado/a de biblioteca) eta haren 2023ko izendapena, eta 2005eko Oficial Administrativo deialdi historikoa; gainerako 9 iragarkiak 2004-2009ko plantilla organikoko onarpenak dira. Izenburuan OTEIZA bilatzeak 4 emaitza eman zituen: hiru udalerriko 2005eko oharrak eta Nafarroako Gobernuaren Hezkuntza-agindu bat pertsona baten izenagatik, ez udalerria. Udal webgunea (www.oteiza.es) HTTP bidez bakarrik dago eskuragarri eta HTTPSak ziurtagiri-baliozkotze-errorea ematen du; WordPress APIak 17 post (azkena 2025-11-18) eta 12 orri zerrendatzen ditu, tartean 2025eko taquillero/ludoteca oharra eta 2022ko egonkortze-orria, baina ez dago enplegu-zerrenda bereizi errepikagarririk eta ez da udal-webgune scraperrik gehitzen. Egoitza elektronikoaren robots.txtak iragarki-taula eta Giza Baliabideak baztertzen ditu. `oteiza` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Oteiza"
     ],
@@ -28382,12 +28383,295 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T09:57:23Z",
-      "url": "http://www.oteiza.es/wp-json/wp/v2/posts/1421",
-      "outcome": "historical-calls-verified-access-limited",
-      "note": "The official Navarra local-entity registry lists www.oteiza.es for municipality 2000000. Its public WordPress post 1421 (21 May 2025; HTTP 200; SHA-256 ea8c11d0ce0ae26f09eb21a9208769ea7ef93cea916e5af1a1d1f17712fcd11e) links two municipal 2025 calls: three temporary pool ticket/service posts and two temporary ludoteca monitor posts. The signed official selection bases downloaded as PDFs over HTTP 200: http://www.oteiza.es/wp-content/uploads/2025/05/20250508_Publicacion_1.-BASES-TAQUILLEROS-2025-5.pdf (SHA-256 6037f0034d7f15c7bd11fc3ee63ade85b648ee020d63960a6b1a67a636327027) and http://www.oteiza.es/wp-content/uploads/2025/05/20250509_Publicacion_1.-BASES-SELECCI%C3%93N-MONITOR-2025.pdf (SHA-256 6e388e7a4c579a4eee7ddc5112880d46932d4998dcffd45713870a609f061268). Both processes are historical and closed. Coverage follow-up found the previously missed official WordPress page http://www.oteiza.es/procesos-de-estabilizacion/ (page 1171; created 2 December 2022, last modified 11 April 2023; API HTTP 200). It links the signed Resolution 2022-0175 and selection bases for one library manager post, http://www.oteiza.es/wp-content/uploads/2022/12/20221130_Resolución_RESOLUCION-2022-0175-Ral-y-convocatoria-biblioteca.pdf (HTTP 200, SHA-256 3de6f100979d961b327be4c38464fe95ad329378cf0f135a5ed4518393469182), and the characteristics annex, http://www.oteiza.es/wp-content/uploads/2022/12/20221130_Resolución_RESOLUCION-2022-0176-Cuadro-de-características.pdf (HTTP 200, SHA-256 87ef287d0731e3cbfe3e3e35334578f03810386c64013b35f523e63a0c556863). The same page links the signed April 2023 appointment notice, http://www.oteiza.es/wp-content/uploads/2023/04/20230411_Anuncio-nombram-para-el-BON.pdf (HTTP 200, SHA-256 aafab24eca03ceced10eaaccb3695c9ed7e061f3e02f80391df38b1f6adbb743), confirming the process concluded. On 21 December 2026 the public posts API listed 17 posts, latest 18 November 2025, and its employment search returned only post 1421; this does not exclude calls outside the feed. The HTTP robots.txt (HTTP 200) permits these public paths; the homepage itself returns HTTP 200 with an empty body. HTTPS for the site and PDFs still fails certificate validation with the configured proxy CA, so the repository's HTTPS-only call/document schema and verified scraper client cannot safely ingest them. The electronic-office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows its notice board and Human Resources pages, which were not crawled. No scraper or catalogue record was added. Direct coverage remains pending; the municipal WordPress feed does not establish full coverage or current vacancies."
-    }
-  },
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "oteiza"
+      ],
+      "priorReview": "2026-12-21T09:57:23Z (historical-calls-verified-access-limited; url http://www.oteiza.es/wp-json/wp/v2/posts/1421): The official Navarra local-entity registry lists www.oteiza.es for municipality 2000000. Its public WordPress post 1421 (21 May 2025; HTTP 200; SHA-256 ea8c11d0ce0ae26f09eb21a9208769ea7ef93cea916e5af1a1d1f17712fcd11e) links two municipal 2025 calls: three temporary pool ticket/service posts and two temporary ludoteca monitor posts. The signed official selection bases downloaded as PDFs over HTTP 200: http://www.oteiza.es/wp-content/uploads/2025/05/20250508_Publicacion_1.-BASES-TAQUILLEROS-2025-5.pdf (SHA-256 6037f0034d7f15c7bd11fc3ee63ade85b648ee020d63960a6b1a67a636327027) and http://www.oteiza.es/wp-content/uploads/2025/05/20250509_Publicacion_1.-BASES-SELECCI%C3%93N-MONITOR-2025.pdf (SHA-256 6e388e7a4c579a4eee7ddc5112880d46932d4998dcffd45713870a609f061268). Both processes are historical and closed. Coverage follow-up found the previously missed official WordPress page http://www.oteiza.es/procesos-de-estabilizacion/ (page 1171; created 2 December 2022, last modified 11 April 2023; API HTTP 200). It links the signed Resolution 2022-0175 and selection bases for one library manager post, http://www.oteiza.es/wp-content/uploads/2022/12/20221130_Resolución_RESOLUCION-2022-0175-Ral-y-convocatoria-biblioteca.pdf (HTTP 200, SHA-256 3de6f100979d961b327be4c38464fe95ad329378cf0f135a5ed4518393469182), and the characteristics annex, http://www.oteiza.es/wp-content/uploads/2022/12/20221130_Resolución_RESOLUCION-2022-0176-Cuadro-de-características.pdf (HTTP 200, SHA-256 87ef287d0731e3cbfe3e3e35334578f03810386c64013b35f523e63a0c556863). The same page links the signed April 2023 appointment notice, http://www.oteiza.es/wp-content/uploads/2023/04/20230411_Anuncio-nombram-para-el-BON.pdf (HTTP 200, SHA-256 aafab24eca03ceced10eaaccb3695c9ed7e061f3e02f80391df38b1f6adbb743), confirming the process concluded. On 21 December 2026 the public posts API listed 17 posts, latest 18 November 2025, and its employment search returned only post 1421; this does not exclude calls outside the feed. The HTTP robots.txt (HTTP 200) permits these public paths; the homepage itself returns HTTP 200 with an empty body. HTTPS for the site and PDFs still fails certificate validation with the configured proxy CA, so the repository's HTTPS-only call/document schema and verified scraper client cannot safely ingest them. The electronic-office robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallows its notice board and Human Resources pages, which were not crawled. No scraper or catalogue record was added. Direct coverage remains pending; the municipal WordPress feed does not establish full coverage or current vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels OTEIZA, AYUNTAMIENTO DE OTEIZA, OTEIZAKO UDALA, UDALA DE OTEIZA, OTEIZA / OTEIZA, OTEIZA/OTEIZA, AYUNTAMIENTO DE OTEIZA / OTEIZA and AYUNTAMIENTO DE OTEIZA/OTEIZA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 646d8219cc24976f9b9eb24297aeba14755f71a812da7f483955994bc3355ff3, main all-time SHA-256 b330393e193b794596b6a224f09718aac92143656bbb743f81409537724c580c); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring oteiza source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Oteiza or Oteizako Udala identity, rejects the Mancomunidad de Servicios Sociales de Iranzu, Concejo de Oteiza / Oteitza, Estella / Lizarra, Allo, Sesma, Lerín, Cárcar, Andosilla, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/oteiza.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical record for the municipality: \"1 plaza de peón/peona de servicios múltiples en el Ayuntamiento de Oteiza\" (catalog window 26/03/2024-05/04/2024, sponsor Ayuntamiento de Oteiza; Gazteaukera detail page HTTP 200 SHA-256 89bfc47c8530a4ff5d3cfc961b1c92db30a6b4c5ba3414719e10a1d567f30644, official data XML HTTP 200 SHA-256 10d67b49050ff891a0e05049ee8b820c14a937cab2dc48f88ff4b1ae5a2cfe99). The detail page confirms Ayuntamiento de Oteiza, a concurso-oposición for one peón/peona de servicios múltiples post requiring at least Bachillerato/FP2 or equivalent, and links the bases to BON 2024/61/33. BON 2024/61/33 (published 21 March 2024, code L2403936, sampled page SHA-256 58074325197eec8d54807f49d2de88dc0a7ad0cfa74acbe1bf6761b4c59cbcb1) publishes full bases: Resolución de Alcaldía 33/2024 of 6 March 2024, one funcionarial peón de servicios múltiples post, level C, fifteen natural days from the day after BON publication at the municipal register or the Oteiza electronic office; BON 2024/167/37 (16 August 2024, L2411462) records the appointment, confirming the call closed. BON 2022/253/55 (extraordinary issue of 19 December 2022, code L2216112, sampled page SHA-256 efda7cf8374f8c00c906db2f552999193d2062b17e65b02bccdd25fbe7b87958) publishes the historical closed stabilization concurso de méritos under Ley 20/2021 (Resolución 2022-0175 of 30 November 2022: one permanent labour encargado/a de biblioteca post, level C, 40% jornada, Bachiller Superior/FP2 or equivalent, mandatory electronic application through the municipal portal within fifteen natural days from the day after BON publication, no fees, no exam syllabus); BON 2023/83/9 (24 April 2023, L2305675) records the appointment. These are historical closed municipal staff calls, so no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 18 historical notices on one page for organizer OTEIZA (sampled SHA-256 7dee2bf4c0a63af9366031c350f3dd970e3a674904807bf6e891e107515e84aa) and 4 for title OTEIZA (sampled SHA-256 1a3e88192153cfd50c0a6f24c32e575561e15eb34633f01b8d87b88110f8f02f). The 18 organizer results are the closed 2024 peón call and its appointment, the 2024 and 2022 public employment offers (BON 2024/49/32 L2403364; BON 2022/95/25 L2206749), the 2022 stabilization call and its 2023 appointment, the closed 2005 Oficial Administrativo call (BON 2005/106/17 L0518072) with its 2005 correction/provisional and definitive lists (BON 2005/127/30 L0520365; BON 2005/138/72 L0521949), and nine 2004-2009 plantilla orgánica approvals; no current open municipal selection call is verified. The four title results are three 2005 municipal notices from that same call and lists plus one regional Education order about a person named Oteiza, not a municipal notice. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Oteiza as a simple municipality 2000000, mixed language zone, Estella merindad, NIF P3120000I, 947 inhabitants, address C/San Miguel, 2, 31250, phone 948543128, fax 948543128, email secretario@oteiza.es, website www.oteiza.es, titular Rubén Darío Martínez Landa and secretary Raúl Echarri Jiménez, and separately lists singular population entity Oteiza 2000001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 40cb73112f349bd11df113bf2bd892f26f17a9512dea952845f2c52a58166c04) and confirms Oteiza as a simple municipality with NIF P3120000I, phone 948543128, address C/San Miguel, 2, postal code 31250, email secretario@oteiza.es, website www.oteiza.es and 970 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal site http://www.oteiza.es/ returned HTTP 200 with an empty body (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855); HTTPS requests to www.oteiza.es and its robots.txt still fail certificate validation with the configured CA, so they were not bypassed. The HTTP robots.txt returned HTTP 200 (SHA-256 9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7) and allows public paths except /wp-admin/. The WordPress posts API returned 17 posts, latest 18 November 2025 (SHA-256 6c8026980b7220118ec5fc1230f22b550eefe4d6366cd850cce277b6c2ede641), and the pages API returned 12 pages (SHA-256 02aeb29d548562e6382c0894789b6a852e7544d1859736033e3d4b0face85246). Searches for empleo, convocatoria, seleccion, oposicion, bolsa and contratacion returned only the historical 2025 taquilleros/ludoteca post 1421 and the 2022 Procesos de Estabilización page 1171 (plus unrelated pages), so no new call or dedicated reusable municipal employment listing was verified; because the site is HTTP-only and fails HTTPS certificate validation, the HTTPS-only verified client and call/document schema cannot safely ingest it, and no municipal-website scraper is added. The electronic-office root https://oteiza.sedelectronica.es/ robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0; the permitted /info.0 returned HTTP 200 with the Sede Electrónica de Oteiza home page (dynamic timestamp; sampled SHA-256 d6c87a84140ec472bb4e7a49b2adff1b19b8f68d86475c754efc620c010ed975), showing notice-board and Human Resources links that were not crawled. The prior 2026-12-21T09:57:23Z review is preserved in priorReview. Oteiza becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "646d8219cc24976f9b9eb24297aeba14755f71a812da7f483955994bc3355ff3",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "b330393e193b794596b6a224f09718aac92143656bbb743f81409537724c580c",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "646d8219cc24976f9b9eb24297aeba14755f71a812da7f483955994bc3355ff3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b330393e193b794596b6a224f09718aac92143656bbb743f81409537724c580c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4b5fe74899ace2f805729f8a6382d3f6c5c23be1e9fc9912e9b26910f990086d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0df42eb6d26b1d65a03db86c00572e0aba799e19ddda59d9b9bb2c399c92d373",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OTEIZAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0bade2b362d8102b7c1d37f1fb4df1e0a1cf7a60373b567b1f214bd95ef6ea97",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2d1b3587e70b61d94be16a2311df0d629c3619962437d57ba9d87720f7a485a3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6b9d260d06c10b4e45b6b17e765b44ddf9af2ded965294a944a61aa334d987af",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b363c697bf9e53cc620d0bf1f7e8d6ae19683798cd9e7590b8cb109ceb3025e0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OTEIZA / OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA%20%2F%20OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d5f1ff387337e15d17f131d2e133801cdb15eec9b57d4c503712d6dba20c0d20",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA%20%2F%20OTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ed3fb3ca7ea6b28e74f6d3197af5a0298fc5e18631dc107b875a2c538e2cbe5b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OTEIZA/OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA%2FOTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ef6ff70f67e4021d31fba12df7608ac7c7547ff0cd49483bb9c0d9a22c4d3111",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA%2FOTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2ce42e263cf249fbabfa49084715f2058298d8ca0a002809c764b2971aed3e2c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OTEIZA / OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OTEIZA%20%2F%20OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d680f4ef8f51a808749ed6fa2fd64f57df7e3e52f9759ba6c64412b77fe30f27",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OTEIZA%20%2F%20OTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "563cf41ae79795236b922f756ec1c875c3760d12cb67e9f3d79b880ed702aa04",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OTEIZA/OTEIZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OTEIZA%2FOTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8f17bb3a0cb46b60abf1b0e09213b49c149ea6a0200e1ba857134a7f88833369",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OTEIZA%2FOTEIZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0632b89725a09b837c539df6ad965f81965512f9b5311623dc9ad03501f8b828",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2024,
+          "title": "1 plaza de peón/peona de servicios múltiples en el Ayuntamiento de Oteiza",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1711448170343/es_def/index.shtml",
+          "detailSha256": "89bfc47c8530a4ff5d3cfc961b1c92db30a6b4c5ba3414719e10a1d567f30644",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1711448170343/es_def/data/es_r01dtpd18e7a429f671dcd0ebf34445fd8681f2254",
+          "dataSha256": "10d67b49050ff891a0e05049ee8b820c14a937cab2dc48f88ff4b1ae5a2cfe99",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2024/61/33",
+          "bulletinSha256": "58074325197eec8d54807f49d2de88dc0a7ad0cfa74acbe1bf6761b4c59cbcb1",
+          "noticeCode": "L2403936",
+          "publishedAt": "2024-03-21",
+          "startDate": "2024-03-26",
+          "endDate": "2024-04-05",
+          "note": "Historical closed municipal staff selection call; the official Euskadi catalogue row lists sponsor Ayuntamiento de Oteiza and window 26/03/2024-05/04/2024. The Gazteaukera detail page confirms Ayuntamiento de Oteiza and a concurso-oposición for one peón/peona de servicios múltiples post requiring at least Bachillerato/FP2 or equivalent, and links the bases to BON 2024/61/33. BON 2024/61/33 (published 21 March 2024, code L2403936) publishes Resolución de Alcaldía 33/2024 of 6 March 2024 and full bases: one funcionarial peón de servicios múltiples post, level C, fifteen natural days from the day after BON publication at the municipal register or the Oteiza electronic office, with Annex II syllabus; BON 2024/167/37 (16 August 2024, L2411462) records the appointment, confirming the process closed. No catalogue fixture is added."
+        },
+        {
+          "year": 2022,
+          "title": "Encargado/a de biblioteca · concurso de méritos de estabilización",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/253/55",
+          "bulletinSha256": "efda7cf8374f8c00c906db2f552999193d2062b17e65b02bccdd25fbe7b87958",
+          "noticeCode": "L2216112",
+          "publishedAt": "2022-12-19",
+          "note": "Historical closed municipal staff stabilization call; BON 2022/253/55 (extraordinary issue of 19 December 2022, code L2216112) publishes Resolución 2022-0175 of 30 November 2022 approving the extraordinary stabilization concurso de méritos under Ley 20/2021: one permanent labour encargado/a de biblioteca post, level C, 40% jornada, Bachiller Superior/FP2 or equivalent, mandatory electronic application through the municipal portal within fifteen natural days from the day after BON publication, no fees and no examination syllabus. BON 2023/83/9 (24 April 2023, L2305675) records the appointment, confirming the process closed; the prior review preserved the signed municipal Resolution 2022-0175 and annex PDFs. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 18,
+        "municipalTitleResults": 4,
+        "organoSearchSha256": "7dee2bf4c0a63af9366031c350f3dd970e3a674904807bf6e891e107515e84aa",
+        "titleSearchSha256": "1a3e88192153cfd50c0a6f24c32e575561e15eb34633f01b8d87b88110f8f02f",
+        "organizerQueries": [
+          {
+            "query": "OTEIZA",
+            "results": 18,
+            "sha256": "7dee2bf4c0a63af9366031c350f3dd970e3a674904807bf6e891e107515e84aa"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "OTEIZA",
+            "results": 4,
+            "sha256": "1a3e88192153cfd50c0a6f24c32e575561e15eb34633f01b8d87b88110f8f02f"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/167/37",
+            "sha256": "52c9429bd3bf50a2cf09c7aa1fab8156808d8386ce38384d7ea956ac8a1c5181",
+            "noticeCode": "L2411462",
+            "organizer": "OTEIZA",
+            "note": "Appointment result of 16 August 2024 (Resolución 86/2024 of 30 July 2024) for the 2024 peón/empleado de servicios múltiples call published in BON 2024/61/33; not a new call, and candidate identity is not imported."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/61/33",
+            "sha256": "58074325197eec8d54807f49d2de88dc0a7ad0cfa74acbe1bf6761b4c59cbcb1",
+            "noticeCode": "L2403936",
+            "organizer": "OTEIZA",
+            "note": "Historical closed selection call with full bases (Resolución de Alcaldía 33/2024 of 6 March 2024): one funcionarial peón de servicios múltiples post, level C, Bachillerato/FP2 or equivalent, concurso-oposición, fifteen natural days from the day after BON publication at the municipal register or electronic office; appointment result in BON 2024/167/37 (L2411462)."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/49/32",
+            "sha256": "c2a57a53ac5a67a3559586682e671ae311efb5cc550888702fb06578a88fead3",
+            "noticeCode": "L2403364",
+            "organizer": "OTEIZA",
+            "note": "2024 public employment offer approved by the Pleno of 23 February 2024: one vacante empleado de servicios múltiples post, level C, concurso-oposición; an employment offer, not itself a selection call."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/83/9",
+            "sha256": "3011dc755875ea6b9de6855c76c0025670d0ae91e6ff7c44624d53339b53f6f2",
+            "noticeCode": "L2305675",
+            "organizer": "OTEIZA",
+            "note": "Appointment result of 11 April 2023 (Resolución 2023-0087) naming permanent labour encargado/a de biblioteca after the 2022 stabilization call; not a new call, and candidate identity is not imported."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/253/55",
+            "sha256": "efda7cf8374f8c00c906db2f552999193d2062b17e65b02bccdd25fbe7b87958",
+            "noticeCode": "L2216112",
+            "organizer": "OTEIZA",
+            "note": "Historical closed stabilization concurso de méritos call published 19 December 2022 (extraordinary issue, Resolución 2022-0175 of 30 November 2022): one permanent labour encargado/a de biblioteca post, level C, 40% jornada, Bachiller Superior/FP2 or equivalent, mandatory electronic application through the municipal portal within fifteen natural days from the day after BON publication, no fees, no exam syllabus; appointment in BON 2023/83/9 (L2305675)."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/95/25",
+            "sha256": "2bffb6c60d3062087e0ce97c381730e5999076e74726fc875bb037fe3bdac7fd",
+            "noticeCode": "L2206749",
+            "organizer": "OTEIZA",
+            "note": "2022 public employment offer published 17 May 2022 (Resolución de Alcaldía 2022-0063 of 10 May 2022): one part-time bibliotecaria post, level C, 3.36% complemento de puesto, laboral fijo, merit concurso under Ley 20/2021; an employment offer, not itself a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/106/17",
+            "sha256": "2bfab9c597e77e8a8ad292c803efa67f6024e747dd6218ac279d0367d265337b",
+            "noticeCode": "L0518072",
+            "organizer": "OTEIZA",
+            "note": "Historical closed 2005 selection call with full bases and syllabus (Resolución de Alcaldía of 9 August 2005): one funcionarial Oficial Administrativo post, level C, turno libre, concurso-oposición, Bachillerato/FP2 or equivalent, thirty natural days from the day after BON publication, with Annex II and III syllabus; process lists in BON 2005/127/30 (L0520365) and BON 2005/138/72 (L0521949)."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/66/3",
+            "sha256": "222cc571e019afe0adb7ca8686c4985e4464e72b48dca4d5b65f24e49190ec02",
+            "noticeCode": "F0607724",
+            "note": "Regional Education order (Orden Foral 47/2006) mentioning a person named María Teresa Oteiza Apezetxea in a teachers selection list; not a municipal Ayuntamiento de Oteiza notice and excluded from municipal evidence."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/138/72",
+            "sha256": "d8d67789da1d12f70782a89bdc2c43d6230a29a21c3420f04bc3245d46fd4af8",
+            "noticeCode": "L0521949",
+            "note": "Definitive admitted and excluded candidates list for the 2005 municipal Oficial Administrativo call (BON 2005/106/17); a process list, not a new call; candidate identities are not imported."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/106/17",
+            "sha256": "2bfab9c597e77e8a8ad292c803efa67f6024e747dd6218ac279d0367d265337b",
+            "noticeCode": "L0518072",
+            "note": "Same historical 2005 municipal Oficial Administrativo selection call as in the organizer results."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/127/30",
+            "sha256": "91501e0d22ad9828e97152bbcf3dec7a7f362c66e791a810eda7789bd47ce7ea",
+            "noticeCode": "L0520365",
+            "note": "Correction of errors and provisional admitted and excluded candidates list for the 2005 municipal Oficial Administrativo call (BON 2005/106/17); a process list, not a new call; candidate identities are not imported."
+          }
+        ],
+        "note": "BON search pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification 1.2.2/2.1 with organizer OTEIZA returned 18 historical notices on one page (2004-2024), none a current open municipal selection call: the closed 2024 peón call (BON 2024/61/33, L2403936), its 2024 appointment (BON 2024/167/37, L2411462), the 2024 employment offer (BON 2024/49/32, L2403364), the 2022 stabilization call (BON 2022/253/55, L2216112), its 2023 appointment (BON 2023/83/9, L2305675), the 2022 employment offer (BON 2022/95/25, L2206749) and the closed 2005 Oficial Administrativo call (BON 2005/106/17, L0518072) with its 2005 correction/provisional and definitive lists (BON 2005/127/30, L0520365; BON 2005/138/72, L0521949); the remaining 9 organizer notices are 2004-2009 plantilla orgánica approvals. Title OTEIZA returned 4 results: 3 municipal 2005 notices from that same call and lists plus one regional Education order about a person named Oteiza, not a municipal notice."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2000000",
+      "directorySha256": "40cb73112f349bd11df113bf2bd892f26f17a9512dea952845f2c52a58166c04",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.oteiza.es/",
+      "municipalHomepageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "municipalHomepageOutcome": "http-200-empty-body-https-certificate-validation-failed",
+      "municipalRobotsUrl": "http://www.oteiza.es/robots.txt",
+      "municipalRobotsSha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7",
+      "municipalPostsApiUrl": "http://www.oteiza.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "6c8026980b7220118ec5fc1230f22b550eefe4d6366cd850cce277b6c2ede641",
+      "municipalPostsCount": 17,
+      "municipalPagesApiUrl": "http://www.oteiza.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "02aeb29d548562e6382c0894789b6a852e7544d1859736033e3d4b0face85246",
+      "municipalPagesCount": 12,
+      "municipalEmploymentPageUrl": "http://www.oteiza.es/wp-json/wp/v2/posts/1421",
+      "municipalEmploymentPageSha256": "ea8c11d0ce0ae26f09eb21a9208769ea7ef93cea916e5af1a1d1f17712fcd11e",
+      "municipalStabilizationPageUrl": "http://www.oteiza.es/wp-json/wp/v2/pages/1171",
+      "municipalStabilizationPageSha256": "b22e485834f5c07de79cc5f2edae0b25d698de470fc7f7bcd24a643d06c7b63a",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. On 2026-12-28 the HTTP site returned an empty homepage body, robots.txt allows public paths except /wp-admin/, the public posts API listed 17 posts (latest 18 November 2025) and the pages API listed 12 pages; WordPress searches for empleo, convocatoria, seleccion, oposicion, bolsa and contratacion returned only the historical 2025 taquilleros/ludoteca post 1421 and the 2022 Procesos de Estabilización page 1171 (plus unrelated pages), with no new call. HTTPS for the site and its robots.txt still fails certificate validation with the configured CA, and the repository HTTPS-only call/document schema cannot safely ingest the HTTP notices; no municipal-website or notice-board scraper is added.",
+      "electronicOfficeUrl": "https://oteiza.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "sede-electronica-de-oteiza-info-page-board-disallowed-by-robots",
+      "electronicOfficeSha256": "d6c87a84140ec472bb4e7a49b2adff1b19b8f68d86475c754efc620c010ed975",
+      "electronicOfficeRobotsUrl": "https://oteiza.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt returns HTTP 200 and allows only /, /info and /info.0 while disallowing all other paths including the notice board and Human Resources pages; the permitted /info.0 returned HTTP 200 with the Sede Electrónica de Oteiza home page (dynamic timestamp; sampled SHA-256 d6c87a84140ec472bb4e7a49b2adff1b19b8f68d86475c754efc620c010ed975), showing notice-board and Human Resources links that were not crawled."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OTEIZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
+  }
+,
   {
     "id": "municipality-navarra-201",
     "name": "PAMPLONA / IRUÑA",
