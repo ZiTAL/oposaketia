@@ -23466,16 +23466,17 @@
     "name": "MURILLO EL CUENDE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31178",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "murillo-el-cuende"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren murilloelcuende.net webgunea eskuragarri dago, baina aztertutako enplegu-albisteak beste erakunde batzuenak dira; egoitzako iragarki-taula robots.txt bidez baztertuta dago. Zuzeneko enplegu-estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Murillo el Cuende udalerrirako zortzi babesle-izen zehatzekin (MURILLO EL CUENDE, AYUNTAMIENTO DE MURILLO EL CUENDE, MURILLO EL CUENDEKO UDALA, UDALA DE MURILLO EL CUENDE, MURILLO EL CUENDE / MURILLO EL CUENDE, MURILLO EL CUENDE/MURILLO EL CUENDE, AYUNTAMIENTO DE MURILLO EL CUENDE / MURILLO EL CUENDE eta AYUNTAMIENTO DE MURILLO EL CUENDE/MURILLO EL CUENDE); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerri honen erregistro historiko bat du (2016ko Juez de Paz titular eta suplentearen deialdia, BON 2016/139/42, L1608168); ez da gaur egungo deialdirik. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak 18 iragarki historiko itzuli zituen: 2010eko bi barne-sustapen murriztuko deialdi eta 2006ko auxiliar administratiboaren deialdi historikoa eta haien zerrendak, gainerakoak plantilla organikoko onarpen, aldaketa edo zuzenketak; izenburuaren bilaketak 2006ko bi iragarki berberak itzuli zituen. Ez da gaur egungo udal-hautaketa deialdi irekirik egiaztatu. Udal webguneak (murilloelcuende.net) ez du enplegu-zerrenda propio errepikagarririk; WordPress atseden-APIa babestuta dago (HTTP 401), post-sitemapa 2026ko otsailean amaitzen da eta egoitza elektronikoaren robots.txtak iragarki-taula baztertzen du. `murillo-el-cuende` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Murillo el Cuende"
     ],
@@ -23515,21 +23516,341 @@
       "note": "The Navarra local-entity registry identifies this municipality as a composite municipality and publishes www.murilloelcuende.es (HTTP 200). On 2026-12-02 that site's HTTPS request failed with a connection reset; the apex HTTPS request failed with a proxy 502. The electronic office was accessible (HTTP 200) and links to its notice board, but robots.txt disallows /tablondeanuncios, so the board and any selection documents there were not fetched. A further municipal website was verified on 2026-12-04; see employmentPageReview. No municipal staff selection call with official documents was verified. Existing BON section 2.1 monitoring is limited to 90 days and does not establish direct coverage or absence of vacancies. HTTPS requests used the configured CA certificate."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04T12:13:36Z",
-      "url": "https://murilloelcuende.net/actualidad/",
-      "outcome": "official-news-reviewed-no-municipal-call-verified-board-disallowed",
-      "officialWebsite": "https://murilloelcuende.net/",
-      "officialWebsiteSha256": "d6b10b4c379aabc34aab33acbdec249b63552ba95cb053e2390ef0b59974a2b1",
-      "newsSha256": "2d8a35b6917bcfeb400b2f4110280337b1d5c7dbbce61e2f6989da09201f67ee",
-      "robotsUrl": "https://murilloelcuende.net/robots.txt",
-      "robotsSha256": "0d6caefadcb68788f602767eae284c52da6eebc9d44781ef3dfe01d67994f971",
-      "noticeBoard": "https://sedeelectronica.murilloelcuende.es/tablondeanuncios/",
-      "noticeBoardRobotsUrl": "https://sedeelectronica.murilloelcuende.es/robots.txt",
-      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
-      "reviewedExternalCall": "https://murilloelcuende.net/actualidad/convocatoria-puesto-de-trabajador-a-familiar/",
-      "reviewedExternalCallSha256": "ea89ad50725ff11548ef030a42778dfcf2f85a5e20a1c19707ec9af34ef4d176",
-      "note": "The reachable site identifies itself as the official Murillo el Cuende municipal website and links to the municipal electronic office. Its homepage, news archive and robots.txt returned HTTP 200 over HTTPS; robots.txt does not disallow the archive. The archive's family-worker notice explicitly attributes the temporary hiring list to the Olite-Eriberri social services mancomunidad and links to that body's notice board. Its Euskera-promotion notice attributes the offer to the Navarramedia consortium. Neither is a Murillo el Cuende municipal staff call. The directory-listed www.murilloelcuende.es still failed with a connection reset. The municipal electronic-office robots.txt returned HTTP 200 and disallows /tablondeanuncios and child paths, so the board and its official selection documents were not crawled. No municipal call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending; the reviewed archive and recent BON monitoring do not establish absence of vacancies."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "murillo-el-cuende"
+      ],
+      "priorReview": "2026-12-04T12:13:36Z (official-news-reviewed-no-municipal-call-verified-board-disallowed; url https://murilloelcuende.net/actualidad/): The reachable site identifies itself as the official Murillo el Cuende municipal website and links to the municipal electronic office. Its homepage, news archive and robots.txt returned HTTP 200 over HTTPS; robots.txt does not disallow the archive. The archive's family-worker notice explicitly attributes the temporary hiring list to the Olite-Eriberri social services mancomunidad and links to that body's notice board. Its Euskera-promotion notice attributes the offer to the Navarramedia consortium. Neither is a Murillo el Cuende municipal staff call. The directory-listed www.murilloelcuende.es failed with a connection reset. The municipal electronic-office robots.txt returned HTTP 200 and disallows /tablondeanuncios and child paths, so the board and its official selection documents were not crawled. No municipal call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remained pending.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels MURILLO EL CUENDE, AYUNTAMIENTO DE MURILLO EL CUENDE, MURILLO EL CUENDEKO UDALA, UDALA DE MURILLO EL CUENDE, MURILLO EL CUENDE / MURILLO EL CUENDE, MURILLO EL CUENDE/MURILLO EL CUENDE, AYUNTAMIENTO DE MURILLO EL CUENDE / MURILLO EL CUENDE and AYUNTAMIENTO DE MURILLO EL CUENDE/MURILLO EL CUENDE. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 5a08cd07450757c03b18600cea59fca77868f9b5167c52451591766c9c2512c0, main all-time SHA-256 68f4a448659b3229bff49a9bf42234aecfa3cc1bb1687c4712b7b565dfee1252); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring murillo-el-cuende source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Murillo el Cuende or Murillo el Cuendeko Udala identity, rejects the Mancomunidad de Servicios Sociales de Base de la Zona de Olite-Eriberri, Consorcio de la Zona Media/Navarramedia, Concejos de Rada and Traibuenas, Murillo el Fruto, Murillo de Río Leza, Murillo de Lónguida, Murillo Berroya, Murillo de Yerri, other mancomunidades, concejos, agrupaciones and separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/murillo-el-cuende.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical Murillo el Cuende record: AYUNTAMIENTO DE MURILLO EL CUENDE's 2016 Juez de Paz titular y suplente call (20 July to 6 August 2016, 2 places, BON 2016/139/42 notice L1608168; detail page SHA-256 b0a2501f0f0d7a488e294e04eb729fb3e4df64bc61f591abc14f5720a44cbe50, data XML SHA-256 3fda6d74ed2f822d34bdf221cbf780ae244324513a6380942a2aa31e686f919d, BON page SHA-256 80c35ad1f6916fe62e404a7f81f1c98786a2a2968f5998692c8731d4360d387a). The BON notice published 19 July 2016 invokes the Reglamento de los Jueces de Paz and gives fifteen business days from BON publication to apply at the municipal offices; this is a historical closed Juez de Paz call, not a municipal staff selection call. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 18 historical notices for organizer MURILLO EL CUENDE (sampled organizer SHA-256 32e7a2d588044908fbcfbc9386a30559f48608379d97ff4e55e4bf3f9dc97d05) and 2 title results (sampled title SHA-256 cec6f2a8aa05dfd6744d5ba15faba30961a5e6932cbb80e5a6ff5a8054749db0). The 2010 notices are two historical closed restricted internal promotion calls for municipal Nivel D funcionarios to Oficial Administrativo level C (BON 2010/99/23, L1013347) and Nivel E funcionarios to Empleado de Servicios Múltiples level D (BON 2010/99/24, L1013377), with their definitive admitted lists in BON 2010/109/15 (L1014438) and BON 2010/109/16 (L1014462). The 2006 notice BON 2006/117/48 (L0614800) is a historical closed open concurso-oposición call for one Auxiliar Administrativo level D post, with a correction in BON 2006/128/32 (L0616119) and provisional and definitive admitted lists in BON 2006/140/53 (L0617966) and BON 2006/153/61 (L0619392). The remaining 10 organizer results are plantilla orgánica approvals, modifications or corrections (2009/60/23 L0914174, 2008/127/35 L0814807, 2008/100/34 L0810958, 2007/146/75 L0717187, 2007/118/48 L0713825, 2007/98/74 L0711032, 2006/104/32 L0612216, 2006/63/70 L0607931, 2006/45/25 L0604609 and 2004/61/52 L0406330), and the two title results duplicate the 2006 auxiliary-administrative notices; none is a current open municipal selection call. BON pages carry dynamic tokens and their SHA-256 values in bonSearch.municipalOrganoNotices are sampled snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Murillo el Cuende as composite municipality 1780000, non-Basque-speaking, Olite merindad, NIF P3117800G, 707 inhabitants, address C/ La Esperanza, 17, 31383, phone 948745104/948731170, email murilloelcuende@murilloelcuende.es and website www.murilloelcuende.es, with the separate Concejos of Murillo el Cuende (1780100), Rada (1780200) and Traibuenas (1780300). The IDECAL page returned HTTP 200 (SHA-256 f25e1baa7a044ce5c9654fe8ed4e4e359af3d2ba6ea78e99822d058ae8828c80) and confirms the composite municipality, NIF and website (699 inhabitants in the IDECAL snapshot). On 2026-12-28 the official municipal site at https://murilloelcuende.net/ returned HTTP 200 (homepage SHA-256 c00ec4940fafc97644bac0b1de27cf27ac63ac61617d17c971201cff88f5464a; news archive SHA-256 6ec669a14a92c7d07b145b6bba17f6058c972c8c0c8baa73336bdb4a89d40830; robots.txt SHA-256 0d6caefadcb68788f602767eae284c52da6eebc9d44781ef3dfe01d67994f971), its sitemap index returned HTTP 200 (SHA-256 f0226a0bba821ef179fe54e4fb17e21c29adef77f2d295721675174aa8e906f1) with post sitemap SHA-256 768d286199957858dec63029c54c3007f18ebf88fe7d0291f25edec5685dde38 ending at February 2026 and page sitemap SHA-256 b6ced1df9a8247b660d79cbe97970890ab880320a1428b1604f8975ed116179f, and the WordPress REST posts API returned HTTP 401 MISSING_AUTHORIZATION_HEADER (SHA-256 d5a48727af4d7a4fe2ab25a468b33576702452aa469e99cd557814e877ea9e69). The archive still contains no municipal staff call: the family-worker notice belongs to the Olite-Eriberri social services mancomunidad, the Euskera-promotion notice belongs to Navarramedia, and an older March 2025 image-only socorrista post exposes no official selection documents. No dedicated reusable municipal employment listing or current municipal call is verified, so no municipal-website scraper is added. The directory-listed www.murilloelcuende.es still failed with a connection reset. The electronic-office robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios and child paths, so the board was not crawled. The prior 2026-12-04 review is preserved in priorReview. Murillo el Cuende becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "5a08cd07450757c03b18600cea59fca77868f9b5167c52451591766c9c2512c0",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "68f4a448659b3229bff49a9bf42234aecfa3cc1bb1687c4712b7b565dfee1252",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5a08cd07450757c03b18600cea59fca77868f9b5167c52451591766c9c2512c0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "68f4a448659b3229bff49a9bf42234aecfa3cc1bb1687c4712b7b565dfee1252",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "35213c1d66d4b8a382de83bee1a3f74563445fb095eb0cb79ab7f5567a00b77f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7386ee662f384561f6c55f7d27cd8941c9a073b3d85b99eb6b2d9b705b447428",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MURILLO EL CUENDEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0948d3d273bf11de4e191e3754819002a5aa2c1d4156579fbbaff75dbbd4e66e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ba81caeedf379cb4eb86c45d770981c19cffc248462fb01b295eb190c5ba6509",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "999ab6b66a5b3a8f58652d291a3f555bb61e90e004ec68d0e2e27230ad308b97",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dfac90fc135556341601297d8a73fe65afaa613395ea83ae9120cffaa8e5bcc9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MURILLO EL CUENDE / MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE%20%2F%20MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b5068bdb1e5ebba72d4f85a63babab452c7d0e9ea9949cceae9ed0bedaa2201f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE%20%2F%20MURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3e18108b837c7fc1525efe5472b17d1c4959d96118343ed00c08fb9f6fc0ae1e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MURILLO EL CUENDE/MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE%2FMURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b5365845d4e7d352c3f83f2f2a15312003694123eac1a4c3062dc132b17ef4d6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE%2FMURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2faea49f16919c5ac70faddb407eaf48f7e5b58c3ffad7ed00c0d3a24009fdeb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MURILLO EL CUENDE / MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURILLO%20EL%20CUENDE%20%2F%20MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "70a5099b1eebdfd40887d24a23ec50a7165444ab2258e0dc4ff6f5bdc64e83e8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURILLO%20EL%20CUENDE%20%2F%20MURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f0157107b86009b76ce9f456fa85c8fbffd76ac9d7534f533a3d30a7ee8504aa",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MURILLO EL CUENDE/MURILLO EL CUENDE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURILLO%20EL%20CUENDE%2FMURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "80c4c02167f54efbf3f4213b77bbd65fff833d63a8f4663ae88c51efbca09fa9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURILLO%20EL%20CUENDE%2FMURILLO%20EL%20CUENDE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "79358b9ba3a4131afcc4ef1f1e7c78f9f9ea337af15f233576e7f806ee644008",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular y suplente en Murillo el Cuende",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-murillo-el-cuende/webivap00-a2enpleg/es/",
+          "detailSha256": "b0a2501f0f0d7a488e294e04eb729fb3e4df64bc61f591abc14f5720a44cbe50",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titu_sus_murilloelcue/es_def/data/es_r01dtpd15602072d0218c02c59c7e76b10cac22d0d",
+          "dataSha256": "3fda6d74ed2f822d34bdf221cbf780ae244324513a6380942a2aa31e686f919d",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/139/42",
+          "bulletinSha256": "80c35ad1f6916fe62e404a7f81f1c98786a2a2968f5998692c8731d4360d387a",
+          "noticeCode": "L1608168",
+          "publishedAt": "2016-07-19",
+          "startDate": "2016-07-20",
+          "endDate": "2016-08-06",
+          "note": "Historical closed Juez de Paz titular and sustituto call, not a municipal staff selection call. BON 2016/139/42 was published 19 July 2016 in section 2.2 Disposiciones y anuncios ordenados por localidad, signed 30 June 2016 by Alcalde Miguel Ángel Enciso Martínez, invoking the Reglamento de los Jueces de Paz, and allows fifteen business days from BON publication to apply at the municipal offices; the IVAP detail and data XML list 2 places, sponsor AYUNTAMIENTO DE MURILLO EL CUENDE, presencial application, and empty qualification, other-requirements, linguistic-profile, topics and syllabus fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 18,
+        "municipalTitleResults": 2,
+        "organoSearchSha256": "32e7a2d588044908fbcfbc9386a30559f48608379d97ff4e55e4bf3f9dc97d05",
+        "titleSearchSha256": "cec6f2a8aa05dfd6744d5ba15faba30961a5e6932cbb80e5a6ff5a8054749db0",
+        "municipalOrganoNotices": [
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/109/15",
+            "sha256": "62377ea611573c40df9c0ac780e3ebd2eb597b9657c5ba894ff577e0e11f3ed7",
+            "noticeCode": "L1014438",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Definitive admitted list for restricted internal promotion to Oficial Administrativo level C; tests scheduled 10 September 2010. Historical results notice, not a new call."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/109/16",
+            "sha256": "e2eda312bc50aaabf753b06ea906c0a7903ac9db9c91bea174c37cb7e9564a75",
+            "noticeCode": "L1014462",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Definitive admitted list for restricted internal promotion to Empleado de Servicios Múltiples level D; tests scheduled 9 September 2010. Historical results notice, not a new call."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/99/23",
+            "sha256": "448f1a3f5f66092c24d7320045f25146e403c1178674c3ff8fec6873077c2377",
+            "noticeCode": "L1013347",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Historical closed restricted internal promotion call limited to municipal Nivel D funcionarios for one Oficial Administrativo level C post by concurso-oposición (Resolución de Alcaldía 115/2010); bases included, not open recruitment."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/99/24",
+            "sha256": "155d6d9b34e8c892a840b98ddc4e9e9f245add828df79278cabf586cd0adad80",
+            "noticeCode": "L1013377",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Historical closed restricted internal promotion call limited to municipal Nivel E funcionarios for one Empleado de Servicios Múltiples level D post by concurso-oposición (Resolución de Alcaldía 116/2010); bases included, not open recruitment."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/60/23",
+            "sha256": "0dca46b8579da23b46879ccc8268d0da725dfd33d67675b41dbf06ab5c314b64",
+            "noticeCode": "L0914174",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Initial approval of the 2009 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/127/35",
+            "sha256": "98986ff40e236f831e8fd87d1ab5c40f7115323057cb49bb5bb47b2de0b49b27",
+            "noticeCode": "L0814807",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Definitive approval of the 2008 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/100/34",
+            "sha256": "1ca12159eeaadee168f0f32e1b3338b75ba3a0e464185b6349f23e07b704ce14",
+            "noticeCode": "L0810958",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Initial approval of the 2008 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/146/75",
+            "sha256": "2d192c69b24b45b8a16b2471378240962bd45e2a985cb2110e0929324a435df8",
+            "noticeCode": "L0717187",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Correction of the 2007 plantilla orgánica notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/118/48",
+            "sha256": "6279357d3d094ff08b3045dc51d4f03a8f7af315fb71e17e19fc70ea99671b49",
+            "noticeCode": "L0713825",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Definitive approval of the 2007 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/98/74",
+            "sha256": "006bde30e840262f17efbdc48a411ad375388b5987f43ca355ccc64f61caa5ba",
+            "noticeCode": "L0711032",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Initial approval of the 2007 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/153/61",
+            "sha256": "bd76133f2db6e549a05507ec73ff8f1fb37017de3cea761e3f5fe34b54c546a2",
+            "noticeCode": "L0619392",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Definitive admitted list for the 2006 Auxiliar Administrativo call; tests scheduled 8 and 10 January 2007. Historical results notice, not a new call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/140/53",
+            "sha256": "6cc4263c073e7c0b81cc4156bdaee5e28428d5d9b1e4ccbadb4fc01b2d20ac47",
+            "noticeCode": "L0617966",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Provisional admitted and excluded list for the 2006 Auxiliar Administrativo call. Historical results notice, not a new call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/128/32",
+            "sha256": "ff563f2138bcf902651569db67a739d6a1daaad5121394dcc7f019e859f6b349",
+            "noticeCode": "L0616119",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Correction of a tribunal member name in the 2006 Auxiliar Administrativo call. Correction notice, not a new call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/117/48",
+            "sha256": "2f6a8beef1fb708a080d15ed8ac5aecebe383e52bc6f775c5cbb60c28d0e59d2",
+            "noticeCode": "L0614800",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Historical closed open concurso-oposición call for one Auxiliar Administrativo level D post approved by the Pleno on 14 July 2006; bases included, not a current call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/104/32",
+            "sha256": "2550585e8c3eb24e7b2c27e5a4d5f3c0e84d61085c9824a9fbde78331c9b1df6",
+            "noticeCode": "L0612216",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Modification of the 2006 plantilla orgánica to take the auxiliary administrative post to public employment offer; staffing plan, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/63/70",
+            "sha256": "197b9d829afcca908fe9bc0dde8a29b782799e32d3572412ae65d9191bb52a8f",
+            "noticeCode": "L0607931",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Definitive approval of the 2006 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/45/25",
+            "sha256": "d3a9f76b160af83b334eb409df79b2b610dbcc135d6f902a088afb2682f27738",
+            "noticeCode": "L0604609",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Initial approval of the 2006 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/61/52",
+            "sha256": "a15ca5539fdd8fa9a66244731d9d899ce067c55cd8d7c99f4ca8c90491e6b371",
+            "noticeCode": "L0406330",
+            "organizer": "MURILLO EL CUENDE",
+            "note": "Publication of the 2004 plantilla orgánica y funcional, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/128/32",
+            "sha256": "ff563f2138bcf902651569db67a739d6a1daaad5121394dcc7f019e859f6b349",
+            "noticeCode": "L0616119",
+            "note": "Title-field match for the 2006 Auxiliar Administrativo correction notice; also present in the organizer results."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/117/48",
+            "sha256": "2f6a8beef1fb708a080d15ed8ac5aecebe383e52bc6f775c5cbb60c28d0e59d2",
+            "noticeCode": "L0614800",
+            "note": "Title-field match for the 2006 Auxiliar Administrativo call; also present in the organizer results."
+          }
+        ],
+        "note": "No current municipal selection call is verified in BON. Classification 1.2.2/2.1 with publisher MURILLO EL CUENDE returned 18 historical notices; the title search returned the same two 2006 auxiliary-administrative notices. The 2010 calls are historical closed restricted internal promotion calls, the 2006 auxiliary-administrative call is historical and closed and confirmed by later admitted lists, and the remaining notices are plantilla orgánica approvals, modifications or corrections. BON pages carry dynamic tokens; hashes are sampled snapshots of the notice pages and search result pages."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1780000",
+      "directorySha256": "f25e1baa7a044ce5c9654fe8ed4e4e359af3d2ba6ea78e99822d058ae8828c80",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://murilloelcuende.net/",
+      "municipalHomepageSha256": "c00ec4940fafc97644bac0b1de27cf27ac63ac61617d17c971201cff88f5464a",
+      "municipalRobotsUrl": "https://murilloelcuende.net/robots.txt",
+      "municipalRobotsSha256": "0d6caefadcb68788f602767eae284c52da6eebc9d44781ef3dfe01d67994f971",
+      "municipalSitemapUrl": "https://murilloelcuende.net/sitemap_index.xml",
+      "municipalSitemapSha256": "f0226a0bba821ef179fe54e4fb17e21c29adef77f2d295721675174aa8e906f1",
+      "municipalPostSitemapUrl": "https://murilloelcuende.net/post-sitemap.xml",
+      "municipalPostSitemapSha256": "768d286199957858dec63029c54c3007f18ebf88fe7d0291f25edec5685dde38",
+      "municipalPageSitemapUrl": "https://murilloelcuende.net/page-sitemap.xml",
+      "municipalPageSitemapSha256": "b6ced1df9a8247b660d79cbe97970890ab880320a1428b1604f8975ed116179f",
+      "municipalPostsApiUrl": "https://murilloelcuende.net/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiOutcome": "HTTP 401 MISSING_AUTHORIZATION_HEADER",
+      "municipalPostsApiSha256": "d5a48727af4d7a4fe2ab25a468b33576702452aa469e99cd557814e877ea9e69",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing is exposed on the official municipal site: the home page and news archive are accessible, but the WordPress REST posts API is protected (HTTP 401 MISSING_AUTHORIZATION_HEADER); the post sitemap ends at February 2026 with no municipal staff call; the archive carries external Olite-Eriberri social services and Navarramedia offers and an older March 2025 image-only socorrista post without official selection documents; the electronic notice board is disallowed by robots.txt.",
+      "electronicOfficeUrl": "https://sedeelectronica.murilloelcuende.es/",
+      "electronicOfficeOutcome": "board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.murilloelcuende.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt returns HTTP 200 and disallows /tablondeanuncios and child paths; the notice board was not crawled."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURILLO%20EL%20CUENDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-179",
