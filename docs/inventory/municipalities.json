@@ -26407,16 +26407,17 @@
     "name": "OLEJUA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31190",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "olejua"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea eta egoitza elektronikoa berrikusi dira; enplegu-deialdi eta haren agiri ofizialik ez da egiaztatu. Zuzeneko estaldura egiteke dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Olejuarako zortzi babesle-izen zehatzekin: OLEJUA, AYUNTAMIENTO DE OLEJUA, OLEJUAKO UDALA, UDALA DE OLEJUA, OLEJUA / OLEJUA, OLEJUA/OLEJUA, AYUNTAMIENTO DE OLEJUA / OLEJUA eta AYUNTAMIENTO DE OLEJUA/OLEJUA. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2014ko Juez de Paz titular eta sustitutoa, babeslea AYUNTAMIENTO DE OLEJUA., BON 2014/221/23, L1414853); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile OLEJUA bilatzeak bi iragarki historiko eman zituen (2008ko eta 2009ko plantilla organikoaren hasierako onarpenak, L0814183 eta L0910186), ez gaur egungo udal-hautaketa deialdi bat; izenburuan OLEJUA bilatzeak 0 eman zuen. Udal webgunea eta egoitza elektronikoa berrikusi dira: 2026-12-04an HTTP 200ean zeuden eta enplegu-deialdirik ez zegoen; 2026-12-28an udal HTTPSak denbora gainditu zuen eta egoitzaren robots.txt fitxategiak iragarki-taula baztertzen du. Ez da udal-webgune edo taula-scraperrik gehitzen. `olejua` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Olejua"
     ],
@@ -26455,13 +26456,201 @@
       "note": "The Navarra local-entity registry identifies Olejua and lists www.olejua.es. The municipal homepage and public news listing returned HTTP 200 but displayed no employment call or linked selection documents. The municipal privacy notice names Olejua as owner and identifies olejua.sedelectronica.es as its electronic office. Its public homepage returned HTTP 200 and links to a notice board and human-resources area, but robots.txt allows only / and /info.0 for generic crawlers, so those paths were not accessed. No municipal employment call and its official selection documents were verified; no scraper or catalogue record was added. This review does not establish that no vacancies exist, and aggregate BON monitoring remains partial. TLS was verified using the configured CA for the municipal and registry hosts and the system trust store for the electronic office."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04",
-      "url": "https://www.olejua.es/portal/seccion.aspx?S=9",
-      "outcome": "official-site-reviewed-office-redirect-loop-no-call-verified",
-      "electronicOffice": "https://olejua.sedelectronica.es/",
-      "robotsUrl": "https://olejua.sedelectronica.es/robots.txt",
-      "note": "The Navarra local-entity registry and the municipal privacy notice identify www.olejua.es and olejua.sedelectronica.es as Olejua's official sources (see directReview). On 2026-12-04 the municipal homepage and news listing returned HTTP 200 with verified TLS; their SHA-256 hashes were a512f0d70ebb85ad5812787de054f604d6f8d485bf6b807cb7a04e5840163f17 and b7e5e55027e2bdcea8334e1a0193441cc4e8af4525625b80eb78921c1f24d1fc. The public news listing showed no employment call or linked selection bases. The electronic office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits generic crawlers only / and /info.0. The office homepage redirected to /info, while /info.0 redirected to itself until the client reached its 50-redirect limit; the notice board and human-resources paths were not accessed because robots.txt disallows them. A public search found no Olejua municipal selection call with official bases. No call and its official documents were verified, so no scraper or catalogue record was added. This limited review does not establish that there are no vacancies; the earlier BON monitoring covers only a recent window."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "olejua"
+      ],
+      "priorReview": "2026-12-04 (official-site-reviewed-office-redirect-loop-no-call-verified; url https://www.olejua.es/portal/seccion.aspx?S=9; electronicOffice https://olejua.sedelectronica.es/; robotsUrl https://olejua.sedelectronica.es/robots.txt): The Navarra local-entity registry and the municipal privacy notice identify www.olejua.es and olejua.sedelectronica.es as Olejua's official sources (see directReview). On 2026-12-04 the municipal homepage and news listing returned HTTP 200 with verified TLS; their SHA-256 hashes were a512f0d70ebb85ad5812787de054f604d6f8d485bf6b807cb7a04e5840163f17 and b7e5e55027e2bdcea8334e1a0193441cc4e8af4525625b80eb78921c1f24d1fc. The public news listing showed no employment call or linked selection bases. The electronic office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits generic crawlers only / and /info.0. The office homepage redirected to /info, while /info.0 redirected to itself until the client reached its 50-redirect limit; the notice board and human-resources paths were not accessed because robots.txt disallows them. A public search found no Olejua municipal selection call with official bases. No call and its official documents were verified, so no scraper or catalogue record was added. This limited review does not establish that there are no vacancies; the earlier BON monitoring covers only a recent window.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels OLEJUA, AYUNTAMIENTO DE OLEJUA, OLEJUAKO UDALA, UDALA DE OLEJUA, OLEJUA / OLEJUA, OLEJUA/OLEJUA, AYUNTAMIENTO DE OLEJUA / OLEJUA and AYUNTAMIENTO DE OLEJUA/OLEJUA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 94b87b0ff58e3ff9418cc2f00cb7a65406f85d97ef4be2e04765ffb03684532f, main all-time SHA-256 ee725738d0f5c3272b34980499f4e719885e565c9603eb6e06d25fbcc49ea8c3); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring olejua source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Olejua or Olejuako Udala identity, rejects the Agrupación de Ayuntamientos de Legaria, Oco, Etayo y Olejua, Ayuntamientos of Legaria, Oco and Etayo, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/olejua.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical record mentioning Olejua: \"Elección de Juez de Paz titular y sustituto en Olejua.\" (catalogue window 12/11/2014-28/11/2014, sponsor AYUNTAMIENTO DE OLEJUA., empty vacancy field; IVAP detail HTTP 200 SHA-256 27b9dc715038561a1dcbec4bffa318c8f8ee4d0b15351fb1cd71a9b1c7ba5835; official data XML HTTP 200 SHA-256 f3c6cac7728e8ace68acb9b37dd932569b619eb0a23d1e31ad364e2819bc3526; presencial application at the municipal General Register, empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields). The linked BON 2014/221/23 (published 11 November 2014, notice code L1414853, signed 4 November 2014 by Mayor-President Alfredo Vicente Sánchez; sampled HTTP 200 SHA-256 b001b76bb4cd3ce31ddf3b10e4d62401f22b85b8e5377e88c47bb0f64ddbbce8) announces titular and sustituto justice-of-the-peace vacancies with fifteen business days from BON publication at municipal offices and states no academic, language or syllabus requirements; it is not a municipal staff selection call and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 2 historical notices for organizer OLEJUA (sampled SHA-256 fa8b37b72ee9147210acc5a1ddd21f43cb8ff5b326b040ae49a2161f4e6cd70b) and 0 for title OLEJUA (sampled SHA-256 f9407148df4712d595970d2dad5304d74dec87f3e32cd1a182d21bc720f640d0): BON 2009/26/30 (L0910186, 2 March 2009; sampled SHA-256 1d3a911ad74c9ca1422b7829640976d5f959213e02853ee845acca37253c4c6a) is the initial approval of the 2009 plantilla orgánica (11 December 2008 session) exposed for fifteen business days, not a selection call; BON 2008/123/31 (L0814183, 8 October 2008; sampled SHA-256 3554d3b18bc2e0664209d8fd124460870f26fccb6cafa06a4e20883b0592c91c) is the initial approval of the 2008 plantilla orgánica (2 July 2008 session) exposed for fifteen business days, not a selection call. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The 2014 Juez de Paz notice is in BON section 2.2 and outside that classification search. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Olejua as simple municipality 1900000, non-Basque-speaking, Estella merindad, NIF P3119000B, 47 inhabitants, Plaza Ayuntamiento 1 31281, phone and fax 948537040, email ayto.olejua@llanosmail.com, website www.olejua.es, and singular entity Olejua 1900001. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 38d3cb8c94d4e934e41ad4e05e84dcc31e608b7e362541a975923a55b95df66d) and confirms Olejua as a simple municipality with NIF P3119000B, phone 948537040, address Plaza Ayuntamiento 1, email ayto.olejua@llanosmail.com, website www.olejua.es and 49 inhabitants in the IDECAL snapshot. On 2026-12-28 HTTPS requests to www.olejua.es timed out; the prior 2026-12-04 review retrieved the municipal homepage and news listing over HTTP 200 (SHA-256 a512f0d70ebb85ad5812787de054f604d6f8d485bf6b807cb7a04e5840163f17 and b7e5e55027e2bdcea8334e1a0193441cc4e8af4525625b80eb78921c1f24d1fc) and showed no employment call or linked selection bases. No dedicated reusable municipal employment listing was verified, so no municipal-website scraper is added. The electronic-office robots.txt https://olejua.sedelectronica.es/robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits generic crawlers only / and /info.0; the office root redirected to /info and /info.0 looped to itself, and the notice board and human-resources paths were not accessed because robots.txt disallows them, so no board scraper is added. The prior 2026-12-04 review is preserved in priorReview. Olejua becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "94b87b0ff58e3ff9418cc2f00cb7a65406f85d97ef4be2e04765ffb03684532f",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ee725738d0f5c3272b34980499f4e719885e565c9603eb6e06d25fbcc49ea8c3",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "94b87b0ff58e3ff9418cc2f00cb7a65406f85d97ef4be2e04765ffb03684532f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ee725738d0f5c3272b34980499f4e719885e565c9603eb6e06d25fbcc49ea8c3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1e24de44d1692560cbcf5ab59e7ce7cf31c8b58d7cbafc04d141b403ac6dae5e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5c8a6e71df511b821f69d4974494b0465b3dd2d4118b4bcf5ec270da27035fc8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLEJUAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c78eb225dcf1fc020e603935ef7771da24c1b0cd17e0ce1e14b410741401ceee",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "114624c657d97dcdabd35a81d98183fe198f10056efd10e5e936eaaa3305fd76",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "27c0cbb1d2f9df7f9f9943a54fe4c97dd34ca5d9678f7221b00c1e5f58c06e04",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "478078ca769c8f74c23299ad3a21c48768819185e423a015b9357c29409ef813",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLEJUA / OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA%20%2F%20OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e87f62008c9ace8aeb6ca2f32bd1df716278c7d23f1adef673b6dc478bffb743",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA%20%2F%20OLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5d2511d4ec6d5c5d2c476900ef3b9cc91a935dde640878c9c0af655b6c9cc589",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OLEJUA/OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA%2FOLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "719fcd89c56dc3c7c2c8ee0b72323d21c753b3516d8ac5962fec770e71690bf6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA%2FOLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "194a09e7d842e908541f92f6e608a5b4d074c721466d4707cfefec393d93eaba",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLEJUA / OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLEJUA%20%2F%20OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e893373939869e54fdc3202a53b1ea1e641b9f41528de5e7982a44159796aafa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLEJUA%20%2F%20OLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c6feb6bc57b2bb6daf6aa45e4d5b08197f5b3546794e7245ae760f7502baa003",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OLEJUA/OLEJUA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLEJUA%2FOLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "baaeed7bd44fa5e9bfd30a715527892f520e841046b761ca783daa905df38d69",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OLEJUA%2FOLEJUA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "479bc1f80fd9d8c4f2b5658321868ca3396c55ce612b734133a708b925e29dc7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Elección de Juez de Paz titular y sustituto en Olejua.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/eleccion-de-juez-de-paz-titular-y-sustituto-en-olejua/webivap00-a2enpleg/es/",
+          "detailSha256": "27b9dc715038561a1dcbec4bffa318c8f8ee4d0b15351fb1cd71a9b1c7ba5835",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_olejua_jdepaz/es_def/data/es_r01d0pd01499dbbb98c14d98537a07367e4a7e0a86",
+          "dataSha256": "f3c6cac7728e8ace68acb9b37dd932569b619eb0a23d1e31ad364e2819bc3526",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/221/23",
+          "bulletinSha256": "b001b76bb4cd3ce31ddf3b10e4d62401f22b85b8e5377e88c47bb0f64ddbbce8",
+          "noticeCode": "L1414853",
+          "publishedAt": "2014-11-11",
+          "startDate": "2014-11-12",
+          "endDate": "2014-11-28",
+          "note": "Historical closed Juez de Paz titular and sustituto call; IVAP data records presencial application at the municipal General Register and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields; the linked BON notice (Bulletin 221, 11 November 2014, signed 4 November 2014 by Mayor-President Alfredo Vicente Sánchez) announces both vacancies with fifteen business days from BON publication at municipal offices and states no academic, language or exam-syllabus requirements. It is not a municipal staff selection call and no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 2,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "fa8b37b72ee9147210acc5a1ddd21f43cb8ff5b326b040ae49a2161f4e6cd70b",
+        "titleSearchSha256": "f9407148df4712d595970d2dad5304d74dec87f3e32cd1a182d21bc720f640d0",
+        "organizerQueries": [
+          {
+            "query": "OLEJUA",
+            "results": 2,
+            "sha256": "fa8b37b72ee9147210acc5a1ddd21f43cb8ff5b326b040ae49a2161f4e6cd70b"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "OLEJUA",
+            "results": 0,
+            "sha256": "f9407148df4712d595970d2dad5304d74dec87f3e32cd1a182d21bc720f640d0"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/26/30",
+            "sha256": "1d3a911ad74c9ca1422b7829640976d5f959213e02853ee845acca37253c4c6a",
+            "noticeCode": "L0910186",
+            "organizer": "OLEJUA",
+            "note": "Initial approval of the 2009 plantilla orgánica (11 December 2008 session), exposed for fifteen business days; administrative approval notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/123/31",
+            "sha256": "3554d3b18bc2e0664209d8fd124460870f26fccb6cafa06a4e20883b0592c91c",
+            "noticeCode": "L0814183",
+            "organizer": "OLEJUA",
+            "note": "Initial approval of the 2008 plantilla orgánica (2 July 2008 session), exposed for fifteen business days; administrative approval notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer OLEJUA returned both historical plantilla orgánica initial approvals; title search returned no results. The 2014 Juez de Paz notice is in BON section 2.2 and outside that classification search."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1900000",
+      "directorySha256": "38d3cb8c94d4e934e41ad4e05e84dcc31e608b7e362541a975923a55b95df66d",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.olejua.es/",
+      "municipalHomepageOutcome": "https-timeout-on-2026-12-28-prior-2026-12-04-http-200-no-dedicated-employment-listing",
+      "municipalEmploymentListingNote": "The prior 2026-12-04 review retrieved the municipal homepage and news listing over HTTP 200 (SHA-256 a512f0d70ebb85ad5812787de054f604d6f8d485bf6b807cb7a04e5840163f17 and b7e5e55027e2bdcea8334e1a0193441cc4e8af4525625b80eb78921c1f24d1fc) and found no employment call, linked selection bases or dedicated reusable employment listing; on 2026-12-28 HTTPS requests timed out. No municipal-website scraper is added.",
+      "electronicOfficeUrl": "https://olejua.sedelectronica.es/",
+      "electronicOfficeOutcome": "sede-electronica-homepage-redirect-loop-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://olejua.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt returned HTTP 200 on 2026-12-28 with the same SHA-256 and permits generic crawlers only / and /info.0, disallowing notice-board and human-resources paths; the office root redirected to /info and /info.0 looped to itself, so no board content was used and no board scraper is added."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OLEJUA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-191",
