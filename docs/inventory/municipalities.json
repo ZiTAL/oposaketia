@@ -22253,16 +22253,17 @@
     "name": "MONREAL / ELO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31172",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "monreal"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-webgunea eta bertako beste erakundeen eskaintzak berrikusi dira, baina udalaren zuzeneko deialdien estaldura egiaztatu gabe dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Monreal / Elo udalerrirako hamabi babesle-izen zehatzekin (MONREAL, ELO, AYUNTAMIENTO DE MONREAL, AYUNTAMIENTO DE ELO, MONREAL / ELO, MONREAL/ELO, AYUNTAMIENTO DE MONREAL / ELO, AYUNTAMIENTO DE MONREAL/ELO, MONREALGO UDALA, ELOKO UDALA, UDALA DE MONREAL eta UDALA DE ELO); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2015eko Juez de Paz titular eta sustitutoaren hautaketa, 2015-04-21–2015-05-05), IVAPeko fitxan, datu-XMLean eta BON 2015/74/19 iragarkian (L1505549) egiaztatua; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile MONREAL bilatzeak lau iragarki historiko itzuli zituen, guztiak 2007-2008ko plantilla organikoaren onespenak eta ez hautaketa-deialdiak; izenburuaren bilaketak eta ELO eta MONREAL / ELO bilatzaileek zero emaitza eman zituzten. Udal webgune ofizial partekatua (www.izaga.es) HTTP bidez bakarrik eskuragarri egon zen 2026-12-28an (HTTPS berrezarri zen) eta Monreal – Tablon kategoriak 446 ohar ditu, baina ez da Monrealgo Udalaren beraren hautaketa-deialdirik egiaztatu: enplegu-oharrak beste herrietako eskaintzak eta Mancomunidad de Servicios Administrativos de Izaga-ren deialdia dira. monrealnavarra.es webgunearen enplegu-kategoriak ere beste herrietako eskaintzak eta Izagako mankomunitatearen deialdia ditu, ez Monrealgo Udalaren hautaketa-deialdirik. Egoitza elektronikoaren robots.txt-ak tablóna baztertzen du eta ez zen arakatu. `monreal` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Monreal / Elo"
     ],
@@ -22276,10 +22277,262 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T20:23:14Z",
-      "url": "https://monrealnavarra.es/category/empleo",
-      "outcome": "municipal-site-reviewed-other-employers-only",
-      "note": "The Navarra local-entity registry identifies Monreal / Elo as municipality code 1720000 and lists www.izaga.es (HTTP 200; SHA-256 9c8a68f71473ae2ad89badb02d731f9d3467644e59eef1473a4059e367bd2ac6). Direct HTTPS requests to www.izaga.es and its robots.txt were reset. The separate monrealnavarra.es home page identifies the town hall (HTTP 200; SHA-256 54974545ee80b2792b799ac169b2066766a5f7ad72516b926bf770d1e934c6bb); its employment category and second page returned HTTP 200 (SHA-256 cc8cef1e27cd0fdd4692892dbb1a632ff5ad3ec2962394140a54d53ae1479b17 and 4bc26a7d9f227557c3daa0e0686fe73171e96113b1a7545d928e85327d61aa23). Its robots.txt returned HTTP 200 (SHA-256 4df1d2c39c424cf63b9cd6f5770e2212824b856fbc4a8540ff638f9e77faf069) and allows public pages and PDFs. The category includes general jobs in other towns and a 2026 services-worker list whose post and linked official bases (HTTP 200; SHA-256 a8f84961881133a97842996a76f311f9e0bc2dc2d5bfbac327efad125315707a and dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) explicitly name the Izaga administrative-services mancomunidad as employer, not Monreal council. The town hall's own 2023 notice establishes sedeelectronica.monreal.es as its official seat; its public home page returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not read. No Monreal council staff call with official selection documents was verified in the reviewed pages. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "monreal"
+      ],
+      "priorReview": "2026-12-01T20:23:14Z (municipal-site-reviewed-other-employers-only; url https://monrealnavarra.es/category/empleo): The Navarra local-entity registry identifies Monreal / Elo as municipality code 1720000 and lists www.izaga.es (HTTP 200; SHA-256 9c8a68f71473ae2ad89badb02d731f9d3467644e59eef1473a4059e367bd2ac6). Direct HTTPS requests to www.izaga.es and its robots.txt were reset. The separate monrealnavarra.es home page identifies the town hall (HTTP 200; SHA-256 54974545ee80b2792b799ac169b2066766a5f7ad72516b926bf770d1e934c6bb); its employment category and second page returned HTTP 200 (SHA-256 cc8cef1e27cd0fdd4692892dbb1a632ff5ad3ec2962394140a54d53ae1479b17 and 4bc26a7d9f227557c3daa0e0686fe73171e96113b1a7545d928e85327d61aa23). Its robots.txt returned HTTP 200 (SHA-256 4df1d2c39c424cf63b9cd6f5770e2212824b856fbc4a8540ff638f9e77faf069) and allows public pages and PDFs. The category includes general jobs in other towns and a 2026 services-worker list whose post and linked official bases (HTTP 200; SHA-256 a8f84961881133a97842996a76f311f9e0bc2dc2d5bfbac327efad125315707a and dabe4cf497feeb4dadf0c9dda860e241e6bef51badd3b43c29afab750e3420a9) explicitly name the Izaga administrative-services mancomunidad as employer, not Monreal council. The town hall's own 2023 notice establishes sedeelectronica.monreal.es as its official seat; its public home page returned HTTP 200, but robots.txt disallows /tablondeanuncios, so that board was not read. No Monreal council staff call with official selection documents was verified in the reviewed pages. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels MONREAL, ELO, AYUNTAMIENTO DE MONREAL, AYUNTAMIENTO DE ELO, MONREAL / ELO, MONREAL/ELO, AYUNTAMIENTO DE MONREAL / ELO, AYUNTAMIENTO DE MONREAL/ELO, MONREALGO UDALA, ELOKO UDALA, UDALA DE MONREAL and UDALA DE ELO. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 213d26d0f712c7b8b5b3f7a98e254bec88c660653ada579232804e51a6b5bbf9, main all-time SHA-256 c6e718d6dc9db380b661b6fdde9f0a809b8f2510c6bc32f30cc48c6effc65cc5); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring monreal source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Monreal / Elo or Monrealgo/Eloko Udala identity, rejects the Mancomunidad de Servicios Administrativos de Izaga, Unciti, Ibargoiti, Lizoain-Arriasgoiti / Lizoainibar-Arriasgoiti, Urroz-Villa, Izagaondoa, other concejos, mancomunidades, agrupaciones and separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/monreal.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal or shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row for the council: \"Vacante del Juez de Paz titular y sustituto de Monreal.\", sponsor MONREAL, catalog window 21/04/2015-05/05/2015. Its IVAP detail page returned HTTP 200 (SHA-256 bc4ba05e86683ff7d7284920ea386d9016e853e42adf7addca1091554157959a) and the official data XML returned HTTP 200 (SHA-256 56eb790726431d2b747f2444a24f24ac4b8614b3e6dd9c498d91950cf0fba125): presencial application at the Ayuntamiento for two vacancies of Juez de Paz titular y sustituto, with empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2015/74/19 returned HTTP 200 (SHA-256 2d86086d7faa3c60092bba4b38090ab0c62188f2d042e9b60c1d7f65c73aa6b7), published 20 April 2015 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Convocatoria de vacante del Juez de Paz titular y sustituto\", notice code L1505549, signed 24 March 2015 by Alcaldesa Izaskun Zozaya Yunta and invoking article 101 of Ley Orgánica del Poder Judicial and article 5 of the Reglamento de los Jueces de Paz of 13 July 1995; it allows fifteen days from BON publication to apply at the Ayuntamiento and publishes no selection syllabus or academic/linguistic requirements. This is a historical closed Juez de Paz call, not a municipal staff selection call, so no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 4 historical notices for organizer MONREAL (sampled organizer SHA-256 584e82ec90d03a26f1f7e8b0b41037c0068007351f4fa8593ed215b48a984a7a), all historical plantilla orgánica notices: 2008/157/28 (L0818505, initial 2009 staffing), 2008/65/82 (L0806940, definitive 2008 staffing, which lists one vacant Empleado de Servicios Múltiples level E post but is not the call), 2008/11/46 (L0800133, initial 2008 staffing) and 2007/31/53 (L0702164, definitive 2007 staffing); none is an open selection call; the title search returned 0 results (sampled SHA-256 d0fe595575fb87ed060db296226a543884e477db7de2c3d877271b4c5fa356ef), and organizer searches ELO (sampled SHA-256 e8317b6d284ddb23ae44001b2aa79acad27fa32689efb094cd2389313a9363c7) and MONREAL / ELO (sampled SHA-256 ede1b249bc30b6291879c0332d845da145d042112df0f1b58d224fcb778128d5) returned 0. The historical 2015 Juez de Paz notice is in BON section 2.2 and outside that classification search. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Monreal / Elo as simple municipality 1720000, No Vascófona linguistic zone, Sangüesa merindad, NIF P3117200J, 514 inhabitants, C/ El Burgo 4, 31471, phone 948362057, email monreal@izaga.es and website www.izaga.es; the IDECAL local-entity detail page returned HTTP 200 (SHA-256 d8f8bcc5818cce32c481239b8ce3abdc64ba3c2d83137a9a0a62a3f34d216d03) with the same municipality record, NIF, address, phone, email, website and 512 inhabitants in the IDECAL snapshot. The official shared website www.izaga.es is the Mancomunidad de Izaga site and, on 2026-12-28, HTTPS requests to www.izaga.es and its robots.txt were reset while HTTP requests returned HTTP 200: home page SHA-256 0470b4248c6bf6901d6ec35b9b6caa70ee23eed92b18501cc8bcbdc5c1be2335, robots.txt SHA-256 f1dafafbffd5744e983d7ac8025625e2fae54bea06dc50565e721d982ed86fc0 allowing public pages and sitemaps. The site publishes a Monreal – Elo section and a Monreal – Tablon WordPress category (11) with 446 notices; the category page returned HTTP 200 (SHA-256 bc8a65ff2b7f19f7abec8a86b6385476aa2c94187f44dedcec9f0684e16a498f) and its REST feed first 100 items HTTP 200 (SHA-256 5bd9bfdd352d9bd4d13c50db0bb39483a1b2cb851ea52986cf814d2bd399933e); no Monreal council staff selection call with official bases was verified in those 446 titles, whose employment notices are external offers in other towns or a 20 May 2026 call whose own title through its full post and linked bases names the Mancomunidad de Servicios Administrativos de Izaga as employer. The shared site's Empleo Público category (36, 47 posts; category page SHA-256 76d8cb52a8ce48f941ce83db56c786a06b5e1890d247608fb6262055a3940f28, REST feed SHA-256 c34a3462d7ce138f894fde48a33c7ea1437e2097b61b186970c950329056afb3) lists Mancomunidad de Izaga calls, not Monreal council calls. Because the shared site is reachable only over HTTP while the scraper client enforces HTTPS, and no Monreal council call was verified there, no shared-site scraper is added. The separate monrealnavarra.es WordPress site was rechecked: home SHA-256 fb62ed76c142e7c908c87f13ea6af0b41eeabdb75aa86a8d7d695fb166c66436, robots.txt SHA-256 4df1d2c39c424cf63b9cd6f5770e2212824b856fbc4a8540ff638f9e77faf069, employment category SHA-256 4af05a00642433fb74f4b71360a2025dd3066cddf69d99e284c6d184e58d0d14 and its REST feed of 91 posts SHA-256 229f980de2243ae3eedba8c027c109ec139635626dcff29379c8f799312dc7ae; it still publishes general job offers in other towns and an Izaga mancomunidad services-worker call, with no verified Monreal council staff call. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the public electronic-seat home returned HTTP 200 (SHA-256 8b80b9a7cd0bc2336204b32d295cf6fc74a61fa794e42e44bac03e532a5cb808), so the disallowed board was not crawled. The prior 2026-12-01 review is preserved in priorReview. Monreal / Elo becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "213d26d0f712c7b8b5b3f7a98e254bec88c660653ada579232804e51a6b5bbf9",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "c6e718d6dc9db380b661b6fdde9f0a809b8f2510c6bc32f30cc48c6effc65cc5",
+      "ivapSearchVariants": [
+        {
+          "label": "MONREAL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "213d26d0f712c7b8b5b3f7a98e254bec88c660653ada579232804e51a6b5bbf9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c6e718d6dc9db380b661b6fdde9f0a809b8f2510c6bc32f30cc48c6effc65cc5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4ede198005e226944808c33e2ee3ac5bd054f44551bbc38504f4c6b1e1ee101a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b7f19a789df5ff08a1715e8ccecab6c6ca04cd399e9eeb337e6b530634076e47",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MONREAL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "56949b96004d0ca2cb723a1aff605afcf11409200e0b81f4e68b410658b116ec",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MONREAL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "85f76ba700114e1088f504bf84fe9711743f8e81e067fe382b378cf18dc95e6a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "23c73ffa88e07187e9a261aff7ef3874ae4c573652f8b8c13f187b15916559f7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ad8256503985946414740e76e5f48743f36924b5c657032e556f3ed6a774ba61",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MONREAL / ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL%20%2F%20ELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9f999d3335b7cbd1d02d349f8cfc42f1bb29de4fa849c40b983d7be7748959bf",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL%20%2F%20ELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c2b4adc089bf6d97153069910778e90894d2a84193cdbf942fef2d2558a08736",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MONREAL/ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL%2FELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3243351cffd58add3b4457f5dc720cc3210710736a314f36b0eb99fd5853d6c9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL%2FELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e8ba0ec74573d6774247517532cb08ade3517a3810508f8ec970a856adbd3916",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MONREAL / ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MONREAL%20%2F%20ELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e8fa6e0e6533a5f6e2772ac1d805696fb7344426e5e08552ca9d30088fbc4458",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MONREAL%20%2F%20ELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eb00078a3172d96dd32a90b591eccd6cacc07a7c2f25776bf7940efffbbbde38",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MONREAL/ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MONREAL%2FELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f0aa07d9dd3a6b1f0a1cf97c4560169f76db926e016ef8d7c3b56148720777b6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MONREAL%2FELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a3b7348dc8b60d564a9a54b4401c44ef947f515b2204e025504eb86e049bbf19",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MONREALGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREALGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "813ef3e63107ce6073c36edb67a6b8b351b1dae66402139f945a3a60f60b4b03",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREALGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5a96cbbfabca852e152fb3cae3b03b7c5579f8f860a08543d0e73de618872ff9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ELOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "49ec96d29b7162cf69a7a0cca47f5cbed10cf887833ddbba2cd71587b914fa77",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ELOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1c44e26f9207244bcea13958b319bda84ebfc4a4595cda800546ee11d7135039",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MONREAL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "640d0c1301f104dadd6bf748c096a6504a43bc91dd2352d955940d74faf21aeb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MONREAL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d82b4a134dd1e18691fe1ca510d246434007e4bb758ac8947bb6c554f59adc9c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ELO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ELO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "994dd2745fa34470f882618ae115be8336f73457ffdf4ebcc168f6493aad80c3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ELO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e90914db374622efb74dc24f9a666e5eb25fb93f221f9b69bd20a39525f92302",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante del Juez de Paz titular y sustituto de Monreal.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-del-juez-de-paz-titular-y-sustituto-de-monreal/webivap00-a2enpleg/es/",
+          "detailSha256": "bc4ba05e86683ff7d7284920ea386d9016e853e42adf7addca1091554157959a",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/monreal_juez/es_def/data/es_r01dtpd14cd57d7edb1919968f7f701b3db17e99cc",
+          "dataSha256": "56eb790726431d2b747f2444a24f24ac4b8614b3e6dd9c498d91950cf0fba125",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/74/19",
+          "bulletinSha256": "2d86086d7faa3c60092bba4b38090ab0c62188f2d042e9b60c1d7f65c73aa6b7",
+          "noticeCode": "L1505549",
+          "publishedAt": "2015-04-20",
+          "startDate": "2015-04-21",
+          "endDate": "2015-05-05",
+          "note": "Historical closed Juez de Paz titular and sustituto call, not a municipal staff selection call. BON 2015/74/19 was published 20 April 2015 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Convocatoria de vacante del Juez de Paz titular y sustituto\", signed 24 March 2015 by Alcaldesa Izaskun Zozaya Yunta and invoking article 101 of Ley Orgánica del Poder Judicial and article 5 of the Reglamento de los Jueces de Paz of 13 July 1995; it allows fifteen days from BON publication to apply at the Ayuntamiento and publishes no selection syllabus or academic/linguistic requirements. The IVAP data XML specifies presencial application at the municipality, two vacancies for Juez de Paz titular y sustituto, and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "584e82ec90d03a26f1f7e8b0b41037c0068007351f4fa8593ed215b48a984a7a",
+        "titleSearchSha256": "d0fe595575fb87ed060db296226a543884e477db7de2c3d877271b4c5fa356ef",
+        "eloOrganoResults": 0,
+        "eloOrganoSearchSha256": "e8317b6d284ddb23ae44001b2aa79acad27fa32689efb094cd2389313a9363c7",
+        "combinedOrganoResults": 0,
+        "combinedOrganoSearchSha256": "ede1b249bc30b6291879c0332d845da145d042112df0f1b58d224fcb778128d5",
+        "municipalOrganoNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/157/28",
+            "sha256": "795b4c006754cc1678a917eb9083ed9ef446e9dbd528cbb4d66b6476700b9def",
+            "noticeCode": "L0818505",
+            "note": "Published 26 December 2008; initial approval of the 2009 plantilla orgánica adopted by the Pleno on 24 November 2008, exposed for fifteen days; a staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/82",
+            "sha256": "0fc13e001ac9522001e2f382d121509e54bec878f8d99998df16467feceb6d3d",
+            "noticeCode": "L0806940",
+            "note": "Published 26 May 2008; definitive approval of the 2008 plantilla orgánica adopted on 14 April 2008. It lists one vacant Empleado de Servicios Múltiples labour post, level E, to be filled by concurso-oposición, and the secretary post transferred to the Mancomunidad de Servicios Administrativos de Izaga; it is a staffing notice, not the call itself and not a current selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/11/46",
+            "sha256": "30b307a2a721272162ada25547e69d6166bd02ef549bc0165dfe45a649952d10",
+            "noticeCode": "L0800133",
+            "note": "Published 25 January 2008; initial approval of the 2008 plantilla orgánica adopted on 28 November 2007, exposed for fifteen days; a staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/31/53",
+            "sha256": "b1f8cf059a1aa78a1fd30b8d03e46292729aaf38a847a4845421991549ce176a",
+            "noticeCode": "L0702164",
+            "note": "Published 12 March 2007; definitive approval of the 2007 plantilla orgánica adopted on 13 November 2006. It lists the secretary post, shared with Unciti and Ibargoiti and transferred to the Mancomunidad de Servicios Administrativos de Izaga, to be filled by concurso-oposición; a historical staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The four organizer results are all historical Monreal plantilla orgánica notices (2007 and 2008), none a selection call; the 2008/65/82 notice lists a vacant level E services-worker post but is not the call. The title search and the ELO and MONREAL / ELO organizer searches returned zero results in this classification. The historical 2015 Juez de Paz call recorded in officialHistoricalCalls is BON 2015/74/19 (L1505549) in section 2.2, outside the 1.2.2/2.1 classification."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1720000",
+      "directorySha256": "d8f8bcc5818cce32c481239b8ce3abdc64ba3c2d83137a9a0a62a3f34d216d03",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.izaga.es/",
+      "municipalHomepageOutcome": "https-reset-http-pages-accessible-2026-12-28",
+      "sharedSiteRobotsUrl": "http://www.izaga.es/robots.txt",
+      "sharedSiteRobotsSha256": "f1dafafbffd5744e983d7ac8025625e2fae54bea06dc50565e721d982ed86fc0",
+      "sharedSiteHomepageSha256": "0470b4248c6bf6901d6ec35b9b6caa70ee23eed92b18501cc8bcbdc5c1be2335",
+      "sharedSiteMonrealTablonUrl": "http://www.izaga.es/monreal/tablon/",
+      "sharedSiteMonrealTablonSha256": "087be1688cd31cd132ae7f945da7ad27114ab0e44ab612d14466a0fb7c29ba8f",
+      "sharedSiteMonrealTablonCategoryUrl": "http://www.izaga.es/category/monreal-tablon/",
+      "sharedSiteMonrealTablonCategorySha256": "bc8a65ff2b7f19f7abec8a86b6385476aa2c94187f44dedcec9f0684e16a498f",
+      "sharedSiteMonrealTablonPostCount": 446,
+      "sharedSiteMonrealTablonApiSha256": "5bd9bfdd352d9bd4d13c50db0bb39483a1b2cb851ea52986cf814d2bd399933e",
+      "sharedSiteEmploymentCategoryUrl": "http://www.izaga.es/category/empleo-publico/",
+      "sharedSiteEmploymentCategorySha256": "76d8cb52a8ce48f941ce83db56c786a06b5e1890d247608fb6262055a3940f28",
+      "sharedSiteEmploymentPostCount": 47,
+      "sharedSiteEmploymentApiSha256": "c34a3462d7ce138f894fde48a33c7ea1437e2097b61b186970c950329056afb3",
+      "municipalEmploymentListingNote": "No dedicated reusable HTTPS-crawlable municipal employment listing was verified for Monreal council alone. The official shared site www.izaga.es answered only over HTTP (HTTPS connection reset); its robots.txt allows crawling and its Monreal – Tablon category contains 446 notices, but no Monreal council staff selection call with official bases was verified and the employment items are external offers or Mancomunidad de Servicios Administrativos de Izaga calls. The separate monrealnavarra.es employment category also mixes general offers in other towns and an Izaga mancomunidad call; no Monreal council staff call was verified. The electronic seat notice board is disallowed by robots.txt and was not read. No municipal-website or notice-board scraper is added.",
+      "electronicOfficeUrl": "https://sedeelectronica.monreal.es/",
+      "electronicOfficeOutcome": "robots-disallows-notice-board-home-http-200",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.monreal.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeHomeSha256": "8b80b9a7cd0bc2336204b32d295cf6fc74a61fa794e42e44bac03e532a5cb808",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios and related notice-board/signature paths for all crawlers; the public home page returns HTTP 200, but the disallowed board was not crawled."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -22293,7 +22546,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONREAL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-173",

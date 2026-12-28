@@ -200,6 +200,7 @@ import {scrapeMetauten} from './scrapers/metauten';
 import {scrapeMilagro} from './scrapers/milagro';
 import {scrapeMilagroIvap} from './scrapers/milagro-ivap';
 import {scrapeMirafuentes} from './scrapers/mirafuentes';
+import {scrapeMonreal} from './scrapers/monreal';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1024,6 +1025,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           milagro:()=>scrapeMilagro(client,now,warn),
           'milagro-ivap':()=>scrapeMilagroIvap(client,now,warn),
           mirafuentes:()=>scrapeMirafuentes(client,now,warn),
+          monreal:()=>scrapeMonreal(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
