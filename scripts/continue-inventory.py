@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import traceback
 import urllib.error
 import urllib.request
 
@@ -80,6 +81,12 @@ def services_for_changes(paths):
     if any(path.startswith(app_prefixes) or path in app_files for path in runtime):
         return ("app", "scraper", "web")
     return ("scraper",)
+
+
+def services_for_commit(commit):
+    """Resolve deployment services from the commit awaiting deployment."""
+    paths = run("git", "diff", "--name-only", f"{commit}^", commit).splitlines()
+    return services_for_changes(paths)
 
 
 def inventory_entries():
@@ -226,6 +233,69 @@ def write_pending_cycle(cycle):
     temporary.replace(PENDING_CYCLE)
 
 
+def parse_published_port(port_mapping):
+    """Extract the first host port from podman's port command output."""
+    for line in port_mapping.splitlines():
+        endpoint = line.rsplit("->", 1)[-1].strip()
+        port = endpoint.rsplit(":", 1)[-1].strip()
+        if port.isdecimal():
+            return port
+    return None
+
+
+def ensure_web_running():
+    """Start the web service if it is stopped and report actionable failures."""
+    inspect = subprocess.run(
+        ["podman", "inspect", "--format",
+         "{{.State.Status}} exit={{.State.ExitCode}} "
+         "finished={{.State.FinishedAt}} error={{.State.Error}}",
+         "oposaketia_web_1"],
+        cwd=REPO, capture_output=True, text=True,
+    )
+    state = inspect.stdout.strip() if inspect.returncode == 0 else "missing"
+    status = state.split(maxsplit=1)[0] if state else "unknown"
+    detail = inspect.stderr.strip()
+    print(f"[deploy] web container state: {state}"
+          + (f" (inspect: {detail})" if detail else ""), flush=True)
+    if inspect.returncode != 0:
+        raise RuntimeError(f"Could not inspect web container: {detail or status}")
+    if status == "running":
+        return status
+
+    start_command = ["podman", "start", "oposaketia_web_1"]
+    start_label = "podman start web"
+    print(f"[deploy] web is {status}; running {start_label}", flush=True)
+    started = subprocess.run(
+        start_command,
+        cwd=REPO, capture_output=True, text=True, timeout=5 * 60,
+    )
+    print(f"[deploy] {start_label} exit={started.returncode}", flush=True)
+    if started.stdout.strip():
+        print(f"[deploy] {start_label} stdout: {started.stdout.strip()}", flush=True)
+    if started.stderr.strip():
+        print(f"[deploy] {start_label} stderr: {started.stderr.strip()}", flush=True)
+    if started.returncode != 0:
+        raise RuntimeError(
+            f"Could not start web service ({start_label} exit {started.returncode})"
+        )
+
+    inspect = subprocess.run(
+        ["podman", "inspect", "--format",
+         "{{.State.Status}} exit={{.State.ExitCode}} "
+         "finished={{.State.FinishedAt}} error={{.State.Error}}",
+         "oposaketia_web_1"],
+        cwd=REPO, capture_output=True, text=True,
+    )
+    state = inspect.stdout.strip() if inspect.returncode == 0 else "missing"
+    status = state.split(maxsplit=1)[0] if state else "unknown"
+    detail = inspect.stderr.strip()
+    print(f"[deploy] web container state after start: {state}"
+          + (f" (inspect: {detail})" if detail else ""), flush=True)
+    if status != "running":
+        raise RuntimeError(f"Web service did not start; container state: {status}")
+    return status
+
+
 def load_pending_cycle(entries=None):
     entries = inventory_entries() if entries is None else entries
     previous = json.loads(PENDING_CYCLE.read_text()) if PENDING_CYCLE.exists() else None
@@ -252,6 +322,7 @@ def record_pending_cycle(candidate_id):
 
 def deploy_containers(services=("app", "scraper", "web")):
     """Build changed application images, recreate services, and verify the web."""
+    print(f"[deploy] requested services: {', '.join(services)}", flush=True)
     environment_file = REPO / "docker" / ".env"
     if not environment_file.is_file():
         raise FileNotFoundError(f"Missing deployment configuration: {environment_file}")
@@ -301,6 +372,9 @@ def deploy_containers(services=("app", "scraper", "web")):
     try:
         database_before = run("podman", "inspect", "oposaketia_db_1",
                               "--format", "{{.Id}} {{.State.StartedAt}}")
+        # A scraper-only update must not leave the public endpoint down while
+        # waiting for the scraper's current run to finish.
+        ensure_web_running()
         # A collection can take several minutes. Keep the public web online
         # while waiting for the scraper to finish its current cycle.
         print("Waiting for the current scraper run before deployment", flush=True)
@@ -319,27 +393,58 @@ def deploy_containers(services=("app", "scraper", "web")):
     if database_after != database_before:
         raise RuntimeError("Database container changed during deployment")
 
-    port_mapping = run("podman", "port", "oposaketia_web_1", "8080/tcp")
-    port = port_mapping.rsplit(":", 1)[-1]
-    if not port.isdigit():
-        raise ValueError(f"Unexpected web port mapping: {port_mapping}")
+    web_status = ensure_web_running()
+    port_result = subprocess.run(
+        ["podman", "port", "oposaketia_web_1", "8080/tcp"],
+        cwd=REPO, capture_output=True, text=True,
+    )
+    port_mapping = port_result.stdout.strip()
+    print(f"[deploy] podman port exit={port_result.returncode}; "
+          f"stdout={port_mapping!r}; stderr={port_result.stderr.strip()!r}",
+          flush=True)
+    if port_result.returncode != 0:
+        raise RuntimeError(
+            f"Could not read web port mapping (podman exit {port_result.returncode})"
+        )
+    port = parse_published_port(port_mapping)
+    if port is None:
+        bindings = run("podman", "inspect", "--format",
+                       "{{json .NetworkSettings.Ports}}", "oposaketia_web_1")
+        raise ValueError(
+            f"Could not parse web host port; state={web_status}, "
+            f"mapping={port_mapping!r}, bindings={bindings!r}"
+        )
     health_url = f"http://127.0.0.1:{port}/health"
     direct_http = urllib.request.build_opener(urllib.request.ProxyHandler({}))
     deadline = time.monotonic() + 120
+    attempts = 0
+    last_health_error = "no response yet"
+    print(f"[deploy] checking web health at {health_url}", flush=True)
     while time.monotonic() < deadline:
+        attempts += 1
         try:
             with direct_http.open(health_url, timeout=5) as response:
-                if response.status == 200 and json.load(response).get("status") == "ok":
+                body = json.load(response)
+                if (response.status == 200 and isinstance(body, dict)
+                        and body.get("status") == "ok"):
                     break
-        except (OSError, ValueError, urllib.error.HTTPError):
-            pass
+                body_status = body.get("status") if isinstance(body, dict) else None
+                last_health_error = f"HTTP {response.status}, body status={body_status!r}"
+        except (OSError, ValueError, urllib.error.HTTPError) as error:
+            last_health_error = f"{type(error).__name__}: {error}"
+        if attempts == 1 or attempts % 6 == 0:
+            print(f"[deploy] web health pending after {attempts} checks: "
+                  f"{last_health_error}", flush=True)
         time.sleep(5)
     else:
-        raise TimeoutError(f"Web did not become healthy: {health_url}")
+        raise TimeoutError(
+            f"Web did not become healthy at {health_url} after {attempts} checks; "
+            f"last error: {last_health_error}"
+        )
     if run("podman", "inspect", "oposaketia_scraper_1",
            "--format", "{{.State.Status}}") != "running":
         raise RuntimeError("Scraper container is not running")
-    print(f"Deployment healthy at {health_url}", flush=True)
+    print(f"[deploy] healthy at {health_url}; scraper is running", flush=True)
 
 
 def continue_inventory():
@@ -358,10 +463,13 @@ def continue_inventory():
         print("Skipped: main and origin/main differ")
         return False
     if PENDING_DEPLOY.exists():
-        print(f"Retrying deployment of {PENDING_DEPLOY.read_text().strip()}",
-              flush=True)
-        paths = run("git", "diff", "--name-only", "HEAD^", "HEAD").splitlines()
+        pending_commit = PENDING_DEPLOY.read_text().strip()
+        print(f"Retrying deployment of {pending_commit[:12]}", flush=True)
+        paths = run("git", "diff", "--name-only",
+                    f"{pending_commit}^", pending_commit).splitlines()
         services = services_for_changes(paths)
+        print(f"Pending deployment services: {', '.join(services) or 'none'}",
+              flush=True)
         if services:
             deploy_containers(services)
         PENDING_DEPLOY.unlink()
@@ -499,5 +607,7 @@ if __name__ == "__main__":
         main()
     except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError,
             subprocess.TimeoutExpired) as error:
-        print(f"Inventory run stopped: {error}", file=sys.stderr)
+        print(f"Inventory run stopped [{type(error).__name__}]: {error}",
+              file=sys.stderr)
+        traceback.print_exc()
         sys.exit(1)

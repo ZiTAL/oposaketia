@@ -3,6 +3,7 @@
 import importlib.util
 from pathlib import Path
 import unittest
+from unittest import mock
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "continue-inventory.py"
@@ -128,6 +129,26 @@ class CandidateSelectionTests(unittest.TestCase):
                          ("scraper",))
         self.assertEqual(inventory.services_for_changes(["src/lib/example.ts"]),
                          ("app", "scraper", "web"))
+
+    def test_published_port_parser_handles_podman_output(self):
+        self.assertEqual(inventory.parse_published_port("0.0.0.0:8080"), "8080")
+        self.assertEqual(
+            inventory.parse_published_port(
+                "8080/tcp -> 0.0.0.0:8080\n8080/tcp -> [::]:8080"
+            ),
+            "8080",
+        )
+        self.assertIsNone(inventory.parse_published_port(""))
+
+    def test_pending_deploy_uses_the_pending_commit_not_current_head(self):
+        with mock.patch.object(
+            inventory, "run", return_value="scripts/scrapers/example.ts\n"
+        ) as git_run:
+            self.assertEqual(inventory.services_for_commit("570bf6b"),
+                             ("scraper",))
+        git_run.assert_called_once_with(
+            "git", "diff", "--name-only", "570bf6b^", "570bf6b"
+        )
 
 
 if __name__ == "__main__":
