@@ -60086,14 +60086,109 @@
     },
     "employmentPageReview": {
       "checkedAt": "2026-12-15",
+      "reviewedAt": "2026-12-28T20:53:26Z",
       "status": "official-employment-page-inaccessible",
+      "outcome": "official-municipal-listing-inaccessible-current-employer-offers-verified",
       "officialSiteUrl": "https://www.bayonne.fr/",
       "employmentPageCandidateUrl": "https://www.bayonne.fr/ma-mairie/vie-municipale/emplois-et-stages",
+      "municipalEmploymentListingUrl": "https://www.bayonne.fr/information-transversale/emploi",
       "robotsUrl": "https://www.bayonne.fr/robots.txt",
       "historicalNoticeUrl": "https://www.bayonne.fr/fileadmin/Ma_mairie/Vie_municipale/Emplois_et_stages/Annonce_Charg%C3%A9_de_logistique_H-F_2026_23.pdf",
       "historicalNoticeSha256": "9afa8acfadf8bde9d07d55d079a5995a057e0bfff197538003c5b96466e94b87",
+      "additionalHistoricalNotices": [
+        {
+          "title": "Un chef de service, halles et marchés, commerce et occupation du domaine public (H/F)",
+          "url": "https://www.bayonne.fr/fileadmin/Ma_mairie/Vie_municipale/Emplois_et_stages/2026___36_Annonce_Chef_de_service_HMCODP.pdf",
+          "sha256": "ecdda46f707732767962aeb329a20896cc1198dc9eae6b39d56e8408a8deeb87",
+          "deadline": "2026-06-29"
+        },
+        {
+          "title": "Un ou une responsable du service maîtrise d'œuvre, entretien, améliorations et maintenance",
+          "url": "https://www.bayonne.fr/fileadmin/Ma_mairie/Vie_municipale/Emplois_et_stages/2026_50_Annonce_Responsable_de_service_M._O._E._A._M._-_HF.pdf",
+          "sha256": "d3489e8d99f3e35cb9597c39c719bd86555f4220d75a9bdb3d5bb5102a22ac94",
+          "deadline": "2026-08-19"
+        }
+      ],
       "territorialEmployerOffersUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39212",
-      "note": "The CAPB commune directory identifies bayonne.fr as the municipal website. On 15 December 2026 its homepage, inferred employment-page URL and robots.txt each returned HTTP 418 over certificate-verified HTTPS. The page URL is a candidate based on the navigation path printed in a city notice; its contents could not be verified. A city-hosted PDF notice returned HTTP 200 and the recorded SHA-256. It names the Ville de Bayonne as employer, describes a logistics post at the Maison des Associations, and gives a 25 April 2026 application deadline, now past. It is an individual historical call, not evidence that the city employment page is currently scrapeable. The official Emploi Territorial employer search returned HTTP 200 and listed Bayonne municipal offers, but it is a changing source already handled by the shared Emploi Territorial scraper. The municipal robots endpoint's HTTP 418 prevents the repository client from safely fetching even the accessible PDF, so no separate Bayonne scraper or catalogue record was added. This review does not establish full coverage or the absence of other current vacancies."
+      "officialEmployerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39212",
+      "officialEmployerListingSha256": "3621c4b79429dde8c4fa5abae98b78e0a8bfbc494e76e938e120ddc9f3496391",
+      "officialEmployerFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39212",
+      "officialEmployerFeedSha256": "933ead3752c7f3e83f89fdc766db4103d8b08198c4b44f7de6d6e0ebc0cea0f3",
+      "officialEmployerOfferCount": 4,
+      "currentOffers": [
+        {
+          "reference": "O064260603001529",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064260603001529-charge-mission-pour-le-syndicat-intercommunal-nive-maritime",
+          "title": "Chargé de mission pour le Syndicat Intercommunal de la Nive Maritime H/F",
+          "employer": "COMMUNE DE BAYONNE",
+          "publishedAt": "2026-12-22",
+          "deadline": "2027-01-09",
+          "postToFillAt": "2027-02-01",
+          "contractType": "Contrat de projet",
+          "grades": [
+            "Ingénieur",
+            "Ingénieur principal"
+          ],
+          "offerPageSha256": "8f0bb8d0e2e1408a03064b5f068723a1c8f4b33b4246e8a68907234c96abf409",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064260603001529-charge-mission-pour-le-syndicat-intercommunal-nive-maritime",
+          "pdfSha256": "1f9f36f7987c844d0c265544f865164d2645e429ad14166c4a2696b1aaad5e2e"
+        },
+        {
+          "reference": "O064261202001120",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261202001120-directeur-adjoint-responsable-pole-communication-digitale-strategie-editoriale-information",
+          "title": "Un directeur adjoint - responsable du pôle communication digitale, stratégie éditoriale et information (H/F",
+          "employer": "COMMUNE DE BAYONNE",
+          "publishedAt": "2026-12-02",
+          "deadline": "2026-12-30",
+          "postToFillAt": "2027-03-01",
+          "contractType": "Emploi permanent - vacance d'emploi",
+          "grades": [
+            "Attaché",
+            "Attaché principal"
+          ],
+          "offerPageSha256": "521f10543ccb5d2913821db284408516fb172494ad21b4c1ae7c3d7139a60054",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261202001120-directeur-adjoint-responsable-pole-communication-digitale-strategie-editoriale-information",
+          "pdfSha256": "f0705d09de585caaa65ec9d7ed7ab165f352e7b0f22ade9fa6f05dd893586b78"
+        },
+        {
+          "reference": "O064261209000426",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261209000426-agent-conciergerie-accueil-entretien-centre-technique-municipal-postes-non-loges",
+          "title": "agent de conciergerie, d’accueil et d’entretien du Centre Technique Municipal (H/F) – Postes non logés",
+          "employer": "COMMUNE DE BAYONNE",
+          "publishedAt": "2026-12-09",
+          "deadline": "2026-12-31",
+          "postToFillAt": "2027-03-01",
+          "contractType": "Emploi permanent - vacance d'emploi",
+          "grades": [
+            "Adjoint technique"
+          ],
+          "offerPageSha256": "f7f58ab2c4dcf108ea37c4c0ee28415339ed78b90d53ce4a0403395d90a3b044",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261209000426-agent-conciergerie-accueil-entretien-centre-technique-municipal-postes-non-loges",
+          "pdfSha256": "3acb4d2d96346ce550aa671379c6a654fb627cdd78ff4bcb849b3a75178ebf59"
+        },
+        {
+          "reference": "O064261209000550",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261209000550-agent-conciergerie-accueil-entretien-centre-technique-municipal-postes-non-loges",
+          "title": "agent de conciergerie, d’accueil et d’entretien du Centre Technique Municipal (H/F) – Postes non logés",
+          "employer": "COMMUNE DE BAYONNE",
+          "publishedAt": "2026-12-09",
+          "deadline": "2027-01-08",
+          "postToFillAt": "2027-01-08",
+          "contractType": "Emploi permanent - vacance d'emploi",
+          "grades": [
+            "Adjoint technique"
+          ],
+          "offerPageSha256": "8ea59aa749e98af0a5759a57463e8af995c7640cb9bc525aa98d0c0e66a24719",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261209000550-agent-conciergerie-accueil-entretien-centre-technique-municipal-postes-non-loges",
+          "pdfSha256": "a250414773726fb283116ddba8d525fd1d8fbb5ec71fb2608ea3415fd0521f36"
+        }
+      ],
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "capbEmploymentListingUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "priorReview": "2026-12-15 (official-employment-page-inaccessible): The CAPB commune directory identifies bayonne.fr as the municipal website. On 15 December 2026 its homepage, inferred employment-page URL and robots.txt each returned HTTP 418 over certificate-verified HTTPS. The page URL is a candidate based on the navigation path printed in a city notice; its contents could not be verified. A city-hosted PDF notice returned HTTP 200 and the recorded SHA-256. It names the Ville de Bayonne as employer, describes a logistics post at the Maison des Associations, and gives a 25 April 2026 application deadline, now past. It is an individual historical call, not evidence that the city employment page is currently scrapeable. The official Emploi Territorial employer search returned HTTP 200 and listed Bayonne municipal offers, but it is a changing source already handled by the shared Emploi Territorial scraper. The municipal robots endpoint's HTTP 418 prevents the repository client from safely fetching even the accessible PDF, so no separate Bayonne scraper or catalogue record was added. This review does not establish full coverage or the absence of other current vacancies.",
+      "note": "Coverage follow-up on 28 December 2026: the municipal homepage, the previously inferred Emplois et stages page, the official Emploi section at https://www.bayonne.fr/information-transversale/emploi and robots.txt each still returned HTTP 418 from the anti-DDoS challenge over certificate-verified HTTPS. Search-index results identify that Emploi section as a reusable municipal listing with individual offer pages and city-hosted notices under /fileadmin/Ma_mairie/Vie_municipale/Emplois_et_stages/, but its pages could not be fetched directly and the HTTP 418 robots endpoint prevents the repository client from safely fetching even the accessible PDFs. The earlier city PDF notice still returns HTTP 200 with the recorded SHA-256 and its 25 April 2026 deadline is past; two additional indexed 2026 city PDF notices (chef de service halles et marchés, deadline 29 June 2026; responsable du service maîtrise d'œuvre, deadline 19 August 2026) also returned HTTP 200 and are closed historical calls. The official Emploi Territorial employer listing for search-col=39212 returned HTTP 200 with 4 current offers and its RSS feed returned the same 4 items. All four are Commune de Bayonne employers with official offer pages and PDF exports: O064260603001529, Chargé de mission pour le Syndicat Intercommunal de la Nive Maritime H/F, published 22 December 2026, deadline 9 January 2027, post to fill 1 February 2027, 24-month contrat de projet (ingénieur/ingénieur principal), recruited by the Ville de Bayonne and seconded 80% to the SINM; O064261202001120, Un directeur adjoint - responsable du pôle communication digitale, stratégie éditoriale et information (H/F, published 2 December 2026, deadline 30 December 2026, post to fill 1 March 2027, permanent vacancy (attaché/attaché principal), Direction de la communication; O064261209000426 and O064261209000550, two separate offers for agent de conciergerie, d'accueil et d'entretien du Centre Technique Municipal (H/F) – Postes non logés, both published 9 December 2026, permanent vacancies (adjoint technique), with deadlines 31 December 2026 and 8 January 2027 and post-to-fill dates 1 March 2027 and 8 January 2027 respectively. Their official Emploi Territorial PDF exports were reachable during review although robots.txt disallows /exportoffres/ for scheduled fetching; they are job advertisements with no separate selection bases or syllabus. Choisir le Service Public exposed the same four references and deadlines. The official Emploi Territorial department 64 search showed 120 current offers and the registered emploi-territorial and choisir-public departmental scrapers already discover future live department 64 offers, including those with a Bayonne workplace and the municipal employer listing, so no duplicate employer-search or municipal scraper and no catalogue record were added. CDG 64's assisted-recruitment list showed 7 current offers and CAPB's employment page showed 4 current offers plus spontaneous application, none from Bayonne. No municipal recruitment documents beyond these Emploi Territorial offers, separate selection bases, examination syllabus or current access to the city listing were verified. These checks do not establish complete historical coverage or prove absence of other vacancies."
     },
     "provinceNameInSource": "Bayonne",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
