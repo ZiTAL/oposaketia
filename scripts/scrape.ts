@@ -33,6 +33,7 @@ import {scrapeGuethary} from './scrapers/guethary';
 import {scrapeGuiche} from './scrapers/guiche';
 import {scrapeAscain} from './scrapers/ascain';
 import {scrapeMouguerre} from './scrapers/mouguerre';
+import {scrapeBriscous} from './scrapers/briscous';
 import {scrapeAinhoa} from './scrapers/ainhoa';
 import {scrapeArcangues} from './scrapers/arcangues';
 import {scrapeHasparren} from './scrapers/hasparren';
@@ -809,6 +810,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           guiche:()=>scrapeGuiche(client,now,warn),
           ascain:()=>scrapeAscain(client,now),
           mouguerre:()=>scrapeMouguerre(client,now),
+          briscous:()=>scrapeBriscous(client,now,warn),
           ainhoa:()=>scrapeAinhoa(client,now,warn),
           arcangues:()=>scrapeArcangues(client,now,warn),
           hasparren:()=>scrapeHasparren(client,now,warn),
