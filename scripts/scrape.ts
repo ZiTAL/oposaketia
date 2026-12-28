@@ -243,6 +243,7 @@ import {scrapeZizurMayor} from './scrapers/zizur-mayor';
 import {scrapeHiriberri} from './scrapers/hiriberri';
 import {scrapeUterga} from './scrapers/uterga';
 import {scrapeVidangoz} from './scrapers/vidangoz';
+import {scrapeVillamayorDeMonjardin} from './scrapers/villamayor-de-monjardin';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1110,6 +1111,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'zizur-mayor':()=>scrapeZizurMayor(client,now,warn),
           uterga:()=>scrapeUterga(client,now,warn),
           vidangoz:()=>scrapeVidangoz(client,now,warn),
+          'villamayor-de-monjardin':()=>scrapeVillamayorDeMonjardin(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),

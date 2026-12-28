@@ -37966,16 +37966,17 @@
     "name": "VILLAMAYOR DE MONJARDÍN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31255",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "villamayor-de-monjardin"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea eta egoitzako iragarki-taularen sarbide-muga berrikusi dira. 2021eko hiru udalen administrari-ofizialen aldi baterako zerrendaren deialdi bateratua Luquingo udal-agirian egiaztatu da; etorkizuneko deialdiak aurkitzeko udal-zerrenda berrerabilgarririk ez da egiaztatu. Zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Villamayor de Monjardínerako hamabost babesle-izen zehatzekin: VILLAMAYOR DE MONJARDÍN, VILLAMAYOR DE MONJARDIN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN, VILLAMAYOR DE MONJARDÍN / VILLAMAYOR DE MONJARDÍN, VILLAMAYOR DE MONJARDÍN/VILLAMAYOR DE MONJARDÍN, VILLAMAYOR DE MONJARDIN / VILLAMAYOR DE MONJARDIN, VILLAMAYOR DE MONJARDIN/VILLAMAYOR DE MONJARDIN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN / VILLAMAYOR DE MONJARDÍN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN/VILLAMAYOR DE MONJARDÍN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN / VILLAMAYOR DE MONJARDIN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN/VILLAMAYOR DE MONJARDIN, VILLAMAYOR DE MONJARDINGO UDALA, UDALA DE VILLAMAYOR DE MONJARDÍN eta UDALA DE VILLAMAYOR DE MONJARDIN. Hamabost kontsulta aktiboek eta hamabost denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du: 2014ko Juez de Paz deia (babeslea AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN, BON 2014/112/40, L1408015), eta 2023ko Juez de Paz deia BON 2023/66/40 (L2304643) agiri historiko gisa egiaztatu da; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaileak 5 plantilla organikoko iragarki historiko (2004-2008) eta izenburuak paisaia-planeko iragarki bat baino ez dituzte eman, ez gaur egungo udal-langileen hautaketa-deialdirik. Udal webguneak WordPress posten APIan 41 post eta 13 orri ditu, tartean 2022ko partekatutako idazkaritza/interbentzio deialdi historikoa eta 2023ko Juez de Paz oharrak, baina ez dago enplegu-kategoria edo zerrenda bereizi errepikagarririk; ez da udalerriko webgune-scraperrik gehitzen. Egoitza elektronikoaren robots.txt-ek /board baztertzen du, eta /info.0 bide baimenduak birbideratze-begizta du. `villamayor-de-monjardin` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Villamayor de Monjardín"
     ],
@@ -38001,24 +38002,372 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "checkedAt": "2026-12-03",
-      "followupAt": "2026-12-21",
-      "status": "official-site-reviewed-notice-board-robots-blocked",
-      "homepageUrl": "https://villamayordemonjardin.es/",
-      "homepageSha256": "a7cce5038f32ad86c7320e397e9f760ba347bce15f47d176e834e238b2f06408",
-      "townHallUrl": "https://villamayordemonjardin.es/ayuntamiento/",
-      "townHallSha256": "846ee0c99e3a224066b2f83c328f5f5185e1a587113d0f4433ed6867c3160c6b",
-      "noticeBoardUrl": "https://villamayordemonjardin.sedelectronica.es/board",
-      "seatRobotsUrl": "https://villamayordemonjardin.sedelectronica.es/robots.txt",
-      "seatRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
-      "note": "The 2026-12-03 review verified the municipal homepage and town-hall page and found no staff-recruitment section. The electronic seat robots.txt disallows /board, so its notice board and documents were not crawled. Follow-up found a historical joint call in an official Luquin municipal PDF: the 2021 resolution and selection bases establish a temporary official-administrative candidate list for Barbarin, Luquin and Villamayor de Monjardín. Luquin's general Actualidad archive contains recruitment notices, but this one historical joint call does not establish that it will publish all future Villamayor calls. No reusable Villamayor employment listing was verified, so no recurring scraper was added. The BON aggregate window and this review do not establish complete coverage.",
-      "historicalCallEvidence": {
-        "year": 2021,
-        "description": "Joint temporary official-administrative candidate-list call for Barbarin, Luquin and Villamayor de Monjardín; signed resolution and selection bases.",
-        "officialDocumentUrl": "https://lukin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0035-20210830-LUQUIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf",
-        "archiveUrl": "https://lukin.es/category/actualidad/page/4/"
-      }
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "villamayor-de-monjardin"
+      ],
+      "priorReview": "2026-12-03 review (official-site-reviewed-notice-board-robots-blocked; url https://villamayordemonjardin.es/; homepage SHA-256 a7cce5038f32ad86c7320e397e9f760ba347bce15f47d176e834e238b2f06408; townHallUrl https://villamayordemonjardin.es/ayuntamiento/ SHA-256 846ee0c99e3a224066b2f83c328f5f5185e1a587113d0f4433ed6867c3160c6b; noticeBoardUrl https://villamayordemonjardin.sedelectronica.es/board; seat robots.txt https://villamayordemonjardin.sedelectronica.es/robots.txt SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a): The municipal homepage and town-hall page returned HTTP 200 and showed no staff-recruitment section; the electronic seat robots.txt disallows /board, so the board and its documents were not crawled. The 2026-12-21 follow-up found a historical joint call in an official Luquin municipal PDF: the 2021 resolution and selection bases establish a temporary official-administrative candidate list for Barbarin, Luquin and Villamayor de Monjardín (official document https://lukin.es/wp-content/uploads/2021/09/20210902_Resolucion_RESOLUCION-2021-0035-20210830-LUQUIN.-BASES-CONVOCATORIA-OFICIAL-ADMINISTRATIVO-BARBARIN-LUQUIN-Y-VILLAMAYOR-DE-MONJARDIN.pdf; archive https://lukin.es/category/actualidad/page/4/). Luquin's general Actualidad archive contained recruitment notices, but that historical joint call did not establish that it will publish all future Villamayor calls, and no reusable Villamayor employment listing was verified then, so no recurring scraper was added. The BON aggregate window and the earlier review did not establish complete coverage.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by fifteen exact sponsor labels VILLAMAYOR DE MONJARDÍN, VILLAMAYOR DE MONJARDIN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN, VILLAMAYOR DE MONJARDÍN / VILLAMAYOR DE MONJARDÍN, VILLAMAYOR DE MONJARDÍN/VILLAMAYOR DE MONJARDÍN, VILLAMAYOR DE MONJARDIN / VILLAMAYOR DE MONJARDIN, VILLAMAYOR DE MONJARDIN/VILLAMAYOR DE MONJARDIN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN / VILLAMAYOR DE MONJARDÍN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN/VILLAMAYOR DE MONJARDÍN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN / VILLAMAYOR DE MONJARDIN, AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN/VILLAMAYOR DE MONJARDIN, VILLAMAYOR DE MONJARDINGO UDALA, UDALA DE VILLAMAYOR DE MONJARDÍN and UDALA DE VILLAMAYOR DE MONJARDIN. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 93360e50f3804c0344ab3b06f8dfc8d8f4c0a3bfec199ed49c3380e9177e08e1 and main all-time SHA-256 b92904d0d221376e451a98a8f1d9a6b83b689f4b87db49288c58f068dd33bedb); they are not counted as empty results, so no current IVAP search call or current search deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring villamayor-de-monjardin source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Villamayor de Monjardín or Villamayor de Monjardingo Udala identity, rejects the Agrupación de Ayuntamientos de Igúzquiza, Barbarin, Luquin y Villamayor de Monjardín, Mancomunidad de Montejurra, Mancomunidad de Servicios Sociales de Base de Allo, Arellano, Arróniz, Dicastillo y Lerín, Igúzquiza, Barbarin, Luquin, Arellano, Arróniz, Dicastillo, Lerín, Allo, Ázqueta, Labeaga, Urbiola, Estella, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and is registered in scripts/recurring-sources.ts with focused tests in tests/villamayor-de-monjardin.test.ts; it covers only future IVAP-published calls under those fifteen exact sponsor labels, not calls published exclusively on the municipal website, electronic office or notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one record for Villamayor de Monjardín: \"Vacante Juez de Paz en Monjardin.\" (catalogue window 10/06/2014-25/06/2014, sponsor AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN; IVAP detail https://www.ivap.euskadi.eus/empleo_publico/vacante-juez-de-paz-en-monjardin/webivap00-a2enpleg/es/ HTTP 200 SHA-256 1564e575fcd402ddccf9b50feff11a5ff6af511082d60e613c81de3fad212e65; official data XML https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_monjardin_juezpaz/es_def/data/es_r01dpd01468475643518051aacf77c1363f21f46a HTTP 200 SHA-256 b3c2f92e4b719daa8e5e44c83f4a8d17bbd00d635999e4505c0fe8a7311efe88; presencial application at municipal offices, place \"Juez de paz titular y sustituto.\", and empty vacancy, qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields). The linked BON 2014/112/40 (https://bon.navarra.es/es/anuncio/-/texto/2014/112/40, published 10 June 2014; notice code L1408015; sampled HTTP 200 SHA-256 5eb65b2590d22610b08ab7517c488596b27c3cb301e6c82d128fe3b9108bfcf0) is in section 2.2 Disposiciones y anuncios ordenados por localidad VILLAMAYOR DE MONJARDÍN, announces the titular and sustituto Juez de Paz vacancies with fifteen business days from BON publication and applications at the municipal offices, and is signed 2 June 2014 by Mayor-Presidente Eugenio Fernando Barbarin Luquin; it states no academic qualification, language requirement or syllabus, is a historical closed public-office call rather than a municipal staff selection call, and no catalogue fixture is added. A separate BON 2023/66/40 notice (https://bon.navarra.es/es/anuncio/-/texto/2023/66/40, published 3 April 2023; notice code L2304643; sampled HTTP 200 SHA-256 86bb70390d207a40d1220fa97701205c30abcb5a1bd757b4b1bfea4d9f0f0668) announces the same Juez de Paz titular/sustituto vacancies with fifteen business days from publication and applications at municipal offices, signed 20 March 2023 by Mayor-Presidente Eugenio Fernando Barbarin Luquin, and is also historical and closed; the municipal post of 3 April 2023 linked this notice and an official PDF copy (SHA-256 1c567ede1afecf315c0f64ca17b3a7411a64810cfc11df3aa925192bfc25a6a8). BON 2023/148/82 (published 17 July 2023; notice code J2309882; sampled SHA-256 dd3fe3d47971b93452f92a4ebea2b154845c2e411e75c6af64ced173b959b536) is a TSJ Sala de Gobierno agreement on the vacant Juez de Paz titular/sustituto post after the municipality made no proposal, not a municipal staff call; the municipal post of 4 August 2023 linked it and a PDF copy (SHA-256 0e1ecc8b7efabb9d3292c787541816ed7c7d2f82502dc1f54e238acd7641a943). The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 5 historical notices for organizer VILLAMAYOR DE MONJARDIN (sampled SHA-256 19047840810b25b5d6440924dd53f62f74c377b453c63177072a0e9b1e1dcd51; accented organizer query also 5, SHA-256 0f549b68261f68e3347bc0fc4ade1f5b336cdee39b30af6d170ec18a1adf0f78), all 2004-2008 plantilla orgánica approvals/modifications rather than selection calls: BON 2008/101/25 (L0811268), 2008/55/50 (L0805420), 2007/72/60 (L0708169), 2005/78/116 (L0513894) and 2004/104/38 (L0412067). Exact title VILLAMAYOR DE MONJARDIN returned 1 unrelated 2023 landscape-plan notice (BON 2023/72/7, F2304948, sampled SHA-256 62e48a4fb47fb075bd0ae7a199000b77aff11f96e3c224c8b173e2881fad5663), and the broader title VILLAMAYOR returned 2 notices including an unrelated 2023 judicial notice whose text mentions a person surnamed Villamayor; the 2014 and 2023 Juez de Paz notices are in section 2.2 outside that classification search, and no current municipal staff selection call is verified in BON. The IDECAL local-entity detail page (https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2550000) returned HTTP 200 (sampled SHA-256 83b61f6ba3b62dbbdde805e79b1d6811f8b888c00fb14691d57cbf420c91d8aa) and the official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87); they identify Villamayor de Monjardín as simple municipality 2550000, non-Vascophone, Estella merindad, NIF P3125500C, 113 inhabitants, Plaza 1, 31242, phone 948537068, email administracion@villamayordemonjardin.es, website www.villamayordemonjardin.es, mayor Jaime María Julio Del Villar Tolosa, secretary Josune Gurucharri Apesteguia and singular population entity 2550001. The municipal WordPress site returned HTTP 200 at https://villamayordemonjardin.es/ (homepage SHA-256 6b84a0227b5d07b3dcdc1871d8d04e130e1998c2e1f3b7050687673deb355d4d; town-hall page SHA-256 139146c7d48ba8bd6d7daf2458d80a841efceab805636688f3a5272ce8f47ada), its robots.txt returned HTTP 200 (SHA-256 3c6283fb949ae8e00b8b3672254792ed470c86ff3084a53a52c05f1513d48802) and allows public paths while disallowing /wp-admin/, the sitemap index returned HTTP 200 (SHA-256 90baa52470c499bf14e8076ecd2c50de29e6680faf4cba48871ab3b4703d19aa) with post sitemap SHA-256 6dee4bc864583934ac69f7540ea337ce5202ffe22599f9111551735ead1b04a9 and page sitemap SHA-256 adf85bf29446611a00c66363ba3ca7425077e95aadeae22e077fd01a48d68275, the WordPress categories API listed 3 categories (SHA-256 0b4180b2e9478c52672541194d8be50f98bd8544ba8825be50bde5a5b4182632: Actualidad, Hemeroteca and Últimas noticias) with no employment category, the pages API listed 13 pages (SHA-256 baf5cfabe42e03d900705b6fc99829cc441e886b39c66e2567210567607d76f7) and the posts API listed 41 posts (SHA-256 ad051684f95406d984b1b272bb8046e3fdb37f8af545e4fdf5a7bc3771e2f3e8). The posts include historical employment notices: 2022 post 1047 on a temporary secretaría/intervención interinidad candidate list for the separate Agrupación de Ayuntamientos de Igúzquiza, Barbarin, Luquin y Villamayor de Monjardín (linked signed resolution SHA-256 3ca882682a5510a23653baed273f7193587b74ab66c2f2d841db0a6b2673c01a and bases SHA-256 f614aa0e5614951116147c72dd837f0aef8ddfec645a5026aa044e85cf92b22d), the 2023 Juez de Paz posts and the 2021 joint official-administrative posts; no current call or dedicated reusable municipal employment listing/category was verified, so no municipal-website scraper is added. The electronic-office robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and disallows /* except /, /info and /info.0, so /board and its documents were not crawled; / and /info.0 redirect-loop through /info.0, so no board content was used as new evidence. Villamayor de Monjardín becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "93360e50f3804c0344ab3b06f8dfc8d8f4c0a3bfec199ed49c3380e9177e08e1",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "b92904d0d221376e451a98a8f1d9a6b83b689f4b87db49288c58f068dd33bedb",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "93360e50f3804c0344ab3b06f8dfc8d8f4c0a3bfec199ed49c3380e9177e08e1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b92904d0d221376e451a98a8f1d9a6b83b689f4b87db49288c58f068dd33bedb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2f5d34b2a9f1680a59d19bd125c3b6d3feb26b71af9089e25d77679cd2cfddef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6bb3d97162225399ce05ea5efa6a9aca2faa8a180c87d0c79e9c64962d692b6a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8e6d0dd0e91f6627b7c2fc18129a22ae4660703010d75021e4df58a8764fe105",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b0296b5b4964aef6618cfc8eed0e616197bd1fe0bbf934060269ed25472a7ed1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f36e727841985a23356c3512fc25c3df9d8f668a24fcf0093e786fd116d3683a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "89333eeb3fadf934beff83e742ea2911cba6a8927e193ba8cecf5296dd02c4e4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLAMAYOR DE MONJARDÍN / VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN%20%2F%20VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "38c48b756dc8769dfa6044113bb33518b574de1b6005891a143b99e55b81847e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN%20%2F%20VILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "305e3551a3efa6a6683fbc12e014094a132d4f0332a9379518e18672f78e0ece",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLAMAYOR DE MONJARDÍN/VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN%2FVILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7f70f28893447ea8309ee86c3fbefd1587c07bcad7b3d0b25f5a0c071f6d5abc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN%2FVILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "956fa9f9eafbbda012220d41a183b0e27f891f06d5d210c41049f436535544a8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLAMAYOR DE MONJARDIN / VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDIN%20%2F%20VILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c0ba61f9b40d168d72299f7adb52486a32ff54b9b38268c9a5ff5602cbea9b78",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDIN%20%2F%20VILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "879a1f587d2a15a12a9ebe88382575ea1fe08b6b745388beb2a41f9e07589b28",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLAMAYOR DE MONJARDIN/VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDIN%2FVILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8c85ec0d5f935945c445414d9392ff454fd2656c885c59374f130781246c45d0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDIN%2FVILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "78adcfa3c923cb09b0fe745418e19b0e72b63571333a2e458048b045682c1d3b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN / VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN%20%2F%20VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e853f1164c23641da6c3f241b7b8dfe539ae0ea783dbd12806ee68f4381e5fe4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN%20%2F%20VILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3df487639fbb1c6a7ed0dd645eec26ad5512dbcd1fe6e4f641c37c10f377c7f6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDÍN/VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN%2FVILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4faa314ed362733dc410bf1294c46a54c0bb0c65e4c0d5be5941c84f207f6d31",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN%2FVILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "32bafbf2192383cf208013d00f942c69dd72f75113a1eb8de688f34c83d992c0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN / VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARDIN%20%2F%20VILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "478eb40d6fd4ab82492c545661de7144dd09047674785a5aba361958c87b1838",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARDIN%20%2F%20VILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a5b7b2e0893753bbe29f49a4f3eee92b026a8522253e20b3e9ec439d6e42177d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN/VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARDIN%2FVILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9c27b32083dbfaf21ca938fa647f5d71b0f8686e8d42cc5ee4fa325ffd01b002",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLAMAYOR%20DE%20MONJARDIN%2FVILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9b6ac14e0c855316cedb1a127024e5183876a14854a17ec1ceb69b7b0f7aecff",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLAMAYOR DE MONJARDINGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDINGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f5ee569c9a8ea4e464409d0800ab811fba2e84a9beef90113b1b1ef34bdc2d68",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARDINGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1e9b4f409c67de8173e72c5501a3813d4597644adb4ff6f9852fec083c00168c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE VILLAMAYOR DE MONJARDÍN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d97e0c3e3ecdd8907c60d5a0a6de9b12858c3c9772bf8190e60c8b449ed8d81b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VILLAMAYOR%20DE%20MONJARD%C3%8DN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "186fef3dbb4bee473246d097022169425de801415fd154cad0c1aefb943077fa",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE VILLAMAYOR DE MONJARDIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VILLAMAYOR%20DE%20MONJARDIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cd518119810bce49579f7259b8e76ef356abb11b7994f0db1cbe956399996777",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VILLAMAYOR%20DE%20MONJARDIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "89c0c24a54c91987a5a23efa35f493e52c41489d1d2d2b5df83f9c4ced2200fb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Vacante Juez de Paz en Monjardin.",
+          "sponsor": "AYUNTAMIENTO DE VILLAMAYOR DE MONJARDIN",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-juez-de-paz-en-monjardin/webivap00-a2enpleg/es/",
+          "detailSha256": "1564e575fcd402ddccf9b50feff11a5ff6af511082d60e613c81de3fad212e65",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_monjardin_juezpaz/es_def/data/es_r01dpd01468475643518051aacf77c1363f21f46a",
+          "dataSha256": "b3c2f92e4b719daa8e5e44c83f4a8d17bbd00d635999e4505c0fe8a7311efe88",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/112/40",
+          "bulletinSha256": "5eb65b2590d22610b08ab7517c488596b27c3cb301e6c82d128fe3b9108bfcf0",
+          "noticeCode": "L1408015",
+          "publishedAt": "2014-06-10",
+          "startDate": "2014-06-10",
+          "endDate": "2014-06-25",
+          "note": "Historical closed Juez de Paz titular and sustituto public-office call, not a municipal staff selection call. BON notice published 10 June 2014, signed 2 June 2014 by Mayor-Presidente Eugenio Fernando Barbarin Luquin, sets fifteen business days from BON publication at the municipal offices, and states no academic qualification, language requirement or syllabus; the IVAP data records presencial application at municipal offices and empty vacancy, qualification, linguistic-profile, topics, observations and schedule fields. No catalogue fixture is added."
+        },
+        {
+          "year": 2023,
+          "title": "Vacante de juez/a de paz y su sustituto/a",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/66/40",
+          "bulletinSha256": "86bb70390d207a40d1220fa97701205c30abcb5a1bd757b4b1bfea4d9f0f0668",
+          "noticeCode": "L2304643",
+          "publishedAt": "2023-04-03",
+          "note": "Historical closed Juez de Paz titular and sustituto public-office call, not a municipal staff selection call. BON notice published 3 April 2023, signed 20 March 2023 by Mayor-Presidente Eugenio Fernando Barbarin Luquin, sets fifteen business days from BON publication and applications at the municipal offices, and states no academic qualification, language requirement or syllabus. A municipal post of 3 April 2023 linked this BON notice and an official PDF copy (SHA-256 1c567ede1afecf315c0f64ca17b3a7411a64810cfc11df3aa925192bfc25a6a8). No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 5,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "19047840810b25b5d6440924dd53f62f74c377b453c63177072a0e9b1e1dcd51",
+        "titleSearchSha256": "aa071560d6c9704e3bee3f31304146d047f3bc012c49056882e4f775f064612d",
+        "organizerQueries": [
+          {
+            "query": "VILLAMAYOR DE MONJARDIN",
+            "results": 5,
+            "sha256": "19047840810b25b5d6440924dd53f62f74c377b453c63177072a0e9b1e1dcd51"
+          },
+          {
+            "query": "VILLAMAYOR DE MONJARDÍN",
+            "results": 5,
+            "sha256": "0f549b68261f68e3347bc0fc4ade1f5b336cdee39b30af6d170ec18a1adf0f78"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "VILLAMAYOR DE MONJARDIN",
+            "results": 1,
+            "sha256": "aa071560d6c9704e3bee3f31304146d047f3bc012c49056882e4f775f064612d"
+          },
+          {
+            "query": "VILLAMAYOR DE MONJARDÍN",
+            "results": 1,
+            "sha256": "993ff6b93059609ae28a86ae6f3cad3d44be49f153e16ecec5d021daed7c8ab9"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/101/25",
+            "sha256": "769af341e86085354908549d0a99d9dcb3f8deeed3144575002f82da678c08e6",
+            "noticeCode": "L0811268",
+            "note": "Published 18 August 2008; definitive approval of the 2008 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/55/50",
+            "sha256": "d72f46700f5d80df44f09b61d42f89e0ec31c8d5cbc569a24e1d1fcefd9de4bd",
+            "noticeCode": "L0805420",
+            "note": "Published 2 May 2008; initial approval of the plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/72/60",
+            "sha256": "60f9e540cde36373df917d8b1ce511980acdb5311fa3b0de72ae1971afdd37c0",
+            "noticeCode": "L0708169",
+            "note": "Published 11 June 2007; initial approval of the plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/78/116",
+            "sha256": "015fcd9aa88e4ed524fd1e3bf29306bcb4337651a221dd323b02c241e71aedd2",
+            "noticeCode": "L0513894",
+            "note": "Published 1 July 2005; 2005 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/104/38",
+            "sha256": "793bcc4b164f006a396e0a5bb9544e37ec711ab7eed97b3139c247eab2cdd339",
+            "noticeCode": "L0412067",
+            "note": "Published 30 August 2004; 2004 plantilla orgánica, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/72/7",
+            "sha256": "62e48a4fb47fb075bd0ae7a199000b77aff11f96e3c224c8b173e2881fad5663",
+            "noticeCode": "F2304948",
+            "note": "Published 11 April 2023; Montejurra landscape-plan notice that mentions Villamayor de Monjardín, not an employment call."
+          }
+        ],
+        "ungatedOrganizerResults": 200,
+        "ungatedOrganizerSearchSha256": "24336edbfde926b6d31c015c570354488d1c531daf37e5e61b1c666f7a15b60a",
+        "ungatedTitleResults": 48,
+        "ungatedTitleSearchSha256": "5d57424197782e3d117bb52cb03573192caa93aba87c16d7c062211dfbcda114",
+        "relatedNotices": [
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2014/112/40",
+            "sha256": "5eb65b2590d22610b08ab7517c488596b27c3cb301e6c82d128fe3b9108bfcf0",
+            "noticeCode": "L1408015",
+            "publishedAt": "2014-06-10",
+            "title": "Vacante Juez de Paz",
+            "note": "Historical closed Juez de Paz titular/sustituto call in section 2.2, outside the classification search; not a municipal staff selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/66/40",
+            "sha256": "86bb70390d207a40d1220fa97701205c30abcb5a1bd757b4b1bfea4d9f0f0668",
+            "noticeCode": "L2304643",
+            "publishedAt": "2023-04-03",
+            "title": "Vacante de juez/a de paz y su sustituto/a",
+            "note": "Historical closed Juez de Paz titular/sustituto call in section 2.2, outside the classification search; not a municipal staff selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/148/82",
+            "sha256": "dd3fe3d47971b93452f92a4ebea2b154845c2e411e75c6af64ced173b959b536",
+            "noticeCode": "J2309882",
+            "publishedAt": "2023-07-17",
+            "title": "Acuerdo de la Sala de Gobierno sobre plaza vacante de juez titular y sustituto del Juzgado de Paz de Villamayor de Monjardín",
+            "note": "Judicial vacancy designation agreement after the municipality made no proposal, not a municipal call."
+          }
+        ],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer VILLAMAYOR DE MONJARDIN and VILLAMAYOR DE MONJARDÍN returned only five 2004-2008 plantilla orgánica notices, and exact title search returned one 2023 landscape-plan notice; no current municipal staff selection call is verified. The 2014 and 2023 Juez de Paz notices are in section 2.2 outside the classification search."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2550000",
+      "directorySha256": "83b61f6ba3b62dbbdde805e79b1d6811f8b888c00fb14691d57cbf420c91d8aa",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://villamayordemonjardin.es/",
+      "municipalHomepageSha256": "6b84a0227b5d07b3dcdc1871d8d04e130e1998c2e1f3b7050687673deb355d4d",
+      "municipalHomepageOutcome": "http-200",
+      "municipalRobotsUrl": "https://villamayordemonjardin.es/robots.txt",
+      "municipalRobotsSha256": "3c6283fb949ae8e00b8b3672254792ed470c86ff3084a53a52c05f1513d48802",
+      "municipalRobotsOutcome": "http-200-allows-public-paths",
+      "municipalSitemapIndexUrl": "https://villamayordemonjardin.es/wp-sitemap.xml",
+      "municipalSitemapIndexSha256": "90baa52470c499bf14e8076ecd2c50de29e6680faf4cba48871ab3b4703d19aa",
+      "municipalPostSitemapUrl": "https://villamayordemonjardin.es/wp-sitemap-posts-post-1.xml",
+      "municipalPostSitemapSha256": "6dee4bc864583934ac69f7540ea337ce5202ffe22599f9111551735ead1b04a9",
+      "municipalPageSitemapUrl": "https://villamayordemonjardin.es/wp-sitemap-posts-page-1.xml",
+      "municipalPageSitemapSha256": "adf85bf29446611a00c66363ba3ca7425077e95aadeae22e077fd01a48d68275",
+      "municipalEmploymentListingNote": "The municipal WordPress site returned HTTP 200 on 2026-12-28, its robots.txt allows public paths while disallowing /wp-admin/, and its sitemap index, post sitemap and page sitemap list no dedicated employment page. The categories API returned three general categories (Actualidad, Hemeroteca, Últimas noticias) with no employment category; the pages API listed 13 pages and the posts API listed 41 posts. Public searches and posts expose historical employment notices, including the 2022 temporary secretaría/intervención interinidad candidate list for the separate Agrupación de Ayuntamientos de Igúzquiza, Barbarin, Luquin y Villamayor de Monjardín (post 1047; signed resolution SHA-256 3ca882682a5510a23653baed273f7193587b74ab66c2f2d841db0a6b2673c01a and bases SHA-256 f614aa0e5614951116147c72dd837f0aef8ddfec645a5026aa044e85cf92b22d), 2023 Juez de Paz posts, and 2021 joint official-administrative posts, but no current call or dedicated reusable municipal employment listing/category is verified, so no municipal-website scraper is added.",
+      "electronicOfficeUrl": "https://villamayordemonjardin.sedelectronica.es/",
+      "electronicOfficeOutcome": "robots-disallows-board-info-redirect-loop",
+      "electronicOfficeRobotsUrl": "https://villamayordemonjardin.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt returned HTTP 200 on 2026-12-28 and disallows /* for User-agent * except /, /info and /info.0, so the notice board (/board) and its documents were not crawled. Requests to the permitted root and /info.0 redirect-loop through /info.0 and exceeded the redirect limit, so no board content was used as new evidence and no board scraper is added."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLAMAYOR%20DE%20MONJARD%C3%8DN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-256",
