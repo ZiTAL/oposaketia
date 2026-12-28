@@ -25547,16 +25547,17 @@
     "name": "OIZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31187",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "oiz"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Oiz udalerrirako hamasei babesle-izen zehatzekin (OIZ, OITZ, AYUNTAMIENTO DE OIZ, AYUNTAMIENTO DE OITZ, OIZKO UDALA, OITZKO UDALA, UDALA DE OIZ, UDALA DE OITZ, OIZ / OITZ, OIZ/OITZ, OITZ / OIZ, OITZ/OIZ, AYUNTAMIENTO DE OIZ / OITZ, AYUNTAMIENTO DE OIZ/OITZ, AYUNTAMIENTO DE OITZ / OIZ eta AYUNTAMIENTO DE OITZ/OIZ); hamasei kontsulta aktiboek eta hamasei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren bi erregistro historiko ditu (2013ko Juez de Paz titular eta sustitutoarena, babeslea OITZ, BON 2013/175/16, L1312312; eta 2017ko Juez de Paz titular eta sustitutoarena, babeslea OIZ, BON 2017/241/30, L1713887); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile OIZ bilatzeak zero eman zuen eta OITZ bilatzeak bost iragarki historiko (2006-2009ko plantilla organikoko onarpenak), hautaketa-deialdirik ez; 2022ko BON 2022/27/48 (L2201087) eta 2026ko BON 2026/190/39 (L2612180) Juez de Paz deialdi historikoak 2.2 atalean daude. Udal webgunea HTTP bidez soilik dago eskuragarri (http://www.oitz.eus/, canonical http://www.oitz.org/; HTTPSak konexioa berrezartzen du): 76 post dituen WordPress albiste-artxiboa du, enplegu-kategoria edo zerrenda bereizirik gabe; bertan 2023ko Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien erakunde bereiziaren idazkari-kontuhartzaile deialdi itxiaren oinarriak (Resolución 3/2023 eta Anuntzioa PDFak) eta 2026ko Resolución 5/2026 eta 6/2026 emaitza-ebazpenak daude, baina 2026ko jatorrizko Resolución 1/2026 oinarriak ez zeuden artxibo publikoan eta iragarki-taula robots.txtak baztertzen du. Ez da udal-webgune edo taula-scraperrik gehitzen; `oiz` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Oiz"
     ],
@@ -25570,10 +25571,389 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://sedeelectronica.oitz.org/",
-      "outcome": "official-notice-board-robots-excluded-municipal-site-unavailable",
-      "note": "The Navarra local-entity registry identifies Oiz as municipality 1870000 and publishes www.oitz.eus (HTTP 200; SHA-256 1025e0f49d5ea3595b99fef17d2adab168667b1c7b2df9cd589a31416c20e3f5). HTTPS requests to www.oitz.eus/ and its robots.txt were reset by the connection; oitz.eus/ returned a proxy HTTP 502. BON 2020/145/15 confirms that https://sedeelectronica.oitz.org is the municipality-owned official electronic office (HTTP 200; SHA-256 996c5dbf8b8a1dbf280ad3cfe107957490d3ce7c60ffb5d2b6484d26492faa36). Its home page is reachable (HTTP 200; SHA-256 f4a4a9ae8296292dab085ab65507e58e3bcf1ed3f2cfd1c888d5f140798ff51a) and links a notice board, but robots.txt explicitly disallows /tablondeanuncios (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600). The board was not fetched. No municipal employment call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; neither the inaccessible site nor the 90-day BON aggregate window proves that no vacancies exist. HTTPS requests used the configured CA certificate."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "oiz"
+      ],
+      "priorReview": "2026-12-02 (official-notice-board-robots-excluded-municipal-site-unavailable; url https://sedeelectronica.oitz.org/): The Navarra local-entity registry identifies Oiz as municipality 1870000 and publishes www.oitz.eus (HTTP 200; SHA-256 1025e0f49d5ea3595b99fef17d2adab168667b1c7b2df9cd589a31416c20e3f5). HTTPS requests to www.oitz.eus/ and its robots.txt were reset by the connection; oitz.eus/ returned a proxy HTTP 502. BON 2020/145/15 confirms that https://sedeelectronica.oitz.org is the municipality-owned official electronic office (HTTP 200; SHA-256 996c5dbf8b8a1dbf280ad3cfe107957490d3ce7c60ffb5d2b6484d26492faa36). Its home page is reachable (HTTP 200; SHA-256 f4a4a9ae8296292dab085ab65507e58e3bcf1ed3f2cfd1c888d5f140798ff51a) and links a notice board, but robots.txt explicitly disallows /tablondeanuncios (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600). The board was not fetched. No municipal employment call with its official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; neither the inaccessible site nor the 90-day BON aggregate window proves that no vacancies exist. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by sixteen exact sponsor labels OIZ, OITZ, AYUNTAMIENTO DE OIZ, AYUNTAMIENTO DE OITZ, OIZKO UDALA, OITZKO UDALA, UDALA DE OIZ, UDALA DE OITZ, OIZ / OITZ, OIZ/OITZ, OITZ / OIZ, OITZ/OIZ, AYUNTAMIENTO DE OIZ / OITZ, AYUNTAMIENTO DE OIZ/OITZ, AYUNTAMIENTO DE OITZ / OIZ and AYUNTAMIENTO DE OITZ/OIZ. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1d7b6ec373d268d7d2eb96fc945cdcde6b1bb441ded2ec8cc98cdbecde39ebe0, main all-time SHA-256 8c0d33f0b29b1e27959219e6fd1d36247e8f4a0550cf910b8f3b45feee2dfe79); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring oiz source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Oiz or Oizko/Oitzko Udala identity, rejects the Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien, Urroz / Urrotz, Donamaria, Beintza-Labaien, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/oiz.test.ts, and covers only future IVAP-published calls under those sixteen exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains two historical records for the municipality: \"Vacantes de Juez de Paz titular y Juez de Paz sustituto.\" (catalog window 11/09/2013-27/09/2013, sponsor OITZ, 2 vacancies; IVAP detail HTTP 200 SHA-256 e2fc88ff64d728b3e7f98227871a2b850405120db6089db78916c69b78d207fd; data XML HTTP 200 SHA-256 1e2eb88c364a582bea51f58e855c4a4cd6ab23f9a60781ded783dc0591ebbcd6; presencial application at municipal offices, empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields) and \"Juez de Paz titular y Juez de Paz sustituto en Oiz\" (catalog window 20/12/2017-11/01/2018, sponsor OIZ, 2 vacancies; IVAP detail HTTP 200 SHA-256 b4d60d8ea2f1f909f000a6b1a2c15d685bfe2c7bdc497d751c812d5e5b63b95e; data XML HTTP 200 SHA-256 1afd44282c04e8248f29f987fd35b39380c5798d9ceeaef69e9f713f52f25418; presencial application at municipal offices, empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields). BON 2013/175/16 (published 11 September 2013 in section 2.2 under OITZ, notice code L1312312, signed 3 September 2013 by Alcalde Alberto San Miguel Mindegia, invokes Ley Orgánica 6/1985 and Reglamento 3/1995, fifteen business days from BON publication at municipal offices, no selection syllabus or academic/linguistic requirements) and BON 2017/241/30 (published 19 December 2017 in section 2.2 under OIZ, notice code L1713887, signed 21 November 2017 by Alcalde Jaime Urroz Tellechea, fifteen business days from the day after BON publication at municipal offices, no selection syllabus or academic/linguistic requirements) confirm both historical closed Juez de Paz calls; they are not municipal staff selection calls and no catalogue fixture is added. BON 2022/27/48 (L2201087, published 7 February 2022 under OIZ, 2.2, fifteen business days from BON publication, application at the Secretaría or electronic office, linked from the municipal 2022-02-12 post) and BON 2026/190/39 (L2612180, published 24 September 2026 under OIZ, 2.2, fifteen business days from BON publication at municipal offices) are further historical Juez de Paz calls; none is a current staff selection call. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 0 historical notices for organizer OIZ (sampled SHA-256 aef432c68dd5ce92cab18cae71b18faf21ca10dbf405127125510fd4e18567f5) and 5 for organizer OITZ (sampled SHA-256 5a7af905480415951a8b43c221418d9a2e1cf4226f54ed522fc30d308b6711ad): BON 2009/72/71 (L0916279, definitive 2009 plantilla orgánica), BON 2009/38/15 (L0902590, initial 2009 plantilla orgánica), BON 2008/86/30 (L0809402, definitive 2008 plantilla orgánica), BON 2008/37/37 (L0803027, initial 2008 plantilla orgánica) and BON 2006/38/84 (L0604208, initial 2006 plantilla orgánica), all administrative staff-template notices, not selection calls. Title searches OIZ and OITZ returned 0 each (sampled SHA-256 3b78bd06dd50d1393a08abaabceef056d41dd8d77b66dad244ca0daddfa205c5 and 7508b482e3ae01601aa41894e28d2e913764f9c6441a89577ddffba727ad4fb2). The historical Juez de Paz notices are in BON section 2.2 and outside that classification search. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Oiz as simple municipality 1870000, Vascophone, Pamplona merindad, NIF P3118700H, 135 inhabitants, 8 extension, address Unica, 45, 31751, phone and fax 948451566, email udala@oitz.eus and website www.oitz.eus, and separately lists singular population entity Oiz 1870001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 43f6f707701b0215a59b852c310ab3f77257b99d656d9655b7e95337839048d1) and confirms Oiz as a simple municipality with NIF P3118700H, phone 948451566, address Unica, 45, CP 31751, email udala@oitz.eus, website www.oitz.eus and 129 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal website is reachable over HTTP only: http://www.oitz.eus/ returned HTTP 200 (SHA-256 db831089aed8753234e80923814a9aab124a1f1446eb02fd86ddce698e562fb8, canonical http://www.oitz.org/), while https://www.oitz.eus/ and its robots.txt reset the connection and https://oitz.eus/ returned proxy HTTP 502. http://www.oitz.eus/robots.txt returned HTTP 200 (SHA-256 a39c20d54e91a3c373d30d8f4765926afb9863e092ad172ad15824953b2ccca9) and allows public pages; the sitemap index returned HTTP 200 (SHA-256 ada61594584ef2bc05d8e4fefbe54833688fbea85f37090df0e8a2548bf1be52), post sitemap HTTP 200 (79a587b2f47cef5fc61e32f9b1f54cadbd645ecc1747088d2d60420a89cee6a6), page sitemap HTTP 200 (5149d7b0374db7f7a99d7557e1fe9a6ace84faae89a0cd030dcee8883bb88443), WordPress posts API HTTP 200 (8e81f04ec2bb37ffc037b4db1753bba736601a8888e2016ea284e7b7438b08d5, 76 posts), categories API HTTP 200 (d942657856edb32a327752b32ee6ad64332a3c1cc302b721716da2a37b9b54f4, only the Albisteak/noticias category) and media API HTTP 200 (9835d12b97da5313cd3754ad62684d6cafc6c6c919d4e04074ed9a32a997bf61, 99 items). No dedicated reusable municipal employment listing or employment category was verified; general news mixes employment and non-employment notices. The 21 March 2023 post (HTTP 200 SHA-256 8d2898f15f131d8702815f170f2c2f27a342fe82ca0739839f7e8edde1b1da99) publishes a historical closed call by the separate Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien for a temporary administrative secretary/interventor post through concurso-oposición and an employment pool, deadline 28 March 2023 at 15:00, linking the official Resolución 3/2023 bases PDF (HTTP 200 SHA-256 5454f1655085ace0f8ffaf72d1a8005c65c74514ff3e4924a27a4f3823727fbd; Grado en Derecho or Ciencias Políticas y de la Administración/Sociología, Spanish nationality, EGA or equivalent Euskera) and Anuntzioa PDF (HTTP 200 SHA-256 10223d30588f84e6e8c1d7f174a24025030f93ff81de808379b73f932cceb088). The 6 March 2026 post and Resolución 5/2026 PDF (HTTP 200 SHA-256 608f6e29442de6307256dbb2f7d831e2732889b90ac85bbe061147d29a5f160f and 4bab76ab3e1bd925ebc873e09dfa90763a861cd2c850222911a7ab48a4c9dbd3) and 12 March 2026 post and Resolución 6/2026 PDF (HTTP 200 SHA-256 9172eb88a84b600673e51d747126e2db3d26774de684a707e1c32c278662f832 and 2ab2c6de5db47249dcbf39ccfbf64cc416de6daeccfaac4be95641a98aac25e6) approve the provisional and definitive admitted lists and set the 25 March 2026 exam for that same agrupación call, referencing Resolución 1/2026 bases that were not exposed in the public archive; no requirements or deadline are inferred for that 2026 process. The general news archive also lists older 2018 and 2021 agrupación secretary/admin-assistant calls. Because the site has no dedicated reusable employment listing, no municipal-website scraper is added. The electronic-office host https://sedeelectronica.oitz.org/ returned HTTP 200 (SHA-256 029b29216157ed5ec0cc1d70f3192f4f943b7b26f45f75adab9e7ebc2eee32d8) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), disallowing /tablondeanuncios, /firma, /portafirmas, /tsa and their child paths, so no notice-board content was used and no board scraper is added. The prior 2026-12-02 review is preserved in priorReview. Oiz becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1d7b6ec373d268d7d2eb96fc945cdcde6b1bb441ded2ec8cc98cdbecde39ebe0",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "8c0d33f0b29b1e27959219e6fd1d36247e8f4a0550cf910b8f3b45feee2dfe79",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1d7b6ec373d268d7d2eb96fc945cdcde6b1bb441ded2ec8cc98cdbecde39ebe0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8c0d33f0b29b1e27959219e6fd1d36247e8f4a0550cf910b8f3b45feee2dfe79",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "08067fd57b616be28fc4d09f3232047284d5d60feeb756efe1920287cbb3c240",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3c2e667ed90e1121a6e1fd2a1567b1352db40ff721ada3905953f2a845800e71",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "66020c7ac0d02c09d085c18b6817626286df2685a6167cb12d4cdc63e99ab181",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "660213b3154de36e8938835ae4715af509675831cba770d64e8c27cab86c70ff",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "34cf138ece28dcac6077d742e88c06e81c892b937142463fba04a7dcd748fa2f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b6af963a22d3b783fcbbc8c3373dc7e98a99694828b50991d24488ed6ced2805",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OIZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8505c6904e080a58d303e8844826bb6b073996941d565dbe297259fbb0faff7a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZKO%20UDALA,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "de9d867d1d5848459c0fb8098bb7355129439107c2932109483aec37731311a5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OITZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4fc4cbd9644abac0bddd2ce420eb7f44aab308663a71ce844b4e47ccba6b4699",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZKO%20UDALA,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0f7df70eed89fd69bcf87748c801b9cf958941bbf1d96e8cc6a6d55c9c402d1b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3416351bba9872f82afc57a269c4a94d49f32f3a99894be2c3df717dcb7cd9f2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0f72f712478a9cebd198a89fdde9a34756126fb69597cab462c761c0760755d5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b382384dc283fe0fb0a772baba34f1c118072119a81aa305757df777f38ac9e8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "508abdd77bbff57b5faff1cfec6fbb4835319aea8c88896d058590682fc720ab",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OIZ / OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ%20%2F%20OITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6edc7015236cde22b33c869c59de385164c57517cd03b605f3109afdc3a8b6ba",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ%20%2F%20OITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6b3a40f4ec35e59140e8931797bfeb546a163d7eba3fc205916a671c9c44bea9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OIZ/OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ%2FOITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a8137c53bcea5b7c6f3ad68d8aef18d2bd0177140eacac5e789f70ddb6e87368",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ%2FOITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "831407480eb70ec3e4b070a4c07cbd57b4479479a7a088f74968ea3395d58fe0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OITZ / OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZ%20%2F%20OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b3a2e330850239fe5fc98ea0dc3481f145893235dd123e8497c991e2f698f69a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZ%20%2F%20OIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "28158465f4996a1e6df0686aaf25ae8a9a65a45ed97156206e2fe7aa23eec971",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OITZ/OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZ%2FOIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ebc5d2cf3fa83ea291f182683c1ee801faaa1eeb12ac185af98a70eaf8a54894",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OITZ%2FOIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f3c62651b714de7786ac4ebeb351fafd798a0c41a1af304ec9cb811ca404d463",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OIZ / OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OIZ%20%2F%20OITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0c61eeef67a367537ccada4e064da4db19517208c011038c2713fcd41023f578",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OIZ%20%2F%20OITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "622348e4774df880a1d0f5ec72b4a8848d6070921b0e5c42861fd8389142ba3e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OIZ/OITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OIZ%2FOITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5ca77c03f824aa152a72f49ab931f40d6738dbf8765f660b6ffcc88d9ccd0647",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OIZ%2FOITZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b35af70023ce8b7943865bc2ec5cccbd3d4f9d9122ca06aa7d8afab82f95eef9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OITZ / OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OITZ%20%2F%20OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "82a11309eef9dd78b97a933100476751ecc2e12d3215318b6668eb0cef32be4c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OITZ%20%2F%20OIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "363039cba2b1a7455559e6c9a3335af49781acb59404062e4b9b85aef4a8aa62",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OITZ/OIZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OITZ%2FOIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "79a67503b569d4091b43cc06f35aaf65e3cfd87e8e2110db7bbab3b9d58d4ede",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OITZ%2FOIZ,;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "45eb161b25bfbfa18e54246b9f1512304499f06f02651bec33653762eac67b14",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 2,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2013,
+          "title": "Vacantes de Juez de Paz titular y Juez de Paz sustituto.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacantes-de-juez-de-paz-titular-y-juez-de-paz-sustituto/webivap00-a2enpleg/es/",
+          "detailSha256": "e2fc88ff64d728b3e7f98227871a2b850405120db6089db78916c69b78d207fd",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2013_oitz_juez/es_def/data/es_r01dpd1410c760b751bf7f0133fcbf0c4bf445990",
+          "dataSha256": "1e2eb88c364a582bea51f58e855c4a4cd6ab23f9a60781ded783dc0591ebbcd6",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2013/175/16",
+          "bulletinSha256": "e317dbc54e8ede5425b422849348a259adc40e12f090ab46f58de5d326eb3869",
+          "noticeCode": "L1312312",
+          "publishedAt": "2013-09-11",
+          "startDate": "2013-09-11",
+          "endDate": "2013-09-27",
+          "note": "Historical closed Juez de Paz titular y sustituto election call, not a municipal staff selection call. The official catalogue lists sponsor OITZ, two vacancies and window 11/09/2013-27/09/2013; IVAP detail and data XML list presencial application at municipal offices and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2013/175/16 was published 11 September 2013 in section 2.2 under OITZ, signed 3 September 2013 by Alcalde Alberto San Miguel Mindegia, invokes Ley Orgánica 6/1985 and Reglamento 3/1995, and opens fifteen business days from BON publication to apply at municipal offices without publishing a selection syllabus or academic/linguistic requirements."
+        },
+        {
+          "year": 2017,
+          "title": "Juez de Paz titular y Juez de Paz sustituto en Oiz",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-juez-de-paz-sustituto-en-oiz/webivap00-a2enpleg/es/",
+          "detailSha256": "b4d60d8ea2f1f909f000a6b1a2c15d685bfe2c7bdc497d751c812d5e5b63b95e",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/oiz_juez_paz/es_def/data/es_r01dtpd1606db0d9954bbdf16664103d224de6f509",
+          "dataSha256": "1afd44282c04e8248f29f987fd35b39380c5798d9ceeaef69e9f713f52f25418",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/241/30",
+          "bulletinSha256": "1166ecb1f9ce0f4f268dfff79e2a23d103cce717a14c092bd8d6e3f93e8023b1",
+          "noticeCode": "L1713887",
+          "publishedAt": "2017-12-19",
+          "startDate": "2017-12-20",
+          "endDate": "2018-01-11",
+          "note": "Historical closed Juez de Paz titular y sustituto election call, not a municipal staff selection call. The official catalogue lists sponsor OIZ, two vacancies and window 20/12/2017-11/01/2018; IVAP detail and data XML list presencial application at municipal offices and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2017/241/30 was published 19 December 2017 in section 2.2 under OIZ, signed 21 November 2017 by Alcalde Jaime Urroz Tellechea, invokes Ley Orgánica del Poder Judicial and Reglamento 3/1995, and opens fifteen business days from the day after BON publication to apply at municipal offices without publishing a selection syllabus or academic/linguistic requirements."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 5,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "5a7af905480415951a8b43c221418d9a2e1cf4226f54ed522fc30d308b6711ad",
+        "titleSearchSha256": "3b78bd06dd50d1393a08abaabceef056d41dd8d77b66dad244ca0daddfa205c5",
+        "organizerQueries": [
+          {
+            "query": "OIZ",
+            "results": 0,
+            "sha256": "aef432c68dd5ce92cab18cae71b18faf21ca10dbf405127125510fd4e18567f5"
+          },
+          {
+            "query": "OITZ",
+            "results": 5,
+            "sha256": "5a7af905480415951a8b43c221418d9a2e1cf4226f54ed522fc30d308b6711ad"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "OIZ",
+            "results": 0,
+            "sha256": "3b78bd06dd50d1393a08abaabceef056d41dd8d77b66dad244ca0daddfa205c5"
+          },
+          {
+            "query": "OITZ",
+            "results": 0,
+            "sha256": "7508b482e3ae01601aa41894e28d2e913764f9c6441a89577ddffba727ad4fb2"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/72/71",
+            "sha256": "b255bafa9a05945e3154247995c49ed17f711d1e8a3a808e376bd8db7c7cbbe4",
+            "noticeCode": "L0916279",
+            "organizer": "OITZ",
+            "note": "Published 12 June 2009; definitive approval of the 2009 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/38/15",
+            "sha256": "c9b864fdbed891e9ea9ce3df64345301bcdf1e0a161fc3a33b0b88e21397bdca",
+            "noticeCode": "L0902590",
+            "organizer": "OITZ",
+            "note": "Published 30 March 2009; initial approval of the 2009 plantilla orgánica exposed in Secretaría for fifteen business days for claims; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/86/30",
+            "sha256": "43cf1fdc1cb19aefa45fa7e25662a30210e80a68d47907b3ce6f0124e294774c",
+            "noticeCode": "L0809402",
+            "organizer": "OITZ",
+            "note": "Published 14 July 2008; definitive approval of the 2008 plantilla orgánica; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/37/37",
+            "sha256": "72cbb444ff87ce4369b3dca21d2425570460cd584bdb2ad5c8e6eee597b17148",
+            "noticeCode": "L0803027",
+            "organizer": "OITZ",
+            "note": "Published 21 March 2008; initial approval of the 2008 plantilla orgánica exposed in Secretaría for fifteen business days for claims; administrative staff-template notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/38/84",
+            "sha256": "f185ef0e2e65adb17c5264b0f1e121393153717b1450557a66f857aecef60c80",
+            "noticeCode": "L0604208",
+            "organizer": "OITZ",
+            "note": "Published 29 March 2006; initial approval of the 2006 plantilla orgánica exposed in Secretaría for fifteen business days for claims; administrative staff-template notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "No current municipal staff selection call is verified in BON. Classification 1.2.2/2.1 with organizer OIZ returned 0 historical notices and with organizer OITZ returned 5 historical plantilla orgánica notices (2006-2009, initial or definitive approvals), not selection calls; title searches OIZ and OITZ returned 0 each. The historical Juez de Paz notices (BON 2013/175/16 L1312312, 2017/241/30 L1713887, 2022/27/48 L2201087 and 2026/190/39 L2612180) are in BON section 2.2 and outside that classification search. BON pages carry dynamic tokens; hashes are sampled snapshots of the notice pages and search result pages."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1870000",
+      "directorySha256": "43f6f707701b0215a59b852c310ab3f77257b99d656d9655b7e95337839048d1",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.oitz.eus/",
+      "municipalHomepageOutcome": "http-200-no-dedicated-reusable-employment-listing-general-news-only",
+      "municipalHomepageSha256": "db831089aed8753234e80923814a9aab124a1f1446eb02fd86ddce698e562fb8",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. The site is reachable over HTTP only: http://www.oitz.eus/ returned HTTP 200 (SHA-256 db831089aed8753234e80923814a9aab124a1f1446eb02fd86ddce698e562fb8; canonical http://www.oitz.org/), while HTTPS www.oitz.eus reset the connection and https://oitz.eus/ returned proxy HTTP 502. robots.txt returned HTTP 200 (SHA-256 a39c20d54e91a3c373d30d8f4765926afb9863e092ad172ad15824953b2ccca9) and allows public pages. This is a WordPress site with 76 posts, 99 media items and only the Albisteak/noticias category; no employment category or dedicated employment listing exists. The general news archive includes historical employment posts: a 21 March 2023 post for a separate Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien temporary administrative secretary/interventor call with official Resolución 3/2023 bases and Anuntzioa PDF (deadline 28 March 2023 at 15:00), 6 and 12 March 2026 posts with Resolución 5/2026 and 6/2026 result PDFs referencing Resolución 1/2026 bases not exposed in the public archive, and older 2018 and 2021 agrupación calls. Because employment notices are mixed with non-employment news and there is no dedicated reusable employment listing, no municipal-website scraper is added.",
+      "municipalHistoricalCalls": [
+        {
+          "year": 2023,
+          "title": "Secretario/a-interventor/a · Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien",
+          "employer": "Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien",
+          "sourcePageUrl": "http://www.oitz.org/2023/03/21/idazkari-kontu-hartzaile-lanpostu-deialdia/",
+          "sourcePageSha256": "8d2898f15f131d8702815f170f2c2f27a342fe82ca0739839f7e8edde1b1da99",
+          "documentUrl": "http://www.oitz.org/wp-content/uploads/sites/34/2023/03/Resolucion-3-2023-CONDICIONADO-PARA-CUBRIR-TEMPORALMENTE-Y-EN-REGIMEN-ADMINISTRATIVO-LA-PLAZA-DE-SECRETARIA.pdf",
+          "documentSha256": "5454f1655085ace0f8ffaf72d1a8005c65c74514ff3e4924a27a4f3823727fbd",
+          "noticeUrl": "http://www.oitz.org/wp-content/uploads/sites/34/2023/03/Anuntzioa.pdf",
+          "noticeSha256": "10223d30588f84e6e8c1d7f174a24025030f93ff81de808379b73f932cceb088",
+          "publishedAt": "2023-03-21",
+          "deadline": "2023-03-28",
+          "note": "Historical closed municipal call published by the Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien, a separate entity, for one temporary administrative secretary/interventor post through concurso-oposición and an employment pool; applications until 28 March 2023 at 15:00. Official Resolución 3/2023 bases require Grado en Derecho or Ciencias Políticas y de la Administración/Sociología (or equivalent), Spanish nationality and EGA or equivalent Euskera. Archived as historical evidence only; no catalogue fixture is added."
+        },
+        {
+          "year": 2026,
+          "title": "Secretaría/intervención · Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien · results only",
+          "employer": "Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien",
+          "sourcePages": [
+            {
+              "url": "http://www.oitz.org/2026/03/06/behin-behineko-zerrenda-idazkaritza-kontuhartzailetza/",
+              "sha256": "608f6e29442de6307256dbb2f7d831e2732889b90ac85bbe061147d29a5f160f"
+            },
+            {
+              "url": "http://www.oitz.org/2026/03/12/idazkaritza-kontuhartzailetza-lanposturako-behin-betiko-zerrenda-eta-azteketa-eguna-eta-ordua/",
+              "sha256": "9172eb88a84b600673e51d747126e2db3d26774de684a707e1c32c278662f832"
+            }
+          ],
+          "documents": [
+            {
+              "url": "http://www.oitz.org/wp-content/uploads/sites/34/2026/03/Resolucion-No-5-de-04_03_2026-_5_2026-Onartuen-behin-behineko-zerrenda_-SEGRA-115652.pdf",
+              "sha256": "4bab76ab3e1bd925ebc873e09dfa90763a861cd2c850222911a7ab48a4c9dbd3",
+              "note": "Resolución de Alcaldía 5/2026 of 4 March 2026 approves the provisional admitted/excluded list for the temporary administrative secretaría/intervención call of the Agrupación de Ayuntamientos de Oiz, Urroz, Donamaria y Beintza-Labaien and references Resolución 1/2026 approving the call and bases."
+            },
+            {
+              "url": "http://www.oitz.org/wp-content/uploads/sites/34/2026/03/Resolucion-No-6-de-12_03_2026-_Onartuen-behin-betiko-zerrenda-eta-azterketarako-data-eta-ordua_-SEGRA-117140.pdf",
+              "sha256": "2ab2c6de5db47249dcbf39ccfbf64cc416de6daeccfaac4be95641a98aac25e6",
+              "note": "Resolución de Alcaldía 6/2026 of 12 March 2026 approves the definitive admitted/excluded list and sets the oposición exam for 25 March 2026 at 9:30 at INAP, referencing Resolución 1/2026 approving the call and bases."
+            }
+          ],
+          "note": "2026 result resolutions for the same separate agrupación call are published on the municipal website. The original Resolución 1/2026 bases were not exposed in the public archive and the notice board is disallowed by robots.txt, so application period, requirements and syllabus are not verified or inferred; no catalogue fixture is added."
+        }
+      ],
+      "electronicOfficeUrl": "https://sedeelectronica.oitz.org/",
+      "electronicOfficeOutcome": "sede-electronica-de-oitz-section-board-disallowed-by-robots",
+      "electronicOfficeSha256": "029b29216157ed5ec0cc1d70f3192f4f943b7b26f45f75adab9e7ebc2eee32d8",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.oitz.org/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt returns HTTP 200 and disallows /tablondeanuncios, /firma, /portafirmas, /tsa and their child paths; no notice-board content was used and no board scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -25587,7 +25967,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OIZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-188",
