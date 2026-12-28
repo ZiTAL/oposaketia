@@ -38754,16 +38754,17 @@
     "name": "ZUBIETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31263",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "zubieta"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneko sarbideak huts egin du; egoitza elektronikoa eta BONeko 2026ko plantilla berrikusi dira. Plantillako plaza hutsak ez dira hautaketa-deialdiak. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Zubieta udalerrirako zortzi babesle-izen zehatzekin: ZUBIETA, AYUNTAMIENTO DE ZUBIETA, ZUBIETAKO UDALA, UDALA DE ZUBIETA, ZUBIETA / ZUBIETA, ZUBIETA/ZUBIETA, AYUNTAMIENTO DE ZUBIETA / ZUBIETA eta AYUNTAMIENTO DE ZUBIETA/ZUBIETA. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Zubieta aipatzen duen erregistrorik. BONen 1.2.2/2.1 atalean argitaratzaile ZUBIETA bilaketak 11 ohar historiko eman zituen: 2022-2023ko Agrupación de Ayuntamientos de Zubieta e Ituren elkargoaren eskaintza, egonkortze-deialdia eta izendapena, 2005eko taxi-lizentzia bi ohar, 2004-2009ko plantilla organiko oharrak eta 2004-2005eko Zubieta eta Ituren arteko zerbitzu anitzetako deialdia bere oinarri eta zortzi gaiekin; ez da gaur egungo hautaketa-deialdirik aurkitu eta elkargo bereizia ez da udalerri honen deialdi gisa esleitzen. Udal webgunea HTTP bidez irakurri da (HTTPSak konexioa eteten du), eta ez du enplegu-zerrenda bereizi errepikagarririk; egoitzako robots.txt-ak iragarki-taula baztertzen du. Aurreko 2026-12-21eko berrikuspena priorReview eremuan gordetzen da. `zubieta` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Zubieta"
     ],
@@ -38790,28 +38791,283 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
-      "outcome": "municipal-http-news-archive-joint-call-verified-https-unavailable",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "zubieta"
+      ],
+      "priorReview": "2026-12-21 (municipal-http-news-archive-joint-call-verified-https-unavailable; url http://www.zubieta.eus/category/noticias/): The municipal WordPress news archive and open-ended lanpostu search returned HTTP 200 over plain HTTP (news SHA-256 496a4c51624cb7ef3e4a6201171c8177229a847d79346b48b701a50fcf2ef9c1; search SHA-256 930296f6ad7382ebc5c50ad61cfe7e7488bcc72c3742385f3e899ecdc614c9cd), and robots.txt permits public paths. The search exposed the 2022 administrative assistant stabilization call published by the joint Zubieta–Ituren municipality association; its municipal post (http://www.zubieta.eus/administrari-laguntzailearen-lanpostua-egonkortzeko-deialdia/) and linked DOCX bases (http://www.zubieta.eus/wp-content/uploads/sites/86/2022/12/MEREZIMENDU-LEHIAKETAREN-BIDEZ-BETETZEKO-DEIALDIA.docx) returned HTTP 200 (post SHA-256 a8097618364bb6cad84a22f166d9d5e71e0640c2edcc542483d232275e5dea0e; bases SHA-256 ec8c605a7f05ec8e0db13899b86278415539cba62fafa60265a02d106d2b97fa), and the DOCX identifies association resolution 2/2022 and a merit-based call for vacant posts. It is a historical closed joint call, not evidence of a current application period and not a Zubieta council call. HTTPS on www.zubieta.eus reset and the scraper client accepts HTTPS only, so no recurring scraper was added. Earlier review: the electronic office https://sedeelectronica.zubieta.eus/default.aspx (SHA-256 7da0da816cc04a32872612e410cf116d5dad19dac836bac63ae503bad6383c53) and BON 2026/54/67 (SHA-256 cb3b509a19c0566c3799cd83736def3037efde190a0d18622be32791b506c440) returned HTTP 200 over verified HTTPS; the office links to /tablondeanuncios but robots.txt (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows it, so the board and its documents were not fetched. BON 2026/54/67 is a staffing plan, not an application call.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels ZUBIETA, AYUNTAMIENTO DE ZUBIETA, ZUBIETAKO UDALA, UDALA DE ZUBIETA, ZUBIETA / ZUBIETA, ZUBIETA/ZUBIETA, AYUNTAMIENTO DE ZUBIETA / ZUBIETA and AYUNTAMIENTO DE ZUBIETA/ZUBIETA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 806a4c6e4c6d46043cc08f5c95caf7469c4bd1d073a3e7a9dc43ec7949d0d2c3 and main all-time SHA-256 a70f104f3cc328adc60f9ff0d55813abbb0805f34074028720136f0e1ec4e789); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring zubieta source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Zubieta / Zubietako Udala identity, rejects the Agrupación de Ayuntamientos de Zubieta e Ituren, Agrupación de Servicios Administrativos de Doneztebe/Santesteban, Elgorriaga, Ituren y Zubieta, Doneztebe/Santesteban, Elgorriaga, Ituren, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/zubieta.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, electronic office or notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains zero rows mentioning Zubieta. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Zubieta as municipality 2630000 in the Vascophone zone, NIF P3126300G, 289 inhabitants, website www.zubieta.eus, mayor Ernesto Domínguez Olea and secretary Izaskun Mielgo Rey; it separately lists the Agrupación de Servicios Administrativos de Doneztebe/Santesteban, Elgorriaga, Ituren y Zubieta (3063500), the Agrupación de Ayuntamientos de Zubieta e Ituren (3063900) and singular population entity 2630006. The IDECAL record returned HTTP 200 (sampled SHA-256 94802123ea251304e41c9bbbe8f81d82bc74ceb1511c554253b88ce0362dc0c5) and confirms the municipality, NIF, contact details, website and 290 inhabitants. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 11 notices for organizer ZUBIETA (sampled SHA-256 9a5a36093f074f173d2cfc3358d9ba938bfc7fe9a7b220b369e75459e5d8d658): three 2022-2023 Agrupación de Ayuntamientos de Zubieta e Ituren notices (2022 offer, 2022 stabilization call and 2023 appointment), two 2005 municipal taxi licence awards, 2004-2009 plantilla orgánica notices, and the 2004-2005 joint Empleado de Servicios Múltiples call notices with its bases and eight-theme annex; none is an open current call and the joint grouping is a separate legal entity, so no catalogue fixture is added. Organizer AYUNTAMIENTO DE ZUBIETA returned 6 notices (sampled SHA-256 24d98d0ae808d4728a37b630d9516017c32e127e13a44d63dbd7a1a122b5c504), all for the separate joint grouping; organizer ZUBIETAKO UDALA returned 0 (sampled SHA-256 e726230e4838f27301ff470a80278ed8da7ffcf98e044ed645628aa7deb46865); title ZUBIETA returned 4 historical joint-body/Zubieta notices (sampled SHA-256 3111d36e6679be0ab563381af5f76de4eb350faa90d6573ce8f765694f6f26aa). The ungated organizer ZUBIETA search returned 200 results (sampled SHA-256 e1d76e3a2dae4e88a33f6022259d311273b3ca4307c16d560c977b8994c37d2b), whose first page contains 2026 municipal tax, delegation and notification notices plus shared-service grouping notices without a current staff selection call; the ungated title ZUBIETA search returned 81 results (sampled SHA-256 a333cab4bf4353ff22bfdd811ce982bb4f139b5cea7ff379047ff53908ec4b05), whose first page contains hunting, works-contract and municipal administrative notices rather than a current selection call. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. The municipal website was retrieved over HTTP (http://www.zubieta.eus/; HTTP 200; SHA-256 b3b0f2091e9a2bc09bf874d6a15703a9b4a344cbf5f3a5b425255539ab4de63b) while HTTPS requests still reset the connection; its robots.txt returned HTTP 200 (SHA-256 61e1437a5a2877a1122587a7c2b8215bb2fb33591caf7b6e0820ea598f2702db) with an empty Disallow rule. The news archive returned HTTP 200 (http://www.zubieta.eus/category/noticias/; SHA-256 aa2c8c828b77819cbc9bf0f1df0cbece2934e5586ed095bddd3a51f40ae9f2fb) and its first page shows 2026 cultural and festival notices without a current call; the open-ended lanpostu search returned HTTP 200 (http://www.zubieta.eus/?s=lanpostu; SHA-256 431049c29488734c88a8a32b96b75a23a168c494d890b1a00c6bcc65303518f3) with historical 2019-2022 joint-association secretary, comptroller and administrative-assistant notices, including the already verified 2022 joint call. The sitemap index (HTTP 200; SHA-256 db23a378e87153f94ab796dcd725ccb6cfb48d1f7246c6010223b58d7dedaee1), post sitemap (HTTP 200; SHA-256 ccd7c9d70ca5bd67e066dd24bc684ad6d7c529ed31451eb8a992141a3084ac06), page sitemap (HTTP 200; SHA-256 aba8d4627dce00c53e428c450e446652b060ef1cc13c42ca131cd1647376e389) and category sitemap (HTTP 200; SHA-256 a8cbcd1ec268ddfdd227bc420bdf2b62552850c7ee615ba16d6318024e81e808) expose no dedicated reusable employment listing or employment category, and the HTTP-only site cannot be used by the HTTPS-only recurring client. The electronic office https://sedeelectronica.zubieta.eus/default.aspx returned HTTP 200 (sampled SHA-256 b5273607a36f140afc945ce517097214f5d0ecab1f083e4d941fa83001a97653; dynamic page tokens) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), disallowing /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board and its documents were not requested. The prior 2026-12-21 review is preserved in priorReview. Zubieta becomes connected-partial; no current municipal staff selection call was verified and this review does not establish complete municipal employment coverage or the absence of municipal vacancies.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "806a4c6e4c6d46043cc08f5c95caf7469c4bd1d073a3e7a9dc43ec7949d0d2c3",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "a70f104f3cc328adc60f9ff0d55813abbb0805f34074028720136f0e1ec4e789",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "806a4c6e4c6d46043cc08f5c95caf7469c4bd1d073a3e7a9dc43ec7949d0d2c3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a70f104f3cc328adc60f9ff0d55813abbb0805f34074028720136f0e1ec4e789",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6ab009ec24918c42fc313a585ce3b248bcfabe269a592bd08ac66e3124e9164e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "781cde2ef053378cbe99d2e788da9698117c25df14e0e6c2bc3e1ee3c45dff64",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZUBIETAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f054cb9e0962c923d941ec284f01bbda03822f416b61b1f2820be8500d2b759d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cd2114947269675a78f382ccfdf7bed74b94c5ec8b4ae6b465a2486a7f846da7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5fc14fdcc579f9ca2c8cf158f66ddfdf5e972763f50897bab8b23deb3c09438a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "03ed53b75ca3c43c5f3471f9a6f43bf75fae55ad09fba23904984e02ba389b19",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZUBIETA / ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA%20%2F%20ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5cce765a76a58f37fffd52ff819648a7eb291b312e4bef1cfb977d1eac886668",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA%20%2F%20ZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1b7f14919ac7db23efe55b7ed5490bd1a3d895b182de20300c6155aa862e5ebf",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZUBIETA/ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA%2FZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "01c2776f8a84a7f6bb4513a96b183c52a0fb8a483cdf19f837e7c4274fd2b44f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA%2FZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ee698c9717db7c9126861284aca495561b687fa9ca0ec807f3b4771b85ab4193",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZUBIETA / ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZUBIETA%20%2F%20ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d97f216d2e64d225fd18f88ce1dff4a7341189c39e7e5730825d679d20ded98c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZUBIETA%20%2F%20ZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9c5d45bb00bc210abc1a3521ad9a076e4e380712bba6a78d990f86c5226860c2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZUBIETA/ZUBIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZUBIETA%2FZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "88f87de03f3dd69a2c06a319d8c0d07af4d0cb3472b4a6c9be8ce30be28ee0c9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZUBIETA%2FZUBIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cd51ddebf5970993ecf73fe0a31408bc1c97d7b03ab3f50c339acbe0799bdb58",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "idecalUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2630000",
+      "idecalSha256": "94802123ea251304e41c9bbbe8f81d82bc74ceb1511c554253b88ce0362dc0c5",
+      "municipalWebsiteUrl": "http://www.zubieta.eus/",
+      "municipalWebsiteSha256": "b3b0f2091e9a2bc09bf874d6a15703a9b4a344cbf5f3a5b425255539ab4de63b",
+      "municipalHttpsOutcome": "connection-reset",
+      "municipalRobotsUrl": "http://www.zubieta.eus/robots.txt",
+      "municipalRobotsSha256": "61e1437a5a2877a1122587a7c2b8215bb2fb33591caf7b6e0820ea598f2702db",
       "municipalNewsUrl": "http://www.zubieta.eus/category/noticias/",
-      "municipalNewsSha256": "496a4c51624cb7ef3e4a6201171c8177229a847d79346b48b701a50fcf2ef9c1",
+      "municipalNewsSha256": "aa2c8c828b77819cbc9bf0f1df0cbece2934e5586ed095bddd3a51f40ae9f2fb",
       "municipalSearchUrl": "http://www.zubieta.eus/?s=lanpostu",
-      "municipalSearchSha256": "930296f6ad7382ebc5c50ad61cfe7e7488bcc72c3742385f3e899ecdc614c9cd",
-      "jointCallUrl": "http://www.zubieta.eus/administrari-laguntzailearen-lanpostua-egonkortzeko-deialdia/",
-      "jointCallSha256": "a8097618364bb6cad84a22f166d9d5e71e0640c2edcc542483d232275e5dea0e",
-      "jointCallBasesUrl": "http://www.zubieta.eus/wp-content/uploads/sites/86/2022/12/MEREZIMENDU-LEHIAKETAREN-BIDEZ-BETETZEKO-DEIALDIA.docx",
-      "jointCallBasesSha256": "ec8c605a7f05ec8e0db13899b86278415539cba62fafa60265a02d106d2b97fa",
-      "municipalWebsiteUrl": "https://www.zubieta.eus/",
+      "municipalSearchSha256": "431049c29488734c88a8a32b96b75a23a168c494d890b1a00c6bcc65303518f3",
+      "municipalSitemapIndexUrl": "http://www.zubieta.eus/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "db23a378e87153f94ab796dcd725ccb6cfb48d1f7246c6010223b58d7dedaee1",
+      "municipalPostSitemapUrl": "http://www.zubieta.eus/post-sitemap.xml",
+      "municipalPostSitemapSha256": "ccd7c9d70ca5bd67e066dd24bc684ad6d7c529ed31451eb8a992141a3084ac06",
+      "municipalPageSitemapUrl": "http://www.zubieta.eus/page-sitemap.xml",
+      "municipalPageSitemapSha256": "aba8d4627dce00c53e428c450e446652b060ef1cc13c42ca131cd1647376e389",
+      "municipalEmploymentListingNote": "The municipal WordPress site exposes news, pages and categories but no dedicated reusable employment listing or employment category. The HTTP RSS/sitemap structure is readable with an empty robots.txt Disallow rule, but HTTPS resets the connection and the recurring scraper client accepts HTTPS only; the open-ended search returns historical joint-association notices rather than a current municipal employment feed.",
       "electronicOfficeUrl": "https://sedeelectronica.zubieta.eus/default.aspx",
-      "electronicOfficeSha256": "7da0da816cc04a32872612e410cf116d5dad19dac836bac63ae503bad6383c53",
-      "noticeBoardUrl": "https://sedeelectronica.zubieta.eus/tablondeanuncios/",
-      "noticeBoardRobotsUrl": "https://sedeelectronica.zubieta.eus/robots.txt",
-      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
-      "bonStaffingPlanUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/54/67",
-      "bonStaffingPlanSha256": "cb3b509a19c0566c3799cd83736def3037efde190a0d18622be32791b506c440",
+      "electronicOfficeOutcome": "http-200",
+      "electronicOfficeSha256": "b5273607a36f140afc945ce517097214f5d0ecab1f083e4d941fa83001a97653",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.zubieta.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa and their descendants; the notice board and linked selection documents were not requested.",
       "bonRobotsUrl": "https://bon.navarra.es/robots.txt",
       "bonRobotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
-      "note": "Follow-up: the municipal WordPress news archive and open-ended lanpostu search returned HTTP 200 over plain HTTP, and robots.txt has an empty Disallow rule. The search exposed a 2022 administrative assistant stabilization call published by the joint Zubieta–Ituren municipality association. Its municipal post and linked DOCX bases returned HTTP 200; the DOCX identifies association resolution 2/2022 and approves a merit-based call for vacant posts. This is a verified historical joint call, not evidence of a current application period. The news archive is reusable for future discovery, but HTTPS on www.zubieta.eus still resets and the scraper client accepts HTTPS only; no recurring scraper was added. Earlier review: the electronic office and BON staffing-plan notice returned HTTP 200 with verified HTTPS using the configured CA. The office links to its notice board, but robots.txt disallows /tablondeanuncios, so the board and its documents were not fetched. BON 2026/54/67 is a staffing plan, not an application call. Direct recurring coverage remains pending; this review does not prove absence of vacancies or exhaust the BON archive."
-    }
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "organoResults": 11,
+        "titleResults": 4,
+        "organizerAyuntamientoResults": 6,
+        "organizerZubietakoUdalaResults": 0,
+        "organoSearchSha256": "9a5a36093f074f173d2cfc3358d9ba938bfc7fe9a7b220b369e75459e5d8d658",
+        "titleSearchSha256": "3111d36e6679be0ab563381af5f76de4eb350faa90d6573ce8f765694f6f26aa",
+        "organizerAyuntamientoSearchSha256": "24d98d0ae808d4728a37b630d9516017c32e127e13a44d63dbd7a1a122b5c504",
+        "organizerZubietakoUdalaSearchSha256": "e726230e4838f27301ff470a80278ed8da7ffcf98e044ed645628aa7deb46865",
+        "ungatedOrganizerResults": 200,
+        "ungatedOrganizerSearchSha256": "e1d76e3a2dae4e88a33f6022259d311273b3ca4307c16d560c977b8994c37d2b",
+        "ungatedTitleResults": 81,
+        "ungatedTitleSearchSha256": "a333cab4bf4353ff22bfdd811ce982bb4f139b5cea7ff379047ff53908ec4b05",
+        "municipalOrganoNotices": [
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/156/22",
+            "sha256": "7c1c0e79324ebc85449623ceed6afa4d6e2f6838432c189ee6cabc8261d9452c",
+            "noticeCode": "L2310481",
+            "note": "Published 28 July 2023; Agrupación de Ayuntamientos de Zubieta e Ituren appointment of an auxiliar administrativa under the 2022 extraordinary stabilization process; historical appointment notice, not an open call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/99",
+            "sha256": "1f42b3d179257576b414a4864e02a484a29f171238f92f955a8f45e6c7d582cd",
+            "noticeCode": "L2216231",
+            "note": "Published 12 December 2022 (extraordinary); Agrupación de Ayuntamientos de Zubieta e Ituren Resolution 2/2022 of 21 November approving a merit-contest call for temporary-employment stabilization vacancies; historical closed joint-body call, not a Zubieta council call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/100/69",
+            "sha256": "9a0e3f4daf135d4039495e1b8e5282ced857b7d37860b4ded859635c200a1968",
+            "noticeCode": "L2207370",
+            "note": "Published 24 May 2022; Agrupación de Ayuntamientos de Zubieta e Ituren 2022 public employment offer for one fixed labour auxiliar administrativo post, level D, Basque C1, merit contest; historical joint-body offer notice, not an open application call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/60/25",
+            "sha256": "36c18e4d90319d85d6f9faf6362faed4e1de3f98001fee882e25fa4d42980c18",
+            "noticeCode": "L0914175",
+            "note": "Published 18 May 2009; initial approval of the 2009 plantilla orgánica notice under the Zubieta issuer label; the text refers to the Ayuntamiento de Ituren session for shared staffing; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/115/25",
+            "sha256": "5553d53645a3161ab525ecdf3393fc5578183710377cb64eeb2071137fbcd046",
+            "noticeCode": "L0518937",
+            "note": "Published 26 September 2005; Zubieta municipal taxi vehicle licence award; not an employment selection notice."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/90/29",
+            "sha256": "8ebe9e2f97e0d6fe6996dfa2a56cb167882a7f33a770e777ffd01f0bdba16c80",
+            "noticeCode": "L0516018",
+            "note": "Published 29 July 2005; Zubieta municipal taxi vehicle licence award; not an employment selection notice."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/40/27",
+            "sha256": "c28f24e2c90a2caecfb92359774ecc3e3efbc2caf747c6955f444697c78f3fad",
+            "noticeCode": "L0504614",
+            "note": "Published 4 April 2005; Agrupación de Ayuntamientos de Zubieta e Ituren 2005 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/19/43",
+            "sha256": "174cfacb31bbbe3fa6fc94ee2e42438d98ab79786223e5145f8aa3b24f6fed70",
+            "noticeCode": "L0501504",
+            "note": "Published 14 February 2005; Agrupación de Ayuntamientos de Zubieta e Ituren definitive admission list, tribunal appointment and opposition exercise start for the 2004 joint Empleado de Servicios Múltiples call with Basque; historical continuation notice, not a new call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/5/43",
+            "sha256": "73ab06d947d8110e58cdb2ba04042bb4df3e000435b9205b549393ea88a3c52a",
+            "noticeCode": "L0500147",
+            "note": "Published 12 January 2005; Agrupación de Ayuntamientos de Zubieta e Ituren provisional admission and exclusion list for the 2004 joint Empleado de Servicios Múltiples call with Basque; historical notice, not a new call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/135/39",
+            "sha256": "586e5b37ebb93765630803e991d0b00c8ab9f83f0a2c18d8d9be6c27caa097d8",
+            "noticeCode": "L0415121",
+            "note": "Published 10 November 2004 under ZUBIETA; Agrupación de Ayuntamientos de Zubieta e Ituren concurso-oposición call for one Empleado de Servicios Múltiples post with Basque, including bases and an eight-theme annex; historical closed separate joint-body call, not a Zubieta council call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/96/28",
+            "sha256": "88efd0ee675d2078698a4c2708dd5a95e0c143d05e3c5a133d4505311183fb91",
+            "noticeCode": "L0410998",
+            "note": "Published 11 August 2004; Zubieta 2004 plantilla orgánica listing a secretary, multiple-services employee and auxiliary administrative post shared with Ituren; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/247/99",
+            "sha256": "1f42b3d179257576b414a4864e02a484a29f171238f92f955a8f45e6c7d582cd",
+            "noticeCode": "L2216231",
+            "note": "Published 12 December 2022; Agrupación de Ayuntamientos de Zubieta e Ituren stabilization merit-contest call; names Zubieta in the title; historical closed joint-body call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/19/43",
+            "sha256": "174cfacb31bbbe3fa6fc94ee2e42438d98ab79786223e5145f8aa3b24f6fed70",
+            "noticeCode": "L0501504",
+            "note": "Published 14 February 2005; Agrupación de Ayuntamientos de Zubieta e Ituren definitive list and examination start for the 2004 joint call; names Zubieta in the title; historical continuation notice."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/135/39",
+            "sha256": "586e5b37ebb93765630803e991d0b00c8ab9f83f0a2c18d8d9be6c27caa097d8",
+            "noticeCode": "L0415121",
+            "note": "Published 10 November 2004 under ZUBIETA; Agrupación de Ayuntamientos de Zubieta e Ituren call for one Empleado de Servicios Múltiples post with Basque; historical closed separate joint-body call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/5/43",
+            "sha256": "73ab06d947d8110e58cdb2ba04042bb4df3e000435b9205b549393ea88a3c52a",
+            "noticeCode": "L0500147",
+            "note": "Published 12 January 2005; Agrupación de Ayuntamientos de Zubieta e Ituren provisional list for the 2004 joint call; names Zubieta in the title; historical notice."
+          }
+        ],
+        "note": "Targeted BON search in section 1.2.2 or 2.1 with organizer ZUBIETA returned 11 historical notices: three 2022-2023 Agrupación de Ayuntamientos de Zubieta e Ituren notices (2022 offer, 2022 stabilization call and 2023 appointment), two 2005 municipal taxi licence awards, 2004-2009 plantilla orgánica notices, and the 2004-2005 joint Empleado de Servicios Múltiples call with its bases and eight-theme annex. The title search returned 4 notices naming Zubieta, all historical joint-body or prior joint-call notices. Organizer AYUNTAMIENTO DE ZUBIETA returned 6 notices, all for the separate joint grouping, and organizer ZUBIETAKO UDALA returned 0. The separate Agrupación de Ayuntamientos de Zubieta e Ituren, Agrupación de Servicios Administrativos de Doneztebe/Santesteban, Elgorriaga, Ituren y Zubieta and other grouped bodies are not Zubieta council employers. None is an open current municipal staff selection call, and no catalogue fixture is added. BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots."
+      }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZUBIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-264",

@@ -237,6 +237,7 @@ import {scrapeUrrozVilla} from './scrapers/urroz-villa';
 import {scrapeUrzainqui} from './scrapers/urzainqui';
 import {scrapeBidaurreta} from './scrapers/bidaurreta';
 import {scrapeZabalza} from './scrapers/zabalza';
+import {scrapeZubieta} from './scrapers/zubieta';
 import {scrapeUterga} from './scrapers/uterga';
 import {scrapeVidangoz} from './scrapers/vidangoz';
 import {scrapeLeoz} from './scrapers/leoz';
@@ -1100,6 +1101,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           urzainqui:()=>scrapeUrzainqui(client,now,warn),
           bidaurreta:()=>scrapeBidaurreta(client,now,warn),
           zabalza:()=>scrapeZabalza(client,now,warn),
+          zubieta:()=>scrapeZubieta(client,now,warn),
           uterga:()=>scrapeUterga(client,now,warn),
           vidangoz:()=>scrapeVidangoz(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
