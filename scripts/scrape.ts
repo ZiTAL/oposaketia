@@ -30,6 +30,7 @@ import { scrapeEmploiTerritorial } from './scrapers/emploi-territorial';
 import {scrapeEspelette} from './scrapers/espelette';
 import {scrapeSaintPalais} from './scrapers/saint-palais';
 import {scrapeGuethary} from './scrapers/guethary';
+import {scrapeGuiche} from './scrapers/guiche';
 import {scrapeVillefranque} from './scrapers/villefranque';
 import {scrapeBassussarry} from './scrapers/bassussarry';
 import {scrapeSaintPierreDirube} from './scrapers/saint-pierre-dirube';
@@ -798,6 +799,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'saint-pee-census-2027':()=>scrapeSaintPeeCensus2027(client,now),
           'urrugne-animators-2027':()=>scrapeUrrugneAnimators2027(client,now),
           guethary:()=>scrapeGuethary(client,now),
+          guiche:()=>scrapeGuiche(client,now,warn),
           bassussarry:()=>scrapeBassussarry(client,now),
           villefranque:()=>scrapeVillefranque(client,now),
           'saint-pierre-dirube':()=>scrapeSaintPierreDirube(client,now),

@@ -55052,7 +55052,7 @@
     "officialCode": "64250",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["guiche"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -55100,10 +55100,10 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28",
       "url": "https://www.guiche.fr/",
-      "outcome": "official-employment-listing-verified-no-guiche-call",
-      "note": "The municipal homepage returned HTTP 200 and has a live Offres d’emploi section, missed by the earlier review of a PDF link. Its entries changed since the 18 November discovery, so this is a reusable municipal listing rather than a fixed notice. On 21 December it linked calls for Pagolle, Saint-Pierre-d’Irube, SIVOM du Canton de Tardets and RPI Basabürüa, plus Bil ta Garbi; the Pagolle offer PDF returned HTTP 200 as application/pdf. None of these entries names Guiche as the recruiting employer. A Guiche council minute records creation of a temporary school-meal support post, but it is a deliberation and draft contract, not a public application notice or selection document. No Guiche hiring call with official recruitment documents was verified from the listing, so no dedicated Guiche scraper or catalogue call was added. The listing may carry future Guiche calls, but this review does not establish Guiche-specific coverage or an absence of vacancies.",
+      "outcome": "reusable-listing-connected-no-current-guiche-call",
+      "note": "The municipal homepage returned HTTP 200 on 28 December 2026 and still carries the live Offres d’emploi section, which has changed repeatedly since November and is a reusable municipal listing. On 28 December it linked offers from SIVOM du Canton de Tardets, Pagolle and Saint-Pierre-d’Irube plus Bil ta Garbi; the three short-listed PDFs returned HTTP 200 as application/pdf and named those other communes, not Guiche, as recruiting employer. None names Guiche. A targeted check on the same date found no Guiche offer in the official Emploi Territorial department 64 search (120 offers), the CDG 64 recruitment table or Choisir le service public. A Guiche council minute records creation of a temporary school-meal support post, but it is a deliberation and draft contract, not a public application notice or selection document. The new recurring guiche scraper starts from this homepage listing, follows future same-site PDFs and only emits offers whose PDF explicitly identifies the Commune de Guiche as recruiting employer; it ignores external links and neighboring communes' offers. No current Guiche call was verified, so the scraper yields no catalogue call today and this review does not establish Guiche-specific coverage or an absence of vacancies.",
       "verifiedLinkedDocumentUrl": "https://www.guiche.fr/wp-content/uploads/2026/12/offre_emploi_Pagolle.pdf",
       "municipalDeliberationUrl": "https://www.guiche.fr/wp-content/uploads/2026/08/CM6_230626_PV_seance.pdf"
     },
