@@ -221,6 +221,7 @@ import {scrapeOteiza} from './scrapers/oteiza';
 import {scrapePiedramillera} from './scrapers/piedramillera';
 import {scrapePueyo} from './scrapers/pueyo';
 import {scrapeOrreagaRoncesvalles} from './scrapers/orreaga-roncesvalles';
+import {scrapeSada} from './scrapers/sada';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1066,6 +1067,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           piedramillera:()=>scrapePiedramillera(client,now,warn),
           pueyo:()=>scrapePueyo(client,now,warn),
           'orreaga-roncesvalles':()=>scrapeOrreagaRoncesvalles(client,now,warn),
+          sada:()=>scrapeSada(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),

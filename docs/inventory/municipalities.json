@@ -30207,16 +30207,17 @@
     "name": "SADA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31212",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sada"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Sada udalerrirako zortzi babesle-izen zehatzekin: SADA, AYUNTAMIENTO DE SADA, SADAKO UDALA, UDALA DE SADA, SADA / SADA, SADA/SADA, AYUNTAMIENTO DE SADA / SADA eta AYUNTAMIENTO DE SADA/SADA. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Sadari buruzko erregistrorik. BONen 1.2.2/2.1 atalean argitaratzaile SADA bilatzeak 8 ohar eman zituen (2022ko enplegu-publikoko eskaintza eta 2004-2009ko plantilla organikoen onarpenak; ez hautaketa-deialdirik) eta izenburuan 0. Udal webguneak (www.villadesada.es) HTTP 200 zero byteko erantzunak ematen jarraitzen du orri dinamikoetan, baina 2022ko egonkortze-prozesuko oinarri ofizialak DOCX estatikoa HTTP 200 bidez eskuragarri dago eta egiaztatu da (deialdi historiko itxia, ez katalogoko fitxarik). `sada` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Sada"
     ],
@@ -30229,11 +30230,219 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T11:57:37Z",
-      "url": "https://www.villadesada.es/",
-      "outcome": "official-site-empty-response",
-      "note": "The Navarra municipal website listed by the official directory returned HTTP 200 with a zero-byte body for /, /wp-sitemap.xml and /contacto-ayuntamiento-sada/ (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855). Its /robots.txt returned HTTP 200 with 448 bytes and did not disallow those paths. No municipal employment page or selection documents could be verified from these responses. Search results for sada.gal belong to the separate Ayuntamiento de Sada in A Coruña and must not be assigned to this Navarra municipality (official code 31212). Keep direct employment coverage pending; neither the empty responses nor the existing zero catalogue matches prove absence of vacancies."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "sada"
+      ],
+      "priorReview": "2026-12-02T11:57:37Z (official-site-empty-response; url https://www.villadesada.es/; note: The Navarra municipal website listed by the official directory returned HTTP 200 with a zero-byte body for /, /wp-sitemap.xml and /contacto-ayuntamiento-sada/ (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855). Its /robots.txt returned HTTP 200 with 448 bytes and did not disallow those paths. No municipal employment page or selection documents could be verified from these responses. Search results for sada.gal belong to the separate Ayuntamiento de Sada in A Coruña and must not be assigned to this Navarra municipality (official code 31212). Keep direct employment coverage pending; neither the empty responses nor the existing zero catalogue matches prove absence of vacancies.)",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels SADA, AYUNTAMIENTO DE SADA, SADAKO UDALA, UDALA DE SADA, SADA / SADA, SADA/SADA, AYUNTAMIENTO DE SADA / SADA and AYUNTAMIENTO DE SADA/SADA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1ee9d3c7ad78ed3611b806c6b9b75fde0aa4986c2107daad8bfa8580a4acc4ef and main all-time SHA-256 f0a9ee26b2e9a450c90364d1777db677b164c0590ddf3aaaad6eb3b0270122b4); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring sada source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Sada or Sadako Udala identity, rejects Ayuntamientos de Eslava, Ezprogui and Lerga, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/sada.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains zero rows mentioning Sada. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 8 notices for organizer SADA (sampled SHA-256 5a69cf48e2cba0ff9efcfbde71673466618d18097b42d6cb17e120a09a290883) and 0 for title SADA (sampled SHA-256 74dcf09b745acd4a3250daf01afa961a22814b0b9a899e274e961526e6dd1420): BON 2022/106/20 (31 May 2022; sampled SHA-256 af788203f3178b9131ee6761ee4f0c455e9499adeb568a3ce5ca8a7ac9ac46ce; code L2207656) approves the 2022 public employment offer (one part-time 40% labour fixed técnico contable post by extraordinary merit contest under Ley 20/2021 DA6), and the other seven are 2004-2009 plantilla orgánica approvals or modification (codes L0910124, L0808383, L0801414, L0701259, L0601939, L0501233 and L0400892), none a selection call with application period. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Sada as simple municipality 2120000, non-Basque-speaking zone, Sangüesa merindad, NIF P3121200D, 134 inhabitants, address C/Cantón, s/n, 31491, phone and fax 948877012, email sada@cniebla.com, website www.villadesada.es, mayor Jesús María Lecumverrio Guembe and secretary Juan Ignacio Zubiaur Carreño, plus singular population entity 2120001. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 c7c4b77cbd6539d6e418fec26385827bb43eaacdccd85602c120836f0dccb0f1) and confirms Sada as a simple municipality with NIF P3121200D, phone 948877012, address C/Cantón, s/n, postal code 31491, email sada@cniebla.com, website www.villadesada.es and 137 inhabitants. The directory-listed municipal website https://www.villadesada.es/ still returns HTTP 200 with a zero-byte body (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855) for its homepage, /sede-electronica/ and WordPress REST API paths, and its robots.txt returns HTTP 200 (SHA-256 3cc7c0a3e033b1c2cc47a88ba5e4bb6ca6baf04801c72cdfddb1962167914d11) allowing public paths except calendar actions. Its static WordPress upload https://www.villadesada.es/wp-content/uploads/2023/01/BASES_CONVOCATORIA_ESTABILIZACION_Sada.docx returned HTTP 200 (51828 bytes; SHA-256 6d6ebd77ea482cab55c08f57f9b19dc0244a2bb21d2eca924795cb625cbfb3f8) and is an official Ayuntamiento de Sada 2022 stabilization concurso de méritos bases signed by mayor Jesús María Lecumberri Guembe on 9 December 2022, citing the 13 May 2022 OPE (BON 106, 31 May 2022), a 15-natural-day application period from the day after BON publication, no fees and Annex I characteristics; it is historical and closed (2022) and no catalogue fixture is added. No dedicated reusable municipal employment listing under HTTPS was verified (the municipal PHP pages currently return zero bytes, and the static page only links this historical document), so no municipal-site scraper is added. The electronic-office host https://villadesada.sedelectronica.es/ returns the generic 'Sede Electrónica Indeterminada' page (HTTP 200; 413 bytes; SHA-256 d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f) rather than a municipal board; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) disallowing everything except /, /info and /info.0. The prior 2026-12-02 review is preserved in priorReview. Sada becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1ee9d3c7ad78ed3611b806c6b9b75fde0aa4986c2107daad8bfa8580a4acc4ef",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "f0a9ee26b2e9a450c90364d1777db677b164c0590ddf3aaaad6eb3b0270122b4",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1ee9d3c7ad78ed3611b806c6b9b75fde0aa4986c2107daad8bfa8580a4acc4ef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f0a9ee26b2e9a450c90364d1777db677b164c0590ddf3aaaad6eb3b0270122b4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5b97296aab1e8a4d4a10a22274884e63ee8c5f47209032bca8af060eacebf315",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3e6e3c5cde187a94de3f51fb95f6c445a6272e43e75d6a12f77e2708108adc06",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SADAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bdf7dba6aa9450e636cefe211c98cd0ea6693bab8e4485ecef85190610404227",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "45951f22c03f9668bdbae72658a890db8c2b95dfb2ea9c2ea5cc14745b77aa4c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a1da01c5a20bf589caffaa0dd69926a502146ed80071e774032eda75c7f08f55",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8257e0473d8fa48f563d5b4e8ea5efc88592827dbb3b4df96a5fd479f6215db7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SADA / SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA%20%2F%20SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2424f8f82f110752dc1150f84123f7a28d5250c532348399a308a9c0d7c5e6d8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA%20%2F%20SADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "248ba5a7c0dadf53a3d8650f46747ab516d24b896096da642d4fa6332b95c6f8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SADA/SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA%2FSADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "783b9ce1d151ad5012ad556b00c1dc13d3699b085dfc56cdc8f9ba9060339171",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA%2FSADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "88b784182eca45503f1017255029391a4d4964425c3fab84a707cde762f0b5b0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SADA / SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SADA%20%2F%20SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b091c8019b9c592f573230398cec15088bc6844becd5c96a3ee2ea527364fac5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SADA%20%2F%20SADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5d897fcc56bdb25ee4c931402a10653bf7c4ad10661aa775525e437a87598463",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SADA/SADA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SADA%2FSADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "34256edb4fb8804d80ca811a5a87c2c8647ae664fb55366d2eb1b45e9c272356",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SADA%2FSADA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7d77d603aa16bbdf20c0ba7b2cc1de443ff9c7165502adfbfef1c623ba677ed3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 8,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "5a69cf48e2cba0ff9efcfbde71673466618d18097b42d6cb17e120a09a290883",
+        "titleSearchSha256": "74dcf09b745acd4a3250daf01afa961a22814b0b9a899e274e961526e6dd1420",
+        "municipalOrganoNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/106/20",
+            "sha256": "af788203f3178b9131ee6761ee4f0c455e9499adeb568a3ce5ca8a7ac9ac46ce",
+            "noticeCode": "L2207656",
+            "note": "Public employment offer approval for 2022 (Pleno 13 May 2022): one part-time 40% labour fixed técnico contable post by extraordinary merit contest under Ley 20/2021 DA6; administrative offer approval, not a selection call with application terms."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/23/29",
+            "sha256": "c49f10b770bf9a5ed4350287907c89bc8b19f7ff2e97aac3f13f493f102a70a1",
+            "noticeCode": "L0910124",
+            "note": "Approval of the 2009 plantilla orgánica; staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/74/110",
+            "sha256": "f72d6964c420ac554a10069817112efbedd9318c060e6160fc64a0010471cc10",
+            "noticeCode": "L0808383",
+            "note": "Modification of the 2008 plantilla orgánica; staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/21/75",
+            "sha256": "c9b9ecd1ccb97d8a50d7a86e1b1b05c26c2f9f4b41732a1c10a3fae6f8432e01",
+            "noticeCode": "L0801414",
+            "note": "Approval of the 2008 plantilla orgánica; staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/21/68",
+            "sha256": "f599e964932b9af44290c7f2b0fef4f6d31b62bd8ac897db6ca3cea6ab19a5b4",
+            "noticeCode": "L0701259",
+            "note": "Approval of the 2007 plantilla orgánica; staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/24/26",
+            "sha256": "554fb10219d21c84dd4261b720ca206e84f86538219bb899ba5529189291353a",
+            "noticeCode": "L0601939",
+            "note": "Approval of the 2006 plantilla orgánica; staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/19/42",
+            "sha256": "cc24055710e8ae8da7c65dbd14b0153c0ada92f3cd77efb7ff08288721b96b90",
+            "noticeCode": "L0501233",
+            "note": "Approval of the 2005 plantilla orgánica; staffing notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/27/37",
+            "sha256": "2153d12cf50499c3d1fb856de19573b81f9f2b2a617c18ef21d2ebad46cde956",
+            "noticeCode": "L0400892",
+            "note": "Approval of the 2004 plantilla orgánica; staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer SADA returned 8 notices: the 2022 public employment offer approval (BON 2022/106/20, code L2207656) and seven 2004-2009 plantilla orgánica approvals or modification (codes L0910124, L0808383, L0801414, L0701259, L0601939, L0501233 and L0400892), none a selection call with application period. Title search in the same classification returned 0. The 2022 stabilization bases are recorded from the municipal static DOCX, not from this classification search."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2120000",
+      "directorySha256": "c7c4b77cbd6539d6e418fec26385827bb43eaacdccd85602c120836f0dccb0f1",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.villadesada.es/",
+      "municipalHomepageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "municipalHomepageOutcome": "http-200-zero-byte",
+      "municipalRobotsUrl": "https://www.villadesada.es/robots.txt",
+      "municipalRobotsSha256": "3cc7c0a3e033b1c2cc47a88ba5e4bb6ca6baf04801c72cdfddb1962167914d11",
+      "municipalRobotsOutcome": "http-200",
+      "municipalBasesUrl": "https://www.villadesada.es/wp-content/uploads/2023/01/BASES_CONVOCATORIA_ESTABILIZACION_Sada.docx",
+      "municipalBasesSha256": "6d6ebd77ea482cab55c08f57f9b19dc0244a2bb21d2eca924795cb625cbfb3f8",
+      "municipalBasesNote": "Official Ayuntamiento de Sada 2022 stabilization concurso de méritos bases DOCX (51828 bytes), signed 9 December 2022 by mayor Jesús María Lecumberri Guembe; historical closed process, not a reusable listing.",
+      "municipalEmploymentListingNote": "No dedicated reusable Sada municipal employment listing under HTTPS was verified: the municipal homepage, /sede-electronica/ and WordPress REST API paths return HTTP 200 with zero-byte bodies, though static WordPress upload files remain downloadable; the /sede-electronica page links only the historical 2022 stabilization bases DOCX (verified directly) and no current call or reusable employment listing. No municipal-site scraper is added.",
+      "electronicOfficeUrl": "https://villadesada.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "generic-indeterminate-sede",
+      "electronicOfficeSha256": "d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f",
+      "electronicOfficeRobotsUrl": "https://villadesada.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt disallows /* except /, /info and /info.0; /info.0 returns the generic 'Sede Electrónica Indeterminada' page rather than a municipal board, so the board was not crawled."
     },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SADA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28",
     "aggregateMonitoring": {
       "sourceId": "bon-local",
       "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
