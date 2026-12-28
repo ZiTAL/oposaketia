@@ -37635,16 +37635,17 @@
     "name": "BIDAURRETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31253",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "bidaurreta"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren egoitzako iragarki-taula enplegu-iturria izan daiteke, baina robots.txt fitxategiak haren kontsulta automatikoa baztertzen du; zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Bidaurreta udalerrirako zortzi babesle-izen zehatzekin: BIDAURRETA, AYUNTAMIENTO DE BIDAURRETA, BIDAURRETAKO UDALA, UDALA DE BIDAURRETA, BIDAURRETA / BIDAURRETA, BIDAURRETA/BIDAURRETA, AYUNTAMIENTO DE BIDAURRETA / BIDAURRETA eta AYUNTAMIENTO DE BIDAURRETA/BIDAURRETA. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerri honen erregistro historiko bat du (2013ko Juez de Paz deialdia, Bidaurrreta idazkerarekin); eta BON 2026/143/57 oharrak 2026ko uztailaren 23ko Juez de Paz deialdi historiko itxia jasotzen du, ez udal-langileen hautaketa-deialdia; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile BIDAURRETA, AYUNTAMIENTO DE BIDAURRETA edo izenburuko BIDAURRETA bilaketek 0 ohar eman zuten; sailkapenik gabeko argitaratzaile BIDAURRETA bilaketak 196 emaitza eta izenburuko BIDAURRETA bilaketak 40 emaitza eman zituen, eta BON 2026/90/46 plantilla organikoko oharra da, ez hautaketa-deialdia. Udal webguneak eta egoitza elektronikoak ez dute enplegu-zerrenda bereizi errepikagarririk eta egoitzako robots.txt-ak iragarki-taula baztertzen du; aurreko 2026-12-04ko berrikuspena priorReview eremuan gordetzen da. `bidaurreta` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Bidaurreta"
     ],
@@ -37658,10 +37659,215 @@
       "error": "The operation was aborted due to timeout"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04T12:49:05Z",
-      "url": "https://www.bidaurreta.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "outcome": "official-employment-page-reviewed-no-municipal-call-verified",
-      "note": "The official municipal site's robots.txt (HTTP 200; SHA-256 f8c885a59cdc34a7f900322f013566022b21cac0949965ba4a644b639d4deaa5) permits public pages. Its sitemap index (HTTP 200; SHA-256 e2ccca2a517c8d63c4e720a8fb48488239408a0f534e709ebf8be01a53041684) links a page sitemap that lists the extraordinary temporary-employment stabilization page. That page was retrieved directly with HTTPS certificate validation (HTTP 200; SHA-256 9a3e7d47b373b27687ed14cb57a43a28287a139db7556d94772d1392f3440dc5), but has no visible call details or selection documents. The municipal home page (HTTP 200; SHA-256 a1ad592aaa5450fc74d9bc73734ba1f45071df7947a96a625ce16135b1c7b034) links the electronic office. The office robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so that board and its documents were not crawled. No Bidaurreta staff call paired with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending. This bounded review does not prove absence of vacancies or exhaust the BON archive."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "bidaurreta"
+      ],
+      "priorReview": "2026-12-04T12:49:05Z (official-employment-page-reviewed-no-municipal-call-verified; url https://www.bidaurreta.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/): The official municipal site's robots.txt (HTTP 200; SHA-256 f8c885a59cdc34a7f900322f013566022b21cac0949965ba4a644b639d4deaa5) permits public pages. Its sitemap index (HTTP 200; SHA-256 e2ccca2a517c8d63c4e720a8fb48488239408a0f534e709ebf8be01a53041684) links a page sitemap that lists the extraordinary temporary-employment stabilization page. That page was retrieved directly with HTTPS certificate validation (HTTP 200; SHA-256 9a3e7d47b373b27687ed14cb57a43a28287a139db7556d94772d1392f3440dc5), but has no visible call details or selection documents. The municipal home page (HTTP 200; SHA-256 a1ad592aaa5450fc74d9bc73734ba1f45071df7947a96a625ce16135b1c7b034) links the electronic office. The office robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios, so that board and its documents were not crawled. No Bidaurreta staff call paired with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending. This bounded review does not prove absence of vacancies or exhaust the BON archive.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels BIDAURRETA, AYUNTAMIENTO DE BIDAURRETA, BIDAURRETAKO UDALA, UDALA DE BIDAURRETA, BIDAURRETA / BIDAURRETA, BIDAURRETA/BIDAURRETA, AYUNTAMIENTO DE BIDAURRETA / BIDAURRETA and AYUNTAMIENTO DE BIDAURRETA/BIDAURRETA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 c1fcb77b67cca8b15bb2f90a66265d9e9993e15bd106a8e625900cc88e3fdfb1 and main all-time SHA-256 67f52a8648ec401b971b0c1c5bb2d1aba9d8199105ecdba421aee24765dc75e4); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring bidaurreta source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Bidaurreta or Bidaurretako Udala identity, rejects the Servicio Agrupado de Ciriza / Ziritza, Echarri / Etxarri and Etxauri (headed by Etxauri), Etxauri, Ciriza / Ziritza, Echarri / Etxarri, Belascoáin / Beraskoain, Zabalza / Zabaltza, Guirguillano, Cendea de Olza / Oltza Zendea, Valle de Ollo / Ollaran, other municipalities, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/bidaurreta.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, electronic office or notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row for this municipality: \"Vacante Juez de Paz en Bidaurrreta\" sponsored by \"AYUNTAMIENTO DE BIDAURRETA\" with catalog window 13/11/2013-30/11/2013 and a blank vacancies field. Its IVAP detail page returned HTTP 200 (SHA-256 63af20f73fe35685352462900d5cd842cc0fe498d7edbda34e73af098c454a83) and official data XML returned HTTP 200 (SHA-256 07563c6681c3f45027b0afa803ccdb89f905cecd1a3e0dddca0d0b903e3da9b1): presencial applications at the municipal offices in Bidaurreta, place Juez de Paz, and empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and calendar fields. BON 2013/219/19 (published 13 November 2013 in section 2.2 Disposiciones y anuncios ordenados por localidad; sampled SHA-256 eba5aefe55ab176cc3298dceb99a489e8568d269676133ab909f15aa9f5e9a79; code L1315423) is titled \"Vacante de Juez de Paz\", signed 5 November 2013 by Alcalde-Presidente Antonio Goicoechea Armendáriz, announces the public call for Juez de Paz titular and sustituto with fifteen business days from BON publication to apply at the municipal offices, and publishes no selection syllabus or academic/linguistic requirements. A further closed public-office call was found in the ungated BON search: BON 2026/143/57 (published 23 July 2026 in section 2.2; sampled SHA-256 e1dfc10651665eab73e68ac78012fc2867733f0978b6f12a130a492e5c4a9b11; code L2609590) is titled \"Vacantes de juez/a de paz y sustituto/a\", signed 2 July 2026 by Alcaldesa Enara Rabina del Río, announces the public call for juez/a de paz titular and sustituto/a with fifteen business days from BON publication to apply at the municipal offices, and publishes no selection syllabus or academic/linguistic requirements. Both are historical closed public-office calls, not municipal staff selection calls, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned zero notices for organizer BIDAURRETA (sampled SHA-256 20f9fab21d5daecb7ccf9dde3ca54ef54ef44d6f0daec246a8690bbb4e5c7fba), organizer AYUNTAMIENTO DE BIDAURRETA (sampled SHA-256 ffb23a07dff839fc58de1c239aa409a70ad2057a52ba4b44073d527ad762c6ea) and title BIDAURRETA (sampled SHA-256 1dffb059ba1bc4b556991b8fcf39317c05f42ff9686bf73f2c6d79e4cb635def). The ungated title search returned 40 results (sampled SHA-256 b2f9cb447892ffd8052a3b051003ca50ba5f0301fe5444b4c5d8020e1580e94b) and the ungated organizer search returned 196 results (sampled SHA-256 93557417ac9f2a4e82d488c95f915a19b111245e342f8a4cd27da52ffc5f54f2); among the first-page notices is BON 2026/90/46 (published 11 May 2026; sampled SHA-256 fae413a144d5e9beb58a34cf7cea02738717d9a9c556efc07d5f4c745f1392a7; code L2606067), the definitive approval of the 2026 plantilla orgánica, which records a covered Secretario-interventor post in a Servicio Agrupado with Ciriza / Ziritza, Echarri / Etxarri and Etxauri (headed by Etxauri) and is an administrative staff-template notice, not a selection call. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. No current or open municipal staff selection call was found. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Bidaurreta as simple municipality 2530000, Mixta language area, Pamplona merindad, NIF P3125300H, 171 inhabitants, address Pl. Udaletxe 1, 31174, phone 948329310, email udala@etxauri.es, website www.bidaurreta.es, mayor Enara Rabina del Río and secretary Alberto Mauleón Goñi. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 c42491682e79225eae4365e044ee45f0e699bbf4e9e9a1306a67359afeeb9d41; dynamic tokens) and confirms simple municipality, NIF P3125300H, phone 948329310, address Pl. Udaletxe 1, 31174, email udala@etxauri.es, website www.bidaurreta.es and 178 inhabitants. The official municipal website https://www.bidaurreta.es/ returned HTTP 200 (SHA-256 05ce402ae908e458e9591f2bc53b9af1577b4119ea1e059177b64708665ee6e9) and links the electronic office; its robots.txt returned HTTP 200 (SHA-256 58a88e5f802b5f4b1d25134c28e91d135a3c13e2504ff1190500ed4ca6a70b25) and permits public paths, and its sitemap index (HTTP 200; SHA-256 e2ccca2a517c8d63c4e720a8fb48488239408a0f534e709ebf8be01a53041684) links a page sitemap (HTTP 200; SHA-256 c8ae7a47a966e66b15811a68ae8662097aa629da5c115521ae7b9582daf68d7d) and post sitemap (HTTP 200; SHA-256 d88c153ed1e64403fdba45ef69f53408c214b6da2511c4b26d7f72ea9fe82e6b) without a dedicated reusable employment listing. The listed extraordinary temporary-employment stabilization page returned HTTP 200 (SHA-256 19d65b6c6ccc8ee6d89716c0c198b752b4e540a9131644d8b550053c549ed01d) but shows no visible call details or selection documents. The electronic office https://sedeelectronica.bidaurreta.es/default.aspx returned HTTP 200 (sampled SHA-256 d60011676b364130a9f896e78fafc209a259101fab126c4be8e915058fa1e89d; dynamic tokens) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), disallowing /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board and its documents were not requested; the permitted home page shows latest notice-board summaries dated 22 December 2026 (ordinary session call for 30 December 2026) and 16 December 2026 (definitive jury list), with no staff selection call. The prior 2026-12-04T12:49:05Z review is preserved in priorReview. Bidaurreta becomes connected-partial and this review does not establish complete municipal employment coverage or the absence of municipal vacancies.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "c1fcb77b67cca8b15bb2f90a66265d9e9993e15bd106a8e625900cc88e3fdfb1",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "67f52a8648ec401b971b0c1c5bb2d1aba9d8199105ecdba421aee24765dc75e4",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c1fcb77b67cca8b15bb2f90a66265d9e9993e15bd106a8e625900cc88e3fdfb1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "67f52a8648ec401b971b0c1c5bb2d1aba9d8199105ecdba421aee24765dc75e4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2f03285e23a530df41486e116592b5f42f59b73e0d374d202746c87e61d8a8a9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0992b9e5d9ca6352237cd8240a2ca80819e042997fe3238e06976e82ff10e7d9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDAURRETAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fe608e03cc279d51667b1f6a7f27743b603cbad3db957eeb7c9844b2cb6a02de",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3f460e63e524ebc7215b51877505ab1f3493b4a8fae7834b4cf1ddb202605a6a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1327d6379266d747fbc3266b3f5419acbb1eda0185f3b56eaac0217e4b6246dd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20BIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b85d09e8a83d4b902cf5dd6f5d74cf49e80e8529d790e1e029ffccc05fb56d26",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDAURRETA / BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA%20%2F%20BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "45a1d61333424a77c34ef911a3d622925c587a1857f7cb0204c42a7e68b38be4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA%20%2F%20BIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "72f697ffe470f04042d5d971c4a9ffb91c76044d45176081892bd6fe236052ce",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "BIDAURRETA/BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA%2FBIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8803c12aa36bd441e6e383e9d090561132928e4da3b1c8c4b634589573325566",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA%2FBIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4c5c10419926a8a915b0611670084b61500b4f82cc0af6ad1a6df6d9ab727f0a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDAURRETA / BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDAURRETA%20%2F%20BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a0bf07fafa5b01b5aacbc7a7b741d7ae12f43fe03eafd879bc94148a2221f024",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDAURRETA%20%2F%20BIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "29094fa0520b514f08e37a7ef383c742221f1c9f9bbf6d772d623fa11ba4619a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE BIDAURRETA/BIDAURRETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDAURRETA%2FBIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9b433d8b0dd40dd619494cb69f93f76bb80a6e0afe9d41bddb484eb854f2d421",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20BIDAURRETA%2FBIDAURRETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "563c3079d2e95fe171967ce876b185ab446527c240b3d54bb57cf2112307e03b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2013,
+          "title": "Vacante Juez de Paz en Bidaurrreta",
+          "sponsor": "AYUNTAMIENTO DE BIDAURRETA",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-juez-de-paz-en-bidaurrreta/webivap00-a2enpleg/es/",
+          "detailSha256": "63af20f73fe35685352462900d5cd842cc0fe498d7edbda34e73af098c454a83",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2013_bidaurreta_juezdepaz/es_def/data/es_r01dpd14250845e9818f9ed01acb88994a187977c",
+          "dataSha256": "07563c6681c3f45027b0afa803ccdb89f905cecd1a3e0dddca0d0b903e3da9b1",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2013/219/19",
+          "bulletinSha256": "eba5aefe55ab176cc3298dceb99a489e8568d269676133ab909f15aa9f5e9a79",
+          "noticeCode": "L1315423",
+          "publishedAt": "2013-11-13",
+          "startDate": "2013-11-13",
+          "endDate": "2013-11-30",
+          "note": "Historical closed Juez de Paz titular and sustituto public-office call, not a municipal staff selection call. Open-data catalog window 13/11/2013-30/11/2013 with a blank vacancies field; BON 2013/219/19 was published 13 November 2013 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Vacante de Juez de Paz\", signed 5 November 2013 by Alcalde-Presidente Antonio Goicoechea Armendáriz, invoking Ley Orgánica 6/1985 del Poder Judicial and Reglamento 3/1995 de los Jueces de Paz; it allows fifteen business days from BON publication to apply at the municipal offices and publishes no selection syllabus or academic/linguistic requirements. The IVAP data XML specifies presencial application at the municipal offices in Bidaurreta, place \"Juez de Paz\", and empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and calendar fields."
+        },
+        {
+          "year": 2026,
+          "title": "Vacantes de juez/a de paz y sustituto/a",
+          "sponsor": "AYUNTAMIENTO DE BIDAURRETA",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/143/57",
+          "bulletinSha256": "e1dfc10651665eab73e68ac78012fc2867733f0978b6f12a130a492e5c4a9b11",
+          "noticeCode": "L2609590",
+          "publishedAt": "2026-07-23",
+          "note": "Historical closed Juez de Paz titular/sustituto public-office call, not a municipal staff selection call and not present in the IVAP open-data catalogue. BON 2026/143/57 was published 23 July 2026 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Vacantes de juez/a de paz y sustituto/a\", signed 2 July 2026 by Alcaldesa Enara Rabina del Río, announces the public call for juez/a de paz titular and sustituto/a with fifteen business days from BON publication to apply at the municipal offices, and publishes no selection syllabus or academic/linguistic requirements. It was found by the ungated organizer search because it is outside the 1.2.2/2.1 employment classification; no current opening is implied."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 0,
+        "municipalTitleResults": 0,
+        "organizerAyuntamientoResults": 0,
+        "organoSearchSha256": "20f9fab21d5daecb7ccf9dde3ca54ef54ef44d6f0daec246a8690bbb4e5c7fba",
+        "organizerAyuntamientoSearchSha256": "ffb23a07dff839fc58de1c239aa409a70ad2057a52ba4b44073d527ad762c6ea",
+        "titleSearchSha256": "1dffb059ba1bc4b556991b8fcf39317c05f42ff9686bf73f2c6d79e4cb635def",
+        "municipalOrganoNotices": [],
+        "municipalTitleNotices": [],
+        "ungatedOrganizerResults": 196,
+        "ungatedOrganizerSearchSha256": "93557417ac9f2a4e82d488c95f915a19b111245e342f8a4cd27da52ffc5f54f2",
+        "ungatedTitleResults": 40,
+        "ungatedTitleSearchSha256": "b2f9cb447892ffd8052a3b051003ca50ba5f0301fe5444b4c5d8020e1580e94b",
+        "relatedNotices": [
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/143/57",
+            "sha256": "e1dfc10651665eab73e68ac78012fc2867733f0978b6f12a130a492e5c4a9b11",
+            "noticeCode": "L2609590",
+            "publishedAt": "2026-07-23",
+            "title": "Vacantes de juez/a de paz y sustituto/a",
+            "note": "Section 2.2 public-office call for Juez de Paz titular/sustituto found by ungated organizer search; historical and closed, not a staff selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/90/46",
+            "sha256": "fae413a144d5e9beb58a34cf7cea02738717d9a9c556efc07d5f4c745f1392a7",
+            "noticeCode": "L2606067",
+            "publishedAt": "2026-05-11",
+            "title": "Aprobación definitiva de la plantilla orgánica 2026",
+            "note": "Definitive approval of the 2026 plantilla orgánica; records a covered Secretario-interventor post in a Servicio Agrupado with Ciriza / Ziritza, Echarri / Etxarri and Etxauri (headed by Etxauri) and is an administrative staff-template notice, not a selection call."
+          }
+        ],
+        "note": "BON pages carry dynamic tokens; SHA-256 values are sampled snapshots. The 1.2.2/2.1 classification searches returned zero notices for organizer BIDAURRETA, organizer AYUNTAMIENTO DE BIDAURRETA and title BIDAURRETA. The ungated title search returned 40 results and the ungated organizer search returned 196; first-page results include BON 2026/143/57 (closed Juez de Paz call, section 2.2, outside the employment classification) and BON 2026/90/46 (2026 plantilla orgánica, not a selection call). The historical 2013 Juez de Paz call recorded in officialHistoricalCalls is BON 2013/219/19 (L1315423) in section 2.2, also outside the 1.2.2/2.1 classification."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2530000",
+      "directorySha256": "c42491682e79225eae4365e044ee45f0e699bbf4e9e9a1306a67359afeeb9d41",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.bidaurreta.es/",
+      "municipalHomepageSha256": "05ce402ae908e458e9591f2bc53b9af1577b4119ea1e059177b64708665ee6e9",
+      "municipalHomepageOutcome": "http-200",
+      "municipalRobotsUrl": "https://www.bidaurreta.es/robots.txt",
+      "municipalRobotsSha256": "58a88e5f802b5f4b1d25134c28e91d135a3c13e2504ff1190500ed4ca6a70b25",
+      "municipalRobotsOutcome": "http-200-allows-public-paths",
+      "municipalSitemapIndexUrl": "https://www.bidaurreta.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "e2ccca2a517c8d63c4e720a8fb48488239408a0f534e709ebf8be01a53041684",
+      "municipalPageSitemapUrl": "https://www.bidaurreta.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "c8ae7a47a966e66b15811a68ae8662097aa629da5c115521ae7b9582daf68d7d",
+      "municipalPostSitemapUrl": "https://www.bidaurreta.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "d88c153ed1e64403fdba45ef69f53408c214b6da2511c4b26d7f72ea9fe82e6b",
+      "municipalEmploymentPageUrl": "https://www.bidaurreta.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "19d65b6c6ccc8ee6d89716c0c198b752b4e540a9131644d8b550053c549ed01d",
+      "municipalEmploymentListingNote": "The municipal home page, sitemap index, page sitemap and post sitemap expose no dedicated reusable employment listing; the listed extraordinary temporary-employment stabilization page shows no visible call details or selection documents.",
+      "electronicOfficeUrl": "https://sedeelectronica.bidaurreta.es/default.aspx",
+      "electronicOfficeOutcome": "http-200",
+      "electronicOfficeHomeSha256": "d60011676b364130a9f896e78fafc209a259101fab126c4be8e915058fa1e89d",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.bidaurreta.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board and linked documents were not requested. The permitted home page returned HTTP 200 and shows latest notice-board summaries dated 22 December 2026 (ordinary session call for 30 December 2026) and 16 December 2026 (definitive jury list), with no staff selection call; dynamic page tokens make the hash a sampled retrieval snapshot."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -37689,7 +37895,9 @@
       "noticeBoardRobotsUrl": "https://sedeelectronica.bidaurreta.es/robots.txt",
       "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
       "note": "The Navarra local-entity registry identifies Bidaurreta as municipality 2530000 and lists www.bidaurreta.es. The municipal home page links to its electronic office; the office home links to the notice board and currently displays a 2027–2028 jury-candidate list, not a staff selection call. All four cited pages returned HTTP 200 with HTTPS verified using the configured CA. The office robots.txt disallows /tablondeanuncios, so the board and its documents were not crawled. Requests for the municipal robots.txt timed out; no unrestricted crawl is inferred. No municipal staff call with official selection documents was verified. No scraper or catalogue record was added. Direct employment coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BIDAURRETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-254",
