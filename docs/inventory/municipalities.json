@@ -30462,16 +30462,17 @@
     "name": "SALDIAS",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31213",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "saldias"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Saldias udalerrirako hamasei babesle-izen zehatzekin: SALDIAS, SALDÍAS, AYUNTAMIENTO DE SALDIAS, AYUNTAMIENTO DE SALDÍAS, SALDIASKO UDALA, SALDÍASKO UDALA, UDALA DE SALDIAS, UDALA DE SALDÍAS, SALDIAS / SALDIAS, SALDÍAS / SALDÍAS, SALDIAS/SALDIAS, SALDÍAS/SALDÍAS, AYUNTAMIENTO DE SALDIAS / SALDIAS, AYUNTAMIENTO DE SALDÍAS / SALDÍAS, AYUNTAMIENTO DE SALDIAS/SALDIAS eta AYUNTAMIENTO DE SALDÍAS/SALDÍAS. Hamasei kontsulta aktiboek eta hamasei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Saldiasi buruzko erregistrorik. BONen 1.2.2/2.1 atalean argitaratzaile SALDIAS bilatzeak 1 ohar eman zuen (Ezkurra, Eratsun eta Saldiasko udalen elkargoaren 2026/169/20 deialdia, ez Saldias bakarra) eta izenburuan SALDIAS bilatzeak 1 (2020ko Función Públicako pertsona baten abizenari erreferentzia egiten dion ohar ez-erlazionatua); ez da Saldiasko udalaren deialdi propiorik egiaztatu. Udal egoitzak /info.0 helbidean birbideratze-begizta du, robots.txt-ek /, /info eta /info.0 baino ez ditu baimentzen, eta ez da HTTPS bidezko udalerriko enplegu-zerrenda bereizi errepikagarririk egiaztatu. `saldias` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Saldias"
     ],
@@ -30485,10 +30486,261 @@
       "error": "Demasiadas redirecciones"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T12:00:28Z",
-      "url": "https://saldias.egoitzaelektronikoa.eus/info.0",
-      "outcome": "official-sede-redirect-loop-group-call-bases-unavailable",
-      "note": "The Navarra directory's Saldias electronic office was checked directly over HTTPS. / redirects to /info, /info to /info.0, and /info.0 redirects to itself (HTTP 302, empty bodies). Its robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only those public entry paths; the notice board was not crawled. BON 2026/169/20 (HTTP 200; HTML SHA-256 d47d3ad757d8b81d09fa736747dce6027e853fa38d77bd6a72221f2abca7380e) announces a temporary auxiliary administrative candidate list by the grouping of Ezkurra, Eratsun and Saldias municipalities, not a Saldias-only call. BON points to eratsun.egoitzaelektronikoa.eus/info.0 for the complete bases, but that office has the same HTTP 302 loop. The complete rules, application deadline, requirements and syllabus could not be verified; no scraper or catalogue record was added. Direct Saldias employment coverage remains pending. The prior single BON catalogue match may refer to this grouping and proves neither a Saldias-only call nor complete coverage or vacancy absence."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "saldias"
+      ],
+      "priorReview": "2026-12-02T12:00:28Z (official-sede-redirect-loop-group-call-bases-unavailable; url https://saldias.egoitzaelektronikoa.eus/info.0; note: The Navarra directory's Saldias electronic office was checked directly over HTTPS. / redirects to /info, /info to /info.0, and /info.0 redirects to itself (HTTP 302, empty bodies). Its robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allows only those public entry paths; the notice board was not crawled. BON 2026/169/20 (HTTP 200; HTML SHA-256 d47d3ad757d8b81d09fa736747dce6027e853fa38d77bd6a72221f2abca7380e) announces a temporary auxiliary administrative candidate list by the grouping of Ezkurra, Eratsun and Saldias municipalities, not a Saldias-only call. BON points to eratsun.egoitzaelektronikoa.eus/info.0 for the complete bases, but that office has the same HTTP 302 loop. The complete rules, application deadline, requirements and syllabus could not be verified; no scraper or catalogue record was added. Direct Saldias employment coverage remains pending. The prior single BON catalogue match may refer to this grouping and proves neither a Saldias-only call nor complete coverage or vacancy absence.)",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by sixteen exact sponsor labels SALDIAS, SALDÍAS, AYUNTAMIENTO DE SALDIAS, AYUNTAMIENTO DE SALDÍAS, SALDIASKO UDALA, SALDÍASKO UDALA, UDALA DE SALDIAS, UDALA DE SALDÍAS, SALDIAS / SALDIAS, SALDÍAS / SALDÍAS, SALDIAS/SALDIAS, SALDÍAS/SALDÍAS, AYUNTAMIENTO DE SALDIAS / SALDIAS, AYUNTAMIENTO DE SALDÍAS / SALDÍAS, AYUNTAMIENTO DE SALDIAS/SALDIAS and AYUNTAMIENTO DE SALDÍAS/SALDÍAS. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 e8fdd70510b9627a4d43c2910ed6e1e1113450bc84e8f9093b6e5e3f0b77d340 and main all-time SHA-256 96f6fc73884d91706e21d2753ce8d0ca91a3eb853d08e490893645d96a8158cc); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring saldias source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Saldias or Saldiasko Udala identity, rejects the separate Agrupación de Ayuntamientos de Ezkurra, Eratsun y Saldías, Ezkurra, Eratsun, Mancomunidad de Servicios Generales de Malerreka, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/saldias.test.ts, and covers only future IVAP-published calls under those sixteen exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains zero rows mentioning Saldias or Saldías. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 1 notice for organizer SALDIAS (sampled SHA-256 11ccd3ed1f697543109ad15281e860b57ee04a28011224d71ae3d4a2c1df8716) and 1 for title SALDIAS (sampled SHA-256 6a9ac677e93c1c7663a988e8aa843ad7fdf2eeb8f79b1ed6040826b748719cdc): the organizer result is BON 2026/169/20 (27 August 2026; sampled SHA-256 243ea6ee1908defd4a0a06f3613d4315e6d2eec151a6656879e0de04cd122ff3; code L2611189), a temporary auxiliary administrative candidate list by the grouping of Ezkurra, Eratsun and Saldías municipalities, not a Saldías-only call; the title result BON 2020/254/26 (sampled SHA-256 fbd8a89fae6d04d76593961e11e5515afa7b30fdb9d339fb3c84ebe9fa0bd0b5; code F2012334) is an unrelated Función Pública court-case resolution that mentions a private individual's surname Saldías. The grouping notice points to eratsun.egoitzaelektronikoa.eus/info.0 for the complete bases, but that office still returns the same HTTP 302 redirect loop. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Saldias as simple municipality 2130000, Basque-speaking zone, Pamplona merindad, NIF P3121300B, 123 inhabitants, Plaza San Juan, s/n, 31747, phone 948615119, email ayto.saldias@cniebla.com, website https://saldias.egoitzaelektronikoa.eus/info.0, mayor Iñigo Zubeldia Tellechea and secretary Mª José Ezkurra Legazkue, plus singular population entity 2130001. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 1ab0e1c0199f58b1ad363e370a53ad04ebb58c1e6f015ec657c284f8d2d2ae2e) and confirms Saldias as a simple municipality with NIF P3121300B, phone 848680866, Plaza San Juan, s/n, email ayto.saldias@cniebla.com, website https://saldias.egoitzaelektronikoa.eus/info.0 and 125 inhabitants. The directory-listed electronic office https://saldias.egoitzaelektronikoa.eus/info.0 still returns HTTP 302 to itself (empty body; redirect loop) and its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allowing only /, /info and /info.0, so the notice board was not crawled. Candidate municipal hosts www.saldias.es and saldias.es were not reachable through the environment's proxy (HTTP 502), and saldias.sedelectronica.es failed TLS hostname validation; no dedicated reusable municipal employment listing under HTTPS was verified, so no municipal-site scraper is added. The prior 2026-12-02 review is preserved in priorReview. Saldias becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "e8fdd70510b9627a4d43c2910ed6e1e1113450bc84e8f9093b6e5e3f0b77d340",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "96f6fc73884d91706e21d2753ce8d0ca91a3eb853d08e490893645d96a8158cc",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e8fdd70510b9627a4d43c2910ed6e1e1113450bc84e8f9093b6e5e3f0b77d340",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "96f6fc73884d91706e21d2753ce8d0ca91a3eb853d08e490893645d96a8158cc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "90d01ec683a9260564cde25f9617f2106cad82454edb48e7846eb11dfc218ebd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "62dd96c4327cb130ab21068ccbd8f16d79ee9fccb272731b035678e3f1fa9682",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4eff1f74f746bd58bae13cc6f513035dfcb965160a96d64201b03e86d0d585e2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0da08870ade804dc0c0a4e59e871d274f490b4ed30f52d86c2b9d4d484ffc367",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "45e4e5da033e81876b6c3ded9c2a9c6f226e23a38cbf357c90b42c6bb038b11c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fadb931382798fb905655d654ec08ecd18113d0e774c3e1d1d54a9d7122a2923",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDIASKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIASKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e9053cde8f5d04db03886e5659046129ed271996b348e675fd8e9da437e2eafd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIASKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5c50e6750a6fed70b4b532acd52af093f5f288204cc8e79da8a02aaa72289b35",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDÍASKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DASKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "835948103e1f608c5f8e0e4c23fb65ef11d26f1f9d387068526b363d3a940ccd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DASKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7b597200ebe32d79ff6e1aab0bb4adb2d3108a597a1ea0784696cad09c46eea3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8a49d2d0554a6601b2667c510d45c097f3cf7a903c3a0bf5a9a69bbc2040b231",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ba1410484082877946d5fa08c082ca0f4edb7ba02f988f4f6a996ad862d04fd8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1507eb60dea3a6bded55cd434ad28072b26b9f761732fdb32842a90c7eb77b26",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "173d80b760b05d60a3a4d42083fa31b77bc7a96543ff5f5ebbc50d322253ffad",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDIAS / SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS%20%2F%20SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a990fa0656acce60a65cb09a1050da3bd4d3292019d143b582923eb780219cd3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS%20%2F%20SALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "683cc950366c2130f4a0e23b9ba379014e4f784af5b62aead2611d25d7633c03",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDÍAS / SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DAS%20%2F%20SALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "da0b3b792a3f5a89f7f0bbd90a6b4e0f7c4dbedf77ec003f0eb64649d8a1634b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DAS%20%2F%20SALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4f0e4b3919c90648bece779dea5463c328ac14db30baaa17f30a373aae8bf023",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDIAS/SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS%2FSALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3b1bddf484debe04af39cf04cd458b5daca47817e741d90d3b13194f9ceb2c4f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS%2FSALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d1920b828b56d6946c2a6795e26066ecbc29c72f549e9c4bfa09d6f11c055c7b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALDÍAS/SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DAS%2FSALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b58a7b064e30ff4bebafec7bbebbd21516f0441e64afc43016ecd5b2949a9a95",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALD%C3%8DAS%2FSALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d5bcf34bfdd6206d7e0fa45cf43b63f31036d60e801fb261cfb1c72acbecbe7d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALDIAS / SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALDIAS%20%2F%20SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "90b6b642eb0894e0df3a2f810d8edf399c29a3c7b62c9fbb407a501e5d9999e4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALDIAS%20%2F%20SALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c1ccceca7a845a95ccaf30538c5f0243c3b10a53c18dd36fdbbecee97c43d49a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALDÍAS / SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALD%C3%8DAS%20%2F%20SALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f8a2e0554543216b287ea6423424846319c11cbde66a9667541ddca6fc7fa7a7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALD%C3%8DAS%20%2F%20SALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e3d5f7723a4b3d9a74e85e83a6bec32e8f670f82e43f2f539b904c49f876112f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALDIAS/SALDIAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALDIAS%2FSALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "234de7f7e50cdeacd30fde146bc2336540a1cc7953f1ff300f266f2beb0a2625",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALDIAS%2FSALDIAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bc9ee934f06d3c8d5626e4bcce8a91fe30d88ea21972eef12480c086c91f22eb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALDÍAS/SALDÍAS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALD%C3%8DAS%2FSALD%C3%8DAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "68941b98756a0232504546540740046fa56ac6324ea6b35d178638ee6a865164",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALD%C3%8DAS%2FSALD%C3%8DAS;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6c99b0fe063d6008cf45c9ccdc9d729867ec78defd98f70b3c44708f1b1aaa0b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 1,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "11ccd3ed1f697543109ad15281e860b57ee04a28011224d71ae3d4a2c1df8716",
+        "titleSearchSha256": "6a9ac677e93c1c7663a988e8aa843ad7fdf2eeb8f79b1ed6040826b748719cdc",
+        "municipalOrganoNotices": [
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/169/20",
+            "sha256": "243ea6ee1908defd4a0a06f3613d4315e6d2eec151a6656879e0de04cd122ff3",
+            "noticeCode": "L2611189",
+            "note": "Grouping of Ezkurra, Eratsun and Saldías municipalities: temporary auxiliary administrative candidate list approved by Resolución 3-2026 of 10 August 2026; points to eratsun.egoitzaelektronikoa.eus/info.0 for complete bases (still redirect loop); not a Saldias-only call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2020,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2020/254/26",
+            "sha256": "fbd8a89fae6d04d76593961e11e5515afa7b30fdb9d339fb3c84ebe9fa0bd0b5",
+            "noticeCode": "F2012334",
+            "note": "Unrelated Función Pública court-case resolution (Resolución 2413/2020) that mentions a private individual's surname Saldías; not a Saldias municipal employment call."
+          }
+        ],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer SALDIAS returned 1 notice (BON 2026/169/20, code L2611189), published by the separate grouping of Ezkurra, Eratsun and Saldías municipalities, not a Saldías-only call. Title search returned 1 unrelated 2020 Función Pública notice mentioning a person surname Saldías."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2130000",
+      "directorySha256": "1ab0e1c0199f58b1ad363e370a53ad04ebb58c1e6f015ec657c284f8d2d2ae2e",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "electronicOfficeUrl": "https://saldias.egoitzaelektronikoa.eus/info.0",
+      "electronicOfficeOutcome": "http-302-self-redirect-loop",
+      "electronicOfficeRobotsUrl": "https://saldias.egoitzaelektronikoa.eus/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt disallows /* except /, /info and /info.0; /info.0 returns HTTP 302 to itself with an empty body, so the notice board was not crawled.",
+      "municipalEmploymentListingNote": "No dedicated reusable Saldias municipal employment listing under HTTPS was verified: the directory-listed electronic office at saldias.egoitzaelektronikoa.eus loops on /info.0 and its robots.txt allows only /, /info and /info.0; candidate hosts www.saldias.es and saldias.es were not reachable through the proxy (HTTP 502) and saldias.sedelectronica.es failed TLS hostname validation. No municipal-site scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -30504,7 +30756,9 @@
         "bon-local"
       ],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SALDIAS,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-214",
