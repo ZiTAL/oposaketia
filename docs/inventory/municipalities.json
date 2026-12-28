@@ -29255,16 +29255,17 @@
     "name": "PUEYO / PUIU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31207",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "pueyo"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Pueyo / Puiu udalerrirako hamabi babesle-izen zehatzekin (PUEYO, PUIU, AYUNTAMIENTO DE PUEYO, AYUNTAMIENTO DE PUIU, PUEYOKO UDALA, PUIUKO UDALA, UDALA DE PUEYO, UDALA DE PUIU, PUEYO / PUIU, PUEYO/PUIU, AYUNTAMIENTO DE PUEYO / PUIU eta AYUNTAMIENTO DE PUEYO/PUIU); hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren bi erregistro historiko ditu: 2025eko zerbitzu anitzetako empleatu/aren plaza bat (AYUNTAMIENTO DE PUEYO, katalogoko tartea 13/03/2025–29/03/2025) eta 2023ko zerbitzu anitzetako lanpostuaren behin-behineko kontratazio-erreserba (AYUNTAMIENTO DE PUEYO, 25/08/2023–14/09/2023); Gazteaukera fitxetan, datu-XMLean eta BON 2025/40/32 (L2502179) eta BON 2023/176/13 (L2311744) iragarkietan egiaztatu dira. 2025eko deialdia itxita dago, Graduado Escolar/FP1 edo baliokidea eskatzen zuen, 30 egun natural BONetik eta 2025eko urriaren 24ko BON 2025/213/39 izendapen-oharrak prozesuaren amaiera baieztatzen du. BONen 1.2.2/2.1 atalean argitaratzaile PUEYO bilatzeak 20 emaitza eman zituen (8 hautaketa/OPE 2023-2025 eta 12 plantilla-organiko ohar zaharrago 2004-2008) eta PUIU bilatzeak 8 emaitza berberak; izenburuan PUEYO bilatzeak 1 emaitza eman zuen (2004ko plantilla-organiko oharra) eta PUIU bilatzeak 0. Udal webgunea (www.pueyo.es) HTTP bidez bakarrik dago eskuragarri eta HTTPSak konexioa berrezartzen du; haren WordPress API publikak 196 post eta 8 orri zerrendatzen ditu, 2023ko udal-deialdiaren oharrak barne, baina ez dago enplegu-kategoria edo enplegu-zerrenda bereizi errepikagarririk eta ez da udal-webgune scraperrik gehitzen. `pueyo` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Pueyo / Puiu"
     ],
@@ -29278,10 +29279,337 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T11:21:50Z",
-      "url": "https://pueyonavarra.es/index.php/noticias?start=3",
-      "outcome": "municipal-call-verified-bases-inaccessible",
-      "note": "The municipal news page was retrieved directly (HTTP 200; SHA-256 9d223dbe5757e012b981c345270fa901d38e215541754752c736e5ecb6987da4). It reports a 2025 competition for one civil-service employee of multiple services and links BON 2025/40/32 as its official notice. The later municipal results page (https://www.pueyonavarra.es/index.php/noticias/166-nombramiento-de-empleado-de-servicios-multiples-de-pueyo; HTTP 200; SHA-256 4d03e2e9efec32152a60bd32b496f7d8af89fadd4d728f348823c70177efce6b) confirms the selection concluded. Direct HTTPS requests for the linked BON bases timed out, so the official bases, requirements, application deadline and syllabus were not verified for import. The directory-listed www.pueyo.es reset the TLS connection; the municipal news site is reachable. No scraper or catalogue call was added; direct coverage remains pending."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "pueyo"
+      ],
+      "priorReview": "2026-12-02T11:21:50Z (municipal-call-verified-bases-inaccessible; url https://pueyonavarra.es/index.php/noticias?start=3): The municipal news page was retrieved directly (HTTP 200; SHA-256 9d223dbe5757e012b981c345270fa901d38e215541754752c736e5ecb6987da4). It reports a 2025 competition for one civil-service employee of multiple services and links BON 2025/40/32 as its official notice. The later municipal results page (https://www.pueyonavarra.es/index.php/noticias/166-nombramiento-de-empleado-de-servicios-multiples-de-pueyo; HTTP 200; SHA-256 4d03e2e9efec32152a60bd32b496f7d8af89fadd4d728f348823c70177efce6b) confirms the selection concluded. Direct HTTPS requests for the linked BON bases timed out, so the official bases, requirements, application deadline and syllabus were not verified for import. The directory-listed www.pueyo.es reset the TLS connection; the municipal news site is reachable. No scraper or catalogue call was added; direct coverage remains pending.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels PUEYO, PUIU, AYUNTAMIENTO DE PUEYO, AYUNTAMIENTO DE PUIU, PUEYOKO UDALA, PUIUKO UDALA, UDALA DE PUEYO, UDALA DE PUIU, PUEYO / PUIU, PUEYO/PUIU, AYUNTAMIENTO DE PUEYO / PUIU and AYUNTAMIENTO DE PUEYO/PUIU. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 9459611be4bcb260946d1ba53960860f3ca449c8931f16edc7bbc1f87a0f9379 and main all-time SHA-256 c786e4c7ae7a8795236a5bbbeff6376c9036fd9973b10eefa7bf92d796067ca9); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring pueyo source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Pueyo / Puiu or Pueyoko/Puiuko Udala identity, rejects the Agrupación de Servicios Administrativos de la Valdorba, Ayuntamiento de Olite / Erriberri, Ayuntamiento de Garínoain, Ayuntamiento de Leoz / Leotz, Ayuntamiento de Orísoain, Mancomunidad de Mairaga, Consorcio de la Zona Media / Zona Mediako Partzuergoa, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/pueyo.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains two historical rows for Ayuntamiento de Pueyo: \"1 plaza empleado/a de servicios múltiples en el Ayuntamiento de Pueyo\" (catalog window 13/03/2025-29/03/2025) and \"Bolsa de empleo: puesto de trabajo de servicios múltiples: Ayuntamiento de Pueyo\" (catalog window 25/08/2023-14/09/2023). The 2025 Gazteaukera detail page (HTTP 200; SHA-256 a56099fd3bef763f3e0247b8648cdff74c68a6870a22f2b363710c304a16c7a3) and official data XML (HTTP 200; SHA-256 e5e4680d63cac1e2a3486e4396474ade8aa2dc547ef84010052c8c8834db1ba9) confirm one funcionarial multiple-services post with minimum Graduado Escolar or first-degree vocational training or equivalent and source BON 40 of 27 February 2025; BON 2025/40/32 (HTTP 200; sampled SHA-256 4b48fb08c759e75d0ab69faaab3323bdd9d9b75d1609c3dd24eb0c9871384d79; notice code L2502179) publishes the full bases: one plaza de empleado de servicios múltiples, level D, turno libre, 30 natural days from the day after BON publication (deadline 29 March 2025), applications in the municipal registry or sede electrónica https://pueyo.sedelectronica.es. BON 2025/28/26 (L2501245) is the 2025 public employment offer; BON 2025/80/33 (L2505285) is the provisional admitted/excluded list; BON 2025/107/21 (L2506544) is the definitive list and exam date; BON 2025/193/61 (L2512115) is the proposed appointment; BON 2025/213/39 (L2513530) is the final appointment, confirming the 2025 selection concluded; all are historical and no catalogue fixture is added. The 2023 Gazteaukera detail page (HTTP 200; SHA-256 9cfcfba498ba8ba3942b9331ef2217d5392781e0695101481b7141400024266d) and data XML (HTTP 200; SHA-256 d42c035104711791cd78045aa7b3b969df5d4eb25c2ab21866e9ecf356f3ac38) confirm the temporary multiple-services candidate-list call with minimum Graduado Escolar and driving licence B and source BON 176 of 24 August 2023; BON 2023/176/13 (HTTP 200; sampled SHA-256 72ec0e42e51237f451ed09960bdf878fbe53b5dfdf24eaaee95ef0f87d1f60b8; notice code L2311744) sets a fifteen-business-day application period from BON publication; BON 2023/64/30 (L2304642) is the 2023 public employment offer; both historical. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 20 historical notices for organizer PUEYO (sampled SHA-256 96b2786155897e92cd9bf202177cc3331cef17d6666a2abaa317511b01f7c879), including eight 2023-2025 selection/public-employment-offer notices and twelve older 2004-2008 plantilla orgánica approvals/modifications; organizer PUIU returned the same eight 2023-2025 notices (sampled SHA-256 1334578276bf9d91ce954eb22195f14c9807642942185008fb50f49a2cbde5b7). Title search PUEYO returned one 2004 plantilla orgánica notice (BON 2004/110/36, L0413024; sampled SHA-256 e5c772a2a3e04595bf07d743b2163ce050f1dc9496aa6fb108164234ba89711f; sampled title-search SHA-256 4a49fd97d7a20a7ea47342fd59b6aa9386aa3c907fe97bbf685e9b98405dc052) and PUIU returned zero (sampled SHA-256 e2847b6f03a148dc7333b812650a888d738f935589e67f7d5d8519421cd416b3); BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Pueyo / Puiu as simple municipality 2070000, Mixta language area, Olite merindad, NIF P3120700D, 360 inhabitants, address La Plaza, 12, 31394, phone/fax 948721022, email pueyo@agrupacionvaldorba.es, website www.pueyo.es, mayor Unai Labat Sánchez and secretary Iosune Olite Azcona, and separately lists singular population entity Pueyo / Puiu 2070001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 1b75a3d6697a68bd7b922880af586767935b4425515c893c77ea7a41cc68b22a) and confirms Pueyo / Puiu as simple municipality with NIF P3120700D, phone 948721022, address La Plaza, 12, 31394, email pueyo@agrupacionvaldorba.es, website www.pueyo.es and 383 inhabitants. The directory-listed municipal site remains HTTP-only: on 2026-12-28 http://www.pueyo.es/ returned HTTP 200 (SHA-256 b261d7053cf415e0a8601cdbe62e1e244962ff74a95089fa93f16bf79e04191d) identifying Ayuntamiento de Pueyo while HTTPS requests to the homepage and robots.txt reset the connection. The HTTP robots.txt returned HTTP 200 (SHA-256 11d342d953ed67d78c28163945e71e455ba31cadd87a9ae81a79f4ed16b7f6fd) and allows public paths. The WordPress posts API returned 196 posts across two pages (page 1 HTTP 200 SHA-256 8f20a9c800a01021c34ebfc4da57ef1238512a8e62f2e1f8d664447776d1bb34; page 2 HTTP 200 SHA-256 85616f34fe4e24f14322f2223f39159c8afd7895e2bfc8a656e635068318dcf3) and the pages API returned 8 pages (HTTP 200; SHA-256 4ad1ab1afaa5940c383c5ebcbc000fed1c437b6cfbf5365477f6398ba9f3b2cc). The WordPress feed is general municipal news with no dedicated employment category: it includes the 2023 municipal employment call posts (post 9136 and later lists/results) and unrelated Agrupación de la Valdorba notices, but not the 2025 call; the older municipal news site https://pueyonavarra.es/index.php/noticias?start=3 (HTTP 200; SHA-256 7e2db48701ce09762ae33129404efbaae5900f2849ff7f609abb95115082d855) and its 166 appointment page (HTTP 200; SHA-256 ede6dcdfbaa197318a914acc51aac94a9ccb4ae89f4d0a03fa89c41c7efab694) confirm the 2025 selection concluded, and that site's robots.txt returned HTTP 404. No dedicated reusable municipal employment listing under HTTPS was verified, so no municipal-website scraper is added. The prior 2026-12-02 review is preserved in priorReview. Pueyo / Puiu becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "9459611be4bcb260946d1ba53960860f3ca449c8931f16edc7bbc1f87a0f9379",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "c786e4c7ae7a8795236a5bbbeff6376c9036fd9973b10eefa7bf92d796067ca9",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "PUEYO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9459611be4bcb260946d1ba53960860f3ca449c8931f16edc7bbc1f87a0f9379",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c786e4c7ae7a8795236a5bbbeff6376c9036fd9973b10eefa7bf92d796067ca9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "707006f29d107d5814c81018670fe30be1b98092ac59cc36f7484b279200b037",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "519e3b6891ebacf0426850569259dfc63b6ff34c5835607ef5e5b5247ee9a252",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PUEYO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b4ae3f880d02b1252d347ba9f09da63d0b30a9ce3112f650997c3e5f3196b649",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUEYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b4e1a5acf97ecd5fb151bfd2f9f6b4a7d00f420fc130e25c3cbd21a71026a772",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "916b09336afee07f0b91a1f01170aa1d47c0589c08b2520d74d721312f0daa8c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "93f4ca82e1373471f5106c19e753e965c8829a7cd9648a7f0261f0419e78e448",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PUEYOKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYOKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ebf057f82f426baa88fbf041b8529bd70cdd727684c7c2ebbc984b052d4ff8e6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYOKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d98e35ec24b4fcf6f1d3d2d4ab98add66230f20918aedfa71f2e2a7eebadfe41",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PUIUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUIUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "87aafc9c061e22259b9a9e97cdb42b00e5c54888f8af1e8c368a8e350449fbec",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUIUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "050bc539d341d94f9313483f39e6ca29238226b9b55eb87f45566da11bbd0082",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE PUEYO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4aad66e345f1d733e0c9ddd093ff107b25d7586770070d86e11d8ba8fb665bf1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20PUEYO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "efe6728911b831db77bbb68bf7acaa2428b5be079a49206838374d8bd3555f76",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20PUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2bffebfaa8c854e41f3c822f905ca1689f7e01b48394c2d7741d9e356f6ceeb2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20PUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f90f013593e6910658df44cad66e6377490cf897e421206fa60d478adf8673c9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PUEYO / PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO%20%2F%20PUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3e2ff571914b67c23fb2ad663fed679b26a1e353d707dfa30c427f6581e80b4b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO%20%2F%20PUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "39087ffafdd3ad4df938281a9976ea4079bd521033c25d0f85a29185bcdaf5e5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "PUEYO/PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO%2FPUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "44161368d30c21a4024c015165ec7208344fb851116f6ff177b27db26a401fbc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO%2FPUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ae6bf03dace2009bd2efeeee7c7644c2f4de76d9e22899d12af7182a57f3d102",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PUEYO / PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUEYO%20%2F%20PUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "db7d5af38470f018d3f64f508278c2ce5215fc4adee045356e8df9cf3f2f4c26",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUEYO%20%2F%20PUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "517b334866d17d29e6ea6d86dd193174da63295ad654b44a90e9a82cb75446a7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE PUEYO/PUIU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUEYO%2FPUIU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2446b718339cd611b22fb3469112ff7489624a9e22ef7e668f4a9ad93b149fd6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20PUEYO%2FPUIU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "904fe10dd066ecdb846f383d83f1fc824cb61b5544629f080a66e701498f5f19",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 2,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2025,
+          "title": "1 plaza empleado/a de servicios múltiples en el Ayuntamiento de Pueyo",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1741846620653/es_def/index.shtml",
+          "detailSha256": "a56099fd3bef763f3e0247b8648cdff74c68a6870a22f2b363710c304a16c7a3",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1741846620653/es_def/data/es_r01dtpd1958e2629ed1a853b8f4246a99aeaf0ef2d",
+          "dataSha256": "e5e4680d63cac1e2a3486e4396474ade8aa2dc547ef84010052c8c8834db1ba9",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/40/32",
+          "bulletinSha256": "4b48fb08c759e75d0ab69faaab3323bdd9d9b75d1609c3dd24eb0c9871384d79",
+          "noticeCode": "L2502179",
+          "publishedAt": "2025-02-27",
+          "startDate": "2025-03-13",
+          "endDate": "2025-03-29",
+          "note": "Historical closed municipal multiple-services call with official bases published in BON 2025/40/32: one funcionarial post, level D, minimum Graduado Escolar/FP1 or equivalent, 30 natural days from BON publication (deadline 29 March 2025); final appointment in BON 2025/213/39 confirms conclusion. Not a catalogue fixture and not a current call."
+        },
+        {
+          "year": 2023,
+          "title": "Bolsa de empleo: puesto de trabajo de servicios múltiples: Ayuntamiento de Pueyo",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1692944843299/es_def/index.shtml",
+          "detailSha256": "9cfcfba498ba8ba3942b9331ef2217d5392781e0695101481b7141400024266d",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1692944843299/es_def/data/es_r01dtpd0018a2b6042231b2dbabafee1b2db89bb42",
+          "dataSha256": "d42c035104711791cd78045aa7b3b969df5d4eb25c2ab21866e9ecf356f3ac38",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/176/13",
+          "bulletinSha256": "72ec0e42e51237f451ed09960bdf878fbe53b5dfdf24eaaee95ef0f87d1f60b8",
+          "noticeCode": "L2311744",
+          "publishedAt": "2023-08-24",
+          "startDate": "2023-08-25",
+          "endDate": "2023-09-14",
+          "note": "Historical closed temporary multiple-services candidate-list call with minimum Graduado Escolar and driving licence B; BON 2023/176/13 sets 15 business days from BON publication. Not a catalogue fixture and not a current call."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 20,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "96b2786155897e92cd9bf202177cc3331cef17d6666a2abaa317511b01f7c879",
+        "titleSearchSha256": "4a49fd97d7a20a7ea47342fd59b6aa9386aa3c907fe97bbf685e9b98405dc052",
+        "puiuOrganoResults": 8,
+        "puiuTitleResults": 0,
+        "puiuOrganoSearchSha256": "1334578276bf9d91ce954eb22195f14c9807642942185008fb50f49a2cbde5b7",
+        "puiuTitleSearchSha256": "e2847b6f03a148dc7333b812650a888d738f935589e67f7d5d8519421cd416b3",
+        "organizerQueries": [
+          {
+            "query": "PUEYO",
+            "results": 20,
+            "sha256": "96b2786155897e92cd9bf202177cc3331cef17d6666a2abaa317511b01f7c879"
+          },
+          {
+            "query": "PUIU",
+            "results": 8,
+            "sha256": "1334578276bf9d91ce954eb22195f14c9807642942185008fb50f49a2cbde5b7"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "PUEYO",
+            "results": 1,
+            "sha256": "4a49fd97d7a20a7ea47342fd59b6aa9386aa3c907fe97bbf685e9b98405dc052"
+          },
+          {
+            "query": "PUIU",
+            "results": 0,
+            "sha256": "e2847b6f03a148dc7333b812650a888d738f935589e67f7d5d8519421cd416b3"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/213/39",
+            "sha256": "f97164243061d125286c14d873f79f7ce4f63c49a1285f2628a8866afdcb235f",
+            "noticeCode": "L2513530",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "Final appointment notice for the 2025 multiple-services call, confirming the selection concluded; not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/193/61",
+            "sha256": "4c5420aca722cd2298f35d7d61453ac0b10f39332161474acb357c326668536b",
+            "noticeCode": "L2512115",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "Proposed appointment for the 2025 call; later final appointment confirms conclusion; not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/107/21",
+            "sha256": "391082a2a311a9ab0cff93a8e3d459b635c9f9950341af553bf709e6b7751491",
+            "noticeCode": "L2506544",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "Definitive admitted/excluded list and exam date for the 2025 call; not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/80/33",
+            "sha256": "c4f113e6557b15577b11d74442fd9da0927185f62dcb5005360efa5db94bea78",
+            "noticeCode": "L2505285",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "Provisional admitted/excluded list for the 2025 call; not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/40/32",
+            "sha256": "4b48fb08c759e75d0ab69faaab3323bdd9d9b75d1609c3dd24eb0c9871384d79",
+            "noticeCode": "L2502179",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "Historical 2025 selection call with full bases: one funcionarial multiple-services post, level D, turno libre, minimum Graduado Escolar/FP1 or equivalent, 30 natural days from BON publication (deadline 29 March 2025), applications in the municipal registry or electronic seat; closed, not a catalogue fixture."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/28/26",
+            "sha256": "73eb1000d87e9bedb6bbe7443e21522d12a75d2e1c7de0c7c3df3a5bbfbebd7a",
+            "noticeCode": "L2501245",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "2025 public employment offer for the same multiple-services post; not the selection call itself."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/176/13",
+            "sha256": "72ec0e42e51237f451ed09960bdf878fbe53b5dfdf24eaaee95ef0f87d1f60b8",
+            "noticeCode": "L2311744",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "Historical 2023 call to constitute a temporary multiple-services candidate list, 15 business days from BON publication; closed, not a catalogue fixture."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/64/30",
+            "sha256": "4fb3d69aaacfc274bef7fc0e2b57346e9ad28f953a0621f7af43c7c9581ee360",
+            "noticeCode": "L2304642",
+            "organizer": "Ayuntamiento de Pueyo / Puiu",
+            "note": "2023 public employment offer; not the selection call itself."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/110/36",
+            "sha256": "e5c772a2a3e04595bf07d743b2163ce050f1dc9496aa6fb108164234ba89711f",
+            "noticeCode": "L0413024",
+            "organizer": "Ayuntamiento de Pueyo",
+            "note": "2004 plantilla orgánica approval; not a selection call."
+          }
+        ],
+        "note": "Sampled 2026-12-28 on https://bon.navarra.es/es/busquedas under classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo. Organizer PUEYO returned 20 notices: 8 selection/public-employment-offer notices from 2023-2025 and 12 older 2004-2008 plantilla orgánica approvals/modifications, which are not selection calls. Organizer PUIU returned the same 8 current bilingual notices. Title PUEYO returned one 2004 plantilla orgánica notice and PUIU returned zero. BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots; no current open municipal selection call was found."
+      },
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2070000",
+      "directorySha256": "1b75a3d6697a68bd7b922880af586767935b4425515c893c77ea7a41cc68b22a",
+      "municipalHomepageUrl": "http://www.pueyo.es/",
+      "municipalHomepageSha256": "b261d7053cf415e0a8601cdbe62e1e244962ff74a95089fa93f16bf79e04191d",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalRobotsUrl": "http://www.pueyo.es/robots.txt",
+      "municipalRobotsSha256": "11d342d953ed67d78c28163945e71e455ba31cadd87a9ae81a79f4ed16b7f6fd",
+      "municipalPostsApiUrl": "http://www.pueyo.es/wp-json/wp/v2/posts?per_page=100&_fields=id,date,link,title,content,categories",
+      "municipalPostsApiSha256": "8f20a9c800a01021c34ebfc4da57ef1238512a8e62f2e1f8d664447776d1bb34",
+      "municipalPostsPage2Sha256": "85616f34fe4e24f14322f2223f39159c8afd7895e2bfc8a656e635068318dcf3",
+      "municipalPostsCount": 196,
+      "municipalPagesApiUrl": "http://www.pueyo.es/wp-json/wp/v2/pages?per_page=100&_fields=id,date,modified,link,title,excerpt,content,parent",
+      "municipalPagesApiSha256": "4ad1ab1afaa5940c383c5ebcbc000fed1c437b6cfbf5365477f6398ba9f3b2cc",
+      "municipalPagesCount": 8,
+      "municipalEmploymentListingNote": "The older municipal news listing https://pueyonavarra.es/index.php/noticias?start=3 (HTTP 200; SHA-256 7e2db48701ce09762ae33129404efbaae5900f2849ff7f609abb95115082d855) and appointment page 166 (HTTP 200; SHA-256 ede6dcdfbaa197318a914acc51aac94a9ccb4ae89f4d0a03fa89c41c7efab694) confirm the 2025 selection concluded; its robots.txt returned HTTP 404, but this is a general news site with no dedicated employment feed. The official directory website http://www.pueyo.es/ is HTTP-only, its HTTPS homepage and robots.txt reset the connection, and its public WordPress feed (196 posts, 8 pages) is general municipal news with no dedicated employment category; it contains the 2023 municipal call posts and unrelated Agrupación de la Valdorba notices but not the 2025 call. No dedicated reusable municipal employment listing under HTTPS was verified, so no municipal-website scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -29295,7 +29623,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.PUEYO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-208",
