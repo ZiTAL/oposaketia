@@ -31,6 +31,7 @@ import {scrapeEspelette} from './scrapers/espelette';
 import {scrapeSaintPalais} from './scrapers/saint-palais';
 import {scrapeGuethary} from './scrapers/guethary';
 import {scrapeGuiche} from './scrapers/guiche';
+import {scrapeHendaye} from './scrapers/hendaye';
 import {scrapeAscain} from './scrapers/ascain';
 import {scrapeMouguerre} from './scrapers/mouguerre';
 import {scrapeBriscous} from './scrapers/briscous';
@@ -809,6 +810,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'urrugne-animators-2027':()=>scrapeUrrugneAnimators2027(client,now),
           guethary:()=>scrapeGuethary(client,now),
           guiche:()=>scrapeGuiche(client,now,warn),
+          hendaye:()=>scrapeHendaye(client,now,warn),
           ascain:()=>scrapeAscain(client,now),
           mouguerre:()=>scrapeMouguerre(client,now),
           briscous:()=>scrapeBriscous(client,now,warn),

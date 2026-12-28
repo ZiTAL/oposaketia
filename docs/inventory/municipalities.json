@@ -60205,7 +60205,7 @@
     "officialCode": "64260",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["hendaye", "emploi-territorial"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -60228,15 +60228,81 @@
       "candidates": []
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28",
       "url": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/",
-      "outcome": "official-employment-page-verified-current-municipal-call-on-aggregate-portals",
+      "outcome": "reusable-official-employment-hub-connected-current-municipal-calls",
+      "robotsUrl": "https://www.hendaye.fr/robots.txt",
+      "robotsSha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7",
       "seasonalCampaignUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/candidature-a-un-emploi-saisonnier/",
+      "seasonalCampaignDeadline": "2026-03-15",
       "censusRoleUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/agent-recenseur/",
       "seasonalAsvpRoleUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/saisonnier-agent-de-surveillance-de-la-voie-publique/",
+      "handiplageRoleUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/candidature-a-un-emploi-saisonnier/fiche-de-poste-referent-handiplage/",
       "verifiedMunicipalCallUrl": "https://www.emploi-territorial.fr/offre/o064261124001271-charge-e-mission-logement",
       "verifiedMunicipalCallDocumentUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-o064261124001271/1796165392/charge(e)-de-mission-logement-commune-d-hendaye-choisir-le-service-public.pdf",
-      "note": "On 2026-12-21, Emploi Territorial identified Commune d'Hendaye as the employer of offer O064261124001271, Chargé(e) de mission Logement, published 2026-11-24 with an application deadline of 2026-12-24. Choisir le service public showed the same reference and deadline and supplied the official offer PDF. This verifies a current municipal vacancy through the already registered aggregate sources, but the municipal Hendaye recrute page does not link that vacancy: its listed offers are CCAS posts, a separate employer. The page also links municipal seasonal roles; the linked application page still limits its 2026 campaign to 15 February–15 March 2026, now closed, and provides no separate vacancy notice or selection bases. The ASVP page has no year-specific application period. The census page retains a 2022 collection reference and conflicts with the parent page on its November deadline. Service civique is not a public-employment call. Direct HTTPS requests to hendaye.fr failed certificate-chain verification during the earlier review; no renewed direct fetch was verified. No reusable municipal vacancy listing or safe dedicated scraper has been established. Aggregate portal presence remains partial evidence, not proof of complete coverage."
+      "historicalCallDeadline": "2026-12-24",
+      "officialEmployerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39403",
+      "officialEmployerFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39403",
+      "officialEmployerOfferCount": 3,
+      "currentOffers": [
+        {
+          "reference": "O064261224000415",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261224000415-directeur-general-services",
+          "title": "Directeur Général des Services (h/f)",
+          "employer": "Commune d’Hendaye",
+          "publishedAt": "2026-12-24",
+          "deadline": "2027-02-05",
+          "postToFillAt": "2027-02-22",
+          "contractType": "Emploi permanent - vacance d'emploi",
+          "grades": [
+            "Attaché hors classe",
+            "Ingénieur hors classe"
+          ],
+          "offerPageSha256": "d90975847c9ef9e6fb71da5be5a0357809f1f56ed8896fe6ee38241f73f3b71c",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261224000415-directeur-general-services",
+          "pdfSha256": "a8ace99fbd0cd347a47e09caf5931ff0ebeaa9d1c425c661fa364bb35c3eb19c"
+        },
+        {
+          "reference": "O064261222000992",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261222000992-charge-e-transition-energetique",
+          "title": "Chargé(e) de Transition Energétique",
+          "employer": "Commune d’Hendaye",
+          "publishedAt": "2026-12-22",
+          "deadline": "2027-01-21",
+          "postToFillAt": "2027-04-01",
+          "contractType": "Emploi permanent - création d'emploi",
+          "grades": [
+            "Technicien",
+            "Technicien principal de 2ème classe",
+            "Technicien principal de 1ère classe"
+          ],
+          "offerPageSha256": "29ffff9d8507d100f30ed1fcb37eca25ac48d035c85ea46103d03496cc97452e",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261222000992-charge-e-transition-energetique",
+          "pdfSha256": "9fc7dcc2e3dc1a5f261525b8804bdaf7a4cada112e89a169d2bd8587ba2881da"
+        },
+        {
+          "reference": "O064261119001018",
+          "offerUrl": "https://www.emploi-territorial.fr/offre/o064261119001018-gestionnaire-commande-publique-financements-projets",
+          "title": "Gestionnaire de la commande publique et financements de projets (h/f)",
+          "employer": "Commune d’Hendaye",
+          "publishedAt": "2026-11-19",
+          "deadline": "2027-01-01",
+          "postToFillAt": "2027-01-01",
+          "contractType": "Emploi permanent - vacance d'emploi",
+          "grades": [
+            "Rédacteur",
+            "Rédacteur principal de 2ème classe",
+            "Rédacteur principal de 1ère classe"
+          ],
+          "offerPageSha256": "4a2c2bb6c19a9285b4a1bfc94c42c7435b27819276fa7bce6132321980d0764b",
+          "pdfUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261119001018-gestionnaire-commande-publique-financements-projets",
+          "pdfSha256": "80bf42aad0b78479edcb062860a55f1e2f2a21d7bf03f52d692c46512443c6e8"
+        }
+      ],
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "priorReview": "2026-12-21 (official-employment-page-verified-current-municipal-call-on-aggregate-portals): On 2026-12-21, Emploi Territorial identified Commune d'Hendaye as the employer of offer O064261124001271, Chargé(e) de mission Logement, published 2026-11-24 with an application deadline of 2026-12-24. Choisir le service public showed the same reference and deadline and supplied the official offer PDF. This verifies a current municipal vacancy through the already registered aggregate sources, but the municipal Hendaye recrute page does not link that vacancy: its listed offers are CCAS posts, a separate employer. The page also links municipal seasonal roles; the linked application page still limits its 2026 campaign to 15 February–15 March 2026, now closed, and provides no separate vacancy notice or selection bases. The ASVP page has no year-specific application period. The census page retains a 2022 collection reference and conflicts with the parent page on its November deadline. Service civique is not a public-employment call. Direct HTTPS requests to hendaye.fr failed certificate-chain verification during the earlier review; no renewed direct fetch was verified. No reusable municipal vacancy listing or safe dedicated scraper has been established. Aggregate portal presence remains partial evidence, not proof of complete coverage.",
+      "note": "Coverage follow-up on 28 December 2026: the municipal site www.hendaye.fr, robots.txt, the Hendaye recrute hub and its linked municipal role pages returned HTTP 200 with the scheduled undici client; the earlier certificate-chain failure was no longer present and robots.txt only disallows /wp-admin/. The hub (WordPress page modified 2 November 2026) has an Offres d'emploi section whose four current links are CCAS posts (aide à domicile, aide-soignante, médecin coordonnateur, agent de maintenance EHPAD Haizpean), a distinct employer excluded from the municipal scraper, plus service civique (volunteer, excluded), spontaneous application (not a call), housing and seasonal pages. The seasonal application page still limits its 2026 campaign to 15 February–15 March 2026 (closed) and publishes no separate selection bases or syllabus; the ASVP page defines a 2–6 month CDD between April and October with six posts, age 18+ and driving licence B but states no application deadline; the agent recenseur page still carries a 2022 collection reference and a relative deadline (30 November, conflicting with the hub link's 24 November) for the following year; the Handiplage profile states a 15 June–13 September 2026 contract and BNSSA but no application deadline. A new recurring hendaye scraper starts at this official hub, follows links under Offres d'emploi and Recrutements saisonniers, accepts only municipal notices, excludes CCAS/EHPAD, service civique, housing, other employers and Emploi Territorial offer links, extracts only explicitly dated deadlines, attaches same-site PDFs with SHA-256 and leaves relative or absent deadlines pending. Running it on 28 December 2026 produced four municipal pages (the expired 2026 seasonal campaign and three role pages without an application deadline), not current open vacancies. The official Emploi Territorial employer listing https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39403 and its RSS feed showed 3 current offers, all employer COMMUNE D'HENDAYE, with official offer pages and PDF exports: O064261224000415, Directeur Général des Services (h/f), published 24 December 2026, deadline 5 February 2027, post to fill 22 February 2027, permanent vacancy, grades attaché hors classe or ingénieur hors classe, open to contractuels under L332-14; O064261222000992, Chargé(e) de Transition Energétique, published 22 December 2026, deadline 21 January 2027, post to fill 1 April 2027, permanent creation, grades technicien, technicien principal de 2ème classe or 1ère classe; and O064261119001018, Gestionnaire de la commande publique et financements de projets (h/f), published 19 November 2026, deadline 1 January 2027, post to fill 1 January 2027, permanent vacancy, grades rédacteur, rédacteur principal de 2ème classe or 1ère classe. Their Emploi Territorial PDFs are job advertisements with no separate selection bases or syllabus; /exportoffres/ is disallowed by the portal's robots.txt for scheduled fetching. The previously verified O064261124001271 Chargé(e) de mission Logement is no longer listed and its 24 December 2026 deadline has passed. CDG 64's assisted-recruitment table showed 7 current offers, none from Hendaye. The already registered departmental emploi-territorial scraper covers current and future Hendaye offers published there, so no duplicate portal scraper or catalogue call was added; the new hub scraper adds municipal-site discovery for future links. The hub may omit offers published only on Emploi Territorial, keyword/structure changes require review, and coverage remains partial."
     },
     "provinceNameInSource": "Hendaye",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
