@@ -21969,16 +21969,17 @@
     "name": "MIRAFUENTES",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31170",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "mirafuentes"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunean ez da udalaren beraren hautaketa-deialdirik identifikatu; 2024ko administrari laguntzailearen deialdian Mendaza, Mirafuentes eta Nazar udalerrien elkartea da deitzailea. Zuzeneko enplegu-estaldura pending dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Mirafuentes udalerrirako zortzi babesle-izen zehatzekin (MIRAFUENTES, AYUNTAMIENTO DE MIRAFUENTES, MIRAFUENTESKO UDALA, UDALA DE MIRAFUENTES, MIRAFUENTES / MIRAFUENTES, MIRAFUENTES/MIRAFUENTES, AYUNTAMIENTO DE MIRAFUENTES / MIRAFUENTES eta AYUNTAMIENTO DE MIRAFUENTES/MIRAFUENTES); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko erregistro historiko bat du (2014ko Juez de Paz titular eta sustitutoaren hautaketa, 2014-07-04–2014-07-21), IVAPeko fitxan, datu-XMLean eta BON 2014/129/51 iragarkian (L1409282) egiaztatua; ez da katalogoko fitxarik gehitu. Katalogoak Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar erakunde bereiziaren 2024ko auxiliar administratiboaren deialdi historikoa ere badu. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak lau iragarki historiko itzuli zituen, guztiak Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar erakunde bereiziarenak (2024ko OPEa, deialdia, proposamen-deialdia eta izendapena), eta izenburuaren eremuak zero. Udal webgunea ez zen eskuragarri 2026-12-28ko berrikuspenean (http eta https konexio-denborak gainditu ziren); aurreko 2026-12-01eko berrikuspenak ez zuen udalaren berezko hautaketa-deialdirik ez zerrenda propio errepikagarririk aurkitu, eta 2024ko talde-deialdia baino ez zuen dokumentatu. `mirafuentes` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Mirafuentes"
     ],
@@ -22004,11 +22005,199 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T20:03:19Z",
-      "url": "https://www.mirafuentes.es/",
-      "outcome": "municipal-site-reviewed-joint-employer-call-only",
-      "note": "The Navarra local-entity registry identifies Mirafuentes as municipality code 1700000 and lists www.mirafuentes.es (HTTP 200; SHA-256 c8a90df3115fe0d6ffab633a9574d39e5ef92d27a0d96887a564bfe01e3ad9f9). The municipal home page (HTTP 200; SHA-256 868f50b0512caffe3726eb7303d2e2a2b9a61dbd2e971d03babb935f15366933) and news index (HTTP 200; SHA-256 82b951d6ba31ace178ab805ef804e23c2bcc71052c32adf6d2f7f512f2eb67ce) contain no identified municipal employment section or call. The site's 'Anuncio BON' page (HTTP 200; SHA-256 cc845051b156b7dd4ea1bddca68497437768426e85fd7a49c2db0e2e9c135886) links a property-valuation notice, not employment. robots.txt on both bare and www hosts returned HTTP 404. BON 2024/152/60 (HTTP 200; SHA-256 7fef3458c2bbf8eb265d3a831e6c9ef9e0ab9b4a7a4e6422acab39cf3f4512fc) contains the official bases for one auxiliary administrative post, but expressly names Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer. It is a historical joint-employer call, not a verified Mirafuentes council call. No municipality-specific scraper or catalogue record was added. Direct coverage remains pending; absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "mirafuentes"
+      ],
+      "priorReview": "2026-12-01T20:03:19Z (municipal-site-reviewed-joint-employer-call-only; url https://www.mirafuentes.es/): The Navarra local-entity registry identifies Mirafuentes as municipality code 1700000 and lists www.mirafuentes.es (HTTP 200; SHA-256 c8a90df3115fe0d6ffab633a9574d39e5ef92d27a0d96887a564bfe01e3ad9f9). The municipal home page (HTTP 200; SHA-256 868f50b0512caffe3726eb7303d2e2a2b9a61dbd2e971d03babb935f15366933) and news index (HTTP 200; SHA-256 82b951d6ba31ace178ab805ef804e23c2bcc71052c32adf6d2f7f512f2eb67ce) contain no identified municipal employment section or call. The site's 'Anuncio BON' page (HTTP 200; SHA-256 cc845051b156b7dd4ea1bddca68497437768426e85fd7a49c2db0e2e9c135886) links a property-valuation notice, not employment. robots.txt on both bare and www hosts returned HTTP 404. BON 2024/152/60 (HTTP 200; SHA-256 7fef3458c2bbf8eb265d3a831e6c9ef9e0ab9b4a7a4e6422acab39cf3f4512fc) contains the official bases for one auxiliary administrative post, but expressly names Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer. It is a historical joint-employer call, not a verified Mirafuentes council call. No municipality-specific scraper or catalogue record was added. Direct coverage remains pending; absence of vacancies is not inferred. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels MIRAFUENTES, AYUNTAMIENTO DE MIRAFUENTES, MIRAFUENTESKO UDALA, UDALA DE MIRAFUENTES, MIRAFUENTES / MIRAFUENTES, MIRAFUENTES/MIRAFUENTES, AYUNTAMIENTO DE MIRAFUENTES / MIRAFUENTES and AYUNTAMIENTO DE MIRAFUENTES/MIRAFUENTES. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 aa08f28c76075499a06f5c35a7c4acc9751f87efe40f6e3ba4a9f886b6530747, main all-time SHA-256 dca870787533411f5bf7b41381b36239781e78aad79defa7686b3b250633297d); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring mirafuentes source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Mirafuentes or Mirafuentesko Udala identity, rejects the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar, Ayuntamiento de Mendaza, Ayuntamiento de Nazar, the Acedo, Asarta, Mendaza and Ubago concejos, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/mirafuentes.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row for the council: \"Convocatoria elección Juez Paz titular y sustituto en Mirafuentes.\", sponsor AYUNTAMIENTO DE MIRAFUENTES, catalog window 04/07/2014-21/07/2014. Its IVAP detail page returned HTTP 200 (SHA-256 09ce9f95ab06c5075c851ac5134ac1f60feeb43fe66091e94102246a0587ec22) and the official data XML returned HTTP 200 (SHA-256 5057854aeab569ef6f95d1454d33ebd13172602d7638e1d09c07ca750aa17562): presencial application at the Ayuntamiento for the office of Juez de Paz titular y sustituto, with empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. BON 2014/129/51 returned HTTP 200 (dynamic page tokens; sampled SHA-256 92743b09e10b3cb1c9e342ab7ff4300c6866aeb5d956120f0559fce299bb69db), published 3 July 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad, titled \"Vacante de Juez de Paz titular y sustituto\", notice code L1409282, signed 25 June 2014 by Alcalde-Presidente Angel Chasco Arzoz and invoking article 101 of Ley Orgánica 6/1985 and article 5 of Reglamento 3/1995; it sets a fifteen-business-day application period from publication at the Ayuntamiento and publishes no selection syllabus or academic/linguistic requirements. This is a historical closed Juez de Paz call, not a municipal staff selection call, so no catalogue fixture is added. The same open-data catalogue returned one separate row naming the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar (\"1 plaza de auxiliar administartivo/a en la Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar\", sponsor the separate grouping, 29/07/2024-25/08/2024); it is not attributed to Mirafuentes council. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 4 historical notices for organizer MIRAFUENTES (sampled organizer SHA-256 9c4bf3dc9db52eb3a34a8d9f3a1f0e3e31098f02294f88dac330cb3c3d857b15), all for the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar: 2024/135/7 (L2409795, 2024 public-employment offer), 2024/152/60 (L2410812, 26 July 2024 concurso-oposición call for one auxiliary-administrative post), 2024/226/37 (L2415460, proposed appointment) and 2024/258/84 (L2417980, appointment), none a current Mirafuentes municipal council selection call; the title search returned 0 results (sampled SHA-256 7eee4613858db587e828142260806c9f5158d62f953468324defda7c1021614a). The historical 2014 Juez de Paz notice is in BON section 2.2 and outside that classification search. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Mirafuentes as simple municipality 1700000, Mixta linguistic zone, Estella merindad, NIF P3117000D, 58 inhabitants, phone 948521013, email aytomirafuentes@hotmail.com and website www.mirafuentes.es, and separately lists the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar 3064100 (NIF P7151181J) and the Mirafuentes singular population entity 1700001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 e8f8f7728fc141163b70a297bbfc2ecf581a379a477c95e92fdf1df33897452d) and confirms Mirafuentes as a simple municipality with NIF P3117000D, address C/Mayor, 16, 31219, phone 948521013, email aytomirafuentes@hotmail.com, website www.mirafuentes.es and 56 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal site and its robots.txt timed out on both http and https and on bare and www hosts (also without the proxy); the prior 2026-12-01 review had retrieved www.mirafuentes.es home page, news index and Anuncio BON page with robots.txt 404, found no municipal employment section or call (the Anuncio BON page linked a property-valuation notice) and recorded that BON 2024/152/60 names the separate grouping as employer. No municipal-website or notice-board scraper is added. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0 while disallowing the notice board; allowed /, /info and /info.0 returned a generic 413-byte \"Sede Electronica Indeterminada\" selection page, so the board was not crawled. The prior 2026-12-01 review is preserved in priorReview. Mirafuentes becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "aa08f28c76075499a06f5c35a7c4acc9751f87efe40f6e3ba4a9f886b6530747",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "dca870787533411f5bf7b41381b36239781e78aad79defa7686b3b250633297d",
+      "ivapSearchVariants": [
+        {
+          "label": "MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "aa08f28c76075499a06f5c35a7c4acc9751f87efe40f6e3ba4a9f886b6530747",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dca870787533411f5bf7b41381b36239781e78aad79defa7686b3b250633297d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2f60f1600c09d93f7dfebd3ea7c26af4510b343c62ab2e017bcaa0b40be7cba0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e41fffb95550d5a6c1d394e6ac32700df89eb7de32d8f2669784e522ee631625",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MIRAFUENTESKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTESKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "42d198e7e84ace3bc26b3550a5a9b15afb8cc4eb2aa99b21df1929aff4b3e99a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTESKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e46dcda1c273f2b1d867682ef30443c853db98b8c51031211811e79618a56ce0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ccdc6abadc392cc01ca915d7172cc451cca140604d9a013ebf639e0c97541b61",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "63ea6796c34e6e4be7b4ca83763f6bfd2cdd5c65feef0b92be6d27fee0a27a28",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MIRAFUENTES / MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES%20%2F%20MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c1ada446d11835131121b33356dbc014e5fe08dccd4f90745151a9b4a7ac2aee",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES%20%2F%20MIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d4d4f97d92a106ba865143833fd3cf066fbfbb26facff35413a45c07c5e284dc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MIRAFUENTES/MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES%2FMIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ecc422b9f070c06427bd3c215ad9d880c8f672b8ab14f24e8d3c77ada7170760",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES%2FMIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3b3304430bbdfbd5960c0418c2a6d28334b3d99c3df33f1f0563c49b28096e34",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MIRAFUENTES / MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MIRAFUENTES%20%2F%20MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "14164ed8edaf76f6fc22ac262869dec530bf732c7a010c9eddb08a04358a0763",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MIRAFUENTES%20%2F%20MIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "630a0631925a87d1583b5297cbffaf84006a100f14af24e7b103c6e1286edfe6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MIRAFUENTES/MIRAFUENTES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MIRAFUENTES%2FMIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c63d3ae4709e939f82ed97dd27b098ee17c42f656bb049bd6cb1c72848a27d7e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MIRAFUENTES%2FMIRAFUENTES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a7145fe534f08293290b43b00b281110176ff1acae6a5d53413b74851389e573",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Convocatoria elección Juez Paz titular y sustituto en Mirafuentes.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-eleccion-juez-paz-titular-y-sustituto-en-mirafuentes/webivap00-a2enpleg/es/",
+          "detailSha256": "09ce9f95ab06c5075c851ac5134ac1f60feeb43fe66091e94102246a0587ec22",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_mirafuentes_jdepaz/es_def/data/es_r01dpd0146fadbac3815862e21e7b41538d2d759a",
+          "dataSha256": "5057854aeab569ef6f95d1454d33ebd13172602d7638e1d09c07ca750aa17562",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/129/51",
+          "bulletinSha256": "92743b09e10b3cb1c9e342ab7ff4300c6866aeb5d956120f0559fce299bb69db",
+          "noticeCode": "L1409282",
+          "publishedAt": "2014-07-03",
+          "startDate": "2014-07-04",
+          "endDate": "2014-07-21",
+          "note": "Historical closed Juez de Paz titular and sustituto call, not a municipal staff selection call. BON 2014/129/51 was published 3 July 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad, signed 25 June 2014 by Alcalde-Presidente Angel Chasco Arzoz, invoking article 101 of Ley Orgánica 6/1985 and article 5 of Reglamento 3/1995, and allows fifteen business days from BON publication to apply at the Ayuntamiento; the IVAP data XML specifies presencial application at the municipality for Juez Paz titular y sustituto, with empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "9c4bf3dc9db52eb3a34a8d9f3a1f0e3e31098f02294f88dac330cb3c3d857b15",
+        "titleSearchSha256": "7eee4613858db587e828142260806c9f5158d62f953468324defda7c1021614a",
+        "municipalOrganoNotices": [
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/258/84",
+            "sha256": "062a9061cf5ad7bce5bff710a9fcbc27ba0e6227ed90a008793bb05b770557cd",
+            "noticeCode": "L2417980",
+            "note": "Published 20 December 2024; appointment notice finalising the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar auxiliary-administrative selection, appointing the successful candidate and ordering publication; it refers to the call published in BON 152 of 26 July 2024 and is not a new call."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/226/37",
+            "sha256": "bf792e2448ced2b6650b6757676f574dff2f4829d1524d3057e58f773811ba06",
+            "noticeCode": "L2415460",
+            "note": "Published 7 November 2024; proposed appointment of the sole candidate who passed the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar auxiliary-administrative concurso-oposición and request for documentation within thirty calendar days; separate grouping process, not a municipal council call."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/152/60",
+            "sha256": "3c4c5ade4e72d8a3c78f6419960a3d641a49ad41061783d68a86d7eb11811131",
+            "noticeCode": "L2410812",
+            "note": "Published 26 July 2024; call and bases approved by Resolución 02/2024 of 19 June 2024 of the presidency of the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar for one full-time auxiliary-administrative post by concurso-oposición; historical grouping call, not a Mirafuentes municipal council call and not current."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/135/7",
+            "sha256": "5c4421d3bfc356b143da7619dfebb57f0169fe930182da42b1aa36c4b7878cad",
+            "noticeCode": "L2409795",
+            "note": "Published 2 July 2024; 2024 public-employment offer (Oferta pública de empleo) of the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar for one auxiliary-administrative post by concurso-oposición, approved by Resolución 01/2024 of 17 June 2024; public-employment-offer notice of a separate grouping, not an open selection call of Mirafuentes council."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The four organizer results are all for the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar (2024 public-employment offer L2409795, 26 July 2024 call L2410812, proposed appointment L2415460 and appointment L2417980), none a current Mirafuentes municipal council selection call; the title search returned zero results. The historical 2014 Juez de Paz call recorded in officialHistoricalCalls is BON 2014/129/51 (L1409282) in section 2.2, outside the 1.2.2/2.1 classification."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1700000",
+      "directorySha256": "e8f8f7728fc141163b70a297bbfc2ecf581a379a477c95e92fdf1df33897452d",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.mirafuentes.es/",
+      "municipalHomepageOutcome": "connection-timeout-2026-12-28-http-and-https-timeout",
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified. On 2026-12-28 https://www.mirafuentes.es/, http://www.mirafuentes.es/, bare hosts and robots.txt timed out (also without the proxy). The prior 2026-12-01 review retrieved www.mirafuentes.es home page, news index and Anuncio BON page with robots.txt 404 and found no municipal employment section or call; its Anuncio BON page linked a property-valuation notice. The 2024 auxiliary-administrative call belongs to the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar, not to Mirafuentes council alone. No separate municipal council call or reusable municipal employment feed is verified, so no municipal-website scraper is added.",
+      "electronicOfficeUrl": "https://mirafuentes.sedelectronica.es/",
+      "electronicOfficeOutcome": "generic-sede-electronica-indeterminada-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://mirafuentes.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt allows only /, /info and /info.0 for general crawlers and disallows the notice board; /, /info and /info.0 returned a generic 413-byte Sede Electronica Indeterminada selection page, so the board was not crawled."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MIRAFUENTES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-171",
