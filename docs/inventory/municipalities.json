@@ -57386,7 +57386,7 @@
     "officialCode": "64527",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["souraide"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -57408,18 +57408,39 @@
     "employmentPageReview": {
       "checkedAt": "2026-12-15",
       "status": "official-municipal-site-in-maintenance",
+      "reviewedAt": "2026-12-28T19:54:36Z",
+      "outcome": "reusable-official-media-feed-connected-historical-souraide-calls",
       "directoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/5a00c221-b9c9-4279-aa4e-0779c7062d9c",
       "municipalSiteUrl": "https://commune-souraide.fr/",
       "municipalSiteSha256": "4ab7e5e1377fa67b56db98073d1704f8d39d3a693b178ac9e147ca0bd538b490",
       "robotsUrl": "https://commune-souraide.fr/robots.txt",
+      "robotsSha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7",
+      "municipalMediaFeedUrl": "https://commune-souraide.fr/wp-json/wp/v2/media?per_page=100&orderby=date&order=desc",
+      "municipalMediaFeedSha256": "98c6a758d237e3cc9af24f67524f735bbcd10f675f9bdcc43f67de67f03cb6d9",
+      "municipalMediaFeedRecordCount": 536,
+      "municipalMediaFeedPageCount": 6,
+      "historicalNoticeUrls": [
+        "https://commune-souraide.fr/wp-content/uploads/2026/01/2026-AVIS-Recrutement-Agent-H-F.jpg",
+        "https://commune-souraide.fr/wp-content/uploads/2024/12/Annonce-CDD-1-mois-cantine.pdf",
+        "https://commune-souraide.fr/wp-content/uploads/2024/10/Avis-recrutement-10-2024.pdf"
+      ],
+      "historicalNoticeSha256": {
+        "2026-AVIS-Recrutement-Agent-H-F.jpg": "7a3555ab673bde7dae601148d081035f945f67523f9b7d438daca7c8b1b87960",
+        "Annonce-CDD-1-mois-cantine.pdf": "33d04f5f33aa9e63b0f49d1b5062b3b4fd8757fa10c694440e6bd073ca5998e3",
+        "Avis-recrutement-10-2024.pdf": "256c5b910011e3a7361f180c2615297255f90229bee3e8819bd899066317607d"
+      },
       "portalOfferUrl": "https://www.emploi-territorial.fr/offre/o064260811000149-agent-interventions-techniques-polyvalent-milieu-rural",
       "portalOfferSha256": "4e9a80cbcb6ca48940f13e65088ebf8de6e9c2f0464259e178822c84ab4b23fb",
       "depublishedOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-des-interventions-techniques-polyvalent-en-milieu-rural-hf---commune-de-sourade-reference-O064260811000149/",
       "unavailablePdfUrl": "https://www.guiche.fr/wp-content/uploads/2026/01/offre_emploi_agent_polyvalent_souraide.pdf",
-      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/",
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "capbEmploymentListingUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "cdgPublicActsUrl": "https://www.cdg-64.fr/le-cdg-64/recueil/",
       "cdgHistoricalVacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13253&t=f&token=ae5a9c8c1b8430ddced7f518acac45988a1d33c7",
-      "coverageFollowupCheckedAt": "2026-12-21",
-      "coverageFollowupNote": "The municipal homepage still serves its maintenance notice. CDG 64's official recruitment table returned HTTP 200 and lists current recruitments with employer, deadline, and linked offer PDFs, but no current row names Souraïde. A search-indexed older CDG 64 recruitment result names a Souraïde peri-school/cleaning post with a 13 February 2026 deadline; that expired row is absent from the live table and its previously indexed Guiche-hosted PDF now returns HTTP 404. CDG 64 explicitly directs readers to Emploi Territorial for the complete departmental offer list. The existing registered Emploi Territorial scraper searches the department 64 listing and filters workplaces in Iparralde, including Souraïde; it does not guarantee every municipal recruitment or original documents. The CDG recruitment table is a possible supplementary discovery source, but no live Souraïde row or accessible Souraïde offer PDF was available to verify a new catalogue call or a municipality-specific scraper in this review. A CDG vacancy-declaration arrêté from March 2025 mentions Souraïde positions; a vacancy declaration is not treated as an application call."
+      "note": "Coverage follow-up on 28 December 2026: the municipal home page still serves its maintenance notice, but robots.txt returned HTTP 200 (SHA-256 9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7) and the official WordPress REST API remained public. The media feed https://commune-souraide.fr/wp-json/wp/v2/media?per_page=100&orderby=date&order=desc returned HTTP 200 (SHA-256 98c6a758d237e3cc9af24f67524f735bbcd10f675f9bdcc43f67de67f03cb6d9) with 536 attachments across 6 pages and exposed previously missed municipal recruitment notices and their original documents. Three official municipal calls were verified: (1) media 7079 uploaded 24 January 2026, image 2026-AVIS-Recrutement-Agent-H-F.jpg (HTTP 200; SHA-256 7a3555ab673bde7dae601148d081035f945f67523f9b7d438daca7c8b1b87960), visually reviewed: LA COMMUNE DE SOURAÏDE RECRUTE UN AGENT POLYVALENT PÉRISCOLAIRE - ENTRETIEN DES LOCAUX (H/F), CDD 19h28 annualisées, adjoints techniques territoriaux, applications due 13 February 2026 at 8:00, post to fill March 2026; (2) media 6256 uploaded 30 December 2024, PDF Annonce-CDD-1-mois-cantine.pdf (HTTP 200; SHA-256 33d04f5f33aa9e63b0f49d1b5062b3b4fd8757fa10c694440e6bd073ca5998e3): Le Maire de Souraïde recherche un Agent de restauration et d'entretien H/F, one-month CDD from 16 January to 16 February 2025, 10 hours per week, applications at the mairie or by email, no explicit deadline; (3) media 6050 and duplicate 6051 uploaded 17 October 2024, PDFs Avis-recrutement-10-2024.pdf and Avis-recrutement-10-2024-1.pdf (HTTP 200; identical SHA-256 256c5b910011e3a7361f180c2615297255f90229bee3e8819bd899066317607d): LA COMMUNE DE SOURAÏDE RECRUTE UN AGENT TECHNIQUE POLYVALENT (H/F), full-time adjoints techniques territoriaux, applications due 11 November 2024 at 8:00, post to fill January 2025, applying through the CDG 64 link. All three are closed historical calls; no separate examination bases or syllabus were verified. A 2023 CAPB PDF media item (2023-PLSP-Agents-polyvalents-Souraide.pdf; SHA-256 c8bc7661394361e1f801577a1a90c68a0847fb4072d06ee1eab684f272708de3) recruits two seasonal pool agents for the Souraïde pool on behalf of the Communauté d'Agglomération Pays Basque and is rejected as another employer; two 267x189 'Offre emploi' PNG icons are not calls. The newly registered souraide scraper reads the official WordPress media feed, filters recruitment titles/slugs, verifies PDF text names the commune, mairie or maire de Souraïde as recruiter and rejects CAPB or other-employer documents, extracts only explicit deadlines, attaches official files with SHA-256 and deduplicates identical documents; image notices are linked by metadata title and minimum size without OCR, so their wording and deadlines require visual review (the 2026 image deadline above was verified visually, not extracted by the scraper). Limitations: media items outside WordPress media, notices whose titles lack recruitment terms, or scanned PDFs without extractable text may be missed; the site redesign may change the API; the departmental emploi-territorial, choisir-public, capb and CDG 64 sources remain separate discovery routes. On 28 December 2026 the official Emploi Territorial department 64 search returned 120 current offers (41 with Iparralde workplaces after filtering) with no Souraïde entry, Choisir le Service Public department 64 returned 214 current offers (49 with Iparralde workplaces) with no Souraïde entry, CAPB published 4 current offers and the CDG 64 assisted-recruitment table 7 current offers, none naming Souraïde; the CDG 64 public acts listing showed no Souraïde entry in its recent orders. No current open Souraïde call, requirements, deadline or syllabus was verified. Coverage remains partial and does not establish absence of vacancies.",
+      "priorReview": "2026-12-21 (official-municipal-site-in-maintenance): The municipal homepage still serves its maintenance notice. CDG 64's official recruitment table returned HTTP 200 and lists current recruitments with employer, deadline, and linked offer PDFs, but no current row names Souraïde. A search-indexed older CDG 64 recruitment result names a Souraïde peri-school/cleaning post with a 13 February 2026 deadline; that expired row is absent from the live table and its previously indexed Guiche-hosted PDF now returns HTTP 404. CDG 64 explicitly directs readers to Emploi Territorial for the complete departmental offer list. The existing registered Emploi Territorial scraper searches the department 64 listing and filters workplaces in Iparralde, including Souraïde; it does not guarantee every municipal recruitment or original documents. The CDG recruitment table is a possible supplementary discovery source, but no live Souraïde row or accessible Souraïde offer PDF was available to verify a new catalogue call or a municipality-specific scraper in this review. A CDG vacancy-declaration arrêté from March 2025 mentions Souraïde positions; a vacancy declaration is not treated as an application call."
     }
   },
   {
