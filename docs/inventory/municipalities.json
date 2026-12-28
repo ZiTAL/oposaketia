@@ -22609,16 +22609,18 @@
     "name": "MORENTIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31174",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "morentin",
+      "morentin-ivap"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalak 2026ko martxoan eta irailean peoiak kontratatzeko bi bando sinatu argitaratu ditu, baina ez dira hautaketa-oinarriak egiaztatu eta egoitza elektronikoa blokeatuta dago. Zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean bi iturri errepikakor ofizial berri konektatu dira Morentin udalerrirako: udal webgunearen WordPress notizen feed publikoa (morentin scraperra) eta IVAPeko enplegu publikoko bilaketa ofiziala zortzi babesle-izen zehatzetarako (morentin-ivap scraperra). Udal webgunearen WordPress APIak 16 ohar ditu (kategoria bakarra: Noticias); azken 365 eguneko zerrendak 6 ohar ditu, tartean bi udal-kontratazio-ohar (2026-03-16ko peoi-mantenimendua eta 2026-09-28ko zerbitzu-anitzeko peoi-kontratazio extraordinarioa), bakoitzak udalaren bando sinatuaren PNG irudia duelarik, eta martxokoak gainera bidezkatutako PDF sinatua WordPress hedabide-liburutegian, oharrean estekatu gabe. Oharrek Nafarroako Enplegu Zerbitzuari egindako eskaera eta inskripzio-data adierazten dituzte, ez hautaketa-oinarriak edo eskaera-epe egiaztatua. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe; beraz, ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. BONen 1.2.2/2.1 atalean argitaratzaile MORENTIN bilatzeak 14 iragarki historiko itzuli zituen (10 Morentin udalerriko 2004-2009 plantilla organikoaren onarpenak, ez deialdiak; 4 Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin erakunde bereiziarenak); izenburuan MORENTIN bilatzeak 2 iragarki eman zituen, bat Mancomunidadarena eta bat Lurralde Antolamenduko foru agindua. Euskadiko enplegu publikoko datu irekien katalogoak ez du Morentini buruzko erregistrorik. Udalaren egoitza elektronikoak HTTP 403 itzuli du (Cloudflare), robots.txt fitxategiak bide publikoak baimentzen baditu ere. morentin eta morentin-ivap scraperrak gehitu eta scripts/recurring-sources.ts fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Morentin"
     ],
@@ -22644,15 +22646,352 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://www.morentin.es/",
-      "outcome": "municipal-hiring-notices-found-selection-documents-unverified",
-      "note": "The Navarra local-entity registry identifies Morentin as a simple municipality, code 1740000, and lists www.morentin.es (HTTP 200; SHA-256 6a0d7bfe1c053a3badfb26ef63deb35d3a1a6f10d463b86b116c88fb9d3133fe). The municipal home page (HTTP 200; SHA-256 09a9e3f07b4951dda91ac6257766ab9bfc788018fc1122662df3a039306e095d) links two municipal hiring posts, dated 16 March and 28 September 2026 (HTTP 200; SHA-256 16e9426b38efd9c229c68a782ee32fed5ccbf3149863c0e9f51d4341b56d005c and 1798bf538143db9a1ca61bd0e9fc91085f1fd6493ce884af05bb337c9a32dfbf). Their embedded, signed town-hall notice images were retrieved with a same-site Referer (HTTP 200; SHA-256 b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc and 8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8). They describe a prospective one-person, full-time, one-year temporary multi-service worker hiring through a request to the Navarra employment service for registered unemployed people. The March notice asks interested people to be registered before 20 March; the September notice says before 9 October. These are employment-service registration dates, not verified application deadlines. Neither post links selection bases, an application form, or a syllabus. The linked electronic office returned HTTP 403 (Cloudflare); its robots.txt allows public paths, while municipal robots.txt returned HTTP 404. The notices establish municipal hiring intent, but do not verify a complete public selection call and its official selection documents. No scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate.",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.morentin.es/index.php?rest_route=/wp/v2/posts",
+      "officialEmploymentSourceUrl": "https://www.morentin.es/index.php?rest_route=/wp/v2/posts",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "morentin",
+        "morentin-ivap"
+      ],
+      "priorReview": "2026-12-02 (municipal-hiring-notices-found-selection-documents-unverified; url https://www.morentin.es/): The Navarra local-entity registry identifies Morentin as a simple municipality, code 1740000, and lists www.morentin.es (HTTP 200; SHA-256 6a0d7bfe1c053a3badfb26ef63deb35d3a1a6f10d463b86b116c88fb9d3133fe). The municipal home page (HTTP 200; SHA-256 09a9e3f07b4951dda91ac6257766ab9bfc788018fc1122662df3a039306e095d) links two municipal hiring posts, dated 16 March and 28 September 2026 (HTTP 200; SHA-256 16e9426b38efd9c229c68a782ee32fed5ccbf3149863c0e9f51d4341b56d005c and 1798bf538143db9a1ca61bd0e9fc91085f1fd6493ce884af05bb337c9a32dfbf). Their embedded, signed town-hall notice images were retrieved with a same-site Referer (HTTP 200; SHA-256 b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc and 8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8). They describe a prospective one-person, full-time, one-year temporary multi-service worker hiring through a request to the Navarra employment service for registered unemployed people. The March notice asks interested people to be registered before 20 March; the September notice says before 9 October. These are employment-service registration dates, not verified application deadlines. Neither post links selection bases, an application form, or a syllabus. The linked electronic office returned HTTP 403 (Cloudflare); its robots.txt allows public paths, while municipal robots.txt returned HTTP 404. The notices establish municipal hiring intent, but do not verify a complete public selection call and its official selection documents. No scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. Two previously missed reusable official listings are connected for Morentin. First, the official municipal WordPress site now exposes its public posts feed at https://www.morentin.es/index.php?rest_route=/wp/v2/posts (the pretty /wp-json/wp/v2/posts path returns HTTP 404 because permalinks are disabled). The municipal home page returned HTTP 200 (SHA-256 1d7db71fd411f5ec7ccf153a7843aa6d5fb2b5d88a9b7ffb9abbd380191672b1) and robots.txt returned HTTP 404 (SHA-256 c4b07931b3fc37bc80d56a367783e7fa7c04ced4befec7f57ed079c38c960400). The WordPress posts API returned HTTP 200 (SHA-256 e64d37dc75a8b17cf78a12a7fbfb66f131454fe6ca2df283cd954fc246b6900f) with 16 posts, all in the single Noticias category (categories API SHA-256 6c51bcdbc6ebfa661ef8ca659ba0617b3b017bdcc77c639befc6cec15f68a42e; one category, id 1, count 16); pages API returned 18 pages (SHA-256 4990e1b3ffe5db662d38b2256dc98afef4ca9b7c074a6f00742220149988a3de) and media API 98 items (SHA-256 a90d70e3fb3838f75030edf360aaf6b2623d7b67a17cfe17923697a781125148). The rolling 365-day posts snapshot (https://www.morentin.es/index.php?rest_route=%2Fwp%2Fv2%2Fposts&per_page=100&after=2025-12-28T00:00:00&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent; HTTP 200; SHA-256 3aeca42f7d253153432918f75dc9b5fb6688a9b2affa290e255d5df52021aa9b) contains 6 posts, including two verified municipal employment notices: post 535 published 2026-09-28 (CONTRATACIÓN EXTRAORDINARIA DE PEÓN DE SERVICIOS MÚLTIPLES (MANTENIMIENTO DE EDIFICIOS Y ESPACIOS PUBLICOS); content SHA-256 39d4164ad677299c40cc576755912f416a322aa109d41fc275e92259e497c1e0) and post 506 published 2026-03-16 (CONTRATACION PEON DE MANTENIMIENTO DE EDIFICIOS Y ESPACIOS PUBLICOS; content SHA-256 a37db24ebe086fecfd1d95a01b2c67f4ca56163822afcc4b6bd528b3928cdc62). Both posts embed a signed municipal notice image on www.morentin.es: September https://www.morentin.es/wp-content/uploads/2026/09/BANDO-OFERTA-PEONES.png (HTTP 200; SHA-256 8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8) and March https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES-1.png (HTTP 200; SHA-256 b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc). The WordPress media library also exposes an unlinked text-searchable signed March PDF at https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES.pdf (HTTP 200; media attachment 504 metadata SHA-256 52a1c4b3e07ca5a096a598288a3e81fbf48c0d631e7ba9bdcb13ccb7af26bcf7; PDF SHA-256 52909473b88949d782bbf10e7be67bf5a718599f723d3fd39b34c8f2c597e9a4; one page, signed 12 March 2026 by Alcaldesa Ana Ormaeche Ormaechea, NIF P3117400F). It describes an extraordinary temporary full-time one-year multi-service peon / building-and-public-space maintenance hiring funded through Navarra local-entity employment grants; the council says it will request a list of unemployed jobseekers registered in the occupation MANTENEDOR DE EDIFICIOS Y ESPACIOS PUBLICOS from the Servicio Navarro de Empleo and asks interested people to be registered with the service before 20 March. The September signed image notice describes the same prospective one-person full-time one-year temporary multi-service worker hiring and asks interested people to be registered before 9 October. Those dates are employment-service registration dates, not verified application deadlines; neither post links selection bases, an application form or a syllabus. These notices establish municipal hiring intent and are preserved as verified calls with pending deadline, but do not verify a complete public selection call with official selection documents. The recurring morentin source reads only the official WordPress posts feed in a rolling 365-day window (up to five pages of 100), accepts only employment notices of the Ayuntamiento de Morentin, rejects Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin, Mancomunidad de Personal de Aberin-Arellano-Morentin, mancomunidades, agrupaciones, concejos and other separate entities, preserves post titles and same-origin notice images/PDFs under /wp-content/uploads, verifies each image/PDF by HTTPS and SHA-256, never infers a deadline or qualification from an image notice, and is registered in scripts/recurring-sources.ts with focused tests in tests/morentin.test.ts. It does not cover posts older than the 365-day window, the electronic notice board, BON, IVAP or BOE-only calls, or complete municipal employment coverage. Second, a previously missed reusable official listing is the IVAP public-employment search filtered by eight exact sponsor labels MORENTIN, AYUNTAMIENTO DE MORENTIN, MORENTINGO UDALA, UDALA DE MORENTIN, MORENTIN / MORENTIN, MORENTIN/MORENTIN, AYUNTAMIENTO DE MORENTIN / MORENTIN and AYUNTAMIENTO DE MORENTIN/MORENTIN. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 18c6eccf7cd9bf91e8eb04c315619c077c3028bfe3be07168f48ab543e5c7ea3, main all-time SHA-256 87b0d639cb571c774ae30cd53eaf028a8c4cb437483e30f4e0fb7bf72427af0c); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring morentin-ivap source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Morentin or Morentingo Udala identity, rejects Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin, Mancomunidad de Personal de Aberin-Arellano-Morentin, Aberin, Arellano, Izaga, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and tested in tests/morentin.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains zero rows mentioning Morentin and zero separate-entity rows attributed to the council. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 14 historical notices for organizer MORENTIN (sampled organizer SHA-256 76383c26f8ec535986259a32bf88d3f29feb388f7e5afc4d4156844bd44dc1c6) and 2 for title MORENTIN (sampled title SHA-256 4e57cf1625df7c300b58c956aa3dfb0d2dad9c7e25e524a79106db083b27a6e3). The 14 organizer results comprise 10 historical Ayuntamiento de Morentin plantilla orgánica approvals/initial notices from 2004-2009 (staffing plans, not selection calls) and 4 notices of the separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin (2022-2024 offer, stabilization call, correction and appointment), recorded in bonSearch.municipalOrganoNotices with sampled page hashes; none is a current municipal selection call. The 2 title results are the separate Mancomunidad 2022 notice and an unrelated 2023 territorial-landscape order affecting the municipality; the 2026 municipal hiring notices were not published in BON. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Morentin as simple municipality 1740000, non-Vascophone, Estella merindad, NIF P3117400F, 107 inhabitants, address C/ De los Fueros, 7, 31264, phone 948527052, email ayuntamiento@morentin.es and website www.morentin.es; it also lists the separate Mancomunidad de Personal de Aberin-Arellano-Morentin (NIF P3118925A). The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 838f1cb7af3475174063a2928bc79c91ac2b11dee01e8b1802701c6a1aa7d93e) and confirms municipality 1740000, NIF P3117400F and website www.morentin.es. The linked electronic office https://morentin.tecsoluciones.es/sede-portal/home returned HTTP 403 (Cloudflare; SHA-256 eede71eb18e29c14364c8e26a0fabf799feca4534b81c5b54478061a02de9791); its robots.txt returned HTTP 200 (SHA-256 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add) and allows public paths for User-agent: *, but the portal home remains blocked so its notice board was not crawled. The prior 2026-12-02 review is preserved in priorReview. Morentin becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "municipalHomepageUrl": "https://www.morentin.es/",
+      "municipalHomepageSha256": "1d7db71fd411f5ec7ccf153a7843aa6d5fb2b5d88a9b7ffb9abbd380191672b1",
+      "municipalHomepageOutcome": "http-200-https-accessible-2026-12-28",
+      "municipalRobotsUrl": "https://www.morentin.es/robots.txt",
+      "municipalRobotsHttpStatus": 404,
+      "municipalRobotsSha256": "c4b07931b3fc37bc80d56a367783e7fa7c04ced4befec7f57ed079c38c960400",
+      "municipalPostsApiUrl": "https://www.morentin.es/index.php?rest_route=/wp/v2/posts&per_page=100",
+      "municipalPostsApiSha256": "e64d37dc75a8b17cf78a12a7fbfb66f131454fe6ca2df283cd954fc246b6900f",
+      "municipalPostCount": 16,
+      "municipalCategoriesApiUrl": "https://www.morentin.es/index.php?rest_route=/wp/v2/categories&per_page=100",
+      "municipalCategoriesApiSha256": "6c51bcdbc6ebfa661ef8ca659ba0617b3b017bdcc77c639befc6cec15f68a42e",
+      "municipalCategoryCount": 1,
+      "municipalNoticeCategoryId": 1,
+      "municipalNoticeCategoryName": "Noticias",
+      "municipalPagesApiUrl": "https://www.morentin.es/index.php?rest_route=/wp/v2/pages&per_page=100",
+      "municipalPagesApiSha256": "4990e1b3ffe5db662d38b2256dc98afef4ca9b7c074a6f00742220149988a3de",
+      "municipalPageCount": 18,
+      "municipalMediaApiUrl": "https://www.morentin.es/index.php?rest_route=/wp/v2/media&per_page=100",
+      "municipalMediaApiSha256": "a90d70e3fb3838f75030edf360aaf6b2623d7b67a17cfe17923697a781125148",
+      "municipalMediaCount": 98,
+      "listingWindowDays": 365,
+      "listingSnapshotUrl": "https://www.morentin.es/index.php?rest_route=%2Fwp%2Fv2%2Fposts&per_page=100&after=2025-12-28T00:00:00&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "listingSnapshotSha256": "3aeca42f7d253153432918f75dc9b5fb6688a9b2affa290e255d5df52021aa9b",
+      "listingSnapshotCount": 6,
+      "verifiedCalls": [
+        {
+          "id": 535,
+          "publishedAt": "2026-09-28",
+          "title": "CONTRATACIÓN EXTRAORDINARIA DE PEÓN DE SERVICIOS MÚLTIPLES (MANTENIMIENTO DE EDIFICIOS Y ESPACIOS PUBLICOS)",
+          "url": "https://www.morentin.es/?p=535",
+          "postContentSha256": "39d4164ad677299c40cc576755912f416a322aa109d41fc275e92259e497c1e0",
+          "deadline": null,
+          "status": "Pendiente de confirmar",
+          "documents": [
+            {
+              "url": "https://www.morentin.es/wp-content/uploads/2026/09/BANDO-OFERTA-PEONES.png",
+              "kind": "guia",
+              "mediaType": "image/png",
+              "sha256": "8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8"
+            }
+          ],
+          "note": "Signed municipal notice image embedded in the post: prospective one-person, full-time, one-year temporary multi-service worker hiring through a request to the Servicio Navarro de Empleo; asks interested people to be registered with the service before 9 October. The date is an employment-service registration date, not a verified application deadline; no selection bases, application form or syllabus are linked."
+        },
+        {
+          "id": 506,
+          "publishedAt": "2026-03-16",
+          "title": "CONTRATACION PEON DE MANTENIMIENTO DE EDIFICIOS Y ESPACIOS PUBLICOS",
+          "url": "https://www.morentin.es/?p=506",
+          "postContentSha256": "a37db24ebe086fecfd1d95a01b2c67f4ca56163822afcc4b6bd528b3928cdc62",
+          "deadline": null,
+          "status": "Pendiente de confirmar",
+          "documents": [
+            {
+              "url": "https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES-1.png",
+              "kind": "guia",
+              "mediaType": "image/png",
+              "sha256": "b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc"
+            }
+          ],
+          "unlinkedMediaUrl": "https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES.pdf",
+          "unlinkedMediaSha256": "52909473b88949d782bbf10e7be67bf5a718599f723d3fd39b34c8f2c597e9a4",
+          "unlinkedMediaMediaId": 504,
+          "unlinkedMediaMetadataSha256": "52a1c4b3e07ca5a096a598288a3e81fbf48c0d631e7ba9bdcb13ccb7af26bcf7",
+          "unlinkedMediaPages": 1,
+          "note": "Signed municipal notice image embedded in the post, plus an unlinked one-page text-searchable signed PDF in the WordPress media library. PDF signed 12 March 2026 by Alcaldesa Ana Ormaeche Ormaechea (NIF P3117400F): extraordinary temporary full-time one-year multi-service peon / building-and-public-space maintenance hiring funded through Navarra local-entity employment grants; the council will request a list of unemployed jobseekers registered in the occupation MANTENEDOR DE EDIFICIOS Y ESPACIOS PUBLICOS from the Servicio Navarro de Empleo and asks interested people to be registered before 20 March. The date is an employment-service registration date, not a verified application deadline; no selection bases, application form or syllabus are published."
+        }
+      ],
+      "municipalEmploymentListingNote": "The official municipal WordPress REST API at https://www.morentin.es/index.php?rest_route=/wp/v2/posts is a reusable public posts feed (16 posts, single Noticias category) and the recurring morentin scraper reads a rolling 365-day window of up to five pages, filters municipal employment notices, rejects separate entities, preserves and SHA-256-verifies same-origin notice images/PDFs, and does not infer deadlines or qualifications from images. It does not cover posts outside the 365-day window, the electronic notice board, BON, IVAP or BOE-only calls, or complete municipal employment coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "18c6eccf7cd9bf91e8eb04c315619c077c3028bfe3be07168f48ab543e5c7ea3",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "87b0d639cb571c774ae30cd53eaf028a8c4cb437483e30f4e0fb7bf72427af0c",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "18c6eccf7cd9bf91e8eb04c315619c077c3028bfe3be07168f48ab543e5c7ea3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "87b0d639cb571c774ae30cd53eaf028a8c4cb437483e30f4e0fb7bf72427af0c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b88efd074fd0b7088b4b670ffcfb6068943b95cd7d10dab2b6b0aebd9531b733",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0d1522cd1dbe70363e07e47649c0c3cd94f441e2866c9490a9f88920ef78343f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MORENTINGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTINGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "47c23b91be46b5220a0361cc605ae410541e878b633e889de125a55afa277dd0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTINGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8f83e49318933cd95743f1eae9008eaabe0e7d0398ebf3219c32d107b76fdc7e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4394e6d1c47920d73adcc21d71bb7fd7013ae384ccf68be6ad2dcd5277343fa8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "73abe97ca9ae2c5be027dd145843638b9ebd00a12103ed8ae4f6b11cebac4993",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MORENTIN / MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN%20%2F%20MORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "621d7f8432101f1265bd79653b0518915e4aa719dc810747826fed95e4d5dc82",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN%20%2F%20MORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "78cf978875989e2eed8e9523d45f0b5559be00f0bb559add9f55dba4ccb9862e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MORENTIN/MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN%2FMORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "dc8771e821bc8c868c8bd89588599385d99a77b2226f5d7244ff24f5f5a0abc0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MORENTIN%2FMORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "60fe611a3dda3205fea0a7f2224974c47f849dd3c72b3f0fec52a9acbe8c2ef6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MORENTIN / MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MORENTIN%20%2F%20MORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2b3b90ba282c77b2b0076dc0036a6e2aa8e86de636435305a129d81f2b59878c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MORENTIN%20%2F%20MORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "89c395f45f4ab4b30b58ec539c841222eed2d7aa37bab9f4c29bfdb3fda26722",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MORENTIN/MORENTIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MORENTIN%2FMORENTIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fdcb40b42c48b4217ad105206187a1df7300a7f70dba1990544645778870610c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MORENTIN%2FMORENTIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "14e3d76f6bf6d392472cd2e5745546a453e8da89c0f0e1a2350cc1ec300ce5f7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 14,
+        "municipalTitleResults": 2,
+        "organoSearchSha256": "76383c26f8ec535986259a32bf88d3f29feb388f7e5afc4d4156844bd44dc1c6",
+        "titleSearchSha256": "4e57cf1625df7c300b58c956aa3dfb0d2dad9c7e25e524a79106db083b27a6e3",
+        "municipalOrganoNotices": [
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/20/59",
+            "sha256": "f4352d2cad3f8352a4a0ccbcb54a5ed0cb68baf0ebdf536a462d49c5c19984b4",
+            "noticeCode": "L2400627",
+            "organizer": "MANCOMUNIDAD DE AYUNTAMIENTOS DE ABERIN, ARELLANO Y MORENTIN",
+            "note": "Separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin notice, not a Morentin municipality call. Appointment for the separate Mancomunidad 2022 stabilization process; historical appointment notice, not a municipal council call."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/83/17",
+            "sha256": "b1fcdb5168a7b645bab2ca5c213dd4e0d73af16290b597e9dc587434401a01bf",
+            "noticeCode": "L2305703",
+            "organizer": "MANCOMUNIDAD DE AYUNTAMIENTOS DE ABERIN, ARELLANO Y MORENTIN",
+            "note": "Separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin notice, not a Morentin municipality call. Error correction for the separate Mancomunidad 2022 stabilization call; historical notice, not a new call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/243/30",
+            "sha256": "34bf02b8ac58ed4983fcb6c6e97a002a7aa3d1ca4f16fabdd8194af2f3f306da",
+            "noticeCode": "L2215940",
+            "organizer": "MANCOMUNIDAD DE AYUNTAMIENTOS DE ABERIN, ARELLANO Y MORENTIN",
+            "note": "Separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin notice, not a Morentin municipality call. Extraordinary stabilization concurso de méritos call of the separate Mancomunidad for auxiliary-administrative level D posts; historical closed call, not a municipal council call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/100/57",
+            "sha256": "e7ec8ea10b077d659d44c40360a654729558873bf737897b0596055ef5e6471a",
+            "noticeCode": "L0707291",
+            "organizer": "MANCOMUNIDAD DE AYUNTAMIENTOS DE ABERIN, ARELLANO Y MORENTIN",
+            "note": "Separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin notice, not a Morentin municipality call. Public employment offer for 2022 (one level D auxiliary-administrative post); offer, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/72/70",
+            "sha256": "4ef1c98b7e2eb9ed3448ffcddf486a01726baf6031a0e9b48d6f4d2660bf6070",
+            "noticeCode": "L0915816",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Definitive approval of the 2008 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/43/33",
+            "sha256": "bc8bf358d8c53d98f8e68ed47c5f6e51bb19c23ad25143bef566ac1ea94e9df4",
+            "noticeCode": "L0910887",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Initial approval of the 2009 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/56/43",
+            "sha256": "5f0c019db9ca40e694f7190d87e46564cedc4b7bce1386386d362189161f7db8",
+            "noticeCode": "L0805879",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Definitive approval of the 2008 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/30/32",
+            "sha256": "33bab66edfedc22d496bae0de1d23ca733462697946f064b59f46518ad095d2c",
+            "noticeCode": "L0802435",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Initial approval of the 2008 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/66/57",
+            "sha256": "51d6b17ecaaf894358154aee81b04e3f8e09fcc834cf4690d26f1d661f6fc977",
+            "noticeCode": "L0707291",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Definitive approval of the 2007 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/60",
+            "sha256": "639252e269572c355f046096a04c5326358452dea3294567d125a496e5083cbd",
+            "noticeCode": "L0704091",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Initial approval of the 2007 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/56/55",
+            "sha256": "c3cb0bbbed473cd52f65f99ff8b9b50134dc9166e44920a4b149d2e7d66735fb",
+            "noticeCode": "L0606707",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Definitive approval of the 2006 plantilla orgánica; register/staffing notice, not a call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/34/45",
+            "sha256": "77c9bcead7aa7994abb16caa4aa8d346377afb88dab0375892b72426e2597882",
+            "noticeCode": "L0603241",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Initial approval notice for the 2006 plantilla orgánica (the notice text names Ayuntamiento de Aberin, while BON lists organizer MORENTIN); register/staffing notice, not a call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/44/35",
+            "sha256": "90fe68cb34a4ef63ae7ef873730a8179df473652577351731763e03b65a2683b",
+            "noticeCode": "L0503633",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Plantilla orgánica year 2005 and nominal list of funcionarios; register/staffing notice, not a call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/44/34",
+            "sha256": "fd29d28464b4d6e1a6d9713dc845bb644114c2ed42d371785b8f96427e475add",
+            "noticeCode": "L0402699",
+            "organizer": "MORENTIN",
+            "note": "Historical Ayuntamiento de Morentin plantilla orgánica approval (staffing plan), not a selection call. Plantilla orgánica year 2004 and nominal list of funcionarios; register/staffing notice, not a call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/243/30",
+            "sha256": "34bf02b8ac58ed4983fcb6c6e97a002a7aa3d1ca4f16fabdd8194af2f3f306da",
+            "noticeCode": "L2215940",
+            "note": "Separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin stabilization call; title contains Morentin as part of the separate entity name, not a municipal council call."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/72/7",
+            "sha256": "f73c76f25f1813793c27855654cfba98cfc60de202fb954f858b93522e109555",
+            "noticeCode": null,
+            "note": "Orden Foral 72E/2023 on the Plan de Conjunto del Paisaje Singular Montejurra, which lists Morentin among affected municipalities; territorial-landscape notice, not an employment call."
+          }
+        ],
+        "note": "BON search pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The 14 organizer results are 10 historical Ayuntamiento de Morentin plantilla orgánica notices (2004-2009, staffing plans, not selection calls) and 4 notices of the separate Mancomunidad de Ayuntamientos de Aberin, Arellano y Morentin (2022-2024 offer, stabilization call, correction and appointment). The 2 title results are that separate Mancomunidad notice and an unrelated 2023 territorial-landscape order. No current municipal selection call is verified in BON."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1740000",
+      "directorySha256": "838f1cb7af3475174063a2928bc79c91ac2b11dee01e8b1802701c6a1aa7d93e",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "electronicOfficeUrl": "https://morentin.tecsoluciones.es/sede-portal/home",
+      "electronicOfficeOutcome": "http-403-cloudflare-2026-12-28",
+      "electronicOfficeSha256": "eede71eb18e29c14364c8e26a0fabf799feca4534b81c5b54478061a02de9791",
+      "electronicOfficeRobotsUrl": "https://morentin.tecsoluciones.es/robots.txt",
+      "electronicOfficeRobotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "electronicOfficeRobotsNote": "robots.txt returned HTTP 200 and allows public paths for User-agent: * (it disallows only listed AI/training crawlers and sets content signals); the portal home returns HTTP 403 (Cloudflare), so the notice board was not crawled.",
       "marchNoticeUrl": "https://www.morentin.es/wp-content/uploads/2026/03/BANDO-OFERTA-PEONES-1.png",
       "marchNoticeSha256": "b9adb232f35362b92d121f988100f10f93eb2fdee2ba463f9adc54163b29dbdc",
       "septemberNoticeUrl": "https://www.morentin.es/wp-content/uploads/2026/09/BANDO-OFERTA-PEONES.png",
       "septemberNoticeSha256": "8a8beeedc198cc7ee47009a85b2a76a9bca47bc75fe7d9f106469c680dce39b8"
-    }
+    },
+    "officialEmploymentUrl": "https://www.morentin.es/index.php?rest_route=/wp/v2/posts",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-175",
