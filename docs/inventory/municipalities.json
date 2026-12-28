@@ -29793,16 +29793,17 @@
     "name": "ORREAGA / RONCESVALLES",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31211",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "orreaga-roncesvalles"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Nafarroako direktorioak Auritz/Burgueterekin partekatutako webgunea adierazten du; webgunearen sarbidea mugatuta dago eta ez da udal-langileen deialdirik egiaztatu. Zuzeneko estaldura egiteke dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Orreaga / Roncesvalles udalerrirako hamabi babesle-izen zehatzekin: ORREAGA, RONCESVALLES, ORREAGA / RONCESVALLES, ORREAGA/RONCESVALLES, AYUNTAMIENTO DE ORREAGA, AYUNTAMIENTO DE RONCESVALLES, AYUNTAMIENTO DE ORREAGA / RONCESVALLES, AYUNTAMIENTO DE ORREAGA/RONCESVALLES, ORREAGAKO UDALA, RONCESVALLESKO UDALA, UDALA DE ORREAGA eta UDALA DE RONCESVALLES. Hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du: 2016ko Juez de Paz titular eta suplente deialdi itxia (AYUNTAMIENTO DE ORREAGA/RONCESVALLES, katalogoko tartea 26/03/2016–13/04/2016, bi plaza, BON 2016/58/23, L1603211); Gazteaukera/IVAP fitxa, datu-XMLa eta BON iragarkia egiaztatu ziren, eta ez da udal-langileen hautaketa-deialdia ez katalogoko fitxarik. BONen 1.2.2/2.1 atalean argitaratzaile ORREAGA bilatzeak 23 emaitza eman zituen (14 udalerriko plantilla organiko/enplegu-eskaintza onarpen 2004-2010, ez hautaketa-deialdi) eta RONCESVALLES bilatzeak 20 (besteak beste RONCESVALLLES idatzizko hiru ohar udalerrikoak eta 9 Agrupación de Municipios de Auritz/Burguete, Orreaga/Roncesvalles y Erro erakunde bereiziarenak); izenburuan bi bilaketek 0 emaitza. Udal webgune partekatua (www.burguete.es) HTTP bidez bakarrik dago eskuragarri eta HTTPSak konexioa berrezartzen du; argitaratutako post/page sitemapek eta WordPress APIaren 438 postek ez dute Orreagako langileen hautaketa-deialdirik, eta Orreagako diru-laguntza-oharrak eta Auritz/Burgueteko egonkortze-orrialdeak bereizita daude; beraz ez da udal/webgune partekatuko scraperrik gehitzen. `orreaga-roncesvalles` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Orreaga / Roncesvalles"
     ],
@@ -29829,23 +29830,377 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04",
-      "outcome": "official-shared-site-http-only-no-verified-call",
-      "officialDirectory": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2110000",
-      "officialDirectorySha256": "9aca2bab348092deedae3729c4933d77c25e45722a0b286627cecd1a89204ca8",
-      "directoryWebsite": "www.burguete.es",
-      "reviewedWebsite": "http://www.burguete.es/",
-      "websiteSha256": "ee35fc4c4940aeef423fac1868758e8b2695b79b69f39e0917f6241d58f3799d",
-      "robotsUrl": "http://www.burguete.es/robots.txt",
-      "robotsSha256": "defd153350f9e7765ca3dcdd279bbbffd27e1b55e5d45e267e20bc94caa577d9",
-      "postSitemapUrl": "http://www.burguete.es/post-sitemap.xml",
-      "postSitemapSha256": "a76b1ea6f866fb9108b64164ab00e8e9a2fe5e6b4c5ff43b44948aba6aca5c3e",
-      "pageSitemapUrl": "http://www.burguete.es/page-sitemap.xml",
-      "pageSitemapSha256": "9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "orreaga-roncesvalles"
+      ],
+      "priorReview": "2026-12-04 (official-shared-site-http-only-no-verified-call; officialDirectory https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2110000 SHA-256 9aca2bab348092deedae3729c4933d77c25e45722a0b286627cecd1a89204ca8; reviewedWebsite http://www.burguete.es/ SHA-256 ee35fc4c4940aeef423fac1868758e8b2695b79b69f39e0917f6241d58f3799d; robots.txt SHA-256 defd153350f9e7765ca3dcdd279bbbffd27e1b55e5d45e267e20bc94caa577d9; post-sitemap.xml SHA-256 a76b1ea6f866fb9108b64164ab00e8e9a2fe5e6b4c5ff43b44948aba6aca5c3e; page-sitemap.xml SHA-256 9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910; orreagaNoticeUrl http://www.burguete.es/subvenciones-plan-del-pirineo-ayuntamiento-orreaga-roncesvalles/ SHA-256 caf9e51c855da09b118a8e3b3e58593ab78b9c8bb20a9b17ca792e5d02640589): The official Navarra local-entity registry returned HTTP 200 and identifies Orreaga / Roncesvalles as a separate municipality (code 2110000), while listing www.burguete.es as its website and sharing ayuntamiento@burguete.es with Auritz/Burguete. On this review the shared site, robots.txt and its published post/page sitemaps returned content over HTTP; HTTPS to www.burguete.es still reset the connection. The site explicitly published an Orreaga council subsidy notice, so it can carry Orreaga material, but the reviewed sitemap entries showed no Orreaga staff-selection call or official selection documents. Its historical merits-competition page belongs to Auritz/Burguete and cannot be assigned to Orreaga. The earlier BON search found a joint-grouping budget notice, not a staff-selection call. No attributable Orreaga call and documents were verified, so no scraper or catalogue record was added. Direct coverage remains pending: HTTP-only access is incompatible with the HTTPS-only OfficialClient, the site navigation review is limited, and neither it nor the prior BON search proves there are no vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels ORREAGA, RONCESVALLES, ORREAGA / RONCESVALLES, ORREAGA/RONCESVALLES, AYUNTAMIENTO DE ORREAGA, AYUNTAMIENTO DE RONCESVALLES, AYUNTAMIENTO DE ORREAGA / RONCESVALLES, AYUNTAMIENTO DE ORREAGA/RONCESVALLES, ORREAGAKO UDALA, RONCESVALLESKO UDALA, UDALA DE ORREAGA and UDALA DE RONCESVALLES. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 1479f35923de6de215c628de0e05077d1f64016bd623b32468180cf57cf20ea2 and main all-time SHA-256 c7995246e8c81c7f34708bddfdbbfae7e607ba0a8efc6b09ff08a02c652cfe5c); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring orreaga-roncesvalles source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Orreaga / Roncesvalles or Orreagako/Roncesvallesko Udala identity, rejects the Agrupación de Municipios de Auritz/Burguete, Orreaga/Roncesvalles y Erro, Ayuntamiento de Auritz / Burguete, Valle de Erro / Erroibar, Mancomunidad Deportiva Orreaga, Burlada / Burlata, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/orreaga-roncesvalles.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal/shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one row mentioning Orreaga/Roncesvalles: the historical closed 2016 Juez de Paz titular y suplente call (AYUNTAMIENTO DE ORREAGA/RONCESVALLES, 26 March to 13 April 2016 in the catalogue; IVAP detail SHA-256 bf275e0c309db4c3ee599914c864382766db56b65816c2c2830de4b8209044d1, data XML SHA-256 bed5d84e3a2bdb655b716dd7d37d856995c802b22043f90d68519c396c3c429e, BON 2016/58/23 code L1603211 published 23 March 2016, notice page SHA-256 eebb37560dfc07b12d7a3ab4cb851312e7e9d3dd989f02c495a213bb170fd45d). The notice opens a fifteen-business-day application period from the day after BON publication for two Juez de Paz posts (titular and sustituto), applications in the Secretaría Municipal with capacity/compatibility statements and academic, experience and merit record, no academic, language or syllabus requirements in the data XML; it is historical, closed, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 23 organizer results for ORREAGA (page 1 sampled SHA-256 62fd768be4909b098e7d6efad158b7a311fd9a6b6b16617d09d5543a4ffe63f4; page 2 SHA-256 f6802228287c319c43336b97461e28addc0a0d79144ae5f58902987f8b4d247b) and 20 for RONCESVALLES (sampled SHA-256 e0b85081912b619c2798e8e4688b6d2d822055b8c4ea368cdd09a30ba60039f6), while ORREAGA / RONCESVALLES and ORREAGA/RONCESVALLES returned the same 20 results (sampled SHA-256 1fdb2d7e3a32d3bb487f52045a240947a6e66ce35e06d2dc045b4a25ce67dfdf and a532f0a6bebaa0dd00f312e7609339fbfed55de7555a7922946db1f15d2d7bef). These 23 distinct notices comprise 14 municipal plantilla orgánica or public-employment-offer approvals from 2004-2010 (including ORREAGA/RONCESVALLES and the spelled RONCESVALLLES variant; none a selection call) and 9 notices of the separate Agrupación de Municipios de Auritz/Burguete, Orreaga/Roncesvalles y Erro (codes L0912168, L0807135, L0804357, L0709512, L0706594, L0605604, L0515370, L0410893 and L0407959), which are not assigned to the municipality. Title searches returned 0 for ORREAGA (sampled SHA-256 615beb9da890de1cdc72907f24976b04da660b3643b6c8eba2e7a7bf9f1f82d8) and 0 for RONCESVALLES (sampled SHA-256 0e2069d84c28ebcae55ae8ab0ec01e3b67c2ceb8367e1502595b95e51be8d176); BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Orreaga / Roncesvalles as simple municipality 2110000, Basque-speaking language area, Sangüesa merindad, NIF P3121100F, 20 inhabitants, address Nuestra Sra de Orreaga, s/n, 31650, phone 948760032, fax 948790477, email ayuntamiento@burguete.es, website www.burguete.es, mayor Luis Echeverría Echavarren and secretary Soledad Ezcurra Echavarren, plus singular population entity 2110001; it separately lists the Agrupación de Municipios de Auritz/Burguete, Orreaga/Roncesvalles y Erro (3060900, NIF G31751845, shared email and website) and Mancomunidad Deportiva Orreaga (3062600), distinct entities excluded from this source. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 1546ee286fdd7391eedc75abcdda48ce80190f72016c790538c1db54ec9c6c28) and confirms Orreaga / Roncesvalles as a simple municipality with NIF P3121100F, phone 948760032, address Nuestra Sra de Orreaga, s/n, postal code 31650, email ayuntamiento@burguete.es, website www.burguete.es and 25 inhabitants. The directory-listed shared site remains HTTP-only: http://www.burguete.es/ returned HTTP 200 (SHA-256 67e435eeb6b433e70af17f2e8e55db04e2eef2677de0bc3c313b1655e66230d1) and HTTPS requests still reset the connection. HTTP robots.txt returned HTTP 200 (SHA-256 d35a7d66e3150de89f7e95bea09e411dff5480782f317622855f14cd9445bd5c) and allows public paths; the published post sitemap (SHA-256 8c40e00875b7a806e5bb47f675c69ca44e1d918da687170bcd963df70571c48c) lists 439 URLs and the page sitemap (SHA-256 9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910) lists 39 URLs. The WordPress posts API returned 438 posts across five pages (first page with id,date,link,title fields SHA-256 3e4c2c0eb6def84a59abd09c722c9337bdd3ee9dc0734b387ea8fd4f06c64ee0; fifth page SHA-256 2fd90a1a1637e0c0b957ef8cbd4c608fd68a07a4a92caa7cab55e44a211fdb64) and identifies the shared site as Ayuntamiento Auritz - Burguete. The published links include the Orreaga council subsidy notice http://www.burguete.es/subvenciones-plan-del-pirineo-ayuntamiento-orreaga-roncesvalles/ (HTTP 200; SHA-256 97eb2b2f957271e2fae66e9fa6e9327dc9eea7a07f97ec482d2176200a0855cb), showing the site can carry Orreaga material, but the 2026-10-22 stabilization/merits-competition page (SHA-256 08a41de70987889da2e29b2c45d38faaea5c3f28ead21adcc3b5bb04325611ff) and its 2024 concurso de méritos notice (SHA-256 4d2ef8a4f86cb8b78c00805060fd494efcad553c98651de65ac43ec5cb3bff76) belong to Ayuntamiento Auritz / Burguete, not Orreaga; no Orreaga staff-selection call or dedicated reusable employment listing under HTTPS was verified, so no municipal/shared-website scraper is added. The prior 2026-12-04 review is preserved in priorReview. Orreaga / Roncesvalles becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "1479f35923de6de215c628de0e05077d1f64016bd623b32468180cf57cf20ea2",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "c7995246e8c81c7f34708bddfdbbfae7e607ba0a8efc6b09ff08a02c652cfe5c",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ORREAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1479f35923de6de215c628de0e05077d1f64016bd623b32468180cf57cf20ea2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c7995246e8c81c7f34708bddfdbbfae7e607ba0a8efc6b09ff08a02c652cfe5c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.RONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "eba41f1a9537c705840711f78f5939598e16ca165ff7b08a4664bf4c26864c67",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.RONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fde7f829dd929f64258a3c1f063dfc3c9ec4d91c347be3382cecec5c17791b30",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORREAGA / RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA%20%2F%20RONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "36764ebe5f75585fdc10906e9813b27e097d4dcb4121b039faded04ad57d8363",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA%20%2F%20RONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bda83b952b989ec0765a67084e51c06d6b3879c355e7c4cfd8d8bd46bbdd6125",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORREAGA/RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA%2FRONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "14b8bc741fdebe79a5c4a1bc1d3ff1bfb0cb76a845901578f60dd9f5dd9d3e41",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA%2FRONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f7203203bf66d68d8528d43f9260b558d107822b5e45ae2847c8ff96ba576feb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORREAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "27b87fa016498b00cd85d17c1134d6396c37b966ff7c7a13d6a6362bbe6787fa",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORREAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a7923e1aa2fec1a2cf0dbfb7286b2e821de75746fd04b951e9d5227b2811a4bf",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20RONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "60960af151034ffdcc4117797f4b0079b8f6f60e8477d1e367457f1d0d93f83a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20RONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d2b9e3df65efa5ea4468cf9d521faa4ed00ceda15e6b4ff78b6e9b9d729f693b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORREAGA / RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORREAGA%20%2F%20RONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f5a8294e76842454dd0c989a1641db16f243c2405881ce138d064a4e3375b732",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORREAGA%20%2F%20RONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7a39ec590d3142b2c022981f77eb252a08083f73efb9d252b7e5ebdd890b0fb1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORREAGA/RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORREAGA%2FRONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "492f77f13c18926c1786409e0390455abbda479112789e5cb4e0fa3e26560c5d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORREAGA%2FRONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "487ce1211450e665d141d6e57d4edb45f39c92746b990faec837c55b1e70202d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORREAGAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7acb4ef9630f3077ee215024949b774edac12f3d95b98c1e9d6c403d096e6563",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "27eaef128210cf5961a05bc0ad6ec2e461c4d03fc3e08b6803f422323835f5a2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "RONCESVALLESKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.RONCESVALLESKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a05ae8f5fb470d013065b546c2dca637169a626e69b5f8459d137ac650d41eef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.RONCESVALLESKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3ed421541dc5c16545fbc66551d450b91419c12e36fc430a0d8aee5a783ef77c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ORREAGA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c5640e8a66b96dca569063b0f899f4496bffa0851551ca7a01c875c7860ca440",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORREAGA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "017344eb6a9edb11c8d8880c75c29727ba5ca8c6eb4e29aa17932bdfa5b7a241",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE RONCESVALLES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20RONCESVALLES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "82fe36707bc0a847425d7750c6a4cf5555aba14a38378c7e55cabfbd03d65136",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20RONCESVALLES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d12fb2c9dd3e424809b1b91b7236094aff0860d07d9c737699afc31216714360",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular y suplente en Orreaga/Roncesvalles",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-orreagaroncesvalles/webivap00-a2enpleg/es/",
+          "detailSha256": "bf275e0c309db4c3ee599914c864382766db56b65816c2c2830de4b8209044d1",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titu_sup_roncesvalles/es_def/data/es_r01dtpd153a26fd669183b567414f32deefd3b075a",
+          "dataSha256": "bed5d84e3a2bdb655b716dd7d37d856995c802b22043f90d68519c396c3c429e",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/58/23",
+          "bulletinSha256": "eebb37560dfc07b12d7a3ab4cb851312e7e9d3dd989f02c495a213bb170fd45d",
+          "noticeCode": "L1603211",
+          "publishedAt": "2016-03-23",
+          "startDate": "2016-03-26",
+          "endDate": "2016-04-13",
+          "note": "Historical closed Juez de Paz titular and suplente call (2 vacancies; data XML sponsor AYUNTAMIENTO DE ORREAGA/RONCESVALLES). BON 2016/58/23 (23 March 2016, code L1603211) opens fifteen business days from the day after publication for applications in the Secretaría Municipal with capacity and compatibility statements and an academic, experience and merits record; no academic, language or syllabus requirements are stated in the data XML. It is not a municipal staff selection call, so no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 23,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "62fd768be4909b098e7d6efad158b7a311fd9a6b6b16617d09d5543a4ffe63f4",
+        "titleSearchSha256": "615beb9da890de1cdc72907f24976b04da660b3643b6c8eba2e7a7bf9f1f82d8",
+        "organizerQueries": [
+          {
+            "query": "ORREAGA",
+            "results": 23,
+            "sha256": "62fd768be4909b098e7d6efad158b7a311fd9a6b6b16617d09d5543a4ffe63f4",
+            "separateEntityResults": 9
+          },
+          {
+            "query": "RONCESVALLES",
+            "results": 20,
+            "sha256": "e0b85081912b619c2798e8e4688b6d2d822055b8c4ea368cdd09a30ba60039f6",
+            "separateEntityResults": 9
+          },
+          {
+            "query": "ORREAGA / RONCESVALLES",
+            "results": 20,
+            "sha256": "1fdb2d7e3a32d3bb487f52045a240947a6e66ce35e06d2dc045b4a25ce67dfdf",
+            "separateEntityResults": 9
+          },
+          {
+            "query": "ORREAGA/RONCESVALLES",
+            "results": 20,
+            "sha256": "a532f0a6bebaa0dd00f312e7609339fbfed55de7555a7922946db1f15d2d7bef",
+            "separateEntityResults": 9
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "ORREAGA",
+            "results": 0,
+            "sha256": "615beb9da890de1cdc72907f24976b04da660b3643b6c8eba2e7a7bf9f1f82d8"
+          },
+          {
+            "query": "RONCESVALLES",
+            "results": 0,
+            "sha256": "0e2069d84c28ebcae55ae8ab0ec01e3b67c2ceb8367e1502595b95e51be8d176"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/65/21",
+            "sha256": "b8deb57de0cc1bf8ec19f81d496f85584cb155f068232e090b1ab08cdc0d937b",
+            "noticeCode": "L1008676",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Initial approval of the 2010 public employment offer (Pleno 8 April 2010); administrative public-employment-offer approval, not a selection call."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/53/32",
+            "sha256": "401b6ef23a60b0a5ad728d91ad4e5cb928ddc37dc1bba4e3d027ded56ee65902",
+            "noticeCode": "L1006579",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Initial approval of the 2010 public employment offer (Pleno 8 April 2010); administrative public-employment-offer approval, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/64/34",
+            "sha256": "8a2b350db5f407da505caafd36b1ece952f5aeda2418e61e75f42a475efdfebc",
+            "noticeCode": "L0915024",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Initial approval of the 2009 plantilla orgánica (30 April 2009 session); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/29/41",
+            "sha256": "fc28946c6819114d213822a01622e7b911f9b53c707bacaf07e3af996e351003",
+            "noticeCode": "L0910320",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Initial approval of the 2009 public employment offer (Pleno 5 February 2009); administrative public-employment-offer approval, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/65/85",
+            "sha256": "e6cd49e3aebb54b92bf7ee196bba2c8ebd7cb53799a51ebe74a93096f7a2263a",
+            "noticeCode": "L0807134",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Definitive approval of the 2008 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/58/64",
+            "sha256": "17dc8979bae3c1ad84abfd369236d4817a1cea93c6997f9ccb27e35359daac3a",
+            "noticeCode": "L0806200",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Definitive approval of the 2008 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/39/34",
+            "sha256": "f9312a01fa6129b8d0d99255f921c78b3bb110ae181fcfa91780c70ba9a0375b",
+            "noticeCode": "L0803531",
+            "organizer": "ORREAGA/RONCESVALLLES",
+            "note": "Initial approval of the 2008 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/69/32",
+            "sha256": "801a16337bf60d6196ff3752abe68ec3d595117d85f3ce288db27b4c08a98c4f",
+            "noticeCode": "L0707944",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Definitive approval of the 2007 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/32/76",
+            "sha256": "30b3d2499df4eceda5a140295e0bfb25afc22d1d8f9a4d2db52f4718951ad01f",
+            "noticeCode": "L0702880",
+            "organizer": "ORREAGA/RONCESVALLLES",
+            "note": "Initial approval of the 2007 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/50/58",
+            "sha256": "adbe01a6a17258557243702c17bb52312df2a01554b15be327870033fd38ae8c",
+            "noticeCode": "L0605640",
+            "organizer": "ORREAGA/RONCESVALLLES",
+            "note": "Initial approval of the 2006 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/82/5",
+            "sha256": "e367d182d1fb4ce1243c730d4396ebd051cef6aa40d1274ddcc8fece131d2c7f",
+            "noticeCode": "L0514635",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Definitive approval of the 2005 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/56/35",
+            "sha256": "3432da656717d3ab3c534f5741a0384f65c83897033c5e3558d7ec29d20daea8",
+            "noticeCode": "L0505215",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Initial approval of the 2005 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/98/50",
+            "sha256": "84dc8bf442d31cbe79678efd23151d2f12d0da3a6cf8e5ec410c908af0fa1b42",
+            "noticeCode": "L0410852",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Definitive approval of the 2004 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/65/44",
+            "sha256": "82671c7699f41625879bdc16f56e216976df0d3297ec5f07d4d61c50954935f2",
+            "noticeCode": "L0407957",
+            "organizer": "ORREAGA/RONCESVALLES",
+            "note": "Approval of the 2004 plantilla orgánica; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer ORREAGA returned 23 results across two pages, and RONCESVALLES returned 20, yielding 23 distinct notices: 14 municipal plantilla orgánica or public-employment-offer approvals from 2004-2010 (none a selection call) and 9 notices of the separate Agrupación de Municipios de Auritz/Burguete, Orreaga/Roncesvalles y Erro (codes L0912168, L0807135, L0804357, L0709512, L0706594, L0605604, L0515370, L0410893 and L0407959). Combined organizer searches ORREAGA / RONCESVALLES and ORREAGA/RONCESVALLES returned 20 results each with the same 11 municipal and 9 separate-entity notices. Title searches returned 0 for both ORREAGA and RONCESVALLES. The 2016 Juez de Paz notice is in BON section 2.2 outside this classification search and is recorded separately from the official open-data catalogue."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2110000",
+      "directorySha256": "1546ee286fdd7391eedc75abcdda48ce80190f72016c790538c1db54ec9c6c28",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.burguete.es/",
+      "municipalHomepageSha256": "67e435eeb6b433e70af17f2e8e55db04e2eef2677de0bc3c313b1655e66230d1",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalRobotsUrl": "http://www.burguete.es/robots.txt",
+      "municipalRobotsSha256": "d35a7d66e3150de89f7e95bea09e411dff5480782f317622855f14cd9445bd5c",
+      "sharedSitePostSitemapUrl": "http://www.burguete.es/post-sitemap.xml",
+      "sharedSitePostSitemapSha256": "8c40e00875b7a806e5bb47f675c69ca44e1d918da687170bcd963df70571c48c",
+      "sharedSitePageSitemapUrl": "http://www.burguete.es/page-sitemap.xml",
+      "sharedSitePageSitemapSha256": "9e38488b1b04230e4f2b241965d4f78034011bb9bb2fcf58fed41d58ba472910",
+      "sharedSitePostsApiUrl": "http://www.burguete.es/wp-json/wp/v2/posts?per_page=100&_fields=id,date,link,title",
+      "sharedSitePostsApiSha256": "3e4c2c0eb6def84a59abd09c722c9337bdd3ee9dc0734b387ea8fd4f06c64ee0",
+      "sharedSitePostsTotal": 438,
+      "sharedSitePostsPage5Sha256": "2fd90a1a1637e0c0b957ef8cbd4c608fd68a07a4a92caa7cab55e44a211fdb64",
       "orreagaNoticeUrl": "http://www.burguete.es/subvenciones-plan-del-pirineo-ayuntamiento-orreaga-roncesvalles/",
-      "orreagaNoticeSha256": "caf9e51c855da09b118a8e3b3e58593ab78b9c8bb20a9b17ca792e5d02640589",
-      "note": "The official Navarra local-entity registry returned HTTP 200 and identifies Orreaga / Roncesvalles as a separate municipality (code 2110000), while listing www.burguete.es as its website and sharing ayuntamiento@burguete.es with Auritz/Burguete. On this review the shared site, robots.txt and its published post/page sitemaps returned content over HTTP; HTTPS to www.burguete.es still reset the connection. The site explicitly published an Orreaga council subsidy notice, so it can carry Orreaga material, but the reviewed sitemap entries showed no Orreaga staff-selection call or official selection documents. Its historical merits-competition page belongs to Auritz/Burguete and cannot be assigned to Orreaga. The earlier BON search found a joint-grouping budget notice, not a staff-selection call. No attributable Orreaga call and documents were verified, so no scraper or catalogue record was added. Direct coverage remains pending: HTTP-only access is incompatible with the HTTPS-only OfficialClient, the site navigation review is limited, and neither it nor the prior BON search proves there are no vacancies."
-    }
+      "orreagaNoticeSha256": "97eb2b2f957271e2fae66e9fa6e9327dc9eea7a07f97ec482d2176200a0855cb",
+      "municipalEmploymentListingNote": "No dedicated reusable Orreaga / Roncesvalles municipal employment listing under HTTPS was verified; the shared site is HTTP-only (HTTPS resets the connection), the published sitemaps and 438 WordPress posts were reviewed with no Orreaga staff-selection call, and the shared stabilization/concurso de méritos pages concern Ayuntamiento de Auritz / Burguete, so no municipal/shared-website scraper is added. HTTP-only access remains incompatible with the HTTPS-only OfficialClient."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORREAGA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-212",
