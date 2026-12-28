@@ -27946,16 +27946,17 @@
     "name": "OROZ-BETELU / OROTZ-BETELU",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31199",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "oroz-betelu"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Oroz-Betelu / Orotz-Betelu udalerrirako hamabi babesle-izen zehatzekin: OROZ-BETELU, OROTZ-BETELU, OROZ-BETELU / OROTZ-BETELU, OROZ-BETELU/OROTZ-BETELU, AYUNTAMIENTO DE OROZ-BETELU, AYUNTAMIENTO DE OROTZ-BETELU, AYUNTAMIENTO DE OROZ-BETELU / OROTZ-BETELU, AYUNTAMIENTO DE OROZ-BETELU/OROTZ-BETELU, OROTZ-BETELUKO UDALA, OROZ-BETELUKO UDALA, UDALA DE OROZ-BETELU eta UDALA DE OROTZ-BETELU. Hamabi kontsulta aktiboek eta hamabi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Oroz-Betelu aipatzen duen 2015eko Juez de Paz titular eta ordezkari deialdi historiko bat du; ez da udal-langileen hautaketa-deialdia. BONen 1.2.2/2.1 atalean argitaratzaile OROZ-BETELU bilatzeak 13 plantilla organikoko ohar udalerrikoak eman zituen (2004-2009, ez hautaketa-deialdiak) eta izenburuan 3 ohar Lónguidak gidatutako 2012ko hiru udalerrien ohiko administrari-deialdikoak dira, ez udalerriko deialdi propioak. Udal webgunea orain HTTP 200arekin eskuragarri dago eta Convocatorias orriak Arce-Artzibar udalerriaren enplegatzaile duen partekatutako 2026ko deialdia baino ez du, Arce / Artzi fitxan jada estalia; ez dago udal-enplegu zerrenda bereizi errepikagarririk eta ez da udal-webguneko scraperrik gehitu. `oroz-betelu` scraperrak Agrupación de Ayuntamientos de Arce, Lónguida y Oroz-Betelu, Ayuntamiento del Valle de Arce-Artzibar, Mancomunidad de Servicios Administrativos de Izaga eta Ayuntamiento de Betelu bezalako entitate bereiziak baztertzen ditu; scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Oroz-Betelu / Orotz-Betelu"
     ],
@@ -27982,11 +27983,363 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T09:55:54Z",
-      "url": "https://www.oroz-betelu.com/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry confirms Oroz-Betelu / Orotz-Betelu as a municipality and lists www.oroz-betelu.com. The municipal homepage and transparency page still returned HTTP 403 on this follow-up, so their employment content could not be inspected. The electronic-office homepage previously returned HTTP 200, but its robots.txt allows only home/info pages, so the notice board was not crawled. BON notice https://bon.navarra.es/es/anuncio/-/texto/2025/124/18 (23 June 2025, code L2507990) is an own municipal public announcement for vacant titular and substitute judges of peace, with a fifteen-working-day application window; it is a judicial appointment notice without employment selection bases, so it does not support a public-employment scraper or catalogue record. Navarra employment offer 15/2026/005714 and the linked official selection bases published by Lónguida confirm a shared administrative post serving Oroz-Betelu, with the Valle de Arce-Artzibar municipality as employer and contracting authority. It is not a separate Oroz-Betelu municipal employment call. No own municipal employment call with official selection documents was verified. Direct coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "oroz-betelu"
+      ],
+      "priorReview": "2026-12-21T09:55:54Z (no-municipal-call-verified; url https://www.oroz-betelu.com/): The Navarra local-entity registry confirms Oroz-Betelu / Orotz-Betelu as a municipality and lists www.oroz-betelu.com. The municipal homepage and transparency page still returned HTTP 403 on this follow-up, so their employment content could not be inspected. The electronic-office homepage previously returned HTTP 200, but its robots.txt allows only home/info pages, so the notice board was not crawled. BON notice https://bon.navarra.es/es/anuncio/-/texto/2025/124/18 (23 June 2025, code L2507990) is an own municipal public announcement for vacant titular and substitute judges of peace, with a fifteen-working-day application window; it is a judicial appointment notice without employment selection bases, so it does not support a public-employment scraper or catalogue record. Navarra employment offer 15/2026/005714 and the linked official selection bases published by Lónguida confirm a shared administrative post serving Oroz-Betelu, with the Valle de Arce-Artzibar municipality as employer and contracting authority. It is not a separate Oroz-Betelu municipal employment call. No own municipal employment call with official selection documents was verified. Direct coverage remains pending; this does not prove absence of vacancies or exhaust the BON archive.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels OROZ-BETELU, OROTZ-BETELU, OROZ-BETELU / OROTZ-BETELU, OROZ-BETELU/OROTZ-BETELU, AYUNTAMIENTO DE OROZ-BETELU, AYUNTAMIENTO DE OROTZ-BETELU, AYUNTAMIENTO DE OROZ-BETELU / OROTZ-BETELU, AYUNTAMIENTO DE OROZ-BETELU/OROTZ-BETELU, OROTZ-BETELUKO UDALA, OROZ-BETELUKO UDALA, UDALA DE OROZ-BETELU and UDALA DE OROTZ-BETELU. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 f9421b87360ff2ee818e23c53c69baab5e0532e43e083a49bd546b712983b8f4, main all-time SHA-256 d280d5f49641aaebb83491d623c39bd54f0a9454eed7cfa19b55edb0ab71652a); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring oroz-betelu source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Oroz-Betelu or Orotz-Beteluko/Oroz-Beteluko Udala identity, rejects the Agrupación de Ayuntamientos de Arce, Lónguida y Oroz-Betelu, Ayuntamiento del Valle de Arce-Artzibar, Valle de Lónguida-Longidako Ibarra, Mancomunidad de Servicios Administrativos de Izaga, Ayuntamiento de Betelu, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/oroz-betelu.test.ts, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de0575b3ff13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one row mentioning Oroz-Betelu: the historical closed 2015 \"Vacante de Juez de Paz titular y sustituto en Oroz-Betelu.\" (sponsor OROZ-BETELU, two vacancies, 22 August to 8 September 2015; IVAP detail SHA-256 ad386a7aebb58ba4639beb8cfebbdd13f64ad892da24d8b25ebedd05c4345a0b, data XML SHA-256 1c3cc61369a35272dca32467d9e578abb937bd4b50ab4e7be444be07fc11bcb6, BON 2015/163/29 code L1511614 with dynamic page SHA-256 8f758ec13fc18ada6ae1fe03082ed9ec8c97d5acc5eed180ce841c825c6d0d18; applications at municipal offices within fifteen business days from the day after BON publication, no titulación/language/syllabus fields). It is historical and closed, not an own municipal staff selection call; it is a judicial appointment notice, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 13 results for organizer OROZ-BETELU (sampled SHA-256 e57ef6dcbc190eb7c891f0a6599d05fae074a13cd6d2becde88fa3780c1dac3e), all 2004-2009 plantilla orgánica approvals/modifications and not selection calls, and 0 for OROTZ-BETELU (SHA-256 8a5b8263011e5c252b18e044b63462b642829da2e7b3dfe1df0cf3b02c4163f4). Title searches returned 3 notices for OROZ-BETELU (SHA-256 ac23ebef0ea049c1fb20ac449d42d16f0464e7eb178a4d50ec20d1b88574eab6) and 1 for OROTZ-BETELU (SHA-256 406c35884a614a2d3485d04478f9e3b32fabcbff0b71eb7d716c70c19f9cd63c): the 2012 joint Oficial Administrativo/a call led by Lónguida for Arce, Lónguida and Oroz-Betelu (BON 2012/27/12 code L1201628 SHA-256 a0eaea8ab531230cc1bd99f27fdc6398fe57be003702bad124e4d13f21b210d1, provisional list BON 2012/60/5 code L1204452 SHA-256 4cf828720513a023dd63c7603bde4ac0f0ae005156f7523cc81f010e2247d1dc and definitive list BON 2012/76/12 code L1205648 SHA-256 ba5e01e0c78eaa4ba075ad9bc174404309d8c095346b6802304b328f82be1d11), where Lónguida conducted the single selection process under a collaboration agreement and the Oroz-Betelu post was 23% part-time; these are not own Oroz-Betelu municipal selection notices, so own municipal title results are 0. BON notice 2025/124/18 (23 June 2025, code L2507990, SHA-256 45e5c939a27101f0fe9c6e3d1662906621dbec40b4c8e04d607b092f83a3d531) is a section 2.2 own municipal judge-of-peace call, outside the employment classification. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Oroz-Betelu / Orotz-Betelu as simple municipality 1990000, mixed language zone, Sangüesa merindad, NIF P3119900C, 143 inhabitants, address La Plaza 1, 31439, phone 948764020, email ayuntamiento@oroz-betelu.com, website www.oroz-betelu.com, alcalde Josep Franquesa Sobrino and secretary Maider Muguiro Pérez. The IDECAL detail page returned HTTP 200 (sampled SHA-256 4d7a064ba3dc7f86713ec6ba9567e0176e8f652ef891c4157eebc32e139b3b5f) and confirms municipality 1990000, NIF P3119900C, address La Plaza 1, 31439, phone 948764020, email ayuntamiento@oroz-betelu.com, website www.oroz-betelu.com and 144 inhabitants. The municipal website https://www.oroz-betelu.com/ now returned HTTP 200 (SHA-256 70e3285d6b79f1c36a14fb173f2e3f0094532338c33c7418e6eec7ef9abf1f7d), unlike the prior 403; its robots.txt returned HTTP 200 (SHA-256 5b8719af2cb6da5c5a2d138acc843355f7d22add50d2cad1020ba5eedfedc053), allows public crawling except /wp-admin/ and advertises the sitemap. sitemap_index.xml returned HTTP 200 (SHA-256 1709ea08dde8e14b66df43ad5d6ea386c851d6d044ed721bc112c76f7612757b), the pages API returned 31 pages (SHA-256 c6b5a10ba7af5671bf1954f20774b46620b15b29dd470ab97d023499dd830cf5), the posts API returned an empty array (SHA-256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945) and the Convocatorias page https://www.oroz-betelu.com/ayuntamiento/convocatorias/ (page 3816, modified 2026-12-02T14:48:15, HTTP 200 SHA-256 55d18948ca2df65dd0c300740bd22d577ec22e6e08934a817c16d781cd25e6b2) is a manually edited Elementor page with one bullet for the temporary oficial administrativo/a call, deadline 11/12/2026, linking a PDF whose SHA-256 ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d is the same 16-page official bases already verified under Arce / Artzi (municipality-navarra-028, source arce-admin-2026): Ayuntamiento del Valle de Arce-Artzibar is employer and contracting authority, with services shared with Valle de Lónguida-Longidako Ibarra and Oroz-Betelu/Orotz-Betelu. It is not an own Oroz-Betelu municipal employment call, is already covered by the Arce connector, and no duplicate catalogue record is added. The Convocatorias page has no archive or feed, the posts API is empty and the transparency page has no human-resources/employment listing, so no dedicated reusable municipal employment listing was verified and no municipal-website scraper is added. The electronic-office root https://oroz-betelu.sedelectronica.es/ redirects and its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a), allowing only /, /info and /info.0, so the notice board was not crawled or inspected. The prior 2026-12-21T09:55:54Z review is preserved in priorReview. Oroz-Betelu / Orotz-Betelu becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "f9421b87360ff2ee818e23c53c69baab5e0532e43e083a49bd546b712983b8f4",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "d280d5f49641aaebb83491d623c39bd54f0a9454eed7cfa19b55edb0ab71652a",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "OROZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f9421b87360ff2ee818e23c53c69baab5e0532e43e083a49bd546b712983b8f4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d280d5f49641aaebb83491d623c39bd54f0a9454eed7cfa19b55edb0ab71652a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a118df50e256f9410b4e928bc09abd90f954ffaa6a66d5ac1ee8c57d0afc0510",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "935ae8cd3119076aff8b243f2332006decd33108f2e889e00d3ab552567d0ce4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OROZ-BETELU / OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU%20%2F%20OROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9012db2d5ad71956c246debda50fa9089c5756615e20883bac7e8e888298640e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU%20%2F%20OROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "07001e86e97414d4f8fed3b9cdb0b9dfdb52a7e7d6c8c066e28614d26a37a5e7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OROZ-BETELU/OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU%2FOROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5a34f93a0d688680e6f69c077da6720804ec0a3f4ec829c065d35038e2f157b8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU%2FOROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "315f33d53890e65e10442b52225b6e15aea6fd35aa2a3ad73ac77c1ff9766d9e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OROZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "642b18e68607baaaef5d43bc1f4ab4b2ac1566b82b6fb57a21ec5bebe9236e1c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3d3b519f058725d7bfd61ca28aa7ef4c24692a537fdbd703763541847232cf51",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a1950011c446d7007d536d739fab432e8f061eb5b41a36d21f41286839ce61e3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7cb2181b260ffe842f4453b41f7c3e78591bcad6d85ce9bfe4bc0251ccd5734e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OROZ-BETELU / OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROZ-BETELU%20%2F%20OROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cce3a64ea3f958a88c355b49e805296b2810ab3c0fb8f1334039803cd6bce44e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROZ-BETELU%20%2F%20OROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3e1b7b91091a1c7665bcd98198132a3871972395c629de3bd9761e909f241dda",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE OROZ-BETELU/OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROZ-BETELU%2FOROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "13eb28f9a21bce90a74142ae76d243c6f83d9de2d91d3f67dfb6d72995db8ac5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OROZ-BETELU%2FOROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1277c9bc3533f4be77d553a2ef015a5bdd7ea17aa4477bb9a3f4e959786b173f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OROTZ-BETELUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROTZ-BETELUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7b6949b016ab89a32621f6447d6159fa6dd8671aa35a287270f8f112bf3c4df5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROTZ-BETELUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7b8c84042ce567df41881bd5c62005c0a8216be22f36dd28cb0ee2433be10357",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "OROZ-BETELUKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELUKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e3003377bb21a8197c785cfdeed151b16edde70ca3d6fd1577530aafe0c069c3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELUKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "81f3b4f73dcecaff334e0112b43879c3c12e69fadbd6ff0620765147376343df",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OROZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "99c8caefb1b0116f1c2d98f75478ef209999224505a48dfdc42d45e7fbe60762",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OROZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "217abdf50d91b9a1673561f8a40cf9b11fc57bcf6a17e525bef5e2df4aa3b31e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE OROTZ-BETELU",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OROTZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ab5efe88fc717291dde2dcc8a02bf5cba0efc858c96d57357a114338968afa46",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OROTZ-BETELU;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "348001f78e1a4d71dd14722bec0324893dca730f46ec1f107eeb121cc9045129",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante de Juez de Paz titular y sustituto en Oroz-Betelu.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-titular-y-sustituto-en-oroz-betelu/webivap00-a2enpleg/es/",
+          "detailSha256": "ad386a7aebb58ba4639beb8cfebbdd13f64ad892da24d8b25ebedd05c4345a0b",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/oroz_betelu_juez/es_def/data/es_r01dtpd14f4f4050a819ca91b8b468a9ea3f215236",
+          "dataSha256": "1c3cc61369a35272dca32467d9e578abb937bd4b50ab4e7be444be07fc11bcb6",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/163/29",
+          "bulletinSha256": "8f758ec13fc18ada6ae1fe03082ed9ec8c97d5acc5eed180ce841c825c6d0d18",
+          "noticeCode": "L1511614",
+          "publishedAt": "2015-08-21",
+          "startDate": "2015-08-22",
+          "endDate": "2015-09-08",
+          "note": "Historical closed Juez de Paz titular and sustituto call for Oroz-Betelu (sponsor OROZ-BETELU, two vacancies in IVAP data). BON 2015/163/29 code L1511614 published 21 August 2015, signed 14 August 2015 by Alcaldesa Ainhoa Mendia Orradre, invokes Ley Orgánica 6/1985 and Reglamento 3/1995, sets fifteen business days from the day after publication for applications at the municipal offices, and states no academic, language-profile, other-requirement, topics or syllabus fields. It is a judicial appointment notice, not an own municipal staff selection call, and no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 13,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "e57ef6dcbc190eb7c891f0a6599d05fae074a13cd6d2becde88fa3780c1dac3e",
+        "titleSearchSha256": "ac23ebef0ea049c1fb20ac449d42d16f0464e7eb178a4d50ec20d1b88574eab6",
+        "organizerQueries": [
+          {
+            "query": "OROZ-BETELU",
+            "results": 13,
+            "sha256": "e57ef6dcbc190eb7c891f0a6599d05fae074a13cd6d2becde88fa3780c1dac3e"
+          },
+          {
+            "query": "OROTZ-BETELU",
+            "results": 0,
+            "sha256": "8a5b8263011e5c252b18e044b63462b642829da2e7b3dfe1df0cf3b02c4163f4"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "OROZ-BETELU",
+            "results": 3,
+            "sha256": "ac23ebef0ea049c1fb20ac449d42d16f0464e7eb178a4d50ec20d1b88574eab6",
+            "separateEntityResults": 3
+          },
+          {
+            "query": "OROTZ-BETELU",
+            "results": 1,
+            "sha256": "406c35884a614a2d3485d04478f9e3b32fabcbff0b71eb7d716c70c19f9cd63c",
+            "separateEntityResults": 1
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/75/39",
+            "sha256": "47d8aafbb60dae546d013458b9bc77b8785f8ebe8b9a61a96bb9a3c5d7a9b452",
+            "noticeCode": "L0916742",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/56/42",
+            "sha256": "4928350b6de8575ac805e279df7f7e2526125f4cd5abb2d6b25d645d8b9189db",
+            "noticeCode": "L0913653",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/105/80",
+            "sha256": "2c30c794a1acaa2be01eb524ed43bb92dd1185a6e8d73f98758625013c2d6418",
+            "noticeCode": "L0812110",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/76/54",
+            "sha256": "cf1a955fda6ba0bb737914937d2f62955abb96a9c35f92788ad5b0b774d850ea",
+            "noticeCode": "L0808808",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/27/66",
+            "sha256": "f6c2569a9d96176c77ef34f73468ec1ccc010ac547ac51c0163cbf5c7afaf513",
+            "noticeCode": "L0802245",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/6/54",
+            "sha256": "cdfc3e9d089885b8b6405266290d00fc224537c78da5cd44349b6ed7af552bc7",
+            "noticeCode": "L0719523",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/98/75",
+            "sha256": "9acc585560e030854ab3eba7f1b92e2b904ceb55732b13ec67308d216ced63bf",
+            "noticeCode": "L0711167",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/72/53",
+            "sha256": "772a8163f4229563da3716cdda574ef2552f170afed8e62dd7baf0db2f3f22d0",
+            "noticeCode": "L0707403",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/69/31",
+            "sha256": "35046bbfb21f73146ca75c9242f9b6fff79c733f4ebbbb3ba90159462d117a1c",
+            "noticeCode": "L0707724",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/68",
+            "sha256": "ab975447d1a35bdf7cabefb43087c2500b4e253651b99cb0367ccbce971f5248",
+            "noticeCode": "L0704296",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/139/73",
+            "sha256": "78ed06bb06dfe533b44fadf6ff2c3913d4c1a70735a5429f5e1b8ea1622d7768",
+            "noticeCode": "L0521503",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/71/33",
+            "sha256": "48192964072b999825fb0fda09439b32175b282cef839195491a9cf9af1d7254",
+            "noticeCode": "L0513147",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/58/38",
+            "sha256": "61b903bad8a5a0069e8a9c2bcf13ae842b263edef4c007399d76744d6ea39374",
+            "noticeCode": "L0406051",
+            "organizer": "OROZ-BETELU",
+            "note": "Historical plantilla orgánica approval/modification notice; not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "Official BON search in section 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo on 2026-12-28. The 13 organizer OROZ-BETELU results are 2004-2009 plantilla orgánica approvals/modifications, not selection calls; organizer OROTZ-BETELU returned none. The title results are the Lónguida-led 2012 joint Oficial Administrativo/a call for Arce, Lónguida and Oroz-Betelu: BON 2012/27/12 (code L1201628, SHA-256 a0eaea8ab531230cc1bd99f27fdc6398fe57be003702bad124e4d13f21b210d1), provisional admitted/excluded list BON 2012/60/5 (code L1204452, SHA-256 4cf828720513a023dd63c7603bde4ac0f0ae005156f7523cc81f010e2247d1dc) and definitive list BON 2012/76/12 (code L1205648, SHA-256 ba5e01e0c78eaa4ba075ad9bc174404309d8c095346b6802304b328f82be1d11). The call states that Lónguida conducts the single selection process under a collaboration agreement and the Oroz-Betelu post is 23% part-time; these are not own Oroz-Betelu municipal selection calls. BON pages use dynamic tokens; hashes are sampled snapshots. BON 2025/124/18 (code L2507990) is in section 2.2 and is a judge-of-peace notice, outside this classification. No own municipal employment selection notice was found in this employment section."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1990000",
+      "directorySha256": "4d7a064ba3dc7f86713ec6ba9567e0176e8f652ef891c4157eebc32e139b3b5f",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.oroz-betelu.com/",
+      "municipalHomepageSha256": "70e3285d6b79f1c36a14fb173f2e3f0094532338c33c7418e6eec7ef9abf1f7d",
+      "municipalRobotsUrl": "https://www.oroz-betelu.com/robots.txt",
+      "municipalRobotsSha256": "5b8719af2cb6da5c5a2d138acc843355f7d22add50d2cad1020ba5eedfedc053",
+      "municipalSitemapUrl": "https://www.oroz-betelu.com/sitemap_index.xml",
+      "municipalSitemapSha256": "1709ea08dde8e14b66df43ad5d6ea386c851d6d044ed721bc112c76f7612757b",
+      "municipalPagesApiUrl": "https://www.oroz-betelu.com/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "c6b5a10ba7af5671bf1954f20774b46620b15b29dd470ab97d023499dd830cf5",
+      "municipalPostsApiUrl": "https://www.oroz-betelu.com/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "municipalConvocatoriasUrl": "https://www.oroz-betelu.com/ayuntamiento/convocatorias/",
+      "municipalConvocatoriasSha256": "55d18948ca2df65dd0c300740bd22d577ec22e6e08934a817c16d781cd25e6b2",
+      "municipalConvocatoriasPageId": 3816,
+      "municipalConvocatoriasModified": "2026-12-02T14:48:15",
+      "municipalEmploymentListingNote": "The municipal Convocatorias page is a manually edited Elementor page with one bullet linking the shared Arce-Artzibar oficial administrativo call already covered under municipality-navarra-028 (source arce-admin-2026); the WordPress posts API is empty and the transparency page has no human-resources/employment listing, so no dedicated reusable municipal employment listing is verified and no municipal-website scraper is added.",
+      "sharedCallPdfUrl": "https://www.oroz-betelu.com/wp-content/uploads/2026/12/CONVOCATORIA%20PARA%20LA%20CONSTITUCI%C3%93N%20DE%20UNA%20LISTA%20DE%20ASPIRANTES%20Y%20LA%20CONTRATACI%C3%93N%20TEMPORAL_OFICIAL%20ADMINISTRATIVO-A_2026.pdf",
+      "sharedCallPdfSha256": "ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d",
+      "sharedCallNote": "The linked bases PDF is byte-identical (SHA-256 ec8f43302f41f3e475ee7a8ad5eccefe940efc12b7cf3ec5712c8043f944a46d) to the official bases already verified under Arce / Artzi (municipality-navarra-028, source arce-admin-2026). Ayuntamiento del Valle de Arce-Artzibar is employer and contracting authority for a shared Oficial Administrativo/a service with Valle de Lónguida-Longidako Ibarra and Oroz-Betelu/Orotz-Betelu; deadline shown by the municipal page is 11/12/2026. It is not an own Oroz-Betelu municipal employment call and no duplicate catalogue record is added.",
+      "electronicOfficeUrl": "https://oroz-betelu.sedelectronica.es/",
+      "electronicOfficeOutcome": "robots-allows-only-home-info-notice-board-not-inspected",
+      "electronicOfficeRobotsUrl": "https://oroz-betelu.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt returned HTTP 200 and allows only /, /info and /info.0; the notice board and selection documents were not crawled or inspected."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OROZ-BETELU,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-200",
