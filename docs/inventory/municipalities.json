@@ -31827,16 +31827,17 @@
     "name": "SARRIÉS / SARTZE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31222",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sarries"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Sarriés / Sartze udalerrirako hogei babesle-izen zehatzekin: SARRIÉS, SARRIES, SARTZE, SARRIÉS / SARTZE, SARRIÉS/SARTZE, SARRIES / SARTZE, SARRIES/SARTZE, AYUNTAMIENTO DE SARRIÉS, AYUNTAMIENTO DE SARRIES, AYUNTAMIENTO DE SARTZE, AYUNTAMIENTO DE SARRIÉS / SARTZE, AYUNTAMIENTO DE SARRIÉS/SARTZE, AYUNTAMIENTO DE SARRIES / SARTZE, AYUNTAMIENTO DE SARRIES/SARTZE, SARRIÉSKO UDALA, SARRIESKO UDALA, SARTZEKO UDALA, UDALA DE SARRIÉS, UDALA DE SARRIES eta UDALA DE SARTZE. Hogei kontsulta aktiboek eta hogei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak Sarriés aipatzen duen erregistro historiko bat du: 2014ko Juez de Paz titular eta ordezko deialdi itxia (AYUNTAMIENTO DE SARRIÉS, 2014-10-24tik 2014-11-11ra, BON 2014/208/17, L1414024); ez da udal-langileen hautaketa-deialdia eta ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean SARRIÉS argitaratzaileak 13 emaitza eman zituen: 11 udalerriko plantilla organikoko oharrak (2004-2009, ez hautaketa-deialdiak) eta Agrupación de Ayuntamientos de Esparza de Salazar, Sarriés, Güesa y Gallués erakunde bereiziaren 2 ohar; SARTZE bilaketak 0. Izenburuan SARRIÉS, SARRIES eta SARTZE bilaketek 0. Argitalpen osoan Juez de Paz izenburuarekin udalerriko 5 izendapen-deialdi historiko eta itxi daude (2006-2024), ez udal-langileen hautaketa-deialdiak. Webgune partekatua (www.valledesalazar.com) Junta General del Valle de Salazar erakundearena da eta ez du Sarriés udalerriko enplegu-zerrenda bereizi errepikagarririk. `sarries` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Sarriés / Sartze"
     ],
@@ -31862,11 +31863,429 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T10:51:47Z",
-      "url": "https://www.valledesalazar.com/",
-      "outcome": "shared-junta-site-identified-no-municipal-selection-documents-verified",
-      "note": "The Navarra IDECAL local-entity record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2220000 identifies Sarriés / Sartze as a municipio compuesto with NIF P3122200C and lists www.valledesalazar.com as its website (previously verified HTTP 200; SHA-256 4bd29b80e4fdee154d903b7ff958abe73c36bffb79345e7d1446d585a7164991). On 2026-12-21, indexed official pages https://www.valledesalazar.com/ and https://www.valledesalazar.com/convocatorias/ identify their publisher as Junta General del Valle de Salazar, a separate local entity; the latter shows no Sarriés municipal staff call. The Sarriés page https://www.valledesalazar.com/los-pueblos/sarries/ describes the village, not a council employment portal. Direct certificate-verified HTTPS requests to the Convocatorias and Sarriés pages failed certificate validation, so live documents were not inspected. Targeted BON searches for Sarriés/Sartze staff selection found no attributable call with official selection documents. The 2024 justice-of-the-peace vacancy is outside this staff-call inventory, and the shared Esparza, Sarriés, Gallués and Güesa secretary grouping is not attributable to Sarriés alone. No scraper or catalogue record was added. Direct municipal employment coverage remains pending; search and access limits do not establish absence of vacancies."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "sarries"
+      ],
+      "priorReview": "2026-12-21T10:51:47Z (shared-junta-site-identified-no-municipal-selection-documents-verified; url https://www.valledesalazar.com/): The Navarra IDECAL local-entity record https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2220000 identifies Sarriés / Sartze as a municipio compuesto with NIF P3122200C and lists www.valledesalazar.com as its website (previously verified HTTP 200; SHA-256 4bd29b80e4fdee154d903b7ff958abe73c36bffb79345e7d1446d585a7164991). On 2026-12-21, indexed official pages https://www.valledesalazar.com/ and https://www.valledesalazar.com/convocatorias/ identify their publisher as Junta General del Valle de Salazar, a separate local entity; the latter shows no Sarriés municipal staff call. The Sarriés page https://www.valledesalazar.com/los-pueblos/sarries/ describes the village, not a council employment portal. Direct certificate-verified HTTPS requests to the Convocatorias and Sarriés pages failed certificate validation, so live documents were not inspected. Targeted BON searches for Sarriés/Sartze staff selection found no attributable call with official selection documents. The 2024 justice-of-the-peace vacancy is outside this staff-call inventory, and the shared Esparza, Sarriés, Gallués and Güesa secretary grouping is not attributable to Sarriés alone. No scraper or catalogue record was added. Direct municipal employment coverage remains pending; search and access limits do not establish absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twenty exact sponsor labels SARRIÉS, SARRIES, SARTZE, SARRIÉS / SARTZE, SARRIÉS/SARTZE, SARRIES / SARTZE, SARRIES/SARTZE, AYUNTAMIENTO DE SARRIÉS, AYUNTAMIENTO DE SARRIES, AYUNTAMIENTO DE SARTZE, AYUNTAMIENTO DE SARRIÉS / SARTZE, AYUNTAMIENTO DE SARRIÉS/SARTZE, AYUNTAMIENTO DE SARRIES / SARTZE, AYUNTAMIENTO DE SARRIES/SARTZE, SARRIÉSKO UDALA, SARRIESKO UDALA, SARTZEKO UDALA, UDALA DE SARRIÉS, UDALA DE SARRIES and UDALA DE SARTZE. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 345d4b0b605d8b5b172b64b0f83ce11b83760d061f135161eef79da7e4eed62d, main all-time SHA-256 5fd1f765be2fa1fa875692079e2ee0797b8867f5bd3eb76d14921a6fb9fb7c12); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring sarries source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Sarriés / Sartze or Sarriésko/Sartzeko Udala identity, rejects the Agrupación de Ayuntamientos de Esparza de Salazar, Sarriés, Güesa y Gallués, Esparza de Salazar / Espartza Zaraitzu, Gallués / Galoze, Güesa / Gorza, Izalzu / Itzaltzu, Ezcároz / Ezkaroze, Jaurrieta, Oronz / Orontze, Ochagavía / Otsagabia, Navascués / Nabaskoze, Junta General del Valle de Salazar, Universidad del Valle de Salazar, Mancomunidad de Aguas Arratoz, Mancomunidad de Residuos Sólidos Esca-Salazar / Eska-Zaraitzu Hondakin Solidoen Mankomunitatea, Mancomunidad de Servicios Sociales -Salazar y Navascués-, Mancomunidad de Servicios de la Comarca de Sangüesa, Concejo de Sarriés, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/sarries.test.ts, and covers only future IVAP-published calls under those twenty exact sponsor labels, not calls published exclusively on the municipal/shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one row mentioning Sarriés: the historical closed 2014 Juez de Paz titular y sustituto call (AYUNTAMIENTO DE SARRIÉS, 24 October to 11 November 2014; IVAP detail SHA-256 f867b89c035b5cc4e35b0b772fc8ce6f2e145ea4aca1f618ecc1720a5c07c680, data XML SHA-256 0a959523cad516c1ee3aac2cb3a2d34f209bfc491744bd5999d87a4a1387c9da, BON 2014/208/17 code L1414024 with dynamic page sampled SHA-256 220b25e217b112e23d4364765df65b3c7c292ae563f14e8dc15601c7fe488ef1; titular and sustituto designation, presencial applications at the municipal registry within fifteen business days from BON publication, no academic/language/syllabus requirements). It is historical and closed, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 13 organizer results for SARRIÉS (sampled SHA-256 f92854776762e2f9469c484313b22b17995538ed0904f0b4ca5d697c28e7e9d6) and 0 for SARTZE (sampled SHA-256 934964ebc1966a18958a7dc637528252d796699ed2796f5f8f4342c1df49f1bb), yielding 11 distinct municipal plantilla orgánica notices from 2004-2009 (none a selection call) plus 2 notices of the separate Agrupación de Ayuntamientos de Esparza de Salazar, Sarriés, Güesa y Gallués (2007/30/73 and 2007/53/17); title searches returned 0 for SARRIÉS, SARRIES and SARTZE (sampled SHA-256 9886537c472391e02061a51c439a2387f6d8d8db4b2a0089bfd1985c5e369c06, dd19657cda9e6b1f1076a87ca7804803ce62235538a8523e57d4a9e4dd483099 and 13258a44325db3216dc1f712a1d7a563d840289bda00e53b45ad79c891e6dca2), so municipal title results are 0. A broader all-section BON search for organizer SARRIÉS and title Juez de Paz returned 5 historical closed Juez de Paz designation notices (BON 2006/52/135 L0605748, 2010/76/84 L1009917, 2014/208/17 L1414024, 2019/26/38 L1900622 and 2024/124/39 L2408986; sampled SHA-256 e044f40e45216847a262c04c4568e5aa9d9ad7917a32841d5c9f11dab4fd7c76), none a staff selection call; the SARTZE query returned 0 (sampled SHA-256 62bd79f04ed727c5b1606c87593956632df3b3555501e125d1b186aa82f8d167). The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Sarriés / Sartze as composite municipality 2220000, mixed language zone, Sangüesa merindad, NIF P3122200C, 60 inhabitants, address C/Santo Tomás s/n 31451, phone 948890118, fax 948901128, email ayuntamiento@esparzadesalazar.es, website www.valledesalazar.com, titular Tomás Miguel Sarriés Cabodevilla, secretary Cristina Aisa Rivera, attention in Esparza, and separate Concejo de Sarriés 2220200 NIF P3166500C with 22 inhabitants. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 63d1548a94dc7284fa2700e8c7743279b366ef8a49302024092745e3fcc52335) and confirms Sarriés / Sartze as composite municipality with NIF P3122200C, phone 948890118, address C/Santo Tomás s/n, postal code 31451, email ayuntamiento@esparzadesalazar.es, website www.valledesalazar.com and 58 inhabitants. The shared Salazar Valley site https://www.valledesalazar.com/ returned HTTP 200 (SHA-256 c22923d960d25ae84874945def84f84ce6d70062f61e7f572fccf031511470f0), its robots.txt returned HTTP 200 (SHA-256 82c74340177bfb4cfb537c40e95e50f57f2d1554caeb69d9de85258fe4e002c8) and allows public crawling, its WordPress sitemap index (SHA-256 9cae4b5c65336c6c4cf48ec616af979a71b4c7b23a3d332285a84bf4a135cf15), pages sitemap (SHA-256 6c0c4d617e723fa73e474035daa675426e8492f6d4b61df8ca74b98ea7485c19) and posts sitemap (SHA-256 73046b2c76fc6b9e92c4cb2de390997ebdbaad7e305808a4679bff074aa87e53) list valley pages and calls of the separate Junta General del Valle de Salazar or Irati Basoa, not a Sarriés municipal employment listing; the Convocatorias page (SHA-256 303e1334918d28c2f7ebdeb2114c5e5f16f50032eac997e6e885363a43f658fd) and the Sarriés village page (SHA-256 4d3dd9a73607bc4a388c9744ff959c1e0b1fa661c02c05e141381f84ef62f201) expose no municipal staff call, and the WordPress pages/posts REST endpoints returned HTTP 401 (SHA-256 c9e431cd0f0e18b94c1e80c3df6cfa287449c0078f74ddcff4cc1cdf5426e8d2). No municipal or shared-site scraper is added. The prior 2026-12-21 review is preserved in priorReview. Sarriés / Sartze becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "345d4b0b605d8b5b172b64b0f83ce11b83760d061f135161eef79da7e4eed62d",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "5fd1f765be2fa1fa875692079e2ee0797b8867f5bd3eb76d14921a6fb9fb7c12",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "SARRIÉS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "345d4b0b605d8b5b172b64b0f83ce11b83760d061f135161eef79da7e4eed62d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5fd1f765be2fa1fa875692079e2ee0797b8867f5bd3eb76d14921a6fb9fb7c12",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "20b3837b5a45de2bbd1a070b0d8c4b0f15ff32f19e84c159b62bc176f8ddf35c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "886ee0ffc622076e209d0101caa2005fcba7fec515c9507ba30ba1edb974447b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8329928a88f21843eb7cc7f0136d13502f730bbcb4c1877852154bc27fdca611",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c56058fed896fbabe143e592b45b8c83b5fa3fac362fb4bde8881d339bc57da7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIÉS / SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S%20%2F%20SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "180d8b9113b3ab8f352e635171ecea388fcac301885319d9ab4c4bb8814fffba",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S%20%2F%20SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7dd1fd5f3f74cd21bc0de6dde5f8caf9412f60a664145329b334521d48923d92",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIÉS/SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S%2FSARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5882dbf3081624559ec658c5a09eda0da83b327451713414b2a7efcc26762e6b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S%2FSARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a2b6fc830f885ebaff596a170fd8341842c89958bc5a7bbd586c6ae7ee56a23f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIES / SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIES%20%2F%20SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ddfbd18deefb644259e65649394f13acc9b063094227f041dad8563050a24b6b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIES%20%2F%20SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3a3ff4f954823df1c4af822d42fcc16115342551e467a7221038476d1221ee65",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIES/SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIES%2FSARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0903294dd3e083cab70efd898f56126d8fdcea76fd0b73fce60a2d7c83d322a2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIES%2FSARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cd64fac4fa2cc01b0fc1fc4b7984e6252938335abfddaa833adca00793b084ae",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARRIÉS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bb861b4219fa2d2b963e98d746d51ad9665517330d4472bf104e181c67e80e4a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRI%C3%89S;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e83f6a5ec8e522fc73be8efb6ca17a1064661dd794ceeaf4f83ae8cea6189e94",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARRIES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRIES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9a10596bd0fb5fa6adf9445537ca314fe0cc4165a7f40d3f7c1f7acbd677acdd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRIES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b29aee6a92eb552a44c73353040b5e462080effbad60ff2b47e5867bc58b0fba",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f0a6d2d62b6f988295487ee24c3f45cedea925673a8b8ceb85168f77f0b597cd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1a63916ed868be05aacc8e969c0c55b823b1edb0cc90454236284f16fad9d00a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARRIÉS / SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRI%C3%89S%20%2F%20SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "672ed407c00929d2c3606d05477337e4635ebfc0c24160ac65eaa2163fe3b3b4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRI%C3%89S%20%2F%20SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6e3de986b28616ad9638b07cb3e17a1ee967ad1c7f5bb2d349bf3fc7a9b3f400",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARRIÉS/SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRI%C3%89S%2FSARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c6cbf2714944cf9bbbb8eed0cf8953e2fe8c9041d1565edc97893ffe47066cfd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRI%C3%89S%2FSARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "20293db411dfec923d14ba02e85a930c52e67cf38be75ba80a17aa58b527e7b8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARRIES / SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRIES%20%2F%20SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0925d5706800768749be6079755eef590694091747062ce3c6458ac277797ee2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRIES%20%2F%20SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "171413363818c582940a3393f6873c1ddfad16054e0bc0216616be3fd2a3741c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SARRIES/SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRIES%2FSARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c5d054f125b58d8cecc1c62caad6c8c98cb87e42a6d4a90e297e60e624c4e5df",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SARRIES%2FSARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "37bb565200b931659e751e6fcf4c11ff5c3665ff825d3bf588872aaed5bd7381",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIÉSKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89SKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "63a1f193e7ee2d8e3580c2ada78f8e361301a5d36b8e320baf880c24ef40856b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89SKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e4283e608f3c59876f8db9136c2c44a520e0a45281a9a1ab96f9af0a3dd01e9d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARRIESKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIESKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5692a0375725d85219d8f9c78a1aafd95a9a68992408eb74287ab7c45a5274ac",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRIESKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fa0e6684e089ec171f4ebf6ed30cd7b6f8a89e9446240d694d87997dc555b7b1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SARTZEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARTZEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d2228ff486978d2ceef6b6760b085a02bb2e34b7e44687a3ff30fd76cb5a6fe2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARTZEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "093270ffb88a8096c9dee79dc725e171a672a71e9795cf02f0bc969d0de43e8e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SARRIÉS",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e56c6f4da32cc08c1708067d44fd8b7d6434bbd71ab8462d02f0a419b49d9811",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SARRI%C3%89S;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "dda8c4011d22bb0fc2c77e25bec768d1932872c4738ad136a2216bb5abed0f5b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SARRIES",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SARRIES,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ea12409634edce47893a3ee02d7bb5e00fbeb20e928615b6fcc090e3795ee739",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SARRIES;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5d6677fb784dd1ee8963e8af6d4e8ea7df1dd8118beee0ae99b9e5dc349dfdff",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SARTZE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SARTZE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c8eadd2676e51c94bdd87ee1998b56d4405b93f7dfc39ff682828491072e97b3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SARTZE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6650a331945978029820c6ab7c6668b00dbbc08d9b8090cb327bf22c4b68d7d6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Elección de Juez de Paz titular y sustituto en Sarriés.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/eleccion-de-juez-de-paz-titular-y-sustituto-en-sarries/webivap00-a2enpleg/es/",
+          "detailSha256": "f867b89c035b5cc4e35b0b772fc8ce6f2e145ea4aca1f618ecc1720a5c07c680",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_sarries_jdepaz/es_def/data/es_r01d0pd01493bb6b3804133572e60e06fec0cd2fa1",
+          "dataSha256": "0a959523cad516c1ee3aac2cb3a2d34f209bfc491744bd5999d87a4a1387c9da",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/208/17",
+          "bulletinSha256": "220b25e217b112e23d4364765df65b3c7c292ae563f14e8dc15601c7fe488ef1",
+          "noticeCode": "L1414024",
+          "publishedAt": "2014-10-23",
+          "startDate": "2014-10-24",
+          "endDate": "2014-11-11",
+          "note": "Closed historical call. The official Euskadi open-data row lists the AYUNTAMIENTO DE SARRIÉS call for Juez de Paz titular and sustituto, 2014-10-24 to 2014-11-11. The IVAP detail and data XML name AYUNTAMIENTO DE SARRIÉS as sponsor and presencial application at the municipal registry within fifteen business days, with no academic qualification, language profile, topics, syllabus or observations fields. BON 2014/208/17 (published 23 October 2014; code L1414024; sampled dynamic-page SHA-256 220b25e217b112e23d4364765df65b3c7c292ae563f14e8dc15601c7fe488ef1) invokes Ley Orgánica 6/1985 and Reglamento 3/1995 and states fifteen business days from BON publication to apply at the municipal offices. Historical and closed, not a municipal staff selection call; no current vacancy inferred and no catalogue fixture added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 11,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "f92854776762e2f9469c484313b22b17995538ed0904f0b4ca5d697c28e7e9d6",
+        "titleSearchSha256": "9886537c472391e02061a51c439a2387f6d8d8db4b2a0089bfd1985c5e369c06",
+        "organizerQueries": [
+          {
+            "query": "SARRIÉS",
+            "results": 13,
+            "sha256": "f92854776762e2f9469c484313b22b17995538ed0904f0b4ca5d697c28e7e9d6",
+            "separateEntityResults": 2
+          },
+          {
+            "query": "SARTZE",
+            "results": 0,
+            "sha256": "934964ebc1966a18958a7dc637528252d796699ed2796f5f8f4342c1df49f1bb"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "SARRIÉS",
+            "results": 0,
+            "sha256": "9886537c472391e02061a51c439a2387f6d8d8db4b2a0089bfd1985c5e369c06"
+          },
+          {
+            "query": "SARRIES",
+            "results": 0,
+            "sha256": "dd19657cda9e6b1f1076a87ca7804803ce62235538a8523e57d4a9e4dd483099"
+          },
+          {
+            "query": "SARTZE",
+            "results": 0,
+            "sha256": "13258a44325db3216dc1f712a1d7a563d840289bda00e53b45ad79c891e6dca2"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/60/24",
+            "sha256": "ce1cc54eb97e6a40f17be9037b6a1e98efd49711b2fb4fb9ae5f0ddd0676d230",
+            "noticeCode": "L0914185",
+            "organizer": "SARRIÉS",
+            "note": "Definitive approval of the 2009 plantilla orgánica (23 December 2008 session, initial approval published in BON 19 of 13 February 2009); lists the Secretary post shared with Esparza de Salazar, Sarriés, Güesa and Gallués. Administrative staffing-plan notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/19/92",
+            "sha256": "f7794e79fdbf1e1bf445b99dc52396a4ad3be2b6e3d0e8a6d3ce11bfa1436232",
+            "noticeCode": "L0901052",
+            "organizer": "SARRIÉS",
+            "note": "Initial approval of the 2009 plantilla orgánica (23 December 2008 session), exposed in Secretaría for fifteen business days; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/124/68",
+            "sha256": "0352e7b25405230b24cfd67abc305e766164df01189a564ab9c68eba3f1bf36a",
+            "noticeCode": "L0814246",
+            "organizer": "SARRIÉS",
+            "note": "Definitive approval of the 2008 plantilla orgánica modification (26 June 2008 session, initial approval in BON 93 of 30 July 2008); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/93/26",
+            "sha256": "340ae6ac880cb131fe0a91ef2b87a31b96eb914afd305d01b29873267500251f",
+            "noticeCode": "L0810475",
+            "organizer": "SARRIES",
+            "note": "Initial approval of the 2008 plantilla orgánica modification (26 June 2008 session); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/24/56",
+            "sha256": "c9e0c5010f0773c24ffae1126ebe691222654ff2957b42275879f695f512ade9",
+            "noticeCode": "L0801944",
+            "organizer": "SARRIES",
+            "note": "Initial approval of the 2008 plantilla orgánica (21 December 2007 session); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/78/33",
+            "sha256": "702c2319526374ac64c1e1e4667825ff6669a38f482b44672b52ff4082156edc",
+            "noticeCode": "L0709641",
+            "organizer": "SARRIES",
+            "note": "Definitive approval of the 2007 plantilla orgánica modification (initial approval in BON 49 of 20 April 2007); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/49/60",
+            "sha256": "d56fdee84fda279a917896d5110dd97514e8b7004f0a98681712015c8c06f496",
+            "noticeCode": "L0704831",
+            "organizer": "SARRIÉS",
+            "note": "Modification of the initial approval of the 2007 plantilla orgánica (16 March 2007 session), exposed in Secretaría for fifteen business days; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/94/37",
+            "sha256": "2866a36e5f2a0a17d6bd396cca1a138c9d7e3ce94ebd91bce239a38f79a990ae",
+            "noticeCode": "L0612017",
+            "organizer": "SARRIÉS",
+            "note": "Definitive approval of the 2006 plantilla orgánica (initial approval in BON 69 of 9 June 2006); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/69/35",
+            "sha256": "b35fbef90d2d42b0a0fe8c809ab6c84e80359a0dfcc1d0e8e0a10b2e94be004e",
+            "noticeCode": "L0609111",
+            "organizer": "SARRIÉS",
+            "note": "2006 plantilla orgánica approved on 12 December 2005; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/34/17",
+            "sha256": "40ba32b96e2cf49edc2fe39015d5a82ec640d626f3ad651d993e24d0230509e7",
+            "noticeCode": "L0502510",
+            "organizer": "SARRIÉS",
+            "note": "2005 plantilla orgánica approved on 10 December 2004; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/19/42",
+            "sha256": "18da8442ab219e52ddfa2478039748d103816eac3f72a4e32c6b5621d029fdcb",
+            "noticeCode": "L0400395",
+            "organizer": "SARRIÉS",
+            "note": "2004 plantilla orgánica approved on 16 December 2003; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "The 13 organizer results for SARRIÉS include 11 municipal plantilla orgánica notices from 2004-2009 (none an open selection call) and 2 notices of the separate Agrupación de Ayuntamientos de Esparza de Salazar, Sarriés, Güesa y Gallués: BON 2007/30/73 (L0703153; sampled SHA-256 ab8dc44120635c5c2afa23cc1204c23e9086f4612fc1d4d94fdfa2f77e90a8d1) and BON 2007/53/17 (L0705578; sampled SHA-256 091c5f9cb4f1b58b8bc11493ba744f5d8a548b1443f60e0507bc8a57e68becb9), both administrative staffing-plan notices. SARTZE organizer queries returned 0. Classification title queries for SARRIÉS, SARRIES and SARTZE returned 0. Broader all-section BON searches for organizer SARRIÉS and title Juez de Paz returned five historical closed Juez de Paz designation notices: BON 2006/52/135 (L0605748; sampled SHA-256 426cbdd391d4fc632c84a311e50bc45b915b79c42a86f4d3033ea44977805d33), BON 2010/76/84 (L1009917; 358af73525f71f450aa3c8672105777e936b9337a0c104a6c53a254762eb00a1), BON 2014/208/17 (L1414024; 220b25e217b112e23d4364765df65b3c7c292ae563f14e8dc15601c7fe488ef1), BON 2019/26/38 (L1900622; 9d7bbc807e45b52eb9d577f11744b5c238f3c15fdd464dcfbdcbacf119748a07) and BON 2024/124/39 (L2408986; 5b8abbc836ef8b3aa15d4781cc0a702b99e41cef36d73c993baaefba0e18b4a2), all with a fifteen-business-day application period from BON publication at the municipal offices and no staff-selection syllabus or qualifications. The SARTZE Juez de Paz query returned 0. BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2220000",
+      "directorySha256": "63d1548a94dc7284fa2700e8c7743279b366ef8a49302024092745e3fcc52335",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalEmploymentListingNote": "No dedicated Sarriés municipal employment listing was verified. The website listed in the official directory (www.valledesalazar.com) is a shared valley/Junta General site rather than a Sarriés council employment portal; no municipal-website or board scraper is added.",
+      "sharedValleySiteUrl": "https://www.valledesalazar.com/",
+      "sharedValleySiteSha256": "c22923d960d25ae84874945def84f84ce6d70062f61e7f572fccf031511470f0",
+      "sharedValleySiteOutcome": "http-200-separate-junta-general-site-no-municipal-employment-listing",
+      "sharedValleySiteNote": "The shared Salazar Valley site now responds over verified HTTPS and belongs to the Junta General del Valle de Salazar, a separate local entity. Its Convocatorias, Proceso de estabilización, Oficial Administrativo/a and Irati Basoa posts concern the separate Junta General or its public company, not Sarriés council, and its Sarriés village page describes the village rather than a municipal employment listing. Sitemaps list no Sarriés municipal job listing; the WordPress pages/posts REST endpoints return HTTP 401, so no shared-site or board scraper is added."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SARRI%C3%89S,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-223",
