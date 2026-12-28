@@ -32,6 +32,7 @@ import {scrapeSaintPalais} from './scrapers/saint-palais';
 import {scrapeGuethary} from './scrapers/guethary';
 import {scrapeGuiche} from './scrapers/guiche';
 import {scrapeAscain} from './scrapers/ascain';
+import {scrapeArcangues} from './scrapers/arcangues';
 import {scrapeVillefranque} from './scrapers/villefranque';
 import {scrapeBassussarry} from './scrapers/bassussarry';
 import {scrapeSaintPierreDirube} from './scrapers/saint-pierre-dirube';
@@ -802,6 +803,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           guethary:()=>scrapeGuethary(client,now),
           guiche:()=>scrapeGuiche(client,now,warn),
           ascain:()=>scrapeAscain(client,now),
+          arcangues:()=>scrapeArcangues(client,now,warn),
           bassussarry:()=>scrapeBassussarry(client,now),
           villefranque:()=>scrapeVillefranque(client,now),
           'saint-pierre-dirube':()=>scrapeSaintPierreDirube(client,now),

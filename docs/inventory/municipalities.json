@@ -57062,7 +57062,7 @@
     "officialCode": "64038",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["arcangues"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -57086,10 +57086,17 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T15:26:36Z",
+      "reviewedAt": "2026-12-28T19:15:06Z",
       "url": "https://www.arcangues.fr/emplois-et-stages/",
-      "outcome": "official-listing-inaccessible",
-      "note": "The municipal Emplois et stages page says employment and internship offers are updated in the site's Actualités (https://www.arcangues.fr/actualites/). Search-indexed copies of that official news listing and its linked notice show an 'Offre d'emploi : agents recenseurs' for the 2027 census (https://www.arcangues.fr/agents-recenseurs/); the notice itself is the only official call document identified. Its stated application deadline is 14 December 2026, already past at review. Direct requests to the employment page, news listing, notice, /feed/, and /wp-json/wp/v2/posts?search=emploi returned HTTP 403, so listing structure, future discovery, and document access could not be verified for a scheduled scraper. This is partial historical evidence, not continuous coverage."
+      "outcome": "reusable-official-news-feed-connected-no-current-arcangues-call",
+      "note": "Coverage follow-up on 28 December 2026: the municipal site, Emplois et stages page, Actualités news listing, robots.txt and WordPress REST API returned HTTP 200 (the 21 December 403 limitation is no longer present). The employment page says offers are updated in Actualités and links https://www.arcangues.fr/categorie/arcangues/actualites/; the official WordPress posts feed for Actualités (category 50) is public and paginated. Its 20 published posts contained no current or historical recruitment notice, and the previously indexed /agents-recenseurs/ notice URL now returns HTTP 404 and no matching post or media remains in the WordPress API, so the historical notice body and document could not be re-verified; its earlier recorded 14 December 2026 deadline remains search-index evidence. Official Emploi Territorial department 64 search returned 120 current offers with no Arcangues entry, Choisir le Service Public department 64 search returned 214 current offers across 11 pages with no Arcangues entry, and the CDG 64 assisted-recruitment list showed 7 current offers, none from Arcangues. Because the municipal Actualités WordPress feed is a reusable official listing explicitly designated by the employment page, a recurring arcangues scraper now pages through the category-50 feed, filters recruitment titles, verifies that the post names the commune or mairie d’Arcangues as recruiter, parses only explicitly dated deadlines, attaches same-site PDF documents with SHA-256 hashes, and excludes CAPB or other-employer posts and offers linked to Emploi Territorial. No current Arcangues public call, requirements, deadline or syllabus was verified; title filtering and posting outside this category can miss notices, and the existing emploi-territorial departmental scraper continues to cover Arcangues offers published there. Coverage remains partial and does not establish absence of future vacancies.",
+      "priorReview": "2026-12-21T15:26:36Z (official-listing-inaccessible): The municipal Emplois et stages page says employment and internship offers are updated in the site's Actualités (https://www.arcangues.fr/actualites/). Search-indexed copies of that official news listing and its linked notice show an 'Offre d'emploi : agents recenseurs' for the 2027 census (https://www.arcangues.fr/agents-recenseurs/); the notice itself is the only official call document identified. Its stated application deadline is 14 December 2026, already past at review. Direct requests to the employment page, news listing, notice, /feed/, and /wp-json/wp/v2/posts?search=emploi returned HTTP 403, so listing structure, future discovery, and document access could not be verified for a scheduled scraper. This is partial historical evidence, not continuous coverage.",
+      "municipalActualitesUrl": "https://www.arcangues.fr/categorie/arcangues/actualites/",
+      "officialPostsFeedUrl": "https://www.arcangues.fr/wp-json/wp/v2/posts?categories=50",
+      "historicalNoticeUrl": "https://www.arcangues.fr/agents-recenseurs/",
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
