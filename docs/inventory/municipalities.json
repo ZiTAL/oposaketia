@@ -23100,16 +23100,17 @@
     "name": "MURIETA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31177",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "murieta"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webgunea eta taxi-lizentziaren BON iragarkia berrikusi dira; ez da udal-langileen deialdirik egiaztatu, eta egoitzako iragarki-taula robots.txt bidez baztertuta dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Murieta udalerrirako zortzi babesle-izen zehatzekin (MURIETA, AYUNTAMIENTO DE MURIETA, MURIETAKO UDALA, UDALA DE MURIETA, MURIETA / MURIETA, MURIETA/MURIETA, AYUNTAMIENTO DE MURIETA / MURIETA eta AYUNTAMIENTO DE MURIETA/MURIETA); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Murieta aipatzen duen erregistrorik (0); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak 17 iragarki historiko itzuli zituen: 2022ko zerbitzu anitzeko lanpostu baten deialdi historiko itxia (BON 2022/231/21, L2215219, behin betiko izendapena BON 2023/55/20, L2303903), 2022ko enplegu-publikoko eskaintza (BON 2022/92/69, L2206732), 2004ko barne-sustapen murriztuko deialdi historiko itxia eta haren zerrendak (BON 2004/78/44, 2004/133/30 eta 2004/153/29), bederatzi plantilla organikoko onarpen historiko eta Agrupación de Ayuntamientos de Ancín-Murieta y Abáibar / Ancín, Murieta y Abáibar erakunde bereiziaren bi iragarki; ez da gaur egungo hautaketa-deialdi irekirik BONen. Izenburuaren bilaketak 1 emaitza eman zuen, pertsona baten abizena aipatzen duen Osasunbideko ebazpen bat, ez udal-deialdia. Udal webgunea WordPress bidez argitaratzen da baina ez du enplegu-zerrenda propio errepikagarririk (2 post, 93 orri, 296 fitxategi, ez enplegu-oharrik); egoitza elektronikoaren robots.txt fitxategiak iragarki-taula baztertzen du eta baimendutako /, /info eta /info.0 bideek birbideratze-begizta egiten dute. `murieta` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Murieta"
     ],
@@ -23149,14 +23150,316 @@
       "note": "The municipal site links to an electronic notice board, but its robots.txt disallows automated access. The reviewed BON notice awards a taxi service licence, not a municipal staff post. No municipal employment call with official selection documents was verified; this does not establish that no vacancies exist."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04",
-      "url": "https://www.murieta.org/",
-      "outcome": "official-notice-board-not-crawlable-no-call-verified",
-      "officialNoticeBoard": "https://murieta.sedelectronica.es/board/",
-      "noticeBoardRobotsUrl": "https://murieta.sedelectronica.es/robots.txt",
-      "reviewedBonNotice": "https://bon.navarra.es/es/anuncio/-/texto/2026/164/38",
-      "note": "The municipal home page links directly to the electronic notice board, but the board's robots.txt disallows /* (apart from /, /info and /info.0), preventing automated review of its notices. The reviewed BON notice is a taxi licence competition, not a public staff selection call. No official Murieta employment call with selection documents was verified, so direct employment coverage remains pending; this does not establish that no vacancies exist."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "murieta"
+      ],
+      "priorReview": "2026-12-04 (official-notice-board-not-crawlable-no-call-verified; url https://www.murieta.org/): The municipal home page links directly to the electronic notice board, but the board's robots.txt disallows /* (apart from /, /info and /info.0), preventing automated review of its notices. The reviewed BON notice is a taxi licence competition, not a public staff selection call. No official Murieta employment call with selection documents was verified, so direct employment coverage remains pending; this does not establish that no vacancies exist. Previously reviewed BON notice: https://bon.navarra.es/es/anuncio/-/texto/2026/164/38.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels MURIETA, AYUNTAMIENTO DE MURIETA, MURIETAKO UDALA, UDALA DE MURIETA, MURIETA / MURIETA, MURIETA/MURIETA, AYUNTAMIENTO DE MURIETA / MURIETA and AYUNTAMIENTO DE MURIETA/MURIETA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 5386202195014135a6bc63ffed6037a6b694514d9a3ad69ad74f42a392572ce4, main all-time SHA-256 55e857ca6583a588829e118168aec2d53ac132c2bf786bc7c51005a39ab2f88d); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring murieta source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Murieta or Murietako Udala identity, rejects the Agrupación de Ayuntamientos de Ancín, Murieta y Abáibar (Ancín-Murieta y Abáibar), Mancomunidad de Montejurra, Mancomunidad de Servicios Sociales de Base Ancín-Améscoa, Ancín, Améscoa, Abáibar, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/murieta.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains no row naming Murieta, so no historical IVAP record or catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 17 historical notices for organizer MURIETA (sampled organizer SHA-256 4d8d06dd9e2ed9b07b3f387bd1c258e022c26a9ec33f1a82a8c0e5456fbdbc51) and 1 result for title MURIETA (sampled title SHA-256 daa84e4e1b38bede1b6e1af6c9d26daec3d613f055518791ea76942bd27104c9). The BON 2022/231/21 notice (L2215219) is a historical closed municipal call: stabilization concurso de méritos for one vacant servicios múltiples post, level D, funcionario, full-time, Graduado Escolar/FP1 or equivalent and class B driving licence, 15 natural days from the day after BON publication, bases and characteristics table included with no syllabus; BON 2022/92/69 (L2206732) is the preceding 2022 public employment offer and BON 2023/55/20 (L2303903) appoints Iñaki Abáigar Gómez to that post, confirming the process concluded. BON 2004/78/44 (L0409195) is a historical closed restricted internal promotion call limited to municipal Nivel D staff for a servicios múltiples level C post by concurso-oposición, 30 natural days from BON publication, followed by provisional and definitive candidate lists in BON 2004/133/30 (L0415394) and BON 2004/153/29 (L0418096); it is not open recruitment. The remaining organizer results are nine historical municipal plantilla orgánica approvals (2009/54/31 L0913432, 2008/74/107 L0808577, 2008/59/24 L0806549, 2007/75/85 L0708147, 2007/45/52 L0704536, 2006/94/32 L0611927, 2006/75/48 L0609250, 2005/59/37 L0510280 and 2004/44/33 L0401872) and two notices of the separate Agrupación de Ayuntamientos de Ancín-Murieta y Abáibar / Ancín, Murieta y Abáibar (2007/45/63 L0704134 and 2005/61/39 L0511156); none is a current open municipal selection call. The single title result, BON 2009/17/14 (F0900249; sampled SHA-256 3fe87c28abef435459c3902988fa835b2e8d3984c27a11f2a73afa3c345fe54d), is unrelated and mentions the surname Sáinz de Murieta in a Navarra Health Service transfer resolution. No current open municipal selection call is verified in BON; BON pages carry dynamic tokens and their SHA-256 values in bonSearch.municipalOrganoNotices are sampled snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Murieta as simple municipality 1770000, Mixta linguistic zone, Estella merindad, NIF P3117700I, 358 inhabitants, address Carretera Estación, 16, 31280, phone 948534128, fax 948534208, email info@murieta.org and website www.murieta.org, with a separate singular population entity Murieta 1770001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 743cd156660cd852f3b1ba8a451c1c72681cfac8231ac61969a5a678d56f115f) and confirms Murieta as a simple municipality with the same NIF, phone, address, email and website (363 inhabitants in the IDECAL snapshot). The municipal WordPress homepage returned HTTP 200 (SHA-256 8536eeb04eaddff795a25f51d025812dcabc7d25119ead18c0f3636072d74254) and robots.txt returned HTTP 200 (SHA-256 980728ce0673f116676645e70e35a9f73ad930401df6ce7cc86d4b57cb506a45) allowing public pages. The sitemap index (SHA-256 14d49808233cab3c3280773d30a2fc4d295dab4da7aa9ffa8f8189a8e339606d) lists only the page sitemap (SHA-256 656e267568af3f8dbe8ec4d29d148d769465824f7e4cd93321671650d1ca03b); the WordPress pages API returned 93 pages (SHA-256 6cc5d5d4387a7a1bc4d9e62484b8225ab3cdcd8981a6c9c8e15a2ddb33d11565), the posts API returned only 2 unrelated items (SHA-256 dbff73bbff178412b36f38ee4b2e8a776eee8833cf4243e39750c44c154f4ad4: the 2026-11-27 concert announcement and 2025-02-18 pool form), the media API first page of 296 items returned no employment document (SHA-256 68637c16d741a9d35dcf563999931555e8861e75223165fad708952cc6bd11f8), and the categories API returned 3 categories (SHA-256 6504540d9376cc0a056687712ba1603aa63275eddd4fb64d6f95d3e520e19e9e); no dedicated reusable municipal employment listing or current municipal call is revealed, so no municipal-website scraper is added. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0, disallowing the notice board; the permitted root, /info and /info.0 requests entered a redirect loop, so the board was not crawled. The prior 2026-12-04 review is preserved in priorReview. Murieta becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "5386202195014135a6bc63ffed6037a6b694514d9a3ad69ad74f42a392572ce4",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "55e857ca6583a588829e118168aec2d53ac132c2bf786bc7c51005a39ab2f88d",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5386202195014135a6bc63ffed6037a6b694514d9a3ad69ad74f42a392572ce4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "55e857ca6583a588829e118168aec2d53ac132c2bf786bc7c51005a39ab2f88d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "275778fa9a51831795857cd20d6191a4561f0a008a7b7d90f2ed108ccf902b7a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bfa9351a1af4d311916afd7cdb9ca8878fae63e2252072729be6c9c119f987a4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MURIETAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f4808b8bbd34beb60c28e224c15beb52cc974bdc5dc445306ed3c055eb83a434",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4d93da29452745e0882a5bb8ca4f2cca031aff5b6685d1372107cd45053c0596",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0b8c0f928fcacf40754feb8a2e8b030909a9489622f7f678f5265ac53341f7c6",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "361916d517cf1e98bff639c33f48b9c133750d8875b049871083fb717361b557",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MURIETA / MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA%20%2F%20MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cf3e784171ff4aa6ef41e6eb8d90e237db89491b94947ea478864952c32d67c9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA%20%2F%20MURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "591d82dcb90bd8ef640934959b911bef7a07a8f2b212be8cc202f0ca0da31584",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MURIETA/MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA%2FMURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7fb11105cc95c992c831cda8127e53589d12e4aadbc77895b09505acbffc7ed3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA%2FMURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4b5dec6132cfe52959716eb1311c7061c9102b3b2c7f6c4ef0f9e687e5541af7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MURIETA / MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURIETA%20%2F%20MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e1ba3594704bf3b0a9e77567faad1d2c3d08f73a572f742b2bc2459dd71e2957",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURIETA%20%2F%20MURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "16e4325fc7855316c82b12e50218e6e755f1ba83bc2b63a9a843d29be99b1701",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MURIETA/MURIETA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURIETA%2FMURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "30a3cabb118fb5a1c3f066ad248aa7924076d77ff76e2c3f382fddc8428958eb",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MURIETA%2FMURIETA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "78501abbfb492b234fcaa92803eda1fcc7c103f6ab4c9a5811049931bc393d6f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 0,
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 17,
+        "municipalTitleResults": 1,
+        "organoSearchSha256": "4d8d06dd9e2ed9b07b3f387bd1c258e022c26a9ec33f1a82a8c0e5456fbdbc51",
+        "titleSearchSha256": "daa84e4e1b38bede1b6e1af6c9d26daec3d613f055518791ea76942bd27104c9",
+        "municipalOrganoNotices": [
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/55/20",
+            "sha256": "bdd6e6e1b44cf7e2652500c5138a63dc8d2372e0603633f0eb06ebbc9325488a",
+            "noticeCode": "L2303903",
+            "organizer": "MURIETA",
+            "note": "Appointment of Iñaki Abáigar Gómez as personal funcionario for servicios múltiples (level D, full-time), concluding the 2022 stabilization process; historical appointment notice, not a new call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/231/21",
+            "sha256": "0c2a18f1299c776e3c5e09c7ec8429bd176e041acf1b5b6338e19a21e2c7e2d0",
+            "noticeCode": "L2215219",
+            "organizer": "MURIETA",
+            "note": "Historical closed municipal call: stabilization concurso de méritos for one vacant servicios múltiples post, level D, funcionario, full-time, Graduado Escolar/FP1 or equivalent and class B driving licence required, 15 natural days from the day after BON publication, bases and characteristics table included with no syllabus; the 2023 appointment confirms this process concluded."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/92/69",
+            "sha256": "b9f6c28f3aa6c6846c9ef3b8c9374c9738a290006d9b0dfb49a1e2007d904c29",
+            "noticeCode": "L2206732",
+            "organizer": "MURIETA",
+            "note": "2022 public employment offer for one servicios múltiples post, level D, by stabilization concurso de méritos; offer notice, not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/54/31",
+            "sha256": "5c004ca4afc33e2e54f18ee8cb986e8105e9be1c51351d9dd37faf8d6e341fd5",
+            "noticeCode": "L0913432",
+            "organizer": "MURIETA",
+            "note": "Initial approval of the 2009 plantilla orgánica (staffing plan), not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/74/107",
+            "sha256": "92cd20b64057318b8bad51a37de8a48e365b5db29d7004774046e7cc2a3e40d7",
+            "noticeCode": "L0808577",
+            "organizer": "MURIETA",
+            "note": "Definitive approval of the plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/59/24",
+            "sha256": "837b44f75f67123e3337fd5d5bc86bb9a316841fe4afc1fbf150f0a3a658a768",
+            "noticeCode": "L0806549",
+            "organizer": "MURIETA",
+            "note": "Initial approval of the 2008 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/75/85",
+            "sha256": "3d6dcf86ce2333008eef5cb6bc03278895c82752ae420be9d0c8f206e92c7645",
+            "noticeCode": "L0708147",
+            "organizer": "MURIETA",
+            "note": "Definitive approval of the 2007 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/63",
+            "sha256": "4977c0fe42d601d3526967e0fbf4a9f16ba9c97fd2392f3be2e20f99b75170a2",
+            "noticeCode": "L0704134",
+            "organizer": "AGRUPACION DE AYUNTAMIENTOS DE ANCIN-MURIETA Y ABAIGAR",
+            "note": "Separate Agrupación de Ayuntamientos de Ancín-Murieta y Abáibar edict approving the initial plantilla orgánica; not a Murieta municipal call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/52",
+            "sha256": "e5083f2cc621dd693e64b81058c56123e50697bfd5394dec9f92e8bdca77b903",
+            "noticeCode": "L0704536",
+            "organizer": "MURIETA",
+            "note": "Initial approval of the 2007 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/94/32",
+            "sha256": "ade2bb57a23c3a82778bf05b218514b294113eb27cd746a3c6638c4133489909",
+            "noticeCode": "L0611927",
+            "organizer": "MURIETA",
+            "note": "Definitive approval of the 2006 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/75/48",
+            "sha256": "bc0fec50daf7743ef9f34c236194210d922f38c13e37a4d14b90d4902d0a9904",
+            "noticeCode": "L0609250",
+            "organizer": "MURIETA",
+            "note": "Initial approval of the 2006 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/61/39",
+            "sha256": "bdd9680d9a4f33f7ab70362b05435554a902c4c31ad0ba6a56ae7f019a730213",
+            "noticeCode": "L0511156",
+            "organizer": "AGRUPACION DE AYUNTAMIENTOS DE ANCIN, MURIETA Y ABAIGAR",
+            "note": "Separate Agrupación de Ayuntamientos de Ancín, Murieta y Abáibar approval of the plantilla orgánica; not a Murieta municipal call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/59/37",
+            "sha256": "9845edd74face6c9924c8d01f2ae8476b312de3e537a21bb118d24416ce3433d",
+            "noticeCode": "L0510280",
+            "organizer": "MURIETA",
+            "note": "Approved 2005 plantilla orgánica listing one Nivel C servicios múltiples post; staffing plan, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/153/29",
+            "sha256": "55d996bd4b5649add5d2e6ee77f4ef14b351246dbd35d241baf30f41f2ebbd79",
+            "noticeCode": "L0418096",
+            "organizer": "MURIETA",
+            "note": "Definitive list of candidates and start of tests for restricted internal promotion to servicios múltiples level C; historical results notice, not a new call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/133/30",
+            "sha256": "cbb66b9ed7b465b1e512d08e8195c1339c704c77fa37e6f14d346a7ba58c7ef0",
+            "noticeCode": "L0415394",
+            "organizer": "MURIETA",
+            "note": "Provisional admitted/excluded list for restricted internal promotion to servicios múltiples level C; historical results notice, not a new call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/78/44",
+            "sha256": "67e5c2f39f84673d5454f96f0b2e08eb3983df1e0ad8632e2a70fe14682ba998",
+            "noticeCode": "L0409195",
+            "organizer": "MURIETA",
+            "note": "Historical closed restricted internal promotion call (municipal Nivel D staff only) to servicios múltiples level C by concurso-oposición, 30 natural days from BON publication; not open recruitment."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/44/33",
+            "sha256": "cdcd72509ad67e37f1b50914b898b7a19d1fbfefc67b59041ff83c30a99add13",
+            "noticeCode": "L0401872",
+            "organizer": "MURIETA",
+            "note": "Approval of the plantilla orgánica, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/17/14",
+            "sha256": "3fe87c28abef435459c3902988fa835b2e8d3984c27a11f2a73afa3c345fe54d",
+            "noticeCode": "F0900249",
+            "note": "Unrelated result naming the surname Sáinz de Murieta in a Navarra Health Service transfer resolution; not a Murieta municipal call."
+          }
+        ],
+        "note": "No current municipal selection call is verified in BON. Classification 1.2.2/2.1 with publisher MURIETA returned 17 historical notices; the title search returned one unrelated person-name match. The 2022 stabilization call (2022/231/21) is historical and closed, confirmed complete by the 2023 appointment (2023/55/20); the 2004 restricted internal promotion call is historical and not open recruitment. BON pages carry dynamic tokens; hashes are sampled snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1770000",
+      "directorySha256": "743cd156660cd852f3b1ba8a451c1c72681cfac8231ac61969a5a678d56f115f",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.murieta.org/",
+      "municipalHomepageSha256": "8536eeb04eaddff795a25f51d025812dcabc7d25119ead18c0f3636072d74254",
+      "municipalRobotsUrl": "https://www.murieta.org/robots.txt",
+      "municipalRobotsSha256": "980728ce0673f116676645e70e35a9f73ad930401df6ce7cc86d4b57cb506a45",
+      "municipalSitemapUrl": "https://www.murieta.org/sitemap_index.xml",
+      "municipalSitemapSha256": "14d49808233cab3c3280773d30a2fc4d295dab4da7aa9ffa8f8189a8e339606d",
+      "municipalPageSitemapUrl": "https://www.murieta.org/page-sitemap.xml",
+      "municipalPageSitemapSha256": "656e267568af3f8dbe8ec4d29d148d769465824f7e4cd93321671650d1ca03b",
+      "municipalPagesApiUrl": "https://www.murieta.org/wp-json/wp/v2/pages?per_page=100&_fields=id,date,link,title",
+      "municipalPagesApiSha256": "6cc5d5d4387a7a1bc4d9e62484b8225ab3cdcd8981a6c9c8e15a2ddb33d11565",
+      "municipalPageCount": 93,
+      "municipalPostsApiUrl": "https://www.murieta.org/wp-json/wp/v2/posts?per_page=100&_fields=id,date,link,title,content",
+      "municipalPostsApiSha256": "dbff73bbff178412b36f38ee4b2e8a776eee8833cf4243e39750c44c154f4ad4",
+      "municipalPostCount": 2,
+      "municipalMediaApiUrl": "https://www.murieta.org/wp-json/wp/v2/media?per_page=100&page=1&_fields=id,date,link,source_url,title,media_type",
+      "municipalMediaApiSha256": "68637c16d741a9d35dcf563999931555e8861e75223165fad708952cc6bd11f8",
+      "municipalMediaCount": 296,
+      "municipalCategoriesApiUrl": "https://www.murieta.org/wp-json/wp/v2/categories?per_page=100&_fields=id,name,count",
+      "municipalCategoriesApiSha256": "6504540d9376cc0a056687712ba1603aa63275eddd4fb64d6f95d3e520e19e9e",
+      "municipalCategoryCount": 3,
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing or current municipal call was verified on the Murieta WordPress site: the page sitemap and 93 pages expose no employment section, the posts API contains only two unrelated items, the media API lists no employment notice document, and the electronic notice board is disallowed by robots.txt.",
+      "electronicOfficeUrl": "https://murieta.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "redirect-loop-and-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://murieta.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "Robots allows only /, /info and /info.0 and disallows the notice board; the permitted root, /info and /info.0 requests entered a redirect loop, so the board was not crawled."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MURIETA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-178",
