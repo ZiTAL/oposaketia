@@ -24715,50 +24715,244 @@
     "siteCheckedAt": "2026-12-28"
   },
   {
-    "id": "municipality-navarra-182",
-    "name": "NAZAR",
-    "territory": "Navarra",
-    "province": "Navarra",
-    "status": "pending",
-    "officialCode": "31182",
-    "type": "municipality",
+  "id": "municipality-navarra-182",
+  "name": "NAZAR",
+  "territory": "Navarra",
+  "province": "Navarra",
+  "status": "connected-partial",
+  "officialCode": "31182",
+  "type": "municipality",
+  "sourceIds": [
+    "navarra",
+    "lanbide",
+    "nazar"
+  ],
+  "directoryStatus": "verified",
+  "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
+  "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Nazar udalerrirako zortzi babesle-izen zehatzekin (NAZAR, AYUNTAMIENTO DE NAZAR, NAZARKO UDALA, UDALA DE NAZAR, NAZAR / NAZAR, NAZAR/NAZAR, AYUNTAMIENTO DE NAZAR / NAZAR eta AYUNTAMIENTO DE NAZAR/NAZAR); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2014ko Juez de Paz titular eta sustitutoaren deialdia, BON 2014/81/35, L1405923); ez da katalogoko fitxarik gehitu. Katalogoak Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar erakunde bereiziaren 2024ko auxiliar administratiboaren deialdi historikoa ere badu. BONen 1.2.2/2.1 atalean argitaratzaile NAZAR bilatzeak lau iragarki historiko eman zituen, guztiak talde bereiziarenak, eta izenburuaren bilaketak zero. Udal webgunea ez zen eskuragarri 2026-12-28an (konexio-bezeroak berrezarri edo denbora gainditu zuen), eta egoitza elektronikoaren robots.txtak iragarki-taula baztertzen du. `nazar` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
+  "aliases": [
+    "Nazar"
+  ],
+  "websiteFromDirectory": "www.nazar.es",
+  "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
+  "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
+  "employmentDiscovery": {
+    "status": "no-link-found",
+    "checkedAt": "2026-11-18T08:39:46.240Z",
+    "candidates": []
+  },
+  "employmentPageReview": {
+    "reviewedAt": "2026-12-28",
+    "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "outcome": "connected-partial",
     "sourceIds": [
-      "navarra",
-      "lanbide"
+      "nazar"
     ],
-    "directoryStatus": "verified",
-    "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
-    "aliases": [
-      "Nazar"
+    "priorReview": "2026-12-02T02:01:16Z (no-municipal-call-verified; url https://www.nazar.es/): The Navarra local-entity registry identifies Nazar as municipality 1820000 and lists www.nazar.es (HTTP 200; SHA-256 5f5d6c94f1c0d0095c7f428302f690ebff53f1d74160b2a9c8238162a3c6a934). The municipal home page (HTTP 200; SHA-256 c997e34a8958b27395ce162daf3f98a1e712c37674659013c732592de52289b4) and news index (HTTP 200; SHA-256 3e2af1ae814a4c4ff395fe1e906a3c274bc3fe330cfad8d62dc8e385bd715afe) show no staff-selection section or call. Its 'Anuncio BON' page (HTTP 200; SHA-256 11665e945658296d16579496ba3aabe0721bb2c9a08676ecabb8ddd00b23f09a) links BON 2025/249/77, a property-valuation consultation, not employment. BON 2024/152/60 (HTTP 200; SHA-256 c1322cf214e19c9f13299e57afc70af83827c5502d3b5aaa131f3f1cd0a5e178) contains official bases for one auxiliary administrative post, but expressly names the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer, not Nazar council alone. The website's electronic-office link reaches a Cloudflare HTTP 403 challenge; its notice board was not reviewed. Municipal robots.txt returned HTTP 404. No Nazar council staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review does not establish absence of vacancies or cover the full bulletin archive. HTTPS requests used the configured CA certificate.",
+    "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels NAZAR, AYUNTAMIENTO DE NAZAR, NAZARKO UDALA, UDALA DE NAZAR, NAZAR / NAZAR, NAZAR/NAZAR, AYUNTAMIENTO DE NAZAR / NAZAR and AYUNTAMIENTO DE NAZAR/NAZAR. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 7987943c6bf70837599709060203c3086f6c51a9bf557b6cd8e239201829eaff, main all-time SHA-256 72e50add75665e68155d5f08524f82f8db01a6750fd52fb3316962babf66fba3); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring nazar source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Nazar or Nazarko Udala identity, rejects the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar, Ayuntamiento de Mendaza, Ayuntamiento de Mirafuentes, Acedo, Asarta, Mendaza and Ubago concejos, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/nazar.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical record for the council: \"Vacante Juez de Paz titular y vacante.\" (catalog window 30/04/2014-17/05/2014, sponsor AYUNTAMIENTO DE NAZAR, BON 2014/81/35, L1405923). Its IVAP detail page returned HTTP 200 (SHA-256 4af61e27a4845ee9213cb1512a13c7f48106a8ad785f2be711178e38086a45ef) and the official data XML returned HTTP 200 (SHA-256 bc7bc598e8282bdb84c64f2e35468d73c935aaf40090849154a83123bfb37bf5): presencial application at the Ayuntamiento for the office of Juez de Paz titular y vacante, with empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and syllabus fields. BON 2014/81/35 returned HTTP 200 (dynamic page tokens; sampled SHA-256 0a7223cd75e3de75f1ee4bf7bb84e709233f6b601abcdb6040059d41ce391b2e), published 28 April 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad under NAZAR, titled \"Vacante de Juez de Paz titular y sustituto\", notice code L1405923, signed 7 April 2014 by Alcalde-Presidente Alfredo Montoya Bujanda and invoking article 101 of Ley Orgánica del Poder Judicial and article 5 of Reglamento 3/1995; it allows fifteen business days from BON publication to apply at the Ayuntamiento and publishes no selection syllabus or academic/linguistic requirements. This is a historical closed Juez de Paz call, not a municipal staff selection call, so no catalogue fixture is added. The same open-data catalogue returned one separate row naming the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar (\"1 plaza de auxiliar administartivo/a en la Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar\", 29/07/2024-25/08/2024); it is not attributed to Nazar council. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 4 historical notices for organizer NAZAR (sampled organizer SHA-256 ac309f64c2b142f92aee02d81572f0090d5c89f09327743e9616d7dc626c9cb6), all for the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar: 2024/258/84 (L2417980, appointment), 2024/226/37 (L2415460, proposed appointment), 2024/152/60 (L2410812, 26 July 2024 historical concurso-oposición call for one auxiliary-administrative post) and 2024/135/7 (L2409795, 2024 public-employment offer), none a current Nazar municipal council selection call; the title search returned 0 results (sampled SHA-256 5a81fb4f8777a8e351bdbd31e92b367e21df41496a6f7edc450b42f12bb2c002). The historical 2014 Juez de Paz notice is in BON section 2.2 and outside that classification search. BON pages carry dynamic tokens, so SHA-256 values in bonSearch are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Nazar as simple municipality 1820000, Mixta linguistic zone, Estella merindad, NIF P3118200I, 43 inhabitants, address La Fuente, 29, 31282, phone 948521013, email aytonazar@hotmail.com and website www.nazar.es, and separately lists the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar 3064100 (NIF P7151181J) and Nazar singular population entity 1820001. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 08dc1ef92206eae98d4ec94840b68904357125cb65b56338db3c1565634e2e4a) and confirms Nazar as a simple municipality with NIF P3118200I, address La Fuente, 29, 31282, phone 948521013, email aytonazar@hotmail.com, website www.nazar.es and 40 inhabitants in the IDECAL snapshot. On 2026-12-28 the municipal site www.nazar.es and its robots.txt could not be retrieved: HTTPS returned a connection reset and HTTP/HTTPS and bare/www attempts timed out, while the prior 2026-12-02 review retrieved the home page, news index and Anuncio BON page with robots.txt 404, found no municipal employment section or call (Anuncio BON linked a property-valuation notice) and recorded that BON 2024/152/60 names the separate grouping as employer. No municipal-website or notice-board scraper is added. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0 while disallowing the notice board; the allowed root returned the generic 413-byte Sede Electronica Indeterminada page, so the board was not crawled. The prior 2026-12-02 review is preserved in priorReview. Nazar becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+    "ivapSearchOutcome": "service-unavailable-generic",
+    "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "ivapActiveSearchSha256": "7987943c6bf70837599709060203c3086f6c51a9bf557b6cd8e239201829eaff",
+    "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "ivapAllTimeSearchSha256": "72e50add75665e68155d5f08524f82f8db01a6750fd52fb3316962babf66fba3",
+    "ivapActiveRecordCount": 0,
+    "ivapAllTimeFirstPageRecordCount": 0,
+    "ivapAllTimePaginationPresent": false,
+    "ivapSearchVariants": [
+      {
+        "label": "NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "7987943c6bf70837599709060203c3086f6c51a9bf557b6cd8e239201829eaff",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "72e50add75665e68155d5f08524f82f8db01a6750fd52fb3316962babf66fba3",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "AYUNTAMIENTO DE NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "58dd233c5ff170f5af6677d631a784089b818b28b88e7c1ff02906922de75ded",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20NAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "f2ce6466d407c628c226d8ff3a675c983293fc6c4642912642ce957ec167f01c",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "NAZARKO UDALA",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZARKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "de9258d6eb00683cfce0ba04c07ba6ec5809b499de57de69febc6e785086ae06",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZARKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "2e24f650f8f89a200dd797b1601d07175ae588e9a142d06654177421b40dcd9f",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "UDALA DE NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "baa61dea8388784316dbdeedf6c9cbfc1846053431aef9028d9c3f4cee364359",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20NAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "a95d5ffcd1a7ef15e9d43b11a86e7eb0fe054206e0261fc14715b14f8ade9d01",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "NAZAR / NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR%20%2F%20NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "7f8449915e1fb8bd1aa123d8383d1e3c76fb28dbcff4d3c2e2a0af2f1a6ed709",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR%20%2F%20NAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "f29739e748fd248de47d10fcbde991cb2e3c6f2ebf733d3170cf6d40aa35cc43",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "NAZAR/NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR%2FNAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "ec5cf22b8b44f1f416d2bf75a9337ba5aeb2cdc6bb8b037ed16ee430cdbc0c44",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR%2FNAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "85133898357db8a8bb44d74027baeb45e9aa423c43614555f99071d465d37c9d",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "AYUNTAMIENTO DE NAZAR / NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20NAZAR%20%2F%20NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "41557ff81977336fb3bbf446cd646a1ac0ebeec923dd836c08b7d5cb0e43b69e",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20NAZAR%20%2F%20NAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "097402c199581f18fbf1041850a6ece0498321d89767b928811190f751b686b4",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      },
+      {
+        "label": "AYUNTAMIENTO DE NAZAR/NAZAR",
+        "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20NAZAR%2FNAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "activeSearchSha256": "c0422b47843b50016793cde485170670a6caa7c773e3d8a2750528689f5f8f26",
+        "activeSearchOutcome": "service-unavailable-generic",
+        "activeRecordCount": 0,
+        "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20NAZAR%2FNAZAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "allTimeSearchSha256": "a8d5b15bcab44b2c2fb8fa6e04c90965bee383d89c38badcbefddf7e4fd4c183",
+        "allTimeSearchOutcome": "service-unavailable-generic",
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false
+      }
     ],
-    "websiteFromDirectory": "www.nazar.es",
-    "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
-    "websiteDirectoryCheckedAt": "2026-11-18T08:38:05.952873+00:00",
-    "employmentDiscovery": {
-      "status": "no-link-found",
-      "checkedAt": "2026-11-18T08:39:46.240Z",
-      "candidates": []
+    "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+    "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+    "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+    "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+    "officialDataCatalogMatchCount": 1,
+    "officialDataCatalogSeparateMatches": 1,
+    "officialHistoricalCalls": [
+      {
+        "year": 2014,
+        "title": "Vacante Juez de Paz titular y vacante.",
+        "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/-vacante-juez-de-paz-titular-y-vacante/webivap00-a2enpleg/es/",
+        "detailSha256": "4af61e27a4845ee9213cb1512a13c7f48106a8ad785f2be711178e38086a45ef",
+        "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_nazar_juezdepaz/es_def/data/es_r01dpd145ac55d96c188912999a4b6cbb1c35ae40",
+        "dataSha256": "bc7bc598e8282bdb84c64f2e35468d73c935aaf40090849154a83123bfb37bf5",
+        "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/81/35",
+        "bulletinSha256": "0a7223cd75e3de75f1ee4bf7bb84e709233f6b601abcdb6040059d41ce391b2e",
+        "noticeCode": "L1405923",
+        "publishedAt": "2014-04-28",
+        "startDate": "2014-04-30",
+        "endDate": "2014-05-17",
+        "note": "Historical closed Juez de Paz titular y sustituto election call, not a municipal staff selection call. IVAP detail and data XML list sponsor AYUNTAMIENTO DE NAZAR, place \"Juez de Paz titular y vacante.\", presencial application at the Ayuntamiento, and empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and syllabus fields; BON 2014/81/35 was published 28 April 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad under NAZAR, titled \"Vacante de Juez de Paz titular y sustituto\", notice code L1405923, signed 7 April 2014 by Alcalde-Presidente Alfredo Montoya Bujanda, invokes article 101 of the Ley Orgánica del Poder Judicial and article 5 of Reglamento 3/1995, and opens fifteen business days from BON publication to apply at the Ayuntamiento without publishing a selection syllabus or academic/linguistic requirements."
+      }
+    ],
+    "bonSearch": {
+      "url": "https://bon.navarra.es/es/busquedas",
+      "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+      "municipalOrganoResults": 4,
+      "municipalTitleResults": 0,
+      "organoSearchSha256": "ac309f64c2b142f92aee02d81572f0090d5c89f09327743e9616d7dc626c9cb6",
+      "titleSearchSha256": "5a81fb4f8777a8e351bdbd31e92b367e21df41496a6f7edc450b42f12bb2c002",
+      "municipalOrganoNotices": [
+        {
+          "year": 2024,
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/258/84",
+          "sha256": "7c6c54eab7bffeaf13adbfc7d5beece848b86f55ad462fd3e94427a4166a0188",
+          "noticeCode": "L2417980",
+          "organizer": "AGRUPACIÓN DE AYUNTAMIENTOS DE MENDAZA, MIRAFUENTES Y NAZAR",
+          "note": "Appointment of Benita García Caballero as personal funcionario in the auxiliary-administrative post after the completed concurso-oposición, expressly for the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar; historical appointment notice, not a Nazar council call."
+        },
+        {
+          "year": 2024,
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/226/37",
+          "sha256": "d7b9d424bb168077a65ea56b5be4e57af9639d998a50237fb3e0068053ffc6c7",
+          "noticeCode": "L2415460",
+          "organizer": "AGRUPACIÓN DE AYUNTAMIENTOS DE MENDAZA, MIRAFUENTES Y NAZAR",
+          "note": "Proposed appointment for the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar auxiliary-administrative post; historical outcome notice, not a Nazar council call."
+        },
+        {
+          "year": 2024,
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/152/60",
+          "sha256": "ba491cc05bf53c16ea783bb82d15aaac81c2a4b132cec89325e69051e00214e7",
+          "noticeCode": "L2410812",
+          "organizer": "AGRUPACIÓN DE AYUNTAMIENTOS DE MENDAZA, MIRAFUENTES Y NAZAR",
+          "note": "Historical grouping call: Resolución de la Presidencia 02/2024 of 19 June 2024 approving concurso-oposición bases for one auxiliary-administrative post, level C, full-time, expressly at the service of the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar; closed and not a Nazar council call."
+        },
+        {
+          "year": 2024,
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/135/7",
+          "sha256": "e7b0e838c35676f4494f4ffa35d5da6d5828a0364c3efff236a851883d55c615",
+          "noticeCode": "L2409795",
+          "organizer": "AGRUPACIÓN DE AYUNTAMIENTOS DE MENDAZA, MIRAFUENTES Y NAZAR",
+          "note": "2024 public-employment offer of the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar: one auxiliary-administrative post, level D, full-time, concurso-oposición; offer notice, not a selection call."
+        }
+      ],
+      "municipalTitleNotices": [],
+      "note": "No current municipal selection call is verified in BON. Classification 1.2.2/2.1 with organizer NAZAR returned 4 historical notices, all for the separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar; the title search returned 0. The 2014 Juez de Paz notice is in BON section 2.2 (BON 2014/81/35, L1405923) and outside that classification search. BON pages carry dynamic tokens; hashes are sampled snapshots of the notice pages and search result pages."
     },
-    "employmentPageReview": {
-      "reviewedAt": "2026-12-02T02:01:16Z",
-      "url": "https://www.nazar.es/",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry identifies Nazar as municipality 1820000 and lists www.nazar.es (HTTP 200; SHA-256 5f5d6c94f1c0d0095c7f428302f690ebff53f1d74160b2a9c8238162a3c6a934). The municipal home page (HTTP 200; SHA-256 c997e34a8958b27395ce162daf3f98a1e712c37674659013c732592de52289b4) and news index (HTTP 200; SHA-256 3e2af1ae814a4c4ff395fe1e906a3c274bc3fe330cfad8d62dc8e385bd715afe) show no staff-selection section or call. Its 'Anuncio BON' page (HTTP 200; SHA-256 11665e945658296d16579496ba3aabe0721bb2c9a08676ecabb8ddd00b23f09a) links BON 2025/249/77, a property-valuation consultation, not employment. BON 2024/152/60 (HTTP 200; SHA-256 c1322cf214e19c9f13299e57afc70af83827c5502d3b5aaa131f3f1cd0a5e178) contains official bases for one auxiliary administrative post, but expressly names the Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar as employer, not Nazar council alone. The website's electronic-office link reaches a Cloudflare HTTP 403 challenge; its notice board was not reviewed. Municipal robots.txt returned HTTP 404. No Nazar council staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this review does not establish absence of vacancies or cover the full bulletin archive. HTTPS requests used the configured CA certificate."
-    },
-    "aggregateMonitoring": {
-      "sourceId": "bon-local",
-      "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
-      "checkedAt": "2026-11-20T10:07:32.324Z",
-      "windowDays": 90,
-      "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
-    },
-    "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1820000",
+    "directorySha256": "08dc1ef92206eae98d4ec94840b68904357125cb65b56338db3c1565634e2e4a",
+    "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+    "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+    "municipalHomepageUrl": "https://www.nazar.es/",
+    "municipalHomepageOutcome": "connection-reset-or-timeout-2026-12-28",
+    "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing was verified: the municipal website and robots.txt could not be retrieved on 2026-12-28 (TLS connection reset and HTTP/HTTPS timeouts), and the prior 2026-12-02 review found no municipal staff call or dedicated listing. The separate Agrupación de Ayuntamientos de Mendaza, Mirafuentes y Nazar is excluded. No municipal-website or notice-board scraper is added.",
+    "electronicOfficeUrl": "https://nazar.sedelectronica.es/",
+    "electronicOfficeOutcome": "generic-sede-electronica-indeterminada-board-disallowed-by-robots",
+    "electronicOfficeSha256": "d97aad9cf0d17e362084a4c8d98efcc8da81ce323e30ca7ab7561e0a3e2c926f",
+    "electronicOfficeRobotsUrl": "https://nazar.sedelectronica.es/robots.txt",
+    "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+    "electronicOfficeRobotsNote": "robots.txt returns HTTP 200 and allows only /, /info and /info.0 while disallowing other paths including the notice board; the allowed root returned the generic 413-byte Sede Electronica Indeterminada selection page, so the board was not crawled."
+  },
+  "aggregateMonitoring": {
+    "sourceId": "bon-local",
+    "section": "2.1. Administración Local de Navarra: oposiciones, concursos y oferta pública de empleo",
+    "checkedAt": "2026-11-20T10:07:32.324Z",
+    "windowDays": 90,
+    "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
+  },
+  "recordEvidence": {
+    "auditedAt": "2026-11-23T07:57:46.942Z",
+    "calls": 0,
+    "sourceIds": [],
+    "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+  },
+  "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.NAZAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+  "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-183",
