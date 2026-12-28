@@ -57347,14 +57347,28 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28T19:44:25Z",
       "url": "https://www.halsou.fr/actualites/actualites/actu-halsou",
-      "outcome": "official-site-found-no-reusable-employment-listing",
-      "note": "The French public-service directory identifies halsou.fr as the mairie website, superseding the third-party lescommunes.com link previously reviewed. The municipal home page and general news archive were retrieved after the site's JavaScript cookie check; visible navigation has no dedicated recruitment listing. Its 'Petites annonces' page says the classified-ad service is forthcoming and describes resale of objects, not public employment. The general news archive has no verified staff call, so its ability to discover future recruitment is unproven. CDG64's official February 2025 vacancy-declaration PDF lists a Secrétaire général de mairie post for COMMUNE D'HALSOU (declaration V064250204000719001), with a 2025-03-01 planned start; this historical declaration is not evidence of an open application notice or current vacancy. No recurring municipality scraper is justified; direct coverage remains pending.",
+      "outcome": "official-site-forbidden-historical-cdg-calls-verified-no-reusable-listing",
+      "note": "Coverage follow-up on 28 December 2026: the official public-service directory still identifies https://www.halsou.fr/ as the mairie website, but the site now returned HTTP 403 (stock Apache 'Accès interdit!' page) for the home page, /actualites/actualites/actu-halsou, /actualites/publications/petites-annonces2, robots.txt and RSS feed requests, including through independent external readers, so its current content and any reusable recruitment listing could not be rechecked and a scheduled scraper cannot rely on it. Two previously unrecorded historical CDG 64 recruitment notices for the Commune d'Halsou are public and readable: 757_AVIS 2 HALSOU AGENT ENT.pdf (one agent d'entretien, 8 hours per week, grade adjoint technique territorial, applications due 24 April 2020 at 8:00, post to fill in May 2020; SHA-256 a9d0c38910fc0bc1ec85aeebd50268134ad17ce0df0061d5bf31377720ec2c59), and 758_AVIS RECRUTEMENT HALSOU.pdf (one secrétaire de mairie, full time, adjoints administratifs except first grade and rédacteurs territoriaux, applications due 10 April 2020 at 8:00, post to fill on 4 May 2020, Basque appreciated; SHA-256 591d85d520baae66806bd9390be8f49a7aca42b3d5d326083e3661716de15ed0). Both are closed 2020 calls with no examination syllabus and no continuous listing; the February 2025 CDG 64 vacancy declaration (V064250204000719001) remains only a declaration, not a public application call. On 28 December 2026 the official Emploi Territorial department 64 search showed 120 current offers (all 120 detail pages checked) with no Halsou workplace or employer; Choisir le Service Public department 64 showed 214 current offers across 11 pages with no Halsou employer; CDG 64's assisted-recruitment listing showed 7 current offers with no Halsou entry; CAPB's official employment page showed 5 current offers not from Halsou; and the CDG 64 public DVE arrêtés currently listed for 30 October to 24 December 2026 contained no Halsou declaration. No reusable Halsou official listing was found, so no dedicated scraper or catalogue record was added. Existing departmental Emploi Territorial, Choisir le Service Public and CAPB scrapers can detect future offers published on those portals, not municipal-site-only notices. Complete historical coverage and absence of other vacancies remain unverified.",
+      "priorReview": "2026-12-21 (official-site-found-no-reusable-employment-listing): The French public-service directory identifies halsou.fr as the mairie website, superseding the third-party lescommunes.com link previously reviewed. The municipal home page and general news archive were retrieved after the site's JavaScript cookie check; visible navigation has no dedicated recruitment listing. Its 'Petites annonces' page says the classified-ad service is forthcoming and describes resale of objects, not public employment. The general news archive has no verified staff call, so its ability to discover future recruitment is unproven. CDG64's official February 2025 vacancy-declaration PDF lists a Secrétaire général de mairie post for COMMUNE D'HALSOU (declaration V064250204000719001), with a 2025-03-01 planned start; this historical declaration is not evidence of an open application notice or current vacancy. No recurring municipality scraper is justified; direct coverage remains pending.",
       "officialSiteUrl": "https://www.halsou.fr/",
       "officialDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/1cbe90db-4e31-49af-9802-247e9b2d1967",
       "classifiedsUrl": "https://www.halsou.fr/actualites/publications/petites-annonces2",
-      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13173&t=f&token=181ab6aa3ab9076643c03ebf0703ac86ae06dea7"
+      "historicalNoticeUrls": [
+        "https://www.cdg-64.fr/recrutement/pdfOffre/757_AVIS%202%20HALSOU%20AGENT%20ENT.pdf",
+        "https://www.cdg-64.fr/recrutement/pdfOffre/758_AVIS%20RECRUTEMENT%20HALSOU.pdf"
+      ],
+      "historicalNoticeSha256": {
+        "757_AVIS 2 HALSOU AGENT ENT.pdf": "a9d0c38910fc0bc1ec85aeebd50268134ad17ce0df0061d5bf31377720ec2c59",
+        "758_AVIS RECRUTEMENT HALSOU.pdf": "591d85d520baae66806bd9390be8f49a7aca42b3d5d326083e3661716de15ed0"
+      },
+      "vacancyDeclarationUrl": "https://www.cdg-64.fr/index.php?eID=dumpFile&f=13173&t=f&token=181ab6aa3ab9076643c03ebf0703ac86ae06dea7",
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "capbEmploymentListingUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "cdgPublicActsUrl": "https://www.cdg-64.fr/le-cdg-64/recueil/"
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
