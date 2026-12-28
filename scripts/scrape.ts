@@ -240,6 +240,7 @@ import {scrapeZabalza} from './scrapers/zabalza';
 import {scrapeZubieta} from './scrapers/zubieta';
 import {scrapeZuniga} from './scrapers/zuniga';
 import {scrapeZizurMayor} from './scrapers/zizur-mayor';
+import {scrapeHiriberri} from './scrapers/hiriberri';
 import {scrapeUterga} from './scrapers/uterga';
 import {scrapeVidangoz} from './scrapers/vidangoz';
 import {scrapeLeoz} from './scrapers/leoz';
@@ -1080,6 +1081,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           olaibar:()=>scrapeOlaibar(client,now,warn),
           olejua:()=>scrapeOlejua(client,now,warn),
           orbara:()=>scrapeOrbara(client,now,warn),
+          hiriberri:()=>scrapeHiriberri(client,now,warn),
           orisoain:()=>scrapeOrisoain(client,now,warn),
           oronz:()=>scrapeOronz(client,now,warn),
           'oroz-betelu':()=>scrapeOrozBetelu(client,now,warn),

@@ -38025,16 +38025,17 @@
     "name": "HIRIBERRI / VILLANUEVA DE AEZKOA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31256",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "hiriberri"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-04an udal-webgunea HTTP bidez ireki da, baina enplegu-orriak ez du deialdiaren agiririk eta egoitza elektronikoak 403 erantzun du. Ez da langileen deialdirik agiri ofizialekin egiaztatu; BONeko jarraipen agregatuak ez du zuzeneko estaldura ordezkatzen.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Hiriberri / Villanueva de Aezkoarako hamabost babesle-izen zehatzekin: HIRIBERRI, VILLANUEVA DE AEZKOA, AYUNTAMIENTO DE HIRIBERRI, AYUNTAMIENTO DE VILLANUEVA DE AEZKOA, HIRIBERRI / VILLANUEVA DE AEZKOA, HIRIBERRI/VILLANUEVA DE AEZKOA, VILLANUEVA DE AEZKOA / HIRIBERRI, VILLANUEVA DE AEZKOA/HIRIBERRI, AYUNTAMIENTO DE HIRIBERRI / VILLANUEVA DE AEZKOA, AYUNTAMIENTO DE HIRIBERRI/VILLANUEVA DE AEZKOA, AYUNTAMIENTO DE VILLANUEVA DE AEZKOA / HIRIBERRI, AYUNTAMIENTO DE VILLANUEVA DE AEZKOA/HIRIBERRI, HIRIBERRIKO UDALA, UDALA DE HIRIBERRI eta UDALA DE VILLANUEVA DE AEZKOA. Hamabost kontsulta aktiboek eta hamabost denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2015eko Juez de Paz sustitutoa, babeslea VILLANUEVA DE AEZKOA, BON 2015/20/86, L1500961); ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile eta izenburuan HIRIBERRI eta VILLANUEVA DE AEZKOA bilatzeak 0 iragarki eman zituen. Udal webgunea HTTP bidez eskuragarri dago (HTTPSak konexioa eteten du), baina WordPress orri/post APIek eta bilaketek ez dute enplegu-zerrenda dedikaturik erakusten eta enplegu-izeneko orri bakarra hutsik dago. Egoitza elektronikoak Cloudflare 403 orria itzultzen du. Ez da udalerriko webgune edo taula-scraperrik gehitzen. `hiriberri` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Hiriberri / Villanueva de Aezkoa"
     ],
@@ -38056,19 +38057,275 @@
       "note": "The Navarra local-entity registry returned HTTP 200 and identifies municipality 2560000 as Hiriberri / Villanueva de Aezkoa, with www.hiriberri-villanuevadeaezkoa.es as its website. Direct HTTPS requests to the published host's /es/ and /robots.txt and the apex host's / and /robots.txt reset the connection (curl 35), so municipal employment pages and their documents could not be reviewed. No municipal staff call with official selection documents was verified; no scraper or catalogue record was added. Direct coverage remains pending, and this does not establish an absence of vacancies. The existing BON local-section monitoring covers only a recent aggregate window."
     },
     "employmentPageReview": {
-      "checkedAt": "2026-12-04",
-      "status": "official-site-reviewed-employment-page-empty-seat-blocked",
-      "officialDirectoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2560000",
-      "homepageUrl": "http://www.hiriberri-villanuevadeaezkoa.es/",
-      "homepageSha256": "34944d2f584d1e5076e93acb0c002bfa3ced4ef4895318793c3853b7afdbf434",
-      "robotsUrl": "http://www.hiriberri-villanuevadeaezkoa.es/robots.txt",
-      "robotsSha256": "22c39c1a2b3a5ef063a9714594ab6ed8e30614e5b0a4d8f",
-      "employmentPageUrl": "http://www.hiriberri-villanuevadeaezkoa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
-      "employmentPageSha256": "891e3ac7625571b4204f4ecf4b9ebc31b54e8198b2fd12aff0ab04fcdbe58804",
-      "seatUrl": "https://hiriberri.tecsoluciones.es/sede-portal/home",
-      "seatRobotsUrl": "https://hiriberri.tecsoluciones.es/robots.txt",
-      "seatRobotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
-      "note": "The Navarra local-entity registry identifies this municipal website. The published HTTPS host still reset connections, but its HTTP homepage and news page returned HTTP 200; the HTTP robots.txt has an empty Disallow for User-agent *. The homepage links to the electronic seat and its public navigation has no staff-recruitment section. The site's search for 'empleo' returned a page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10), but the page's entry-content is empty: no position, bases, deadline or official documents can be verified there. The linked electronic seat returned HTTP 403 with a Cloudflare 'Attention Required' page; its robots.txt returned HTTP 200 and allows /. No municipal staff call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review and the 90-day BON aggregate window do not establish an absence of vacancies."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "hiriberri"
+      ],
+      "priorReview": "2026-12-04 (official-site-reviewed-employment-page-empty-seat-blocked; url http://www.hiriberri-villanuevadeaezkoa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/; homepage SHA-256 34944d2f584d1e5076e93acb0c002bfa3ced4ef4895318793c3853b7afdbf434; robots.txt SHA-256 22c39c1a2b3a5ef063a9714594ab6ed8e30614e5b0a4d8f; employment page SHA-256 891e3ac7625571b4204f4ecf4b9ebc31b54e8198b2fd12aff0ab04fcdbe58804; seat robots.txt SHA-256 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add): The Navarra local-entity registry identifies this municipal website. The published HTTPS host still reset connections, but its HTTP homepage and news page returned HTTP 200; the HTTP robots.txt has an empty Disallow for User-agent *. The homepage links to the electronic seat and its public navigation has no staff-recruitment section. The site's search for 'empleo' returned a page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal' (published 2022-11-10), but the page's entry-content is empty: no position, bases, deadline or official documents can be verified there. The linked electronic seat returned HTTP 403 with a Cloudflare 'Attention Required' page; its robots.txt returned HTTP 200 and allows /. No municipal staff call with official selection documents was verified, so no scraper or catalogue record was added. Direct coverage remains pending; this review and the 90-day BON aggregate window do not establish an absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by fifteen exact sponsor labels HIRIBERRI, VILLANUEVA DE AEZKOA, AYUNTAMIENTO DE HIRIBERRI, AYUNTAMIENTO DE VILLANUEVA DE AEZKOA, HIRIBERRI / VILLANUEVA DE AEZKOA, HIRIBERRI/VILLANUEVA DE AEZKOA, VILLANUEVA DE AEZKOA / HIRIBERRI, VILLANUEVA DE AEZKOA/HIRIBERRI, AYUNTAMIENTO DE HIRIBERRI / VILLANUEVA DE AEZKOA, AYUNTAMIENTO DE HIRIBERRI/VILLANUEVA DE AEZKOA, AYUNTAMIENTO DE VILLANUEVA DE AEZKOA / HIRIBERRI, AYUNTAMIENTO DE VILLANUEVA DE AEZKOA/HIRIBERRI, HIRIBERRIKO UDALA, UDALA DE HIRIBERRI and UDALA DE VILLANUEVA DE AEZKOA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 f5d3b778234f8c3e396098b521b875510cf5f0c902c6f033fe06dfcbb6c45821 and main all-time SHA-256 8da557449641afac124170557b628f9adc14d8ee480cf61c9c19fc535e46ed2f); they are not counted as empty results, so no current IVAP search call or current search deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring hiriberri source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Hiriberri / Villanueva de Aezkoa or Hiriberriko Udala identity, rejects Junta General del Valle de Aezkoa, Hiriberri Arakil, Hiriberri-Artzibar / Villanueva de Arce and Hiriberri-Longida concejos, Orbara, Orbaizeta, Garralda, Aribe, Aria, Abaurregaina, Abaurrepea, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents, and is registered in scripts/recurring-sources.ts with focused tests in tests/hiriberri.test.ts; it covers only future IVAP-published calls under those fifteen exact sponsor labels, not calls published exclusively on the municipal website, electronic office or notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one record for Villanueva de Aezkoa: the historical 2015 Juez de Paz sustituto call \"Convocatoria para la provisión del cargo de Juez de Paz sustituto en Villanueva de Aezkoa.\" (catalogue window 31/01/2015-18/02/2015, sponsor VILLANUEVA DE AEZKOA, one vacancy; IVAP detail https://www.ivap.euskadi.eus/empleo_publico/convocatoria-para-la-provision-del-cargo-de-juez-de-paz-sustituto-en-villanueva-de-aezkoa/webivap00-a2enpleg/es/ HTTP 200 SHA-256 e279bb8ff4d105a377cedc6543ece063d815f7c5b8a4d06dceb4a10cdb64d276; official data XML https://www.ivap.euskadi.eus/contenidos/empleo_publico/villanueva_juez/es_def/data/es_r01d0pd14b3a191be5190bc61e6b97896e7e6c3a10 HTTP 200 SHA-256 bbd7374643cea88e1bb5695aae3f77f7e59a6db0298efb5b52ba16b95ceaf3ba; presencial application at Secretaría Municipal within fifteen business days from BON publication, place Juez de Paz, one vacancy, and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields). The linked BON 2015/20/86 (https://bon.navarra.es/es/anuncio/-/texto/2015/20/86, published 30 January 2015; notice code L1500961; sampled HTTP 200 SHA-256 9185f8256d0f64b73b0660ffcf7a03a12215ddcb68393056478f3056d7799727) is in section 2.2 Disposiciones y anuncios ordenados por localidad HIRIBERRI/VILLANUEVA DE AEZKOA, signed 20 January 2015 by Mayor Alfredo del Río Bayonés, announces the substitute Juez de Paz call with fifteen business days from the day after BON publication and applications at Secretaría Municipal, and states capacity and compatibility conditions from Reglamento 3/1995; it is not a municipal staff selection call and no catalogue fixture is added. The same catalogue contains one separate record whose sponsor is Junta General del Valle de Aezkoa (17/07/2025-06/08/2025, one auxiliary administrative post) and it is not attributed to this municipality. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 0 results for organizer HIRIBERRI and VILLANUEVA DE AEZKOA (sampled SHA-256 12984d3baae9379ab5ff68f521066a245cfad5d8e847d1f64750c2291ac12f78 and d1ff83a9352f5a2c8fab6981f1e94128b1d81c665b19c5f28f8366c309d12005) and 0 for title HIRIBERRI and VILLANUEVA DE AEZKOA (sampled SHA-256 214f8c50dc697ab8ffb4775af4471906ed18e203191bc27f763cae7e3cb9ae14 and 589fab3b8a37054c77a0a9cc87d886d1a722c2e70bb98dc6e191b38a3bc5524e); BON pages carry dynamic tokens so SHA-256 values are sampled retrieval snapshots, and the 2015 Juez de Paz notice is in section 2.2 outside that classification search. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 5b333fe4a28280e08529f8c21c5da262a33a87f9c1b7aba5a0136e44efd019d5) and the official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87); they identify Hiriberri / Villanueva de Aezkoa as simple municipality 2560000, NIF P3125600A, Basque-speaking zone, Sangüesa merindad, 100 inhabitants, website www.hiriberri-villanuevadeaezkoa.es, mayor Mirian Burusco Arrese, secretary Luis de Potestad Tellechea and singular entity 2560001. The municipal WordPress site returned HTTP 200 over HTTP at http://www.hiriberri-villanuevadeaezkoa.es/ (sampled homepage SHA-256 2a93c0873e64e48989f26c0a888031b1dbe93633c58ac3c8d606383866918f8f; HTTPS still resets connections), its robots.txt returned HTTP 200 (SHA-256 c8b7da4746921799d36a27ee1edbb53f09b8ca8629478ef9700048954cb5149e) and permits crawling, its WordPress pages API listed 38 pages and posts API listed 10 posts, and public searches for empleo, oposicion, oposiciones, trabajo, bolsa, convocatoria, contratacion, laboral, estabilizacion and personal found no municipal staff call or dedicated reusable employment listing. The only employment-titled page http://www.hiriberri-villanuevadeaezkoa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/ returned HTTP 200 (SHA-256 39061f0f96ba98d68f986369b9d94b388ed39961654c043883a649c3ed8a00c4) and its entry-content is still empty, with no position, bases, deadline or official documents; no municipal-website scraper is added. The electronic office at https://hiriberri.tecsoluciones.es/sede-portal/home returned HTTP 403 with a Cloudflare 'Attention Required' page; its robots.txt returned HTTP 200 (SHA-256 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add) and allows / for User-agent *, so no board scraper is added and no board content was used as new evidence. Hiriberri / Villanueva de Aezkoa becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "f5d3b778234f8c3e396098b521b875510cf5f0c902c6f033fe06dfcbb6c45821",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "8da557449641afac124170557b628f9adc14d8ee480cf61c9c19fc535e46ed2f",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f5d3b778234f8c3e396098b521b875510cf5f0c902c6f033fe06dfcbb6c45821",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8da557449641afac124170557b628f9adc14d8ee480cf61c9c19fc535e46ed2f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5df8d9b81aa5bee92ab2b597303d199972a55d48cffdf668bc3fa587f9b29090",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "75a7dc7df7197ca14e99231243cba454c755cfa5fa7455b325e9f1798d374c1c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d665a5d8573983b0e5b7b628804d2816d39c0819669527b5159723a3a35b6ce5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20HIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8b242cb8d17237c5174a279dec11356d4cd106517d7ca3de05719bc2728679ea",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e920f8802d745d5b0ca4c9938535c3932c97beb97b286b887184f99e35da69ef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d7f30b3b901743b114adb2c20483f7bd1f4455d3df6aa96879e3b99b8d007255",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "HIRIBERRI / VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI%20%2F%20VILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b39acdc44002d17e12bc1be931c2f7b2aaa9c6725f693cbf6909d00d79c2143a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI%20%2F%20VILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9aeccac8694bf22f3fff81d1af19954e6cf6ed5212468284f444c3941b16728c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "HIRIBERRI/VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI%2FVILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "05c2f3689e724cf27da9929b1a93f1719654fc7298e0b58861202c79de104a99",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI%2FVILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "60075d6f0feb1dd9ecca22f00d17b8207373880d944957b87e204918f7bc851c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLANUEVA DE AEZKOA / HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLANUEVA%20DE%20AEZKOA%20%2F%20HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2e5a4774d8c5cda830eab4597b038d0938d6397a56b4252055fe1e9cb0f02bdc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLANUEVA%20DE%20AEZKOA%20%2F%20HIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bcf51de74428b23bd8b4a5d96f6439d33818997ef14dbeecd5e4bee5c733a7b8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "VILLANUEVA DE AEZKOA/HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLANUEVA%20DE%20AEZKOA%2FHIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "26b6e6680ffc5dc5520e9d304e4c828f1e2be1db29b0a4b5a7d5c7104e39179d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.VILLANUEVA%20DE%20AEZKOA%2FHIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "72274c9bd7658b61ea8fa4ad04f87a0855c17066e98ed34e1e5d6fc49be7fe77",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE HIRIBERRI / VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20HIRIBERRI%20%2F%20VILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "daa96b2f92de08cbebf73ce1309221302b356987b6770b760c004fee267a276c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20HIRIBERRI%20%2F%20VILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "58d3d0b4bab62a42be59290bad7dda7e4120092394a30204356c6f7d37fddb4c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE HIRIBERRI/VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20HIRIBERRI%2FVILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f8233ab7fe230c44f86f5481c8a311818b4ec8dc85742feeb7517bfb860c64d2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20HIRIBERRI%2FVILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3d5ead752ee716af3643022a3f4f7d69df7883e9ec7d79731546e7092a33e681",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLANUEVA DE AEZKOA / HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLANUEVA%20DE%20AEZKOA%20%2F%20HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "abf9261b111e60cce2b14741164a380a94f95f8f3feb12597933e3f9413f2020",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLANUEVA%20DE%20AEZKOA%20%2F%20HIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4377f29b61ae5fcec7d3acaad23b3e9a81747e9d590254c4369cf57a64d8208a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE VILLANUEVA DE AEZKOA/HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLANUEVA%20DE%20AEZKOA%2FHIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b62ad5e56ec9624237f5c398dece48b86dd1f570c3791199e765829ee48b2bc5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20VILLANUEVA%20DE%20AEZKOA%2FHIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "129348398fed9c98f50626ac333c64cc1f8c0efb91824b9c330cd13c9736e15a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "HIRIBERRIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ab2506a769ee537882e5630a034a5dd618cd6c6dcf8f4b67df755bc31ca313b5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6d8de5020963976b96ea813f3ec06ff3dca87174a1fbea527fce808b366b2fd7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE HIRIBERRI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c65f6bd61ad693321e049b86ed36f210efe7d07cc05b865a86afc440494ce392",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20HIRIBERRI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "709d11a1fd6cfacde4e8d05df01dc2b7e550d9f77ddf318e907cd8ae860f49c6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE VILLANUEVA DE AEZKOA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VILLANUEVA%20DE%20AEZKOA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "36989aa769c30815e02bbfc6217f9076a71735f75e54a83210508d492adc7eee",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20VILLANUEVA%20DE%20AEZKOA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "310be8a1741264413acabd0af2ebf13c8c9171dd2a5b03f8d2ac6b05b68b62a7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Convocatoria para la provisión del cargo de Juez de Paz sustituto en Villanueva de Aezkoa.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-para-la-provision-del-cargo-de-juez-de-paz-sustituto-en-villanueva-de-aezkoa/webivap00-a2enpleg/es/",
+          "detailSha256": "e279bb8ff4d105a377cedc6543ece063d815f7c5b8a4d06dceb4a10cdb64d276",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/villanueva_juez/es_def/data/es_r01d0pd14b3a191be5190bc61e6b97896e7e6c3a10",
+          "dataSha256": "bbd7374643cea88e1bb5695aae3f77f7e59a6db0298efb5b52ba16b95ceaf3ba",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/20/86",
+          "bulletinSha256": "9185f8256d0f64b73b0660ffcf7a03a12215ddcb68393056478f3056d7799727",
+          "noticeCode": "L1500961",
+          "publishedAt": "2015-01-30",
+          "startDate": "2015-01-31",
+          "endDate": "2015-02-18",
+          "note": "Historical closed Juez de Paz sustituto call; IVAP data records presencial application at Secretaría Municipal within fifteen business days from BON publication, one vacancy, place Juez de Paz, and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields; the linked BON notice (Bulletin 20, 30 January 2015, signed 20 January 2015 by Mayor Alfredo del Río Bayonés) announces the substitute vacancy and invokes the capacity and compatibility conditions of Reglamento 3/1995. It is not a municipal staff selection call and no catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 0,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "12984d3baae9379ab5ff68f521066a245cfad5d8e847d1f64750c2291ac12f78",
+        "titleSearchSha256": "214f8c50dc697ab8ffb4775af4471906ed18e203191bc27f763cae7e3cb9ae14",
+        "organizerQueries": [
+          {
+            "query": "HIRIBERRI",
+            "results": 0,
+            "sha256": "12984d3baae9379ab5ff68f521066a245cfad5d8e847d1f64750c2291ac12f78"
+          },
+          {
+            "query": "VILLANUEVA DE AEZKOA",
+            "results": 0,
+            "sha256": "d1ff83a9352f5a2c8fab6981f1e94128b1d81c665b19c5f28f8366c309d12005"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "HIRIBERRI",
+            "results": 0,
+            "sha256": "214f8c50dc697ab8ffb4775af4471906ed18e203191bc27f763cae7e3cb9ae14"
+          },
+          {
+            "query": "VILLANUEVA DE AEZKOA",
+            "results": 0,
+            "sha256": "589fab3b8a37054c77a0a9cc87d886d1a722c2e70bb98dc6e191b38a3bc5524e"
+          }
+        ],
+        "municipalOrganoNotices": [],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer HIRIBERRI, VILLANUEVA DE AEZKOA and title HIRIBERRI, VILLANUEVA DE AEZKOA returned no results; the 2015 Juez de Paz notice is in BON section 2.2 and outside that classification search."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2560000",
+      "directorySha256": "5b333fe4a28280e08529f8c21c5da262a33a87f9c1b7aba5a0136e44efd019d5",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.hiriberri-villanuevadeaezkoa.es/",
+      "municipalHomepageOutcome": "http-200-https-connection-reset-no-dedicated-employment-listing",
+      "municipalEmploymentListingNote": "The municipal WordPress site returned HTTP 200 over HTTP on 2026-12-28 (homepage SHA-256 2a93c0873e64e48989f26c0a888031b1dbe93633c58ac3c8d606383866918f8f); HTTPS still resets connections. Its robots.txt returned HTTP 200 (SHA-256 c8b7da4746921799d36a27ee1edbb53f09b8ca8629478ef9700048954cb5149e) and permits crawling. Its WordPress pages API listed 38 pages and posts API listed 10 posts, and public searches for empleo, oposicion, oposiciones, trabajo, bolsa, convocatoria, contratacion, laboral, estabilizacion and personal showed no municipal staff call, official selection documents or dedicated reusable employment listing. The only employment-titled page http://www.hiriberri-villanuevadeaezkoa.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/ returned HTTP 200 (SHA-256 39061f0f96ba98d68f986369b9d94b388ed39961654c043883a649c3ed8a00c4) with empty entry-content, no position, bases, deadline or official documents. No municipal-website scraper is added.",
+      "electronicOfficeUrl": "https://hiriberri.tecsoluciones.es/sede-portal/home",
+      "electronicOfficeOutcome": "http-403-cloudflare-attention-required",
+      "electronicOfficeRobotsUrl": "https://hiriberri.tecsoluciones.es/robots.txt",
+      "electronicOfficeRobotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "electronicOfficeRobotsNote": "robots.txt returned HTTP 200 on 2026-12-28 and allows / for User-agent * (it disallows several AI crawlers). The electronic office home page returned HTTP 403 with a Cloudflare 'Attention Required' page, so no board scraper is added and the board was not used as new evidence."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -38082,7 +38339,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.HIRIBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-257",
