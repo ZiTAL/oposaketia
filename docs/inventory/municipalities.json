@@ -57503,7 +57503,7 @@
     "officialCode": "64483",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["saint-jean-de-luz", "emploi-territorial", "choisir-public"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -57536,11 +57536,39 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28T20:09:35Z",
       "url": "https://www.saintjeandeluz.fr/fr/votre-mairie/offres-demploi/",
-      "outcome": "single-current-campaign-no-reusable-listing",
-      "note": "The official municipal employment page currently publishes the 2027 seasonal recruitment campaign for municipal services, with several roles and a 19 March 2027 application deadline. Its linked official application procedure confirms the employer, seasonal scope and deadline. The page displays this campaign and spontaneous-application instructions, not a list, feed or search that exposes distinct future calls. The municipal news/sitemap contains historical recruitment articles, but is a general news index rather than a public-employment listing. No municipality-specific recurring scraper was added. Existing emploi-territorial and choisir-public records provide partial aggregate coverage only; this review does not establish complete coverage of municipal vacancies.",
-      "applicationUrl": "https://demarches.adullact.org/commencer/candidature-emploi-saisonnier-2027-ville-de-saint-de-luz"
+      "outcome": "reusable-official-news-feed-connected-open-saint-jean-de-luz-call",
+      "note": "Coverage follow-up on 28 December 2026: the official Offres d’emploi page still returned HTTP 200 (SHA-256 7eb3abb2e87fd3d3ed24fbf28764b5904163d8d895760db25423f3cf2f0fb3bc) and continues to show the 2027 seasonal campaign with a 19 March 2027 deadline and the linked Adullact application procedure (https://demarches.adullact.org/commencer/candidature-emploi-saisonnier-2027-ville-de-saint-de-luz), which returned HTTP 200 and states a 19 March 2027 23:59 Paris deadline. The site's robots.txt (SHA-256 dcc34d003adacf26062e2b188938135e6f71e1c65f53eeb9ae75a0fc2201592f) permits public paths, and the official WordPress posts API at https://www.saintjeandeluz.fr/wp-json/wp/v2/posts returned HTTP 200. A 365-day snapshot from 28 December 2025 contained 287 posts across three pages. It exposed previously missed municipal recruitment notices: (1) post 616837, published 17 December 2026, 'Recrutement des emplois saisonniers 2027, jusqu’au 19 mars' (https://www.saintjeandeluz.fr/recrutement-des-emplois-saisonniers-2027-jusquau-19-mars/; content SHA-256 8116fd4451e4e341a5a9ecf121f130058d26afd12c8ba89d8779ddf46870d7d4), the same open 2027 municipal seasonal campaign, explicitly giving 19 March 2027 as the deadline; (2) post 512385, published 28 January 2026, 'MNS 2026 : la Ville de Saint-Jean-de-Luz recrute !' (content SHA-256 38ef6c901c3319ee11578fa5db3a62b1dc2f522c5e69f4f927e1ab84c6622368), a closed call with a 20 March 2026 deadline and the linked official PDF https://www.saintjeandeluz.fr/wp-content/uploads/2026/01/mns-fiche-de-renseignements-inscription-saison-2026.pdf (HTTP 200; SHA-256 4073f7aaada66f0c30b60ef41e1dd3de88683778168272b0831f6d525f7bbcb7); and (3) post 516328, published 10 February 2026, 'Emplois saisonniers 2026 : la Ville de Saint-Jean-de-Luz recrute' (content SHA-256 e23401c6ed0b4c75fdd1bf92ad7a8e747c78cf44e6a382bc17eb290f26e8e7d7), which mixes distinct 20 March 2026 MNS, 22 March 2026 municipal seasonal and 15 March 2026 Saint-Jean-de-Luz Animations Commerces Événements deadlines and therefore leaves the deadline unconfirmed, with verified linked PDFs certificat-medical.pdf (SHA-256 95049b4b6927fe1cd9fa13ea6a71c91d2e8a087c3eff5576c073a5ae2a18543e), fiche-de-renseignements-2026.pdf (SHA-256 fbd569f02b4ed557baa99a6ec7aec132589ae2c52ab0327c42f960220d71af24, also published at /2025/12/) and the MNS registration form; earlier feed posts include the 21 October 2025 census-agent call (5 agents, 16 November 2025 deadline) and 20 December 2025 seasonal 2026 call (22 March 2026 deadline), both historical. A recurring saint-jean-de-luz scraper now pages the official WordPress posts feed in a rolling 365-day window, filters recruitment titles, requires the Ville/Commune/Mairie/Municipalité de Saint-Jean-de-Luz as recruiter (or a generic municipal recruiter with Saint-Jean-de-Luz named), extracts only a single explicit French or numeric deadline (multiple distinct dates stay null), attaches the official post and same-site PDFs with SHA-256, and excludes CAPB, Saint-Jean-de-Luz Animations Commerces Événements or other-employer notices and Emploi Territorial offers. It does not read direct edits to the mutable Offres d'emploi page or posts older than the window, and title/body filtering can miss notices without recruitment terms, so coverage remains partial. The separate official commerce portal saintjeandeluz.boutique/espace-commercants/offres-emploi/ is operated by Saint-Jean-de-Luz Animations, Commerces et Événements and embeds a Google Sheet of local shop/hotel/restaurant offers (only one stale 24 March 2023 row observed), not municipal public employment; it was not connected. Existing emploi-territorial and choisir-public records remain partial aggregate coverage only; complete municipal vacancy coverage and absence of vacancies are not established.",
+      "priorReview": "2026-12-21 (single-current-campaign-no-reusable-listing): The official municipal employment page currently publishes the 2027 seasonal recruitment campaign for municipal services, with several roles and a 19 March 2027 application deadline. Its linked official application procedure confirms the employer, seasonal scope and deadline. The page displays this campaign and spontaneous-application instructions, not a list, feed or search that exposes distinct future calls. The municipal news/sitemap contains historical recruitment articles, but is a general news index rather than a public-employment listing. No municipality-specific recurring scraper was added. Existing emploi-territorial and choisir-public records provide partial aggregate coverage only; this review does not establish complete coverage of municipal vacancies.",
+      "applicationUrl": "https://demarches.adullact.org/commencer/candidature-emploi-saisonnier-2027-ville-de-saint-de-luz",
+      "officialPostsFeedUrl": "https://www.saintjeandeluz.fr/wp-json/wp/v2/posts",
+      "officialPostsFeedSnapshotUrl": "https://www.saintjeandeluz.fr/wp-json/wp/v2/posts?after=2025-12-28T00:00:00&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "officialPostsFeedSnapshotCount": 287,
+      "municipalRecruitmentNoticeUrl": "https://www.saintjeandeluz.fr/recrutement-des-emplois-saisonniers-2027-jusquau-19-mars/",
+      "municipalRecruitmentNoticePublishedAt": "2026-12-17",
+      "municipalRecruitmentNoticeDeadline": "2027-03-19",
+      "municipalRecruitmentNoticeContentSha256": "8116fd4451e4e341a5a9ecf121f130058d26afd12c8ba89d8779ddf46870d7d4",
+      "historicalMunicipalNoticeUrls": [
+        "https://www.saintjeandeluz.fr/recrutement-mns-26/",
+        "https://www.saintjeandeluz.fr/emplois-saisonniers-2026/",
+        "https://www.saintjeandeluz.fr/la-ville-recherche-5-agents-recenseurs-2/",
+        "https://www.saintjeandeluz.fr/emplois-saisonniers-2026-recrutement-jusquau-22-mars/"
+      ],
+      "historicalMunicipalNoticeContentSha256": {
+        "recrutement-mns-26": "38ef6c901c3319ee11578fa5db3a62b1dc2f522c5e69f4f927e1ab84c6622368",
+        "emplois-saisonniers-2026": "e23401c6ed0b4c75fdd1bf92ad7a8e747c78cf44e6a382bc17eb290f26e8e7d7"
+      },
+      "municipalRecruitmentPdfSha256": {
+        "mns-fiche-de-renseignements-inscription-saison-2026.pdf": "4073f7aaada66f0c30b60ef41e1dd3de88683778168272b0831f6d525f7bbcb7",
+        "fiche-de-renseignements-2026.pdf": "fbd569f02b4ed557baa99a6ec7aec132589ae2c52ab0327c42f960220d71af24",
+        "certificat-medical.pdf": "95049b4b6927fe1cd9fa13ea6a71c91d2e8a087c3eff5576c073a5ae2a18543e"
+      },
+      "localCommerceOffersUrl": "https://www.saintjeandeluz.boutique/espace-commercants/offres-emploi/",
+      "localCommerceOperator": "Saint-Jean-de-Luz Animations, Commerces et Événements",
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php"
     }
   },
   {
