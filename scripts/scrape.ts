@@ -232,6 +232,7 @@ import {scrapeUcar} from './scrapers/ucar';
 import {scrapeUnciti} from './scrapers/unciti';
 import {scrapeUnzue} from './scrapers/unzue';
 import {scrapeUrraulBajo} from './scrapers/urraul-bajo';
+import {scrapeUrrozVilla} from './scrapers/urroz-villa';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1088,6 +1089,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           unciti:()=>scrapeUnciti(client,now,warn),
           unzue:()=>scrapeUnzue(client,now,warn),
           'urraul-bajo':()=>scrapeUrraulBajo(client,now,warn),
+          'urroz-villa':()=>scrapeUrrozVilla(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
