@@ -20810,16 +20810,17 @@
     "name": "MENDIGORRIA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31167",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "mendigorria"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Mendigorria udalerrirako zortzi babesle-izen zehatzekin (MENDIGORRIA, AYUNTAMIENTO DE MENDIGORRIA, MENDIGORRIAKO UDALA, UDALA DE MENDIGORRIA, MENDIGORRIA / MENDIGORRIA, MENDIGORRIA/MENDIGORRIA, AYUNTAMIENTO DE MENDIGORRIA / MENDIGORRIA eta AYUNTAMIENTO DE MENDIGORRIA/MENDIGORRIA); zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriari buruzko bost erregistro historiko ditu (2025eko zerbitzu anitzetako empleatu bat, 2025eko garbiketa-bi plaza, 2025eko administrari laguntzaile bat, 2016ko Bake Epaile titular eta ordezkoa eta 2017ko garbiketa-ordezkapen zerrenda), IVAP/Gazteaukera fitxetan, datu-XMLetan eta BON iragarkietan egiaztatuak; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile MENDIGORRIA bilatuta 55 iragarki historiko zeuden (2004–2026), tartean 2025eko hiru hautaketa-deialdi itxiak eta haien zerrendak, emaitzak eta izendapenak, 2024ko alguacil deialdi itxia, 2022ko oficial administratibo deialdi itxia, 2017ko garbiketa-ordezkapen deialdi itxia eta 2004/2007ko hautaketa-deialdi historikoak, ez gaur egungo hautaketa-deialdirik; izenburuko bilaketak 2 iragarki historiko eman zituen. Udal webgune ofiziala (www.mendigorria.eus) HTTPS bidez eskuragarri dago, robots.txt fitxategiak dena baimentzen du, baina ez dago berezko enplegu-zerrenda errepikagarririk: 95 noticias-ek 2025eko bi deialdi historikoak biltzen dituzte eta Empleo kategoria bakarreko 2018ko kanpo-enpresako ohar bat da; ez da udal- edo taula-scraperrik gehitu. `mendigorria` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Mendigorria"
     ],
@@ -20846,11 +20847,381 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21",
-      "url": "https://www.mendigorria.eus/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-auxiliar-administrativo-y-dos-plazas-de-personal-de-limpieza/",
-      "outcome": "official-historical-call-verified-correction-robots-blocks-scraper",
-      "note": "The official municipal page identifies a previously missed 2025 auxiliary-administrative concurso-oposición and links BON 45/2025/23 (https://bon.navarra.es/es/anuncio/-/texto/2025/45/23). Direct HTTPS with the configured CA returned HTTP 200 for both. The BON contains the original bases, one municipal post, a 30-natural-day application period from publication, and nine syllabus topics, but incorrectly calls the post level C. The municipal electronic notice board announcement (https://sedeelectronica.mendigorria.es/tablondeanuncios/anuncio.aspx?id=12621; HTTP 200) links a signed Resolution 65 of 13 March 2025 (HTTP 200 PDF, SHA-256 7a07fdff10cc30decdfd45d858c93baabee95a444e7857e4334bd6be979c1a77), which corrects the post to level D and the qualification to ESO or equivalent. The municipal page also links 2026 examination results; this is a historical process, not an open application. The notice board robots.txt disallows /tablondeanuncios and /firma, so the project scraper cannot retrieve and verify the binding correction. No scraper or catalogue record was added. The previously reviewed 2025 multi-service employee call remains historical; direct coverage and any current vacancies remain unverified."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "mendigorria"
+      ],
+      "priorReview": "2026-12-21 (official-historical-call-verified-correction-robots-blocks-scraper; url https://www.mendigorria.eus/noticias/convocatoria-para-la-provision-mediante-concurso-oposicion-de-una-plaza-de-auxiliar-administrativo-y-dos-plazas-de-personal-de-limpieza/): The official municipal page identifies a previously missed 2025 auxiliary-administrative concurso-oposición and links BON 45/2025/23 (https://bon.navarra.es/es/anuncio/-/texto/2025/45/23). Direct HTTPS with the configured CA returned HTTP 200 for both. The BON contains the original bases, one municipal post, a 30-natural-day application period from publication, and nine syllabus topics, but incorrectly calls the post level C. The municipal electronic notice board announcement (https://sedeelectronica.mendigorria.es/tablondeanuncios/anuncio.aspx?id=12621; HTTP 200) links a signed Resolution 65 of 13 March 2025 (HTTP 200 PDF, SHA-256 7a07fdff10cc30decdfd45d858c93baabee95a444e7857e4334bd6be979c1a77), which corrects the post to level D and the qualification to ESO or equivalent. The municipal page also links 2026 examination results; this is a historical process, not an open application. The notice board robots.txt disallows /tablondeanuncios and /firma, so the project scraper cannot retrieve and verify the binding correction. No scraper or catalogue record was added. The previously reviewed 2025 multi-service employee call remains historical; direct coverage and any current vacancies remain unverified.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels MENDIGORRIA, AYUNTAMIENTO DE MENDIGORRIA, MENDIGORRIAKO UDALA, UDALA DE MENDIGORRIA, MENDIGORRIA / MENDIGORRIA, MENDIGORRIA/MENDIGORRIA, AYUNTAMIENTO DE MENDIGORRIA / MENDIGORRIA and AYUNTAMIENTO DE MENDIGORRIA/MENDIGORRIA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 40e88301c5a3c1aa8efdb8ba73598184c174dfe156eaa5fd541f76c0db94ec55, main all-time SHA-256 d440102a5504e26460da3ef164f6f6e9528fffbcd74128a2d57a12eee3ac9bbe); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring mendigorria source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Mendigorria or Mendigorriako Udala identity, rejects the Mancomunidad de Valdizarbe / Izarbeibarko Mankomunitatea, Servicios Arga Valdizarbe S.L. / Arga Izarbeibarko Zerbitzuak S.L., mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/mendigorria.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains five historical municipal rows; no separate-entity row is attributed to the council. The 2025 rows are closed calls: 1 plaza de empleado/a de servicios múltiples (catalog window 12/02/2025-09/03/2025; BON 2025/26/37 L2500505, published 7 February 2025; Concursa Resolución 1/2025 of 13 January 2025, one full-time funcionarial level E post, Graduado Escolar/ESO/FP Grado Medio or equivalent and B-class driving licence, thirty natural days from the day after BON publication at the municipal registry or electronic seat); 2 plazas de personal de limpieza (catalog window 19/03/2025-05/04/2025; BON 2025/45/24 L2502686, published 6 March 2025; Resolución 45 of 17 February 2025, two funcionarial cleaning posts, 18 hours/week, ESO/Graduado Escolar or equivalent, thirty natural days from the day after BON publication; later definitive list BON 2025/122/28 L2507834 and appointments BON 2025/213/37 L2513229); and 1 plaza de auxiliar administrativo/a (catalog window 19/03/2025-05/04/2025; BON 2025/45/23 L2502685, published 6 March 2025; Resolución 46 of 17 February 2025 originally called level C, corrected by Resolución 65 of 13 March 2025 published in BON 2025/62/36 L2504069 to level D with ESO or equivalent, thirty natural days from the day after BON publication; later provisional list BON 2025/197/23 L2512226, definitive list BON 2026/61/17 L2603194, tribunal change BON 2026/84/28, appointment BON 2026/243/35 L2614867 and appeal resolution BON 2026/256/8 L2615835). The Gazteaukera detail pages, data XML files and BON notices returned HTTP 200 and their snapshots are recorded in officialHistoricalCalls; these are historical closed processes, so no catalogue fixture is added. The 2016 Juez de Paz titular and suplente row (BON 2016/54/54 L1602761, published 18 March 2016, section 2.2, outside the 1.2.2/2.1 classification search; signed 3 March 2016 by Alcalde-Presidente Iosu Arbizu Colomo, invoking article 5 of Reglamento 3/1995 and allowing one month from publication to apply at the municipal offices; IVAP data XML has the same one-month period and empty qualification, other-requirements, linguistic-profile, observations and syllabus fields) and the 2017 cleaning-substitutes list row (BON 2017/53/2 L1701836, published 16 March 2017, BON section 2.1, concurso-oposición for a 16-hour/week level E substitute list with Certificado de Escolaridad or equivalent; IVAP detail page returned HTTP 200 while its catalog data XML returned HTTP 404 on 2026-12-28) are historical closed processes. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 55 historical notices for organizer MENDIGORRIA across three pages (sampled organizer page-1 SHA-256 4ffbdb864244fa36daee8e43409311811ba92ef3e258cab391928996564b8688) and 2 title results (sampled title SHA-256 7b069fbc97dfbc77db74f636d6710761669b6f23b9d4e2eff4fd0674ddc337af). The organizer result set includes the 2025 calls, lists, outcomes and appointments, the closed 2024 alguacil level C restricted concurso-oposición and appointment, the closed 2022 oficial administrativo restricted concurso-oposición and appointment, the closed 2017 cleaning-substitutes call and lists, the closed 2004 auxiliary-administrative call and 2007 employee-of-multiple-services call and lists, public-employment offers for 2022, 2023 and 2025, the 2024 annulment of the 2022 offer, and 2004-2009 plantilla orgánica approvals; the two title results (BON 2004/69/23 and 2004/87/36) are provisional and definitive admission lists of the 2004 auxiliary-administrative call. None is a current open call; subsequent 2026 notices are appointments or the appeal resolution. Selected notices are recorded in bonSearch.municipalOrganoNotices; BON pages carry dynamic page tokens, so SHA-256 values are sampled retrieval snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Mendigorria as simple municipality 1670000, mixed linguistic zone, Olite merindad, NIF P3116700J, 1,225 inhabitants, address Plaza de los Fueros, 1, 31150, phone 948340011, fax 948343083, email ayuntamiento@mendigorria.es and website www.mendigorria.es, plus singular entity 1670001; the IDECAL detail page returned HTTP 200 (SHA-256 4d3efdb78d46df4a06c1c891c66b4f83a49cb7788acd20e107174e219d0d1ba6) and confirms the simple municipality, NIF, address, phone, email and website (1,275 inhabitants in the IDECAL snapshot). The official municipal site is reachable at https://www.mendigorria.eus/ (HTTP 200; SHA-256 eb1dc02a32b4c70e1e0526d2b165ecd3a9b69f885694133b155d1cc87763594e); HTTP www.mendigorria.es redirects to .eus while direct HTTPS www.mendigorria.es failed, and the site identifies Ayuntamiento de Mendigorria / Mendigorriko Udala. Its robots.txt returned HTTP 200 (SHA-256 2ec834446174bc143cc208e4c4a1905bd6447bd277807d8483227a486351b029) and allows crawling; sitemap index, page, post and noticias sitemaps are retrievable. The WordPress REST API reports 95 noticias, including the two historical 2025 call posts already reviewed in priorReview, but the only Empleo category (https://www.mendigorria.eus/category/empleo-2/; HTTP 200; SHA-256 89ea7f2d40ec3cc62455ef2e70b4279c3204b280c929baff2978d14ff8ebfb14) contains a single 2018 post about an external company, Servicios Arga Valdizarbe / Arga Izarbeibarko Zerbitzuak S.L., not a municipal council call or a dedicated employment feed; the transparency staff page links no employment listing; no dedicated reusable municipal employment listing or current municipal call was verified, so no municipal-website or notice-board scraper is added. The electronic-seat robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board cannot be crawled by the project scraper; the prior 2026-12-21 review is preserved in priorReview. Mendigorria becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "40e88301c5a3c1aa8efdb8ba73598184c174dfe156eaa5fd541f76c0db94ec55",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "d440102a5504e26460da3ef164f6f6e9528fffbcd74128a2d57a12eee3ac9bbe",
+      "ivapSearchVariants": [
+        {
+          "label": "MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "40e88301c5a3c1aa8efdb8ba73598184c174dfe156eaa5fd541f76c0db94ec55",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d440102a5504e26460da3ef164f6f6e9528fffbcd74128a2d57a12eee3ac9bbe",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "91cc603e5459b3a0e6ac2a3e1774bb4d6d5b449cd226a99e971075fcbc8ca26c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eb861db5b9239ec322d7699d1f63b870334ca5cae0df1d9e5576724ab78e9701",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MENDIGORRIAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a231f8b0eb474267a8d9107f20024cf63b0037327229c9424999e88ff8114eae",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5e2c8985cb2e4078b3a106e3a4506eb129f47044af2f6b754fea78a03d3e01be",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "18376fccde5a9fcc34c242072e404491d806a70a921331e1af66bf5686047e48",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6deea94022fecdc17c0cb11c8de8a62a7d09d046ae78fda3475550c29abe60ec",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MENDIGORRIA / MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA%20%2F%20MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4416b5d0832b0b0f4b774c50443c870e114531e9bc89e455e0b1958c769ca38c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA%20%2F%20MENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0f733779e8d362842cdfc08cd32d1b19849629a82e0b2c7711b4531ae9dfe692",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MENDIGORRIA/MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA%2FMENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "28e2e9a960b71865116dc29c636e5a492df1c08031f1eb5042abef28c3995f9e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA%2FMENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "da6138bf6e2509c02345d9fd58e7aba280ca1b3a67acba791de4382238f2a011",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MENDIGORRIA / MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MENDIGORRIA%20%2F%20MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fa46ca54a17926eb686a2016e15103048b8036a3345f4cb3e81eb1da0a11441d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MENDIGORRIA%20%2F%20MENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ba3460e83410debd120064ef70cf2cd70e00c52ef11b4ddff13d794eeffa899f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MENDIGORRIA/MENDIGORRIA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MENDIGORRIA%2FMENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b88d9ee14090305efd8b3af3d82e6cbbc3009d8a3b9ce4b26ae26014115324a0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MENDIGORRIA%2FMENDIGORRIA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "93c52da6a9df85b58ae8df8860dd9fac5afe956b0631a21d5b9b158cc1f2fa2f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 5,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2025,
+          "title": "1 plaza de empleado/a de servicios múltiples en el Ayuntamiento de Mendigorria",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1739346721879/es_def/index.shtml",
+          "detailSha256": "36a59d94fbf71be8e54b83d2d48c459de214ee2104a3707d6db1418a4cc5144c",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1739346721879/es_def/data/es_r01dtpd0194f924bc571a853b8f25dcac3f6e57a5e",
+          "dataSha256": "153f7b847d4affa9a7e236f8b9c88ddeaab9dd0f30de865c7fa53adf1d78ed9b",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/26/37",
+          "bulletinSha256": "4d0ae256e2abfa81bf78af94a4b329264ab7d11b1454310463c0c24a3a6f6227",
+          "noticeCode": "L2500505",
+          "publishedAt": "2025-02-07",
+          "startDate": "2025-02-12",
+          "endDate": "2025-03-09",
+          "note": "Historical closed municipal concurso-oposición call: one full-time funcionarial level E employee of multiple services post at Ayuntamiento de Mendigorria, qualification Graduado Escolar, ESO, Formación Profesional de Grado Medio or equivalent, B-class driving licence; Resolución 1/2025 of 13 January 2025; thirty natural days from the day after BON publication, applications at the municipal registry or electronic seat. The Gazteaukera detail and data XML excerpt the qualification and level; the BON notice carries the full bases. No catalogue fixture is added."
+        },
+        {
+          "year": 2025,
+          "title": "2 plazas de personal de limpieza en el Ayuntamiento de Mendigorria",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1742383156690/es_def/index.shtml",
+          "detailSha256": "42381689aa818ee49f6695e3fa065a378c9f4c3c9d82360e3007c2ee7ee3266f",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1742383156690/es_def/data/es_r01dtpd195ae210dd21c198659693e5c251ce6dd2a",
+          "dataSha256": "ef535500d687b3c8d497486ec5f7fdcc4d31720ae1f06acff18501d639139058",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/45/24",
+          "bulletinSha256": "abaf510fa6c79de63e6bb27458ffd0c2ee77e68c766548bae25744e40ab1f786",
+          "noticeCode": "L2502686",
+          "publishedAt": "2025-03-06",
+          "startDate": "2025-03-19",
+          "endDate": "2025-04-05",
+          "note": "Historical closed municipal concurso-oposición call: two funcionarial cleaning posts at Ayuntamiento de Mendigorria, 18 hours per week, ESO/Graduado Escolar or equivalent; Resolución 45 of 17 February 2025; thirty natural days from the day after BON publication. Later definitive admission list BON 2025/122/28 (L2507834) and appointments BON 2025/213/37 (L2513229) confirm the closed process. No catalogue fixture is added."
+        },
+        {
+          "year": 2025,
+          "title": "1 plaza de auxiliar administrativo/a en el Ayuntamiento de Mendigorria",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1742383254154/es_def/index.shtml",
+          "detailSha256": "334b68c24bd13ef700a0eb78dd8e5f34a3b8b91d09ee0062f10184c2f1c6d5e3",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1742383254154/es_def/data/es_r01dtpd195ae228a8a1c19865914e68e3fd5480048",
+          "dataSha256": "cdb99bdc5bfecfdba533b77acbd9b0d0bab3980659cc26c267a6c6f421946677",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/45/23",
+          "bulletinSha256": "a39c174aa3201b020205421e329827918cb19bd62ce4c77efad8b552984e1716",
+          "noticeCode": "L2502685",
+          "publishedAt": "2025-03-06",
+          "startDate": "2025-03-19",
+          "endDate": "2025-04-05",
+          "note": "Historical closed municipal concurso-oposición call: one funcionarial auxiliary-administrative post at Ayuntamiento de Mendigorria; Resolución 46 of 17 February 2025 originally stated level C and Graduado Escolar/FP1, corrected by Resolución 65 of 13 March 2025 published in BON 2025/62/36 (L2504069) to level D with ESO or equivalent; thirty natural days from the day after BON publication. Later provisional list BON 2025/197/23 (L2512226), definitive list BON 2026/61/17 (L2603194), tribunal change BON 2026/84/28, appointment BON 2026/243/35 (L2614867) and appeal resolution BON 2026/256/8 (L2615835). The prior review also verified the correction PDF through the electronic notice board. No catalogue fixture is added."
+        },
+        {
+          "year": 2016,
+          "title": "Juez de Paz titular y suplente en Mendigorria",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-mendigorria/webivap00-a2enpleg/es/",
+          "detailSha256": "9c2170a6514d2ac175fa0ff30aaeff4e03282e2d1565c3d67d512842661f8a84",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/juez_paz_titu_supl_mendigorria/es_def/data/es_r01dtpd15388a01da218a7c6d643d346f19d646cb0",
+          "dataSha256": "d56146aa99c69e7bc3d0ea230c2451f87509cbd3d23a1f8e887098492bf96737",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2016/54/54",
+          "bulletinSha256": "f5b20de6c80889ecec84609756b16f53fb9ac0e04c76094236b96142744b9af3",
+          "noticeCode": "L1602761",
+          "publishedAt": "2016-03-18",
+          "startDate": "2016-03-18",
+          "endDate": "2016-04-18",
+          "note": "Historical closed Juez de Paz titular and suplente call, not a municipal staff selection call. BON 2016/54/54 published 18 March 2016 in section 2.2 Disposiciones y anuncios ordenados por localidad, signed 3 March 2016 by Alcalde-Presidente Iosu Arbizu Colomo, invoking article 5 of Reglamento 3/1995 and allowing one month from publication to apply at the municipal offices; the IVAP data XML specifies the same one-month period, presencial application at the municipality, and empty qualification, other-requirements, linguistic-profile, observations and syllabus fields. No catalogue fixture is added."
+        },
+        {
+          "year": 2017,
+          "title": "Convocatoria para la provisión de lista para suplencias de plazas de trabajo de limpieza.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-para-la-provision-de-lista-para-suplencias-de-plazas-de-trabajo-de-limpieza/webivap00-a2enpleg/es/",
+          "detailSha256": "715291c22de8214242c2b9aba26b202d452cee2d1a33c5e40ccb03a7603a509e",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/53/2",
+          "bulletinSha256": "1e391db4e5952fb3bd9e6e20707f07f44498e7d18cb32e7e45070d8c1ab019f9",
+          "noticeCode": "L1701836",
+          "publishedAt": "2017-03-16",
+          "startDate": "2017-03-17",
+          "endDate": "2017-04-18",
+          "note": "Historical closed municipal concurso-oposición call to establish a substitute list for level E cleaning posts (16 hours/week), Certificado de Escolaridad or equivalent; the BON notice carries the bases. The IVAP detail page returned HTTP 200, while the catalog data XML URL returned HTTP 404 on 2026-12-28, so no data hash is recorded. No catalogue fixture is added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 55,
+        "municipalTitleResults": 2,
+        "organoSearchSha256": "4ffbdb864244fa36daee8e43409311811ba92ef3e258cab391928996564b8688",
+        "titleSearchSha256": "7b069fbc97dfbc77db74f636d6710761669b6f23b9d4e2eff4fd0674ddc337af",
+        "municipalOrganoNotices": [
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/256/8",
+            "sha256": "72b00c957cf6dddbf917d748c2db8423f030c4e49efa6450e9af2fbe31ea70ea",
+            "noticeCode": "L2615835",
+            "note": "Published 22 December 2026; appeal resolution 26-01951 on exclusion from the practical test for the auxiliary-administrative post; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/243/35",
+            "sha256": "75c289b000835d54d2bc4af46671c0ac14dc2cda0c7f95644d49050b88f07647",
+            "noticeCode": "L2614867",
+            "note": "Published 4 December 2026; appointment concluding the auxiliary-administrative concurso-oposición called in BON 2025/45/23; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/119/36",
+            "sha256": "adb1eca2752766d53e4d0070a1e0e0b151071249226cca9875dcfe3460bf1a68",
+            "noticeCode": "L2608065",
+            "note": "Published 19 June 2026; appointment concluding the employee-of-multiple-services concurso-oposición called in BON 2025/26/37; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/61/17",
+            "sha256": "534aef5c7661b9f7e468d8dcef8c2c712a27e8207d727fec18cb29259992376c",
+            "noticeCode": "L2603194",
+            "note": "Published 26 March 2026; definitive admission and exclusion list for the auxiliary-administrative call; historical closed process, not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/213/37",
+            "sha256": "d0db97f3b8d111383de4ab0096c2c59b541d7c34c1f7fbe215f4efe392cd5793",
+            "noticeCode": "L2513229",
+            "note": "Published 24 October 2025; appointment of the two cleaning staff after the call in BON 2025/45/24, with taking up office on 20 November 2025; not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/197/23",
+            "sha256": "67d0ac15fef0c258b0d7bd0c3362aa51b006b7b331adc3498f2eaee738861178",
+            "noticeCode": "L2512226",
+            "note": "Published 2 October 2025; provisional admission and exclusion list for the auxiliary-administrative call with ten working days to correct; historical closed process, not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/122/28",
+            "sha256": "12ea387edb3428d1223786e863edf7f25afa0ab24fcf3b3cdf8bcb7e7b93b840",
+            "noticeCode": "L2507834",
+            "note": "Published 19 June 2025; definitive admission and exclusion list for the two cleaning posts, with the examination set for 2 July 2025; not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/62/36",
+            "sha256": "b45c5fa84eac64cfcf93996e26316a9159dbf8c1e4178f98c70b2b76c1afca6a",
+            "noticeCode": "L2504069",
+            "note": "Published 27 March 2025; Resolución 65 of 13 March 2025 correcting the auxiliary-administrative call to level D with ESO or equivalent; correction of the closed BON 2025/45/23 call, not a new call."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/45/23",
+            "sha256": "a39c174aa3201b020205421e329827918cb19bd62ce4c77efad8b552984e1716",
+            "noticeCode": "L2502685",
+            "note": "Published 6 March 2025; historical closed municipal call and bases for one funcionarial auxiliary-administrative post (Resolución 46 of 17 February 2025; later corrected to level D with ESO or equivalent by BON 2025/62/36); thirty natural days from the day after BON publication."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/45/24",
+            "sha256": "abaf510fa6c79de63e6bb27458ffd0c2ee77e68c766548bae25744e40ab1f786",
+            "noticeCode": "L2502686",
+            "note": "Published 6 March 2025; historical closed municipal call and bases for two funcionarial cleaning posts (Resolución 45 of 17 February 2025), 18 hours per week, ESO/Graduado Escolar or equivalent, thirty natural days from the day after BON publication."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/28/25",
+            "sha256": "b3512b2ff9b505c43dbad632f4d1d1afa7ad6d44f5a38f7703cd1b24b482915f",
+            "noticeCode": "L2501243",
+            "note": "Published 11 February 2025; 2025 public-employment offer (one employee of multiple services, one auxiliary administrative, two cleaning posts); public-employment-offer notice, not a selection call with bases."
+          },
+          {
+            "year": 2025,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/26/37",
+            "sha256": "4d0ae256e2abfa81bf78af94a4b329264ab7d11b1454310463c0c24a3a6f6227",
+            "noticeCode": "L2500505",
+            "note": "Published 7 February 2025; historical closed municipal call and bases for one full-time funcionarial level E employee of multiple services post (Resolución 1/2025 of 13 January 2025), Graduado Escolar/ESO/FP Grado Medio or equivalent and B driving licence, thirty natural days from the day after BON publication."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/50/47",
+            "sha256": "9dec32726e1a496887f0adc32beda79526eef40e96b3da17c5b961162e768768",
+            "noticeCode": "L2403381",
+            "note": "Published 8 March 2024; appointment concluding the restricted concurso-oposición for one alguacil level C post; not a new call."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/44/38",
+            "sha256": "db0820c9f918d1cccbaf71ae567d9e6e1b1fbe3dc2aa1c1f34a4f4669c6cb3ad",
+            "noticeCode": "L2402605",
+            "note": "Published 29 February 2024; annulment of the 2022 public-employment offer under Ley 20/2021; not a selection call."
+          },
+          {
+            "year": 2017,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2017/53/2",
+            "sha256": "1e391db4e5952fb3bd9e6e20707f07f44498e7d18cb32e7e45070d8c1ab019f9",
+            "noticeCode": "L1701836",
+            "note": "Published 16 March 2017; historical closed concurso-oposición call for a substitute list of level E cleaning posts (16 hours/week), Certificado de Escolaridad or equivalent; not current."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/143/21",
+            "sha256": "64e6c7f1d9a401f4f779ae345dcc5890a6205d1cef79561d7d9602711f5d75a8",
+            "noticeCode": "L0716759",
+            "note": "Published 16 November 2007 in section 2.2; historical concurso-oposición call for one employee of multiple services post; related provisional and definitive admission lists are BON 2008/34/28 and 2008/49/73; not current."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/50/36",
+            "sha256": "97c39279ac588f550906484bde8e1cd6dbaa7bcb988b22189bc1e519ece763a7",
+            "noticeCode": "L0403845",
+            "note": "Published 26 April 2004 in section 2.2; historical call for one auxiliary-administrative post by oposición; provisional and definitive lists are BON 2004/69/23 and 2004/87/36; not current."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/69/23",
+            "sha256": "e61f271aa49bb19e62fa0bbe7d6424c852f80eb5135b5bb93d20c8f059d85d19",
+            "noticeCode": "L0408629",
+            "note": "Published 9 June 2004; provisional admission and exclusion list for the 2004 auxiliary-administrative call; historical closed process, not a new call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/87/36",
+            "sha256": "103dc423ff1472ec2b573c304c6256c616d6d33b749fe1bc4e6bf7abe6df1478",
+            "noticeCode": "L0410256",
+            "note": "Published 21 July 2004; definitive admission and exclusion list for the 2004 auxiliary-administrative call; historical closed process, not a new call."
+          }
+        ],
+        "note": "Organizer MENDIGORRIA in the employment section returned 55 historical notices across three pages. They include the closed 2025 calls for employee of multiple services, two cleaning posts and one auxiliary-administrative post with their lists, outcomes, correction, appointments and final appeal resolution; the closed restricted 2024 alguacil level C call and appointment; the closed restricted 2022 oficial administrativo call and appointment; the closed 2017 cleaning-substitutes call and lists; the closed 2004 auxiliary-administrative and 2007 employee-of-multiple-services calls and lists; public-employment offers for 2022, 2023 and 2025; the 2024 annulment of the 2022 offer; and 2004-2009 plantilla orgánica approvals. None is a current open selection call. Title search MENDIGORRIA returned two 2004 admission-list notices for the historical auxiliary-administrative call. Selected process notices and both title results are listed here; BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. The historical 2016 Juez de Paz call in officialHistoricalCalls is BON 2016/54/54 (L1602761) in section 2.2, outside the 1.2.2/2.1 classification."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1670000",
+      "directorySha256": "4d3efdb78d46df4a06c1c891c66b4f83a49cb7788acd20e107174e219d0d1ba6",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "https://www.mendigorria.eus/",
+      "municipalHomepageSha256": "eb1dc02a32b4c70e1e0526d2b165ecd3a9b69f885694133b155d1cc87763594e",
+      "municipalHomepageOutcome": "http-ok-http-es-redirects-to-eus-direct-https-es-failed",
+      "municipalRobotsUrl": "https://www.mendigorria.eus/robots.txt",
+      "municipalRobotsSha256": "2ec834446174bc143cc208e4c4a1905bd6447bd277807d8483227a486351b029",
+      "municipalRobotsOutcome": "allowed-all",
+      "municipalSitemapIndexUrl": "https://www.mendigorria.eus/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "890d5bc0232a800b9e7b38027e96357608fefee8fc87a7634620a318c448b7a7",
+      "municipalPageSitemapUrl": "https://www.mendigorria.eus/page-sitemap.xml",
+      "municipalPageSitemapSha256": "2ac36c23fd2a2ea8329bec4d780884ddc73e900aa551e27c15bb1aa0e705d04e",
+      "municipalPostSitemapUrl": "https://www.mendigorria.eus/post-sitemap.xml",
+      "municipalPostSitemapSha256": "70029748d64ef3c643571c377931c0ecb4162475a48744501be1fdbbf46793a6",
+      "municipalNoticiasSitemapUrl": "https://www.mendigorria.eus/noticias-sitemap.xml",
+      "municipalNoticiasSitemapSha256": "86ccd9212eee6d41c8cf3836d9eff8ded39d60b53ee38c4fcaee9ef266c74cb7",
+      "municipalEmploymentCategoryUrl": "https://www.mendigorria.eus/category/empleo-2/",
+      "municipalEmploymentCategorySha256": "89ea7f2d40ec3cc62455ef2e70b4279c3204b280c929baff2978d14ff8ebfb14",
+      "municipalNoticiasApiUrl": "https://www.mendigorria.eus/wp-json/wp/v2/noticias?per_page=100",
+      "municipalNoticiasApiSha256": "5536d95645af6752bf0682d380cd5433477902dc96468ba8276b073de109bb02",
+      "municipalNoticiasApiCount": 95,
+      "municipalEmploymentListingNote": "No dedicated reusable municipal employment listing and no current municipal call were verified. The official .eus WordPress site is reachable over HTTPS; HTTP www.mendigorria.es redirects to it while direct HTTPS www.mendigorria.es failed. Its robots.txt allows all crawling and its sitemaps are retrievable. The 95 noticias include the two historical 2025 call posts already reviewed in priorReview, but the only Empleo category contains a single 2018 post about an external company (Servicios Arga Valdizarbe / Arga Izarbeibarko Zerbitzuak S.L.), not a municipal council call or dedicated employment feed, and the transparency staff page links no employment listing. No municipal-website or notice-board scraper is added.",
+      "electronicOfficeUrl": "https://sedeelectronica.mendigorria.es/",
+      "electronicOfficeOutcome": "board-disallowed-by-robots",
+      "electronicOfficeSha256": "b911981f92506bc8b325da2d78174630dd223adaa8c3d68446fbce01649dbb4b",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.mendigorria.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "Robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa (plus their subpaths), so the notice board cannot be crawled by the project scraper; the prior review verified the signed Resolution 65 correction as a human-accessible board announcement, but it cannot be fetched by the scraper. The electronic seat home page returned HTTP 200."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MENDIGORRIA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-168",
