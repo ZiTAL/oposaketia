@@ -31383,16 +31383,17 @@
     "name": "SANSOL",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31219",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "sansol"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Sansol udalerrirako zortzi babesle-izen zehatzekin: SANSOL, AYUNTAMIENTO DE SANSOL, SANSOLGO UDALA, UDALA DE SANSOL, SANSOL / SANSOL, SANSOL/SANSOL, AYUNTAMIENTO DE SANSOL / SANSOL eta AYUNTAMIENTO DE SANSOL/SANSOL. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak 2014ko Bake Epaileen (Juez de Paz) deialdi historiko bat du (BON 2014/118/5, kodea L1408473, 19/06/2014-05/07/2014, titular eta sustituto karguak); BONen 1.2.2/2.1 atalean argitaratzaile SANSOL bilatzeak 10 plantilla organikoko ohar eman zituen (2005-2009, ez hautaketa-deialdirik) eta izenburuan 0; iragarki guztietan argitaratzailearen eta 'Juez de Paz' bilaketak 6 Bake Epaileen ohar historiko eman zituen. Udal webgunea HTTP bidez baino ez da eskuragarri (HTTPS konexioa eteten du), WordPress guneak 35 orri eta 1 post lehenetsi ditu eta ez du enplegu-zerrendarik; egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du. `sansol` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Sansol"
     ],
@@ -31406,10 +31407,294 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02T12:46:51Z",
-      "url": "https://sansol.sedipualba.es/",
-      "outcome": "municipal-site-unavailable-notice-board-robots-disallowed",
-      "note": "The Navarra local-entity directory lists www.sansol.es. Direct HTTPS requests to that home page and its robots.txt were reset; the bare sansol.es host returned a proxy CONNECT 502. The SANSOL electronic-office home page returned HTTP 200 and identifies SANSOL - P3121900I; it links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and explicitly disallows /tablondeanuncios and /tablondeanuncios/*, so the notice board was not crawled further and no selection documents were collected; an initial /tablondeanuncios.aspx probe redirected to the disallowed path and its content was not used. Targeted searches of the official BON did not verify a Sansol staff call with its selection bases. No dedicated scraper or catalogue record was added. Direct employment coverage remains pending; neither the search result nor the access limit establishes absence of vacancies."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "sansol"
+      ],
+      "priorReview": "2026-12-02T12:46:51Z (municipal-site-unavailable-notice-board-robots-disallowed; url https://sansol.sedipualba.es/): The Navarra local-entity directory lists www.sansol.es. Direct HTTPS requests to that home page and its robots.txt were reset; the bare sansol.es host returned a proxy CONNECT 502. The SANSOL electronic-office home page returned HTTP 200 and identifies SANSOL - P3121900I; it links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and explicitly disallows /tablondeanuncios and /tablondeanuncios/*, so the notice board was not crawled further and no selection documents were collected; an initial /tablondeanuncios.aspx probe redirected to the disallowed path and its content was not used. Targeted searches of the official BON did not verify a Sansol staff call with its selection bases. No dedicated scraper or catalogue record was added. Direct employment coverage remains pending; neither the search result nor the access limit establishes absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eight exact sponsor labels SANSOL, AYUNTAMIENTO DE SANSOL, SANSOLGO UDALA, UDALA DE SANSOL, SANSOL / SANSOL, SANSOL/SANSOL, AYUNTAMIENTO DE SANSOL / SANSOL and AYUNTAMIENTO DE SANSOL/SANSOL. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 bb29410a05a425bff81225cfadc07fad945460a1a025a3d33fe1ddf9f6c2b037 and main all-time SHA-256 914079e16abf094a308d9ee41263c7e62bfa66995d0e3e7cd173aed006f30e10); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring sansol source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Sansol or Sansolgo Udala identity, rejects Mancomunidad de Montejurra, Estella / Lizarra, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/sansol.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one row mentioning Sansol: the historical 2014 AYUNTAMIENTO DE SANSOL Vacante Juez de Paz y sustituto record (catalog window 19/06/2014-05/07/2014). Its IVAP detail page returned HTTP 200 (SHA-256 8125388996eea6ab285a16081ce48fce7fd07a43faa0fd2a85494f74b87a76de), catalog-listed data XML returned HTTP 200 (SHA-256 1786b7bf8a49ddc1f4e6bb1917d494f9dcff02f5b7c9b81017b4165d3361de90), and BON 2014/118/5 (18 June 2014; sampled SHA-256 c23420ef2df97b070000ca4044d5ff83bcb4bb88bb766f02c8c9307c93b94a5a; code L1408473) announces titular and substitute Juez de Paz vacancies with applications at the Secretaría Municipal within fifteen business days from BON publication; it publishes no selection syllabus or academic/linguistic requirements. The historical call is closed and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 10 notices for organizer SANSOL (sampled SHA-256 72c07fa6cc749d8fb22d3e0bfc88096c0c92867b75156a97266bebee9ba7f8d9) and 0 for title SANSOL (sampled SHA-256 964dd2c4b9a1e7a2f5a2dda642834729e843ee92a205f36980dae3f91660e951): all ten are 2005-2009 staffing-plan (Plantilla Orgánica) approvals (codes L0916162, L0911787, L0809794, L0806699, L0709732, L0704244, L0704456, L0611249, L0608040 and L0514764), not selection calls with application periods. An all-announcement organizer search returned 200 notices (sampled SHA-256 303cc6506c04144019844cd9278de87e3e7ee09dcce61969920920f4e4df7e91; first page contains 2026 ordinances, budgets and enforcement notices); an all-announcement organizer SANSOL plus title 'Juez de Paz' search returned six historical Juez de Paz public-office notices (sampled SHA-256 f9d3e2d9277852faa45bf63b60a81664fb2069424ba341f230b293f41a96d8f3): BON 2005/146/57 L0522519, 2010/10/144 L0929066, 2014/118/5 L1408473, 2019/132/12 L1908030, 2023/205/38 L2313677 and 2024/124/38 L2409041, not municipal staff selection calls. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Sansol as simple municipality 2190000, non-Basque-speaking zone, Estella merindad, NIF P3121900I, 91 inhabitants, address C/Barrio Nuevo, s/n, 31220, phone and fax 948648156, email ayuntamiento@sansol.es, website www.sansol.es, mayor María Lourdes García Olazábal and secretary Mª Nieves Ordoñez Alba, plus singular population entity 2190001. The Navarra local-entity registry detail page https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2690 returned HTTP 200 (sampled SHA-256 c3ed2e746bcbb76319e83d8edbf172881c3f768e75fb0abf6c62f910f502cd5f) and confirms municipality 2190000 with NIF P3121900I, 91 inhabitants, address, phone/fax, email, website, upper entity Mancomunidad de Montejurra and lower entity Sansol singular population entity. The IDECAL local-entity detail page https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2190000 returned HTTP 200 (sampled SHA-256 836f7b330ea18f3d9590489c3c0a6afe756ba5a55673d25a744962b44aab701c) and confirms simple municipality, NIF P3121900I, phone 948648156, C/Barrio Nuevo, s/n, 31220, email ayuntamiento@sansol.es, website www.sansol.es and 91 inhabitants. The municipal website is HTTP-only in this environment: https://www.sansol.es/ resets the connection and bare sansol.es returns a proxy CONNECT 502, while http://www.sansol.es/ returned HTTP 200 (SHA-256 8681f3a18c1ca53e0443a02424f9468103341afd06a643ff93b892a63b755ca3) with a WordPress site. Its robots.txt returned HTTP 200 (SHA-256 9c59602bb825d391c387f097a7d002c6ea7c036bc2fe4a3cec0db2ee59275dd0) and allows crawling; the sitemap index returned HTTP 200 (SHA-256 b4a7b13f2c13db354f67136e67b9665fe4c415bb2ddca7d72ea2883c70eee836) and its page sitemap returned HTTP 200 (SHA-256 f96550cc63118e1de59a289e41f587a3e269141c7b26f1d9073804ab55ed850c) with 35 pages and no employment page. The posts API contains only the default '¡Hola, mundo!' post, the noticias sitemap lists two general items, and searches for empleo, convocatoria, trabajo, plaza, bolsa and contratacion returned no employment listing. Because the recurring OfficialClient permits HTTPS only, this HTTP-only municipal site cannot be polled by a municipal scraper; no municipal-site scraper is added. The municipal electronic office https://sansol.sedipualba.es/ returned HTTP 200 (SHA-256 6e90ce710689bd3a73820a456cd7bb73d70a15d07c09b1d512e58b168b5cf1c0), identifies SANSOL - P3121900I and links the notice board; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa (and their subpaths), so the notice board was not crawled. The prior 2026-12-02 review is preserved in priorReview. Sansol becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "bb29410a05a425bff81225cfadc07fad945460a1a025a3d33fe1ddf9f6c2b037",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "914079e16abf094a308d9ee41263c7e62bfa66995d0e3e7cd173aed006f30e10",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "bb29410a05a425bff81225cfadc07fad945460a1a025a3d33fe1ddf9f6c2b037",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "914079e16abf094a308d9ee41263c7e62bfa66995d0e3e7cd173aed006f30e10",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e03d0d7672788a915b1cff33a8a24cebf9928b9cc63d3f064008bcc7a986e378",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8e490f7d81afd7fd05d3c7e29c19310284e041ef69df9717493f4c405d97ab00",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SANSOLGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOLGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "84704e844e02907db81d99bc7e009c8e08681c89839b961259688859a0138316",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOLGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5dfc81a7de7f860bf42d96aa5d168fc0ec8f34dc9e0bb4ea39cb46a73b46c4c7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "03da604accfba73f29d6898d63ab4db01e8c94caf29ace91b8fc2938a8d7647e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a10366ecea555d9f38d60b700b3fe35c65cf6cb05af794d14254064a733d37c0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SANSOL / SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL%20%2F%20SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f5ad16bfadec0f132a44288d15362648a978f0489e0fb6397de29af4bbcc06bc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL%20%2F%20SANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "adb847bfaa08c2d06231bfd83b92f9855b49eb17aa8897a0f119b5de0e572b10",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SANSOL/SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL%2FSANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f3a31fd6abe4cc2577123f0b8e26f7c0af0721a6ecc27f7f1fad39b8ab79528f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL%2FSANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3fd363f714b7b28027c23e5367f7b2fa53f613fd59b6f5b23a1147cda5834d93",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SANSOL / SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SANSOL%20%2F%20SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "50525ddc2589108bbaba7eb701bd3486312803f339bff44570de67a7590dca31",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SANSOL%20%2F%20SANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d171c10db5937f79f0f3c0db7a3fa5f1848b6e0752e6d76770f69dcef617b60b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SANSOL/SANSOL",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SANSOL%2FSANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "427f1970c3c16393dc23fed35da04cebe7b8a20aefecd9d8c3f44d1e72b1880e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SANSOL%2FSANSOL;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1096393f15d85de078cef0d36bb3c08a4a85990a2ab1e6af2babdb9d6198a528",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Vacante Juez de Paz y sustituto.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-juez-de-paz-y-sustituto/webivap00-a2enpleg/es/",
+          "detailSha256": "8125388996eea6ab285a16081ce48fce7fd07a43faa0fd2a85494f74b87a76de",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_sansol_jdepaz/es_def/data/es_r01dpd146ad905bef18cd5b9a4c91438d23b1412a",
+          "dataSha256": "1786b7bf8a49ddc1f4e6bb1917d494f9dcff02f5b7c9b81017b4165d3361de90",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/118/5",
+          "bulletinSha256": "c23420ef2df97b070000ca4044d5ff83bcb4bb88bb766f02c8c9307c93b94a5a",
+          "startDate": "2014-06-19",
+          "endDate": "2014-07-05",
+          "note": "Historical closed Juez de Paz titular and substitute public-office call; catalog window 19/06/2014-05/07/2014, sponsor AYUNTAMIENTO DE SANSOL, two vacancies in the BON notice. IVAP detail says applications may be filed at the Secretaría Municipal within fifteen business days from BON publication. BON 118/2014 (18 June 2014, code L1408473) states the same fifteen-business-day period and publishes no selection syllabus or academic/linguistic requirements. No catalogue fixture added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 10,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "72c07fa6cc749d8fb22d3e0bfc88096c0c92867b75156a97266bebee9ba7f8d9",
+        "titleSearchSha256": "964dd2c4b9a1e7a2f5a2dda642834729e843ee92a205f36980dae3f91660e951",
+        "municipalOrganoNotices": [
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/72/72",
+            "sha256": "dadf972c7b1e0c42005c22d9ffbd8d8dbefc067aea6b5aa7629887bd4ce5a4b0",
+            "noticeCode": "L0916162",
+            "note": "Final approval of the 2009 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/48/74",
+            "sha256": "4d7069abb86dd8932d8bbe8a0231f3bb4a883d0423d9ba6e813cd57d9225e093",
+            "noticeCode": "L0911787",
+            "note": "Initial approval of the 2009 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/88/40",
+            "sha256": "d571dd1c46112ceab9ae9163b0c4d534089539ebd7495765281a70b48dde22e6",
+            "noticeCode": "L0809794",
+            "note": "Final approval of the 2008 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/62/22",
+            "sha256": "3970ca851a3f14befa2d1d9963cbd801cee5a7ca064b17732e87d0647ec72b71",
+            "noticeCode": "L0806699",
+            "note": "Initial approval of the 2008 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/80/58",
+            "sha256": "b8ddb5170562beeedfc1e97d3d47651879d33c3d21fe1c9ca54c5eaef3eae001",
+            "noticeCode": "L0709732",
+            "note": "Final approval of the 2007 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/64",
+            "sha256": "9ffd1c93a30485279cd91fff17f1b9357a3ee0e24b16380cec32ff98ee77a352",
+            "noticeCode": "L0704244",
+            "note": "Initial approval of the 2007 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/45/49",
+            "sha256": "4f1a8fc6ffa1d0f553c6e74a85652d132ee2afb301d831c291f96115d8f8c281",
+            "noticeCode": "L0704456",
+            "note": "Initial approval of the 2007 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/90/51",
+            "sha256": "767da0119f9412ac36efce2b41b30b64bd8dd43fd23e20161af7d38a3d30ae2f",
+            "noticeCode": "L0611249",
+            "note": "Final approval of the 2006 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/67/47",
+            "sha256": "a5f56ca64104f88e6f902cd2470ca36527490aa3b575490c9d64dd4305213b53",
+            "noticeCode": "L0608040",
+            "note": "Initial approval of the 2006 staffing plan (Plantilla Orgánica), not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/86/30",
+            "sha256": "45e4329b66ed6141acf279295f72c521a6f34cff31ca910f79dedf0194aec624",
+            "noticeCode": "L0514764",
+            "note": "Initial approval of the 2005 staffing plan (Plantilla Orgánica), not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "historicalJuezDePazNotices": [
+          {
+            "year": 2019,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2019/132/12",
+            "sha256": "07768d07fd868f852abb9aacd40927d3f95bd9a98284e2f86740419892ae6773",
+            "noticeCode": "L1908030",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2024,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2024/124/38",
+            "sha256": "2c3dc17f93ca2a28080bdafe7f46175b7f175cba45a18ff10f10501276c6adc9",
+            "noticeCode": "L2409041",
+            "note": "Historical Juez de Paz sustituto public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/205/38",
+            "sha256": "4985e94799052dc888b0300407aaaf503af8f570258aec67f4ae78d21269f40f",
+            "noticeCode": "L2313677",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/10/144",
+            "sha256": "974dbc249f359db77fcce231c06a74669c2823da65dd7f042ec2c1b35f78c51b",
+            "noticeCode": "L0929066",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice; not municipal staff selection."
+          },
+          {
+            "year": 2014,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2014/118/5",
+            "sha256": "c23420ef2df97b070000ca4044d5ff83bcb4bb88bb766f02c8c9307c93b94a5a",
+            "noticeCode": "L1408473",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice; not municipal staff selection; also the catalog row above."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/146/57",
+            "sha256": "80d10f0365ba5193aa69a895de67f0d52f74c78ca7827b23ac34707adda4e4ab",
+            "noticeCode": "L0522519",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice; not municipal staff selection."
+          }
+        ],
+        "allAnnouncementOrganoResults": 200,
+        "allAnnouncementOrganoSearchSha256": "303cc6506c04144019844cd9278de87e3e7ee09dcce61969920920f4e4df7e91",
+        "historicalJuezDePazSearchSha256": "f9d3e2d9277852faa45bf63b60a81664fb2069424ba341f230b293f41a96d8f3",
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer SANSOL returned 10 notices, all 2005-2009 staffing-plan (Plantilla Orgánica) approvals, not selection calls; title search returned 0. An all-announcement organizer search returned 200 notices (first page sampled, latest 2026 ordinances, budgets and enforcement notices). All-announcement organizer SANSOL plus title 'Juez de Paz' returned six historical Juez de Paz public-office notices (2005/146/57 L0522519, 2010/10/144 L0929066, 2014/118/5 L1408473, 2019/132/12 L1908030, 2023/205/38 L2313677 and 2024/124/38 L2409041), not municipal staff selection calls."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2190000",
+      "directorySha256": "836f7b330ea18f3d9590489c3c0a6afe756ba5a55673d25a744962b44aab701c",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "navarraEntityRegistryUrl": "https://www.navarra.es/es/buscador-de-entidades-locales/-/detalle/2690",
+      "navarraEntityRegistrySha256": "c3ed2e746bcbb76319e83d8edbf172881c3f768e75fb0abf6c62f910f502cd5f",
+      "municipalHomepageUrl": "http://www.sansol.es/",
+      "municipalHomepageSha256": "8681f3a18c1ca53e0443a02424f9468103341afd06a643ff93b892a63b755ca3",
+      "municipalHomepageOutcome": "http-200-https-reset",
+      "municipalRobotsUrl": "http://www.sansol.es/robots.txt",
+      "municipalRobotsSha256": "9c59602bb825d391c387f097a7d002c6ea7c036bc2fe4a3cec0db2ee59275dd0",
+      "municipalRobotsOutcome": "http-200",
+      "municipalSitemapIndexUrl": "http://www.sansol.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "b4a7b13f2c13db354f67136e67b9665fe4c415bb2ddca7d72ea2883c70eee836",
+      "municipalPageSitemapUrl": "http://www.sansol.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "f96550cc63118e1de59a289e41f587a3e269141c7b26f1d9073804ab55ed850c",
+      "municipalEmploymentListingNote": "The municipal site is HTTP-only in this environment (HTTPS resets the connection; bare sansol.es returns a proxy CONNECT 502). Its HTTP WordPress homepage returned HTTP 200 and robots.txt allows crawling; the sitemap index and page sitemap returned HTTP 200 and list 35 pages with no employment page. The WordPress posts API contains only the default '¡Hola, mundo!' post, the noticias sitemap lists two general items, and searches for empleo, convocatoria, trabajo, plaza, bolsa and contratacion returned no employment listing. The recurring OfficialClient permits HTTPS only, so this HTTP-only site cannot be polled by a recurring scraper. No municipal-site scraper is added.",
+      "electronicOfficeUrl": "https://sansol.sedipualba.es/",
+      "electronicOfficeOutcome": "municipal-sede-identifies-sansol-tablon-disallowed",
+      "electronicOfficeSha256": "6e90ce710689bd3a73820a456cd7bb73d70a15d07c09b1d512e58b168b5cf1c0",
+      "electronicOfficeRobotsUrl": "https://sansol.sedipualba.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa (and their subpaths); the notice board was not crawled."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -31423,7 +31708,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "siteCheckedAt": "2026-12-28",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.SANSOL,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;"
   },
   {
     "id": "municipality-navarra-220",
