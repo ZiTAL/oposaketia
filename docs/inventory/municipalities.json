@@ -21573,16 +21573,18 @@
     "name": "MILAGRO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31169",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "milagro",
+      "milagro-ivap"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udalaren iragarki-taula eta robots.txt fitxategiak HTTP 403 itzuli dute; 2026ko atezainen aldi baterako zerrendaren oinarri sinatuak zuzenean egiaztatu dira, baina udal-enpleguaren zuzeneko estaldura pending dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean bi iturri errepikakor ofizial berri konektatu dira Milagro udalerrirako: udal webgunearen WordPress iragarki-taula publikoa (17. kategoria, tablon-de-anuncios-del-ayuntamiento; milagro scraperra) eta IVAPeko enplegu publikoko bilaketa ofiziala zortzi babesle-izen zehatzetarako (milagro-ivap scraperra). Udal webgunea HTTPS bidez eskuragarri dago orain (lehen 403); iragarki-taulako azken 365 egunetan 2026ko bi deialdi itxi egiaztatu dira beren PDF ofizialekin (Peón Brigada de Obras, 2026-07-13 arte; Conserje, 2026-03-20 arte), eta kategorian bertan 2025eko Ofizial Administratiboaren eta 2024ko Limpieza eta Musika-eskolako irakasle-deialdi historikoak ere bai. BONen 1.2.2/2.1 atalean 119 iragarki daude Milagrorentzat; besteak beste 2026/185/11 (2026-09-17, limpieza instalaciones municipales plaza finko laborala, 20 egun natural) eta 2026/36/21 (2026-02-19, oficial de mantenimiento generales, 30 egun natural; ondoren proposamena eta izendapena 2026/159/20 eta 2026/180/44). Euskadiko enplegu publikoko datu irekien katalogoak ez du Milagro aipatzen duen erregistrorik. IVAPeko zortzi kontsulta aktiboek eta zortzi denbora osokoek zerbitzu ez-eskurako orri generikoa itzuli zuten; ez da gaur egungo IVAPeko deialdirik egiaztatu. `milagro` eta `milagro-ivap` scraperrak eta beren proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Milagro"
     ],
@@ -21611,11 +21613,356 @@
       "note": "Recent published bulletin monitoring only; no matching notice does not prove absence of vacancies. Direct website coverage remains separately recorded."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T09:04:32Z",
-      "url": "https://milagro.es/tablon-de-anuncios-del-ayuntamiento/",
-      "outcome": "municipal-document-verified-source-inaccessible",
-      "note": "The Navarra local-entity registry identifies Milagro as municipality code 1690000 and lists www.milagro.es (HTTP 200; SHA-256 fb3b97521c2db3578c127b4c002bcce618fe9a0d16444ea5eabf45ca6f6cdefe). Direct HTTPS requests to the municipal notice listing, the conserje post, and robots.txt on both bare and www hosts returned HTTP 403 (response SHA-256 5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10). The signed municipal announcement and bases PDF at https://milagro.es/wp-content/uploads/2026/03/20260305_20260304_Otros_Anuncio-y-bases-lista-conserje-2-2.pdf was directly retrieved (HTTP 200; 13 pages; SHA-256 f2c36d5b31ac4e6e537b7d413e5370a334eb6f23ad53a5796665c454afa045e6). It verifies a 2026 municipal temporary conserje candidate list by opposition, with Graduado Escolar/FP primer grado or equivalent and a 2026-03-20 13:00 application deadline, now closed. This list is not a verified number of permanent vacancies. The listing cannot be reliably monitored with the current access, so no scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate. Coverage follow-up: the municipal notice index is search-indexed with a 3 July 2026 'Anuncio convocatoria oposición Peón Brigada de Obras y Bases', which the previous review did not mention, but direct HTTPS access to both the index and category still returned HTTP 403 (SHA-256 5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10); its official bases and call details could not be verified. Navarra's official employment-intermediation listing https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/18900 identifies a November 2026 temporary guitar-teacher offer by Ayuntamiento de Milagro and links municipal bases at https://milagro.sedelectronica.es/preview-document/8bac07c8-dd61-415d-8fb6-6a39dddff1b1/; that link returned HTTP 200 but a 'Página deshabilitada' page (SHA-256 d0d1121ada25bf982554c69043c8b5e643796c36bfb19db8c9fbf6579b6a9cf7), not the bases. No new scraper or catalogue record was added because neither call's official selection documents were accessible for verification. Direct coverage remains pending. HTTPS requests used the configured CA certificate."
-    }
+      "reviewedAt": "2026-12-28",
+      "url": "https://milagro.es/wp-json/wp/v2/posts?categories=17",
+      "officialEmploymentSourceUrl": "https://milagro.es/wp-json/wp/v2/posts?categories=17",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "milagro",
+        "milagro-ivap"
+      ],
+      "priorReview": "2026-12-21T09:04:32Z (municipal-document-verified-source-inaccessible; url https://milagro.es/tablon-de-anuncios-del-ayuntamiento/): The Navarra local-entity registry identifies Milagro as municipality code 1690000 and lists www.milagro.es (HTTP 200; SHA-256 fb3b97521c2db3578c127b4c002bcce618fe9a0d16444ea5eabf45ca6f6cdefe). Direct HTTPS requests to the municipal notice listing, the conserje post, and robots.txt on both bare and www hosts returned HTTP 403 (response SHA-256 5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10). The signed municipal announcement and bases PDF at https://milagro.es/wp-content/uploads/2026/03/20260305_20260304_Otros_Anuncio-y-bases-lista-conserje-2-2.pdf was directly retrieved (HTTP 200; 13 pages; SHA-256 f2c36d5b31ac4e6e537b7d413e5370a334eb6f23ad53a5796665c454afa045e6). It verifies a 2026 municipal temporary conserje candidate list by opposition, with Graduado Escolar/FP primer grado or equivalent and a 2026-03-20 13:00 application deadline, now closed. This list is not a verified number of permanent vacancies. The listing cannot be reliably monitored with the current access, so no scraper or catalogue record was added. Direct coverage remains pending; no absence of vacancies is inferred. HTTPS requests used the configured CA certificate. Coverage follow-up: the municipal notice index is search-indexed with a 3 July 2026 'Anuncio convocatoria oposición Peón Brigada de Obras y Bases', which the previous review did not mention, but direct HTTPS access to both the index and category still returned HTTP 403 (SHA-256 5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10); its official bases and call details could not be verified. Navarra's official employment-intermediation listing https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/18900 identifies a November 2026 temporary guitar-teacher offer by Ayuntamiento de Milagro and links municipal bases at https://milagro.sedelectronica.es/preview-document/8bac07c8-dd61-415d-8fb6-6a39dddff1b1/; that link returned HTTP 200 but a 'Página deshabilitada' page (SHA-256 d0d1121ada25bf982554c69043c8b5e643796c36bfb19db8c9fbf6579b6a9cf7), not the bases. No new scraper or catalogue record was added because neither call's official selection documents were accessible for verification. Direct coverage remains pending. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. Two previously missed reusable official sources are connected. The municipal WordPress notice-board category (id 17, slug tablon-de-anuncios-del-ayuntamiento) is now directly accessible over HTTPS: homepage https://milagro.es/ returned HTTP 200 (SHA-256 6ca285ea124ffa3933ee31a2771b03ec91d0fb8021ea9c7616f8943477c47417; the old 403 limit recorded on 2026-12-21 no longer applies) and robots.txt returned HTTP 200 (SHA-256 e5eb9162f1555390a9159b77f6c8010cf85c0ee27fafd1e5837b3e654a4846ab) and allows public pages except /wp-admin and a few plugin/upload paths. The notice-board page https://milagro.es/tablon-de-anuncios-del-ayuntamiento/ (HTTP 200; SHA-256 e29c46c44a11940db3197159d31421d86422678944d7ba12cfa4619704045a2e), its category page (HTTP 200; SHA-256 b85d45ed5a8e0ea601ea91866a877faff692e5c169b5609125a6925023da4b9a) and the WordPress REST API are public. The REST API reports 242 posts (latest 100 snapshot SHA-256 7284690be3971cf577c0dacb2a0ff11fa2de3a1dbb71b52dcf172608116b9179), 135 pages (latest 100 snapshot SHA-256 8c6c036307b392036bbea5c27801c87f5ec53a043766770a07c34a5688be9638) and 27 categories (SHA-256 ef86964585f6e3a92aa10ea2ecb945ac5ceb8595fdfe56b2789f1ecb8ff6fc44); category 17 has 60 notices (content snapshot SHA-256 9e2f9ad63d568bb2181c5fd4fa1a63c9012870a9659d646c70a4172e9a183755). The new recurring milagro scraper reads only category 17 posts from the latest 365 days (after cursor 2025-12-28 lists 5 posts, snapshot SHA-256 397f80ec300d06ecc53b8e7d69451e88be253011fbf426496c5dd508bed30914), filters municipal employment calls and rejects Mancomunidad de Servicios Sociales de las Villas de Arguedas, Valtierra, Villafranca, Milagro y Cadreita, Mancomunidad de Residuos de la Ribera Alta (MRSURAN), Mancomunidad de Mairaga, mancomunidades, agrupaciones, concejos and other separate entities, plus appointment/list/result/phase notices; it keeps linked official PDFs on milagro.es over HTTPS and verifies each by SHA-256. The current 365-day window yields two closed municipal calls verified from the listing: the 2026-07-03 Anuncio convocatoria oposición Peón Brigada de Obras y Bases (post content SHA-256 16d22c805167b44fb22cdf8135a533820f441d06acc9af470982824cb1f3f5af; 13-page official PDF https://milagro.es/wp-content/uploads/2026/07/20260702_Otros_Anuncio-convocatoria-lista-peon-brigada-y-bases-02.07.2026.pdf SHA-256 903f47b498b24b720d2009faaa297ff7df89f279e9e2146b70c2355560409bda, deadline 13:00 on 2026-07-13, level E, Certificado de Escolaridad or equivalent) and the 2026-03-06 Anuncio y Bases convocatoria mediante oposición Conserje (post content SHA-256 58702afd89a0f85f3f91f94205447f3f36b5aafd3ca33d3a485b9535de502341; 13-page official PDF https://milagro.es/wp-content/uploads/2026/03/20260305_20260304_Otros_Anuncio-y-bases-lista-conserje-2-2.pdf SHA-256 f2c36d5b31ac4e6e537b7d413e5370a334eb6f23ad53a5796665c454afa045e6, deadline 13:00 on 2026-03-20, level D, Graduado Escolar/FP primer grado or equivalent). Three older closed municipal calls from the same official category were also verified with their official PDFs: 2025-10-14 Oficial Administrativo temporary pool (post content SHA-256 e8f25215c903aec629f7b82d747facdc98f432c9b7693e3c9458e3b79d257961; announcement PDF SHA-256 3e63cda3fc47cdc5813286f0a59832d59bb1590320b0d35cb7c8fdc1c1e2eda2 and 11-page bases SHA-256 861ffb10d3fedea7e90263e8499a432a866ef67a2c13524f13abb68a5e071f2e; deadline 13:30 on 2025-10-22; level C, Bachillerato/FP segundo grado or equivalent), 2024-10-17 Limpieza de Instalaciones Municipales temporary pool (post content SHA-256 7923ca01104a1e3e042d8a357d0899b41493a015da62344c8fcd1af00c345d7b; announcement SHA-256 1e05d21b1c5389a0081ce36378c1a2c495bd955a91b077e812c2f8fe3b47c85d, 11-page bases SHA-256 04d259953f88bb7b33ffd515bc865307f2a0b2b8d5004e12b44c704ea25625a9 and 21-page manual SHA-256 7dc3120782e50a26426c5c8bf0e2259c6d4e5b426bb1b22eb6fc49a709945c82; deadline 13:30 on 2024-11-04; level E, Certificado de Escolaridad or equivalent) and 2024-05-03 Profesores Escuela de Música pool (post content SHA-256 e1aa0e75834714a1b85ca5f762bfe259275fa8e55a4011a93c0a57707834a43a; announcement SHA-256 c2f7423c8ff03f99b126e96f4f61f6646e851c306219c83bfbfb829916c3519b and 10-page bases SHA-256 6314674d280a157114f04b431820d46651a101963477736e90f8ff4523497698; ten business days from publication, not converted to an absolute date). The municipal scraper is registered in scripts/recurring-sources.ts and tested in tests/milagro.test.ts; it covers future notice-board posts assigned to category 17, not older archive items outside 365 days, the electronic notice board, or calls published only in BON, IVAP or BOE. A second previously missed reusable listing is the official IVAP public-employment search filtered by eight exact sponsor labels (MILAGRO, AYUNTAMIENTO DE MILAGRO, MILAGROKO UDALA, UDALA DE MILAGRO, MILAGRO / MILAGRO, MILAGRO/MILAGRO, AYUNTAMIENTO DE MILAGRO / MILAGRO and AYUNTAMIENTO DE MILAGRO/MILAGRO). Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 9a52db08abe9aecad00604a4eb6e910ec618b36ae23309f31ca339eba6cc517e, main all-time SHA-256 a343b8bfd1bcff3ae484cbc1234d29df59189b3acef6f38b883a5df62d381eec); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring milagro-ivap source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Milagro or Milagroko Udala identity, rejects Mancomunidad de Servicios Sociales de las Villas de Arguedas, Valtierra, Villafranca, Milagro y Cadreita, Mancomunidad de Residuos de la Ribera Alta (MRSURAN), Mancomunidad de Mairaga, Arguedas, Valtierra, Villafranca, Cadreita, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and tested in tests/milagro.test.ts, and covers only future IVAP-published calls under those eight exact sponsor labels. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains zero rows mentioning Milagro. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 119 notices for organizer MILAGRO across six pages (first-page sampled organizer SHA-256 d3d72d628abbca88a58c0ee4e045747e7253e8fd5fb0ad78a0861c505deb4982) and 14 notices for title MILAGRO (sampled title SHA-256 4914f27ae2c3fba08140b29f15b3d882935bafd4539076662fa63c8e50ea5b79). Two 2026 municipal selection calls published in BON are verified there: BON 2026/185/11 (published 17 September 2026; notice code L2611626; page SHA-256 e2e11641ea3e19ab398ea5ee86a3c0f22d7741d289c21079fd4388ef3249e2f4) publishes Resolution 2026-0393 of 27 August 2026 approving bases for one permanent laboural (laboral fijo) plaza de limpieza instalaciones municipales, full-time, level E, Certificado de Escolaridad or equivalent, concurso-oposición open turn, 20 natural days from the day after BON publication, with eight-topic temario and application via municipal electronic office; its application period is closed as of review. BON 2026/36/21 (published 19 February 2026; notice code L2601685; page SHA-256 ad92c21b9ddcb83683960a13a7df40706f45da6f4b5cb204625a7bced820c33d) publishes Resolution 2026-0055 of 4 February 2026 for one funcionarial plaza de oficial de mantenimiento generales, full-time, level D, Graduado Escolar/FP primer grado or equivalent, B driving licence, 30 natural days from the day after BON publication, with 15-topic temario and temporary lists; provisional and definitive admitted lists were published in BON 2026/73/16 (L2604666) and BON 2026/100/10 (L2607162), the proposal of appointment in BON 2026/159/20 (13 August 2026; L2610017), and the appointment in BON 2026/180/44 (L2611637), so this process is closed. Other organizer results are the 2026 OEP (BON 2026/166/12; L2611023, not a selection call), phase notices for those processes, the 2026/138/29 appeal notice about official-administrativo lists (L2609502, not a new call), earlier 2024-2025 municipal selection processes, and notices of the separate Mancomunidad de Servicios Sociales de las Villas de Arguedas, Valtierra, Villafranca, Milagro y Cadreita. BON pages carry dynamic tokens; SHA-256 values are sampled snapshots. The municipal electronic-office host https://milagro.sedelectronica.es/ has robots.txt (HTTP 200; SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) allowing only /, /info and /info.0 while disallowing the rest, including the notice board; the board was not crawled and the signed municipal PDFs were instead read directly from the public municipal site. The prior 2026-12-21 review (including the previously verified 2026 Conserje PDF, the indexed 2026 Peón notice and the SNE Intermediación/empleo/18900 guitar-teacher offer with disabled municipal preview-document page) is preserved in priorReview. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Milagro as simple municipality 1690000, non-Basque-speaking, Olite merindad, NIF P3116900F, 3,628 inhabitants, C/Joaquín Corti 1, 31320, phone 948861005, email ayuntamiento@milagro.es and www.milagro.es; the IDECAL local-entity detail returned HTTP 200 (SHA-256 159ba435a07d1fb87377148fd5d5cb0cda8dda63fb1f93bef02f896faed91f3b) and confirms the municipality. Milagro becomes connected-partial: the two new scrapers cover future category-17 municipal notice-board calls in the 365-day window and future IVAP calls under eight exact sponsor labels, not the full municipal archive, the electronic notice board, BON/BOE-only calls, or complete municipal employment coverage, and absence of vacancies is not inferred.",
+      "municipalHomepageUrl": "https://milagro.es/",
+      "municipalHomepageSha256": "6ca285ea124ffa3933ee31a2771b03ec91d0fb8021ea9c7616f8943477c47417",
+      "municipalHomepageOutcome": "http-200-https-accessible-2026-12-28",
+      "municipalRobotsUrl": "https://milagro.es/robots.txt",
+      "municipalRobotsHttpStatus": 200,
+      "municipalRobotsSha256": "e5eb9162f1555390a9159b77f6c8010cf85c0ee27fafd1e5837b3e654a4846ab",
+      "municipalNoticeBoardUrl": "https://milagro.es/tablon-de-anuncios-del-ayuntamiento/",
+      "municipalNoticeBoardSha256": "e29c46c44a11940db3197159d31421d86422678944d7ba12cfa4619704045a2e",
+      "municipalNoticeCategoryUrl": "https://milagro.es/category/avisos-del-ayuntamiento/tablon-de-anuncios-del-ayuntamiento/",
+      "municipalNoticeCategorySha256": "b85d45ed5a8e0ea601ea91866a877faff692e5c169b5609125a6925023da4b9a",
+      "municipalPostsApiUrl": "https://milagro.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "7284690be3971cf577c0dacb2a0ff11fa2de3a1dbb71b52dcf172608116b9179",
+      "municipalPostCount": 242,
+      "municipalLatestPostCount": 100,
+      "municipalPagesApiUrl": "https://milagro.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "8c6c036307b392036bbea5c27801c87f5ec53a043766770a07c34a5688be9638",
+      "municipalPageCount": 135,
+      "municipalCategoriesApiUrl": "https://milagro.es/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "ef86964585f6e3a92aa10ea2ecb945ac5ceb8595fdfe56b2789f1ecb8ff6fc44",
+      "municipalCategoryCount": 27,
+      "municipalNoticeCategoryId": 17,
+      "municipalNoticePostsApiUrl": "https://milagro.es/wp-json/wp/v2/posts?categories=17&per_page=100&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "municipalNoticePostsApiSha256": "9e2f9ad63d568bb2181c5fd4fa1a63c9012870a9659d646c70a4172e9a183755",
+      "municipalNoticeCount": 60,
+      "listingWindowDays": 365,
+      "listingSnapshotUrl": "https://milagro.es/wp-json/wp/v2/posts?categories=17&after=2025-12-28T00%3A00%3A00.000Z&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "listingSnapshotSha256": "397f80ec300d06ecc53b8e7d69451e88be253011fbf426496c5dd508bed30914",
+      "listingSnapshotCount": 5,
+      "verifiedCalls": [
+        {
+          "title": "Anuncio convocatoria oposición Peón Brigada de Obras y Bases",
+          "url": "https://milagro.es/anuncio-convocatoria-oposicion-peon-brigada-de-obras-y-bases/",
+          "publishedAt": "2026-07-03T09:26:57",
+          "postContentSha256": "16d22c805167b44fb22cdf8135a533820f441d06acc9af470982824cb1f3f5af",
+          "deadline": "2026-07-13",
+          "status": "Cerrada",
+          "documentUrl": "https://milagro.es/wp-content/uploads/2026/07/20260702_Otros_Anuncio-convocatoria-lista-peon-brigada-y-bases-02.07.2026.pdf",
+          "documentSha256": "903f47b498b24b720d2009faaa297ff7df89f279e9e2146b70c2355560409bda",
+          "documentPages": 13,
+          "note": "Official municipal notice published 3 July 2026 and signed bases dated 2 July 2026: oposición call to create a temporary candidate pool for Peón Brigada de Obras at Ayuntamiento de Milagro, not a verified permanent-vacancy count. Level E, Certificado de Escolaridad or equivalent, and applications at municipal offices, other registries or electronic registry until 13:00 on 13 July 2026; the combined 13-page call and bases include the exam temario. Deadline is closed as of review."
+        },
+        {
+          "title": "Anuncio y Bases convocatoria mediante oposición Conserje",
+          "url": "https://milagro.es/anuncio-y-bases-convocatoria-mediante-oposicion-conserje/",
+          "publishedAt": "2026-03-06T10:34:36",
+          "postContentSha256": "58702afd89a0f85f3f91f94205447f3f36b5aafd3ca33d3a485b9535de502341",
+          "deadline": "2026-03-20",
+          "status": "Cerrada",
+          "documentUrl": "https://milagro.es/wp-content/uploads/2026/03/20260305_20260304_Otros_Anuncio-y-bases-lista-conserje-2-2.pdf",
+          "documentSha256": "f2c36d5b31ac4e6e537b7d413e5370a334eb6f23ad53a5796665c454afa045e6",
+          "documentPages": 13,
+          "note": "Official municipal notice published 6 March 2026 and signed call/bases dated 4 March 2026: oposición call to create a temporary candidate pool for Conserje at Ayuntamiento de Milagro, not a verified permanent-vacancy count. Level D, Graduado Escolar/FP primer grado or equivalent, applications until 13:00 on 20 March 2026; the combined 13-page PDF contains the call, bases and nine-topic temario. Deadline is closed as of review."
+        },
+        {
+          "title": "Anuncio y Bases para la constitución de una relación de aspirantes para cubrir, de forma temporal y en orden a las necesidades que se produzcan, el puesto de Oficial Administrativo en el Ayuntamiento de Milagro.",
+          "url": "https://milagro.es/anuncio-y-bases-para-la-constitucion-de-una-relacion-de-aspirantes-para-cubrir-de-forma-temporal-y-en-orden-a-las-necesidades-que-se-produzcan-el-puesto-de-oficial-administrativo-en-el-ayuntamiento/",
+          "publishedAt": "2025-10-14T14:11:56",
+          "postContentSha256": "e8f25215c903aec629f7b82d747facdc98f432c9b7693e3c9458e3b79d257961",
+          "deadline": "2025-10-22",
+          "status": "Cerrada",
+          "documents": [
+            {
+              "url": "https://milagro.es/wp-content/uploads/2025/10/20251014_Publicacion_Anuncio-convocatoria-Oficial-Administrativo.pdf",
+              "kind": "bases",
+              "sha256": "3e63cda3fc47cdc5813286f0a59832d59bb1590320b0d35cb7c8fdc1c1e2eda2",
+              "pages": 1
+            },
+            {
+              "url": "https://milagro.es/wp-content/uploads/2025/10/20251014_Otros_BASES-lista-oficial-administrativo-8.pdf",
+              "kind": "bases",
+              "sha256": "861ffb10d3fedea7e90263e8499a432a866ef67a2c13524f13abb68a5e071f2e",
+              "pages": 11
+            }
+          ],
+          "note": "Official notice and bases dated 14 October 2025 for an oposición-created temporary candidate pool for Oficial Administrativo, level C, Bachillerato/FP de Segundo Grado or equivalent; applications until 13:30 on 22 October 2025. Later posts on 23 and 29 October 2025 publish provisional and definitive admitted/excluded lists and examination date; closed as of review."
+        },
+        {
+          "title": "Anuncio convocatoria puesto limpieza instalaciones municipales",
+          "url": "https://milagro.es/anuncio-convocatoria-puesto-limpieza-instalaciones-municipales/",
+          "publishedAt": "2024-10-17T16:36:22",
+          "postContentSha256": "7923ca01104a1e3e042d8a357d0899b41493a015da62344c8fcd1af00c345d7b",
+          "deadline": "2024-11-04",
+          "status": "Cerrada",
+          "documents": [
+            {
+              "url": "https://milagro.es/wp-content/uploads/2024/10/20241017_Publicacion_Anuncio-convocatoria-Limpieza-instalaciones-municipales-17.10.2024-5.pdf",
+              "kind": "bases",
+              "sha256": "1e05d21b1c5389a0081ce36378c1a2c495bd955a91b077e812c2f8fe3b47c85d",
+              "pages": 1
+            },
+            {
+              "url": "https://milagro.es/wp-content/uploads/2024/10/20241016_Otros_BASES-contratacion-temporal-puesto-de-limpieza-2.pdf",
+              "kind": "bases",
+              "sha256": "04d259953f88bb7b33ffd515bc865307f2a0b2b8d5004e12b44c704ea25625a9",
+              "pages": 11
+            },
+            {
+              "url": "https://milagro.es/wp-content/uploads/2024/10/20241017_Otros_Manual-final-sobre-generalidades-de-limpieza-municipal-PDF-4.pdf",
+              "kind": "guia",
+              "sha256": "7dc3120782e50a26426c5c8bf0e2259c6d4e5b426bb1b22eb6fc49a709945c82",
+              "pages": 21
+            }
+          ],
+          "note": "Official notice published 17 October 2024 with signed bases dated 16 October 2024: oposición call to create a temporary candidate pool for Limpieza de Instalaciones Municipales, level E, Certificado de Escolaridad or equivalent; bases set the application deadline at 13:30 on 4 November 2024. The post also links the 21-page general cleaning manual; later November 2024 posts publish admitted/excluded lists and examination date. Closed as of review."
+        },
+        {
+          "title": "CONVOCATORIA LISTA CONTRATACIÓN TEMPORAL PROFESORES ESCUELA MÚSICA",
+          "url": "https://milagro.es/convocatoria-lista-contratacion-temporal-profesores-escuela-musica/",
+          "publishedAt": "2024-05-03T12:10:12",
+          "postContentSha256": "e1aa0e75834714a1b85ca5f762bfe259275fa8e55a4011a93c0a57707834a43a",
+          "deadline": null,
+          "status": "Cerrada",
+          "documents": [
+            {
+              "url": "https://milagro.es/wp-content/uploads/2024/05/Anuncio-convocatoria-Profesores-Escuela-de-Musica.pdf",
+              "kind": "bases",
+              "sha256": "c2f7423c8ff03f99b126e96f4f61f6646e851c306219c83bfbfb829916c359b",
+              "pages": 1
+            },
+            {
+              "url": "https://milagro.es/wp-content/uploads/2024/05/20240426_Otros_BASES-contratacion-temporal-Escuela-de-Musica-Milagro-2.pdf",
+              "kind": "bases",
+              "sha256": "6314674d280a157114f04b431820d46651a101963477736e90f8ff4523497698",
+              "pages": 10
+            }
+          ],
+          "note": "Official notice dated 3 May 2024 and bases dated 26 April 2024: concurso-oposición candidate pool for music-school teachers in guitarra, piano, gaita, saxofón, percusión, clarinete, trombón, trompeta and flauta, level B, with ten business days from publication for applications. The relative deadline is not converted to an absolute date; historical process closed."
+        }
+      ],
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "9a52db08abe9aecad00604a4eb6e910ec618b36ae23309f31ca339eba6cc517e",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "a343b8bfd1bcff3ae484cbc1234d29df59189b3acef6f38b883a5df62d381eec",
+      "ivapSearchVariants": [
+        {
+          "label": "MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9a52db08abe9aecad00604a4eb6e910ec618b36ae23309f31ca339eba6cc517e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a343b8bfd1bcff3ae484cbc1234d29df59189b3acef6f38b883a5df62d381eec",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d172a54054b7643eb1b7fdd378c18eb91427c95ddc2f7046a9f3ae9b8c3fedb5",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "af689a24be7cf21cf75604450e5711f9b4eb0812b45935dbd78358674dd7c3b3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MILAGROKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGROKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ff50efd2c2f59b5de6e875dfcfa06c9d21e115d38c9b1871460b5b0ce5a555e4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGROKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3e5d2940b3fd49949110d8c05d29aa0d781042da0e442c814f192fa74b161ca2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b6dc27d20a4a21125f18dc6260978aebbbc085b60da28825980cdb2789632b86",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20MILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0c68de791aa4ac2f608824d9ab897202ca02a114cbcbf2a73aea56a05b72c9b5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MILAGRO / MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO%20%2F%20MILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "333fd2ebea35e7e51cb410acde23b07d82d3f159ddfe6e94793b867f0330425c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO%20%2F%20MILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6b4a8aa428f5678ff69aa3eb9aa531b64d717e3ddf3aca8ca9fa147350172738",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "MILAGRO/MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO%2FMILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "17913dc4c3b0bd6948bdc918c6864e3b4461c3cc21598fb857ecda6fce439c6d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MILAGRO%2FMILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "23c7705d1e9088879b15b29e148fb8fec7a171956223b3cb47c9906a8b6b260d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MILAGRO / MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MILAGRO%20%2F%20MILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c04f2972fcc8ad9dfc424fe986a1c5003d0d5e7dcb740e56f7a07308c5aacce1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MILAGRO%20%2F%20MILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c2eb5105490ad6930b6b347ba803591b1bccadb36eb6d271dc89751f28e1a3f1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE MILAGRO/MILAGRO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MILAGRO%2FMILAGRO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "4e1bd913ecc1e86e2dccdb68ad1899d5d283ebe3fcdee3d78a033a220916283d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20MILAGRO%2FMILAGRO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "784b3e3c0559f6ffcd6fdbade74620329f9d553c39f8aedff80e0ebf86e72a90",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 119,
+        "municipalTitleResults": 14,
+        "organoSearchSha256": "d3d72d628abbca88a58c0ee4e045747e7253e8fd5fb0ad78a0861c505deb4982",
+        "titleSearchSha256": "4914f27ae2c3fba08140b29f15b3d882935bafd4539076662fa63c8e50ea5b79",
+        "municipalOrganoNotices": [
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/185/11",
+            "sha256": "e2e11641ea3e19ab398ea5ee86a3c0f22d7741d289c21079fd4388ef3249e2f4",
+            "noticeCode": "L2611626",
+            "note": "Published 17 September 2026; Resolution 2026-0393 of 27 August 2026 approving bases for one permanent laboural plaza de limpieza instalaciones municipales, full-time, level E, Certificado de Escolaridad or equivalent, concurso-oposición open turn, 20 natural days from the day after BON publication, eight-topic temario. Application period closed as of review; no later appointment notice was present in the sampled search."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/180/44",
+            "sha256": "4f86cdc6ac5fd5ef83fe6f56c25e0d97bdf3945ba486bf3259d2d11aa6faaa42",
+            "noticeCode": "L2611637",
+            "note": "Published September 2026; appointment of Ion Gallardo Gonzalez as funcionario oficial de mantenimiento generales (level D) following the call published in BON 36 of 19 February 2026; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/166/12",
+            "sha256": "4b9a024bde773c37910072013f565eb1ec1e46b07a1d01006d8a8feff722513c",
+            "noticeCode": "L2611023",
+            "note": "Published 24 August 2026; Resolucion 2026-0367 of 7 August 2026 approving the 2026 oferta publica de empleo, not an open selection call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/159/20",
+            "sha256": "6a561465ebace7fda8a1a9c4a8b9e0bb249d8dfaccd1f54009f8032ad1396e8a",
+            "noticeCode": "L2610017",
+            "note": "Published 13 August 2026; proposal of appointment for oficial de mantenimiento generales; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/138/29",
+            "sha256": "1beead6aebf9ad22406831c885ce38e07695e5b6d88b900dedc1d8731ad9bf29",
+            "noticeCode": "L2609502",
+            "note": "Published 16 July 2026; notice of an appeal against the 25 November 2025 resolution on official-administrativo lists and temporary contracts; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/100/10",
+            "sha256": "773b97ebd42fbc52e3d3258d653c80b7364184b2c63550cfdc04115f7d516ce3",
+            "noticeCode": "L2607162",
+            "note": "Published 25 May 2026; definitive admitted/excluded list and first-exam date for oficial de mantenimiento generales; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/73/16",
+            "sha256": "2faaf787a351519e855b930db41ac14da4df34ffde938cc2d6b052b1f246df1e",
+            "noticeCode": "L2604666",
+            "note": "Published 16 April 2026; provisional admitted/excluded list for oficial de mantenimiento generales; not a new call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/36/21",
+            "sha256": "ad92c21b9ddcb83683960a13a7df40706f45da6f4b5cb204625a7bced820c33d",
+            "noticeCode": "L2601685",
+            "note": "Published 19 February 2026; Resolution 2026-0055 of 4 February 2026 approving bases for one funcionarial plaza de oficial de mantenimiento generales, full-time, level D, Graduado Escolar/FP primer grado or equivalent, B driving licence, 30 natural days from the day after BON publication, 15-topic temario; closed and appointment published later."
+          }
+        ],
+        "municipalTitleNotices": [
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/243/20",
+            "note": "Resolucion 513/2022 of 23 November 2022 approving the extraordinary estabilizacion concurso-oposicion call; historical closed call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/243/21",
+            "note": "Resolucion 514/2022 of 23 November 2022 approving the extraordinary estabilizacion concurso de meritos call; historical closed call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/17/54",
+            "note": "Convocatoria for one permanent laboural Auxiliar Administrativo post; historical closed call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/37/31",
+            "note": "Definitive admitted/excluded list for the 2009 Auxiliar Administrativo call; not a new call."
+          }
+        ],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The organizer search for MILAGRO returned 119 historical notices across six pages, mostly historical selection calls, phase notices, 2024-2025 processes, plantilla organica notices and separate Mancomunidad de Servicios Sociales de las Villas de Arguedas, Valtierra, Villafranca, Milagro y Cadreita notices; the 2026 municipal selection calls 2026/185/11 (closed application period) and 2026/36/21 (closed with appointment 2026/180/44) were verified. The title search returned 14 notices including the 2022 extraordinary estabilizacion calls and older historical Milagro calls, none current."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1690000",
+      "directorySha256": "159ba435a07d1fb87377148fd5d5cb0cda8dda63fb1f93bef02f896faed91f3b",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalSedeUrl": "https://milagro.sedelectronica.es/",
+      "municipalSedeRobotsUrl": "https://milagro.sedelectronica.es/robots.txt",
+      "municipalSedeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "municipalSedeRobotsNote": "robots.txt allows only /, /info and /info.0 and disallows the rest, including the notice board and signed-document paths; / redirects in a loop and the notice board was not crawled."
+    },
+    "officialEmploymentUrl": "https://milagro.es/wp-json/wp/v2/posts?categories=17",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-170",
