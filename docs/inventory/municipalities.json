@@ -21228,16 +21228,17 @@
     "name": "METAUTEN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31168",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "metauten"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Direktorioko udal-webgunea ezin izan da eskuratu; egoitza elektronikoaren iragarki-taula robots.txt arauek baztertzen dute. Metautengo Udalaren zuzeneko enplegu-estaldura pending dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Metauten udalerrirako hamar babesle-izen zehatzekin (METAUTEN, AYUNTAMIENTO DE METAUTEN, AYUNTAMIENTO DEL DISTRITO DE METAUTEN, DISTRITO DE METAUTEN, METAUTENGO UDALA, UDALA DE METAUTEN, METAUTEN / METAUTEN, METAUTEN/METAUTEN, AYUNTAMIENTO DE METAUTEN / METAUTEN eta AYUNTAMIENTO DE METAUTEN/METAUTEN); hamar kontsulta aktiboek eta hamar denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak hiru erregistro historiko ditu udalerriarentzat (2021eko oficial administratiboarena, 2015eko oficial administratibo a media jornadarena eta 2014ko Juez de Paz y sustituto de Metauten deialdi historikoa), IVAPen edo Gazteaukeran, datu-XMLean eta BONeko 2021/129/24, 2015/148/8 eta 2014/49/24 iragarkietan egiaztatuak; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzailearen eremuak zortzi iragarki historiko itzuli zituen (2021eko deialdia, zuzenketa eta onartu/kanporatu zerrenda, 2015eko deialdia eta 2004-2008ko lau plantilla organikoko iragarki), eta izenburuaren eremuak zero; 2014ko Juez de Paz iragarkia 2.2 atalean dago. Udal webgunea HTTP bidez soilik da eskuragarri (https www.metauten.es huts egiten du); WordPressen 'Empleo público' kategorian 18 ohar historiko daude, zenbait erakunde bereizietakoak eta azkena 2026-12-23ko Juez de Paz kargu publikorako deialdia, ez langileak hautatzeko deialdia; ez da udal-webguneko scraperrik gehitu. `metauten` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Metauten"
     ],
@@ -21251,10 +21252,305 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-01T19:53:12Z",
-      "url": "https://metauten.sedipualba.es/default.aspx",
-      "outcome": "no-municipal-call-verified",
-      "note": "The Navarra local-entity registry identifies Metauten (code 1680000) and lists www.metauten.es. Direct HTTPS requests to www.metauten.es were reset and to metauten.es returned proxy HTTP 502. The public Sedipualb@ landing page identifies METAUTEN - P3116800H (HTTP 200) and displayed a 2026 calendar bando, not a selection call. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios; no board content was used. No accessible current municipal call with official selection documents was verified. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "metauten"
+      ],
+      "priorReview": "2026-12-01T19:53:12Z (no-municipal-call-verified; url https://metauten.sedipualba.es/default.aspx): The Navarra local-entity registry identifies Metauten (code 1680000) and lists www.metauten.es. Direct HTTPS requests to www.metauten.es were reset and to metauten.es returned proxy HTTP 502. The public Sedipualb@ landing page identifies METAUTEN - P3116800H (HTTP 200) and displayed a 2026 calendar bando, not a selection call. Its robots.txt (HTTP 200; SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) disallows /tablondeanuncios; no board content was used. No accessible current municipal call with official selection documents was verified. No scraper or catalogue record was added; direct coverage remains pending and absence of vacancies is not inferred. HTTPS requests used the configured CA certificate.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by ten exact sponsor labels METAUTEN, AYUNTAMIENTO DE METAUTEN, AYUNTAMIENTO DEL DISTRITO DE METAUTEN, DISTRITO DE METAUTEN, METAUTENGO UDALA, UDALA DE METAUTEN, METAUTEN / METAUTEN, METAUTEN/METAUTEN, AYUNTAMIENTO DE METAUTEN / METAUTEN and AYUNTAMIENTO DE METAUTEN/METAUTEN. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 c2e543ee86e9c596425b5cb211d5fb8e1ba883754b5fbfa5586e38a8f78c50f8, main all-time SHA-256 1a938d8459569f655aefe5d3f548278476abd07ee980d59e76620369566eb79e); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring metauten source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Metauten, Ayuntamiento del Distrito de Metauten, Distrito de Metauten or Metautengo Udala identity, rejects Mancomunidad de Montejurra, Mancomunidad de Servicios Sociales Ancín-Améscoa, SERTECMA S.L., the Arteaga, Ganuza, Metauten, Ollobarren, Ollogoyen and Zufía concejos, mancomunidades, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/metauten.test.ts, and covers only future IVAP-published calls under those ten exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains three historical rows for the council: \"Oficial administrativo/a en el Ayuntamiento de Metauten\" (sponsor Ayuntamiento de Metauten, catalog window 04/06/2021-03/07/2021; Gazteaukera detail HTTP 200 SHA-256 c1d9ae727e3b00b46592a4a312f7120592013ae139ced69d959df255419e344e, data XML HTTP 200 SHA-256 a603d81b6a2da6f540dd717cde6141cc6670667cfb278b8d310e8971baada606, BON 2021/129/24 HTTP 200 sampled SHA-256 e999fed63e3c1c94b1798c3bfa18c8f92e3d5ed6186e71365fdbca8825e5c510, notice code L2108071, published 3 June 2021, Resolución of 10 May 2021 for one temporary oficial administrativo post at 60% jornada by oposición, bachiller/FP segundo grado or equivalent, 30 natural days from the day after BON publication; correction BON 2021/140/23 code L2109486 and admitted/excluded list BON 2021/176/13 code L2111199); \"Un puesto de trabajo de oficial administrativo a media jornada.\" (sponsor METAUTEN, catalog window 01/08/2015-20/08/2015; IVAP detail HTTP 200 SHA-256 06963fdcd323f27d046339aba475aa41317f0e73b593c351a8465498e03b6bfd, data XML HTTP 200 SHA-256 2b6a72cb38ed14e22f455874629613b80d7f757c21f01897c5943ee81aca1eb3, BON 2015/148/8 HTTP 200 sampled SHA-256 7f13894bf51bd6e6626d678d601783f4d451397713fe02d18740455389c32bcd, code L1510060, published 31 July 2015, Resolución de alcaldía 25 of 29 June 2015, one temporary laboral official administrativo post at half jornada by concurso-oposición, bachiller or equivalent, 20 natural days from the day after BON publication, with ten published topics) and \"Vacante de Juez de Paz y sustituto de Metauten.\" (sponsor METAUTEN, catalog window 13/03/2014-29/03/2014; IVAP detail HTTP 200 SHA-256 773b7327bfbb93bf2a42ac88f716a0ee6468d3fa02eac597ce7e5d45d56d3f89, data XML HTTP 200 SHA-256 4c1278769e25acd4fab9e10ceb947b8c34155fe1fc09faa2012cd5ab9a102be7, BON 2014/49/24 HTTP 200 sampled SHA-256 72a0daf5bca21bfe90b4827a670094580173f7b71b9e2aa1813c8fff8c08ec78, code L1403381, published 12 March 2014, section 2.2, signed 26 February 2014 by Alcalde Juan Miguel Zudaire Landa, two Juez de Paz titular/sustituto vacancies, fifteen business days from BON publication for applications at municipal offices). All three records are historical and closed; no catalogue fixture is added. The open-data catalogue returned no separate-entity row containing Metauten. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 8 historical notices for organizer METAUTEN (sampled organizer SHA-256 5f64aacf007d24d13cef6e0faed1a3389933f32527f5ed35d1311e81bac05ee1; sampled title search SHA-256 9c13975d5c7260a827960bbd30dd458c077334dc06744b6aa5bb0ab23dfff3d5 returned 0 results): the 2021 call, correction and admitted/excluded list, the 2015 call, and four historical plantilla orgánica notices (2008/48/50 L0804634, 2007/30/67 L0702967, 2005/64/45 L0511772, 2004/65/41 L0406844), none a current municipal selection call. The 2014 Juez de Paz notice is in BON section 2.2 and outside that classification search. BON pages carry dynamic tokens; SHA-256 values are sampled snapshots. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Metauten as composite municipality 1680000, mixed linguistic zone, Estella merindad, NIF P3116800H, 262 inhabitants, address Carretera de Ganuza km 1, 31241, phone 948540139, email ayuntamiento@metauten.es and website www.metauten.es, and separately lists the Arteaga 1680100, Ganuza 1680200, Metauten 1680300, Ollobarren 1680400, Ollogoyen 1680500 and Zufía 1680600 concejos. The IDECAL local-entity detail page returned HTTP 200 (SHA-256 5aca50d947b519b9fa1751eef8f148d8b62a90d4ac6cb31e577596221571fc88) and confirms Metauten as a composite municipality with the same NIF, phone, address, email and website (263 inhabitants in the IDECAL snapshot). On 2026-12-28 the municipal WordPress site is reachable over plain HTTP: http://www.metauten.es/ returned HTTP 200 (SHA-256 8f8967a6a645969a1b727c5f897af481acfaee5d92159ee030a45a103c2b68fa) and identifies Ayuntamiento de Metauten, while https://www.metauten.es/ still failed (connection reset through the proxy and timeout without proxy); http://www.metauten.es/robots.txt returned HTTP 200 (SHA-256 e3ac2d1501f44d96327529a7ca2364eb8c79f92bf37564d420381b4860b6d9a5) and allows public crawling. Its WordPress posts API returned HTTP 200 with 100 latest of 223 posts (SHA-256 55c46de864c4d690e6a72e55c6ec65cf23a414031a102eb22a609f20c005ea68), pages API 43 pages (SHA-256 4ca2fe616084dff1ccd09122c58ff63ca5dd0a0df6c3be5797defcd92a8b6730) and categories API 8 categories (SHA-256 05c1b69b94d0020a213f75c4c17316eec1d55a6a90122bcf03ce34104915eec8). The 'Empleo público' category (http://www.metauten.es/category/empleo/; HTTP 200 SHA-256 76c94cf579455a1d9ecd5914227c0436d2a12bdf5f32c70f600aba7869e1a98e; category posts API 18 notices, HTTP 200 SHA-256 e9be91a386e4bd08ca3e77decb5ab49b17497613bd5a440ac758b911506c4109) contains historical municipal notices (2020 temporary unemployed person contract, 2017 and 2016 bandos, and the 2015 official administrativo process) mixed with notices for separate bodies (Mancomunidad de Montejurra, Mancomunidad de Servicios Sociales Ancín-Améscoa, SERTECMA S.L.); its newest item is the 2026-12-23 post on filling the Juez de Paz public-office vacancy (post API HTTP 200 SHA-256 f47f5dcb076978de9d3199ba2822fbbbe75be242ad10e06b5a91ae96354bf453; signed bando PDF HTTP 200 SHA-256 75907ee1306b857d4f77ddd4d967812cc95d1ad96fbfce5a5124ed0aa6dd8a1b), not a municipal staff selection call. Because the municipal site is HTTP-only and its employment archive mixes separate bodies, no municipal-website scraper is added; complete municipal employment coverage is not established. The electronic-office landing page https://metauten.sedipualba.es/default.aspx returned HTTP 200 (SHA-256 c4ba730fe7a145831edab821f0217f6ff514ca10186a5670f71978c5f62101cf) and identifies METAUTEN - P3116800H, displaying a 21/12/2026 BANDO ELECCION JUEZ DE PAZ and a 01/12/2026 BANDO CALENDARIO 2026, not a staff selection call; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the notice board was not crawled. The Navarra SNE Intermediación Laboral portal home and offer listing returned HTTP 200 (SHA-256 dad54fae597b7bec13853bf91f2b3f7c8bbbec4ac9c6d1d7e647c498f42206b9 and fe661005ff63ebe8ea6eafb4c5bb0de5e253e63e0c33a35190fe878c9f34824c); its ASP.NET listing is not Metauten-specific and empleo/168 returned a not-available page (HTTP 200 SHA-256 0291a16202d460c22493f527e89e594f77780f4206e758480f8713c321bc6f98), so no Metauten-specific call was verified there. The prior 2026-12-01 review is preserved in priorReview. Metauten becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "c2e543ee86e9c596425b5cb211d5fb8e1ba883754b5fbfa5586e38a8f78c50f8",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "1a938d8459569f655aefe5d3f548278476abd07ee980d59e76620369566eb79e",
+      "ivapSearchVariants": [
+        {
+          "label": "METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c2e543ee86e9c596425b5cb211d5fb8e1ba883754b5fbfa5586e38a8f78c50f8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1a938d8459569f655aefe5d3f548278476abd07ee980d59e76620369566eb79e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ae9c3821bde8575aaa02ca416b5807b74e721a85cb89b0704acb3e1fd0cd109e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "77b55977fd95f96dc3a90174906d58d1545c277c965bb30631aad174e5c22fa4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DEL DISTRITO DE METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DEL%20DISTRITO%20DE%20METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5cf28ceffe563638532580805dee5d62f829c9a0f60567868e22625992dd16c3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DEL%20DISTRITO%20DE%20METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6717c7ba3d9f5be0f7b0dc72c678c17ad4ff9b96f8ccb61edb6399827e8355ca",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "DISTRITO DE METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DISTRITO%20DE%20METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2dd8f8909ec06ed56620b4028a39ddec01e8c8b06cb532c1a8cc63307949586c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.DISTRITO%20DE%20METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "82d69ef70850462630126d6d5063189a64aeb20a77248856b68db01d95b9d3f8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "METAUTENGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTENGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "43026611e8ac2fc9a1058a5974cc2057f62e14c67a313b26fbb6921fda0ccb62",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTENGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cd471cabf4a0316591b9eb510dbddc9b7abb386e95367ebd48f41b4e6c847720",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "30ca86e8ef38b719442879b2fa6bd2298437cefa79db0fd2fabe820922e96742",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "10f3e68ca04159bb426d9ff3ef59eff6ab26f78c058f98d14a35b2280250e38f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "METAUTEN / METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN%20%2F%20METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "09c3ebd423c2be6db17767f46b787e560178072c49b3af75a68229da4e56d812",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN%20%2F%20METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "07c0c5f75f8b2df7d6c68a5d2ff27c6baf98f0094ad695b6f550d105340f0bfa",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "METAUTEN/METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN%2FMETAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e679edfca3670dcb47badb54fbeae9b60c8280881115686706b947dae94a707f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN%2FMETAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b3eb414ec468d774bddeb69bd23754984ff3a4739c139637861b008fa5abb827",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE METAUTEN / METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20METAUTEN%20%2F%20METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "3454fa3809e23d5bc11d9f43874479d0290f35567c766dcac228f3e6a6b17a92",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20METAUTEN%20%2F%20METAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2c9d7371c99de13dbb4a5ba940c233cec9b1d032d9ff472e479b9b012f8d592b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE METAUTEN/METAUTEN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20METAUTEN%2FMETAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "386d267036d515b5f9662494e88e1c397c8e06b4fdf3643f0204c14ae86f4c9f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20METAUTEN%2FMETAUTEN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4dff1a8e4eabdf72465b3acfafe502ce61a8a90bc349c7b1c39aa972faf3661c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 3,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2021,
+          "title": "Oficial administrativo/a en el Ayuntamiento de Metauten",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1622789176439/es_def/index.shtml",
+          "detailSha256": "c1d9ae727e3b00b46592a4a312f7120592013ae139ced69d959df255419e344e",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1622789176439/es_def/data/es_r01dtpd179d5c5bc7719c6a33fe2412e454a09bf9b",
+          "dataSha256": "a603d81b6a2da6f540dd717cde6141cc6670667cfb278b8d310e8971baada606",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2021/129/24",
+          "bulletinSha256": "e999fed63e3c1c94b1798c3bfa18c8f92e3d5ed6186e71365fdbca8825e5c510",
+          "noticeCode": "L2108071",
+          "publishedAt": "2021-06-03",
+          "startDate": "2021-06-04",
+          "endDate": "2021-07-03",
+          "note": "Historical closed temporary appointment call for one oficial administrativo post at 60% jornada by oposición at Ayuntamiento de Distrito de Metauten; Gazteaukera detail states bachiller, formación profesional de segundo grado or equivalent, application deadline 03/07/2021, and links BON 2021/129/24, whose Resolución of 10 May 2021 publishes bases with 30 natural days from the day after BON publication; BON 2021/140/23 (L2109486) corrected the call notice and BON 2021/176/13 (L2111199) published the admitted/excluded list. Not current."
+        },
+        {
+          "year": 2015,
+          "title": "Un puesto de trabajo de oficial administrativo a media jornada.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/un-puesto-de-trabajo-de-oficial-administrativo-a-media-jornada/webivap00-a2enpleg/es/",
+          "detailSha256": "06963fdcd323f27d046339aba475aa41317f0e73b593c351a8465498e03b6bfd",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/metauten_oficialadm/es_def/data/es_r01dtpd14ef2e12fb0190a6d48c18073e81eebad86",
+          "dataSha256": "2b6a72cb38ed14e22f455874629613b80d7f757c21f01897c5943ee81aca1eb3",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/148/8",
+          "bulletinSha256": "7f13894bf51bd6e6626d678d601783f4d451397713fe02d18740455389c32bcd",
+          "noticeCode": "L1510060",
+          "publishedAt": "2015-07-31",
+          "startDate": "2015-08-01",
+          "endDate": "2015-08-20",
+          "note": "Historical closed concurso-oposición call approved by Resolución de alcaldía 25 of 29 June 2015 for one temporary laboral official administrativo post at half jornada, level C; IVAP data XML requires bachiller or equivalent, 20 natural days from the day after BON publication, and lists ten topics; BON 2015/148/8 publishes the full bases and links the same call. Not current."
+        },
+        {
+          "year": 2014,
+          "title": "Vacante de Juez de Paz y sustituto de Metauten.",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-y-sustituto-de-metauten/webivap00-a2enpleg/es/",
+          "detailSha256": "773b7327bfbb93bf2a42ac88f716a0ee6468d3fa02eac597ce7e5d45d56d3f89",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/metauten_juez/es_def/data/es_r01dpd144b525ef661a8a5dee9735d0a3bedfca54",
+          "dataSha256": "4c1278769e25acd4fab9e10ceb947b8c34155fe1fc09faa2012cd5ab9a102be7",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/49/24",
+          "bulletinSha256": "72a0daf5bca21bfe90b4827a670094580173f7b71b9e2aa1813c8fff8c08ec78",
+          "noticeCode": "L1403381",
+          "publishedAt": "2014-03-12",
+          "startDate": "2014-03-13",
+          "endDate": "2014-03-29",
+          "note": "Historical closed call for two Juez de Paz titular and sustituto public offices, not a municipal staff selection call. BON 2014/49/24 was published 12 March 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad METAUTEN, signed 26 February 2014 by Alcalde Juan Miguel Zudaire Landa, invoking Ley Orgánica 6/1985 and Reglamento 3/1995, and allows fifteen business days from BON publication to apply at municipal offices; the IVAP data XML records two vacancies and empty qualification, other-requirements, linguistic-profile, topics, observations and syllabus fields. Catalog window dates are recorded as published in the open-data catalogue."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 8,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "5f64aacf007d24d13cef6e0faed1a3389933f32527f5ed35d1311e81bac05ee1",
+        "titleSearchSha256": "9c13975d5c7260a827960bbd30dd458c077334dc06744b6aa5bb0ab23dfff3d5",
+        "municipalOrganoNotices": [
+          {
+            "year": 2021,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2021/176/13",
+            "sha256": "d8cb4f6043026aa4b9f5237c70c39921b0ece0133db4d6ce87e9f96251cf8e66",
+            "noticeCode": "L2111199",
+            "note": "Published 29 July 2021; admitted and excluded list for the 2021 Ayuntamiento de Distrito de Metauten official administrativo oposición, approved by Resolución de Alcaldía of 12 July 2021; not a new call."
+          },
+          {
+            "year": 2021,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2021/140/23",
+            "sha256": "11c278d31e0c2e0729d1dca771363947b2fe9a24f1bb42517ea75ad554496cc2",
+            "noticeCode": "L2109486",
+            "note": "Published 17 June 2021; correction of errors in the 3 June 2021 call published in BON 129; not a new call."
+          },
+          {
+            "year": 2021,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2021/129/24",
+            "sha256": "e999fed63e3c1c94b1798c3bfa18c8f92e3d5ed6186e71365fdbca8825e5c510",
+            "noticeCode": "L2108071",
+            "note": "Published 3 June 2021; Resolución of 10 May 2021 approving the temporary official administrativo (60% jornada) oposición call and bases for Ayuntamiento de Distrito de Metauten; historical closed call."
+          },
+          {
+            "year": 2015,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2015/148/8",
+            "sha256": "7f13894bf51bd6e6626d678d601783f4d451397713fe02d18740455389c32bcd",
+            "noticeCode": "L1510060",
+            "note": "Published 31 July 2015; Resolución de alcaldía 25 of 29 June 2015 approving the concurso-oposición call and bases for one temporary official administrativo post at half jornada; historical closed call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/48/50",
+            "sha256": "67325aaee79fe569a87feae370961c563ee322233a47d975526b339890733aee",
+            "noticeCode": "L0804634",
+            "note": "Published 16 April 2008; initial approval of the 2008 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/30/67",
+            "sha256": "3a929deed79cc137647bce1143d0b297ef389d24485d44b2da86d6bd49a5e668",
+            "noticeCode": "L0702967",
+            "note": "Published 9 March 2007; plantilla orgánica listing, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/64/45",
+            "sha256": "f8696ea7af65c74c722f9e8b07bf5657363302133dbd6c4df0bffce834954816",
+            "noticeCode": "L0511772",
+            "note": "Published 30 May 2005; initial approval of the 2005 plantilla orgánica, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/65/41",
+            "sha256": "dfcb329cfafd2bcd4f476a421f08bfb7e46b073d2378caa81500867da91f133a",
+            "noticeCode": "L0406844",
+            "note": "Published 31 May 2004; 2004 plantilla orgánica, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic page tokens; SHA-256 values are sampled snapshots. The eight organizer results for METAUTEN are the four 2021/2015 official administrativo notices (call, correction, admitted/excluded list and 2015 call) and four historical plantilla orgánica notices (2004-2008), none a current municipal selection call; the title search returned zero results. The 2014 Juez de Paz call recorded in officialHistoricalCalls is BON 2014/49/24 (L1403381) in section 2.2, outside the 1.2.2/2.1 classification search."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1680000",
+      "directorySha256": "5aca50d947b519b9fa1751eef8f148d8b62a90d4ac6cb31e577596221571fc88",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.metauten.es/",
+      "municipalHomepageSha256": "8f8967a6a645969a1b727c5f897af481acfaee5d92159ee030a45a103c2b68fa",
+      "municipalHomepageOutcome": "http-200-https-reset-through-proxy-or-timeout-without-proxy-2026-12-28",
+      "municipalRobotsUrl": "http://www.metauten.es/robots.txt",
+      "municipalRobotsSha256": "e3ac2d1501f44d96327529a7ca2364eb8c79f92bf37564d420381b4860b6d9a5",
+      "municipalPostsApiUrl": "http://www.metauten.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "55c46de864c4d690e6a72e55c6ec65cf23a414031a102eb22a609f20c005ea68",
+      "municipalPostCount": 223,
+      "municipalLatestPostCount": 100,
+      "municipalPagesApiUrl": "http://www.metauten.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "4ca2fe616084dff1ccd09122c58ff63ca5dd0a0df6c3be5797defcd92a8b6730",
+      "municipalPageCount": 43,
+      "municipalCategoriesApiUrl": "http://www.metauten.es/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "05c1b69b94d0020a213f75c4c17316eec1d55a6a90122bcf03ce34104915eec8",
+      "municipalCategoryCount": 8,
+      "municipalEmploymentCategoryUrl": "http://www.metauten.es/category/empleo/",
+      "municipalEmploymentCategorySha256": "76c94cf579455a1d9ecd5914227c0436d2a12bdf5f32c70f600aba7869e1a98e",
+      "municipalEmploymentPostsApiUrl": "http://www.metauten.es/wp-json/wp/v2/posts?categories=6&per_page=100&_fields=id,date,link,slug,title,content,excerpt",
+      "municipalEmploymentPostsApiSha256": "e9be91a386e4bd08ca3e77decb5ab49b17497613bd5a440ac758b911506c4109",
+      "municipalEmploymentNoticeCount": 18,
+      "municipalJuezPazPostUrl": "http://www.metauten.es/convocatoria-para-cubrir-la-vacante-del-cargo-de-juez-a-de-paz-de-metauten/",
+      "municipalJuezPazPostSha256": "f47f5dcb076978de9d3199ba2822fbbbe75be242ad10e06b5a91ae96354bf453",
+      "municipalJuezPazPdfUrl": "http://www.metauten.es/wp-content/uploads/sites/92/2026/12/BANDO-ELECCION-JUEZ-DE-PAZ-SEFYCU-428275.pdf",
+      "municipalJuezPazPdfSha256": "75907ee1306b857d4f77ddd4d967812cc95d1ad96fbfce5a5124ed0aa6dd8a1b",
+      "municipalEmploymentListingNote": "The municipal WordPress site is reachable over plain HTTP only (HTTPS failed through the proxy and timed out without proxy); robots.txt allows public crawling. Its Empleo público category has 18 notices (2015-2025), mostly for separate bodies (Mancomunidad de Montejurra, Mancomunidad de Servicios Sociales Ancín-Améscoa, SERTECMA S.L.) and historical municipal notices. The newest item is the 2026-12-23 Juez de Paz public-office vacancy notice, not a staff selection call. Because the site is HTTP-only and the archive mixes separate bodies, no municipal-website scraper is added; no current municipal staff call was verified.",
+      "electronicOfficeUrl": "https://metauten.sedipualba.es/default.aspx",
+      "electronicOfficeOutcome": "landing-200-shows-bando-eleccion-juez-de-paz-and-calendar-not-staff-call-board-disallowed-by-robots",
+      "electronicOfficeRobotsUrl": "https://metauten.sedipualba.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa (and their subpaths); the landing page was read but the notice board and signed documents were not crawled.",
+      "sneIntermediacionUrl": "https://administracionelectronica.navarra.es/EmpleoIntermediacion/",
+      "sneIntermediacionSha256": "dad54fae597b7bec13853bf91f2b3f7c8bbbec4ac9c6d1d7e647c498f42206b9",
+      "sneIntermediacionListingUrl": "https://administracionelectronica.navarra.es/EmpleoIntermediacion/listadodeofertas",
+      "sneIntermediacionListingSha256": "fe661005ff63ebe8ea6eafb4c5bb0de5e253e63e0c33a35190fe878c9f34824c",
+      "sneIntermediacionNote": "The SNE Intermediación Laboral portal home and public offer listing returned HTTP 200; the listing is a dynamic ASP.NET index not specific to Metauten, and https://administracionelectronica.navarra.es/EmpleoIntermediacion/empleo/168 returned a not-available page (HTTP 200; SHA-256 0291a16202d460c22493f527e89e594f77780f4206e758480f8713c321bc6f98), so no Metauten-specific call was verified there."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -21268,7 +21564,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.METAUTEN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-169",

@@ -196,6 +196,7 @@ import {scrapeLegaria} from './scrapers/legaria';
 import {scrapeMaranon} from './scrapers/maranon';
 import {scrapeMendaza} from './scrapers/mendaza';
 import {scrapeMendigorria} from './scrapers/mendigorria';
+import {scrapeMetauten} from './scrapers/metauten';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1016,6 +1017,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           maranon:()=>scrapeMaranon(client,now,warn),
           mendaza:()=>scrapeMendaza(client,now,warn),
           mendigorria:()=>scrapeMendigorria(client,now,warn),
+          metauten:()=>scrapeMetauten(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),
