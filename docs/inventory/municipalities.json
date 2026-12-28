@@ -27255,16 +27255,17 @@
     "name": "ORÍSOAIN",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31197",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "orisoain"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Orísoain udalerrirako hamaika babesle-izen zehatzekin: ORÍSOAIN, ORISOAIN, ORÍSOAIN / ORISOAIN, ORÍSOAIN/ORISOAIN, AYUNTAMIENTO DE ORÍSOAIN, AYUNTAMIENTO DE ORISOAIN, AYUNTAMIENTO DE ORÍSOAIN / ORISOAIN, AYUNTAMIENTO DE ORÍSOAIN/ORISOAIN, ORISOAINGO UDALA, UDALA DE ORÍSOAIN eta UDALA DE ORISOAIN. Hamaika kontsulta aktiboek eta hamaika denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak ez du Orísoain aipatzen duen erregistrorik, baina Agrupación de Servicios Administrativos de la Valdorba erakunde bereiziaren bi erregistro ditu (2016ko oficial administratiboen zerrenda eta 2026-12-17tik 2027-01-16ra bitarteko bolsa-deialdi aktiboa); ez dira udalerrikoak eta ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile ORÍSOAIN eta ORISOAIN bilatuta 2005-2006ko lau plantilla organikoko ohar historiko daude, ez hautaketa-deialdiak. Udal webgune partekatua HTTP bidez eskuragarri dago, baina ez da udalerriko enplegu-zerrenda berrerabilgarririk egiaztatu eta ez da webgune-scraperrik gehitzen; egoitzako robots.txt fitxategiak iragarki-taula baztertzen du. `orisoain` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Orísoain"
     ],
@@ -27278,10 +27279,285 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T09:53:18Z",
-      "url": "http://www.agrupacionvaldorba.es/orisoain",
-      "outcome": "no-municipal-call-verified",
-      "note": "Follow-up: the Navarra local-entity register identifies the shared Valdorba site for Orísoain. Its HTTP robots.txt (HTTP 200) allows general crawling, and the HTTP home page and Orísoain page both returned HTTP 200. The site's search for empleo found a page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal', but that page's entry-content is empty and it has no linked selection documents; no Orísoain municipal staff call was verified there. HTTPS requests to the shared site still reset. The Orísoain electronic office notice board and Human Resources sections remain outside this review because its robots.txt only allows the root, /info and /info.0 for general crawlers. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "orisoain"
+      ],
+      "priorReview": "2026-12-21T09:53:18Z (no-municipal-call-verified; url http://www.agrupacionvaldorba.es/orisoain): Follow-up: the Navarra local-entity register identifies the shared Valdorba site for Orísoain. Its HTTP robots.txt (HTTP 200) allows general crawling, and the HTTP home page and Orísoain page both returned HTTP 200. The site's search for empleo found a page titled 'Proceso extraordinario de estabilización y consolidación de empleo temporal', but that page's entry-content is empty and it has no linked selection documents; no Orísoain municipal staff call was verified there. HTTPS requests to the shared site still reset. The Orísoain electronic office notice board and Human Resources sections remain outside this review because its robots.txt only allows the root, /info and /info.0 for general crawlers. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by eleven exact sponsor labels ORÍSOAIN, ORISOAIN, ORÍSOAIN / ORISOAIN, ORÍSOAIN/ORISOAIN, AYUNTAMIENTO DE ORÍSOAIN, AYUNTAMIENTO DE ORISOAIN, AYUNTAMIENTO DE ORÍSOAIN / ORISOAIN, AYUNTAMIENTO DE ORÍSOAIN/ORISOAIN, ORISOAINGO UDALA, UDALA DE ORÍSOAIN and UDALA DE ORISOAIN. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 813ee3f5dcb60dee9ee51d0b711cfa9ddc2f69d23f612695a8fc2a52c72d64ef, main all-time SHA-256 fbd5b11911f83d268651f17d0301d13326f303544965d818debe0702ff243b0a); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring orisoain source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Orísoain or Orisoaingo Udala identity, rejects the Agrupación de Servicios Administrativos de la Valdorba, Garínoain, Olóriz, Pueyo, Unzué, Leoz / Leotz, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/orisoain.test.ts, and covers only future IVAP-published calls under those eleven exact sponsor labels, not calls published exclusively on the municipal/shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains no row mentioning Orísoain (match count 0); it contains two rows for the separate Agrupación de Servicios Administrativos de la Valdorba: the 2016 official-administrativo aspirant-list process (2-16 July 2016) and the active 17 December 2026 to 16 January 2027 official administrativo/treasury call. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 4 results for organizer ORÍSOAIN (sampled SHA-256 8c6687d5e537ea4c963e869e53832e8c83dae3ca890146acce52045e31fcca40) and 4 for organizer ORISOAIN (sampled SHA-256 86e872daa796305618b53f5efa3e4239d217b8badc2483818b7d95aa073e3aa5), 0 for title ORÍSOAIN (sampled SHA-256 2491f043d4b49a2958f2befda9c13567317a739ef092af2c2ddeea02c31c848b) and 0 for title ORISOAIN (sampled SHA-256 6f6ecfaeb4888b866e6f13e475eb40ae09c76f5b922f12c325b53863b2edabe2). All four organizer results are historical 2005-2006 plantilla orgánica notices, not selection calls: BON 2005/65/38 (L0512220), BON 2005/97/29 (L0515904), BON 2006/43/18 (L0604782) and BON 2006/91/42 (L0611474). BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. A separate organizer query for AGRUPACIÓN DE SERVICIOS ADMINISTRATIVOS DE LA VALDORBA returned 9 results (sampled SHA-256 dad1d0d400ba5ef158bc07b3118344d0440b2eb128d9e15e4d76483ccf107eb8) including active BON 2026/251/25 (L2615088), a one-place official administrativo/treasury concurso-oposición for the separate grouping; it is not a municipal Orísoain call and is not counted. The official Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Orísoain as simple municipality 1970000, non-Basque-speaking zone, Olite merindad, NIF P3119700G, 72 inhabitants, address C/Mayor 9 31395, phone/fax 948752012, email orisoain@agrupacionvaldorba.es, website www.agrupacionvaldorba.es, mayor Alexandre Duró Cazorla, secretary Iosune Olite Azcona, and singular entity Orísoain 1970001. The IDECAL local-entity detail page returned HTTP 200 (sampled SHA-256 5856038e3c1947bcd1ffabcf12adb70c991ec830e829bdda90b05b038e14bf27) and confirms Orísoain as a simple municipality with NIF P3119700G, phone 948752012, address C/Mayor 9, email orisoain@agrupacionvaldorba.es, website www.agrupacionvaldorba.es and 72 inhabitants. The official shared Valdorba HTTP site returned HTTP 200 at http://www.agrupacionvaldorba.es/ (sampled homepage SHA-256 d072dbcda922f2dcab4db7e265b2e7a8518b02ef69b7bc5c64727ad3cdd9f020), its robots.txt returned HTTP 200 (SHA-256 aac55406dc3e6f0e728e4411927d9dbd2120ede738c94d6641615b0bf826ee75) and allows general crawling, its sitemap index returned HTTP 200 (SHA-256 4800a7fa9f44a183542a5df22aa3d42dcfe350b0ffd6c2544463d1ed7ed08622), and its Orísoain page returned HTTP 200 (sampled SHA-256 84fbb241598a5517210269db1d1a6c9242fb4aece38688623c5d5c79fbb9b55d). The shared site belongs to the Agrupación de Servicios Administrativos de la Valdorba and also covers Garínoain, Olóriz, Pueyo and Unzué; no dedicated reusable Orísoain municipal employment listing or current municipal staff call with official bases was verified there, so no municipal-website or notice-board scraper is added. The prior 2026-12-21 review, including the empty stabilization page and the electronic-office robots limits, is preserved in priorReview. Orísoain becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "813ee3f5dcb60dee9ee51d0b711cfa9ddc2f69d23f612695a8fc2a52c72d64ef",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "fbd5b11911f83d268651f17d0301d13326f303544965d818debe0702ff243b0a",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ORÍSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "813ee3f5dcb60dee9ee51d0b711cfa9ddc2f69d23f612695a8fc2a52c72d64ef",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fbd5b11911f83d268651f17d0301d13326f303544965d818debe0702ff243b0a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "76bdb7f36cd044772a693ad3be9d7fbb22185285dca16b7b0fe71872e6487343",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8b5430a0a85b5927fae9125278752641a827eaf3419fac05db16d3af5d047ce3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORÍSOAIN / ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN%20%2F%20ORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "50e5d27bdc094fc44e95950eb9452558cfa88397bb8d5dea9b9e9819c8d78a21",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN%20%2F%20ORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a6a8fb610ad77e06388f303fb53ee1afa35882f3a4bb7aba10b60a2895ff530c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORÍSOAIN/ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN%2FORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6a1b4dd060f021aabab2b598e89b3d09504acbd0063c1ba946e9832b2e619d10",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN%2FORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7949f0f8c24a1cc6892eb26978e1d8c4870457be1f42f575f00e11402ca69a85",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORÍSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "32672a3f39f75d4aa7814cf5ffc525d7977eaf459cabb21b4475bbe910f482da",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OR%C3%8DSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1946acb8f5bd746e404798e219e9579e348d47bc4e41c49cbca14c0459d11fc1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0ef97dded7c3a7999dcbf4235cc0660d8be607078dde65f2718c61f7bfd21e90",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5525768eead8fe76f2d475eb327c31c765c1b9539d733f829e66120152b74b3d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORÍSOAIN / ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OR%C3%8DSOAIN%20%2F%20ORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "26d2f13a4ceaff8d862143064566dd9d0825f477803e113b407d3cb40801b7cd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OR%C3%8DSOAIN%20%2F%20ORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "58f80ddb17aa73324cf3cb5862b4483a7de1b4fb44868b9b280fb7ae9ec9b319",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ORÍSOAIN/ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OR%C3%8DSOAIN%2FORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c4d26f09813ec9906f1b7c7a9d4bd4d43785c72d4118458d7b1d614dc0cb0533",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20OR%C3%8DSOAIN%2FORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "737d408875bdb1cfdc4308eb5a92b9ed207cc446ecc3a998813fac2b38ea540d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ORISOAINGO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORISOAINGO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a203deeb8b8978653d8053be8aa99ad3873e8c2f0caf9300d016f49276463ab9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ORISOAINGO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "aa7d8b485fd55ecb6298bb4552a32784d99f799cecf4a9a962b63e368f1eaa0c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ORÍSOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "99a3c43b7d41edfaf702adf90d5dc522a47b211040a1c0e699f1d9537412f8c3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20OR%C3%8DSOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b20b99de1eaeb05305946a38d18c12cf729d81a8899e3194cb1e5f3839a3d56f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ORISOAIN",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORISOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8955ffe6817bed124644fc4679a53c024d9eed6bfdc637af9d8f43bdb0d83822",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ORISOAIN;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1d3b5015acb82e9c2429c9a5716d58453e476c90b0933d7415b85487edcd30e4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 0,
+      "officialDataCatalogSeparateMatches": 2,
+      "officialDataCatalogSeparateRecords": [
+        {
+          "year": 2016,
+          "title": "ELABORACIÓN DE UNA LISTA DE ASPIRANTES DE OFICIAL ADMINISTRATIVO",
+          "sponsor": "AGRUPACIÓN DE SERVICIOS ADMINISTRATIVOS DE LA VALDORBA",
+          "startDate": "2016-07-02",
+          "endDate": "2016-07-16",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/elaboracion-de-una-lista-de-aspirantes-de-oficial-administrativo/webivap00-a2enpleg/es/",
+          "detailSha256": "b2072612152af0abaec89637f3bd4e549f56ec0fbe2d16c57a9338948fa9a9ef",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/admi_ofizi_izan_zerr_nafarroan/es_def/data/es_r01dtpd0155a55982001cfa73651197a565327eef4",
+          "dataSha256": "b0204b2a5360b56849ba42b78d17639c02ea97efb0322b37005bb989b0f42470",
+          "note": "Separate Agrupación de Servicios Administrativos de la Valdorba list-of-aspirants process; not the municipality of Orísoain."
+        },
+        {
+          "year": 2026,
+          "title": "Bolsa de empleo: oficial/a administrativo/a: Agrupación de Servicios Administrativos de la Valdorba",
+          "sponsor": "Agrupación de Servicios Administrativos de la Valdorba",
+          "startDate": "2026-12-17",
+          "endDate": "2027-01-16",
+          "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1797495934372/es_def/index.shtml",
+          "detailSha256": "689802eadeed128dc415d716a0a8c3633b9d233cdf35c5ddf05c9d8bce63b379",
+          "dataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1797495934372/es_def/data/es_r01dtpd1a2831b4da41cd0f46888f4079308f52cce",
+          "dataSha256": "8c9573a9590a68ae86b7589302b687a118f29126d2b0f3b462f55c496cf527c6",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/251/25",
+          "bulletinSha256": "64d53aa63f262bd56861a134b34d627125566fe56d2e66c538dca3b08661661e",
+          "noticeCode": "L2615088",
+          "note": "Separate Agrupación de Servicios Administrativos de la Valdorba concurso-oposición for one level-C official administrativo/treasury post in contrato de relevo, BON 251 of 17-12-2026; not the municipality of Orísoain."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 4,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "8c6687d5e537ea4c963e869e53832e8c83dae3ca890146acce52045e31fcca40",
+        "titleSearchSha256": "2491f043d4b49a2958f2befda9c13567317a739ef092af2c2ddeea02c31c848b",
+        "organizerQueries": [
+          {
+            "query": "ORÍSOAIN",
+            "results": 4,
+            "sha256": "8c6687d5e537ea4c963e869e53832e8c83dae3ca890146acce52045e31fcca40"
+          },
+          {
+            "query": "ORISOAIN",
+            "results": 4,
+            "sha256": "86e872daa796305618b53f5efa3e4239d217b8badc2483818b7d95aa073e3aa5"
+          },
+          {
+            "query": "AGRUPACIÓN DE SERVICIOS ADMINISTRATIVOS DE LA VALDORBA",
+            "results": 9,
+            "sha256": "dad1d0d400ba5ef158bc07b3118344d0440b2eb128d9e15e4d76483ccf107eb8",
+            "separateEntity": true
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "ORÍSOAIN",
+            "results": 0,
+            "sha256": "2491f043d4b49a2958f2befda9c13567317a739ef092af2c2ddeea02c31c848b"
+          },
+          {
+            "query": "ORISOAIN",
+            "results": 0,
+            "sha256": "6f6ecfaeb4888b866e6f13e475eb40ae09c76f5b922f12c325b53863b2edabe2"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/91/42",
+            "sha256": "2a7257c5c555c516d08f968fb0b8d9b42f55d594f2805889f5d528f458b54d9f",
+            "noticeCode": "L0611474",
+            "organizer": "ORÍSOAIN",
+            "note": "Plantilla orgánica for 2006 (approved initially 18 February 2006, approved definitively after no allegations; bulletin 91 of 31 July 2006); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/43/18",
+            "sha256": "a47cf99bcca4128b90ed20f8164edac551917e8e4de771d204332bd1514eb63f",
+            "noticeCode": "L0604782",
+            "organizer": "ORÍSOAIN",
+            "note": "Initial approval of the 2006 plantilla orgánica (18 February 2006 session), exposed for 15 business days; administrative approval notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/97/29",
+            "sha256": "a34d31ebf8a2c0871465682640a3867b1a55dafa424808f24f0e15d154f7d63a",
+            "noticeCode": "L0515904",
+            "organizer": "ORÍSOAIN",
+            "note": "Plantilla orgánica for 2005 (approved initially 2 April 2005, approved definitively after no allegations; bulletin 97 of 15 August 2005); administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/65/38",
+            "sha256": "c5c4bc3fe9eea2e90ee4d98ca5f3094f3cb65c5329698ad1ffd43e5ddcbd4260",
+            "noticeCode": "L0512220",
+            "organizer": "ORÍSOAIN",
+            "note": "Initial approval of the 2005 plantilla orgánica (2 April 2005 session), exposed for 15 business days; administrative approval notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer ORÍSOAIN and unaccented ORISOAIN returned the same four historical 2005-2006 plantilla orgánica notices and title searches returned no results. A separate organizer query for the Agrupación de Servicios Administrativos de la Valdorba returned 9 results including active BON 2026/251/25 (L2615088), which belongs to that separate grouping and is excluded from Orísoain municipal coverage."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=1970000",
+      "directorySha256": "5856038e3c1947bcd1ffabcf12adb70c991ec830e829bdda90b05b038e14bf27",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.agrupacionvaldorba.es/",
+      "municipalHomepageSha256": "d072dbcda922f2dcab4db7e265b2e7a8518b02ef69b7bc5c64727ad3cdd9f020",
+      "municipalHomepageOutcome": "http-200-shared-agrupacion-site-no-dedicated-employment-listing",
+      "municipalRobotsUrl": "http://www.agrupacionvaldorba.es/robots.txt",
+      "municipalRobotsSha256": "aac55406dc3e6f0e728e4411927d9dbd2120ede738c94d6641615b0bf826ee75",
+      "municipalSitemapUrl": "http://www.agrupacionvaldorba.es/sitemap_index.xml",
+      "municipalSitemapSha256": "4800a7fa9f44a183542a5df22aa3d42dcfe350b0ffd6c2544463d1ed7ed08622",
+      "municipalOrisoainPageUrl": "http://www.agrupacionvaldorba.es/orisoain",
+      "municipalOrisoainPageSha256": "84fbb241598a5517210269db1d1a6c9242fb4aece38688623c5d5c79fbb9b55d",
+      "municipalEmploymentListingNote": "The shared HTTP Valdorba site belongs to the Agrupación de Servicios Administrativos de la Valdorba and covers Garínoain, Olóriz, Orísoain, Pueyo and Unzué. The Orísoain page and previous review showed no dedicated reusable municipal employment listing or verified current municipal staff call with official bases; no municipal-website scraper is added.",
+      "electronicOfficeUrl": "https://orisoain.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "http-200-board-disallowed-by-robots-prior-review",
+      "electronicOfficeRobotsUrl": "https://orisoain.sedelectronica.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "Prior review recorded that robots.txt allows only the root, /info and /info.0 for general crawlers and disallows the notice board and Human Resources paths; they were not crawled and no board scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -27295,7 +27571,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.OR%C3%8DSOAIN,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-198",
