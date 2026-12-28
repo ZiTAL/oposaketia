@@ -34723,16 +34723,17 @@
     "name": "URRAÚL BAJO",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31242",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "urraul-bajo"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Urraúl Bajo udalerrirako hemeretzi babesle-izen zehatzekin: URRAÚL BAJO, URRAUL BAJO, URRAULBEITI, URRAUL BEITI, AYUNTAMIENTO DE URRAÚL BAJO, AYUNTAMIENTO DE URRAUL BAJO, AYUNTAMIENTO DE URRAULBEITI, URRAUL BAJO / URRAULBEITI, URRAUL BAJO/URRAULBEITI, URRAÚL BAJO / URRAULBEITI, URRAÚL BAJO/URRAULBEITI, AYUNTAMIENTO DE URRAUL BAJO / URRAULBEITI, AYUNTAMIENTO DE URRAUL BAJO/URRAULBEITI, AYUNTAMIENTO DE URRAÚL BAJO / URRAULBEITI, AYUNTAMIENTO DE URRAÚL BAJO/URRAULBEITI, URRAULBEITIKO UDALA, UDALA DE URRAULBEITI, UDALA DE URRAÚL BAJO, UDALA DE URRAUL BAJO. Hemeretzi kontsulta aktiboek eta hemeretzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2017ko Juez de Paz titular eta suplentearen deialdi itxia, plaza 2, 2017-03-29–2017-04-28), IVAPeko fitxan, datu-XMLean eta BON 2017/61/49 iragarkian (L1703181) egiaztatua; Urraúl Altoren beste erregistro bat ere badu. BONen 1.2.2/2.1 atalean argitaratzaile URRAUL BAJO zein URRAÚL BAJO bilatzeak 7 ohar eman zituen, URRAUL ALTOk 4 eta izenburuan URRAUL BAJO/URRAÚL BAJO bilatzeek 0; oharren artean 2022ko egonkortze-prozesuko deialdi publikoa dago (Oficial Administrativo plaza laboral finko bat, C maila, %75eko lanaldia, Bachiller/FP2 edo baliokidea, BON 2022/237/33, L2215534, 2022ko azaroaren 28a, 15 egun natural, oinarri osoak), baina itxita dago eta ez da katalogoko fitxarik gehitu. Gainerakoak 2022ko enplegu-eskaintza publikoak, 2023ko izendapena eta 2004-2009ko plantilla organikoko oharrak dira. Argitaratzaile AGRUPACION DE AYUNTAMIENTOS DE URRAUL ALTO Y URRAUL BAJO bilatzeak 0 eman zuen; edukian agrupazio izena duten 10 emaitzek Mancomunidad de Sangüesa eta Gobernuaren 2022ko ebazpenak barne hartzen dituzte, ez udalerriko deialdi propioak. Udal webgunea (http://www.urraulbajo.es/) HTTP bidez bakarrik dago eskuragarri (HTTPS eskaerek konexioa berrezartzen dute) eta haren WordPress APIak 135 post, 47 orri, 6 kategoria eta 1191 hedabide-elementu zerrendatzen ditu; posten azken 365 eguneko 18 oharrak komunak dira eta ez dute enplegu-deialdirik. 'Ofertas de Empleo' orria (8930, 2026-12-21ean aldatua) tokiko enplegu-eskaintzen zerrenda zabala da, gehienak enpresa pribatuenak eta beste erakunde batzuetakoak (besteak beste BON 2026/42/20, 2026/36/36, 2026/36/35 eta 2026/38/44), ez Urraúl Bajoren hautaketa-deialdi propioak; gunea HTTP besterik ez denez eta OfficialClient bezeroak HTTPS eskatzen duenez, ez da udalerriko webguneko scraperrik gehitzen. Udal-orrialde bereizietan 2022ko egonkortze-deialdi historikoa (BON 2022/237/33, 2023ko izendapena BON 2023/127/17) eta 2023ko Agrupación de Ayuntamientos de Urraúl Alto y Urraúl Bajo idazkaritza/interbentzio plaza betetzeko deialdi historikoa (bases, akordioa eta SNEren eskaintza PDFak, 2023-11-27ko 14:00ak arte) egiaztatu dira; biek itxita daude eta ez da katalogoko fitxarik gehitu. Egoitza elektronikoaren hasierako orriak 2026-12ko ediktu eta notifikazioak eta 2024ko epaimahaikide-zerrenda erakusten ditu, ez enplegu-deialdirik; robots.txt-ek /tablondeanuncios, /firma, /portafirmas eta /tsa baztertzen ditu. `urraul-bajo` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Urraúl Bajo"
     ],
@@ -34746,10 +34747,448 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://sedeelectronica.urraulbajo.es/",
-      "outcome": "source-access-limited",
-      "note": "The municipal website https://www.urraulbajo.es/ reset the HTTPS connection (curl 35). The official electronic-office home returned HTTP 200 (SHA-256 8195b8024e5357551357ced92684d68a3d8b34bdec9247a7b133d7fda93aa3a0) and identifies Urraúl Bajo, NIF P3124200A. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the board and its documents were not crawled. An indexed official Navarra PDF records a joint Urraúl Alto/Urraúl Bajo temporary secretariat/intervention selection with applications ending 27 November 2023, but direct retrieval of that PDF returned HTTP 502, so it is not a dependable scraper source. Navarra Resolution 237/2026 records an appointment from existing applicant lists for the joint secretariat post, not a new public application call. No current municipal call and its official selection documents could be directly verified. Direct employment coverage remains pending; this does not establish an absence of vacancies."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "urraul-bajo"
+      ],
+      "priorReview": "2026-12-02 (source-access-limited; url https://sedeelectronica.urraulbajo.es/): The municipal website https://www.urraulbajo.es/ reset the HTTPS connection (curl 35). The official electronic-office home returned HTTP 200 (SHA-256 8195b8024e5357551357ced92684d68a3d8b34bdec9247a7b133d7fda93aa3a0) and identifies Urraúl Bajo, NIF P3124200A. Its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios; the board and its documents were not crawled. An indexed official Navarra PDF records a joint Urraúl Alto/Urraúl Bajo temporary secretariat/intervention selection with applications ending 27 November 2023, but direct retrieval of that PDF returned HTTP 502, so it is not a dependable scraper source. Navarra Resolution 237/2026 records an appointment from existing applicant lists for the joint secretariat post, not a new public application call. No current municipal call and its official selection documents could be directly verified. Direct employment coverage remains pending; this does not establish an absence of vacancies.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by nineteen exact sponsor labels URRAÚL BAJO, URRAUL BAJO, URRAULBEITI, URRAUL BEITI, AYUNTAMIENTO DE URRAÚL BAJO, AYUNTAMIENTO DE URRAUL BAJO, AYUNTAMIENTO DE URRAULBEITI, URRAUL BAJO / URRAULBEITI, URRAUL BAJO/URRAULBEITI, URRAÚL BAJO / URRAULBEITI, URRAÚL BAJO/URRAULBEITI, AYUNTAMIENTO DE URRAUL BAJO / URRAULBEITI, AYUNTAMIENTO DE URRAUL BAJO/URRAULBEITI, AYUNTAMIENTO DE URRAÚL BAJO / URRAULBEITI, AYUNTAMIENTO DE URRAÚL BAJO/URRAULBEITI, URRAULBEITIKO UDALA, UDALA DE URRAULBEITI, UDALA DE URRAÚL BAJO, UDALA DE URRAUL BAJO. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 53a33d432d2c803e3f990293b97177eaca98fe1957d392b86ddac9b97133a950 and main all-time SHA-256 32a2d8a1a4d50fa4f6367b3c944889d2446475eb51aa3ec8cd7ecabf4746df70); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring urraul-bajo source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Urraúl Bajo or Urraulbeitiko Udala identity, rejects the Agrupación de Ayuntamientos de Urraúl Alto y Urraúl Bajo, Ayuntamiento de Urraúl Alto, Concejos de Artieda, Rípodas, San Vicente and Tabar, Mancomunidad de Servicios de la Comarca de Sangüesa, Mancomunidad de Servicios Sociales de Lumbier, Mancomunidad de Residuos Sólidos Urbanos Irati, Mancomunidad de la Comarca de Pamplona, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/urraul-bajo.test.ts, and covers only future IVAP-published calls under those nineteen exact sponsor labels, not calls published exclusively on the municipal site, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row for Urraúl Bajo plus one separate Urraúl Alto row: the 2017 Juez de Paz titular and suplente election for AYUNTAMIENTO DE URRAUL BAJO, catalog window 29/03/2017-28/04/2017, two vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 e665407702214560f1303e94311535c6752ab57eaab14fac61219da5acf0fdc1) and official data XML returned HTTP 200 (SHA-256 0900f22f5d59fb7ac22a3569f59f1ac3e7ac54f38831699386c346cad9f0daf8): presencial applications at municipal offices during fifteen business days from the day after BON publication, with no qualification, other-requirements, linguistic-profile, topics, observations or syllabus fields. BON 2017/61/49 (published 28 March 2017; sampled SHA-256 588d44333ecc7f6dd1966f9042bd1dd82b58a844a544fbf01f84332b08f59680; code L1703181) confirms the same titular and sustituto Juez de Paz vacancies, signed 9 March 2017; this is a historical closed public-office call, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned seven notices for organizer URRAUL BAJO (sampled SHA-256 49802178e17b054ef255b9152869903516dcd23902eabb7f4e2dd7e410dd8904), seven for organizer URRAÚL BAJO (sampled SHA-256 17638de5917cef6a17b70c383b06c11be09cdbadcae8803949712d7d34fe5e3a), four for separate organizer URRAUL ALTO (sampled SHA-256 69e59d3206c870de384b3026debfbaeaf5da5b639cb8f903d0c415f7b49435a2), and zero title searches for URRAUL BAJO and URRAÚL BAJO (sampled SHA-256 e3c73751ae7601e6a175ce46b78cb42dbd14e11b2205b09e216ec1afa3efed7d and b28f197c3c831570c5ad6a5fc5956a55ecbb83ee3adbac2a0001e9102e48509d). The seven notices are BON 2023/127/17 (L2308491, appointment), BON 2022/237/33 (L2215534, historical stabilization merit-contest call for one Oficial Administrativo laboral fijo post, level C, 75% jornada, Bachiller/FP2 or equivalent, languages as merits, telematic application via municipal web form, fifteen natural days from the day after BON publication, no selection syllabus, now closed), BON 2022/100/55 (L2207300, 2022 employment offer planning a shared secretariat-intervention post in the Urraúl Alto/Urraúl Bajo grouping), BON 2022/97/44 (L2207004, 2022 employment offer planning one part-time official administrative post), and 2004-2009 staffing-plan notices (BON 2009/71/60 L0915712, 2008/100/36 L0810991, 2004/84/23 L0409673). Only 2022/237/33 is a public municipal staff selection call; it is historical and closed, so no catalogue fixture is added. Content search URRAUL BAJO returned 51 notices including other entities (sampled SHA-256 8743257b5e019bd0ee0030f5338a79a69fd73d376c132cb994e4bb4251bd5bae). Organizer AGRUPACION DE AYUNTAMIENTOS DE URRAUL ALTO Y URRAUL BAJO returned 0 (sampled SHA-256 2856e66baf4a31c9913900539d1b959610f00a1ab6bf74300d915ba3a003d557), while content search for that grouping returned 10 including Mancomunidad de Servicios de la Comarca de Sangüesa notices and 2022 Navarra Government resolutions (sampled SHA-256 d9cb52a3679b16e8eb46c433fdf54b57aefba9288553b598eb683b8bc946da35). All-announcement organizer URRAUL BAJO returned the 200-result cap (sampled SHA-256 0733089a67b1907943d198cfbfd6cda63b1c9b8e9730da2465950562213b4a37). BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Urraúl Bajo as composite municipality code 2420000, Mixta language area, Sangüesa merindad, NIF P3124200A, 322 inhabitants, address C/ La Plaza n. 18, 31480, phone 948883037/948883047, email ayuntamiento@urraulbajo.es, website www.urraulbajo.es, mayor María Josefa Beaumont Aristu and secretary José Bayona Saez; it also lists Artieda, Rípodas, San Vicente and Tabar as separate concejos under the same website. The IDECAL record returned HTTP 200 (sampled SHA-256 760f0a9107b04671bb90b5b726dd6e7b97053a8b89f7e43835ab40e5b90add97) and confirms composite municipality, NIF P3124200A, phone, address, email, website and 330 inhabitants. The municipal site http://www.urraulbajo.es/ returned HTTP 200 (SHA-256 a2b56cd5632d7d143a44f96a4c3facec05a8c48846c1104b5d23a1b0054d5012) while HTTPS requests reset the connection; its HTTP robots.txt returned HTTP 200 (SHA-256 bee36490a20eb688a2d582bfc69a8b293429af016e0e24fd6296486cf4ebeb16) and permits public paths. The WordPress categories API returned 6 categories (SHA-256 70a637d129b4761372c05b3ac1a61fef295f173eea3d389d55c231c3cca9126f), posts API returned 135 posts (SHA-256 daa182912868d2b8317067b203b07e2da2368c3d5f1568db8990b23f91286e37), pages API returned 47 pages (SHA-256 bf17a544c96940e1bfa0431f3b751917e11467e7f2b6c055021a29a9bacc3875), and media API reports 1,191 attachments (first page SHA-256 d4f202e238cd7eedfab30171f59a734aee1a1de552c503e02289fc1e7fe6a26a). The rolling 365-day posts snapshot returned 18 general notices and no employment call (SHA-256 25c54f10a963c82169a60c00132d76ddfc8913622f10c7c334f7cee03a9de2dc). The official municipal Ofertas de Empleo page /ofertas-de-empleo/ (page id 8930, modified 2026-12-21; HTTP 200, SHA-256 b6ef40202681b3a079dfc065d50c89a8427843a150fcaafa96a0945668d7010a) is a reusable-looking HTTP-only listing but mostly aggregates private-sector vacancies and offers from other entities, including BON links 2026/42/20, 2026/36/36 and 2026/36/35 for Mancomunidad de Servicios Sociales de Lumbier, BON 2026/38/44 for Ayuntamiento de Aoiz, and PDFs for Mancomunidad RSU Irati and other employers; it contains no Urraúl Bajo municipal selection call. Because the site is HTTP-only while OfficialClient enforces HTTPS, and the offers page mixes private/external offers with no Urraúl Bajo own call, no municipal-site scraper is added. Two historical calls were verified from separate official municipal pages: (1) the 2022 stabilization call on /proceso-de-estabilizacion/ (SHA-256 744a528069f2b7582e69e0cd4fbfbe0fb4d78aa7ed8d6f34143f79a81b22499f), with municipal copies of Resolution 90/2022 (SHA-256 9ca2967d54dab7ff69d256c251f2acc1cdd94e7b0d2df7a61356da46b5054183), Annex I (SHA-256 f03a63408c55f3b7efeaa08342fee43b42360e6bd5f1ab38277b8cf226b35cf4) and BON 2022/237/33, plus the 2023 appointment BON 2023/127/17; closed and not added to the catalogue; and (2) the joint 2023 Agrupación de Ayuntamientos de Urraúl Alto y Urraúl Bajo temporary secretariat/intervention call on its municipal page (SHA-256 a2de41cb17c1aa97bc736b6e8b5fa36ecdd9624f803d030223a08841d257d055), with official bases (SHA-256 97d7918e172ecb98a18adccf2d00bbdcc37689aba2aa819798c4f0a5b5d59447), 13 November 2023 agreement certificate (SHA-256 246915a3715f619552afd4c98461607f992a1a4ccceca9757c7cfec6273c8c71) and SNA offer PDF (SHA-256 1b2369280a54c220ae672230bcf14362dfcef3d7d510c665bc354271c9c813f4): applications closed at 14:00 on 27 November 2023, level A temporary administrative contract, 40-question test on listed legislation; joint grouping entity and closed, no catalogue fixture added. The electronic office https://sedeelectronica.urraulbajo.es/ returned HTTP 200 (sampled SHA-256 bd03ec1976b705af38f0477debc8afd7fdf96c74ab0ff772004ddb33595601a2) and its landing preview shows December 2026 notifications/edicts and a 2024 jury list, not an employment call; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the board and documents were not requested. The prior 2026-12-02 review is preserved in priorReview. Urraúl Bajo becomes connected-partial and this review does not establish the absence of municipal vacancies or complete direct coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "53a33d432d2c803e3f990293b97177eaca98fe1957d392b86ddac9b97133a950",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "32a2d8a1a4d50fa4f6367b3c944889d2446475eb51aa3ec8cd7ecabf4746df70",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "URRAÚL BAJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "53a33d432d2c803e3f990293b97177eaca98fe1957d392b86ddac9b97133a950",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "32a2d8a1a4d50fa4f6367b3c944889d2446475eb51aa3ec8cd7ecabf4746df70",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAUL BAJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "06d52bb152d828c4d23ed1b45b7541554ecc47f10b0083835776970df6ad884f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "24466948d9a2a29be75458beae6d72e6756fe77b78f17379468ba45af1d952ef",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f6c793c5a5ed6370ff1bc900e97d84534f1a54ad3d5cab8d50b39f5da9bb4574",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fdfa2b73a6ee00eef480d0efcbce291011f9ae493632ffdb45f88d29aa9c4c81",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAUL BEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "58f47fe85043a775d068acf6870a65e4b40179898ef74c477f417b80428baf73",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "46aee2813149a3dad15fd366fa85285a38c2868d7e860f447126d4200421cca6",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAÚL BAJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a6e58de6374d54ffc439c79cbd49791591bd0aa938fb131c1909943d03191e7b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRA%C3%9AL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bee750bb0adc0be00f09dd41ff758c6b4e02be704e359f8c6f2a4ecce75e5a6f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAUL BAJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAUL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9837b980672d2aa38d08f84b8ad012feabdec3b5e1a83f051178ac28b798a8dc",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAUL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6bf76701bbef7141a00ccff65976bd93c894785a2192adbad44666b6583559ff",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ead06638a8b34e2a2ba09ce934eed674f886f11edd434d9b98bb01066af86bb2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "9335c6673671a16b623ba9e652c1bad824b8360f363dd7b0cdb4a31883df8904",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAUL BAJO / URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BAJO%20%2F%20URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2e080040b3f33cd6a45e92f85544bf2fea3fbda2e8b72b8751044625f71bd60b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BAJO%20%2F%20URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "b34d677b9778367a40addef173f221eb6eb27709c0d6c1942669e5e45a63cdae",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAUL BAJO/URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BAJO%2FURRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "10603c413345118430922c1b444104014668ff5b22b367d63c46cfb5a0bf0ef7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAUL%20BAJO%2FURRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "52ff718a4d7a7a4e1112d363c4e86c4faf41c34ca0cc7cc24380a20734fa65d0",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAÚL BAJO / URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO%20%2F%20URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "05d2a3d4ad3874bb83234cc11a7b5fd6986e93bdc283b89c493df85b3a56a20a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO%20%2F%20URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "750e2d5c60893a45abbeb9bc805ef43b6fb86ae46819d22dbcd1de4635f3e25f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAÚL BAJO/URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO%2FURRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fa4c678a4d1e579677ae2e78dd18e926a5701d6b0bd3d6f6db6aa87af7965032",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO%2FURRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "394c93dce80dec6aff07fcf8e53d5912787b77f7d7e42a7dcbff7f5018d80dad",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAUL BAJO / URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAUL%20BAJO%20%2F%20URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "37cf242d1a497b850c1be8c51363c110c5749a437477793ee5d7af280e5c6ea4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAUL%20BAJO%20%2F%20URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2078f774f20273239ddb91422cd13080a0f23a96d513b12eb06593441a432b0b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAUL BAJO/URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAUL%20BAJO%2FURRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fe4aa75f8b59ae9007746b06b46f7229b3a14275e3a4a5f1a78dc005af17a41e",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRAUL%20BAJO%2FURRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0299790fb8dee9874aeb3de6b0e354e9051c561e8636005d4099bc32885de2fd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAÚL BAJO / URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRA%C3%9AL%20BAJO%20%2F%20URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7e01a427a3afb8f326b1f17fa220d9d92bf74f91d1bffc176f74aac840a738a2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRA%C3%9AL%20BAJO%20%2F%20URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3455ebee24560006352593c8ed87ca6bef46432126a53a812425c3ce21d981b7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE URRAÚL BAJO/URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRA%C3%9AL%20BAJO%2FURRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "83b20a5d30e853071ae4b89f76d4f587ccc522f3b6dabd7d251e3082f1a72596",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20URRA%C3%9AL%20BAJO%2FURRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "93fb382c059f83f6f11a91b4e824e9f7b4dccbde98cd8142bc910c3bfa5be850",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "URRAULBEITIKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAULBEITIKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "c228bca9ba1a5e2ea9eb9bdc92625b26651cba5929651a2852cbb21422b24579",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRAULBEITIKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8eca09eea69d8f142d516cd5114aa91760f98f735de76be187aadd8e2f4927f9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE URRAULBEITI",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URRAULBEITI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "52b352ea43ce875f19b03b19feb14b87ce42b0ffc706392ef80964a893174be0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URRAULBEITI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e418fe46a8d282846ca484d6d04aaa4a3257205baa772de3f7bf2a3f53a2cecd",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE URRAÚL BAJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a369118d4333efefefa461892b144a7762b38f97627c899f7dc79bdb49239d29",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URRA%C3%9AL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4156bb8bfa68b72c21038a31eb49f5fd772010cfe58109a0beed9d5b24f30f86",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE URRAUL BAJO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URRAUL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "29230d35293af46a62bb371bb3d1f25305360da6c8b4122d11da8cd00151f7e3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20URRAUL%20BAJO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3bdea5563552a7323aeb7d199fb81d5e3715f905f4518f190e8d8151c5ac7184",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2017,
+          "title": "Juez de Paz titular y suplente en Urraul Bajo",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-urraul-bajo/webivap00-a2enpleg/es/",
+          "detailSha256": "e665407702214560f1303e94311535c6752ab57eaab14fac61219da5acf0fdc1",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/urraul_bajo_epai_titul_supl/es_def/data/es_r01dtpd15b13821a241bf6842114711d4957e631a4",
+          "dataSha256": "0900f22f5d59fb7ac22a3569f59f1ac3e7ac54f38831699386c346cad9f0daf8",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2017/61/49",
+          "bulletinSha256": "588d44333ecc7f6dd1966f9042bd1dd82b58a844a544fbf01f84332b08f59680",
+          "noticeCode": "L1703181",
+          "publishedAt": "2017-03-28",
+          "startDate": "2017-03-29",
+          "endDate": "2017-04-28",
+          "note": "Historical Juez de Paz titular and sustituto public-office call, two vacancies, applications at municipal offices during fifteen business days from the day after BON publication; no qualification, language profile or exam syllabus published. Not a municipal staff selection call; no catalogue fixture added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 7,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "49802178e17b054ef255b9152869903516dcd23902eabb7f4e2dd7e410dd8904",
+        "titleSearchSha256": "e3c73751ae7601e6a175ce46b78cb42dbd14e11b2205b09e216ec1afa3efed7d",
+        "organizerQueries": [
+          {
+            "query": "URRAUL BAJO",
+            "results": 7,
+            "sha256": "49802178e17b054ef255b9152869903516dcd23902eabb7f4e2dd7e410dd8904"
+          },
+          {
+            "query": "URRAÚL BAJO",
+            "results": 7,
+            "sha256": "17638de5917cef6a17b70c383b06c11be09cdbadcae8803949712d7d34fe5e3a"
+          },
+          {
+            "query": "URRAUL ALTO",
+            "results": 4,
+            "sha256": "69e59d3206c870de384b3026debfbaeaf5da5b639cb8f903d0c415f7b49435a2"
+          },
+          {
+            "query": "AGRUPACION DE AYUNTAMIENTOS DE URRAUL ALTO Y URRAUL BAJO",
+            "results": 0,
+            "sha256": "2856e66baf4a31c9913900539d1b959610f00a1ab6bf74300d915ba3a003d557"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "URRAUL BAJO",
+            "results": 0,
+            "sha256": "e3c73751ae7601e6a175ce46b78cb42dbd14e11b2205b09e216ec1afa3efed7d"
+          },
+          {
+            "query": "URRAÚL BAJO",
+            "results": 0,
+            "sha256": "b28f197c3c831570c5ad6a5fc5956a55ecbb83ee3adbac2a0001e9102e48509d"
+          }
+        ],
+        "municipalContentSearchResults": 51,
+        "municipalContentSearchSha256": "8743257b5e019bd0ee0030f5338a79a69fd73d376c132cb994e4bb4251bd5bae",
+        "groupingContentSearchResults": 10,
+        "groupingContentSearchSha256": "d9cb52a3679b16e8eb46c433fdf54b57aefba9288553b598eb683b8bc946da35",
+        "municipalOrganoNotices": [
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/127/17",
+            "sha256": "375b6f25cc61e2fffac4aa5b33efc0700d9bfa1433301dbc623c845c2380b405",
+            "noticeCode": "L2308491",
+            "note": "Appointment of the successful candidate as permanent part-time official administrative staff (75% jornada) after the 2022 stabilization merit contest; closed process, not a new call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/33",
+            "sha256": "bfbfe55648ea5ece443519788ec728d0fd2bc2cce4dce6a8292de2a7d5fb3d0e",
+            "noticeCode": "L2215534",
+            "note": "Resolution 90/2022 and complete bases for one permanent laboral fijo official administrative post (C, 75% jornada, Bachiller/FP2 or equivalent; English, French, German and Basque are merits), by stabilization merit contest under Ley 20/2021. Telematic application through the municipal web form, 15 natural days from the day after BON publication; no selection syllabus; historical and closed, no catalogue fixture added."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/100/55",
+            "sha256": "882801bd0e03cdb62ab00e4ef61347fdd2b13ecc17e3e2767e887f231b21a4cb",
+            "noticeCode": "L2207300",
+            "note": "2022 public employment offer planning one shared secretariat-intervention post included in the Agrupación de Ayuntamientos de Urraúl Alto y Urraúl Bajo; planning notice, not the selection call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/97/44",
+            "sha256": "22c1744a823a62912d89bb0ba24756c0dce87237d245b829dfccdaee4b0dc830",
+            "noticeCode": "L2207004",
+            "note": "2022 public employment offer planning one part-time (75%) official administrative post; planning notice, not the selection call."
+          },
+          {
+            "year": 2009,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2009/71/60",
+            "sha256": "01fb54f52c2cc1e19296255d259ba54609cf2ce629a4130378cf0f480953aeb8",
+            "noticeCode": "L0915712",
+            "note": "Approval of the 2009 staffing plan; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/100/36",
+            "sha256": "e5526702426fab0116adebbeb7e51fb2d0538a73e4bfd06a26b8a30332e85658",
+            "noticeCode": "L0810991",
+            "note": "Approval of the 2008 staffing plan; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2004,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/84/23",
+            "sha256": "ece093c4698b65b2d2f446699bd31ebaaf454f83b5c8997d2939628263735868",
+            "noticeCode": "L0409673",
+            "note": "Approval of the 2004 staffing plan; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "allAnnouncementOrganoResults": 200,
+        "allAnnouncementOrganoSearchSha256": "0733089a67b1907943d198cfbfd6cda63b1c9b8e9730da2465950562213b4a37",
+        "note": "BON search is a public POST form with dynamic form tokens; hashes are sampled retrieval snapshots. Under classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo, organizer URRAUL BAJO returned 7 notices, organizer URRAÚL BAJO returned 7, organizer URRAUL ALTO returned 4 (separate municipality), title URRAUL BAJO returned 0, title URRAÚL BAJO returned 0, and content URRAUL BAJO returned 51 including notices of other entities. Organizer AGRUPACION DE AYUNTAMIENTOS DE URRAUL ALTO Y URRAUL BAJO returned 0 and its content search returned 10, including Mancomunidad de Servicios de la Comarca de Sangüesa notices and 2022 Navarra Government resolutions; none is a Urraúl Bajo-only municipal selection call. The seven municipal organizer notices are the 2022 stabilization call, its 2023 appointment, two 2022 public employment offer planning notices, one shared-secretariat planning notice and 2004-2009 staffing plans. All-announcement organizer URRAUL BAJO search hit the 200-result cap. No current open municipal call was found."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2420000",
+      "directorySha256": "760f0a9107b04671bb90b5b726dd6e7b97053a8b89f7e43835ab40e5b90add97",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.urraulbajo.es/",
+      "municipalHomepageSha256": "a2b56cd5632d7d143a44f96a4c3facec05a8c48846c1104b5d23a1b0054d5012",
+      "municipalHomepageOutcome": "http-200-https-connection-reset",
+      "municipalRobotsUrl": "http://www.urraulbajo.es/robots.txt",
+      "municipalRobotsSha256": "bee36490a20eb688a2d582bfc69a8b293429af016e0e24fd6296486cf4ebeb16",
+      "municipalRobotsOutcome": "http-200",
+      "municipalCategoriesApiUrl": "http://www.urraulbajo.es/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "70a637d129b4761372c05b3ac1a61fef295f173eea3d389d55c231c3cca9126f",
+      "municipalPostsApiUrl": "http://www.urraulbajo.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "daa182912868d2b8317067b203b07e2da2368c3d5f1568db8990b23f91286e37",
+      "municipalPostsApiCount": 135,
+      "municipalPagesApiUrl": "http://www.urraulbajo.es/wp-json/wp/v2/pages?per_page=100",
+      "municipalPagesApiSha256": "bf17a544c96940e1bfa0431f3b751917e11467e7f2b6c055021a29a9bacc3875",
+      "municipalPagesApiCount": 47,
+      "municipalMediaApiUrl": "http://www.urraulbajo.es/wp-json/wp/v2/media?per_page=100",
+      "municipalMediaApiSha256": "d4f202e238cd7eedfab30171f59a734aee1a1de552c503e02289fc1e7fe6a26a",
+      "municipalMediaApiCount": 1191,
+      "municipalPosts365Url": "http://www.urraulbajo.es/wp-json/wp/v2/posts?after=2025-12-28T00:00:00.000Z&orderby=date&order=desc&per_page=100&page=1&_fields=id%2Cdate%2Clink%2Ctitle%2Ccontent",
+      "municipalPosts365Sha256": "25c54f10a963c82169a60c00132d76ddfc8913622f10c7c334f7cee03a9de2dc",
+      "municipalPosts365Count": 18,
+      "municipalEmploymentPageUrl": "http://www.urraulbajo.es/ofertas-de-empleo/",
+      "municipalEmploymentPageSha256": "b6ef40202681b3a079dfc065d50c89a8427843a150fcaafa96a0945668d7010a",
+      "municipalEmploymentPageModifiedAt": "2026-12-21T12:14:05",
+      "municipalEmploymentListingNote": "The directory-listed municipal site http://www.urraulbajo.es/ is HTTP-only: HTTPS requests reset the connection while OfficialClient enforces HTTPS. Its HTTP robots.txt disallows nothing and declares sitemaps. WordPress posts API lists 135 posts (rolling 365-day snapshot has 18 general notices and no employment call), pages API lists 47 pages, categories API lists 6 categories with no dedicated employment category, and media API reports 1,191 attachments. The page /ofertas-de-empleo/ (page id 8930, modified 2026-12-21; HTTP 200) is an official municipal listing of current local offers, but it consists overwhelmingly of private-sector vacancies and offers of other entities (for example BON 2026/42/20, 2026/36/36, 2026/36/35 and 2026/38/44 for Mancomunidad de Servicios Sociales de Lumbier and Ayuntamiento de Aoiz, plus Mancomunidad RSU Irati and other employers), not Urraúl Bajo municipal selection calls. No Urraúl Bajo own current call is listed there. Two historical Urraúl Bajo/grouping calls are on separate municipal pages: the 2022 stabilization call verified against BON 2022/237/33 and its 2023 appointment, and the 2023 joint Urraúl Alto/Urraúl Bajo temporary secretariat/intervention call with its bases, agreement and SNA offer PDFs (applications closed 27 November 2023). The electronic office landing preview contains December 2026 notifications/edicts and a 2024 jury list, not an employment call; its robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so the board and documents were not requested. No municipal-site scraper is added because the site is HTTP-only, the offers page mixes external/private offers, and no reusable HTTPS municipal listing exists.",
+      "municipalVerifiedCalls": [
+        {
+          "title": "Proceso de Estabilización — Oficial Administrativo",
+          "entity": "Ayuntamiento de Urraúl Bajo",
+          "pageUrl": "http://www.urraulbajo.es/proceso-de-estabilizacion/",
+          "pageSha256": "744a528069f2b7582e69e0cd4fbfbe0fb4d78aa7ed8d6f34143f79a81b22499f",
+          "publishedAt": "2022-11-29T11:21:18",
+          "bonUrl": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/33",
+          "bonSha256": "bfbfe55648ea5ece443519788ec728d0fd2bc2cce4dce6a8292de2a7d5fb3d0e",
+          "noticeCode": "L2215534",
+          "resolutionUrl": "http://www.urraulbajo.es/wp-content/uploads/sites/147/2022/11/RESOLUCION-No-90-2022-CONVOCATORIA.pdf",
+          "resolutionSha256": "9ca2967d54dab7ff69d256c251f2acc1cdd94e7b0d2df7a61356da46b5054183",
+          "annexUrl": "http://www.urraulbajo.es/wp-content/uploads/sites/147/2022/11/ANEXO-I-CUADRO-CARACTERISTICAS-CONCURSO-DE-MERITOS.pdf",
+          "annexSha256": "f03a63408c55f3b7efeaa08342fee43b42360e6bd5f1ab38277b8cf226b35cf4",
+          "appointmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2023/127/17",
+          "appointmentSha256": "375b6f25cc61e2fffac4aa5b33efc0700d9bfa1433301dbc623c845c238b405",
+          "deadline": null,
+          "status": "Cerrada",
+          "note": "Historical stabilization merit contest for one permanent laboral fijo official administrative post, level C, 75% jornada, Bachiller/FP2 or equivalent; language merits only. Applications were telematic through the municipal web form during 15 natural days from the day after BON publication; no selection syllabus is published. Appointment in BON 2023/127/17 (L2308491) confirms the process closed. No catalogue fixture added."
+        },
+        {
+          "title": "Contratación temporal Secretaría — Agrupación de Ayuntamientos de Urraúl Alto y Urraúl Bajo",
+          "entity": "Agrupación de Ayuntamientos de Urraúl Alto y Urraúl Bajo para servirse de un mismo Secretario",
+          "pageUrl": "http://www.urraulbajo.es/convocatoria-concurso-oposicion-provision-temporal-plaza-secretario-agrupacion-ayuntamientos-de-urraul-alto-y-urraul-bajo/",
+          "pageSha256": "a2de41cb17c1aa97bc736b6e8b5fa36ecdd9624f803d030223a08841d257d055",
+          "publishedAt": "2023-11-16T10:30:11",
+          "basesUrl": "http://www.urraulbajo.es/wp-content/uploads/sites/147/2023/11/CONDICIONADO-BASES-URRAUL-ALTO-Y-URRAUL-BAJO.pdf",
+          "basesSha256": "97d7918e172ecb98a18adccf2d00bbdcc37689aba2aa819798c4f0a5b5d59447",
+          "agreementUrl": "http://www.urraulbajo.es/wp-content/uploads/sites/147/2023/11/CERTIFICADO-ACUERDO-2023-11-13.pdf",
+          "agreementSha256": "246915a3715f619552afd4c98461607f992a1a4ccceca9757c7cfec6273c8c71",
+          "snaOfferUrl": "http://www.urraulbajo.es/wp-content/uploads/sites/147/2023/11/Secretario-Ayuntamiento-Urraul-Alto-Bajo.-Contrato-Temporal.pdf",
+          "snaOfferSha256": "1b2369280a54c220ae672230bcf14362dfcef3d7d510c665bc354271c9c813f4",
+          "deadline": "2023-11-27",
+          "status": "Cerrada",
+          "note": "Joint grouping call, not a Urraúl Bajo-only municipal call. Temporary administrative contract for the shared secretariat/intervention post (level A, six months renewable), merit contest with a 40-question theory-practice test on listed legislation; applications until 14:00 on 27 November 2023 by municipal register, email or electronic office. Historical and closed; no catalogue fixture added."
+        }
+      ],
+      "electronicOfficeUrl": "https://sedeelectronica.urraulbajo.es/",
+      "electronicOfficeOutcome": "permitted-landing-page-accessible-no-employment-call",
+      "electronicOfficeSha256": "bd03ec1976b705af38f0477debc8afd7fdf96c74ab0ff772004ddb33595601a2",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.urraulbajo.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board and its documents were not requested. The permitted landing page preview shows December 2026 notifications/edicts and a 2024 jury list, not an employment call."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -34763,7 +35202,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.URRA%C3%9AL%20BAJO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-243",
