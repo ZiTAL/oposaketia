@@ -55437,11 +55437,26 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15T00:13:02Z",
+      "reviewedAt": "2026-12-28T18:54:19Z",
       "url": "https://www.anglet.fr/ma-ville/economie-et-emploi/fiche-pratique/actualites/offres-demploi/",
-      "outcome": "official-board-inaccessible",
+      "outcome": "official-board-inaccessible-current-offer-covered-by-existing-source",
       "applicationPortalUrl": "https://teleservices.anglet.fr/WEBDEMANDES_WEB/FR/offreemploi/PageListeAnnonces.awp",
-      "note": "The Ville d'Anglet official Économie et Emploi section links to this municipal offers page. The page returned HTTP 200 on 15 December 2026 and embeds the teleservices.anglet.fr job board in an iframe; it says applications must use the form associated with each announcement. Direct HTTPS requests to the embedded board and its robots.txt timed out after 12 seconds, and the board was also inaccessible through the web reader. Consequently no live municipal announcement or official attachment, selection bases, deadline, requirements or syllabus could be verified from this board. Existing Emploi Territorial and Choisir le service public records provide partial Anglet presence only. No dedicated scraper is justified by this review, and the inaccessible board does not establish an absence of vacancies or complete coverage."
+      "officialEmployerListingUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39392",
+      "officialEmployerFeedUrl": "https://www.emploi-territorial.fr/rss?search-col=39392",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "cdgRecruitmentListingUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "offers": [
+        {
+          "offerUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/assistant-administratif-et-d-accueil---commune-d-anglet-reference-O064261217000263/",
+          "territorialOfferUrl": "https://www.emploi-territorial.fr/offre/o064261217000263-assistant-administratif-accueil",
+          "documentUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-o064261217000263/1797547762/assistant-administratif-et-d-accueil-commune-d-anglet-choisir-le-service-public.pdf",
+          "documentSha256": "31b863cd1a4fadaa7a7a7f2b07895dbbaf5be624f5d90d943c305101061f9aad",
+          "publishedAt": "2026-12-17",
+          "deadline": "2027-01-03"
+        }
+      ],
+      "priorReview": "2026-12-15T00:13:02Z (official-board-inaccessible): The Ville d'Anglet official Économie et Emploi section links to this municipal offers page. The page returned HTTP 200 on 15 December 2026 and embeds the teleservices.anglet.fr job board in an iframe; it says applications must use the form associated with each announcement. Direct HTTPS requests to the embedded board and its robots.txt timed out after 12 seconds, and the board was also inaccessible through the web reader. Consequently no live municipal announcement or official attachment, selection bases, deadline, requirements or syllabus could be verified from this board. Existing Emploi Territorial and Choisir le service public records provide partial Anglet presence only. No dedicated scraper is justified by this review, and the inaccessible board does not establish an absence of vacancies or complete coverage.",
+      "note": "Coverage follow-up on 28 December 2026: the municipal Offres d'emploi page still returned HTTP 200 and only embeds the same teleservices.anglet.fr job board in an iframe; direct TCP connections and HTTPS requests to the embedded board and its robots.txt timed out again, so its live announcements remain unverified. The page tells applicants to use the form associated with each announcement. A previously missed reusable official employer listing was verified on Emploi Territorial: https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39392, with an accessible RSS feed at https://www.emploi-territorial.fr/rss?search-col=39392. On review it showed one current municipal offer, O064261217000263, Assistant administratif et d'accueil - COMMUNE D'ANGLET, published on 17 December 2026 with an application deadline of 3 January 2027 inclusive, category C, a permanent vacancy from 1 February 2027 open to titulaires and contractuels under article L332-14, and a jury on 13 January 2027. The same offer appeared in the official Choisir le Service Public department 64 search (214 current offers across 11 pages) and in its official PDF (SHA-256 31b863cd1a4fadaa7a7a7f2b07895dbbaf5be624f5d90d943c305101061f9aad), which states bac+2 or bac+3 in gestion administrative or assistanat de direction and confirmed experience, and directs applicants to the municipal offers page. This is a job advertisement; no separate selection bases, examination rules or syllabus were verified. The CDG 64 assisted-recruitment list returned HTTP 200 with six current offers, none from Anglet. The existing registered emploi-territorial and choisir-public departmental scrapers already discover this offer and future live offers with an Anglet workplace, so no duplicate Anglet employer-search scraper or catalogue record was added. The checked listings do not establish complete municipal employment coverage or prove the absence of other vacancies."
     }
   },
   {
