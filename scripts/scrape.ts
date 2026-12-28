@@ -228,6 +228,7 @@ import {scrapeSanMartinDeUnx} from './scrapers/san-martin-de-unx';
 import {scrapeSansol} from './scrapers/sansol';
 import {scrapeSarries} from './scrapers/sarries';
 import {scrapeTirapu} from './scrapers/tirapu';
+import {scrapeUcar} from './scrapers/ucar';
 import {scrapeLeoz} from './scrapers/leoz';
 import {scrapeLizoainArriasgoiti} from './scrapers/lizoain-arriasgoiti';
 import {scrapeGaraioa} from './scrapers/garaioa';
@@ -1080,6 +1081,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           sansol:()=>scrapeSansol(client,now,warn),
           sarries:()=>scrapeSarries(client,now,warn),
           tirapu:()=>scrapeTirapu(client,now,warn),
+          ucar:()=>scrapeUcar(client,now,warn),
           leoz:()=>scrapeLeoz(client,now,warn),
           'lizoain-arriasgoiti':()=>scrapeLizoainArriasgoiti(client,now,warn),
           garaioa:()=>scrapeGaraioa(client,now,warn),

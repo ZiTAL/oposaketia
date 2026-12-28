@@ -33156,16 +33156,17 @@
     "name": "ÚCAR",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31234",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "ucar"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "Nafarroako toki-entitateen erregistroak Úcar udalerri soila, P3123400H NIFa eta ucar.sedelectronica.es/info.0 argitaratzen ditu (HTTP 200; SHA-256 aa0f081da94bdd008d1a9b1c915e46fe130b9af37ec6a7ef526ff79376b928d6). Egoitzaren hasierako orria eskuragarri dago, baina robots.txt fitxategiak /board eta dokumentuen bideak baztertzen ditu. Ez da udalaren deialdirik eta haren dokumentu ofizialik egiaztatu; zuzeneko enplegu-estaldura pendiente dago.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Úcar udalerrirako hamabost babesle-izen zehatzekin: ÚCAR, UCAR, AYUNTAMIENTO DE ÚCAR, AYUNTAMIENTO DE UCAR, UCARKO UDALA, UDALA DE ÚCAR, UDALA DE UCAR, ÚCAR / UCAR, ÚCAR/UCAR, UCAR / UCAR, UCAR/UCAR, AYUNTAMIENTO DE ÚCAR / UCAR, AYUNTAMIENTO DE ÚCAR/UCAR, AYUNTAMIENTO DE UCAR / UCAR eta AYUNTAMIENTO DE UCAR/UCAR. Hamabost kontsulta aktiboek eta hamabost denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak 2014ko Bake Epaileen (Juez de Paz) deialdi historikoaren bi erregistro ditu (BON 2014/119/41 L1408487 eta BON 2014/122/17 L1408855); BONen 1.2.2/2.1 atalean argitaratzaile ÚCAR edo UCAR bilatzeak 8 plantilla organikoko ohar eman zituen (2005-2009, ez hautaketa-deialdirik) eta izenburuan 0; iragarki guztietan argitaratzailearen eta 'Juez' izenburuaren bilaketak 7 Bake Epaileen ohar eman zituen, azkena 2026/222/59 L2613857 (2026-11-06, epe erlatiboa itxita) eta 2026ko 2027ko plantilla organikoaren oharra (2026/248/62 L2615374) ere badago. Udal egoitzaren /info.0 hasierako orria sesio-cookiearekin eskuragarri dago, baina aurreikuspenak ez du enplegu-deialdirik erakusten; robots.txt-ek /, /info eta /info.0 baino ez ditu baimentzen eta /board eta dokumentu-bideak baztertzen ditu. `ucar` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Úcar"
     ],
@@ -33192,13 +33193,400 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://ucar.sedelectronica.es/info.0",
-      "outcome": "official-notice-board-robots-disallowed-no-call-verified",
-      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2340000",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "ucar"
+      ],
+      "priorReview": "2026-12-02 (official-notice-board-robots-disallowed-no-call-verified; url https://ucar.sedelectronica.es/info.0): The Navarra local-entity registry identified Úcar as a simple municipality, NIF P3123400H, with the electronic office as its website. The permitted /info.0 landing page showed no identifiable employment call in its notice preview, and robots.txt allowed only /, /info and /info.0 while disallowing /board and document paths. No municipal call with official selection documents was verified.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by fifteen exact sponsor labels ÚCAR, UCAR, AYUNTAMIENTO DE ÚCAR, AYUNTAMIENTO DE UCAR, UCARKO UDALA, UDALA DE ÚCAR, UDALA DE UCAR, ÚCAR / UCAR, ÚCAR/UCAR, UCAR / UCAR, UCAR/UCAR, AYUNTAMIENTO DE ÚCAR / UCAR, AYUNTAMIENTO DE ÚCAR/UCAR, AYUNTAMIENTO DE UCAR / UCAR and AYUNTAMIENTO DE UCAR/UCAR. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 ed0a78f56e56db871807f3cca5d69a578647ceaad7fb88e6e2a3f21afad26b19 and main all-time SHA-256 88ccefc4400954c33d7b66199611cfdd05034e646757c9bbb3da90e439b24c31); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring ucar source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Úcar or Ucarko Udala identity, rejects the separate Mancomunidad de Servicios Administrativos de Valdizarbe, Mancomunidad de Valdizarbe / Izarbeibarko Mankomunitatea, Servicios Arga Valdizarbe S.L. / Arga Izarbeibarko Zerbitzuak S.L., Mancomunidad de Servicios Sociales de Base y Deportes Valdizarbe, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/ucar.test.ts, and covers only future IVAP-published calls under those fifteen exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de0575b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains two rows mentioning Úcar: the historical 2014 Juez de Paz titular and substitute election announced in BON 2014/119/41 (catalog window 20/06/2014-07/07/2014, sponsor AYUNTAMIENTO DE ÚCAR) and repeated for BON 2014/122/17 (catalog window 25/06/2014-11/07/2014, sponsor UCAR, 2 vacancies). Their IVAP detail pages returned HTTP 200 (SHA-256 11e4f3052b3f01481c3bb22a11d0a21446229eed5809812943a2878f5e5b1a06 and f0b7c9f3d4a76e4d5bf491713f26be7f6e0239da99d36c043550645abc5b84f5), catalog-listed data XML returned HTTP 200 (SHA-256 f73e152369196773ece9ca6b1d6f103367886c5b6740119109dbc2d48282ff9b and a2dc233ae6c70798a5b7944700c383897d7be15a79d5d966a99a8ba9269d72d1), and the two BON notices (19 and 24 June 2014; sampled SHA-256 e0aa9aedba553a432ff0bdff56ee803c79fef45496b6e8844b0d7371b0f3e29d and 1571b7c75094018c2cfa0252dc882e5358fcc411c16c726b6d51558be144a799; codes L1408487 and L1408855) announce the election with a fifteen-business-day application period from the day after BON publication and publish no selection syllabus or academic/linguistic requirements. These historical calls are closed and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned eight notices for organizer ÚCAR and eight for organizer UCAR (sampled SHA-256 f7dc1886ab54a2eab69d09fda2fd83e4b6b3aba1d26a23319c7c1788c5cb4d5c and 174804b2509a799dc18c8a5210578c71cf985a37609e4b0e4b03ed7af7ab492f), all 2005-2009 staffing-plan (Plantilla Orgánica) approvals (codes L0817949, L0815541, L0718293, L0716369, L0619744, L0603657, L0523350 and L0510121), not selection calls with application periods; title searches ÚCAR and UCAR returned 0 (sampled SHA-256 7ff917c0d500c3d0e5b3100208d7828cd85f5d9e24c19a94a8acad9d4c0c01ca and 31af0ee7091c1f4c90a34201676f5f467220fb42d2dd455ccebb05975b92ae49). An all-announcement organizer ÚCAR search returned 200 notices (sampled SHA-256 747953bc99778449e3a51dcf9eabf74258e7ed60caf5d6cbb394b5eaf5b4517d; UCAR returned the same 200 cap with sampled SHA-256 3ba8771b8a5a44411a4866293e2a239a4e030611c95997e26ec437ef0bfec02a), including BON 2026/248/62 L2615374 of 14 December 2026 identifying the 2027 plantilla orgánica posts served by Valdizarbe administrative-association personnel, a staffing record rather than a selection call. An all-announcement organizer ÚCAR plus title 'Juez' search returned seven Juez de Paz public-office notices (sampled SHA-256 2f43681f49a6ed2b9e1f6ea1762bd4aac81cdf0473a8116108d64e9f1e8bdcb3; UCAR returned the same seven with sampled SHA-256 e150420dce2f79eaa180eca321b3a8b50e8976b3d709fe6dcf9c8eaff1e28879): BON 2005/120/128 L0519166, 2010/29/96 L1002821, 2014/119/41 L1408487, 2014/122/17 L1408855, 2018/210/20 L1812299, 2023/35/76 L2302093 and 2026/222/59 L2613857, not municipal staff selection calls; the latest notice was published on 6 November 2026 and its fifteen-business-day relative period expired before this review. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Úcar as simple municipality 2340000, non-Basque-speaking zone, Pamplona merindad, NIF P3123400H, address C/ Camino de Santiago, 3, 31154, phone 948350292, email ucar@mancomunidad-valdizarbe.es, website https://ucar.sedelectronica.es/info.0, mayor Jorge Juan Petrina Piñal and secretary José Mª Azanza Ruiz de Erenchun, and also lists the singular population entity 2340001. The IDECAL record returned HTTP 200 (sampled SHA-256 4e417836a74a0ecfdaed317e007264bdf7aac6887b36605f044d9717140b7722) and confirms the simple municipality, NIF, address, phone, email, website and 194 inhabitants. The electronic office /info.0 landing page was reachable with a session cookie and its notice preview showed only recent non-employment edicts and bandos; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0, disallowing /board and document paths, which were not requested. Hosts ucar.es and www.ucar.es returned HTTP 403 over HTTP and failed TLS verification over HTTPS, while ucar.eus and www.ucar.eus failed through the environment proxy; no separate reusable municipal employment listing was verified. Úcar remains connected-partial and this review does not establish the absence of municipal vacancies or complete direct coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "ed0a78f56e56db871807f3cca5d69a578647ceaad7fb88e6e2a3f21afad26b19",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "88ccefc4400954c33d7b66199611cfdd05034e646757c9bbb3da90e439b24c31",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ÚCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ed0a78f56e56db871807f3cca5d69a578647ceaad7fb88e6e2a3f21afad26b19",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "88ccefc4400954c33d7b66199611cfdd05034e646757c9bbb3da90e439b24c31",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "cbc0dbaf892b17367eeac2dccf94874bba7fe41be62e944c8e95dfe90e183687",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "65f00266f23ea62e445b2a11c29afbfa920ae164fdb048053986fbdaf15ee920",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ÚCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "94df5e16589af7c70d004ae5e10c8cf73e5e5e98a061483aaebab3576be87794",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20%C3%9ACAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "30bb0513ba396eb67f5ff7060027254c70d71a93c3e5c65a84aae207503db1e2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "763959ec08cadeaf42ee2aed78cecf6d8443171b51778400b5be4c7196bae5d8",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "7c3966e9d1ad9b56629787409ab82c9721e746a42485d2b01e9c8d65c5d39e3b",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UCARKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCARKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "85d9142e59530a537e84c664fc91465fb65acd2a7c7cf10f8ac17e55839e235f",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCARKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3960cedbbbb1b089b34c5ebeb55226d38886f611a18cbb5b37ed218b4d1e751d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ÚCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2d356129ddfe6dc0385d0e1b0a054858352b4e5dae97c3e80ee0fb23c91a0cac",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20%C3%9ACAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8481f0aef54c811780e35d0efa88e1df7f83f9c69bd701ed3a29636f1313acec",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "74ab6dec56f70569bfbfe0fbafc20641ad339d734980eded202428c7422ccefd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "911a60b39d16112d23ba39f9a5ef935058a5616823c77bc0196eebc9321f93c9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ÚCAR / UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR%20%2F%20UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "18b36fffe434565a6d427fc2b3135e1d49a85f65c453d14438c8922fdd953980",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR%20%2F%20UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cb104034d92d94ee88eaaff4e22f4b6f08e10b0eace7f7b6996fd17b2efc764e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ÚCAR/UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR%2FUCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "16bf6fcf6843cca942f9b8b50290406d62c4ef7a09103ef0abe74dafdf225a1c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR%2FUCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "692a9b3e0d79c1fcd45d3f816efab63da431971af7ff2abff45ab64fbc22e273",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UCAR / UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCAR%20%2F%20UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "18843d1ceda51661b4a4dcff697b7b53370c6fc34bdcd42aa0578cad56470820",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCAR%20%2F%20UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a3f5cd84a511defbc0581c6c8748e6772290d36b2aadf059f6521bfa712b85dc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UCAR/UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCAR%2FUCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "608e149c8752759f9b34fc010d73981ef1c9f059477e0691c527cfdcf698702c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UCAR%2FUCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5fa8f65680baadc07994b6d57f3989ace261b6920dd0f1820cc3f4646507bcec",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ÚCAR / UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20%C3%9ACAR%20%2F%20UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f376ab4da69fd6052fd96c13c895a2dcca5b870633e3f9265c2c8ef2d4063283",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20%C3%9ACAR%20%2F%20UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "63be4dd6a825a403b338d1fedc6b57dd2b2343045cb85fa4d21718479fdb1b4e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ÚCAR/UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20%C3%9ACAR%2FUCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "366678c2bf3f1ed33ace288702256a73366a35c59a3fb6ab9db742b8d700d395",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20%C3%9ACAR%2FUCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3f61b5f7f438dd77086d0bb82e956eca3336aeca783dd447ef54df694619823a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UCAR / UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UCAR%20%2F%20UCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b37cf0abfc384e1a9d6db0e6cd1c9e47c21ff755c524b8a92e8731300eba7e05",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UCAR%20%2F%20UCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a8d96406b3fb7e45ae1644a49baa91046f0a78f5131ae2d74c1f0746011dfad9",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UCAR/UCAR",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UCAR%2FUCAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "27f532b80fa76ebb3b7356bfc0e9ad6849be7d11aeda76d24c17890d07ce6129",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UCAR%2FUCAR;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ddfe3e933c9467be0e31c62c51939dbbdfea8515c52f9062f51df71a82fa24e4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 2,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Convocatoria elección Juez Paz titular y sustituto en Úcar",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-eleccion-juez-paz-titular-y-sustituto-en-ucar/webivap00-a2enpleg/es/",
+          "detailSha256": "11e4f3052b3f01481c3bb22a11d0a21446229eed5809812943a2878f5e5b1a06",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/2014_ucar_jdepaz/es_def/data/es_r01dpd0146b2d6ed0b150ca6482db4c31c504d545",
+          "dataSha256": "f73e152369196773ece9ca6b1d6f103367886c5b6740119109dbc2d48282ff9b",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/119/41",
+          "bulletinSha256": "e0aa9aedba553a432ff0bdff56ee803c79fef45496b6e8844b0d7371b0f3e29d",
+          "startDate": "2014-06-20",
+          "endDate": "2014-07-07",
+          "note": "BON 2014/119/41 (19 June 2014; code L1408487) announces titular and substitute Juez de Paz vacancies with a fifteen-business-day application period from the day after BON publication; it publishes no selection syllabus or academic/linguistic requirements. Historical closed Juez de Paz call, not a municipal staff selection call; no catalogue fixture added."
+        },
+        {
+          "year": 2014,
+          "title": "Convocatoria elección Juez Paz titular y sustituto de Úcar",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-eleccion-juez-paz-titular-y-sustituto-de-ucar/webivap00-a2enpleg/es/",
+          "detailSha256": "f0b7c9f3d4a76e4d5bf491713f26be7f6e0239da99d36c043550645abc5b84f5",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/ucar_juez/es_def/data/es_r01dpd146cca6c8d71ac041bdead3785ad13f1242",
+          "dataSha256": "a2dc233ae6c70798a5b7944700c383897d7be15a79d5d966a99a8ba9269d72d1",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/122/17",
+          "bulletinSha256": "1571b7c75094018c2cfa0252dc882e5358fcc411c16c726b6d51558be144a799",
+          "startDate": "2014-06-25",
+          "endDate": "2014-07-11",
+          "note": "BON 2014/122/17 (24 June 2014; code L1408855) announces titular and substitute Juez de Paz vacancies with a fifteen-business-day application period from the day after BON publication; it publishes no selection syllabus or academic/linguistic requirements. Historical closed Juez de Paz call, not a municipal staff selection call; no catalogue fixture added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 8,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "f7dc1886ab54a2eab69d09fda2fd83e4b6b3aba1d26a23319c7c1788c5cb4d5c",
+        "titleSearchSha256": "7ff917c0d500c3d0e5b3100208d7828cd85f5d9e24c19a94a8acad9d4c0c01ca",
+        "organizerQueries": [
+          {
+            "query": "ÚCAR",
+            "results": 8,
+            "sha256": "f7dc1886ab54a2eab69d09fda2fd83e4b6b3aba1d26a23319c7c1788c5cb4d5c"
+          },
+          {
+            "query": "UCAR",
+            "results": 8,
+            "sha256": "174804b2509a799dc18c8a5210578c71cf985a37609e4b0e4b03ed7af7ab492f"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "ÚCAR",
+            "results": 0,
+            "sha256": "7ff917c0d500c3d0e5b3100208d7828cd85f5d9e24c19a94a8acad9d4c0c01ca"
+          },
+          {
+            "query": "UCAR",
+            "results": 0,
+            "sha256": "31af0ee7091c1f4c90a34201676f5f467220fb42d2dd455ccebb05975b92ae49"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/152/63",
+            "sha256": "3d45cc6fa5b2639a8a94fe719db0da78936551ab43ac88451f83281642e8bf05",
+            "noticeCode": "L0817949",
+            "note": "Published 15 December 2008; definitive approval of the 2009 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2008,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/134/51",
+            "sha256": "a327484a0fc4c45898fd1a2fdf5030cc606500f81c3a5a6ae1047e0362888e1d",
+            "noticeCode": "L0815541",
+            "note": "Published 3 November 2008; initial approval of the 2009 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/157/21",
+            "sha256": "5b941a1c9c54bf3094e4556f7e5157cd5acefdccd93f7c686af07d7c3616bfd3",
+            "noticeCode": "L0718293",
+            "note": "Published 19 December 2007; definitive approval of the 2008 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/138/29",
+            "sha256": "0381f3ec12f200793730553c179b2fb8e70283add41fdbb18fffd33f5f77964d",
+            "noticeCode": "L0716369",
+            "note": "Published 5 November 2007; initial approval of the 2008 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/4/66",
+            "sha256": "c92573bbf7ba557f1f68648bfce5186ed6feb929bba39470232e44744e4ea713",
+            "noticeCode": "L0619744",
+            "note": "Published 8 January 2007; initial approval of the 2007 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2006,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/38/80",
+            "sha256": "518587c8c274284c015f239505e369e08cc3fcbf60f5cab3f0660c4f9e87763b",
+            "noticeCode": "L0603657",
+            "note": "Published 29 March 2006; definitive approval of the 2006 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/152/42",
+            "sha256": "dd909f7e117fef9d294b06834cbc4fdd834457f6bee57c7b91caf9bf71fa458b",
+            "noticeCode": "L0523350",
+            "note": "Published 21 December 2005; initial approval of the 2006 plantilla orgánica; administrative staffing notice, not a selection call."
+          },
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/59/34",
+            "sha256": "10d98e1dc3b55d2e59c8a7c076fcc8db26fd9e11448d73cd362e6c69f4ee0c96",
+            "noticeCode": "L0510121",
+            "note": "Published 18 May 2005; initial approval of the 2005 plantilla orgánica; administrative staffing notice, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "historicalJuezDePazNotices": [
+          {
+            "year": 2005,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2005/120/128",
+            "sha256": "72c6ce5d52012ded15257bbf80a28f5de8db2288db47eaecbbc4d354dc2babe8",
+            "noticeCode": "L0519166",
+            "note": "Published 7 October 2005 in section 2.3.5; historical call to elect Juez de Paz and substitute with a fifteen-business-day period from the day after BON publication; no selection syllabus or academic/linguistic requirements."
+          },
+          {
+            "year": 2010,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2010/29/96",
+            "sha256": "3f57e2eef0f3a826b79410e0e71120b04bb68c86b4ae66d9c994d1c0b7768a2b",
+            "noticeCode": "L1002821",
+            "note": "Published 5 March 2010; historical call to elect Juez de Paz and substitute with a fifteen-business-day period from the day after BON publication; no selection syllabus or academic/linguistic requirements."
+          },
+          {
+            "year": 2014,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2014/119/41",
+            "sha256": "e0aa9aedba553a432ff0bdff56ee803c79fef45496b6e8844b0d7371b0f3e29d",
+            "noticeCode": "L1408487",
+            "note": "Published 19 June 2014; historical call to elect Juez de Paz titular and substitute with a fifteen-business-day period from the day after BON publication; no selection syllabus or academic/linguistic requirements."
+          },
+          {
+            "year": 2014,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2014/122/17",
+            "sha256": "1571b7c75094018c2cfa0252dc882e5358fcc411c16c726b6d51558be144a799",
+            "noticeCode": "L1408855",
+            "note": "Published 24 June 2014; historical call to elect Juez de Paz titular and substitute with a fifteen-business-day period from the day after BON publication; no selection syllabus or academic/linguistic requirements."
+          },
+          {
+            "year": 2018,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2018/210/20",
+            "sha256": "1cb3b0ae88249f16a10f39fedc21565fce29f57291780a97cdc618930c58c909",
+            "noticeCode": "L1812299",
+            "note": "Published 30 October 2018; historical call to elect Juez de Paz titular and substitute with a fifteen-business-day period from the day after BON publication; no selection syllabus or academic/linguistic requirements."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/35/76",
+            "sha256": "3abee4660cf2954f63b580ebc4c5617b91103aba9e86ca9ec499181470858222",
+            "noticeCode": "L2302093",
+            "note": "Published 20 February 2023; call to elect juez de paz titular and substitute with applications at the municipal offices within fifteen business days from the day after BON publication; no selection syllabus or academic/linguistic requirements."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/222/59",
+            "sha256": "68df3fe438ceb9414430874fe360ee714c24f46467fe32cbd546eea3f712347b",
+            "noticeCode": "L2613857",
+            "note": "Published 6 November 2026; call to elect juez de paz titular and substitute with applications at the municipal offices within fifteen business days from the day after BON publication; relative period expired by 28 December 2026 and no selection syllabus or academic/linguistic requirements; not a municipal staff selection call."
+          }
+        ],
+        "allAnnouncementOrganoResults": 200,
+        "allAnnouncementOrganoSearchSha256": "747953bc99778449e3a51dcf9eabf74258e7ed60caf5d6cbb394b5eaf5b4517d",
+        "allAnnouncementUnaccentedOrganoSearchSha256": "3ba8771b8a5a44411a4866293e2a239a4e030611c95997e26ec437ef0bfec02a",
+        "historicalJuezDePazSearchSha256": "2f43681f49a6ed2b9e1f6ea1762bd4aac81cdf0473a8116108d64e9f1e8bdcb3",
+        "historicalJuezDePazUnaccentedSearchSha256": "e150420dce2f79eaa180eca321b3a8b50e8976b3d709fe6dcf9c8eaff1e28879",
+        "note": "Historical Juez de Paz public-office notices found with an all-announcement organizer ÚCAR (or UCAR) plus title 'Juez' search (seven results, including the 6 November 2026 notice BON 2026/222/59 L2613857 whose relative application period expired before 28 December 2026). The classification-scoped organizer searches returned only eight 2005-2009 plantilla orgánica approvals, and title searches returned none. The all-announcement organizer search returns a 200-result cap and includes the 14 December 2026 staffing notice BON 2026/248/62 L2615374 for the 2027 plantilla orgánica, not a selection call. BON pages carry dynamic tokens; hashes are sampled retrieval snapshots."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2340000",
+      "directorySha256": "4e417836a74a0ecfdaed317e007264bdf7aac6887b36605f044d9717140b7722",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "electronicOfficeUrl": "https://ucar.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "permitted-landing-page-accessible-no-employment-call-in-preview",
       "electronicOfficeRobotsUrl": "https://ucar.sedelectronica.es/robots.txt",
-      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 aa0f081da94bdd008d1a9b1c915e46fe130b9af37ec6a7ef526ff79376b928d6) and identifies Úcar as a simple municipality, NIF P3123400H, with this electronic office as its website. The permitted /info.0 landing page returned HTTP 200 (SHA-256 57868a0b4c160c126ca1f669d8cb74fabd781a5d1edf6c37f7335b975ca2c00e) and links to the notice board at /board, but showed no identifiable employment call in its notice preview. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0 for general crawlers; /board and document paths were not requested. No call with its official selection documents was verified. The earlier discovery redirect-loop result does not describe the current permitted landing page. Aggregate monitoring and a zero-record name match do not establish an absence of vacancies or full direct coverage."
-    }
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt allows only /, /info and /info.0 and disallows all other paths, including /board and document paths; only the permitted landing page was read and its notice preview showed no employment call.",
+      "municipalEmploymentListingNote": "No dedicated reusable Úcar municipal employment listing was verified. ucar.es and www.ucar.es returned HTTP 403 over HTTP and failed TLS verification over HTTPS; ucar.eus and www.ucar.eus failed through the environment proxy. The reachable electronic-office landing page at https://ucar.sedelectronica.es/info.0 showed no dedicated employment listing; its notice board is disallowed by robots.txt. The Mancomunidad de Valdizarbe is a separate entity already covered by valdizarbe."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.%C3%9ACAR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-235",
