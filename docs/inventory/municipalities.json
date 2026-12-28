@@ -38365,16 +38365,17 @@
     "name": "ZABALZA / ZABALTZA",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31262",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "zabalza"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Udal-webguneak HTTPS konexioa berrezarri du; egoitza elektronikoaren iragarki-taula robots.txt bidez baztertuta dago. Cendea de Olzako berdintasun-agentearen 2026ko deialdiak Zabaltza zerbitzu-hitzarmeneko udal gisa aipatzen du, baina plaza Cendea de Olzaren zerbitzukoa da. Zabaltzako zuzeneko estaldura pending da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Zabalza / Zabaltza udalerrirako hamasei babesle-izen zehatzekin: ZABALZA, ZABALTZA, AYUNTAMIENTO DE ZABALZA, AYUNTAMIENTO DE ZABALTZA, UDALA DE ZABALZA, UDALA DE ZABALTZA, ZABALZAKO UDALA, ZABALTZAKO UDALA, ZABALZA / ZABALTZA, ZABALZA/ZABALTZA, ZABALTZA / ZABALZA, ZABALTZA/ZABALZA, AYUNTAMIENTO DE ZABALZA / ZABALTZA, AYUNTAMIENTO DE ZABALZA/ZABALTZA, AYUNTAMIENTO DE ZABALTZA / ZABALZA eta AYUNTAMIENTO DE ZABALTZA/ZABALZA. Hamasei kontsulta aktiboek eta hamasei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerri honen erregistro historiko bat du (2014ko Juez de Paz eta Juez sustituto deialdia, ZABALZA babeslearekin); BON 2014/120/28 oharrak deialdi historiko itxia jasotzen du, ez udal-langileen hautaketa-deialdia; ez da katalogoko fitxarik gehitu. BONen 1.2.2/2.1 atalean argitaratzaile ZABALZA bilaketak 5 plantilla organikoko ohar eman zituen (2004-2008), ez hautaketa-deialdiak; argitaratzaile AYUNTAMIENTO DE ZABALZA, AYUNTAMIENTO DE ZABALTZA edo izenburuko ZABALZA/ZABALTZA bilaketek 0 eman zuten; sailkapenik gabeko argitaratzaile ZABALZA bilaketak 200 emaitza eta izenburuko ZABALZA bilaketak 145 eman zituen, eta BON 2026/259/51 (2027ko plantilla organikoa hasierako onarpena) eta BON 2026/39/84 (2026ko plantilla organikoa behin betiko onarpena) ohar administratiboak dira, ez hautaketa-deialdiak. Udal webgunea HTTP bidez irakurri da (HTTPSak konexioa eteten du) eta ez du enplegu-zerrenda bereizi errepikagarririk; egoitzako robots.txt-ak iragarki-taula baztertzen du. Aurreko 2026-12-04ko berrikuspena priorReview eremuan gordetzen da. `zabalza` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Zabalza / Zabaltza"
     ],
@@ -38414,21 +38415,339 @@
       "note": "The Navarra local-entity registry returned HTTP 200 and identifies Zabalza / Zabaltza as municipality 2620000, publishing www.zabalza.es. Verified-HTTPS requests to the municipal site's home page and robots.txt reset the connection; the apex home page returned proxy CONNECT 502. The electronic office home returned HTTP 200, identifies ZABALZA / ZABALTZA, and links to /tablondeanuncios/. Its robots.txt returned HTTP 200 and disallows /tablondeanuncios and child paths, so the notice board and selection documents were not crawled. No Zabalza-issued staff call with official selection documents was verified in this direct review; no scraper or catalogue record was added. Direct coverage remains pending; this does not establish an absence of vacancies or exhaust the BON archive."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-04",
-      "outcome": "municipal-notice-board-robots-blocked-shared-bon-call-verified",
-      "municipalWebsiteUrl": "https://www.zabalza.es/",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "zabalza"
+      ],
+      "priorReview": "2026-12-04 (municipal-notice-board-robots-blocked-shared-bon-call-verified; url https://www.zabalza.es/): Verified-HTTPS requests to the municipal website and its robots.txt reset the connection. The electronic office home and robots.txt returned HTTP 200; robots.txt disallows /tablondeanuncios and descendants, so the municipal board and its selection documents were not fetched. BON 2026/216/14 returned HTTP 200 with the published bases and Annex III syllabus for a 2026 equality officer call; clause 1.9 names Zabalza / Zabaltza as one of eight municipalities in a service agreement. The call expressly places the position in the service of Cendea de Olza / Oltza Zendea, which publishes the selection, and BON 2026/226/25 corrects its Basque text and merit cutoff. Both BON announcement paths are allowed by the consulted robots.txt. This verifies a shared-service call, not a Zabalza-issued call or a direct municipal employment feed. No Zabalza scraper or catalogue record was added. Direct coverage remains pending; the review does not prove an absence of vacancies or exhaust the BON archive.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by sixteen exact sponsor labels ZABALZA, ZABALTZA, AYUNTAMIENTO DE ZABALZA, AYUNTAMIENTO DE ZABALTZA, UDALA DE ZABALZA, UDALA DE ZABALTZA, ZABALZAKO UDALA, ZABALTZAKO UDALA, ZABALZA / ZABALTZA, ZABALZA/ZABALTZA, ZABALTZA / ZABALZA, ZABALTZA/ZABALZA, AYUNTAMIENTO DE ZABALZA / ZABALTZA, AYUNTAMIENTO DE ZABALZA/ZABALTZA, AYUNTAMIENTO DE ZABALTZA / ZABALZA and AYUNTAMIENTO DE ZABALTZA/ZABALZA. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 22b527fc95b4a82d93d41d3aaa2d0a4952b0178aae5ee76c801981ad9ce04681 and main all-time SHA-256 53bd886a1186a47d0718ba789ec19ace458e3cfdba4bcf5f3e7720bcd6ffecd3); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring zabalza source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Zabalza / Zabaltza or Zabalzako/Zabaltzako Udala identity, rejects Cendea de Olza / Oltza Zendea, Etxauri, Ciriza / Ziritza, Echarri / Etxarri, Bidaurreta, Belascoáin / Beraskoain, Valle de Ollo / Ollaran, Guirguillano, Servicio Agrupado, other municipalities, mancomunidades, agrupaciones, concejos and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/zabalza.test.ts, and covers only future IVAP-published calls under those sixteen exact sponsor labels, not calls published exclusively on the municipal website, electronic office or notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one historical row for this municipality: \"Vacante de Juez de Paz y Juez sustituto de Zabalza\" sponsored by \"ZABALZA\" with catalog window 21/06/2014-08/07/2014 and 2 vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 2c045954887bc0933fc2b76e2c6090dc31011550ebf14936d98409f7e413306e) and official data XML returned HTTP 200 (SHA-256 64a4c6f84810235324afab2b845fe07df518cd59fe5d8c1aa1d327b627ec6bba): presencial applications at the municipal offices in Zabalza, place Juez de Paz, two vacancies, the fifteen-business-day application window from BON publication, and empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and calendar fields. BON 2014/120/28 (published 20 June 2014; sampled SHA-256 12be631f2ebdad777b38bf62d83746c6ae274d945e061449b9d1171c5346f2b3; code L1408809) is in section 2.2 Disposiciones y anuncios ordenados por localidad under ZABALZA, is titled \"Vacante de Juez de Paz y Juez sustituto\", is signed 12 June 2014 by Alcaldesa Marina Mejías Jiménez, opens fifteen business days from the day after BON publication to apply at the municipal offices for Juez de Paz titular and sustituto, and publishes no selection syllabus or academic/linguistic requirements. It is a historical closed public-office call, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned 5 notices for organizer ZABALZA (sampled SHA-256 77848e7a22c9301fcb723f6d6870dbb178d3b691ca7557be01f93c913cc7013b): all are 2004-2008 plantilla orgánica approval notices (BON 2008/125/55, 2008/124/70, 2007/72/47, 2006/109/34 and 2004/145/24), not selection calls; organizer AYUNTAMIENTO DE ZABALZA returned 0 (sampled SHA-256 c4028cff4a73c4eb042bccb5d449230d8f95281db17c861707f10b882eb4ab25), organizer AYUNTAMIENTO DE ZABALTZA returned 0 (sampled SHA-256 9136bdfe324a5d7d36b5cd431b98ccd8087926329a93885be52ca20e964c7578), title ZABALZA returned 0 (sampled SHA-256 40d7f1297d9343549a091491bb9143d301d3746d3b4db8949bf2cd1062712e21) and title ZABALTZA returned 0 (sampled SHA-256 7736b7a72a670f816f12310c1d4b443a5c87a0facdd153ccfb27d91d175613ae). The ungated organizer ZABALZA search returned 200 results (sampled SHA-256 9dcfad42c1a75f2d275e3db90b10afd32e6ef55b26d18f32c95204c282d152bc), whose first page includes BON 2026/259/51 (28 December 2026, initial approval of the 2027 plantilla orgánica) and BON 2026/39/84 (23 February 2026, definitive approval of the 2026 plantilla orgánica), administrative staff-template notices rather than selection calls (the 2026 definitive plantilla lists a vacant secretario-interventor post in the Agrupación de Ayuntamientos de Zabalza / Zabaltza y Belascoáin headed by Zabalza / Zabaltza); the ungated title ZABALZA search returned 145 results (sampled SHA-256 2b9cfe205cd059a8077e313cb805a7758c7bd5da27e3b4aa38b0e6ba230228da) and the ungated title ZABALTZA search returned 15 (sampled SHA-256 0f2561e7235a84a98ae80b2d8b2899f5cf62e83ddd33032b01afd7ea753fcda6), with no current staff selection call on their first pages. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. No current or open municipal staff selection call was found. The municipal website https://www.zabalza.es/ was now retrieved over HTTP (http://www.zabalza.es/; HTTP 200; SHA-256 1a4485745929be85f87a1ff3d14e9e9ca4b30bf25b2e1f913eabc34c673d8bc2) while HTTPS requests still reset the connection; its robots.txt returned HTTP 200 (SHA-256 248196789b3efdb1ef74bba5e9417b12c83077b65825073abe100ae98ddc841a) and permits all paths. Its sitemap index returned HTTP 200 (http://www.zabalza.es/sitemap_index.xml; SHA-256 67eb191e2248863cc972412e97fef1576352223130f5402d0001f3a1e136954f) and links post sitemap (HTTP 200; SHA-256 184754d54a7a0fc076bd321944424051a2cafff51e876521af3f6413b847220c), page sitemap (HTTP 200; SHA-256 e878b730dedaa192a14ace5b9280cd641d471b1456ba769cbc80c839a9b0a8f0), category sitemap and author sitemap without a dedicated reusable employment listing. The listed extraordinary temporary-employment stabilization page returned HTTP 200 (SHA-256 c593da2a9718823d125af6763a4b5d0567f6585e94fa3d62e1c30c774c144b74) but shows only the title with no call details or selection documents. The electronic office https://sedeelectronica.zabalza.es/default.aspx returned HTTP 200 (sampled SHA-256 457f7a9d1f0b61f9993ebc1c619889134d002c1f4726562365aca5d0cb116e32; dynamic page tokens) and its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600), disallowing /tablondeanuncios and descendants, so the notice board and its documents were not requested. The prior 2026-12-04 review is preserved in priorReview. Zabalza / Zabaltza becomes connected-partial and this review does not establish complete municipal employment coverage or the absence of municipal vacancies.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "22b527fc95b4a82d93d41d3aaa2d0a4952b0178aae5ee76c801981ad9ce04681",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "53bd886a1186a47d0718ba789ec19ace458e3cfdba4bcf5f3e7720bcd6ffecd3",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "22b527fc95b4a82d93d41d3aaa2d0a4952b0178aae5ee76c801981ad9ce04681",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "53bd886a1186a47d0718ba789ec19ace458e3cfdba4bcf5f3e7720bcd6ffecd3",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "86bbe1c4d3ee6d0c2cb2d7b1774f1055b49e3a000e125cfee5c65968cb69d6b2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4d30bec60b830d6e78aca6fdd309c6f8c19001f082611ffa4982c28504b17571",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fc54dc6fe56f3d12e3c26195af9002ef14ebaacf4f2d34f25e5c834c8c94eff9",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3a28f1c3b5e3f30b7fdbaadc170102d98e8381987e08e0e2e627fa09d6aab608",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9499ca78afcca30f044fd212dce3259f4175c29cd456bc920e8037de7507106b",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5cb6240ba5c0a65b70eb21bb727eb6dec739dd9645dd72a3f3fc327abdf2c174",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0bfe14dc5a16303d258e732afba9e77b6bc7e2ef7a191a95d5f15da4e3c86b4c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c1ad64c00dde94fd53c0cd24e94a61296178e7175d38a3845234d8ae967db37c",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "90a13f12e7fd5f5420b9ca57fdaba30cbc0a3d793d8f64e1a825971c5440c3b3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20ZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "79828a7d4769311690b60e60571520d4d4ec10f1ae36e40955a48603db91febb",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALZAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a041edf95b28b47386c92332451136ba65930f54362997689c072b19ae3d913c",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3c970ce2689f69dc50891b52b99c25119f5ba3f04f85cb223bb7afd3a4597e82",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALTZAKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZAKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8a81119617905d34b42f38f2dc95a56255a10985f5d530b72b82f7eb1ab90a4a",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZAKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c10f6ca6352744cc35816ab1332fe39d8ac87f15e12df75587709bea2c588875",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALZA / ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA%20%2F%20ZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "52ab7e6ae662e9db84cef7aa09646559b40fd1ae31612941a2ecb2ce2ec12f77",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA%20%2F%20ZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "cae103dbd5ef7bb90beb093ac0ad9286da0b5d3be4e713293989fc6901f4281d",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALZA/ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA%2FZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7f4cc9d6a1571e408d9fb88f6070fb77ad27c9b734bb4f9bfbfa954bff3aa741",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA%2FZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d4ba5cb8d49843854f6b8862298d66b0d83e3c5ba8b718fecf304904eb6ce9b7",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALTZA / ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZA%20%2F%20ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "2d1cfa7d477fd3712275c4451493ec015207ff6278ad51fcdf07885d960248a2",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZA%20%2F%20ZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d6a58600b9367b740deeea3a95b23770443a96565fcc8edaf69a260ad3656c81",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "ZABALTZA/ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZA%2FZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7ede195f07e79ce0408c39c602f273ced93fbb26366ab045c6e59a349f224221",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALTZA%2FZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "f8db6f202e7a35e46869b93925c5de826d522fbcb49758c395db73eb36a9bc8f",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZABALZA / ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALZA%20%2F%20ZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9ffcc8623d7f2095c5e06051534dbe82980792041d44b53439ffa5c0b8f082e1",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALZA%20%2F%20ZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2a2a07b33755fc4d3b4e3d32f8b41473b9c6c3013acc5c277aa895036d20a210",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZABALZA/ZABALTZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALZA%2FZABALTZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "329edc1dcf0a58be8f9bc8680f383f1e89133960b98a03e39c6c843e64cf7de7",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALZA%2FZABALTZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "04ca0789841d1bac63317b7d67dddd1680bce6175f48937c5855aed0df35cfc4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZABALTZA / ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALTZA%20%2F%20ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b5b098b448ee9eda8d38da39108af64dafcb101ce43bad5ff9dd95eeb7c145ad",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALTZA%20%2F%20ZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "e71a7b791a7519ddca847673ae00fdb1092ee2bfde72841c59657fc6efdcb951",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE ZABALTZA/ZABALZA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALTZA%2FZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7457e38170d7774f1f8d5ec57e08674b14c590f0bf0a30e7e9f2075a0a15529d",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20ZABALTZA%2FZABALZA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "89a69d5351b54cff0b215412530f5f679a34aeee84a5f5d137b2776068e60530",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2014,
+          "title": "Vacante de Juez de Paz y Juez sustituto de Zabalza",
+          "sponsor": "ZABALZA",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-juez-de-paz-y-juez-sustituto-de-zabalza/webivap00-a2enpleg/es/",
+          "detailSha256": "2c045954887bc0933fc2b76e2c6090dc31011550ebf14936d98409f7e413306e",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/zabalza_juez/es_def/data/es_r01dpd146b8227ee418cd5b9ac648c50b6dacb0b4",
+          "dataSha256": "64a4c6f84810235324afab2b845fe07df518cd59fe5d8c1aa1d327b627ec6bba",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2014/120/28",
+          "bulletinSha256": "12be631f2ebdad777b38bf62d83746c6ae274d945e061449b9d1171c5346f2b3",
+          "noticeCode": "L1408809",
+          "publishedAt": "2014-06-20",
+          "startDate": "2014-06-21",
+          "endDate": "2014-07-08",
+          "note": "Historical closed Juez de Paz titular and sustituto public-office call, not a municipal staff selection call. Open-data catalog window 21/06/2014-08/07/2014 with 2 vacancies; BON 2014/120/28 was published 20 June 2014 in section 2.2 Disposiciones y anuncios ordenados por localidad under ZABALZA, titled \"Vacante de Juez de Paz y Juez sustituto\", signed 12 June 2014 by Alcaldesa Marina Mejías Jiménez, invoking Reglamento 3/1995 de los Jueces de Paz; it opens fifteen business days from the day after BON publication to apply at the municipal offices for Juez de Paz titular and Juez sustituto, and publishes no selection syllabus or academic/linguistic requirements. The IVAP data XML specifies presencial application at the municipal offices in Zabalza, place Juez de Paz, 2 vacancies, and empty qualification, other-requirements, linguistic-profile, topics, observations, warnings and calendar fields."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 5,
+        "municipalTitleResults": 0,
+        "organizerAyuntamientoResults": 0,
+        "organizerZabaltzaResults": 0,
+        "titleZabaltzaResults": 0,
+        "organoSearchSha256": "77848e7a22c9301fcb723f6d6870dbb178d3b691ca7557be01f93c913cc7013b",
+        "organizerAyuntamientoSearchSha256": "c4028cff4a73c4eb042bccb5d449230d8f95281db17c861707f10b882eb4ab25",
+        "organizerZabaltzaSearchSha256": "9136bdfe324a5d7d36b5cd431b98ccd8087926329a93885be52ca20e964c7578",
+        "titleSearchSha256": "40d7f1297d9343549a091491bb9143d301d3746d3b4db8949bf2cd1062712e21",
+        "titleZabaltzaSearchSha256": "7736b7a72a670f816f12310c1d4b443a5c87a0facdd153ccfb27d91d175613ae",
+        "municipalOrganoNotices": [
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/125/55",
+            "title": "Plantilla orgánica 2008",
+            "note": "Published 13 October 2008; plantilla orgánica approval, not a selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2008/124/70",
+            "title": "Plantilla orgánica 2007",
+            "note": "Published 10 October 2008; plantilla orgánica approval, not a selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/72/47",
+            "title": "Aprobación inicial Plantilla Orgánica",
+            "note": "Published 11 June 2007; plantilla orgánica approval, not a selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2006/109/34",
+            "title": "Aprobación Plantilla Orgánica",
+            "note": "Published 11 September 2006; plantilla orgánica approval, not a selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2004/145/24",
+            "title": "Aprobación Plantilla Orgánica",
+            "note": "Published 3 December 2004; plantilla orgánica approval, not a selection call."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "ungatedOrganizerResults": 200,
+        "ungatedOrganizerSearchSha256": "9dcfad42c1a75f2d275e3db90b10afd32e6ef55b26d18f32c95204c282d152bc",
+        "ungatedTitleResults": 145,
+        "ungatedTitleSearchSha256": "2b9cfe205cd059a8077e313cb805a7758c7bd5da27e3b4aa38b0e6ba230228da",
+        "ungatedTitleZabaltzaResults": 15,
+        "ungatedTitleZabaltzaSearchSha256": "0f2561e7235a84a98ae80b2d8b2899f5cf62e83ddd33032b01afd7ea753fcda6",
+        "relatedNotices": [
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2014/120/28",
+            "sha256": "12be631f2ebdad777b38bf62d83746c6ae274d945e061449b9d1171c5346f2b3",
+            "noticeCode": "L1408809",
+            "publishedAt": "2014-06-20",
+            "title": "Vacante de Juez de Paz y Juez sustituto",
+            "note": "Historical closed Juez de Paz titular/sustituto public-office call in section 2.2, not a staff selection call."
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/259/51",
+            "sha256": "f9f0ed882c855154fb63085b2ccd8c6a65d8d735cfc1ad8f592d84f94892a000",
+            "publishedAt": "2026-12-28",
+            "title": "Aprobación inicial de la plantilla orgánica de 2027",
+            "note": "First-page ungated organizer result; initial approval of the 2027 plantilla orgánica approved on 14 December 2026 and signed 16 December 2026 by Alcaldesa Marina Mejías Jiménez, an administrative staff-template notice rather than a selection call.",
+            "noticeCode": "L2616205"
+          },
+          {
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/39/84",
+            "sha256": "64f0fcce7861e5b5a6751ae5276547cdfb578d3efe62bcc5f8d6ffcd92c14688",
+            "publishedAt": "2026-02-23",
+            "title": "Aprobación definitiva de la plantilla orgánica de 2026",
+            "note": "First-page ungated organizer result; definitive approval of the 2026 plantilla orgánica, which lists a vacant secretario-interventor post for the Agrupación de Ayuntamientos de Zabalza / Zabaltza y Belascoáin headed by Zabalza / Zabaltza, an administrative staff-template notice rather than a selection call."
+          }
+        ],
+        "note": "BON pages carry dynamic tokens; SHA-256 values are sampled snapshots. The 1.2.2/2.1 classification searches returned 5 notices for organizer ZABALZA (all 2004-2008 plantilla orgánica approval notices, not selection calls) and zero for organizer AYUNTAMIENTO DE ZABALZA, organizer AYUNTAMIENTO DE ZABALTZA, title ZABALZA and title ZABALTZA. The ungated organizer ZABALZA search returned 200 results, the ungated title ZABALZA search returned 145 and the ungated title ZABALTZA search returned 15; first-page results include the 2027 initial and 2026 definitive plantilla orgánica notices, not staff selection calls (the 2026 definitive plantilla lists a vacant secretario-interventor post in the Agrupación de Ayuntamientos de Zabalza / Zabaltza y Belascoáin headed by Zabalza / Zabaltza), and the 2014 Juez de Paz call is recorded separately in officialHistoricalCalls (BON 2014/120/28, L1408809, section 2.2, outside the 1.2.2/2.1 classification)."
+      },
+      "municipalHomepageUrl": "http://www.zabalza.es/",
+      "municipalHomepageSha256": "1a4485745929be85f87a1ff3d14e9e9ca4b30bf25b2e1f913eabc34c673d8bc2",
+      "municipalHomepageOutcome": "http-200-over-http-https-resets-connection",
+      "municipalRobotsUrl": "http://www.zabalza.es/robots.txt",
+      "municipalRobotsSha256": "248196789b3efdb1ef74bba5e9417b12c83077b65825073abe100ae98ddc841a",
+      "municipalRobotsOutcome": "http-200-allows-public-paths",
+      "municipalSitemapIndexUrl": "http://www.zabalza.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "67eb191e2248863cc972412e97fef1576352223130f5402d0001f3a1e136954f",
+      "municipalPostSitemapUrl": "http://www.zabalza.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "184754d54a7a0fc076bd321944424051a2cafff51e876521af3f6413b847220c",
+      "municipalPageSitemapUrl": "http://www.zabalza.es/page-sitemap.xml",
+      "municipalPageSitemapSha256": "e878b730dedaa192a14ace5b9280cd641d471b1456ba769cbc80c839a9b0a8f0",
+      "municipalEmploymentPageUrl": "http://www.zabalza.es/proceso-extraordinario-de-estabilizacion-y-consolidacion-de-empleo-temporal/",
+      "municipalEmploymentPageSha256": "c593da2a9718823d125af6763a4b5d0567f6585e94fa3d62e1c30c774c144b74",
+      "municipalEmploymentListingNote": "The municipal home page, sitemap index, post sitemap, page sitemap, category sitemap and author sitemap expose no dedicated reusable employment listing; the listed extraordinary temporary-employment stabilization page shows only its title with no visible call details or selection documents, and the WordPress search API exposes no employment category or listing page.",
       "electronicOfficeUrl": "https://sedeelectronica.zabalza.es/default.aspx",
-      "noticeBoardUrl": "https://sedeelectronica.zabalza.es/tablondeanuncios/",
-      "noticeBoardRobotsUrl": "https://sedeelectronica.zabalza.es/robots.txt",
-      "noticeBoardRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
-      "bonSharedCallUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/216/14",
-      "bonSharedCallSha256": "072c480e7f999855825c910320a2d7d67426bdc4f822e97e79216e246352bdf9",
-      "bonSharedCallCorrectionUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/226/25",
-      "bonSharedCallCorrectionSha256": "133fe54fdcea6f7b3f88c6f2213b4a64ce906869804b1f750866995223d512b8",
-      "bonRobotsUrl": "https://bon.navarra.es/robots.txt",
-      "bonRobotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
-      "note": "Verified-HTTPS requests to the municipal website and its robots.txt still reset the connection. The electronic office home and robots.txt returned HTTP 200; robots.txt disallows /tablondeanuncios and descendants, so the municipal board and its selection documents were not fetched. BON 2026/216/14 returned HTTP 200 with the published bases and Annex III syllabus for a 2026 equality officer call; clause 1.9 names Zabalza / Zabaltza as one of eight municipalities in a service agreement. The call expressly places the position in the service of Cendea de Olza / Oltza Zendea, which publishes the selection, and BON 2026/226/25 corrects its Basque text and merit cutoff. Both BON announcement paths are allowed by the consulted robots.txt. This verifies a shared-service call, not a Zabalza-issued call or a direct municipal employment feed. No Zabalza scraper or catalogue record was added. Direct coverage remains pending; the review does not prove an absence of vacancies or exhaust the BON archive."
-    }
+      "electronicOfficeOutcome": "http-200",
+      "electronicOfficeHomeSha256": "457f7a9d1f0b61f9993ebc1c619889134d002c1f4726562365aca5d0cb116e32",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.zabalza.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board and linked documents were not requested. The permitted home page returned HTTP 200 and identifies ZABALZA / ZABALTZA; dynamic page tokens make the hash a sampled retrieval snapshot."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZABALZA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-263",
