@@ -30765,16 +30765,17 @@
     "name": "SALINAS DE ORO / JAITZ",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31214",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "salinas-de-oro"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Salinas de Oro / Jaitz udalerrirako hamabi babesle-izen zehatzekin: SALINAS DE ORO, JAITZ, SALINAS DE ORO / JAITZ, SALINAS DE ORO/JAITZ, AYUNTAMIENTO DE SALINAS DE ORO, AYUNTAMIENTO DE JAITZ, AYUNTAMIENTO DE SALINAS DE ORO / JAITZ, AYUNTAMIENTO DE SALINAS DE ORO/JAITZ, SALINAS DE OROKO UDALA, JAITZKO UDALA, UDALA DE SALINAS DE ORO, UDALA DE JAITZ. Hamabi kontsulta aktiboek (rrhhEndDate.GTE.TODAY) berariazko emaitzarik ezaren orria itzuli zuten HTTP 200arekin eta 0 erregistrorekin; denbora osoko SALINAS DE ORO kontsultak 2015eko Bake Epaileen (Juez de Paz) deialdi historiko bat baino ez du erakusten (13/01/2015 BON 7/2015, kodea L1417678, 14/01/2015-30/01/2015, bi plaza), ez gaur egungo deialdirik ez epe absoluturik. Euskadiko enplegu publikoko datu irekien katalogoak bi erregistro ditu Salinas de Oro aipatzen dutenak: 2015eko udal-deialdi historikoa eta Agrupación del Ayuntamiento de Guesálaz y Salinas de Oro elkartearen 2024ko administrari-laguntzaile lan-poltsa (BON 90/2024, kodea L2406255), udal bakartzat ez baieztatua. Udala HTTP bidez baino ez da eskuragarri (HTTPS konexioa eteten du), WordPress posten sitemapa HTTP bidez irakur daiteke baina ez HTTPS bidezko bezeroarekin, eta egoitza elektronikoaren robots.txt fitxategiak /tablondeanuncios baztertzen du. `salinas-de-oro` scraperra eta bere proba fokatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Salinas de Oro / Jaitz"
     ],
@@ -30788,10 +30789,205 @@
       "error": "fetch failed"
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-21T15:05:36Z",
-      "url": "http://www.salinasdeoro.es/sitemap_index.xml",
-      "outcome": "reusable-official-post-sitemap-http-only",
-      "note": "Follow-up verified the official WordPress sitemap index and its post-sitemap.xml over HTTP (200). The post sitemap is a reusable index of municipal posts and includes the previously verified 02/05/2024 temporary auxiliary-administrative candidate-list call of the Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro. Its linked official announcement/bases PDF (http://www.salinasdeoro.es/wp-content/uploads/sites/94/2024/05/Anuncio-Boletin-Oficial-de-Navarra.pdf) was previously retrieved over HTTP (200; SHA-256 97ea3be068ba3faadc820b36c32fb7fdb692cd419b11880ad818fb0512c9501e). The category sitemap has no employment category; the post sitemap covers general municipal posts. This is a historical joint call, not evidence of a current vacancy. The separate stabilization page has a title but no call documents. HTTPS www.salinasdeoro.es still resets the connection, and the scraper client permits HTTPS only, so the reusable sitemap cannot be polled by a recurring scraper. The electronic notice board remains disallowed by robots.txt per the prior review. Direct current-employment coverage remains pending; these findings do not establish that no other calls exist."
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "salinas-de-oro"
+      ],
+      "priorReview": "2026-12-21T15:05:36Z (reusable-official-post-sitemap-http-only; url http://www.salinasdeoro.es/sitemap_index.xml): Follow-up verified the official WordPress sitemap index and its post-sitemap.xml over HTTP (200). The post sitemap is a reusable index of municipal posts and includes the previously verified 02/05/2024 temporary auxiliary-administrative candidate-list call of the Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro. Its linked official announcement/bases PDF (http://www.salinasdeoro.es/wp-content/uploads/sites/94/2024/05/Anuncio-Boletin-Oficial-de-Navarra.pdf) was previously retrieved over HTTP (200; SHA-256 97ea3be068ba3faadc820b36c32fb7fdb692cd419b11880ad818fb0512c9501e). The category sitemap has no employment category; the post sitemap covers general municipal posts. This is a historical joint call, not evidence of a current vacancy. The separate stabilization page has a title but no call documents. HTTPS www.salinasdeoro.es still resets the connection, and the scraper client permits HTTPS only, so the reusable sitemap cannot be polled by a recurring scraper. The electronic notice board remains disallowed by robots.txt per the prior review. Direct current-employment coverage remains pending; these findings do not establish that no other calls exist.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twelve exact sponsor labels SALINAS DE ORO, JAITZ, SALINAS DE ORO / JAITZ, SALINAS DE ORO/JAITZ, AYUNTAMIENTO DE SALINAS DE ORO, AYUNTAMIENTO DE JAITZ, AYUNTAMIENTO DE SALINAS DE ORO / JAITZ, AYUNTAMIENTO DE SALINAS DE ORO/JAITZ, SALINAS DE OROKO UDALA, JAITZKO UDALA, UDALA DE SALINAS DE ORO, UDALA DE JAITZ. Each active query with rrhhEndDate.GTE.TODAY returned HTTP 200 with an explicit no-results page and zero records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 e42259aca196dea80eb69911e3a527e74a5799b2c8f1f36db3594cb5a9c607a2); the all-time query for SALINAS DE ORO returned HTTP 200 (SHA-256 ba6031ce04cc1cde81e7b0d3c55ad1f26c90e7451f9002c9f70cf0d42dfa4905), one historical closed record and no pagination, while the other eleven all-time queries returned explicit empty results. The single historical IVAP record is Vacante de titular y sustituto de Juez de Paz de Salinas de Oro (catalog window 14/01/2015-30/01/2015, two vacancies, sponsor SALINAS DE ORO); its detail page, catalog-listed data XML and BON 7/2015 notice (13 January 2015, code L1417678) were retrieved and recorded in officialHistoricalCalls. It states applications may be filed at municipal offices within fifteen business days from BON publication; the notice publishes no selection syllabus or academic/linguistic requirements. No current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring salinas-de-oro source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Salinas de Oro / Jaitz or Salinas de Oroko/Jaitzko Udala identity, rejects the Agrupación del Ayuntamiento de Guesálaz y Salinas de Oro, Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro, Guesálaz / Gesalatz, Mancomunidad Andia, Mancomunidad de Servicios Sociales de Base, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents, and covers only future IVAP-published calls under those twelve exact sponsor labels, not calls published exclusively on the municipal website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains two rows mentioning Salinas de Oro: the historical municipal 2015 Juez de Paz row and a separate joint-employer 2024 row, Bolsa de empleo: auxiliar administrativo/a: Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro, sponsor Agrupación del Ayuntamiento de Guesálaz y Salinas de Oro, catalog window 03/05/2024-17/05/2024. The joint row detail page returned HTTP 200 (SHA-256 17256904a59bc63d856505f3c15cacb2f75cd12691a0a74ac7db87f23af7787b), data XML returned HTTP 200 (SHA-256 8c71d283bad46b2123f19ff9c8ef283b8c8712219ae35fbe4bbe7783093c8e97), and BON 90/2024 (2 May 2024, code L2406255) returned HTTP 200 (SHA-256 7cf589590eff272b4e8c44ad3b7b356df0c3084ce4ce90a6df4c3307accb2a5c), confirming the Agrupación is the employer rather than Salinas de Oro alone. The Navarra IDECAL local-entity detail page returned HTTP 200 (SHA-256 dd928b8dda698bea59794d4a9fe02f7c1b81e8eb9774fae4753f73a4aefad174) and confirms Salinas de Oro / Jaitz as a simple municipality with NIF P3121400J, phone 948357008, Calle del Sol 2, 31175, email ayuntamiento@salinasdeoro.es, website www.salinasdeoro.es and 110 inhabitants. The municipal site remains HTTP-only (HTTPS resets the connection); its robots.txt returned HTTP 200 (SHA-256 def82cd44b61eb1fc4867d4041b1948f59bf04faae7918459d9c4bf99fd7f990) and allows crawling, while the HTTP sitemap index and post sitemap returned HTTP 200 (SHA-256 b5af55b4f34f7f31fc3f36c199ef8a6d1310216f1829b85b3a0b3969197ec700 and 768cdd9b6d20c55596689ed11dbb04ff2d3754db3412134d62150c2ab13e53ab); the post sitemap is a reusable index of municipal posts including the already reviewed 2024 historical joint call page, but the HTTPS-only OfficialClient cannot poll this HTTP-only site, so no municipal-site scraper is added. The municipal electronic-office homepage returned HTTP 200 (SHA-256 15dc1a7f0c9c8b2525d0e50d7acf8258594a0fecb3af8c8e0d41576943ed5c20) and identifies Salinas de Oro / Jaitz; its robots.txt returned HTTP 200 (SHA-256 d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600) and disallows /tablondeanuncios, /firma, /portafirmas and /tsa, so those paths were not crawled. The prior 2026-12-21 review is preserved in priorReview. Salinas de Oro / Jaitz becomes connected-partial; complete municipal employment coverage and absence of vacancies are not established.",
+      "ivapSearchOutcome": "explicit-empty-active-queries",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "e42259aca196dea80eb69911e3a527e74a5799b2c8f1f36db3594cb5a9c607a2",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ba6031ce04cc1cde81e7b0d3c55ad1f26c90e7451f9002c9f70cf0d42dfa4905",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 1,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "SALINAS DE ORO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "e42259aca196dea80eb69911e3a527e74a5799b2c8f1f36db3594cb5a9c607a2",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ba6031ce04cc1cde81e7b0d3c55ad1f26c90e7451f9002c9f70cf0d42dfa4905",
+          "allTimeSearchOutcome": "records",
+          "allTimeFirstPageRecordCount": 1,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.JAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f9a02af8e3a69ddf22e67e8bf48e184eadd33a78de20fa9b986db1cdeabf2858",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.JAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5e291d4b0ad0790146d0cd54fef233c4e8556c6a5cd3c5b3abe0917702ba3ec2",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALINAS DE ORO / JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO%20%2F%20JAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "52c93ffbcfa467f2c8015e1025208792da47841b22ff8d3432a88e13c5009bad",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO%20%2F%20JAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "bf4194cc0a3b401ee66adf39c9599a6c6bb6291737b5d9f26d9b8e45170ab1b9",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALINAS DE ORO/JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO%2FJAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7b1e70dfa5ee9560e497ded79c094b24704715e6badedad7997dbaea0480c8e0",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO%2FJAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "0d8fb80900e013f7d37601fed3a0766d69e8e92a7345b2cc937092c6313d22de",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALINAS DE ORO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "1cb49afc8bb775c53c22d9f6a590b623966d3dc4b6a4e0d8851822b62c2f1444",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALINAS%20DE%20ORO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "64e3b3b13b99a3a81e97b80b9f2b80d70a54be3321ba3fd975cc8a5a0f9c61de",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5cfba82ef86a4e1e0fb08437e5d9bcf223d1b44e1d64a938f7745252345734c2",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20JAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "960f141a7b257bdbcda13f6ce4589c202a60d14ed7feb3d419f6113f3987f0ed",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALINAS DE ORO / JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALINAS%20DE%20ORO%20%2F%20JAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "5f6639e73bf86190cf857b839862ffa13433527817e1e7722c2ecf81b7be6e96",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALINAS%20DE%20ORO%20%2F%20JAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "df2e89b38bd86cc17201a4eec9e52fd9bfc61181599db87b951ca47137ea4db8",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE SALINAS DE ORO/JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALINAS%20DE%20ORO%2FJAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "fd6038f2869873b74094e5125a621f671abe54b21a69652845189fbbb0187d62",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20SALINAS%20DE%20ORO%2FJAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c91b1a63363023f0bf4eb3a20f84adc6e370bef3e23843af559b956d9fbb849b",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "SALINAS DE OROKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20OROKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "deb8b29724d543139330a9c769e721e5aa7df2cc7e59ffaef9cfceb24288c629",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20OROKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "5da0c29e9f8ecb9aeba0eb9ac8fd4fb5b249313e58135da5008537c4349e4761",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "JAITZKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.JAITZKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ddd8342d7acf5048a5f2c7cb09b18a342c91250ee3895f7ff4a2fe51a24800ef",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.JAITZKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "c01b3047d6f3be97944ddf2ca0de9033ca094a35f05761f7c533d7a50947cd76",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE SALINAS DE ORO",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d2cbea87a61cb407b905ea2f665fcaee7b29e63bced43efb14a84f03963565e9",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20SALINAS%20DE%20ORO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "759cbb73a4af262696f3cf53d9af93c098fe36bb6f149cf3d1e043d6b845d15f",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE JAITZ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20JAITZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "7dd8330bb63a229dc838fffac64434354825b296258dd0f6ff6194fa981d3078",
+          "activeSearchOutcome": "explicit-empty",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20JAITZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "4c20ab946231907a7f3b7ae0068e577bd4cce5f94f379bcd5c1ddfce36af35f2",
+          "allTimeSearchOutcome": "explicit-empty",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 2,
+      "officialDataCatalogSeparateMatches": 1,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Vacante de titular y sustituto de Juez de Paz de Salinas de Oro",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/vacante-de-titular-y-sustituto-de-juez-de-paz-de-salinas-de-oro/webivap00-a2enpleg/es/",
+          "detailSha256": "c938df229d2c62734c7817f81290701a9c7388d6ef52b892bbc4da24977b1021",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/salinasdeoro_juez/es_def/data/es_r01d0pd14ae28b39fb1bca787d58e7dea376c18bc8",
+          "dataSha256": "515e12236fe20bb39c00fbbd1a334f3255fea1727c6395a058b209b3a4db3bb1",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/7/33",
+          "bulletinSha256": "f985adfd1851155cb3a358326016a6fccdb7ad7013896e1bded65827567bdcee",
+          "startDate": "2015-01-14",
+          "endDate": "2015-01-30",
+          "note": "Historical closed titular and substitute Juez de Paz call; catalog window 14/01/2015-30/01/2015, two vacancies, sponsor SALINAS DE ORO. IVAP detail says applications may be filed at municipal offices within fifteen business days from BON publication. BON 7/2015 (13 January 2015) titles it Vacante de titular y sustituto de Juez de Paz, is signed in Salinas de Oro on 19 December 2014 by Alcalde Francisco Eraso Azqueta, code L1417678, and publishes no selection syllabus or academic/linguistic requirements. No catalogue fixture added."
+        }
+      ],
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2140000",
+      "directorySha256": "dd928b8dda698bea59794d4a9fe02f7c1b81e8eb9774fae4753f73a4aefad174",
+      "electronicOfficeUrl": "https://sedeelectronica.salinasdeoro.es/",
+      "electronicOfficeOutcome": "municipal-sede-identifies-salinas-de-oro-jaitz-tablon-disallowed",
+      "electronicOfficeSha256": "15dc1a7f0c9c8b2525d0e50d7acf8258594a0fecb3af8c8e0d41576943ed5c20",
+      "electronicOfficeRobotsUrl": "https://sedeelectronica.salinasdeoro.es/robots.txt",
+      "electronicOfficeRobotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+      "electronicOfficeRobotsNote": "robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa (and their subpaths), so those paths were not crawled.",
+      "municipalSitemapIndexUrl": "http://www.salinasdeoro.es/sitemap_index.xml",
+      "municipalSitemapIndexSha256": "b5af55b4f34f7f31fc3f36c199ef8a6d1310216f1829b85b3a0b3969197ec700",
+      "municipalPostSitemapUrl": "http://www.salinasdeoro.es/post-sitemap.xml",
+      "municipalPostSitemapSha256": "768cdd9b6d20c55596689ed11dbb04ff2d3754db3412134d62150c2ab13e53ab",
+      "municipalRobotsUrl": "http://www.salinasdeoro.es/robots.txt",
+      "municipalRobotsSha256": "def82cd44b61eb1fc4867d4041b1948f59bf04faae7918459d9c4bf99fd7f990",
+      "municipalEmploymentListingNote": "The municipal site is HTTP-only in this environment (HTTPS resets the connection). Its HTTP WordPress sitemap index and post-sitemap.xml returned HTTP 200, and robots.txt allows crawling, but the recurring OfficialClient permits HTTPS only, so the reusable post sitemap cannot be polled by a recurring scraper. The post sitemap covers general municipal posts including the historical 2024 Agrupación de Ayuntamientos de Guesálaz y Salinas de Oro call page; the category sitemap has no employment category. No municipal-site scraper is added."
     },
     "aggregateMonitoring": {
       "sourceId": "bon-local",
@@ -30805,7 +31001,9 @@
       "calls": 0,
       "sourceIds": [],
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
-    }
+    },
+    "siteCheckedAt": "2026-12-28",
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:documentLanguage.EQ.es,rrhhSponsor.EQ.SALINAS%20DE%20ORO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;"
   },
   {
     "id": "municipality-navarra-215",
