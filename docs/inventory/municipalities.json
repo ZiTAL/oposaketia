@@ -34089,16 +34089,17 @@
     "name": "UNZUÉ / UNTZUE",
     "territory": "Navarra",
     "province": "Navarra",
-    "status": "pending",
+    "status": "connected-partial",
     "officialCode": "31238",
     "type": "municipality",
     "sourceIds": [
       "navarra",
-      "lanbide"
+      "lanbide",
+      "unzue"
     ],
     "directoryStatus": "verified",
     "directoryUrl": "https://nastat.navarra.es/es/recursos/nomenclator",
-    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. Enplegu-atari agregatuetan estaldura partziala; udal-atariaren egiaztapena falta da.",
+    "note": "2026-10-20ko Nastat izendegi ofizialean egiaztatua. 2026-12-28ko estaldura-berrikuspenean aurretik aurkitu gabeko IVAPeko enplegu publikoko bilaketa ofiziala konektatu da Unzué / Untzue udalerrirako hogei babesle-izen zehatzekin: UNZUÉ, UNZUE, UNTZUE, UNZUÉ / UNTZUE, UNZUÉ/UNTZUE, UNZUE / UNTZUE, UNZUE/UNTZUE, AYUNTAMIENTO DE UNZUÉ, AYUNTAMIENTO DE UNZUE, AYUNTAMIENTO DE UNTZUE, AYUNTAMIENTO DE UNZUÉ / UNTZUE, AYUNTAMIENTO DE UNZUÉ/UNTZUE, AYUNTAMIENTO DE UNZUE / UNTZUE, AYUNTAMIENTO DE UNZUE/UNTZUE, UNTZUEKO UDALA, UNZUÉKO UDALA, UNZUEKO UDALA, UDALA DE UNZUÉ, UDALA DE UNZUE eta UDALA DE UNTZUE. Hogei kontsulta aktiboek eta hogei denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli zuten HTTP 200arekin, emaitzik ezaren berariazko mezurik eta erregistrorik gabe, beraz ez da gaur egungo IVAPeko deialdirik ez epe absoluturik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoak udalerriaren erregistro historiko bat du (2015eko Juez de Paz titular eta suplentearen deialdi itxia, plaza 2, 2015-11-18–2015-12-04), IVAPeko fitxan, datu-XMLean eta BON 2015/230/68 iragarkian (L1515232) egiaztatua, eta ez du Agrupación de Servicios Administrativos de la Valdorba delakoaren erregistrorik aipatzen Unzué izenarekin. BONen 1.2.2/2.1 atalean argitaratzaile UNZUÉ zein UNZUE bilatzeak 6 ohar eman zituen eta UNTZUE bilatzeak 0; oharren artean 2022ko egonkortze-prozesuko deialdi publikoa dago (Peón municipal bat, BON 2022/237/32, L2215374, 2022ko azaroaren 28a, 15 egun natural, oinarri ofizialak), baina itxita dago eta ez da katalogoko fitxarik gehitu. Gainerakoak 2022ko lan-eskaintza, 2023ko izendapena eta 2026ko barne-sustapen mugatuko deialdiaren oinarri, proposamen eta izendapen oharrak dira; azken hori udaleko E mailako langile finkoei bakarrik zabalik zegoen eta ez zen deialdi publiko gisa inportatu. Izenburuan UNZUÉ, UNZUE eta UNTZUE bilatzeek 0 eman zuten; iragarki guztietan argitaratzaile UNZUÉ/UNZUE bilatzeak 200 emaitzako muga izan zuen eta UNTZUE bilatzeak 0, eta 'Juez' gehitzeak 5 Bake Epaileen kargu publikoko ohar historiko eman zituen (2007, 2011, 2015, 2018 eta 2022), ez udal-langileen hautaketa-deialdiak. Udal webgunea (http://www.unzue.es/) HTTP bidez bakarrik dago eskuragarri, HTTPS eskaerek konexioa berrezartzen baitute; WordPress posten APIak 93 post eman zituen, enplegu-kategoria berezirik gabe, eta 2019ko udako zerbitzu anitzeko kontratazio-ohar historikoa zein 2020ko Agrupación bati buruzko administrari laguntzailearen deialdi historikoa biltzen ditu, baina ez da gaur egungo deialdirik edo zerrenda berrerabilgarririk egiaztatu. Egoitza elektronikoaren baimendutako hasierako orriak 2026-12-24ko izendapen-oharra erakusten du ('ESM_Unzué (C-Opo.Restringido) nombramiento BON publicación'), ez deialdi publikorik; robots.txt-ek /tablondeanuncios eta dokumentu-bideak baztertzen ditu. `unzue` scraperra eta bere proba fokuatuak gehitu eta `scripts/recurring-sources.ts` fitxategian erregistratu dira; udalerria connected-partial da eta ez du udal-enplegu osoa edo lanpostu-hutsik eza frogatzen.",
     "aliases": [
       "Unzué / Untzue"
     ],
@@ -34125,14 +34126,448 @@
       "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
     },
     "employmentPageReview": {
-      "reviewedAt": "2026-12-02",
-      "url": "https://unzue.sedelectronica.es/info.0",
-      "outcome": "official-board-robots-disallowed-internal-promotion-only",
-      "officialRegistryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2380000",
-      "officialBulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2026/179/14",
+      "reviewedAt": "2026-12-28",
+      "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "officialEmploymentSourceUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "outcome": "connected-partial",
+      "sourceIds": [
+        "unzue"
+      ],
+      "priorReview": "2026-12-02 (official-board-robots-disallowed-internal-promotion-only; url https://unzue.sedelectronica.es/info.0): The Navarra local-entity registry returned HTTP 200 (SHA-256 1bad091b4bb5f43de19a4bb6f988731ca8d07a8fe299126f293b3a5bba9e93e4) and identifies Unzué / Untzue as a municipality with NIF P3123800I and www.unzue.es as its published website. Both www.unzue.es and unzue.es reset the HTTPS connection; the municipal employment pages could not be checked. The electronic-office home returned HTTP 200 (SHA-256 4b236fe73b63d1a4e590e62a002027364a8ee7ef59176582e479f10824d7e75d) and links its notice board. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0 for general crawlers; the board and its documents were not requested. BON 2026/179/14 returned HTTP 200 (SHA-256 a44a52b9703dfbdab47f16f7e5d526d1cb86dea47099ed232782e24e08f350c0) and publishes bases for a 2026 services-multiple post, but eligibility is restricted to fixed Unzué / Untzue municipal employees in grade E as internal promotion. It was not imported as a public-access call; no scraper was added. No other municipal call with official selection documents or vacancy absence was verified. Direct employment coverage remains pending; zero aggregate matches do not establish vacancy absence.",
+      "note": "Coverage follow-up on 2026-12-28. A previously missed reusable official listing is connected: the official IVAP public-employment search filtered by twenty exact sponsor labels UNZUÉ, UNZUE, UNTZUE, UNZUÉ / UNTZUE, UNZUÉ/UNTZUE, UNZUE / UNTZUE, UNZUE/UNTZUE, AYUNTAMIENTO DE UNZUÉ, AYUNTAMIENTO DE UNZUE, AYUNTAMIENTO DE UNTZUE, AYUNTAMIENTO DE UNZUÉ / UNTZUE, AYUNTAMIENTO DE UNZUÉ/UNTZUE, AYUNTAMIENTO DE UNZUE / UNTZUE, AYUNTAMIENTO DE UNZUE/UNTZUE, UNTZUEKO UDALA, UNZUÉKO UDALA, UNZUEKO UDALA, UDALA DE UNZUÉ, UDALA DE UNZUE and UDALA DE UNTZUE. Each active query with rrhhEndDate.GTE.TODAY and each all-time query returned HTTP 200 with IVAP's generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\") instead of an explicit no-results message or records (URLs and SHA-256 snapshots are in ivapSearchVariants; main active SHA-256 d791f211cdc769fb5b6c71ee71505a20cdd9b6802db7950a55aa68d0dbd35590 and main all-time SHA-256 ba5abf3e8948584c06a13a39ec6eb7f1df2d3c9e706ac1063649a4b4e6a55f44); they are not counted as empty results, so no current IVAP call or current deadline is verified. IVAP robots.txt returned HTTP 200 (SHA-256 16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651) and disallows pagination commands; the recurring unzue source reads only the permitted first public results page per query, requires an explicit no-results message or real records, validates Ayuntamiento de Unzué / Untzue or Untzueko/Unzuéko/Unzueko Udala identity, rejects the Agrupación de Servicios Administrativos de la Valdorba, Mancomunidad de Mairaga / Mairaga-Zona Media, Consorcio de la Zona Media / Zona Mediako Partzuergoa, Ayuntamiento de Olite / Erriberri, Ayuntamiento de Garínoain, Ayuntamiento de Leoz / Leotz, Ayuntamiento de Orísoain, Ayuntamiento de Pueyo / Puiu, mancomunidades, concejos, agrupaciones and other separate entities, preserves card data and drops mismatched detail requirements/documents; it is registered in scripts/recurring-sources.ts and its focused tests are in tests/unzue.test.ts, and covers only future IVAP-published calls under those twenty exact sponsor labels, not calls published exclusively on the municipal or shared website, notice board/edicts, BON or BOE. The official Euskadi open-data employment catalogue returned HTTP 200 (SHA-256 5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb) and contains one row mentioning Unzué/Untzue: the historical 2015 Juez de Paz titular and suplente election for AYUNTAMIENTO DE UNZUE, catalog window 18/11/2015-04/12/2015, two vacancies. Its IVAP detail page returned HTTP 200 (SHA-256 433eb3758ee3cbe88e78b76b01db542acf66704641f933a0061dd04115307d26) and official data XML returned HTTP 200 (SHA-256 d666b8d668fdde5b4749327dc58f2b0909748194e1016d3cc53e36955e95c2f1): presencial applications at the municipality, no qualification, other-requirements, linguistic-profile, topics, observations or syllabus fields. BON 2015/230/68 (published 17 November 2015; sampled SHA-256 655f16296c9de6db2015b5d81937fa695e374a6ccc12f4dcf44d140318016a0a; code L1515232) announces the same titular and sustituto Juez de Paz vacancies with fifteen days from BON publication and no selection syllabus; this is a historical closed public-office call, not a municipal staff selection call, and no catalogue fixture is added. The official BON search (https://bon.navarra.es/es/busquedas; classification 1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo) returned six notices for organizer UNZUÉ (sampled SHA-256 0f84f88929de0423475735489daf1d65b570971e37a1efea1fff3afd7f972826), six for organizer UNZUE (sampled SHA-256 c55adc7323b05ef5b38591fdd4ba16bdbeb0e0d9f124ef2170088d7140fc1f8f), zero for organizer UNTZUE (sampled SHA-256 90d702d483a3eb145fb33ac4047e37ad6e83840b3d6a63856dbdeb93470109f1), and zero title searches for UNZUÉ, UNZUE and UNTZUE (sampled SHA-256 b521b97342e0093d44d15254f066d925042869279514c0e161a5e26a73bdbef5, 2fe0b133a678ba1fdb4543d119aa95e3fce0f83008bc82e7d40c05deba3c1505 and 60a234cd532ae08388d92dbe9d43d4ca2277ed28750eb935262d0d25fff3767a). The six notices are BON 2026/258/45 (L2615980, appointment), 2026/222/21 (L2613858, proposed appointment), 2026/179/14 (L2611419, restricted internal promotion bases open only to municipal fixed staff in level E), 2023/101/20 (L2306671, appointment), 2022/237/32 (L2215374, historical public stabilization merit-contest call for one Peón municipal laboral fijo post, level E, 41.21% jornada, Certificado de Escolaridad or equivalent and driving licence B, fifteen natural days from the day after BON publication, full bases in BON but no selection syllabus and now closed) and 2022/103/41 (L2207531, 2022 public employment offer planning one empleado de servicios múltiples laboral fijo post, 41.21%, exceptional merit contest under Ley 20/2021). Only the 2022/237/32 notice is a public municipal staff selection call; it is historical and closed, so no catalogue fixture is added. All-announcement organizer searches returned the 200-result cap for UNZUÉ and UNZUE (sampled SHA-256 21e3f7faad96635e71776f0412029fa8ded08f3fe07016fd7530ec79dff26a80 and eebda297cb869fea279f671dfdb48e72ed28149b92da63464f43e9b9bda0da04) and zero for UNTZUE (sampled SHA-256 2b1750de8ae4bb078f033ba7d174f82f994d595e43ee4bee2b97417c1716a725); adding title Juez returned five historical Juez de Paz public-office notices (BON 2018/198/31 L1811893, 2022/252/91 L2216527, 2015/230/68 L1515232, 2011/178/32 L1114305 and 2007/73/73 L0707803; sampled SHA-256 1b871dfb4f1a5846eb84b7f4bdd80e050ed88e91c27d78d5f5de90474c35392f), none a municipal staff selection call. BON pages carry dynamic tokens; their hashes are sampled retrieval snapshots. The Navarra 2025 municipal directory CSV returned HTTP 200 (SHA-256 6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87) and identifies Unzué / Untzue as simple municipality 2380000, Mixta language area, Olite merindad, NIF P3123800I, 163 inhabitants, address Plaza Arizu, 1, 31396, phone/fax 948720200, email unzue@agrupacionvaldorba.es, website www.unzue.es, mayor Iker Etxeberria Otazu and secretary Iosune Olite Azcona, and separately lists singular population entity 2380002. The IDECAL record returned HTTP 200 (sampled SHA-256 41f3982848e3ce68b403f6875fde2f73c5a61403bb063ec0549bbb0a870d0408) and confirms simple municipality, NIF P3123800I, phone 948720200, address Plaza Arizu, 1, email unzue@agrupacionvaldorba.es, website www.unzue.es and 164 inhabitants. The directory-listed municipal site http://www.unzue.es/ is HTTP-only and returned HTTP 200 (SHA-256 fa31767da5fcd9f2409a90cdff42aea17243d77244435850fa95dc9addf48058) while HTTPS requests to www.unzue.es and unzue.es reset the connection; its HTTP robots.txt returned HTTP 200 (SHA-256 9fb79717dc62102696f70935f8578696d61da55ae81845891bd39745747752d6) and the WordPress categories API returned 9 categories (SHA-256 cd06e781e04e39bcde91d8e5fbd6f80b9e1fce08248f1569910bf406a861335d) with no dedicated employment category. The posts API returned 93 posts (SHA-256 cd04fca7cc39b24a0913b8d1bd0aa8d931f90a8d707607687b7bc9b987609090) of general municipal news, including historical 2018 Juez de Paz, 2019 summer multiple-services and 2020 temporary administrative posts for the Agrupación; no current open call or reusable dedicated employment listing under HTTPS was verified, so no municipal-site scraper is added. The electronic office https://unzue.sedelectronica.es/info.0 returned HTTP 200 with a session cookie (sampled SHA-256 55604547f6ffcaa01b924027472aaa8e1b13d4cc1f79b4d56dfd2c2f341bb939) and its permitted landing preview shows the 24 December 2026 appointment title 'ESM_Unzué (C-Opo.Restringido) nombramiento BON publicación' plus non-employment notices, not a public call; its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and allows only /, /info and /info.0 for general crawlers, so /tablondeanuncios and documents were not requested. The Agrupación de Servicios Administrativos de la Valdorba is a separate entity. The prior 2026-12-02 review is preserved in priorReview. Unzué / Untzue becomes connected-partial and this review does not establish the absence of municipal vacancies or complete direct coverage.",
+      "ivapSearchOutcome": "service-unavailable-generic",
+      "ivapActiveSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapActiveSearchSha256": "d791f211cdc769fb5b6c71ee71505a20cdd9b6802db7950a55aa68d0dbd35590",
+      "ivapAllTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+      "ivapAllTimeSearchSha256": "ba5abf3e8948584c06a13a39ec6eb7f1df2d3c9e706ac1063649a4b4e6a55f44",
+      "ivapActiveRecordCount": 0,
+      "ivapAllTimeFirstPageRecordCount": 0,
+      "ivapAllTimePaginationPresent": false,
+      "ivapSearchVariants": [
+        {
+          "label": "UNZUÉ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "d791f211cdc769fb5b6c71ee71505a20cdd9b6802db7950a55aa68d0dbd35590",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ba5abf3e8948584c06a13a39ec6eb7f1df2d3c9e706ac1063649a4b4e6a55f44",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "70d38856b16cc5b5afeee6ca1ba5f40b56a8033e3cb8b063236dac73a0100bad",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1a0456e07c7ed7106d94ed93b7dc5163e5b2b771d23beced2987ae27b27dcdd2",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "a8b25f515daddb4edbb4111609d7571ccaf5524b87f90a41dd565f8655c376e0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3615733152e7f33a98d475c54680330a8af6118174a7930589872ef42a581fa5",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUÉ / UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89%20%2F%20UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "94f9ddea64cefb13c111699b9eadd59a5bc9b8483cc776b647d8db33cb8511f3",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89%20%2F%20UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "1689974e58c49ea69f4605ab4d3516327d523beec25026912e2f9d310e358f69",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUÉ/UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89%2FUNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "da0918d8181643d84936f7692eab6b8e0614cd2c0803d92db7e478459870c692",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89%2FUNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2f74eaeb017476b61c477eb995c099afbdabcc891a854df1ec519acd8a84036a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUE / UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUE%20%2F%20UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "371adfb9b966760154b6d1ebce1f4465f4ab271aa6432c745cb9784089672b91",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUE%20%2F%20UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "62f95733773b3fa701a9e1f0d7f03a88097fb524c100387252bbd52ecf4900d1",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUE/UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUE%2FUNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "b5cb6b7e27d07068bf1ff345443e7e8c1ac48b0d4f646cc387eb5f10bec0a0fd",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUE%2FUNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "2f4b615e012f84067ebfebbf309d5febcb004ee1326eb8c795b5bcabe07548cc",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNZUÉ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "8bd934784d18193a3d2c06c65e022a7dcedd09b7df0b090d2627dc0c0a2e6a35",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZU%C3%89;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "75ae4fe434bd6f3e188ff881515a9c610b4772ab0b48292f2e4f704f614e1a97",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0fae7101677a992239366503625967aead7895807cea4dec191cca2320648d41",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "eac8894da2512023b9a1fcfaf80812612179841b5c7fe3b3944f081194932e90",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "21c476bd634393587e3a0b508c82fe34c9e5f4ecde17622ae537e7a6aca83eea",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "ba864f8ab539f186d2e0985791b623ccefdc36ca6164843e271413259544537e",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNZUÉ / UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZU%C3%89%20%2F%20UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f322489a875daf509ab8215bd0ddcaa8f8ddda1a96298735c8cab1fab9532d85",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZU%C3%89%20%2F%20UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "40154592ff1dc3f5344f342bd8ed0a11b0debe0e21acf2c579935f66f23613ac",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNZUÉ/UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZU%C3%89%2FUNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0096787892ca5cb999442685aabc962a64cfa95dadfb8b67c79261b07c7a0e29",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZU%C3%89%2FUNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "67a41bf3f086dd8b881c6aa3cb215cad1e58d4bead5c983cde07595a164c5fc4",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNZUE / UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZUE%20%2F%20UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "6cca9d53d6c5a2a836301bb4bdd819afe4e4a6ec32679c13bb31363b1b4487de",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZUE%20%2F%20UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "d3c3152cd1d2a584b4e63dacddceb98c99d4b6a7fdcf6244c85ae43224461f62",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "AYUNTAMIENTO DE UNZUE/UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZUE%2FUNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "83d2c613a49b3155fb5df8ac8f8872ccf670a89124ff4d8138ca092b80fac2d4",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AYUNTAMIENTO%20DE%20UNZUE%2FUNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "a44a49af7e605dcb00f50d161ff49be4caace224330d757eb17b7533d00a7b1a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNTZUEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZUEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "848ad6d9a6e93e3bdad050c5851d95ca2683f5a016f1948b701398fd99344f86",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNTZUEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "432cfc7985f96fb72777558d63aecdc179ef73b985b3e517a57da3d6b7278cba",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUÉKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89KO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "ddddc18bdc3dd4c11db8208f2a41375d55bafefd008dbc8ca7ad0d8a6c408f67",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89KO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "fdc39732ad593c350a66568440a39f0de4570eb6eabb5248aed5455e442c7791",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UNZUEKO UDALA",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUEKO%20UDALA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "9540197792a1372d8725d9456bd1db2a1765d28161f9d1b283b8d2c55c54d8d0",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZUEKO%20UDALA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "6dadf313aabb24aa04e784be5555d194779d25492302598bf49a42bbd0ac8ac8",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE UNZUÉ",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "0e26bfd147b3fc8fbb32bd3d67fcd1e97d266d52a3ccae0194af1842de074a88",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNZU%C3%89;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "3cf0655d3520d2dfde1a22cfbb2da1079d8c00d44a821b2844205695c87be88a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE UNZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "f4011ec0cf52cd517aa92302a5412ae24649d9ae3b75a6fbf46fb4e45e2e7973",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "462cd9e20a17d735d30ebdb7163db02fdfdc50ca4f67420a048f40da5727a821",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        },
+        {
+          "label": "UDALA DE UNTZUE",
+          "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNTZUE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "activeSearchSha256": "afee5cdcbfe9b00492cf23fad60875197b949192f4215362c1a5d92b0873d376",
+          "activeSearchOutcome": "service-unavailable-generic",
+          "activeRecordCount": 0,
+          "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UDALA%20DE%20UNTZUE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "allTimeSearchSha256": "8e723dee5f8fd2c8e7b136cdef6c653596c2c020a09f8965dad8dd599e8d940a",
+          "allTimeSearchOutcome": "service-unavailable-generic",
+          "allTimeFirstPageRecordCount": 0,
+          "allTimePaginationPresent": false
+        }
+      ],
+      "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+      "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+      "officialDataCatalogUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+      "officialDataCatalogSha256": "5bdf1d47727b074e68de057b5f13b52c27cac7d7b9079b25d727a38d5b67dceb",
+      "officialDataCatalogMatchCount": 1,
+      "officialDataCatalogSeparateMatches": 0,
+      "officialHistoricalCalls": [
+        {
+          "year": 2015,
+          "title": "Juez de Paz titular y suplente en el Ayuntamiento de Unzue",
+          "detailUrl": "https://www.ivap.euskadi.eus/empleo_publico/juez-de-paz-titular-y-suplente-en-el-ayuntamiento-de-unzue/webivap00-a2enpleg/es/",
+          "detailSha256": "433eb3758ee3cbe88e78b76b01db542acf66704641f933a0061dd04115307d26",
+          "dataUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/unzue_juez_paz/es_def/data/es_r01dtpd15114c72d1f18cb6ea2c100a2d18b8560e3",
+          "dataSha256": "d666b8d668fdde5b4749327dc58f2b0909748194e1016d3cc53e36955e95c2f1",
+          "bulletinUrl": "https://bon.navarra.es/es/anuncio/-/texto/2015/230/68",
+          "bulletinSha256": "655f16296c9de6db2015b5d81937fa695e374a6ccc12f4dcf44d140318016a0a",
+          "noticeCode": "L1515232",
+          "publishedAt": "2015-11-17",
+          "startDate": "2015-11-18",
+          "endDate": "2015-12-04",
+          "note": "Closed historical Juez de Paz titular and suplente public-office call; official Euskadi open-data row names AYUNTAMIENTO DE UNZUE and two vacancies with catalog window 18/11/2015-04/12/2015. IVAP detail and data XML show presencial application at the municipality, empty qualification, requirements, linguistic-profile, topics, observations and syllabus fields. BON 2015/230/68 (published 17 November 2015; code L1515232; sampled dynamic-page SHA-256 655f16296c9de6db2015b5d81937fa695e374a6ccc12f4dcf44d140318016a0a) invokes Ley Orgánica 6/1985 and Reglamento 3/1995 and states fifteen days from BON publication for applications at municipal offices. Historical and closed, not a municipal staff selection call; no current vacancy inferred and no catalogue fixture added."
+        }
+      ],
+      "bonSearch": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "classification": "1.2.2 o 2.1 Oposiciones y concursos. Oferta pública de empleo",
+        "municipalOrganoResults": 6,
+        "municipalTitleResults": 0,
+        "organoSearchSha256": "0f84f88929de0423475735489daf1d65b570971e37a1efea1fff3afd7f972826",
+        "titleSearchSha256": "b521b97342e0093d44d15254f066d925042869279514c0e161a5e26a73bdbef5",
+        "organizerQueries": [
+          {
+            "query": "UNZUÉ",
+            "results": 6,
+            "sha256": "0f84f88929de0423475735489daf1d65b570971e37a1efea1fff3afd7f972826"
+          },
+          {
+            "query": "UNZUE",
+            "results": 6,
+            "sha256": "c55adc7323b05ef5b38591fdd4ba16bdbeb0e0d9f124ef2170088d7140fc1f8f"
+          },
+          {
+            "query": "UNTZUE",
+            "results": 0,
+            "sha256": "90d702d483a3eb145fb33ac4047e37ad6e83840b3d6a63856dbdeb93470109f1"
+          }
+        ],
+        "titleQueries": [
+          {
+            "query": "UNZUÉ",
+            "results": 0,
+            "sha256": "b521b97342e0093d44d15254f066d925042869279514c0e161a5e26a73bdbef5"
+          },
+          {
+            "query": "UNZUE",
+            "results": 0,
+            "sha256": "2fe0b133a678ba1fdb4543d119aa95e3fce0f83008bc82e7d40c05deba3c1505"
+          },
+          {
+            "query": "UNTZUE",
+            "results": 0,
+            "sha256": "60a234cd532ae08388d92dbe9d43d4ca2277ed28750eb935262d0d25fff3767a"
+          }
+        ],
+        "municipalOrganoNotices": [
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/258/45",
+            "sha256": "cea394e52cc52f51ec6728fce7031775351e333011da7fea68fc26cf69b89cec",
+            "noticeCode": "L2615980",
+            "organizer": "UNZUÉ",
+            "note": "Appointment of an empleada de servicios múltiples after the restricted internal promotion process in BON 179/2026; appointment resolution 2026-0104 of 12 December 2026, not a call or application period."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/222/21",
+            "sha256": "a54ccaeb2a1a2fd3b7d996d34bbd2e98ee3d1b9652ad22b569f3e87eb494b6d9",
+            "noticeCode": "L2613858",
+            "organizer": "UNZUÉ",
+            "note": "Proposed appointment in the same restricted internal promotion process; not a call."
+          },
+          {
+            "year": 2026,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/179/14",
+            "sha256": "375ca1d7d7713b246327c4ebb61be7aa713d45ee08aa4bf286f301a8fb0f75ec",
+            "noticeCode": "L2611419",
+            "organizer": "UNZUÉ",
+            "note": "Bases for restricted internal promotion of one empleado de servicios múltiples post, level D, open only to fixed municipal staff in level E; not public access; twenty natural days from BON publication; no catalogue fixture."
+          },
+          {
+            "year": 2023,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2023/101/20",
+            "sha256": "db1cc92a835b411443b914a32945ca52d400750288d209cbc9a3b2877de682e2",
+            "noticeCode": "L2306671",
+            "organizer": "UNZUÉ",
+            "note": "Appointment in the 2022 extraordinary stabilization merit contest; not a call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/237/32",
+            "sha256": "ec6e1e789bd096479958fdea49dfc75a2f925dc4c4a6697367511653052eea93",
+            "noticeCode": "L2215374",
+            "organizer": "UNZUÉ",
+            "note": "Historical public stabilization merit-contest call in BON extraordinary issue 237/2022: one Peón municipal laboral fijo post, level E, 41.21% jornada, Certificado de Escolaridad or equivalent, driving licence B; fifteen natural days from the day after BON publication, applications through the municipal sede electrónica; full bases in BON, no selection syllabus; closed and no catalogue fixture added."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/103/41",
+            "sha256": "d6cd90d074d7cdb1874645adecc8755098678a96113e1003f3354a07d93adc20",
+            "noticeCode": "L2207531",
+            "organizer": "UNZUÉ",
+            "note": "2022 public employment offer (OPE) planning one empleado de servicios múltiples laboral fijo post, 41.21% jornada, exceptional merit contest under Ley 20/2021; not a selection call with an application deadline."
+          }
+        ],
+        "municipalTitleNotices": [],
+        "historicalJuezDePazNotices": [
+          {
+            "year": 2018,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2018/198/31",
+            "sha256": "dc090274686b4db6b136cc1de8fe860ccc564d346d3d6b794c0b00f5b7ac78ae",
+            "noticeCode": "L1811893",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice with fifteen business days from BON publication to apply at municipal offices; no selection syllabus; not a municipal staff call."
+          },
+          {
+            "year": 2022,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2022/252/91",
+            "sha256": "158d2819ebf96c301cdda7726f59ecc07e8c26179a56c4dbbfa6d4305b004b50",
+            "noticeCode": "L2216527",
+            "note": "Historical Juez de Paz titular public-office notice with fifteen business days from the day after BON publication; no selection syllabus; not a municipal staff call."
+          },
+          {
+            "year": 2015,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2015/230/68",
+            "sha256": "655f16296c9de6db2015b5d81937fa695e374a6ccc12f4dcf44d140318016a0a",
+            "noticeCode": "L1515232",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice published 17 November 2015 with fifteen days from BON publication; matches the IVAP historical record; no selection syllabus; not a municipal staff call."
+          },
+          {
+            "year": 2011,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2011/178/32",
+            "sha256": "e578c87e88ac2d4e635e47bb2952d731074990211bea2ed71194d3e7e7e0edef",
+            "noticeCode": "L1114305",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice with fifteen days from BON publication; no selection syllabus; not a municipal staff call."
+          },
+          {
+            "year": 2007,
+            "url": "https://bon.navarra.es/es/anuncio/-/texto/2007/73/73",
+            "sha256": "6cb700de9d33aa913c600d63ba99f8560318b99ae6ae953f00f96365cdbcf179",
+            "noticeCode": "L0707803",
+            "note": "Historical Juez de Paz titular and sustituto public-office notice with fifteen business days from BON publication; no selection syllabus; not a municipal staff call."
+          }
+        ],
+        "allAnnouncementOrganoResults": 200,
+        "allAnnouncementOrganoSearchSha256": "21e3f7faad96635e71776f0412029fa8ded08f3fe07016fd7530ec79dff26a80",
+        "allAnnouncementUntzueOrganoSearchSha256": "2b1750de8ae4bb078f033ba7d174f82f994d595e43ee4bee2b97417c1716a725",
+        "historicalJuezDePazSearchSha256": "1b871dfb4f1a5846eb84b7f4bdd80e050ed88e91c27d78d5f5de90474c35392f",
+        "note": "BON pages carry dynamic tokens, so SHA-256 values are sampled retrieval snapshots. Classification search for organizer UNZUÉ and unaccented UNZUE returned the same six notices; UNTZUE and all three title searches returned zero. All-announcement organizer UNZUÉ and UNZUE searches hit the 200-result cap; UNTZUE returned zero. Adding title Juez returned five historical Juez de Paz public-office notices and no municipal staff call."
+      },
+      "directoryUrl": "https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2380000",
+      "directorySha256": "41f3982848e3ce68b403f6875fde2f73c5a61403bb063ec0549bbb0a870d0408",
+      "registrationCsvUrl": "https://datosabiertos.navarra.es/dataset/ebce4d71-a914-46ed-b7c6-d7e73046b511/resource/621b149e-4410-4353-b7d1-b08e3ff5d1e2/download/2025-municipios.csv",
+      "registrationCsvSha256": "6e9ce337fd0f83c1fb5ddfcb40eabc060b71828f8948b08e5809c976cd692e87",
+      "municipalHomepageUrl": "http://www.unzue.es/",
+      "municipalHomepageSha256": "fa31767da5fcd9f2409a90cdff42aea17243d77244435850fa95dc9addf48058",
+      "municipalHomepageOutcome": "http-200-https-reset",
+      "municipalRobotsUrl": "http://www.unzue.es/robots.txt",
+      "municipalRobotsSha256": "9fb79717dc62102696f70935f8578696d61da55ae81845891bd39745747752d6",
+      "municipalRobotsOutcome": "http-200",
+      "municipalCategoriesApiUrl": "http://www.unzue.es/wp-json/wp/v2/categories?per_page=100",
+      "municipalCategoriesApiSha256": "cd06e781e04e39bcde91d8e5fbd6f80b9e1fce08248f1569910bf406a861335d",
+      "municipalPostsApiUrl": "http://www.unzue.es/wp-json/wp/v2/posts?per_page=100",
+      "municipalPostsApiSha256": "cd04fca7cc39b24a0913b8d1bd0aa8d931f90a8d707607687b7bc9b987609090",
+      "municipalPostsApiCount": 93,
+      "municipalEmploymentListingNote": "The directory-listed municipal site http://www.unzue.es/ is HTTP-only; HTTPS requests to www.unzue.es and unzue.es reset the connection while OfficialClient enforces HTTPS. Its WordPress categories API has no dedicated employment category and its 93 posts are general municipal news including historical 2018 Juez de Paz, 2019 summer multiple-services and 2020 temporary administrative posts for the Agrupación; no current open call or reusable dedicated employment listing under HTTPS was verified, so no municipal-site scraper is added.",
+      "electronicOfficeUrl": "https://unzue.sedelectronica.es/info.0",
+      "electronicOfficeOutcome": "permitted-landing-page-accessible-preview-shows-appointment-no-public-call",
+      "electronicOfficeSha256": "55604547f6ffcaa01b924027472aaa8e1b13d4cc1f79b4d56dfd2c2f341bb939",
       "electronicOfficeRobotsUrl": "https://unzue.sedelectronica.es/robots.txt",
-      "note": "The Navarra local-entity registry returned HTTP 200 (SHA-256 1bad091b4bb5f43de19a4bb6f988731ca8d07a8fe299126f293b3a5bba9e93e4) and identifies Unzué / Untzue as a municipality with NIF P3123800I and www.unzue.es as its published website. Both www.unzue.es and unzue.es reset the HTTPS connection; the municipal employment pages could not be checked. The electronic-office home returned HTTP 200 (SHA-256 4b236fe73b63d1a4e590e62a002027364a8ee7ef59176582e479f10824d7e75d) and links its notice board. Its robots.txt returned HTTP 200 (SHA-256 d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a) and permits only /, /info and /info.0 for general crawlers; the board and its documents were not requested. BON 2026/179/14 returned HTTP 200 (SHA-256 a44a52b9703dfbdab47f16f7e5d526d1cb86dea47099ed232782e24e08f350c0) and publishes bases for a 2026 services-multiple post, but eligibility is restricted to fixed Unzué / Untzue municipal employees in grade E as internal promotion. It was not imported as a public-access call; no scraper was added. No other municipal call with official selection documents or vacancy absence was verified. Direct employment coverage remains pending; zero aggregate matches do not establish vacancy absence."
-    }
+      "electronicOfficeRobotsSha256": "d35f8fc02e159fb7ee3dd970957071fe9f46c9af9614042a4c5a9a94fdd6879a",
+      "electronicOfficeRobotsNote": "robots.txt allows only /, /info and /info.0 for general crawlers and disallows /tablondeanuncios and other paths; the board and its documents were not requested. The permitted landing page shows the 24 December 2026 appointment preview \"ESM_Unzué (C-Opo.Restringido) nombramiento BON publicación\" and non-employment notices, not a public call. The electronic-office page hash is dynamic because of its session and current-time content."
+    },
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.UNZU%C3%89,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "siteCheckedAt": "2026-12-28"
   },
   {
     "id": "municipality-navarra-239",
