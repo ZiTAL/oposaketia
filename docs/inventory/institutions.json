@@ -14394,8 +14394,11 @@
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 81,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "Banque de Franceko Baionako antena eta Workdayko eskaintza-zerrenda ofiziala berrikusi dira 2026-12-30ean (175 eskaintza, Iparraldeko lantokirik gabe). `banque-de-france` scraperra gehitu eta erregistratu da etorkizuneko Iparraldeko eskaintzak aurkitzeko. Xehetasunak `employmentFollowup` eremuan daude; estaldura partziala da.",
+    "sourceIds": [
+      "banque-de-france"
+    ],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -14414,6 +14417,155 @@
       "offersUrl": "https://bdf.wd103.myworkdayjobs.com/fr-FR/recrutement-banque-de-france",
       "offersListingApiUrl": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/jobs",
       "note": "Banque de Franceren Baionako antena eta 2027ko laguntzaileen Nouvelle-Aquitaine/Occitanie eskualdeko lehiaketa 2026-12-03ko berrikuspenean egiaztatu ziren; iragarkiak ez du Iparraldeko lanposturik esleitzen eta izen-emate epea amaituta dago. 2026-12-22an Workdayko eskaintza-zerrenda ofiziala eta haren bilaketa APIa TLS egiaztatuarekin eskuratu dira (HTTPS 200). Zerrendak 171 eskaintza itzuli ditu orrialdekatuta; kokalekuetan ez da Baiona, Biarritz, Angelu, Donibane Lohizune, Hazparne edo Maule ageri. Bi kokaleku dituen eskaintza bakarra Normandiako higiezinen lanpostua da. Beraz, zerrenda berrerabilgarria bada ere, berrikuspen honetan ez da Iparraldeko deialdi zehatzik edo haren agiri ofizialik egiaztatu, eta ez da scraper edo katalogo-fitxarik gehitu. Uneko emaitzak ez du etorkizuneko lanposturik eza frogatzen."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-workday-listing-connected-no-current-local-offer",
+      "officialSiteUrl": "https://www.banque-france.fr/fr/nous-trouver/region-nouvelle-aquitaine",
+      "officialSiteHttpStatus": 200,
+      "officialSiteBytes": 415721,
+      "officialSiteSha256": "a78e8b1d33a353163ab8bdb968d7e97144d2df657b332b4776969bbd36377ed6",
+      "bayonneOfficeUrl": "https://www.banque-france.fr/fr/nous-trouver/bayonne",
+      "bayonneOfficeHttpStatus": 200,
+      "bayonneOfficeBytes": 299342,
+      "bayonneOfficeSha256": "c8921618f115a3a76ad53793f9ba125b7c8dd1839376cbbd50a3dcb1a1384259",
+      "recruitmentSiteUrl": "https://www.recrutement.banque-france.fr/fr",
+      "recruitmentSiteHttpStatus": 200,
+      "recruitmentSiteBytes": 107804,
+      "recruitmentSiteSha256": "d36cfbecd706699acae291e66c2dbf83243384e5ddaba49fe69c38bdfe8061cb",
+      "recruitmentPageUrl": "https://www.banque-france.fr/fr/rejoignez-la-banque-de-france",
+      "recruitmentPageHttpStatus": 200,
+      "recruitmentPageBytes": 328661,
+      "recruitmentPageSha256": "13dfdba22c512ff9c0a921aea3d50ae1cd11d5b8c3adb376950236c87e6d9d85",
+      "officialSiteNote": "The Nouvelle-Aquitaine page identifies 12 branches including Pau and one economic antenna at Bayonne; the Bayonne page gives 6 Passage de la Feria, 64100 Bayonne. Drupal pages insert response-dependent cache/date metadata, so their HTML hashes are retrieval snapshots.",
+      "listingUrl": "https://bdf.wd103.myworkdayjobs.com/fr-FR/recrutement-banque-de-france",
+      "listingApiUrl": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/jobs",
+      "listingApiMethod": "POST",
+      "listingFirstPageHttpStatus": 200,
+      "listingFirstPageBytes": 16285,
+      "listingFirstPageSha256": "6563a0493d7cbbbf2e6cd1cb08d992edd3a2c071b73aba0d95e2ebe85eb6c558",
+      "listingResults": 175,
+      "listingLocationsDistinct": 34,
+      "listingSnapshotSha256": "c2423ee9252823978bd1a220fc9595d8951dca8d6184124a78518e06dfe8265d",
+      "listingSnapshotNote": "SHA-256 of the sorted summary (title, externalPath, locationsText, bulletFields) of all 175 jobs returned across nine 20-item API pages; Workday returns relative posting dates and response-language labels, so this is a retrieval snapshot.",
+      "searchChecks": [
+        {
+          "query": "Bayonne",
+          "results": 0
+        },
+        {
+          "query": "Pau",
+          "results": 0
+        },
+        {
+          "query": "Nouvelle-Aquitaine",
+          "results": 1
+        }
+      ],
+      "reviewedOffers": [
+        {
+          "reference": "JR100091",
+          "title": "CORRESPONDANT REGIONAL IMMOBILIER NORMANDIE H/F",
+          "listingLocation": "2 Locations (French API response: 2 sites)",
+          "detailLocations": [
+            "PARIS",
+            "ROUEN"
+          ],
+          "url": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/job/PARIS/CORRESPONDANT-REGIONAL-IMMOBILIER-NORMANDIE-H-F_JR100091",
+          "httpStatus": 200,
+          "bytes": 9800,
+          "sha256": "ba31f4b49d139800b1f48a64ea38e5780c848cc4416b31074b40e36121feacac",
+          "note": "Only multi-location listing; detail places it in Paris and Rouen, not Iparralde."
+        },
+        {
+          "reference": "JR101655",
+          "title": "NOUVELLE AQUITAINE - Gestionnaire de dossiers de surendettement (H/F)",
+          "listingLocation": "LIMOGES",
+          "detailLocations": [
+            "LIMOGES"
+          ],
+          "url": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/job/LIMOGES/NOUVELLE-AQUITAINE---Gestionnaire-de-dossiers-de-surendettement--H-F-_JR101655",
+          "httpStatus": 200,
+          "bytes": 6939,
+          "sha256": "5247893fec1e88eb4d2bc2bdfffa7c6cb5d289e938dd89ee4a84b50d91af93c0"
+        },
+        {
+          "reference": "JR101234",
+          "title": "Responsable du service des Particuliers (H/F)",
+          "listingLocation": "LIMOGES",
+          "detailLocations": [
+            "LIMOGES"
+          ],
+          "url": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/job/LIMOGES/Responsable-du-service-des-Particuliers--H-F-_JR101234",
+          "httpStatus": 200,
+          "bytes": 8825,
+          "sha256": "d6de7622393e5f7f179e801a5469b5b78b5e611fe119d61cfc14dcaae4f3d186"
+        },
+        {
+          "reference": "JR101882",
+          "title": "DGSER - Assistant étude et qualité des bases d'informations  (H/F)",
+          "listingLocation": "POITIERS",
+          "detailLocations": [
+            "POITIERS"
+          ],
+          "url": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/job/POITIERS/DGSER---Assistant-tude-et-qualit-des-bases-d-informations---H-F-_JR101882",
+          "httpStatus": 200,
+          "bytes": 9233,
+          "sha256": "4f9c5171e50039a60cba09a5ce34c175760099afc0d76de53e8b5ced54399c28"
+        },
+        {
+          "reference": "JR102173",
+          "title": "Opérateur sur monnaie fiduciaire H/F",
+          "listingLocation": "BORDEAUX",
+          "detailLocations": [
+            "BORDEAUX"
+          ],
+          "url": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/job/BORDEAUX/Oprateur-sur-monnaie-fiduciaire-H-F_JR102173",
+          "httpStatus": 200,
+          "bytes": 7129,
+          "sha256": "8d3c34b04cdce804bb6dc3fd9d7d06435863f792cbc9995cfc2ef2e6b0736db6"
+        }
+      ],
+      "competitionReview": {
+        "listingUrl": "https://www.recrutement.banque-france.fr/fr/nos-concours",
+        "listingHttpStatus": 200,
+        "listingBytes": 91829,
+        "listingSha256": "0ed8c434a90060d487bb5532212b6771db40ed267c7fd186bf5c1ec77ea3172e",
+        "assistantUrl": "https://www.recrutement.banque-france.fr/fr/nos-concours/le-concours-assistant-de-la-banque-de-france",
+        "assistantHttpStatus": 200,
+        "assistantBytes": 164998,
+        "assistantSha256": "37af92f4c1b8dd70778b2739a33a3cd8971d241e6fccc09726216a07e8b03b33",
+        "regionalNoticeUrl": "https://www.recrutement.banque-france.fr/system/files/2026-10/Avis_JO_NA_Occitanie.pdf",
+        "regionalNoticeHttpStatus": 200,
+        "regionalNoticeBytes": 122749,
+        "regionalNoticeSha256": "b88770f5b252ae1cb3e3c29a67a75a3121f31d780033528680712abc8391cd2b",
+        "calendarUrl": "https://www.recrutement.banque-france.fr/fr/nos-concours/calendrier-des-concours-de-la-banque-de-france",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 94440,
+        "calendarSha256": "195895a80155a952c590e84f07c48fe4cc2db541e5b71614c12dd439af0b63ba",
+        "note": "The 2027 assistant notice still offers 11 posts for Nouvelle-Aquitaine/Occitanie and assigns no Iparralde workplace; registrations closed on 13 November 2026. The calendar shows 2027 Cadre registrations from 11 January to 15 February 2027, but no 2027 list of posts or Iparralde assignment was verified. No concours scraper was added because these regional notices do not publish local workplaces or a reusable Iparralde-specific listing."
+      },
+      "selectionDocuments": "No current Workday offer has an Iparralde workplace, so no in-scope call or official selection documents were verified. The reviewed Workday offer details are official job notices without a separate exam syllabus or selection-basis PDF. The assistant competition regional notice is a national/regional exam notice without an Iparralde post assignment.",
+      "robots": {
+        "url": "https://bdf.wd103.myworkdayjobs.com/robots.txt",
+        "httpStatus": 200,
+        "bytes": 163,
+        "sha256": "29cb48500a05c2b1fa6d26664d53d0d64e759a21f1dbd284b31101f698b4ef74",
+        "sitemapUrl": "https://bdf.wd103.myworkdayjobs.com/recrutement-banque-de-france/siteMap.xml",
+        "note": "User-agent * allows /recrutement-banque-de-france/ and disallows /refreshFacet/; the Workday listing API and job detail paths used are not disallowed."
+      },
+      "scraper": {
+        "id": "banque-de-france",
+        "file": "scripts/scrapers/banque-de-france.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "runner": "scripts/scrape.ts",
+        "source": "scripts/sources.ts",
+        "tests": "tests/banque-de-france.test.ts",
+        "sourceUrl": "https://bdf.wd103.myworkdayjobs.com/fr-FR/recrutement-banque-de-france",
+        "listingApiUrl": "https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-france/jobs",
+        "note": "Reads all 20-item pages of the official Workday listing, checks the declared total and unique job paths, prefilters direct Iparralde communes and multi-location labels (2 Locations / 2 sites), fetches only candidate detail records, and keeps an offer only when its published location and additionalLocations all resolve to one Iparralde commune. It excludes mixed or multi-commune workplaces and leaves unpublished deadlines pending; future Iparralde offers posted to this Workday listing are discoverable without code changes."
+      },
+      "note": "On 2026-12-30 the Banque de France regional page and Bayonne antenna page were rechecked over HTTPS with verified TLS. The regional page lists Pau as a branch and Bayonne as an economic antenna. The recruitment site redirects to the main Banque de France recruitment page, which links the official Workday listing for CDI/CDD, stages and alternance. The Workday API returned 175 offers across nine 20-item pages in 34 distinct location labels; none names an Iparralde commune. The only multi-location offer (JR100091) places its detail in Paris and Rouen. The four Nouvelle-Aquitaine regional-city offers reviewed are in Bordeaux, Limoges (two) and Poitiers. A live scraper client run completed 11 permitted requests (robots, nine listing pages and one candidate detail) and returned zero Iparralde calls. The Workday listing is a reusable official discovery source, so the registered banque-de-france scraper was added with focused tests; it can discover future Iparralde offers without code changes. No catalogue record was added because no in-scope call with an Iparralde workplace and its official documents was verified. Coverage remains partial: roles not posted to Workday or labelled without an explicit single Iparralde workplace are not automatically discovered, and connected-partial does not imply absence of vacancies or complete coverage."
     }
   },
   {
