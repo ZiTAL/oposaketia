@@ -31,6 +31,8 @@ function matches(entity:z.infer<typeof entitySchema>,call:Call) {
     && call.sourceId === 'navarra'
     && call.sourceUrl === 'https://www.navarra.es/es/tramites/on/-/line/traductor-interprete-de-euskera-oposicion-2026'
     && normalize(call.title).includes('traductor/a-interprete de euskera')) return true;
+  // The MPTMD processes-selectivos scraper keeps only calls whose bases explicitly list a Navarra delegation destination row.
+  if (entity.id === 'institution-delegacion-del-gobierno-en-navarra' && call.sourceId === 'mptmd-navarra') return true;
   // Resolution 3773/2025 assigns all three sports posts to this institute.
   if (entity.id === 'institution-instituto-navarro-del-deporte'
     && call.sourceId === 'navarra'

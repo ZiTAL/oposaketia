@@ -2437,7 +2437,9 @@
     "recordEvidence": {
       "auditedAt": "2026-12-03",
       "calls": 1,
-      "sourceIds": ["ifbs-risk-prevention-2026"],
+      "sourceIds": [
+        "ifbs-risk-prevention-2026"
+      ],
       "matching": "Local audit of the single freshly scraped IFBS record. Partial presence only, not complete live-catalogue or employment-source coverage."
     },
     "directoryReview": {
@@ -3534,7 +3536,9 @@
     "recordEvidence": {
       "auditedAt": "2026-12-29T12:30:51.749Z",
       "calls": 14,
-      "sourceIds": ["bizkaikoa"],
+      "sourceIds": [
+        "bizkaikoa"
+      ],
       "matching": "Normalized organization name; local audit of the 14 calls extracted from the official BizkaiKOA listing. Presence proves partial coverage only, not complete employment coverage."
     },
     "directoryReview": {
@@ -3543,7 +3547,9 @@
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
     },
-    "sourceIds": ["bizkaikoa"],
+    "sourceIds": [
+      "bizkaikoa"
+    ],
     "checkedAt": "2026-12-29"
   },
   {
@@ -3630,7 +3636,9 @@
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
     },
-    "sourceIds": ["gaikuntza"],
+    "sourceIds": [
+      "gaikuntza"
+    ],
     "checkedAt": "2026-12-29"
   },
   {
@@ -3749,7 +3757,9 @@
       "tests": "tests/azpiegiturak.test.ts",
       "note": "The previously missed reusable listing is the public Campo & Ochandiano selection-process portal, designated by Azpiegiturak's official 14 December 2025 newspaper advertisement for applications. The new recurring azpiegiturak source reads ProcesoSeleccion/GetActivos, filters strictly by the published subtitle token Azpiegiturak so unrelated BASALAN or other clients on the shared portal are excluded, parses title, reference, deadline and call documents, and verifies attached PDF bases by SHA-256. On 2026-12-29 it imports zero calls because no published offer identifies Azpiegiturak; no current opening is inferred. The 2025 calls (7184, 7185, 7186) remain verified historical inventory evidence in the annual transparency archive. Partial coverage: offers removed from the active public list, calls advertised only in newspapers or other channels, and the robots-disallowed /images/ documents on azpiegiturak.bizkaia.eus are not discovered."
     },
-    "sourceIds": ["azpiegiturak"],
+    "sourceIds": [
+      "azpiegiturak"
+    ],
     "checkedAt": "2026-12-29"
   },
   {
@@ -3792,7 +3802,10 @@
       "officialListingUrl": "https://basalan.bizkaia.eus/noticias.asp",
       "officialListingSha256": "acfacd0976876f418683c9f121a6c47c2dd56ad2fe51ef2db9e48874806f53c5",
       "listingEntryCount": 29,
-      "listingDateRange": ["2016-12-07", "2026-11-30"],
+      "listingDateRange": [
+        "2016-12-07",
+        "2026-11-30"
+      ],
       "latestCallReference": "7442",
       "latestCallDeadline": "2027-01-11",
       "additionalVerifiedCalls": [
@@ -3929,7 +3942,11 @@
           "title": "Técnico/a de Inversiones",
           "reference": "7008",
           "deadline": "2025-03-31",
-          "channels": ["El Correo", "Deia", "Campo & Ochandiano"],
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Campo & Ochandiano"
+          ],
           "requirements": [
             "Titulación universitaria en Ciencias Económicas, Empresariales, Administración y Dirección de Empresas o similar.",
             "Experiencia profesional mínima de 4 años en funciones similares, preferentemente en análisis y valoración de inversiones, capital riesgo, banca de inversión, plataformas de financiación participativa o consultoría financiera.",
@@ -3941,7 +3958,11 @@
           "year": 2023,
           "title": "Técnico de Inversiones",
           "deadline": null,
-          "channels": ["El Correo", "Deia", "Campo & Ochandiano"],
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Campo & Ochandiano"
+          ],
           "requirements": [],
           "note": "Proceso histórico cerrado relacionado en el informe anual oficial de 2023; el documento no publica plazo, requisitos ni número de plazas."
         }
@@ -4145,7 +4166,9 @@
     "recordEvidence": {
       "auditedAt": "2026-12-29T13:15:43.000Z",
       "calls": 5,
-      "sourceIds": ["garbiker"],
+      "sourceIds": [
+        "garbiker"
+      ],
       "matching": "Normalized organization name; local audit of the 5 closed calls extracted from the official Garbiker finalized listing. Presence proves partial coverage only, not complete live-employment coverage."
     },
     "directoryReview": {
@@ -8187,7 +8210,15 @@
         "robotsUrl": "https://bon.navarra.es/robots.txt",
         "robotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
         "robotsResult": "/es/busquedas? eta beste kontsulta-bide batzuk baztertzen ditu; indizea, hilabete-mapak, sumarioak eta oharrak baimenduta daude.",
-        "yearsChecked": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+        "yearsChecked": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
         "bulletinSummariesChecked": 1916,
         "salinasDeNavarraMatches": 0,
         "note": "2020-2026ko hilabete-mapa ofizialetatik bildu eta berrikusi ziren 1.916 boletin-sumario (2020-2024: 1.396; 2025-2026: 520). Ez da Salinas de Navarra edo saldosa aipamenik aurkitu; BONeko bilatzailearen kontsulta-bideak ez ziren erabili robots.txt-ek baztertzen dituelako."
@@ -9066,7 +9097,9 @@
     "reportLine": 55,
     "status": "aggregate-partial",
     "note": "Eskualdearen berezko enplegu-atariak bilketa ukatzen du robots.txt bidez. Emploi territorial atariko enplegatzaile-zerrenda berrerabilgarria eta Angeluko egungo eskaintza ofiziala egiaztatu dira; dagoen departamendu-scraper erregistratuak tokiko eskaintzak aurki ditzake. Estaldura partziala da.",
-    "sourceIds": ["emploi-territorial"],
+    "sourceIds": [
+      "emploi-territorial"
+    ],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -9265,7 +9298,9 @@
   {
     "id": "institution-sm-du-bas-adour-maritime",
     "name": "SM du Bas Adour Maritime",
-    "aliases": ["Syndicat Mixte du Bas Adour Maritime"],
+    "aliases": [
+      "Syndicat Mixte du Bas Adour Maritime"
+    ],
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 59,
@@ -9294,7 +9329,9 @@
     "recordEvidence": {
       "auditedAt": "2026-12-03T04:11:15.891Z",
       "calls": 1,
-      "sourceIds": ["smbam"],
+      "sourceIds": [
+        "smbam"
+      ],
       "matching": "Local audit of the single freshly scraped historical record, using the official expanded organization name as an alias. This is not a full live-catalogue audit or complete employment coverage."
     }
   },
@@ -9323,9 +9360,18 @@
       "robotsUrl": "https://pnr-montagnebasque.com/robots.txt",
       "robotsSha256": "2f8d3ea93e1cbe49ce03411a72960306eff1baed4092dada7c6ba29e93d59ddc",
       "reviewedActs": [
-        {"url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/03/10_Deliberation-CS-du-13.02.2026.pdf", "sha256": "b8219cf5512607cae8d304d8a48b55026b5f0dac9abcbfe93c74aaf1c1dbf2d4"},
-        {"url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/07/11_Deliberation-CS-du-07.07.2026.pdf", "sha256": "d89c7a0e8a70a267e4db104ebe44c08f6e643d2486d19a1f0335b41eb0eb6a48"},
-        {"url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/11/12_Deliberation-CS-du-16.10.2026.pdf", "sha256": "d4c34f61d4ef7ece9446bf0faa92596a9d9a706131a161c0b64793883531a142"}
+        {
+          "url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/03/10_Deliberation-CS-du-13.02.2026.pdf",
+          "sha256": "b8219cf5512607cae8d304d8a48b55026b5f0dac9abcbfe93c74aaf1c1dbf2d4"
+        },
+        {
+          "url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/07/11_Deliberation-CS-du-07.07.2026.pdf",
+          "sha256": "d89c7a0e8a70a267e4db104ebe44c08f6e643d2486d19a1f0335b41eb0eb6a48"
+        },
+        {
+          "url": "https://pnr-montagnebasque.com/wp-content/uploads/2026/11/12_Deliberation-CS-du-16.10.2026.pdf",
+          "sha256": "d4c34f61d4ef7ece9446bf0faa92596a9d9a706131a161c0b64793883531a142"
+        }
       ],
       "note": "BANATIC identifies a syndicat mixte ouvert created on 14 March 2024 in the Bayonne arrondissement. Its official homepage lists the technical team, administrative acts, and seconded staff, but has no employment or recruitment link in the reviewed navigation. The three linked 2026 deliberation PDFs returned HTTP 200 over verified HTTPS. The February act records staff made available by member organizations; this is not a public recruitment call. Text searches of the three PDFs found no recruitment notice. The site robots.txt permits the reviewed paths. No specific call and official selection document pair was verified, so no scraper or catalogue record was added. This limited review does not establish that the syndicate has no vacancies or that all employment channels were covered."
     }
@@ -9636,7 +9682,9 @@
   {
     "id": "institution-biarritz-tourisme",
     "name": "Biarritz Tourisme",
-    "aliases": ["Destination Biarritz"],
+    "aliases": [
+      "Destination Biarritz"
+    ],
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 59,
@@ -9818,7 +9866,12 @@
       "linkedJobsUrl": "https://www.lasecurecrute.fr/recherche?typesOrganisme=31%2C13%2C5",
       "indexedOrganizationUrl": "https://www.lasecurecrute.fr/caf-pyrenees-atlantiques",
       "organizationListingSha256": "a414f339b9c39ef58e3eee92fd995ff264e19979d81f5623ece823fd7438afbe",
-      "offerIdsReviewed": ["1091226", "1090258", "1090217", "1089991"],
+      "offerIdsReviewed": [
+        "1091226",
+        "1090258",
+        "1090217",
+        "1089991"
+      ],
       "bayonneOfferUrl": "https://www.lasecurecrute.fr/offre-emploi/expert-metier--service-aux-allocataires/nouvelle-aquitaine/1090258",
       "bayonneOfferSha256": "f28c4ddbc54dad1fe3d374a0b75843781ec0bdca702b63d4022019b883a02a41",
       "note": "The Caf recruitment page links to La Sécu recrute. On 2026-12-22 the portal organization listing, its four linked offer pages, and robots.txt were directly accessible over verified HTTPS (HTTP 200); robots rules allow these paths. The listing is reusable and shows current offers. JobPosting on offer 1090258 identifies CAF DES PYRENEES ATLANTIQUES, Bayonne, publication on 2026-12-11, and application limit 2026-12-31. The other three offers state Pau or Bayonne, Pau/Bayonne, or PAU ou BAYONNE; one is expressly by mutation. The only PDF linked on the reviewed offer pages is a generic benefits brochure, not selection rules or a syllabus. The already registered la-secu-recrute scraper starts from the official Nouvelle Aquitaine search and covers offers with an explicit Iparralde locality such as Bayonne; its strict locality parser does not cover mixed Pau/Bayonne locations. No duplicate scraper was added. Pending does not establish complete coverage."
@@ -9846,7 +9899,14 @@
       "officialEmploymentSha256": "850a8cebe4316d874805835445af5cd79bb284fb2eb407788f63dbd1e7f41b3d",
       "linkedJobsUrl": "https://recrutement.msa.fr/nos-offres-demploi/?q=&checkOrgas%5B%5D=MSA+Sud+Aquitaine#offres",
       "jobsListingSha256": "568a1e1d86eb8ac7e5d799d78debb8c0ad402d256ef71305fdede73e11d7c414",
-      "offerIdsReviewed": ["1130147", "1126508", "1110227", "1123649", "1081848", "1057402"],
+      "offerIdsReviewed": [
+        "1130147",
+        "1126508",
+        "1110227",
+        "1123649",
+        "1081848",
+        "1057402"
+      ],
       "note": "The MSA Sud Aquitaine official employment page links directly to the filtered MSA recruitment portal. Both pages, both robots.txt files, and all six listed offer details returned HTTP 200 over verified HTTPS using the configured proxy CA; robots rules permit these paths. Five details locate work outside the French Basque Country: Saint-Pierre-du-Mont, Oloron-Sainte-Marie, Pau, Pau or Mont-de-Marsan, and Saint-Pierre-du-Mont or Parentis-en-Born. Offer 1110227 does not state a precise workplace. None of the six detail pages linked a separate selection document or syllabus. The offers are real public employment listings, but none has a verified Iparralde workplace and selection document pair for this inventory. No scraper or catalogue record was added. Pending does not establish vacancy absence or complete employment coverage."
     }
   },
@@ -9972,7 +10032,10 @@
       "institutionRobotsUrl": "https://cma-nouvelleaquitaine.fr/robots.txt",
       "jobsRobotsUrl": "https://cma-nouvelle-aquitaine.nos-recrutements.fr/robots.txt",
       "listingApiUrl": "https://cma-nouvelle-aquitaine.nos-recrutements.fr/api/job/list",
-      "exampleUrls": ["https://cma-nouvelle-aquitaine.nos-recrutements.fr/job/117306", "https://cma-nouvelle-aquitaine.nos-recrutements.fr/job/115457"],
+      "exampleUrls": [
+        "https://cma-nouvelle-aquitaine.nos-recrutements.fr/job/117306",
+        "https://cma-nouvelle-aquitaine.nos-recrutements.fr/job/115457"
+      ],
       "note": "2026-12-22an atari ofizialaren /jobs JavaScript aplikazioak erabiltzen duen /api/job/list POST zerrenda egiaztatu da: 47 eskaintza eta Baionako bi fitxa (117306, Chargé des relations entreprises, 2026-12-21; 115457, Attaché(e) technique rédacteur marchés publics, 2026-12-02). /api/job/117306 xehetasunak profila eta CDD kontratua baieztatu ditu. Ez da hautaketa-oinarrien PDF, eskaera-epe edo temariorik egiaztatu; ez dira asmatu. Scraper errepikakorrak zerrenda osoa orrikatzen du eta Iparraldeko udalerri esplizituak soilik hartzen ditu. Eskualdeko atari osoa Nouvelle-Aquitainerako da, eta udalerri-iragazkia partziala da; ez da estaldura osoa edo deialdirik eza ondorioztatzen."
     },
     "recordEvidence": {
@@ -10495,8 +10558,8 @@
     "territory": "Navarra",
     "province": "Navarra",
     "reportLine": 85,
-    "status": "pending",
-    "note": "Estatuko DIR3 direktorioak Nafarroako Gobernuaren Ordezkaritza administrazio-unitate gisa egiaztatzen du. AGEren enplegu-bilatzaile ofiziala identifikatu da, baina ez da unitateari esleitutako deialdirik hautaketa-agiriekin egiaztatu; zuzeneko estaldura pending da.",
+    "status": "connected-partial",
+    "note": "2026-12-29ko estaldura-berrikuspenean MPTMDren enplegu publikoko Procesos selectivos zerrenda ofiziala eta Nafarroako ordezkaritzaren orria berrikusi dira. Ordezkaritzak berak ez du enplegu-zerrenda propiorik, baina ministerioaren OEP 2023-2024ko lan-kontratudun finkoen deialdiak (BOE-A-2026-15059, 2026-07-10) bost lanpostu ditu Nafarroako ordezkaritzan: MPT027 (M3 Informazio Zientziak), MPT083 (M1 Mantentze Orokorra), MPT127 eta MPT128 (E2 Errepide-garraio ibilgailuen gidaritza) eta MPT166 (E2 Mantentze Orokorra), guztiak Pamplona/Iruñan. `mptmd-navarra` scraperra erregistratu da; MPTMDren procesos-selectivos zuhaitz publikoko PDF ofizialak SHA-256 bidez egiaztatzen ditu eta Nafarroako ordezkaritzaren destinoa duten deialdiak soilik jasotzen ditu. Deialdiaren epea 20 egun balioduneko erlatiboa da eta ez da data absolutua kalkulatu; ez da temarik edo titulaziorik asmatu. Estaldura partziala da: BOEn soilik edo concursos/libres designaciones ataletan argitaratutako deialdiak ez dira automatikoki estaltzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -10520,6 +10583,130 @@
       "serviceCharterUrl": "https://mptmd.gob.es/content/dam/mpt/delegaciones_gobierno/delegaciones/navarra/servicios/Carta-de-Servicios/NAVARRA_CARTA_SERVICIOS.pdf",
       "serviceCharterSha256": "213224e76787b32a8cbe5ad39f48e7661e7f07ddd6da21a884824561b1e7016f",
       "note": "The official DIR3 page identifies this Navarra delegation as an AGE administrative unit in Pamplona. The official state employment search and its guide were retrieved directly over verified HTTPS (HTTP 200); the guide describes AGE calls and geographic filters, which do not by themselves establish this unit as the hiring body. On follow-up, the ministry moved to mptmd.gob.es: its Navarra delegation page and 2024–2027 service charter both returned HTTP 200 over certificate-verified HTTPS. The delegation page links news, services and a directory, but presents no dedicated recruitment listing; the charter lists services related to employment or emigrants, without presenting recruitment calls. No call attributable to the delegation with its official selection documents was verified. The central search is AGE-wide, and administracion.gob.es robots.txt restricts automated access by visit time and rate. No scraper or catalog call was added. This review does not prove vacancy absence or complete employment coverage."
+    },
+    "sourceIds": [
+      "mptmd-navarra"
+    ],
+    "officialEmploymentUrl": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-mptmd-processes-listing-connected-verified-navarra-delegation-posts",
+      "delegationSite": {
+        "pageUrl": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/navarra",
+        "httpStatus": 200,
+        "bytes": 1305293,
+        "sha256": "a5f7c3e91ab65e9ca29c01d410d8395e788fcf1fdc81ab87fef107774a9a9b61",
+        "sitemapUrl": "https://mptmd.gob.es/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 4196360,
+        "sitemapSha256": "a5bc69edc969f88919c1aec0986e85f45c83f0a9beec6786eb6722bf1a2fd355",
+        "sitemapUrlCount": 21536,
+        "navarraUrlCount": 439,
+        "navarraEmploymentUrls": 0,
+        "note": "The delegation page links its delegate, news, projects, services, directory, education and immigration pages. The sitemap has 439 Navarra delegation URLs and none is a dedicated employment or staff-selection listing; its 439 Navarra URLs are news items, services, directory and information pages. No Navarra-only selection call was found on the delegation site."
+      },
+      "listing": {
+        "url": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos",
+        "httpStatus": 200,
+        "bytes": 940384,
+        "sha256": "53da19cd41367863b1f1d59e9f9cdf9e3ed76bffe3cd2d5ff359374e6271c884",
+        "laboralListUrl": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos/laboral-al-pi/laboral-al",
+        "laboralListHttpStatus": 200,
+        "laboralListBytes": 942151,
+        "laboralListSha256": "8bf2e74aa80c8d79967f083aa6a6d9500f8b9d30986a57f18690e9990afb17ab",
+        "processPagesCrawled": 22,
+        "note": "The official MPTMD processes-selectivos tree is public and links OEP process pages for personal laboral (acceso libre, promoción interna, estabilización, temporal, exterior) and personal funcionario. The scraper crawls this bounded tree and follows future process pages linked from it. It does not crawl the separate concursos de traslados, libres designaciones or press sections."
+      },
+      "robots": {
+        "url": "https://mptmd.gob.es/robots.txt",
+        "httpStatus": 200,
+        "bytes": 280,
+        "sha256": "aedb756458942550b2d2caa5b43b59f387f50f2d4c69fff511771a4d34d8d418",
+        "result": "User-Agent: * plus sitemap declarations only; no Disallow rules for the reviewed paths."
+      },
+      "verifiedCall": {
+        "pageUrl": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos/laboral-al-pi/laboral-al/oep-20232024",
+        "pageHttpStatus": 200,
+        "pageBytes": 961696,
+        "pageSha256": "ab49ee9428e7aedcc1c5c2b1263053b2c0f6d5b8cebb03c990552d8f6d937817",
+        "title": "OEP 2023 2024 - Resolución de 6 de julio de 2026 (BOE de 10 de julio)",
+        "resolutionDate": "2026-07-06",
+        "boeId": "BOE-A-2026-15059",
+        "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15059",
+        "boeHttpStatus": 200,
+        "boeBytes": 28931,
+        "boeSha256": "7bc22354629a6e1927ebcf37fb58905253567dda31e89891c4fb12966877b976",
+        "boePublishedAt": "2026-07-10",
+        "basesUrl": "https://mptmd.gob.es/content/dam/mpt/ministerio/procesos-selectivos/laboral-al-pi/laboral-al/oep-2023-2024/Bases%20genericas%20Convocatoria%20PL%20OEP%2023-24_MPTMD.pdf",
+        "basesHttpStatus": 200,
+        "basesBytes": 1728144,
+        "basesSha256": "0cae475bb1ddba1358ba78fc6a41dd73066bdf495438cf3edd2f95b2a6e67609",
+        "boeSummaryUrl": "https://mptmd.gob.es/content/dam/mpt/ministerio/procesos-selectivos/laboral-al-pi/laboral-al/oep-2023-2024/Rese%C3%B1a%20convocatoria%20BOE.pdf",
+        "boeSummaryHttpStatus": 200,
+        "boeSummaryBytes": 225733,
+        "boeSummarySha256": "0e200e7fab2d9d4a03eadcf029d64d13931465b847c9887384a8a8b72e48e18d",
+        "totalCallPlaces": 261,
+        "destinationPostCount": 5,
+        "destinationPosts": [
+          {
+            "order": 27,
+            "code": "MPT027",
+            "group": "M3",
+            "specialty": "Ciencias de la Información",
+            "destination": "DEL.GOB. EN LA COMUNIDAD FORAL DE NAVARRA - S.GRAL.",
+            "province": "Navarra",
+            "locality": "Pamplona/Iruña"
+          },
+          {
+            "order": 147,
+            "code": "MPT083",
+            "group": "M1",
+            "specialty": "Mantenimiento General",
+            "destination": "DEL.GOB. EN LA COMUNIDAD FORAL DE NAVARRA - S.GRAL.",
+            "province": "Navarra",
+            "locality": "Pamplona/Iruña"
+          },
+          {
+            "order": 191,
+            "code": "MPT127",
+            "group": "E2",
+            "specialty": "Conducción de vehículos de transporte por carretera",
+            "destination": "DEL.GOB. EN LA COMUNIDAD FORAL DE NAVARRA - S.GRAL.",
+            "province": "Navarra",
+            "locality": "Pamplona/Iruña"
+          },
+          {
+            "order": 192,
+            "code": "MPT128",
+            "group": "E2",
+            "specialty": "Conducción de vehículos de transporte por carretera",
+            "destination": "DEL.GOB. EN LA COMUNIDAD FORAL DE NAVARRA - S.GRAL.",
+            "province": "Navarra",
+            "locality": "Pamplona/Iruña"
+          },
+          {
+            "order": 230,
+            "code": "MPT166",
+            "group": "E2",
+            "specialty": "Mantenimiento General",
+            "destination": "DEL.GOB. EN LA COMUNIDAD FORAL DE NAVARRA - S.GRAL.",
+            "province": "Navarra",
+            "locality": "Pamplona/Iruña"
+          }
+        ],
+        "deadlineRule": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOE (2026-07-10); no se calcula una fecha absoluta de cierre.",
+        "status": "Cerrada para solicitudes por el plazo publicado; en fase de ejercicios y listados en la fecha de revisión.",
+        "note": "The official signed bases PDF lists 261 fixed labour posts across M3, M2, M1, E2 and E1 groups. Its destination table contains five rows whose MINISTERIO/CENTRO is DEL.GOB. EN LA COMUNIDAD FORAL DE NAVARRA - S.GRAL. in Pamplona/Iruña: orders 27 (MPT027), 147 (MPT083), 191 (MPT127), 192 (MPT128) and 230 (MPT166). The BOE summary gives BOE-A-2026-15059, published 10 July 2026, and the bases set a relative 20-working-day application period. Later notices on the same process page show provisional/definitive admit lists and questionnaires for exams on 28 November 2026, so the process is in a later phase. No absolute deadline, qualifications or syllabus topics were inferred from the multi-specialty bases; qualifications and topics are in the bases and their annexes. Only these five Navarra delegation posts are attributed here, not the other 256 places in the ministry-wide call."
+      },
+      "separateListingNote": "The separate Concurso general (Servicios Periféricos) transfer listing at https://mptmd.gob.es/portal/ministerio/concursos_traslados/personal_funcionario/concurso_meritos currently links a 2026 transfer competition whose bases also include one Navarra delegation post (order 502, Jefe/Jefa de Sección, code 4677582). It is an internal transfer competition in a different section and is not included in this processes-selectivos scraper; no transfer call is catalogued here.",
+      "scraper": {
+        "id": "mptmd-navarra",
+        "file": "scripts/scrapers/mptmd-navarra.ts",
+        "registeredIn": "scripts/recurring-sources.ts",
+        "focusedTests": "tests/mptmd-navarra.test.ts",
+        "note": "The recurring scraper crawls the bounded official MPTMD processes-selectivos tree, extracts official convocatoria/bases PDF links, verifies each PDF by SHA-256 and keeps only process pages whose bases explicitly list a Navarra delegation destination row. It counts only those destination posts, deduplicates pages sharing the same bases document, does not extract a single qualification or syllabus from multi-specialty bases, and does not calculate relative deadlines. It does not cover calls published only in the BOE or in transfer/free-designation sections outside procesos selectivos."
+      },
+      "note": "2026-12-29 coverage follow-up. The previous review had checked the delegation site and the AGE-wide search but missed the ministry own public procesos-selectivos listing. The delegation site still has no dedicated employment listing (439 Navarra sitemap URLs, none employment), while the MPTMD procesos-selectivos listing and its signed bases PDF verify a 2026 ministry-wide fixed-labour call with five explicit destination posts in the Delegación del Gobierno en la Comunidad Foral de Navarra (Pamplona/Iruña). The new registered mptmd-navarra scraper discovers calls from that listing tree and filters to bases that explicitly assign posts to this delegation. No call-specific qualifications, syllabus or absolute deadline were invented. Coverage is partial and does not prove absence of other calls or vacancies."
     }
   },
   {

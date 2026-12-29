@@ -305,6 +305,7 @@ import {accordionMunicipalities,type AccordionMunicipality} from './accordion-mu
 import {scrapeRibera} from './scrapers/ribera';
 import {scrapeMairaga} from './scrapers/mairaga';
 import {scrapeMontejurra} from './scrapers/montejurra';
+import {scrapeMptmdNavarra} from './scrapers/mptmd-navarra';
 import {scrapeDefensorNavarra} from './scrapers/defensor-navarra';
 import {scrapeHazi} from './scrapers/hazi';
 import {scrapeAngletTourisme} from './scrapers/anglet-tourisme';
@@ -820,6 +821,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ribera:()=>scrapeRibera(client,now,warn),
           mairaga:()=>scrapeMairaga(client,now,warn),
           montejurra:()=>scrapeMontejurra(client,now,warn),
+          'mptmd-navarra':()=>scrapeMptmdNavarra(client,now,warn),
           'defensor-navarra':()=>scrapeDefensorNavarra(client,now,warn),
           hazi:()=>scrapeHazi(client,now,warn),
           'anglet-tourisme':()=>scrapeAngletTourisme(client,now,warn),
