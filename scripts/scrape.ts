@@ -52,6 +52,7 @@ import {scrapeSaintPierreDirube} from './scrapers/saint-pierre-dirube';
 import { scrapeBizkaia } from './scrapers/bizkaia';
 import { scrapeBizkaikoa } from './scrapers/bizkaikoa';
 import { scrapeGaikuntza } from './scrapers/gaikuntza';
+import { scrapeAzpiegiturak } from './scrapers/azpiegiturak';
 import { scrapeEjie } from './scrapers/ejie';
 import { scrapeTracasa } from './scrapers/tracasa';
 import { scrapeChcb } from './scrapers/chcb';
@@ -1230,6 +1231,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           bizkaia:()=>scrapeBizkaia(client,now,warn),
           bizkaikoa:()=>scrapeBizkaikoa(client,now,warn),
           gaikuntza:()=>scrapeGaikuntza(client,now,warn),
+          azpiegiturak:()=>scrapeAzpiegiturak(client,now,warn),
           'gobierno-vasco':()=>scrapeGobiernoVasco(client,now,warn),'emploi-territorial':()=>scrapeEmploiTerritorial(client,now,warn),'biarritz':()=>scrapeBiarritz(client,now,warn),
           cpen:()=>scrapeCpen(client,now,warn),gipuzkoa:()=>scrapeGipuzkoa(client,now,warn),
           capb:()=>scrapeCapb(client,now,warn),

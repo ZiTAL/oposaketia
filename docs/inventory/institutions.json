@@ -3145,8 +3145,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Bizkaia Gardenako Azpiegituraken giza baliabideen orriak 2025eko hiru lanposturen prentsa-iragarkia eta urteko hautaketa-txostena lotzen ditu. Agiri horiek historikoak dira; egungo deialdiak garaiz aurkitzeko zerrenda egiaztatu gabe dago. Sozietatearen hasierako orriko enplegu-blokea ezkutatuta dago. Zuzeneko estaldura pending da.",
+    "status": "connected-partial",
+    "note": "Bizkaia Gardenako Azpiegituraken giza baliabideen orriak 2025eko hiru lanposturen prentsa-iragarkia eta urteko hautaketa-txostena lotzen ditu; agiri horiek historikoak dira. Azpiegituraken deialdietarako izen-emate-kanala Campo & Ochandiano enpresaren eskaintza publikoen zerrenda da, eta `azpiegiturak` scraperrak zerrenda hori iragazten du; 2026-12-29an ez zegoen Azpiegituraken deialdi aktiborik bertan. Sozietatearen hasierako orriko enplegu-blokea ezkutatuta dago eta haren /images/ PDFak robots.txt bidez baztertuta daude. Estaldura partziala da: prentsan edo beste bide batzuetan bakarrik argitaratutako deialdiak ez dira estaltzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3179,7 +3179,36 @@
       "selection2025Url": "https://gardentasuna.bizkaia.eus/documents/5627702/5628304/Procesos+selecci%C3%B3n+de+personal+2025.pdf/11dd5222-a862-0f35-9bf0-a659f4b6f505?t=1782367206520",
       "selection2025Sha256": "a88d32a5323f31c14c9101a57beac0889990117b38ec11b2cce963aa25a4ecc2",
       "note": "Bizkaia Gardena's official Azpiegiturak human-resources page returned HTML over HTTPS with a browser user agent. Its annual archive links selection-process reports for 2020-2025 and public-employment advertisements for 2022-2025. The linked 2025 advertisement PDF (HTTP 200, PDF) reproduces newspaper advertisements dated 14 December 2025 for economic-financial technician (ref. 7184), architect (ref. 7185), and administrative officer (ref. 7186), with a 26 December 2025 application deadline and referral to Campo & Ochandiano. The linked 2025 selection report (HTTP 200, PDF) records completed 2025 selections, including an architect. These are verified historical calls, but the page is an annual document archive; there is no verified timely listing of open calls or linked current bases. The homepage's Empleo block is inside display:none and still contains only final-score and applicant-list links. The homepage robots.txt disallows its /images/ documents. No recurring scraper was added because the verified listing does not establish timely discovery of future calls; no current opening or complete coverage is inferred."
-    }
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-provider-listing-connected-partial",
+      "listingUrl": "https://www.campo-ochandiano.com/ofertas/list",
+      "apiUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+      "apiSnapshotSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+      "activePublishedOffers": 41,
+      "currentAzpiegiturakOffers": 0,
+      "officialAdvertisementUrl": "https://gardentasuna.bizkaia.eus/documents/5627702/5628304/2025_15_14+Anuncios+DEIA+y+El+Correo.pdf/a40e88ce-facd-1c69-442f-509f6524c476?t=1771999209675",
+      "officialAdvertisementSha256": "3b5352d9bd6bedba37a589a5873f05618a58b6ff132edb0a779e488983441f54",
+      "publicSectorExample": {
+        "organization": "BASALAN",
+        "reference": "A/7442/2026",
+        "detailUrl": "https://www.campo-ochandiano.com/ofertas/detail/135670",
+        "deadline": "2027-01-11",
+        "basesUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccionDocumentos/2896",
+        "basesSha256": "3039e8018a797656ad00567c995a842b08bc95b66b4e97bb20f802e9b63aa169",
+        "note": "Verified active public-sector entry in the same provider listing, with official bases served by the provider. It documents the listing mechanics and public-body document endpoint; it is not an Azpiegiturak call and is not imported by the azpiegiturak source."
+      },
+      "robotsUrl": "https://www.campo-ochandiano.com/robots.txt",
+      "robotsResult": "HTTP 200 HTML de la aplicación Angular, sin reglas robots; no es un robots.txt válido.",
+      "accessNote": "Campo & Ochandiano's public Angular portal is referenced by the official 2025 Azpiegiturak newspaper advertisements as the application channel (reference 7184, 7185 and 7186). Its public JSON endpoint ProcesoSeleccion/GetActivos returned HTTP 200 with TLS verified and valid JSON (688733 bytes on 2026-12-29) with both a browser User-Agent and undici; it exposed 41 published public and private-sector offers. No entry's published subtitle identified Azpiegiturak. Article detail endpoints are only served for currently listed items (older ProcesoSeleccion IDs return HTTP 404), so past Azpiegiturak offers could not be revalidated through this listing. Official documents attached to a listed offer are served as PDFs at ProcesoSeleccionDocumentos/{id}; the BASALAN bases PDF returned HTTP 200 application/pdf and its SHA-256 is recorded above.",
+      "scraper": "scripts/scrapers/azpiegiturak.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/azpiegiturak.test.ts",
+      "note": "The previously missed reusable listing is the public Campo & Ochandiano selection-process portal, designated by Azpiegiturak's official 14 December 2025 newspaper advertisement for applications. The new recurring azpiegiturak source reads ProcesoSeleccion/GetActivos, filters strictly by the published subtitle token Azpiegiturak so unrelated BASALAN or other clients on the shared portal are excluded, parses title, reference, deadline and call documents, and verifies attached PDF bases by SHA-256. On 2026-12-29 it imports zero calls because no published offer identifies Azpiegiturak; no current opening is inferred. The 2025 calls (7184, 7185, 7186) remain verified historical inventory evidence in the annual transparency archive. Partial coverage: offers removed from the active public list, calls advertised only in newspapers or other channels, and the robots-disallowed /images/ documents on azpiegiturak.bizkaia.eus are not discovered."
+    },
+    "sourceIds": ["azpiegiturak"],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-basalan",
