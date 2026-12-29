@@ -4996,7 +4996,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Euskadiko fundazioen erregistroak erakundea identifikatzen du. Bizkaia Gardenako langileen atalaren indizeak langilerik ez duela dio, baina zuzeneko orriak giza egiaztapena itzuli du; fundazioaren webguneak HTTPS ziurtagiriaren errorea eman du. Ez da lanpostu-deialdi eta haren agiri ofizialen parerik egiaztatu; zuzeneko estaldura pending dago.",
+    "note": "Bizkaia Gardenako giza baliabideen orria nabigatzaile baten User-Agentarekin eskuragarri dago (HTTP 200, TLS egiaztatua) eta 2026-12-29an egiaztatu zen «La Fundación Bizkaia Bizkaialde no tiene personal laboral» adierazten duela (euskaraz: «Bizkaia Bizkaialde Fundazioak ez dauka langilerik»). Ez dago indarreko deialdien zerrendarik, izen-emate estekarik ez deialdi-dokumenturik. Fundazioaren webgune ofiziala HTTPS egiaztatuarekin eskuragarri dago (gaztelaniazko eta euskarazko bertsioetan) eta ez du enplegu-atalik; «convocatoria» deiek kirol-klubei laguntzak dira. Ez da enplegu-zerrenda berrerabilgarririk aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak zuzeneko deialdi-estaldura egiaztatzeko dagoela adierazten du, ez lanposturik eza.",
     "employmentReview": {
       "checkedAt": "2026-12-03",
       "status": "official-employment-page-access-blocked",
@@ -5008,6 +5008,56 @@
       "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
       "robotsResponseSha256": "367e2aa3ee53671f47700ef7e8dfafefe8e5b815b12f5408d2d3c7404e896cba",
       "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundación Bizkaia Bizkaialde (F-89, G95094637) and its website. Verified-HTTPS requests to the foundation website, with and without www, failed certificate validation; the certificate check was not bypassed. The indexed official Bizkaia Gardena personnel page says the foundation has no employees, but direct HTTPS requests to that page and its robots.txt returned HTTP 200 human-verification HTML instead of the published content or robots rules. The challenge was not bypassed; the indexed statement is not a live vacancy check. The foundation homepage's indexed convocatorias concern payments to sports clubs, not staff selection. No specific staff call and its official selection documents were verified together, so no scraper or catalogue record was added. This review does not prove complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-personnel-page-verified-no-labor-personnel",
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaialde-fundazioa/ambito?urlTitle=giza-baliabideak",
+      "officialPersonnelSha256": "d7fb6feaf7d5e71c1e79ef2522d049a6742986548ac1d07c703637431f3a6452",
+      "officialPersonnelEuUrl": "https://gardentasuna.bizkaia.eus/eu/web/bizkaialde-fundazioa/eremua?urlTitle=giza-baliabideak",
+      "officialPersonnelEuSha256": "8316436e94ce9a4ee5691035b91a642631b441f130226816a141228663f91e18",
+      "officialHomepageUrl": "https://www.bizkaialde.eus/es/",
+      "officialHomepageSha256": "fe543015e3848188403a8d52716535dbc01936a8a826fbf6a9a3966b3d3c3c79",
+      "officialHomepageEuUrl": "https://www.bizkaialde.eus/eu/",
+      "officialHomepageEuSha256": "3dc0ace5f2e46f4bd2b1fb852e7acccaf56dd206d12fd0db9795bf899082b318",
+      "officialWebsiteRobotsUrl": "https://www.bizkaialde.eus/robots.txt",
+      "officialWebsiteRobotsSha256": "d974f42f070bb96d4601c706c54f883b73a2e8334117a270682608e58c6f8cc4",
+      "officialWebsiteRssUrl": "https://www.bizkaialde.eus/es/?format=feed&type=rss",
+      "officialWebsiteRssSha256": "32a76e8da47fd352a9dd5eeb973e3a206a4509ad45278cfe0f6602f9e8c4ffe0",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "gardenaSitemapUrl": "https://gardentasuna.bizkaia.eus/sitemap.xml",
+      "gardenaSitemapSha256": "79d43da6d6cdc55f5225f12b173ce21cb6d242fbfe0417ae15fd8e46bbc936b6",
+      "gardenaSitemapUrlCount": 141,
+      "openOffersStatementEs": "La Fundación Bizkaia Bizkaialde no tiene personal laboral.",
+      "openOffersStatementEu": "Bizkaia Bizkaialde Fundazioak ez dauka langilerik.",
+      "openOfferDocumentCount": 0,
+      "reviewedHomepageNavigation": "La portada oficial en castellano y euskera, quiénes somos, información corporativa, estatutos, noticias y el feed RSS se revisaron y no exponen sección de empleo ni de selección de personal. Las «convocatorias» publicadas en la portada son entregas dinerarias a clubes deportivos, no ofertas de empleo. El sitemap de Bizkaia Gardena (141 URL) no incluye ninguna URL de Bizkaialde.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "Sin registros que mencionen Bizkaialde."
+        },
+        {
+          "source": "Campo & Ochandiano · ProcesoSeleccion/GetActivos",
+          "url": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+          "httpStatus": 200,
+          "sha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+          "activeOffers": 41,
+          "matches": 0,
+          "note": "Ninguna oferta activa nombraba Bizkaialde; la página oficial no designa Campo & Ochandiano como canal de selección."
+        }
+      ],
+      "verifiedDocumentCount": 0,
+      "verifiedCallCount": 0,
+      "robotsResult": "gardentasuna.bizkaia.eus/robots.txt (HTTP 200, text/plain) permite las rutas revisadas y solo excluye /es|eu|en/web/silver-week; bizkaialde.eus/robots.txt (HTTP 200) solo excluye directorios internos de Joomla y permite las rutas públicas revisadas.",
+      "accessNote": "Con User-Agent de navegador la página de recursos humanos en castellano y euskera, la portada oficial, los robots.txt, el sitemap, el RSS y las páginas públicas revisadas respondieron HTTP 200 con TLS verificado. Con el User-Agent por defecto de curl la página de recursos humanos de Bizkaia Gardena devuelve HTML de verificación humana (bobcmn/TSPD), no el contenido; no se superó ningún reto. Los tokens de Liferay varían entre peticiones, por lo que los SHA-256 de página son instantáneas.",
+      "note": "Reviewed on 2026-12-29. The previously certificate-blocked foundation website and the previously challenged Bizkaia Gardena human-resources page are now directly accessible over verified HTTPS with a browser User-Agent (HTTP 200). The Gardena page's «Ofertas de empleo público» and «Sistemas de acceso al empleo público» sections state that Fundación Bizkaia Bizkaialde has no labor personnel («no tiene personal laboral» / «ez dauka langilerik»). There are no active-process listings, enrollment links, call PDFs or other selection documents. The foundation's official website, robots.txt, RSS feed and reviewed public pages expose no employment section; its «convocatorias» are financial grants to sports clubs, not staff selection. The Euskadi public-employment open-data catalogue (9,377 records) had no Bizkaialde record, and the shared Campo & Ochandiano active-offer API (41 offers) had no Bizkaialde offers and is not designated as a channel by the official page. No specific staff call and its official selection documents were verified; because the official page has no reusable active-call listing or document structure to discover future calls, no recurring scraper or catalogue entry was added. Future changes to the Gardena personnel page and the foundation website should be re-reviewed. This review does not prove vacancy absence or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
