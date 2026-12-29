@@ -1790,7 +1790,7 @@
     "province": null,
     "reportLine": 25,
     "status": "pending",
-    "note": "EGOren webgune ofizialeko 2026ko entzunaldiak gazte-orkestrako kideak eta instrumentisten poltsa hautatzeko dira. Berrikusitako orrietan ez da langileen kontratazio-deialdi zehatzik haren hautaketa-agiriekin batera egiaztatu; enplegu-estaldura egiaztatzeko dago.",
+    "note": "2026-12-29ko estaldura-jarraipenean EGOren webgune ofiziala, Euskadiko enplegu publikoko datu irekien feeda, IVAPen bilatzailea eta BOPVren 2025–2026ko sumarioak berrikusi dira. Feed ofizialean 2019ko zuzendari nagusiaren hautaketa historikoa eta haren iragarki ofiziala egiaztatu dira; deialdia itxita dago eta ez da enplegu-zerrenda berrerabilgarririk edo scraper berririk gehitu. Gaur egungo deialdirik ez da egiaztatu; enplegu-estaldura egiaztatzeko dago.",
     "websiteFromDirectory": "https://egofundazioa.org/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/fundacion-joven-orquesta-euskal-herria-ego/web01-a2ogafin/es/",
     "websiteDirectoryName": "Fundación Joven Orquesta de Euskal Herria (EGO)",
@@ -1817,15 +1817,126 @@
     "employmentPageReview": {
       "url": "https://www.egofundazioa.eus/es/audiciones",
       "status": "orchestra-auditions-not-verified-employment",
-      "checkedAt": "2026-11-27",
-      "note": "The directory website redirects to the current official site. The 2026 auditions page contains musician membership rules, results and a past registration period; it does not establish a staff employment call. The official transparency page lists governance and accounts but no reviewed staff selection notice. No employment call with its official selection documents was verified; this does not prove vacancy absence or complete coverage."
+      "checkedAt": "2026-12-29",
+      "sourceSha256": "63cc33cc1fa17170417c55077c37bd9a3e4104e5e381bef20e986e7eb2fc26c4",
+      "note": "The directory website redirects to the current official site. The 2026 auditions page contains musician membership rules, results and a past registration period; it does not establish a staff employment call. The official transparency page lists governance and accounts but no reviewed staff selection notice. The site navigation, news, contact and transparency pages expose no staff employment listing, and robots.txt and sitemap.xml return HTTP 404. No current staff employment call with its official selection documents was verified; this does not prove vacancy absence or complete coverage."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "status": "historical-staff-announcement-no-reusable-listing",
       "officialDirectoryUrl": "https://www.euskadi.eus/euskal-herriko-gazte-orkestra-ego/web01-a2kulsus/es/",
       "officialSourceUrl": "https://www.irekia.euskadi.eus/es/news/55532",
-      "note": "Eusko Jaurlaritzaren erakunde-fitxa publikoak egofundazioa.eus EGOren atari gisa lotzen du. 2026-12-22an hasierako orria eta gardentasun-orria zuzenean eskuratu dira (HTTP 200); nabigazioan ez da langileentzako enplegu-zerrendarik aurkitu. Entzunaldien orria gazte-orkestrako kideak eta instrumentisten poltsa hautatzeko da. Aurrez aurkitu gabeko Irekia albiste ofizialak (https://www.irekia.euskadi.eus/es/news/55532; 2019-07-01) EGOren zuzendari nagusia hautatzeko prozesu historikoa egiaztatzen du, baina ez du hautaketa-oinarririk edo bestelako PDF erantsirik (PDF 0); eskaerak 2019-07-15ean amaitzen ziren. Albiste bakarra ez da etorkizuneko deialdiak aurkitzeko zerrenda berrerabilgarria. Ez da langileen deialdirik haren hautaketa-agiri ofizialekin batera egiaztatu, eta ez da scraper-rik edo fitxarik gehitu. Berrikuspenak ez du enplegu-deialdi guztien estaldura frogatzen."
+      "note": "Eusko Jaurlaritzaren erakunde-fitxa publikoak egofundazioa.eus EGOren atari gisa lotzen du. 2026-12-22an hasierako orria eta gardentasun-orria zuzenean eskuratu dira (HTTP 200); nabigazioan ez da langileentzako enplegu-zerrendarik aurkitu. Entzunaldien orria gazte-orkestrako kideak eta instrumentisten poltsa hautatzeko da. Aurrez aurkitu gabeko Irekia albiste ofizialak (https://www.irekia.euskadi.eus/es/news/55532; 2019-07-01) EGOren zuzendari nagusia hautatzeko prozesu historikoa egiaztatzen du, baina ez du hautaketa-oinarririk edo bestelako PDF erantsirik (PDF 0); eskaerak 2019-07-15ean amaitzen ziren. Albiste bakarra ez da etorkizuneko deialdiak aurkitzeko zerrenda berrerabilgarria. Ez da langileen deialdirik haren hautaketa-agiri ofizialekin batera egiaztatu, eta ez da scraper-rik edo fitxarik gehitu. Berrikuspenak ez du enplegu-deialdi guztien estaldura frogatzen. 2026-12-29ko jarraipenean Euskadiko enplegu publikoko datu irekien feedean EGOri lotutako 2019ko zuzendari nagusiaren deialdi historikoa, Gazteaukera fitxa ofiziala eta haren iragarki-dokumentua egiaztatu dira; xehetasunak `employmentFollowup` eremuan daude."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "historical-official-call-verified-no-current-listing-no-new-scraper",
+      "officialSite": {
+        "homepageUrl": "https://www.egofundazioa.eus/",
+        "homepageFinalUrl": "https://www.egofundazioa.eus/es/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 38680,
+        "homepageSha256": "36e7a474906f4ccda0e5ce32434090efe6628b1e135b0baf55d70eea2340d10c",
+        "auditionsUrl": "https://www.egofundazioa.eus/es/audiciones",
+        "auditionsHttpStatus": 200,
+        "auditionsBytes": 56548,
+        "auditionsSha256": "63cc33cc1fa17170417c55077c37bd9a3e4104e5e381bef20e986e7eb2fc26c4",
+        "transparencyUrl": "https://www.egofundazioa.eus/es/transparencia",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 22286,
+        "transparencySha256": "e4f2effdbc22da643ab73c390d88cde176653c259c86feea90b8e4cb34b5344b",
+        "newsUrl": "https://www.egofundazioa.eus/es/noticias",
+        "newsHttpStatus": 200,
+        "newsBytes": 34707,
+        "newsSha256": "121d27189b7844b2441d52d759c14c1e64f03dd3db8c2e3b5065c6b84fad7c5c",
+        "robotsUrl": "https://www.egofundazioa.eus/robots.txt",
+        "robotsHttpStatus": 404,
+        "robotsBytes": 20144,
+        "robotsSha256": "7e32352b32cb0d1950eba151c60bc0956d5cc47a9f2623975b0fe825afe4394f",
+        "sitemapUrl": "https://www.egofundazioa.eus/sitemap.xml",
+        "sitemapHttpStatus": 404,
+        "sitemapBytes": 20144,
+        "sitemapSha256": "7e32352b32cb0d1950eba151c60bc0956d5cc47a9f2623975b0fe825afe4394f",
+        "employmentListingUrls": 0,
+        "note": "Hasierako orria, entzunaldiak, albisteak, gardentasuna, harremana, 'Somos EGO', 'Profesores', agenda eta encuentros orriak berrikusi ziren. Ez da langileen enplegu, lanpostu-hutsen, hautaketa-prozesuen edo bolsen ataririk aurkitu. Entzunaldien orria gazte-orkestrarako kideen bolsa da, ez langile-deialdia. robots.txt eta sitemap.xml fitxategiek HTTP 404 itzuli dute; webguneak ez du enplegu-zerrendarik."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.EGO,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 150430,
+        "ivapQuerySha256": "f6211fbb079702e845f5669eff710fd1985a20552bfd7b4b7f1497e4fecb3808",
+        "ivapQueryResult": "IVAPeko bilatzaileak zerbitzu ez-eskurako orri generikoa itzuli zuen (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado); ez da emaitza-hutsik balioztatzen. EGO, Fundación EGO eta Joven Orquesta de Euskal Herria babesle-kontsulta gehigarriek ere orri bera itzuli zuten.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataEgoRecords": 1,
+        "existingRecurringSources": [
+          "euskadi"
+        ],
+        "note": "Euskadiko enplegu publikoko datu irekien feedak EGOri lotutako erregistro historiko bakarra du: 'Director/a general para la Joven Orquesta de Euskal Herria', datarik eta babeslerik gabeko eremuarekin, Gazteaukera fitxa ofizialera lotzen duena. Dagoeneko erregistratutako `euskadi` scraperrak feed osoa irakurtzen du eta etorkizunean data eta erregistroa dituzten Gazteaukera/Euskadi deialdiak kodea aldatu gabe aurkitu ahalko lituzke; 2019ko erregistro historiko honek ez du datarik, beraz ez da automatikoki hautatzen. Ez da EGOrentzat scraper berririk behar."
+      },
+      "historicalOfficialCalls": [
+        {
+          "title": "Director/a general para la Joven Orquesta de Euskal Herria",
+          "organization": "Fundación EGO Joven Orquesta de Euskal Herria",
+          "reference": "5.602",
+          "publishedAt": "2019-07-04",
+          "applicationDeadline": "2019-07-15",
+          "status": "Cerrada",
+          "sourceUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1562226278777/es_def/index.shtml",
+          "sourceHttpStatus": 200,
+          "sourceBytes": 149753,
+          "sourceSha256": "13b139ea3b5acbfe0cbf374a04edd03edaa9715ad165ea1d70b8ae7b152bcaf3",
+          "openDataRecordUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1562226278777/es_def/data/es_r01dtpd16bbbf141791abddf8fad43adc554f44bcb",
+          "openDataRecordBytes": 154,
+          "openDataRecordSha256": "8d854e84a6910e3f62780625ac1283824b6c4247555dd040793f33dc3c7c81aa",
+          "metadataUrl": "https://www.gazteaukera.euskadi.eus/contenidos/empleo_publico/empleo_publico_1562226278777/r01Index/empleo_publico_1562226278777-idxContent.xml",
+          "metadataHttpStatus": 200,
+          "metadataBytes": 16138,
+          "metadataSha256": "6ea2c164a6bb56fe1cdf890b7147b1fdd769ada56dae483f9e50d8dbbc771ead",
+          "attachmentLinkUrl": "https://platea.cms.euskadi.eus/r58-ginfosr/es/contenidos/empleo_publico/empleo_publico_1562226278777/es_def/El_Correo0630.docx",
+          "attachmentLinkResult": "HTTP 200 baina platea CMSaren login-orrira birbideratzen du; ez da dokumentua bertatik eskuratu.",
+          "documentUrl": "https://www.euskadi.eus/contenidos/empleo_publico/empleo_publico_1562226278777/es_def/El_Correo0630.docx",
+          "documentHttpStatus": 200,
+          "documentBytes": 2905320,
+          "documentContentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "documentSha256": "64b16c9b434ad27eac455945c8ecb5009abfc2d394d5e8ff1926e81cfaa5e9e0",
+          "documentNote": "Word dokumentuak 'El Correo 2019/06/30' adierazten du eta irudi-scan bidezko iragarki elebiduna du. Bertan 'Zuzendari nagusia / Director/a General' postua, 5.602 erreferentzia, funtzioak, unibertsitate-titulazioa, gutxienez 10 urteko kudeaketa-esperientzia, euskara/castellano/ingeles maila altua eta 2019-07-15eko eskaera-epea ageri dira; eskaerak www.campo-ochandiano.com bidez egiten ziren. Ez dago hautaketa-oinarri edo temario gehigarririk erantsita.",
+          "irekiaUrl": "https://www.irekia.euskadi.eus/es/news/55532",
+          "irekiaHttpStatus": 200,
+          "irekiaBytes": 74832,
+          "irekiaSha256": "e2fafb3d0048b6cd42322efd1e1af02c4163ec286c7309067f036f81ec23441a",
+          "externalChannelUrl": "https://www.campo-ochandiano.com/PBC/5002.nsf/vwOfertasEmpleo/179C26A1854E96F4C125842D0025127F?openDocument",
+          "externalChannelResult": "HTTP 200 baina Angular oskol hutsa besterik ez du itzultzen; ez da 2019ko deialdiaren edukia edo oinarria egiaztatu.",
+          "role": "historical-2019-director-general-call-closed"
+        }
+      ],
+      "bopvReview": {
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "bulletinsChecked": 500,
+        "range": [
+          "2025-01-01",
+          "2026-12-31"
+        ],
+        "egoNotices": 0,
+        "note": "2025eko 252 eta 2026ko 248 boletin-sumario ofizialak berrikusi ziren. Ez da EGO, Fundación EGO, Joven Orquesta de Euskal Herria edo Euskal Herriko Gazte Orkestra izenburua duen oharrik aurkitu."
+      },
+      "campoReview": {
+        "activeOffersUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+        "activeOffersHttpStatus": 200,
+        "activeOffersBytes": 688733,
+        "activeOffersSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+        "activeOffersCount": 41,
+        "egoOffers": 0,
+        "note": "2019ko iragarkiaren kanala zen Campo & Ochandiano. 2026-12-29an 41 eskaintza aktibo daude eta batek ere ez du EGO edo Joven Orquesta de Euskal Herria izendatzen; ez da EGOren etorkizuneko deialdien zerrenda ofizialtzat hartzen."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean EGOren webgune ofiziala (hasierako orria, entzunaldiak, albisteak, gardentasuna, kontaktua eta informazio-orriak), Euskadiko enplegu publikoko datu irekien feeda, IVAPen bilatzailea, BOPVren 2025–2026ko 500 sumarioak eta Campo & Ochandianoren eskaintza aktiboak berrikusi ziren. Materialki berria den froga Gazteaukeran eta datu irekien feedean dagoen 2019ko zuzendari nagusiaren deialdi historikoa eta haren iragarki-dokumentua dira: 2019-07-04an argitaratua, 2019-07-15eko epearekin, erref. 5.602, eta gaur egun itxita. Ez dago gaur egungo EGOren langile-deialdi irekirik, ez eta webgunean etorkizuneko deialdiak aurkitzeko enplegu-zerrenda berrerabilgarririk ere. Entzunaldiak gazte-orkestrarako kideen bolsa dira, ez langile-deialdia. Ez da scraper, proba fokuratu, erregistro edo katalogo-fitxarik gehitu: deialdi historiko bakarra ez da arrazoi berrerabilgarria, eta lehendik erregistratutako `euskadi` scraperrak etorkizuneko feed-erregistro datadunak estal ditzake. `pending` egoerak ez du lanposturik eza ezta enplegu-estaldura osoa adierazten."
     }
   },
   {
