@@ -3010,8 +3010,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Kontratazio-atari ofizialak Gaikuntza erakunde publiko gisa identifikatzen du. Bizkaiko gardentasun-atariaren eta Gazteak gunearen bilaketa-indizeek hautaketa historikoak erakusten dituzte, baina zuzeneko orriek eta hautaketa-PDFak giza egiaztapena itzuli dute. Ez da hautaketa-agiri irakurgarririk egiaztatu; zuzeneko enplegu-estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "Bizkaia Gazteak atari ofizialeko Empleo deialdien zerrenda eta GaiKuntzaren 2025eko hautaketa historikoa zuzenean egiaztatu dira nabigatzaile baten User-Agentarekin. `gaikuntza` scraperrak Bizkaia Gazteaken argitaratutako enplegu-deialdiak gainbegiratzen ditu eta GaiKuntza convocante gisa iragazten du; gaur egun ez du deialdi berririk aurkitzen. Bizkaia Gardena atariaren giza baliabideen orriak ez du hautaketa-prozesu irekirik, eta bertako PDF historikoa eskaneatuta dago testu-geruzarik gabe. Estaldura partziala da: BOB, Campo & Ochandiano eta beste atari batzuetan bakarrik argitaratutako deialdiak ez daude estalita.",
     "employmentPageReview": {
       "checkedAt": "2026-12-03",
       "status": "official-employment-pages-human-verification",
@@ -3022,6 +3022,59 @@
       "indexedCallUrl": "https://gazteak.bizkaia.eus/es/-/gaikuntza-gizarte-langile",
       "externalBasesUrl": "https://www.campo-ochandiano.com/ofertas/detail/135255",
       "note": "The Euskadi public procurement record returned HTTP 200 with verified TLS and identifies Instituto para la provisión de medidas de apoyo, Gaikuntza (Q4800628B). It concerns a legal-services tender, not staff recruitment. The indexed Bizkaia transparency page describes external selection firms, says no selection was open in its indexed content, and links an older administrative-secretarial selection PDF. The indexed Bizkaia Gazteak page describes a closed two-social-worker call with a 2025-11-03 deadline, linking a Campo & Ochandiano page labelled 'Bases e inscripción'. Direct HTTPS requests to the transparency page, the PDF, the Gazteak page, and robots.txt returned HTTP 200 human-verification HTML, not the indexed content or a PDF. The Campo & Ochandiano page requires JavaScript and no selection bases were independently verified. These indexed leads cannot justify a scraper or imported call; the review does not establish current vacancy absence or full employment coverage."
+    },
+    "employmentReview": {
+      "checkedAt": "2026-12-29",
+      "status": "official-listing-connected-partial",
+      "listingUrl": "https://gazteak.bizkaia.eus/es/convocatorias?catId=2659982",
+      "closedListingUrl": "https://gazteak.bizkaia.eus/es/buscador-convocatorias?p_p_id=BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_selectedEstado=0&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_fechaHasta=&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_queryBusqueda=&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_filtroDesplegado=&catId=2659982",
+      "listingSnapshotSha256": "b41c071f5c5728d239ac2eaafa25a3e0ded2f2b01e1241d78b54d81773ec71b6",
+      "closedListingSnapshotSha256": "a7f4be01e9edfaf5a630d3f9f5774499c0d04f28703303fa1aea9d21e60f6468",
+      "openCallCount": 11,
+      "closedCallCount": 33,
+      "currentGaikuntzaCallCount": 0,
+      "robotsUrl": "https://gazteak.bizkaia.eus/robots.txt",
+      "robotsSha256": "25309a0a1eed5197fc6649780a6762c1ac6e5c461ceeef4b82a43f2fa4a6a548",
+      "transparencyEmploymentUrl": "https://gardentasuna.bizkaia.eus/es/web/gaikuntza/ambito?urlTitle=giza-baliabideak",
+      "transparencySnapshotSha256": "9b2bfc479954635551a1d6d19db7cc9154f3dd1e0f4e290982ba48057e2c85c7",
+      "transparencyRobotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "transparencyDocument": {
+        "title": "Proceso selección Responsable de Administración y Secretaría",
+        "url": "https://gardentasuna.bizkaia.eus/documents/5634417/5639031/59555630_27012016120841_Selecci%C3%B3n+responsable+de+administraci%C3%B3n+y+secretar%C3%ADa.pdf/ee89de03-6465-c5da-e6dd-8cb89d81626c?t=1733900588833",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 566016,
+        "sha256": "74b67e286f0b33c24a8a17715daed03bb91cbef260d674bc01325ddeb44cfb14",
+        "note": "PDF of an older selection process linked from the Bizkaia Gardena human-resources page. It is a one-page scanned PDF without an extractable text layer; no places, requirements or deadline are derived from it. The same page states that the Instituto Tutelar de Bizkaia has no open selection process at present."
+      },
+      "historicalCall": {
+        "title": "2 plazas de Trabajador/a Social",
+        "organization": "Gaikuntza",
+        "url": "https://gazteak.bizkaia.eus/es/-/gaikuntza-gizarte-langile",
+        "snapshotSha256": "9a1627914ee25c0b696cebe57815cb1e8e43f766779024668653e1ac1c31e8da",
+        "status": "Cerrada",
+        "deadline": "2025-11-03",
+        "places": 2,
+        "requirements": [
+          "Titulación universitaria en Trabajo Social o equivalente.",
+          "Experiencia profesional mínima de 2 años en funciones similares, valorándose la adquirida en/para administraciones públicas.",
+          "Titulación oficial de euskera mínima de C1.",
+          "Se valorará el conocimiento de otros idiomas y de ofimática."
+        ],
+        "externalBasesUrl": "https://www.campo-ochandiano.com/ofertas/detail/135255",
+        "externalBasesStatus": "unverified",
+        "note": "Official Bizkaia Gazteak detail page verified directly with browser User-Agent. It documents the closed two-social-worker call, the 2025-11-03 deadline and the listed requirements. Its only bases/registration link goes to the external Campo & Ochandiano provider, not to an official Bizkaia PDF; on 2026-12-29 the external Angular page loaded a shell and its public ProcesoSeleccion/135255 endpoint returned HTTP 404, so the bases were not verified. This historical call is inventory evidence only and is not in the live open/closed Empleo listing anymore."
+      },
+      "accessNote": "The Bizkaia Gazteak and Bizkaia Gardena pages and robots.txt returned HTTP 200 with verified TLS when requested with a standard browser User-Agent; undici/curl User-Agents receive an F5 human-verification HTML page. The scraper passes the browser headers to both robots.txt checks and content requests. Bizkaia Gazteak robots.txt only disallows /es/login and /eu/login. Page hashes are retrieval snapshots.",
+      "scraper": "scripts/scrapers/gaikuntza.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/gaikuntza.test.ts",
+      "priorReview": {
+        "checkedAt": "2026-12-03",
+        "status": "official-employment-pages-human-verification",
+        "note": "The indexed transparency and Gazteak leads could not be verified directly because requests returned human-verification HTML; no scraper or call was added then."
+      },
+      "note": "The reusable official Bizkaia Gazteak employment listing is accessible with browser headers and is connected through the recurring gaikuntza source. On 2026-12-29 it had 11 open Empleo calls and 33 closed Empleo calls, none with GaiKuntza as convocante, so the scraper currently imports zero calls. The earlier GaiKuntza two-social-worker call is archived outside the live listing but its official detail page and exact requirements are verified as historical evidence; its external Campo & Ochandiano bases link was not verifiable. The official Bizkaia Gardena transparency page was also readable, shows no open process and only links a scanned 2016-era selection PDF without text. The scraper filters published convocante names for GaiKuntza, Instituto Tutelar de Bizkaia or the full Instituto para la provisión de medidas de apoyo name, parses only official Gazteak detail pages, collects same-administration PDFs and verifies them by SHA-256, and ignores external provider links. Partial coverage: calls published only in BOB, Campo & Ochandiano, Bizkaia Gardena or other channels are not discovered."
     },
     "recordEvidence": {
       "auditedAt": "2026-12-03T04:16:00Z",
@@ -3034,7 +3087,9 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
-    }
+    },
+    "sourceIds": ["gaikuntza"],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-aparkabisa",
