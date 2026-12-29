@@ -806,8 +806,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 23,
-    "status": "pending",
-    "note": "Aukerak-en gardentasun-atariak langile lan-kontratudunen deialdien atala aipatzen du, baina ez du bertan deialdi zehatzik estekatzen. 2025eko EPEaren EHAAko V. eranskinak Aukerak-en geroko deialdi publikoetarako 14 plaza jakinarazi zituen; eskaintza hori ez da deialdia. BOPVko 2026ko izendapen askeko deialdi historikoa eta haren ebazpena egiaztatu dira; karrerako langileentzako hornidura itxia da. Sarbide irekiko deialdi eta oinarrien zuzeneko estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "Aukerak-en gardentasun-atariak langile lan-kontratudunen deialdien atala aipatzen du, baina ez du bertan deialdi zehatzik estekatzen. 2025eko EPEaren EHAAko V. eranskinak Aukerak-en geroko deialdi publikoetarako 14 plaza jakinarazi zituen; eskaintza hori ez da deialdia. BOPVn bi izendapen askeko deialdi historiko eta haren ebazpenak egiaztatu dira; karrerako langileentzako hornidura itxia da. 2026-12-29ko jarraipenean BOPVren sumario ofizialen indizean oinarritutako `aukerak` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako. Estaldura partziala da: Administrazio Orokorraren OPE orokorrak eta 90 egunetatik kanpokoak ez dira erakunde honi automatikoki esleitzen.",
     "employmentReview": {
       "checkedAt": "2026-12-16",
       "status": "public-offer-and-historical-restricted-provision-verified",
@@ -820,6 +820,129 @@
       "officialResolutionUrl": "https://www.euskadi.eus/bopv2/datos/2026/09/2603950a.pdf",
       "officialResolutionSha256": "cf73e7acfb3f8fcd87e4e07913b6969a482c0c337c0d6d2c32bcfb21de064d18",
       "note": "Erakundearen webgune eta gardentasun-orriek HTTP 200 eman dute; robots.txt ere eskuragarri dago. Gardentasun-orriak 'Convocatorias de personal laboral' aipatzen du testu hutsean, deialdien estekarik edo zerrendarik gabe. 2025-12-30eko EHAAko 5541 ebazpenaren V. eranskinak Aukerak-ek geroko deialdi publikoetarako jakinarazitako 14 plaza jasotzen ditu. PDF ofizialak HTTP 200 eman du eta SHA-256a egiaztatu da; ez ditu lanpostu zehatzak, hautaketa-oinarriak edo eskabide-epea ematen, eta ez da berez deialdia. BOPV 113/2026ko 2654 ebazpenak Aukerak-en Iruña Okako 512492 kodeko 1 dotazioko arduradun-lanpostua izendapen askearen bidez iragarri zuen; parte-hartzea baldintzak betetzen dituzten karrerako funtzionarioentzat zen eta argitalpenaren biharamunetik 15 egun balioduneko epea zuen. BOPV 180/2026ko 3950 ebazpenak lanpostua esleitu zuen, 2026-09-21eko ondorioekin. Bi PDF ofizialak HTTP 200 bidez deskargatu dira eta SHA-256ak egiaztatu dira. Prozesua itxita dago eta ez da sarbide irekiko hautaketa; ez da fitxarik edo scraper-rik gehitu. Berrikuspenak ez du 14 plazei lotutako sarbide irekiko deialdi eta oinarrien pare egiaztaturik, deialdi guztien estaldura edo eskaintzarik eza frogatzen."
+    },
+    "sourceIds": [
+      "aukerak"
+    ],
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "bopv-summary-listing-connected-no-current-call",
+      "officialSite": {
+        "homepageUrl": "https://aukerak-gea.euskadi.eus/inicio/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 26472,
+        "homepageSha256": "d8c0f6252075aa1387ca69873c40f41fbd02d5354558103cfe228946232659fe",
+        "transparencyUrl": "https://aukerak-gea.euskadi.eus/gea-transparencia/webgea00-content/es/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 147429,
+        "transparencySha256": "6b7ebf3c09f961f0db7b879b3e06bd742a2f1054a02542dc08c4e6c76086593e",
+        "documentationUrl": "https://aukerak-gea.euskadi.eus/gea-documentacion/webgea00-content/es/",
+        "documentationHttpStatus": 200,
+        "documentationBytes": 150549,
+        "documentationSha256": "1c5e71b5456deac728d790db109aa0e7660c71b62eb06f1b1d02d68cd9348a91",
+        "contractorProfileUrl": "https://aukerak-gea.euskadi.eus/gea-perfil-de-contratante/webgea00-apps/es/",
+        "contractorProfileHttpStatus": 200,
+        "contractorProfileBytes": 145250,
+        "contractorProfileSha256": "cec006dd05fdc19e28d46c205e89167431c999c9cc7b76b75d1a26f090b72621",
+        "sitemapUrl": "https://aukerak-gea.euskadi.eus/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 540,
+        "sitemapSha256": "c0caa52bda28e98a7265b6b22c89f81f24a3864c622d85e72b1141f3f80ab271",
+        "robotsUrl": "https://aukerak-gea.euskadi.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 34189,
+        "robotsSha256": "a5c6afc5cb693221714db6bcb36a43926d1b3d275cbc9b9b9142ec85b330bf25",
+        "employmentListingUrls": 0,
+        "note": "Webgunea, gardentasun-ataria, dokumentazio-orria, perfil de contratante, sitemapa eta robots.txt berrikusi ziren. Gardentasun-atariak 'Convocatorias de personal laboral' aipatzen du testu hutsean estekarik gabe; webguneak eta gainerako atariek ez dute enplegu-zerrenda edo hautaketa-atari propiorik. Dokumentazio-orriak teletrabainaren barne-deialdi bat eta aurrekontu/tarifa PDFak baino ez ditu; barne-telelanak ez dira sarbide publikoko enplegu-deialdi."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapSponsorQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AUKERAK,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "ivapSponsorQueryHttpStatus": 200,
+        "ivapSponsorQueryBytes": 150434,
+        "ivapSponsorQuerySha256": "0afce40b88396344d260c5159255bcb219c4d813ca0b90fcfc8abe227367407a",
+        "ivapSponsorQueryResult": "IVAPeko bilatzaileak zerbitzu ez-eskurako orri generikoa itzuli zuen (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado); ez da emaitza hutsik edo deialdirik balioztatzen.",
+        "ivapFullTextQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?resultsSource=fullText&fullText=Aukerak",
+        "ivapFullTextQueryHttpStatus": 200,
+        "ivapFullTextQueryBytes": 172422,
+        "ivapFullTextQuerySha256": "073e6d5a35634086b234acfe54c4e80839489946924fbb2e8f6489bd79091289",
+        "ivapFullTextQueryResult": "Lehen orriak kontratu-iragarkiak (anuncio de contratación) itzuli zituen, ez enplegu-deialdiak; paginazioa ez zen arakatu.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataAukerakRecords": 0,
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap",
+          "gobierno-vasco"
+        ],
+        "note": "Dagoeneko erregistratutako euskadi scraperrak datu-multzo ofizial osoa irakurtzen du; 9.377 erregistroetan ez dago Aukerak, Agencia Vasca de Reinserción Social edo Gizarteratzearen Euskal Agentzia aipatzen duen erregistrorik. IVAPen kontsulta ez-egonkorra eta kontratu-iragarkietara mugatutako bilaketa osoa ikusi dira; ez dago Aukerak berariazko enplegu-deialdien parerik egiaztatuta."
+      },
+      "bopvListing": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23900,
+        "calendarSha256": "1c9219aa760fc528a589c0069cc6e6438ca1e544719ad39df0b12a02b875b6bd",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "summaryIndexBytes": 37837,
+        "summaryIndexSha256": "9a4010639dd6eb2877c51d4f2b32c395986aceddd063598acab48e036a8de399",
+        "advancedSearchUrl": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2",
+        "searchText": "Aukerak",
+        "searchSection": "AUTORIDADES Y PERSONAL",
+        "recentBulletinsChecked": 62,
+        "recentRange": [
+          "2026-09-30",
+          "2026-12-29"
+        ],
+        "recentAukerakCalls": 0,
+        "fullYear2026BulletinsChecked": 248,
+        "fullYear2026AukerakNotices": 5,
+        "fullYear2026AukerakCalls": 2,
+        "officialHistoricalNotices": [
+          {
+            "reference": "2026/02654",
+            "title": "RESOLUCIÓN de 3 de junio de 2026, de la directora de Aukerak, Agencia Vasca de Reinserción Social, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo «responsable de activación laboral», código 512492, dotación 1, en el Centro Penitenciario Araba.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/06/2602654a.shtml",
+            "httpStatus": 200,
+            "bytes": 41376,
+            "sha256": "0b68c9213199b3327038ea592673fcc9e05795f9e67f076725cb9a1996e0f923",
+            "role": "historical-restricted-call-already-reviewed"
+          },
+          {
+            "reference": "2026/03197",
+            "title": "RESOLUCIÓN de 30 de junio de 2026, de la directora de Aukerak, Agencia Vasca de Reinserción Social, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de responsable de activación laboral en el centro penitenciario de Gipuzkoa (Donostia / San Sebastián).",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/07/2603197a.shtml",
+            "httpStatus": 200,
+            "bytes": 41714,
+            "sha256": "39e9d5f5a77589f2ffc5dadd2f631260fc8ecede37d7a780c6888990ab1c8906",
+            "role": "historical-restricted-call-newly-verified"
+          },
+          {
+            "reference": "2026/03950",
+            "title": "RESOLUCIÓN de 9 de septiembre de 2026, de la directora de Aukerak, Agencia Vasca de Reinserción Social, por la que se resuelve la convocatoria para la provisión, por el sistema de libre designación, del puesto de trabajo «responsable de Activación Laboral», código 512492, dotación 1, en Aukerak, Agencia Vasca de Reinserción Social – Centro Penitenciario de Zaballa.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603950a.shtml",
+            "httpStatus": 200,
+            "bytes": 33290,
+            "sha256": "cd84258381de8ed807ae4027980154bd47f85ddf5badaf48e14e3d7b66d6e215",
+            "role": "historical-resolution-already-reviewed"
+          }
+        ],
+        "note": "2026ko 248 boletin-sumario ofizialak eta 2023-2025eko 752 gehiago aztertu ziren. 2026an Aukerak-i buruzko bost ohar daude: bi izendapen askeko deialdi publiko historiko (113/2026 eta 133/2026), bi izendapen (2026/01802 eta 2026/03252) eta ebazpen bat (2026/03950). 2024-2025ean beste hamabost ohar daude, batez ere izendapen askeko deialdiak, izendapenak, ceseak, akatsen zuzenketak eta lanpostu-zerrendaren argitalpena; ez da sarbide irekiko oposizio-deialdirik aurkitu. 2026-09-30etik 2026-12-29ra bitarteko azken 90 egunetako 62 boletin-sumarioetan ez dago Aukerak-en enplegu-deialdirik. BOPVren hileroko egutegiak eta sumarioak Aukerak-en etorkizuneko berariazko deialdiak automatikoki aurkitzeko balio dute."
+      },
+      "scraper": {
+        "id": "aukerak",
+        "file": "scripts/scrapers/aukerak.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/aukerak.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Scraperrak BOPVren hileroko egutegiak eta sumarioak irakurtzen ditu azken 90 egunetan, Autoridades y Personal ataleko Aukerak + Agencia Vasca de Reinserción Social / Gizarteratzearen Euskal Agentzia / reinserción sociolaboral izenburua eta testua duten deialdiak bakarrik hautatzen ditu, izendapenak, ceseak, ebazpenak, emaitzak, becak, premioak, dirulaguntzak, laguntzak eta akatsen zuzenketak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu. Ez du plazo erlatiborik data absolutura bihurtzen ez eta baldintza, plaza-kopuru edo temaririk asmatzen. Ez ditu estaltzen 90 egunetatik kanpoko oharrak, Aukerak-en webgunean edo beste kanal batzuetan bakarrik argitaratutakoak, ezta Administrazio Orokorraren OPE orokorrak ere (horietako deialdiek ez dute Aukerak izenburuan eta ez zaizkio erakunde honi esleitzen)."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean Aukerak-en webgune ofiziala, gardentasun-ataria, dokumentazio-orria, perfil de contratante, sitemapa, robots.txt, IVAPen enplegu-ataria eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren. Ez zen enplegu-zerrenda propiorik, deialdi berririk ez Aukerak-i esleitutako OPE orokor-ilararik aurkitu. BOPVren egutegi-sumario ofizialak berrikusita, 2026ko bi izendapen askeko deialdi historikoak (eta haien inguruko izendapen/ebazpenak) daude; ez da sarbide irekiko oposizio-deialdirik aurkitu eta azken 90 egunetan ez dago Aukerak-en deialdirik. BOPVren sumario-egutegietatik abiatzen den `aukerak` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako, baina estaldura partziala da: OPE orokorrak eta beste kanal batzuetan bakarrik argitaratutako deialdiak ez dira automatikoki estaltzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
