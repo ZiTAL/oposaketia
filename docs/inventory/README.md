@@ -12306,6 +12306,94 @@ egoerak estalduraren egiaztapena falta dela adierazten du, ez lanposturik eza.
 2026-12-03ko katalogo biziaren auditorian 2.540 fitxetatik ez dago erakundearen
 izenarekin parekatutako fitxarik; horrek ere ez du lanposturik eza frogatzen.
 
+2026-12-29ko estaldura-jarraipenean [Euskadiko erakunde-fitxa ofiziala](https://www.euskadi.eus/gobierno-vasco/-/entidad/consejo-economico-y-social-del-pais-vasco/)
+(HTTP 200; 30.287 byte; SHA-256
+`b525c1149fbb94eca5f5408c82e90b91d05a1b3fe555af05d51068659665e517`),
+[finantza-fitxa ofiziala](https://www.euskadi.eus/entidad/consejo-economico-y-social-del-pais-vasco/web01-a2ogafin/es/)
+(HTTP 200; 33.641 byte; SHA-256
+`d7c9b55026dcea322d1d272bf9f6359673f580549b6b3dda82cca562b0969ba2`)
+eta haren [2024ko fitxa finantziarioa](https://www.euskadi.eus/contenidos/entidad/soc_publica_220/es_def/adjuntos/20247041.pdf)
+(HTTP 200; 97.440 byte; 3 orri; SHA-256
+`3e733038428ab121d3abd4c45449d2cd4917877bd451f4a32707aed51599753a`)
+berriro irakurri ziren. Fitxa finantziarioak CES Vasco / EGAB (Q9855007B)
+identifikatzen du eta «Batez besteko langile-kopurua 8.00» / «Nº medio de
+empleados 8.00» dio. [Gardentasun-orriak](https://cesegab.eus/es/transparencia/)
+(HTTP 200; 136.465 byte; SHA-256
+`44ca0ff381045794971e39bf4a4564e9f3f81f6a7bd609d2a98a90e568e77cd0`)
+zazpi langile daudela eta hautaketa deialdi publikoen bidez egiten dela dio
+([euskarazko bertsioa](https://cesegab.eus/gardentasuna/): HTTP 200; 135.157 byte;
+SHA-256 `1f01359f89dae8fe55cb3c5ee2583cf55ed6377531fd33032e58d6299edaa1c7`).
+Bi adierazpenak argitaratu moduan jaso dira, bateratu gabe; fitxa finantziarioa
+ez da enplegu-zerrenda edo deialdia.
+
+[Webgune ofizialaren](https://cesegab.eus/es/) (HTTP 200; 172.482 byte; SHA-256
+`883d32249be1092abd861b8371a34c03ee185a6957827886899328cde8c5104e`)
+[robots.txt](https://cesegab.eus/robots.txt) fitxategiak kontsultatutako bideak
+baimentzen ditu; [sitemap indizeak](https://cesegab.eus/sitemap_index.xml)
+(HTTP 200; 1.896 byte; SHA-256
+`7a5cf569d66cf9b17c60f962838f8e8704d0da51c776101c879f179faa59f2ae`)
+37 orriko [orri-sitemapa](https://cesegab.eus/page-sitemap.xml) (11.240 byte;
+SHA-256 `dda459b518bfaad21926327b2a6d7c9a52ef73f4c68c95536eba2a48de10e393`),
+263 albisteko [post-sitemapa](https://cesegab.eus/post-sitemap.xml) (91.138 byte;
+SHA-256 `d22b3026efc1d28bab2a62319a18c5c3e96f8ccccaf2eaceb106d36bff183b90`)
+eta 882 deskargako [download-sitemapa](https://cesegab.eus/wpdmpro-sitemap.xml)
+(306.700 byte; SHA-256
+`a39392ad882c016ace059fc05906dd3f09712dbc4ee436fa6e64d5dea97ee77a`) lotzen
+ditu, eta ez da enplegu- edo hautaketa-orririk ageri. WordPress REST bilketek
+18 orri, 131 post eta 67 multimedia-elementu eman zituzten; `empleo`, `trabajo`,
+`seleccion`, `personal`, `rrhh`, `bolsa`, `oferta`, `vacante`, `convocatoria`,
+`oposicion`, `recursos humanos` eta `empleo publico` bilaketek ez zuten enplegu-
+zerrendarik aurkitu. `https://cesegab.eus/es/empleo/` bideak 301 birbideratzen du
+argitalpen bateko irudi-eranskinera, ez da enplegu-orria.
+[Kontratatzailearen profila](https://cesegab.eus/es/perfil-del-contratante/)
+(HTTP 200; 135.202 byte; SHA-256
+`9352210bcc41b6cd575bbfa6bfc8c1689c0c161c267c718d5fd7aeca76c63a1e`)
+zerbitzuen lizitazioei buruzkoa da, ez langileen hautaketari buruzkoa.
+`cesegab.eus` domeinuaren TLS ziurtagiriaren egiaztapenak huts egin du
+ingurune honetan; domeinu horren HTTP erantzunak eta hashak ziurtagiria
+egiaztatu gabe lortu dira, eta jatorriaren bermea mugatua da.
+
+[BOPVren bilaketa aurreratu ofizialak](https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2)
+`Euskadiko Ekonomia eta Gizarte Arazoetarako Batzordea` testu osoko
+kontsultarekin 114 disposizio eman zituen (HTTP 200; 74.832 byte; SHA-256
+`ee4785640b6f5cc28452f74f4f4c4b4dad3bc445eba2f491dc2efa935b4d4fc5`).
+«Autoridades y Personal» atalaren iragazketa osoak 7 ohar eman zituen (HTTP 200;
+68.444 byte; SHA-256
+`eaf22d22eb3a83ef1c07d001a3fcd7cc139666e4a19795b2045324ba88e0af3b`):
+2021/06338 eta 2021/06339 Idazkari Nagusiaren cese eta nombramenduak,
+2002/05884 eta 1996/02214 kideen berritzeak, 1995/04387 eta 1985/02580
+lehendakariaren izendapenak eta 1985/02193 kide titularraren ordezko izendapena.
+Horietako bat ere ez da enplegu-deialdia, plaza, hautaketa-oinarri, epe edo
+temarioa. Gainera, 2012-2026ko 3.764 BOPV sumario ofizial (2012-2023ko 3.011
+eta 2024-2026ko 753) irakurri ziren, errorerik gabe: 52 sumariok aipatzen dute
+CES Vasco, gobernantza-izendapen eta berritze, akordio/erregelamendu,
+azterlan-kontratazio eta ohiko berritze-prozedura ohartarazpen gisa; ez dago
+langileen hautaketa-deialdi edo oinarririk.
+
+IVAPen `CONSEJO ECONOMICO Y SOCIAL VASCO`, `CES VASCO` eta `EUSKADIKO
+EKONOMIA ETA GIZARTE ARAZOETARAKO BATZORDEA` babesle-kontsultzek zerbitzu
+ez-eskurako orri generikoa itzuli zuten («Lo sentimos, pero en estos momentos
+no podemos proporcionarle el servicio solicitado»), ez emaitza-hutsik (150.475
+byte; SHA-256 `56e1cc8e7aa5b30aa934abec097995efe4615dbb1a2eec0efe82c37da09ca75b`;
+150.440 byte; SHA-256
+`de37495d604c3e7db8e592849ff9d48d3f92c422c3a6e48b2fd6af7beefcf0f9`;
+150.500 byte; SHA-256
+`69a1a98b80872d618ad4b0efb301257e7639b5ecb5a4c228573c8cd2d328c7aa`).
+[Euskadiko enplegu publikoko datu irekien feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`; 9.377
+erregistro) 0 CES Vasco, Consejo Económico y Social, EGAB edo Euskadiko Ekonomia
+eta Gizarte Arazoetarako Batzorde erregistro ditu. Lehendik erregistratutako
+`euskadi` scraperrak feeda kontsumitzen du, beraz etorkizunean feedean
+argitaratutako CES Vascuri egotzitako deialdiak kodea aldatu gabe aurkituko
+lituzke; horrek ez du frogatzen deialdi guztiak feedean agertuko direnik.
+
+Ez da CES Vascuri egotzitako enplegu-deialdi eta hautaketa-agiri ofizialen
+bikoterik egiaztatu, eta ez da CES Vasco berariazko enplegu-zerrenda
+berrerabilgarririk aurkitu. Beraz, ez da scraper, proba fokuratu, erregistro edo
+katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da; berrikuspenak ez ditu
+etorkizuneko lanpostu-hutsik eza edo enplegu-estaldura osoa frogatzen.
+
 ## VIA Promoción del Aeropuerto de Vitoria: enplegu-iturriaren berrikuspena (2026-12-03)
 
 [Euskadiko sektore publikoaren fitxak](https://www.euskadi.eus/entidad/via-promocion-del-aeropuerto-de-vitoria-s-a/web01-a2ogafin/es/)
