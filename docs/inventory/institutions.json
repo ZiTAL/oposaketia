@@ -13718,8 +13718,11 @@
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 79,
-    "status": "pending",
-    "note": "GHTaren atari ofizialak kide diren ospitaleen eta EHPADen lanpostuak erakundeka argitaratzen ditu. Bi agiri ofizialek ospitaleak izendatzen dituzte kontratatzaile; GHTaren zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "El listado oficial «Nous rejoindre» del GHT agrupa las vacantes de sus centros hospitalarios y EHPAD por organismo miembro. El 2026-12-30 se conectó y registró el scraper recurrente `ght-navarre-cote-basque`, respetando el empleador miembro publicado; se revisaron 41 documentos PDF únicos. Detalles en `employmentFollowup`; cobertura parcial.",
+    "sourceIds": [
+      "ght-navarre-cote-basque"
+    ],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -13752,6 +13755,511 @@
         }
       ],
       "note": "The GHT official site identifies three public hospitals and two autonomous EHPADs, with CHCB as support establishment. The recruitment page groups posts by member. Direct verified-HTTPS requests returned HTTP 200 for the page and three linked vacancy PDFs; robots.txt was verified in the prior review and permits these paths. A newly linked December 2026 addictologist position spans the GHT addiction service in Bayonne and Saint-Palais, but its document gives CHCB letterhead and CHCB medical-affairs contacts, without naming the GHT as a separate recruiting employer or giving an absolute application deadline. The older CHCB human-resources vacancy specifies a 2026-11-24 application deadline, now past. The Saint-Palais six-month RH assistant notice gives no absolute deadline. The listing can discover future member vacancies, but no independently recruiting GHT listing or call was verified. No GHT-specific scraper or catalogue call was added. Member recruitment coverage needs separate review; neither complete coverage nor absence of vacancies is inferred."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-member-listing-connected-new-vacancies",
+      "officialSourceUrl": "https://www.ght-navarrecotebasque.fr/nous-rejoindre/",
+      "officialSourceHttpStatus": 200,
+      "officialSourceBytes": 448093,
+      "officialSourceSha256": "da41c8adfa5b06c3080f95ba7d2209450737ec1c6a754b499d6309378de3d493",
+      "officialSourceNote": "The page inserts per-response asset versions and a WPML cookie expiry timestamp, so its HTML SHA-256 is a retrieval snapshot.",
+      "identityUrl": "https://www.ght-navarrecotebasque.fr/",
+      "identityHttpStatus": 200,
+      "identityBytes": 436107,
+      "robotsUrl": "https://www.ght-navarrecotebasque.fr/robots.txt",
+      "robotsHttpStatus": 200,
+      "robotsBytes": 126,
+      "robotsSha256": "fb05532d43177a72adf4f8f33b9444c04e266d0b9e3cf9e445956190c49e08ba",
+      "listingStructure": "Five .foldable member sections: Centre Hospitalier de la Côte Basque; Centre Hospitalier de Saint-Palais; Etablissement Public de santé de Garazi; EHPAD Jean Dithurbide – Sare; EHPAD Larrazkena – Hasparren. Each section groups PDF vacancy notices under category headings or directly under the EHPAD heading. One placeholder anchor (Cadre de Santé Bloc Opératoire) has an empty href and no document.",
+      "memberSections": [
+        "Centre Hospitalier de la Côte Basque",
+        "Centre Hospitalier de Saint-Palais",
+        "Etablissement Public de santé de Garazi",
+        "EHPAD Jean Dithurbide – Sare",
+        "EHPAD Larrazkena – Hasparren"
+      ],
+      "placementCount": 42,
+      "uniqueDocumentCount": 41,
+      "sharedDocumentNote": "The Gynécologue-Obstétricien PDF is linked under both Centre Hospitalier de la Côte Basque and Centre Hospitalier de Saint-Palais; the scraper merges it into one call preserving both published member employers.",
+      "currentOpenCallsWithExplicitFutureDeadline": [
+        {
+          "title": "Ergothérapeute – SERVICE DE NEUROREEDUCATION – St-Jean-de-Luz",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/PUBLICATION-ERGOTHERAPEUTE-reseaux-sociaux.pdf",
+          "deadline": "2027-01-04",
+          "note": "Explicitly printed application deadline; the PDF is a three-month renewable CDD vacancy notice for the neurorehabilitation service at St-Jean-de-Luz."
+        }
+      ],
+      "deadlineNote": "As of 2026-12-30 only the Ergothérapeute St-Jean-de-Luz notice states a future application deadline (2027-01-04). Nineteen reviewed PDFs state an absolute application deadline and the other eighteen of those deadlines were already past on 2026-12-30. Many notices state only a start date (À compter du) or no absolute application deadline; the scanned Masseur-kinésithérapeute CHSP PDF and the Assistant RH en CDD notice publish no extractable absolute deadline.",
+      "selectionDocuments": "All 41 unique linked documents were downloaded over verified HTTPS and hashed. They are member vacancy notices or fiches de poste, not examination announcements; no official selection bases, exam syllabus or place count was verified. No independently recruiting GHT call was verified: the December 2026 addictologist document gives CHCB letterhead and CHCB medical-affairs contacts for a GHT-wide role.",
+      "reviewedDocuments": [
+        {
+          "title": "Médecin Urgentiste",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/06/OFFRE-DE-RECRUTEMENT-Medecin-Urgentiste.pdf",
+          "bytes": 151581,
+          "sha256": "74b844402810280a49bed668d21a7c747790eef3696146f830d929b8d2df9662",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Praticien hospitalier – Médecin coordonnateur EHPAD pôle filière gériatrique",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2025/11/AnnonceMedecincoordonnateurEHPADCHCB.pdf",
+          "bytes": 393777,
+          "sha256": "aa259a572ff5f7b3d1ca4d3ec8e9cc5db25a3d9445e5e8657898785d9cf2f9ec",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Médecin au sein de la structure Douleur Chronique orientation polyvalente et endométriose",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2025/11/annonceMedecinDouleur.pdf",
+          "bytes": 178442,
+          "sha256": "b1d3dfbd7f98f26fb9f06f93f9ef3236c8c0339f8cdbe424817d17717df30973",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Praticien hospitalier à temps plein au sein du Département d’Information Médicale (Médecin DIM)",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/09/GHT_Navarre_CoteBasque_Fiche_de_poste_medecinDIM.pdf",
+          "bytes": 193581,
+          "sha256": "3371715f871d1baa97a6dbbf4a44e25320f1281eb48b7e99b1d2176f868f1943",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Praticien hospitalier Gynécologue-Obstétricien à temps plein",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais",
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/05/GHT_Navarre-CoteBasque_Fiche_poste_-remplacement-obstetrique-VF.pdf",
+          "bytes": 394046,
+          "sha256": "bf2bf08604307dc569c1fff6ed1c093acf6bb73c05d7047e44c396fae296d63b",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Praticien hospitalier (H/F) de médecin généraliste en psychiatrie à temps plein ou temps partiel",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/GHT_Navarre-CoteBasque_Fiche_poste_MEDGE_PSY_2026.pdf",
+          "bytes": 369651,
+          "sha256": "e7049566aedb0dfcf09efb6e0cd1a1397cc76b50acfd5124fcedb6ef82bb33fc",
+          "applicationDeadline": null
+        },
+        {
+          "title": "CHIRURGIEN ORL H/F",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux-3.pdf",
+          "bytes": 369673,
+          "sha256": "f7e12bed9441423c87b428d65a1f553bc9f053a8d8110e084a3ac0dbc424ee10",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Médecin addictologue à temps plein – filière addictologie du GHT Navarre-Côte Basque.",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/GHT_Navarre-CoteBasque_Fiche_poste-_medecin_addictologue_VF.pdf",
+          "bytes": 407903,
+          "sha256": "a9927e43084c413eb6cdc5f5b99674f0a323985249af18abd8220442035c1c8c",
+          "applicationDeadline": null
+        },
+        {
+          "title": "ORTHOPHONISTE – site de St-Jean-de-Luz",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/PUBLICATION-ORTHOPHONISTE.pdf",
+          "bytes": 431347,
+          "sha256": "b41466d0b354124a848dc5c718412d6448104716be92e942c5ad3e239068326f",
+          "applicationDeadline": "2026-12-20"
+        },
+        {
+          "title": "Encadrant d’Unité de Soins et Activités Paramédicales – SAMU / SMUR",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/Encadrant-dUnite-de-Soins-et-Activites-Paramedicales-SAMU-SMUR.pdf",
+          "bytes": 182687,
+          "sha256": "1b45b9fb6f1cead6289a54c4ba605f8c338e70dabaaad8f584cb8d7d7a068ddf",
+          "applicationDeadline": "2026-12-12"
+        },
+        {
+          "title": "1 Manipulateur(trice) en radiologie médicale – service radiologie",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/07/MANIPULATEURTRICE-en-ELECTRORADIOLOGIE-MEDICALE-1.pdf",
+          "bytes": 413029,
+          "sha256": "ddc93ed0063bfad29841411f14d7b7f5c73c5f73768f154cbaab753f24c41e26",
+          "applicationDeadline": null
+        },
+        {
+          "title": "1 Manipulateur(trice) en radiologie médicale – service médecine nucléaire",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/07/ANNONCE-POUR-RESEAUX-SOCIAUX-MANIP-RADIO-MED-NUCLEAIRE.docx.pdf",
+          "bytes": 512162,
+          "sha256": "0ea849f0cb92ca04a2d9026a1e1702d033e8822586b4f4f959de8421a1232511",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Aide soignat(e) Saint-Jean-de-Luz Eguzkia",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/08/Annonce-AS-Eguzkia.pdf",
+          "bytes": 241145,
+          "sha256": "f066973984889705045fef32c7ca22b03501ab4db65efec91c196a8b4a8109cc",
+          "applicationDeadline": "2026-09-03"
+        },
+        {
+          "title": "Aide soignat(e) EHPAD du Prissé",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/08/Annonce-AS-Prisse.pdf",
+          "bytes": 238178,
+          "sha256": "8de42386f6a3f22d54bf1abcd579d5ad86f28b3e68a3022f08f305b22bf7d6b2",
+          "applicationDeadline": "2026-09-03"
+        },
+        {
+          "title": "Psychologue",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/08/Annonce-Psychologue.pdf",
+          "bytes": 447376,
+          "sha256": "63803cac2084429c2d759030420f7b09a77c290e2125e38a17f22396b25387cc",
+          "applicationDeadline": "2026-08-30"
+        },
+        {
+          "title": "Infirmier anesthésiste H/F diplômé d’État (IADE) – Bloc opératoire",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux.pdf",
+          "bytes": 206315,
+          "sha256": "531b0e663a9adaf9f4328ea29eb0de5873c733c20b295f8a3f0abf47413bb7d9",
+          "applicationDeadline": null
+        },
+        {
+          "title": "IDE H/F S@SPSY64",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux-1.pdf",
+          "bytes": 402880,
+          "sha256": "8e46f8ca86e0b898797d1b9ac6107502ee8e5c45ef17d76551dc72fe4604c590",
+          "applicationDeadline": "2026-11-29"
+        },
+        {
+          "title": "1 psychologue H/F à temps partiel (50 %) – USLD Arrayade",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/Annonce-pour-reseaux-sociaux-1.pdf",
+          "bytes": 410079,
+          "sha256": "36dd47a5485e226d80cd07257e800d33340fb59640e74a3d4199944cce5eec59",
+          "applicationDeadline": "2026-12-14"
+        },
+        {
+          "title": "1 psychologue H/F à temps plein – Équipe mobile de soins palliatifs.",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/Annonce-pour-reseaux-sociaux.pdf",
+          "bytes": 218262,
+          "sha256": "13c6246b350fd0f794df61faf52d0dffa455ef9644f70ad3d9df32641f7f6cfc",
+          "applicationDeadline": "2026-12-22"
+        },
+        {
+          "title": "Infirmier(e) (IDE) ou Puéricultrice diplômée d’état (PDE) équipe mobile de psychiatrie périnatale du Pôle Mère – Enfant (EMOPPSY)",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/ANNONCE-POUR-RESEAUX-SOCIAUX-ide-emopsy-decembre-2026.pdf",
+          "bytes": 295220,
+          "sha256": "934005582883a09831c63baa3480bc11b109c29864223e551682d5aa0bcc3042",
+          "applicationDeadline": "2026-12-20"
+        },
+        {
+          "title": "Ergothérapeute – SERVICE DE NEUROREEDUCATION – St-Jean-de-Luz",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/PUBLICATION-ERGOTHERAPEUTE-reseaux-sociaux.pdf",
+          "bytes": 204388,
+          "sha256": "d0213cf3e2629a8a4e78c35fc0c527f3685973987186b9e87b915d3662aab2ee",
+          "applicationDeadline": "2027-01-04"
+        },
+        {
+          "title": "Préparateur(trice) en pharmacie hospitalière",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel administratif et technique",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/08/Annonce-preparateur-en-pharmacie.pdf",
+          "bytes": 439061,
+          "sha256": "55a11b2c1c53095e332d65f85c4db7a0bb67045e74ea52ade0eb4364dbeb74a8",
+          "applicationDeadline": "2026-08-30"
+        },
+        {
+          "title": "CHARGE(E) D’APPLICATION / DOSSIER PATIENT INFORMATISE (DPI) H/F",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel administratif et technique",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/09/Annonce-pour-reseaux-sociaux.pdf",
+          "bytes": 424172,
+          "sha256": "e6921e1ce84e5c8955f3318154ed8e95e6429e93eb64d92f068f6574255e1dba",
+          "applicationDeadline": "2026-10-09"
+        },
+        {
+          "title": "Buandier H/F",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel administratif et technique",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Annonce-pour-reseaux-sociaux-Buandier.pdf",
+          "bytes": 405017,
+          "sha256": "25e6b314ba7feaa9a365c68d1febd6b1cc982f9f3e68151761ac6aa4f99ad1af",
+          "applicationDeadline": "2026-11-27"
+        },
+        {
+          "title": "Gestionnaire des Ressources Humaines H/F",
+          "employers": [
+            "Centre Hospitalier de la Côte Basque"
+          ],
+          "category": "Personnel administratif et technique",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux-2.pdf",
+          "bytes": 411918,
+          "sha256": "90ff1ffceb81cd96337f79af68c4e4819f3d87078ced5a50670be6ceb1e8c6e3",
+          "applicationDeadline": "2026-11-24"
+        },
+        {
+          "title": "Praticien hospitalier de médecine générale",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/2026_Fiche_posteMEDGE_CHSP.pdf",
+          "bytes": 458376,
+          "sha256": "94e0c7c880e07dea842a7f745f10204ba0d08eaf0c786342ed79f7590c4bade0",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Masseur-kinésithérapeute en MCO",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2025/11/VacanceposteKINECHSP.pdf",
+          "bytes": 711348,
+          "sha256": "d70c627508c30db059367d0513a7f5c5aa90d40feef09ca63bd50603555be330",
+          "applicationDeadline": null
+        },
+        {
+          "title": "IBODE/IDE Bloc Opératoire",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/CHSP-Avis-de-vacance-de-poste-IBODE.pdf",
+          "bytes": 235216,
+          "sha256": "b0c377db15df90c293396122d6a5b3b15469b3459a21ab23a1e6f478c463f999",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Manipulateur en Electroradiologie Médicale (F/H)",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/Vacance-de-poste-GHT-MER-CHSP.docx.pdf",
+          "bytes": 225761,
+          "sha256": "714f6bc4a38e14278ecd1eb60dac3e1ddaddeff85b5b682d9f168d5d4839765a",
+          "applicationDeadline": null
+        },
+        {
+          "title": "IADE – Infirmier Anesthésiste Diplômé d’État H/F",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/CHSP-Copie.pdf",
+          "bytes": 428625,
+          "sha256": "3de4b94379a9539803cfbaecd5cd0230a959fabd0fe90087b01df6b31c61a0bd",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Assistant RH en CDD",
+          "employers": [
+            "Centre Hospitalier de Saint-Palais"
+          ],
+          "category": "Personnel soignant, administratif et technique",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/04/Avis-N%C2%B01-Assistant-RH-en-CDD.pdf",
+          "bytes": 144883,
+          "sha256": "ea4c46e804addbd316e86d1e0bb92dd8832d27a78399af059331da9e43d1eef4",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Praticien hospitalier à temps plein",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/04/GHT_Navarre-CoteBasque_Fiche_poste_medecin_EPS_GARAZI-1.pdf",
+          "bytes": 370182,
+          "sha256": "e94fe7494ae4f5241e0b4296a25befdd0e79b1f5d6c50d63446a6e15a3e66dab",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Médecin coordonnateur à temps partiel",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel médical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/Offre-med-co-EPS-28-10-2026.pdf",
+          "bytes": 205472,
+          "sha256": "314fc908c6592ef149a53709d2b5a855f5dc95e6f780f9af08a3410778d52fbf",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Ergothérapeute",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/04/EPS-GARAZI-ergo.pdf",
+          "bytes": 405857,
+          "sha256": "ca475c519ab2a96dcd3b7c6c9a7fe65424238b6fcea3b3e1464678d2750c0ff0",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Cadre d’unité de soins et d’activités paramédicales",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/annonce-cadre-unite-de-soins.pdf",
+          "bytes": 382263,
+          "sha256": "ff30874980575f39e2e6490afb952eeaf7e01636e431bdb7cb07e2e79d71ca90",
+          "applicationDeadline": "2026-11-13"
+        },
+        {
+          "title": "2 Aide- Soignant(e)s à l’EHPAD LURO",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/10/EPS-GARAZI-AS-jour-et-nuit-a-lEHPAD-LURO-reseaux-sociaux.pdf",
+          "bytes": 404054,
+          "sha256": "ac6628950c589a7ecb309f671bd3742c8268491b51a3decaeb8c29f45d58f244",
+          "applicationDeadline": "2026-11-20"
+        },
+        {
+          "title": "2 Aides-soignants H/F Ehpad LURO",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/Modele-reseaux-sociaux-4.pdf",
+          "bytes": 417700,
+          "sha256": "aaeed768a3747dd4a9bbca4915461b5144b2f834720be9a1304cdf2fd88749e5",
+          "applicationDeadline": "2026-12-11"
+        },
+        {
+          "title": "Aide-soignant de nuit – secteurs médecine et SMR",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel paramédical",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/12/EPS-GARAZI-AS-NUIT-secteur-medecine-et-SMR-reseau-sociaux.pdf",
+          "bytes": 392533,
+          "sha256": "adb3a409c5ca44d2d53945ae08be8a0a350f2c2938b83532b93bb5208bc87e0e",
+          "applicationDeadline": "2026-12-19"
+        },
+        {
+          "title": "AGENT DE BIONETTOYAGE – EHPAD LURO",
+          "employers": [
+            "Etablissement Public de santé de Garazi"
+          ],
+          "category": "Personnel soignant, administratif et technique",
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/EPS-GARAZI-ASH-EHPAD-LURO-annonce-pour-reseaux-sociaux.pdf",
+          "bytes": 418140,
+          "sha256": "738ed8b6728332d6ec7f2e2c1afd21a37344a8a0110b147275d9fe7130a5661f",
+          "applicationDeadline": "2026-12-11"
+        },
+        {
+          "title": "1 Aide-soignant(e) à l’EHPAD Jean Dithurbide à Sare",
+          "employers": [
+            "EHPAD Jean Dithurbide – Sare"
+          ],
+          "category": null,
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/AS.pdf",
+          "bytes": 94268,
+          "sha256": "80d23af9472d094a61ab9f60c1f371df32333caa3b5c18ae8f1b45e0d271e9cd",
+          "applicationDeadline": null
+        },
+        {
+          "title": "Agent des services hospitaliers (ASH) H/F",
+          "employers": [
+            "EHPAD Jean Dithurbide – Sare"
+          ],
+          "category": null,
+          "url": "https://www.ght-navarrecotebasque.fr/wp-content/uploads/2026/11/ASH.pdf",
+          "bytes": 94209,
+          "sha256": "0a5f2d024cca866055b6668fa785d47faf8e6192c4d6f6df5b358363fdb88a79",
+          "applicationDeadline": null
+        }
+      ],
+      "scraper": {
+        "id": "ght-navarre-cote-basque",
+        "file": "scripts/scrapers/ght-navarre-cote-basque.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "runner": "scripts/scrape.ts",
+        "source": "scripts/sources.ts",
+        "tests": "tests/ght-navarre-cote-basque.test.ts",
+        "sourceUrl": "https://www.ght-navarrecotebasque.fr/nous-rejoindre/",
+        "note": "Reads the official GHT « Nous rejoindre » page, validates each member accordion section, extracts PDF vacancy links under the published member employer and category, merges a PDF listed under two members, and ignores empty placeholder anchors and non-document links. It preserves the member employer, links the official PDF as a guia document, leaves deadlines and requirements pending confirmation in the PDF, and discovers future member vacancies added to the listing without code changes. A live client run completed with two permitted requests and returned 41 calls."
+      },
+      "note": "On 2026-12-30 the official GHT Navarre Côte Basque « Nous rejoindre » listing returned HTTP 200 and was verified over HTTPS; robots.txt permits the page and uploads paths. The listing groups 42 PDF placements representing 41 unique vacancy documents across five member sections, compared with the three sample PDFs recorded in the 2026-12-22 review. All 41 unique PDFs were downloaded (HTTP 200) and hashed, including seven additional December 2026 notices (orthophonist, SAMU/SMUR unit manager, two psychologists, perinatal psychiatry IDE/PDE, St-Jean-de-Luz occupational therapist and Garazi night nursing assistant) plus older member notices. The listing is a previously missed reusable official source, so the registered ght-navarre-cote-basque scraper and focused tests were added; it keeps each notice attributed to its published member employer rather than to the GHT itself. Only the St-Jean-de-Luz occupational therapist notice has a future explicit deadline (2027-01-04); the other explicit deadlines are past. No exam bases, syllabus, place count or independently recruiting GHT employer call was verified. Coverage remains partial: notices not published on this GHT page, PDF-only deadline/requirement extraction, and member institutions recruiting elsewhere are not automatically covered, and connected-partial does not imply absence of vacancies or complete coverage."
     }
   },
   {

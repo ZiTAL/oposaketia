@@ -64,6 +64,7 @@ import { scrapeSueskola } from './scrapers/sueskola';
 import { scrapeEjie } from './scrapers/ejie';
 import { scrapeTracasa } from './scrapers/tracasa';
 import { scrapeChcb } from './scrapers/chcb';
+import { scrapeGhtNavarreCoteBasque } from './scrapers/ght-navarre-cote-basque';
 import { scrapeCmaNouvelleAquitaine } from './scrapers/cma-nouvelle-aquitaine';
 import { scrapeArsNouvelleAquitaine } from './scrapers/ars-nouvelle-aquitaine';
 import { scrapeMsaSudAquitaine } from './scrapers/msa-sud-aquitaine';
@@ -1251,7 +1252,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           ifas:()=>scrapeIfas(client,now),
           uliazpi:()=>scrapeUliazpi(client,now),lantik:()=>scrapeLantik(client,now,warn),
           uppa:()=>scrapeUppa(client,now),
-          tracasa:()=>scrapeTracasa(client,now,warn),chcb:()=>scrapeChcb(client,now),
+          tracasa:()=>scrapeTracasa(client,now,warn),chcb:()=>scrapeChcb(client,now),'ght-navarre-cote-basque':()=>scrapeGhtNavarreCoteBasque(client,now),
           'cma-nouvelle-aquitaine':()=>scrapeCmaNouvelleAquitaine(client,now),
           'ars-nouvelle-aquitaine':()=>scrapeArsNouvelleAquitaine(client,now,warn),
           'msa-sud-aquitaine':()=>scrapeMsaSudAquitaine(client,now,warn),
