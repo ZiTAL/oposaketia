@@ -65,6 +65,7 @@ import { scrapeEjie } from './scrapers/ejie';
 import { scrapeTracasa } from './scrapers/tracasa';
 import { scrapeChcb } from './scrapers/chcb';
 import { scrapeCmaNouvelleAquitaine } from './scrapers/cma-nouvelle-aquitaine';
+import { scrapeArsNouvelleAquitaine } from './scrapers/ars-nouvelle-aquitaine';
 import { scrapeUppa } from './scrapers/uppa';
 import { scrapeUliazpi } from './scrapers/uliazpi';
 import { scrapeLantik } from './scrapers/lantik';
@@ -1251,6 +1252,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           uppa:()=>scrapeUppa(client,now),
           tracasa:()=>scrapeTracasa(client,now,warn),chcb:()=>scrapeChcb(client,now),
           'cma-nouvelle-aquitaine':()=>scrapeCmaNouvelleAquitaine(client,now),
+          'ars-nouvelle-aquitaine':()=>scrapeArsNouvelleAquitaine(client,now,warn),
           ejie:()=>scrapeEjie(client,now,warn),
           bizkaia:()=>scrapeBizkaia(client,now,warn),
           bizkaikoa:()=>scrapeBizkaikoa(client,now,warn),
