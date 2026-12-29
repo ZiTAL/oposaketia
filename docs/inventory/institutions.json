@@ -11596,9 +11596,13 @@
     },
     "officialWebsiteReview": {
       "url": "https://www.pyrenees-atlantiques.gouv.fr/Services-de-l-Etat/Prefecture-et-sous-prefectures/Sous-prefectures-de-Bayonne-et-d-Oloron-Sainte-Marie/Sous-prefecture-de-Bayonne",
-      "checkedAt": "2026-12-03",
-      "status": "indexed-page-live-access-blocked",
-      "note": "Official search index identifies the Bayonne sous-prefecture as a state service directed by the sous-préfet. Direct HTTPS retrieval failed through the available proxy; the live page content could not be independently hashed."
+      "checkedAt": "2026-12-29",
+      "status": "official-page-live-no-employment-listing",
+      "httpStatus": 200,
+      "bytes": 93277,
+      "sha256": "8c39638fd3257f93e8788952445bfc44e95bac06b4ca3140afab7728ec60c999",
+      "pageUpdatedAt": "2026-03-06",
+      "note": "The Bayonne sous-prefecture page is now directly accessible; the 2026-12-03 review could not retrieve it through the proxy. It describes the sous-prefecture's role under the sous-préfet, its bureaux, the sous-préfet's appointment and its address at 4 avenue des Allées marines - CS 50003 - 64109 Bayonne cedex. It contains no recruitment, vacancy or examination listing and no employment link."
     },
     "employmentPageReview": {
       "url": "https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours",
@@ -11610,7 +11614,61 @@
       "listingUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
       "localOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-du-bureau-des-securites-reference-MINT_BA064ATA-130078/",
       "localOfferDocumentUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-mint_ba064ata-130078/1797710760/chef-du-bureau-des-securites-choisir-le-service-public.pdf",
-      "note": "The official department recruitment page refers prefecture and sous-prefecture vacancies to Choisir le service public. Its reusable Pyrénées-Atlantiques search currently lists offer MINT_BA064ATA-130078, Chef du bureau des sécurités, published 18 December 2026. The official detail names Préfecture des Pyrénées Atlantiques as employer and Sous-préfecture de Bayonne as the workplace, gives the Bayonne address and a 1 March 2027 application deadline, and links an official offer PDF. The PDF was verified in the related prefecture inventory review; it repeats the vacancy and points to a general ministry application form, without separate selection bases or syllabus. This is a vacancy open to civil servants and contract workers, not an examination announcement. The already registered choisir-public scraper discovers geographically explicit Iparralde vacancies from this department search. Coverage is partial because the search also includes Béarn and the scraper excludes offers without a named local workplace. The earlier Pau example remains out of scope. No separate institution scraper or examination call was added; the department page itself remains inaccessible through the available proxy."
+      "note": "The official department recruitment page refers prefecture and sous-prefecture vacancies to Choisir le service public. Its reusable Pyrénées-Atlantiques search currently lists offer MINT_BA064ATA-130078, Chef du bureau des sécurités, published 18 December 2026. The official detail names Préfecture des Pyrénées Atlantiques as employer and Sous-préfecture de Bayonne as the workplace, gives the Bayonne address and a 1 March 2027 application deadline, and links an official offer PDF. The PDF was verified in the related prefecture inventory review; it repeats the vacancy and points to a general ministry application form, without separate selection bases or syllabus. This is a vacancy open to civil servants and contract workers, not an examination announcement. The already registered choisir-public scraper discovers geographically explicit Iparralde vacancies from this department search. Coverage is partial because the search also includes Béarn and the scraper excludes offers without a named local workplace. The earlier Pau example remains out of scope. No separate institution scraper or examination call was added. The department page was inaccessible through the proxy at this review but was verified live on 29 December (see employmentFollowup)."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-referral-page-accessible-existing-discovery-scraper-verified",
+      "recruitmentPageReview": {
+        "url": "https://www.pyrenees-atlantiques.gouv.fr/Publications/Recrutements-Concours",
+        "httpStatus": 200,
+        "bytes": 102319,
+        "sha256": "2e9035fd338766e46738d1505694a6d558d953f90af4a9c42378625de63fc09c",
+        "robotsUrl": "https://www.pyrenees-atlantiques.gouv.fr/robots.txt",
+        "robotsHttpStatus": 404,
+        "robotsBytes": 196,
+        "robotsSha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+        "note": "The department recruitment page is now directly readable. It directs prefecture, sous-prefecture and state-service vacancies to Choisir le service public, regional concours to the Gironde prefecture and apprenticeships to pass.gouv.fr. It also links a Service Civique page and one 27 December 2024 SGAMI Sud-Ouest police-adjoints notice for the 2025 session, which is stale and not a sous-prefecture call. It publishes no separate Bayonne sous-prefecture vacancy listing or examination calendar. The robots.txt path returns HTTP 404, so no robots rules were available there."
+      },
+      "listingReview": {
+        "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+        "httpStatus": 200,
+        "bytes": 4569780,
+        "sha256": "d66877c1f1ba4102e503a0c2683544741d6cf0ee4e1544cf0d6e740edff8caec",
+        "resultCount": 214,
+        "pageCount": 11,
+        "note": "A fresh retrieval still declares 214 offers across 11 pages with 20 cards on page 1. The portal inserts per-response values, so HTML hashes are retrieval snapshots. The related République française follow-up on the same date reviewed all 11 pages and verified 214 distinct offer links; the registered choisir-public scraper consumes this listing and filters by the actual workplace."
+      },
+      "offerReview": {
+        "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-du-bureau-des-securites-reference-MINT_BA064ATA-130078/",
+        "httpStatus": 200,
+        "bytes": 216632,
+        "sha256": "a77934542622de1ebf5ddcd9c58e3f9cd8d522f62e0d5af91cf16a4782a374cc",
+        "reference": "MINT_BA064ATA-130078",
+        "title": "Chef du bureau des sécurités",
+        "employer": "Préfecture des Pyrénées Atlantiques",
+        "workplace": "Sous-préfecture de Bayonne",
+        "publishedAt": "2026-12-18",
+        "deadline": "2027-03-01",
+        "employmentNature": "Emploi ouvert aux titulaires et aux contractuels",
+        "category": "Catégorie A (cadre)",
+        "documentUrl": "https://choisirleservicepublic.gouv.fr/wp-content/uploads/pdf-offers/pdf-mint_ba064ata-130078/1798488302/chef-du-bureau-des-securites-choisir-le-service-public.pdf",
+        "documentHttpStatus": 200,
+        "documentBytes": 27129,
+        "documentPages": 4,
+        "documentSha256": "2554af9a4f13074960a9f454ef38c809cf70746df18fb1814a956b4b4c4463d4",
+        "note": "The offer page remains live and names the Préfecture des Pyrénées Atlantiques as employer and the Sous-préfecture de Bayonne as workplace, with a 1 March 2027 deadline and a current four-page official offer PDF. The PDF repeats the vacancy, confirms it is open to civil servants and contract workers, and contains no separate selection bases or syllabus. This is a job vacancy, not an examination announcement."
+      },
+      "scraperReview": {
+        "existingRecurringSourceId": "choisir-public",
+        "registeredInRecurringSources": true,
+        "focusedTests": [
+          "tests/choisir-public.test.ts",
+          "tests/iparralde-geography.test.ts"
+        ],
+        "note": "No new scraper, registration or catalogue record was added. The already registered choisir-public scraper recognizes the explicit 'Sous-préfecture de Bayonne' workplace label after the shared 2026-12-29 workplace matcher fix, so this offer and future Bayonne offers with an explicit commune label can be discovered without code changes. Coverage remains partial because the department search includes Béarn and excludes offers without a named Iparralde workplace."
+      },
+      "note": "The 2026-12-29 coverage follow-up verified that both the Bayonne sous-prefecture page and the department recruitment page are now directly accessible. The sous-prefecture page has no employment listing; the department page is only a referral to Choisir le service public. The previously recorded Bayonne vacancy MINT_BA064ATA-130078 remains live in the official department-64 search with its official PDF and is now discoverable by the existing registered choisir-public scraper. No new reusable official listing was found and no one-call scraper was added. Coverage remains partial and pending does not imply absence of vacancies or complete coverage."
     }
   },
   {
