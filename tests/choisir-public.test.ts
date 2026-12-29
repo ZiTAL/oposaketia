@@ -10,6 +10,16 @@ test('Choisir uses the actual workplace rather than employer campus descriptions
   const named=detail('Bayonne').replace('Gestionnaire administratif','Gestionnaire administratif - COMMUNE DE BAYONNE').replace('Service public','Communes');
   assert.equal(parseChoisirDetail(named,'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now)!.organization,'COMMUNE DE BAYONNE');
 });
+
+test('Choisir recognizes explicit Iparralde commune labels in the workplace field without matching street names in Béarn',()=>{
+  const workplace=(location:string)=>`<main><h1>Chef du bureau des sécurités</h1><ul><li class="ic--user"><span class="sr-only">Employeur :</span> Préfecture des Pyrénées Atlantiques</li><li class="ic--pin"><span class="sr-only">Localisation :</span> ${location}</li></ul><p>Date limite de candidature : 01/03/2027</p></main>`;
+  for(const [location,province] of [['Sous-préfecture de Bayonne','Lapurdi'],["DDTM Pyrénées-Atlantiques/ PAJSR/Education Routière-cité administrative-Centre St Pierre d'Irube",'Lapurdi'],['6 ALLEES MARINES 64100 BAYONNE','Lapurdi']]){
+    const call=parseChoisirDetail(workplace(location),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now)!;
+    assert.equal(call.province,province);assert.equal(call.deadline,'2027-03-01');assert.equal(call.location,location);
+  }
+  assert.equal(parseChoisirDetail(workplace('Avenue de Bayonne, 64000 Pau'),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now),null);
+});
+
 test('Choisir reads the full declared departmental result count and rejects repeated pages',async()=>{
   const offer=(id:string)=>`<div class="fr-card--offer"><h3><a href="/offre-emploi/${id}/">Poste</a></h3></div>`;
   const page=(ids:string[])=>`<div><input class="js-search-input" data-slug="locations" value="242" checked><label>Pyrénées Atlantiques</label></div><p class="focus-on-ajax">3 offres d'emploi trouvées</p>${ids.map(offer).join('')}<a href="${CHOISIR_LIST}page/2/">Dernière page</a>`;
