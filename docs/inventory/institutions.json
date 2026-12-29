@@ -2607,7 +2607,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "IVFren orri ofizialek Finkatuz sozietate publiko gisa identifikatzen dute. IVFren gardentasun-orriko enplegu-adierazpena IVFrena da; ez da Finkatuzen langile-deialdi eta hautaketa-agiri egiaztaturik aurkitu. Zuzeneko estaldura pending da.",
+    "note": "IVFren orri ofizialek Finkatuz sozietate publiko gisa identifikatzen dute. 2025eko kontu ofizialek Finkatuzek langileriarik ez duela adierazten dute; IVFren gardentasun-orriko enplegu-adierazpena IVFrena da; ez da Finkatuzen langile-deialdi eta hautaketa-agiri egiaztaturik aurkitu. 2026-12-29ko estaldura-jarraipenean webgunea, 2025eko kontuak, BOPVren bilaketa, IVAPen kontsulta eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren; xehetasunak `employmentFollowup` eremuan daude. Zuzeneko estaldura pending da.",
     "websiteFromDirectory": "https://ivf-fei.euskadi.eus/informacion/ivf/transparencia/webivf00-cnt/es/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/finkatze-kapitala-finkatuz-s-a/web01-a2ogafin/es/",
     "websiteDirectoryName": "Finkatze Kapitala Finkatuz, S.A.",
@@ -2626,7 +2626,100 @@
       "officialEntitySha256": "4716b8f5adcb2e138ad0dfcdbe7ec86e0faf981284489df3fbcb2d9fcba2edba",
       "ivfTransparencyUrl": "https://www.ivf-fei.euskadi.eus/informacion/ivf/transparencia/webivf00-cnt/es/",
       "ivfTransparencySha256": "11abe8e7b72124246c4818eca3702e1150ae4be512eac465c8c4af5e7a7a423f",
-      "note": "Both official pages returned HTTP 200. The Finkatuz page identifies the company as a public investment vehicle and links its statutes, but has no staff recruitment notice. The transparency page separately names IVF as the reporting entity; its employment heading says there are currently no active selection processes. This IVF statement cannot be assigned to Finkatuz or taken as proof of no vacancies. No Finkatuz staff call with official selection documents was verified, so no scraper or catalogue record was added. Direct employment coverage remains pending."
+      "note": "Both official pages returned HTTP 200. The Finkatuz page identifies the company as a public investment vehicle and links its statutes, but has no staff recruitment notice. The transparency page separately names IVF as the reporting entity; its employment heading says there are currently no active selection processes. This IVF statement cannot be assigned to Finkatuz or taken as proof of no vacancies. No Finkatuz staff call with official selection documents was verified, so no scraper or catalogue record was added. Direct employment coverage remains pending. 2026-12-29 coverage follow-up: the official 2025 annual accounts state «La Sociedad no tiene personal»; 10 BOPV search results contained no Finkatuz employment call; IVAP sponsor searches returned the generic service-unavailable page; the 9,377-record open-data feed had no Finkatuz/Finkatze/Indartuz record. Details are in employmentFollowup."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-accounts-no-staff-no-finkatuz-call-no-new-scraper",
+      "verifiedCalls": 0,
+      "officialSources": {
+        "finkatuzPage": {
+          "url": "https://www.ivf-fei.euskadi.eus/informacion/finkatuz/webivf00-cnt/es/",
+          "httpStatus": 200,
+          "bytes": 149890,
+          "sha256": "b9f7e5e26ce31ccbfb3ce5e09645422b6e1838927ea89b6fd564ac3f869f0982",
+          "note": "Snapshot hash; the page embeds the server date. The page identifies Finkatuz as a public investment vehicle and links its statutes and 2025 annual report, but publishes no staff recruitment listing or call."
+        },
+        "finkatuzEntityDirectory": {
+          "url": "https://www.euskadi.eus/entidad/finkatze-kapitala-finkatuz-s-a/web01-a2ogafin/es/",
+          "httpStatus": 200,
+          "bytes": 31172,
+          "sha256": "8af0727f37cf53877461e8a24cc9fb1807177a52eb5222333d54c3c8cef141d3",
+          "note": "Identifies Finkatze Kapitala Finkatuz, S.A. (CIF A06982250) and lists the IVF transparency page as its website; no separate employment portal or call is linked."
+        },
+        "ivfTransparencyPage": {
+          "url": "https://www.ivf-fei.euskadi.eus/informacion/ivf/transparencia/webivf00-cnt/es/",
+          "httpStatus": 200,
+          "bytes": 162155,
+          "sha256": "4e8830fb2e609d7b68efe990a745033a65d104a4214f369d7d68c0b763a56781",
+          "employmentStatement": "Actualmente no hay procesos de selección activos.",
+          "note": "The employment heading is on the IVF transparency page, which identifies IVF as the reporting entity; it cannot be assigned to Finkatuz. The page links the IVF RPT (BOPV 243/2025, 5412) and 2025 Finkatuz annual accounts. The IVF site sitemap lists only institutional/transparency pages and no employment listing."
+        },
+        "ivfRpt": {
+          "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505412a.pdf",
+          "httpStatus": 200,
+          "bytes": 239113,
+          "sha256": "0f85e8ab6021ec3ac39fca19c256e44d2bd501aede9b6a748df1eca572aeccb8",
+          "pages": 4,
+          "htmlUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505412a.shtml",
+          "htmlBytes": 34505,
+          "htmlSha256": "a4e3a84353b544e5a5e8b98cb462b257b180472eab9af7c0324b647b853e9a14",
+          "note": "Resolution of 10 December 2025 publishing the Instituto Vasco de Finanzas staffing plan (RPT). The annex covers IVF posts only and names neither Finkatuz nor Indartuz."
+        }
+      },
+      "annualAccounts2025": {
+        "url": "https://www.ivf-fei.euskadi.eus/contenidos/informacion/ab42_transparencia/es_def/adjuntos/CCAA_Finkatuz_2025.pdf",
+        "httpStatus": 200,
+        "bytes": 7460347,
+        "sha256": "766abecf233246ec64baf002e492095053694340894cc00ed9b4eaed1bf6a54e",
+        "pages": 69,
+        "quote": "La Sociedad no tiene personal.",
+        "sections": [
+          "Nota 14. Administradores y alta dirección",
+          "Informe de Gestión 2025, apartado 2. Personal"
+        ],
+        "note": "Official annual accounts for the year ended 31 December 2025 state that the company has no staff. This is material evidence about the company's current staffing, but it is not proof that no future call or vacancy can arise and no catalogue record was created."
+      },
+      "bopvReview": {
+        "searchUrl": "https://www.euskadi.eus/p43aBOPVWebWar/realizarBusquedaAvanzada.do?submit=cargar",
+        "query": "textoDisposicion=Finkatuz",
+        "httpStatus": 200,
+        "bytes": 53331,
+        "sha256": "1f5a3fdf329d52110bfe2e70ca8880f81e8fc4c4af8d3b021be94d0f62be4d85",
+        "results": 10,
+        "targetEmploymentCalls": 0,
+        "note": "Full-text BOPV search returned 10 notices, all legislative or financial: Decrees 124/2021 (company creation), 184/2021 (2021 budget), 121/2022, 149/2022 and 166/2023 (capital increases/statute changes), 48/2026 (capital increase), Law 19/2023 (IVF regulation), and budget/tax laws 13/2019, 1/2024 and 5/2025. No employment call, selection bases or deadline was found."
+      },
+      "officialEmploymentSources": {
+        "ivapQueries": [
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.FINKATZE+KAPITALA+FINKATUZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150457,
+            "sha256": "a52cf87e29b696bab4224a3b855fcec3c6f5ab4599e39e80b8dc4b1e3e80a517",
+            "result": "generic-service-unavailable-page"
+          },
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.FINKATUZ;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150435,
+            "sha256": "776eae2054120c77bd3fb4f7f256d66411a4f2f3f4d4e2ef7874743e99d5cc1f",
+            "result": "generic-service-unavailable-page"
+          }
+        ],
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataFinkatuzRecords": 0,
+        "openDataIvfRecords": 22,
+        "existingRecurringSources": [
+          "euskadi"
+        ],
+        "note": "IVAP sponsor queries returned the generic service-unavailable page, not an explicit no-results message, so they were not counted as empty results. The open-data feed contains 22 Instituto Vasco de Finanzas records (latest 11/06/2026-01/07/2026, closed) and no Finkatuz, Finkatze or Indartuz record; IVF calls are not attributed to Finkatuz. The feed is already consumed by the registered euskadi scraper."
+      },
+      "note": "2026-12-29 coverage follow-up reviewed the Finkatuz page, official entity directory, IVF transparency page and sitemap, IVF RPT, 2025 Finkatuz annual accounts, BOPV full-text search, IVAP sponsor queries and the Euskadi public-employment open-data feed. The official 2025 accounts state that Finkatuz has no staff; no Finkatuz employment call or selection document was verified. No reusable Finkatuz employment listing exists to automate: the transparency employment statement belongs to IVF, the RPT lists IVF posts only, BOPV search has no call, and the open-data feed has no Finkatuz record (future feed calls would be handled by the existing euskadi scraper). No scraper, focused test, registration or catalogue record was added. Coverage remains pending; this review does not prove absence of future vacancies or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
