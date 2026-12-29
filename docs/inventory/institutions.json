@@ -8087,7 +8087,7 @@
     "province": "Navarra",
     "reportLine": 45,
     "status": "pending",
-    "note": "Webgune ofizialeko 'Trabaja con nosotros' orriak CV orokorrak jasotzen ditu, deialdi zehatzik gabe. Gardentasun-orriak CPENen eskaintza partekatuetara eramaten du; berrikusitako orrietan ez da Salinas de Navarraren deialdi zehatzik haren hautaketa-agiriekin batera egiaztatu. Enplegu-estaldura egiaztatzeko dago.",
+    "note": "2026-12-29an webgune ofiziala, gardentasun-orria, 2026ko plantilla-xlsxa, CPENen enplegu-atari partekatua eta BONeko 2020-2026ko sumarioak berrikusi dira. Webguneak CV orokorra baino ez du eta robots.txt-ek bilketa automatikoa debekatzen du; gardentasun-orriak CPENen atari partekatura eramaten du, non ez den Salinasen eskaintzarik (15 aktibo, 0 Salinas). 2026ko urriko plantillak 88 langile ditu (79 mugagabe, 9 behin-behineko). Ez da Salinas de Navarraren deialdi edo oinarri ofizialik egiaztatu, BONen 1.916 sumarioetan ere ez. `cpen` scraper erregistratuak atari partekatua estaltzen du; ez da scraper edo fitxa berririk gehitu. Estaldura partziala da.",
     "websiteFromDirectory": "https://saldosa.com/ley-de-transparencia/",
     "websiteDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas",
     "websiteDirectoryName": "SALINAS DE NAVARRA, S.A.",
@@ -8100,6 +8100,100 @@
       "transparencyUrl": "https://www.saldosa.com/ley-de-transparencia/",
       "sharedOffersUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo/ofertas-laborales",
       "note": "Bi orri ofizialek eta CPENen eskaintza partekatuen orriak HTTP 200 itzuli dute. 'Trabaja con nosotros' orrian izena, posta, mezua eta curriculuma bidaltzeko formulario orokorra dago, baina ez lanpostu edo hautaketa-agiri zehatzik. Gardentasun-orriko 'Procesos de selección' atalak CPENen 'Únete a nuestro equipo' orrira eramaten du. CPENen eskaintzen orriko HTMLan Salinas izena nabigazioko erakunde-zerrendan bakarrik ageri da; ezin da hortik Salinasen deialdirik edo eskaintzarik eza ondorioztatu. Ez da scraper edo fitxarik gehitu."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-site-robots-blocked-shared-cpen-listing-covered-no-verified-call",
+      "officialSite": {
+        "homepageUrl": "https://www.saldosa.com/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 238748,
+        "homepageSha256": "ee014276ab4de779ef08f78cde43dea6928831bda68ba57319cbdf3388bfcce9",
+        "employmentUrl": "https://www.saldosa.com/trabaja-con-nosotros/",
+        "employmentHttpStatus": 200,
+        "employmentBytes": 231305,
+        "employmentSha256": "1ff4ed51c09092f2bbc7c5239fdb94ac383570227f3f93c88aa2bba4014e75b0",
+        "transparencyUrl": "https://www.saldosa.com/ley-de-transparencia/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 277818,
+        "transparencySha256": "d295e28eae385c8b6c523de212f27477f49b391f85608d798f15b57e1df64795",
+        "robotsUrl": "https://www.saldosa.com/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 194,
+        "robotsSha256": "4054601403da390ff959325768c179a73ec8618a6e820e859b2506b0b1832fcc",
+        "robotsResult": "User-agent: * Disallow: / eta Crawl-delay: 300; Googlebot, bingbot eta msnbot eragileentzat soilik baimenduta. Honek eragozten du webgunearen kontsulta errepikakorra robots arauak errespetatzen dituen OfficialClient bezeroarekin.",
+        "aliasUrl": "https://www.salinasdenavarra.es/",
+        "aliasResult": "https://www.saldosa.com/ helbidera birbideratzen du eta snapshot bera itzultzen du.",
+        "pagesApiTotal": 27,
+        "postsTotal": 0,
+        "note": "Trabaja con nosotros orriak izena, posta, mezua eta curriculuma bidaltzeko formulario orokorra baino ez du; ez dago lanpostu, deialdi, oinarri, eperik edo hautaketa-agiririk. Webgunearen 27 orri eta 0 post publikoei esker ez da enplegu-zerrenda bereizirik aurkitu. robots.txt fitxategiak ez du bilketa errepikakorrik baimentzen."
+      },
+      "staffingDocument": {
+        "url": "https://www.saldosa.com/wp-content/uploads/2026/10/TRANSPARENCIA-INFORMACION-PLANTILLA-salinas.xlsx",
+        "httpStatus": 200,
+        "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "bytes": 29360,
+        "sha256": "29ce0047936545a7abcf45554dcdf0c9a9808f106c1e757c02a21cf143c78ed3",
+        "previousReviewUrl": "https://www.saldosa.com/wp-content/uploads/2024/07/TRANSPARENCIA-INFORMACION-PLANTILLA-salinas.xlsx",
+        "previousSha256": "fe397f0ca5467ddec12da73db39fab9efde4442e72c4e9796b3563422ea1e86a",
+        "note": "2026-10-06an igoa, aurreko 2024ko uztailako bertsioa baino berriagoa. 88 langile ditu (6 emakume, 82 gizon), denak laboral, 79 kontratu mugagabe (6/73) eta 9 behin-behineko (0/9); 2024ko bertsioak 89 langile (6/83) eta 14 behin-behineko zituen. Plantillaren adierazpena da, ez hautaketa-deialdia, eta ez du lanpostu-hutsik edo deialdirik frogatzen."
+      },
+      "cpenSharedListing": {
+        "jobsListingUrl": "https://empleo.sociedadespublicasdenavarra.es/jobs/",
+        "httpStatus": 200,
+        "pagesChecked": 3,
+        "currentOfferCount": 15,
+        "currentSalinasOffers": 0,
+        "pageSnapshots": [
+          {
+            "url": "https://empleo.sociedadespublicasdenavarra.es/jobs/",
+            "bytes": 19891,
+            "sha256": "e7f4195620f4e02ed29077dfc6770000f644e96ab797558c80ea1b9ed31c8ba7",
+            "cards": 10
+          },
+          {
+            "url": "https://empleo.sociedadespublicasdenavarra.es/jobs/?page=2",
+            "bytes": 14285,
+            "sha256": "95bf165a616842dca8ffeff546cc876c8bbb90cbb37665959f41fd208dd14825",
+            "cards": 5
+          },
+          {
+            "url": "https://empleo.sociedadespublicasdenavarra.es/jobs/?page=3",
+            "bytes": 8233,
+            "sha256": "91d527149a2493abbbbf96dc1aa732f0da88de41350ee4cc06d7fe95f2f91faa",
+            "cards": 0
+          }
+        ],
+        "siteFilterOptions": 14,
+        "salinasInSiteFilter": false,
+        "robotsUrl": "https://empleo.sociedadespublicasdenavarra.es/robots.txt",
+        "robotsBytes": 130,
+        "robotsSha256": "5e6e8229b086f04dc55886bfc462d904dbc00eec2d6cef38f779815e1425b79d",
+        "robotsResult": "User-agent: * Disallow: /admin; enplegu-bideak baimenduta.",
+        "sharedPageUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo",
+        "sharedPageSha256": "5686ca6d48e5accdcfcc98a69ff52e3db7784953247d0e5ad71ad14820b77f65",
+        "oldOffersUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo/ofertas-laborales",
+        "oldOffersSha256": "ab7f40ad40871605533923cb039e84a91e1f3c5488162638de0e355412744fea",
+        "entityPageUrl": "https://www.sociedadespublicasdenavarra.es/es/sociedades-publicas/salinas-de-navarra",
+        "entityPageSha256": "db9725d378b9f16b86014bff178d976b3c3c6bded80411571c824ec956f2a4c9",
+        "existingRecurringSourceId": "cpen",
+        "existingScraper": "scripts/scrapers/cpen.ts",
+        "existingRegistration": "scripts/recurring-sources.ts",
+        "note": "CPENen enplegu-atari partekatuak 15 eskaintza aktibo zituen hiru orrialdeetan eta bat ere ez Salinas de Navarra gisa. Atariko site_id iragazkiak 14 erakunde ditu eta Salinas de Navarra ez dago horien artean. CSRF tokenak eskaeraz eskaera aldatzen direnez, orrien SHA-256 balioak snapshotak dira. CPENen orri zaharra ez da eskaintza-zerrenda erabilgarria (testu informatiboa baino ez du), eta Salinasen erakunde-fitxak ez du enplegu-atalik. Lehendik erregistratutako cpen scraperrak atari partekatua estaltzen du; ez da scraper berririk gehitu."
+      },
+      "bonCheck": {
+        "indexUrl": "https://bon.navarra.es/es/indice-boletines",
+        "indexSha256": "22d810b8c76ef77d27bf1d59db310243857f706cff571a1246c4abfe32a7ce3b",
+        "robotsUrl": "https://bon.navarra.es/robots.txt",
+        "robotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
+        "robotsResult": "/es/busquedas? eta beste kontsulta-bide batzuk baztertzen ditu; indizea, hilabete-mapak, sumarioak eta oharrak baimenduta daude.",
+        "yearsChecked": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+        "bulletinSummariesChecked": 1916,
+        "salinasDeNavarraMatches": 0,
+        "note": "2020-2026ko hilabete-mapa ofizialetatik bildu eta berrikusi ziren 1.916 boletin-sumario (2020-2024: 1.396; 2025-2026: 520). Ez da Salinas de Navarra edo saldosa aipamenik aurkitu; BONeko bilatzailearen kontsulta-bideak ez ziren erabili robots.txt-ek baztertzen dituelako."
+      },
+      "existingListingsNote": "CPENen enplegu-atari partekatua lehendik cpen scraper erregistratuak estaltzen du, eta etorkizunean bertan Salinas de Navarraren eskaintza argitaratzen bada kodea aldatu gabe aurkitu ahalko luke. Hala ere, atariko site_id iragazkiak ez du Salinas de Navarra zerrendatzen, eta egun 15 eskaintza aktiboen artean ez dago Salinasenik. Ez da scraper berririk, proba fokuraturik, erregistrorik edo katalogo-fitxarik gehitu; webgune propioa robots bidez itxita dago eta deialdi-zerrenda propiorik ez du. Estaldura partziala da.",
+      "note": "2026-12-29ko estaldura-jarraipenean Salinas de Navarraren webgune ofiziala, gardentasun-orria, 2026ko plantilla-xlsxa, CPENen enplegu-atari partekatua eta BONeko 2020-2026ko sumarioak berrikusi ziren. Ez da benetako hautaketa-deialdi edo oinarri ofizialik egiaztatu, ezta eperik, baldintzarik edo temarik ere. 2026ko urriko plantillak 88 langile ditu (79 mugagabe, 9 behin-behineko), aurreko 2024ko bertsioak 89 zituen bitartean, baina hori ez da deialdia. Webgune propioak ez du enplegu-zerrendarik eta robots.txt fitxategiak bilketa automatikoa debekatzen du; CPENen atari partekatuak ez du Salinasen eskaintzarik eta lehendik cpen scraperrak estaltzen du. Ez da scraper, proba, erregistro edo katalogo-fitxarik gehitu; pending egoerak ez du lanpostu-hutsik eza ezta estaldura osoa adierazten."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
