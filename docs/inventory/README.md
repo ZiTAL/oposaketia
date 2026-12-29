@@ -4804,6 +4804,46 @@ dago eta ez da sarbide irekiko hautaketa; ez da fitxarik edo scraper-rik gehitu.
 Erakundea `pending` dago oraindik, berrikuspen honek ez baitu deialdi guztien
 estaldura edo eskaintzarik eza frogatzen.
 
+2026-12-29ko estaldura-jarraipenean [AVCren webgune ofiziala](https://www.competencia.euskadi.eus/inicio/),
+[euskarazko bertsioa](https://www.competencia.euskadi.eus/hasiera/),
+[gardentasun-ataria](https://www.competencia.euskadi.eus/avc/portal-de-transparencia/webavc00-container/es/),
+[egitura-orria](https://www.competencia.euskadi.eus/webavc00-container/es/contenidos/informacion/avc_egitura/es_def/index.shtml),
+sitemapa eta robots.txt, [IVAPen enplegu-ataria](https://www.ivap.euskadi.eus/empleo-ivap/) eta
+[Euskadiko enplegu publikoko datu irekien feeda](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+berrikusi ziren. Webguneak, gardentasun-atariak eta sitemapak ez dute enplegu,
+lanpostu-hutsen edo hautaketa-prozesuen ataririk erakusten; egitura-orriak 17
+lanpostuko plantilla baino ez du zerrendatzen. Datu irekien feedak 9.377
+erregistro ditu eta ez dago AVC aipatzen duenik. IVAPeko bilatzailearen
+kontsultak emaitza-hutsik gabeko orria itzuli zuen behin, baina beste batean
+zerbitzu ez-eskurako orri generikoa, beraz ez da egonkorra.
+
+Berrikuspen berean 2025-10etik 2026-12ra bitarteko BOPVko 315 boletín-sumario
+ofizialak aztertu ziren. 2026an ez da AVCren enplegu-deialdi berririk aurkitu;
+2026ko oharrak dirulaguntza, beka eta premioei buruzkoak dira (adibidez
+[2026/04930 becaren ebazpena](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2604930a.shtml)),
+ez Autoridades y Personal ataleko deialdiak. 2026-09-30etik 2026-12-29ra
+bitarteko 90 egunetako 62 boletín-sumarioetan AVCren ohar bakarra bekaren
+ebazpena da. 2025eko izendapen askeko deialdi historikoa eta haren ebazpena
+dagoeneko berrikusita zeuden eta ez dira sarbide irekiko hautaketa.
+
+Hala ere, BOPVren hileroko egutegiak eta sumarioak berrerabilgarriak dira
+etorkizuneko erakundearen berariazko deialdietarako. Horregatik [`avc`
+scraperra](scripts/scrapers/avc.ts) gehitu da: azken 90 egunetako BOPVko
+egutegiak eta sumarioak irakurtzen ditu, Autoridades y Personal atalean
+Autoridad Vasca de la Competencia / Lehiaren Euskal Agintaritza izenburua eta
+testua duten deialdiak bakarrik hautatzen ditu, izendapenak, ceseak, ebazpenak,
+emaitzak, becak, premioak eta dirulaguntzak baztertzen ditu, eta argitalpen
+ofiziala eta PDFa lotzen ditu. [`scripts/recurring-sources.ts`](scripts/recurring-sources.ts)
+fitxategian erregistratuta dago, [`scripts/scrape.ts`](scripts/scrape.ts)
+fitxategian konektatuta, [`scripts/sources.ts`](scripts/sources.ts) fitxategian
+deskribatuta, eta bere proba fokuatuak [`tests/avc.test.ts`](tests/avc.test.ts)
+fitxategian daude. Ez du plazorik, baldintzarik, plaza-kopururik ez temarik
+asmatzen. Estaldura partziala da: 90 egunetatik kanpoko oharrak, AVCren
+webgunean edo beste kanal batzuetan bakarrik argitaratutakoak eta AVCren
+izenburuan ez duten Administrazio Orokorraren OPE orokorrak ez dira
+automatikoki estaltzen. Erakundea `connected-partial` egoeran jartzen da, baina
+horrek ez du lanpostu-hutsik eza ezta enplegu-estaldura osoa adierazten.
+
 ## Gogora: enplegu-iturrien berrikuspena
 
 2026-11-26an [Gogoraren gardentasun-orria](https://www.gogora.euskadi.eus/transparencia-gogora/webgog00-transgog/es/)

@@ -422,8 +422,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 21,
-    "status": "pending",
-    "note": "Erakunde autonomoaren egitura eta BOPVko 2025eko izendapen askeko deialdi historikoa egiaztatu dira. Karrerako langileentzako hornidura itxia da; sarbide irekiko deialdien zuzeneko estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "2025eko BOPVko izendapen askeko deialdi historikoa eta haren ebazpena egiaztatu dira; 2026-12-29ko jarraipenean BOPVren sumario ofizialen indizean oinarritutako `avc` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako. Estaldura partziala da: Administrazio Orokorraren OPE orokorrak ez dira erakunde honi esleitzen.",
     "websiteFromDirectory": "https://competencia.euskadi.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/autoridad-vasca-de-la-competencia/web01-a2ogafin/es/",
     "websiteDirectoryName": "Autoridad Vasca de la Competencia",
@@ -454,6 +454,112 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "website-verified",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "avc"
+    ],
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "bopv-summary-listing-connected-no-current-call",
+      "officialSite": {
+        "homepageUrl": "https://www.competencia.euskadi.eus/inicio/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 40807,
+        "homepageSha256": "9f007ad0d425a4c1d32dd70eabeea69a5c6a638189d43c0a3a23364c7c9cff49",
+        "basqueHomepageUrl": "https://www.competencia.euskadi.eus/hasiera/",
+        "basqueHomepageBytes": 40218,
+        "basqueHomepageSha256": "12577c8f2bd34f107d30f2acbb97bd801fd3385eff3b42952ae27009d7840879",
+        "transparencyUrl": "https://www.competencia.euskadi.eus/avc/portal-de-transparencia/webavc00-container/es/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 171320,
+        "transparencySha256": "e2ff7e1ba52e33c19985cd8d8b4f217b29c8ca318876191fad3e0f09b67dcd39",
+        "structureUrl": "https://www.competencia.euskadi.eus/webavc00-container/es/contenidos/informacion/avc_egitura/es_def/index.shtml",
+        "sitemapUrl": "https://www.competencia.euskadi.eus/sitemap.xml",
+        "sitemapBytes": 556,
+        "sitemapSha256": "c31687cf82db6502981bd3b33ce751bab7c9cd806c8c0af65eb17225cd917d60",
+        "robotsUrl": "https://www.competencia.euskadi.eus/robots.txt",
+        "robotsBytes": 34192,
+        "robotsSha256": "5a91786eb37d1c83f1db0e5f78f68fa8c327d3742bcf6cff0158a91efc2f5462",
+        "employmentListingUrls": 0,
+        "note": "Webgunea, euskarazko bertsioa, gardentasun-ataria, egitura-orria, sitemapa eta robots.txt berrikusi ziren. Egitura-orriak 17 lanpostuko plantilla zerrendatzen du, ez lanpostu-hutsen zerrenda; webguneak eta gardentasun-atariak ez dute enplegu, lanpostu-hutsen, hautaketa-prozesuen edo bolsen ataririk, eta sitemapak ez du horrelako URLrik."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.AUTORIDAD%20VASCA%20DE%20LA%20COMPETENCIA;pp:r01PageSize.50,r01NavBarBlockSize.10;",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 151708,
+        "ivapQuerySha256": "62a4655d48e6c94c772e7803fd99c04f536d29a69aa81cb241753e172da3fb40",
+        "ivapQueryResult": "IVAPeko bilatzaileak emaitza-hutsik gabeko orria itzuli zuen behin (Su búsqueda no ha obtenido ningún resultado); beste kontsulta batean zerbitzu ez-eskurako orri generikoa itzuli zuen (Lo sentimos), beraz ez da emaitza-hutsik edo deialdirik modu egonkorrean balioztatzen.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataAvcRecords": 0,
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap",
+          "gobierno-vasco"
+        ],
+        "note": "Dagoeneko erregistratutako euskadi scraperrak datu-multzo ofizial osoa irakurtzen du, baina 9.377 erregistroetan ez dago Autoridad Vasca de la Competencia aipatzen duenik. IVAPen eta Euskadiko enplegu publikoko atarien ope orokorrak Administrazio Orokorra eta erakunde autonomoak hartzen ditu, baina ez dago AVCri esleitutako plaza eta oinarrien parerik egiaztatuta; IVAPen kontsulta ez da egonkorra."
+      },
+      "bopvListing": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23900,
+        "calendarSha256": "1c9219aa760fc528a589c0069cc6e6438ca1e544719ad39df0b12a02b875b6bd",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "advancedSearchUrl": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2",
+        "searchText": "Autoridad Vasca de la Competencia",
+        "searchSection": "AUTORIDADES Y PERSONAL",
+        "recentBulletinsChecked": 62,
+        "recentRange": [
+          "2026-09-30",
+          "2026-12-29"
+        ],
+        "recentAvcEmploymentCalls": 0,
+        "recentAvcNotices": [
+          {
+            "reference": "2026/04930",
+            "title": "RESOLUCIÓN de 5 de noviembre de 2026, de la presidenta de la Autoridad Vasca de la Competencia, por la que se concede una beca de formación en ámbitos de actuación de la Autoridad Vasca de la Competencia.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2604930a.shtml",
+            "role": "non-employment-scholarship-award"
+          }
+        ],
+        "officialHistoricalNotices": [
+          {
+            "reference": "2025/04342",
+            "title": "RESOLUCIÓN de 6 de octubre de 2025, de la presidenta de la Autoridad Vasca de la Competencia, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a general de la Autoridad Vasca de la Competencia.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/10/2504342a.shtml",
+            "httpStatus": 200,
+            "bytes": 41217,
+            "sha256": "d821d34f08e6e697877e5db6ea28dafecf6a3ff3886eec5620d29639665c9a66",
+            "role": "historical-restricted-call-already-reviewed"
+          },
+          {
+            "reference": "2025/05480",
+            "title": "RESOLUCIÓN de 11 de diciembre de 2025, de la presidenta de la Autoridad Vasca de la Competencia, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a general de la Autoridad Vasca de la Competencia.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505480a.shtml",
+            "httpStatus": 200,
+            "bytes": 33077,
+            "sha256": "74d4c9e9c1f960ad079ed98d3a8c5a7648f788f5951eddc5d789c30b4522b7b5",
+            "role": "historical-resolution-already-reviewed"
+          }
+        ],
+        "note": "2025-10etik 2026-12ra bitarteko BOPVko 315 boletín-sumario ofizialak berrikusi ziren: 2026an ez da AVCren enplegu-deialdi berririk aurkitu; 2026ko oharrak dirulaguntza, beka eta premioei buruzkoak dira (adibidez 2026/0221 eta 2026/04930 bekaren ingurukoak), ez Autoridades y Personal ataleko enplegu-deialdiak. 2026-09-30etik 2026-12-29ra bitarteko 90 egunetako 62 boletín-sumarioetan AVCren ohar bakarra bekaren ebazpena da; ez dago enplegu-deialdirik. BOPVren hileroko egutegietan eta sumarioetan oinarritutako etorkizuneko deialdiak automatikoki aurkitzeko balio du."
+      },
+      "scraper": {
+        "id": "avc",
+        "file": "scripts/scrapers/avc.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/avc.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Scraperrak BOPVren hileroko egutegiak eta sumarioak irakurtzen ditu azken 90 egunetan, Autoridades y Personal ataleko Autoridad Vasca de la Competencia / Lehiaren Euskal Agintaritza izenburua eta testua duten deialdiak bakarrik hautatzen ditu, izendapenak, ceseak, ebazpenak, emaitzak, becak, premioak, dirulaguntzak eta laguntzak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu. Ez du plazo erlatiborik data absolutura bihurtzen ez eta baldintza, plaza-kopuru edo temaririk asmatzen. Ez ditu estaltzen 90 egunetatik kanpoko oharrak, AVCren webgunean edo beste kanal batzuetan bakarrik argitaratutakoak, ezta Administrazio Orokorraren OPE orokorrak ere (horietako deialdiek ez dute AVC izenburuan eta ez zaizkio erakunde honi esleitzen)."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean AVCren webgune ofiziala, gardentasun-ataria, egitura-orria, sitemapa, robots.txt, IVAPen enplegu-ataria eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren. Ez zen enplegu-zerrenda propiorik, deialdi berririk ez AVCri esleitutako OPE orokor-ilararik aurkitu. BOPVren egutegi-sumario ofizialak berrikusita, 2026an ez da enplegu-deialdi berririk ageri; 2025eko izendapen askeko deialdi historikoa eta haren ebazpena baino ez dira enplegu-oharrak, eta 2026ko beste oharrak dirulaguntza, beka eta premioak dira. BOPVren sumario-egutegietatik abiatzen den `avc` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako, baina estaldura partziala da: OPE orokorrak eta beste kanal batzuetan bakarrik argitaratutako deialdiak ez dira automatikoki estaltzen."
     }
   },
   {
