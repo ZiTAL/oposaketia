@@ -289,13 +289,16 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 21,
-    "status": "pending",
-    "note": "2026ko BOPVko izendapen askeko prozesu historikoa eta ebazpena egiaztatu dira. Karrerako langileentzako hornidura da, ez sarbide irekiko hautaketa; zuzeneko enplegu-estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "2026ko BOPVko izendapen askeko prozesu historikoa eta ebazpena egiaztatu dira; 2026-12-29ko jarraipenean BOPVren sumario ofizialen indizean oinarritutako `kontsumobide` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako. Estaldura partziala da: Administrazio Orokorraren OPE orokorrak ez dira erakunde honi esleitzen.",
     "websiteFromDirectory": "https://kontsumobide.euskadi.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/kontsumobide-instituto-vasco-de-consumo/web01-a2ogafin/es/",
     "websiteDirectoryName": "Kontsumobide-Instituto Vasco de Consumo",
     "websiteDirectoryCheckedAt": "2026-11-20T13:59:16.566Z",
     "websiteDirectoryStatus": "verified",
+    "sourceIds": [
+      "kontsumobide"
+    ],
     "employmentDiscovery": {
       "status": "no-link-found",
       "checkedAt": "2026-11-19T08:26:52.253Z",
@@ -309,6 +312,96 @@
       "officialCallUrl": "https://www.euskadi.eus/bopv2/datos/2026/02/2600622a.pdf",
       "officialResolutionUrl": "https://www.euskadi.eus/bopv2/datos/2026/03/2601369a.shtml",
       "note": "BOPV 28/2026ko 622 ebazpenak Kontsumobideren 520010 kodeko 107 dotazioko goi-kargudunaren idazkari lanpostua izendapen askearen bidez iragarri zuen, karrerako funtzionarioentzat. Eskaerak argitalpenaren biharamunetik 15 egun baliodunetan aurkeztekoak ziren. BOPV 60/2026ko 1369 ebazpenak lanpostua esleitu zuen, 2026-03-25etik aurrerako ondorioekin. Prozesua itxita dago eta ez da sarbide irekiko hautaketa; ez da fitxarik inportatu. IVAPen atari orokorrak erakunde autonomoak aipatzen ditu, baina ez du Kontsumobideren sarbide irekiko deialdi eta oinarrien pare egiaztaturik eman. Berrikuspen honek ez du deialdi guztien estaldura edo eskaintzarik eza frogatzen."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "bopv-summary-listing-connected-no-current-call",
+      "officialSite": {
+        "homepageUrl": "https://www.kontsumobide.euskadi.eus/inicio/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 164807,
+        "homepageSha256": "01debe6da7bbbc2a30ee1668148deebe0e24883181fd91f5fb6874b598d25d2f",
+        "transparencyUrl": "https://www.kontsumobide.euskadi.eus/kb2-transparencia/webkon01-contmult/es/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 225910,
+        "transparencySha256": "ad891957bd1bd1a66cd3073c3470041f4a4bafa47112a81e1ea4d4ac4845b052",
+        "sitemapUrl": "https://www.kontsumobide.euskadi.eus/sitemap.xml",
+        "robotsUrl": "https://www.kontsumobide.euskadi.eus/robots.txt",
+        "robotsBytes": 34193,
+        "robotsSha256": "69e1629438e162d4b0042b070e84aa89ccde55a4df2d8f6e665976b7c7e50d43",
+        "employmentListingUrls": 0,
+        "note": "Sitemapak, hasierako orriak eta gardentasun-orriak ez dute enplegu, lanpostu-hutsen, hautaketa-prozesuen edo bolsen ataririk erakusten. Gardentasun-orriak aurrekontuak, convenioak, subentzioak, organigrama eta memoriak biltzen ditu; ez du hautaketarako deialdi-zerrendarik."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryErrorUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.KONTSUMOBIDE,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 150470,
+        "ivapQuerySha256": "8608a21d7e40c6a20123b03ccdef0da3cede4676c7964213c77370a91901d46e",
+        "ivapQueryResult": "IVAPeko bilatzaileak zerbitzu ez-eskurako orri generikoa itzuli zuen (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado); ez da emaitza hutsik edo deialdirik balioztatzen.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataKontsumobideRecords": 0,
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap",
+          "gobierno-vasco"
+        ],
+        "note": "Dagoeneko erregistratutako euskadi scraperrak datu-multzo ofizial osoa irakurtzen du, baina 9.377 erregistroetan ez dago Kontsumobide aipatzen duenik. IVAPen eta Euskadiko enplegu publikoko atarien ope orokorrak Administrazio Orokorra eta erakunde autonomoak hartzen ditu, baina ez dago Kontsumobideri esleitutako plaza eta oinarrien parerik egiaztatuta."
+      },
+      "bopvListing": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23900,
+        "calendarSha256": "1c9219aa760fc528a589c0069cc6e6438ca1e544719ad39df0b12a02b875b6bd",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "advancedSearchUrl": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2",
+        "searchText": "Kontsumobide",
+        "searchSection": "AUTORIDADES Y PERSONAL",
+        "searchResultCount": 29,
+        "recentBulletinsChecked": 62,
+        "recentRange": [
+          "2026-09-30",
+          "2026-12-29"
+        ],
+        "recentKontsumobideCalls": 0,
+        "officialHistoricalNotices": [
+          {
+            "reference": "2026/01369",
+            "title": "RESOLUCIÓN de 23 de marzo de 2026, de la directora de Kontsumobide-Instituto Vasco de Consumo, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/03/2601369a.shtml",
+            "httpStatus": 200,
+            "bytes": 32995,
+            "sha256": "54bf9ff90326f1308fd6f86efc13a0ec7d291202305ec6fa267d7fa74bbb7c25",
+            "role": "historical-resolution-already-reviewed"
+          },
+          {
+            "reference": "2026/00622",
+            "title": "RESOLUCIÓN de 28 de enero de 2026, de la directora de Kontsumobide-Instituto Vasco de Consumo, por la que se anuncia convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo secretaria/o de alto cargo.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/02/2600622a.shtml",
+            "httpStatus": 200,
+            "bytes": 40375,
+            "sha256": "ee8262bb307f4e1ed1c01834174cbb18c3a2cce16dfcdab4891faacac58adfbe",
+            "role": "historical-restricted-call-already-reviewed"
+          }
+        ],
+        "note": "BOPVren bilatzaile ofizialak Kontsumobide izenburuan eta Autoridades y Personal atalean 29 ohar historiko zerrendatzen ditu; 2026ko bi oharrak lehendik berrikusitako izendapen askeko deialdia eta haren ebazpena dira. 2026-09-30etik 2026-12-29ra bitarteko 90 eguneko 62 boletin-sumario ofizialak berrikusi dira eta ez da Kontsumobide berariazko deialdirik ageri. BOPVren hileroko egutegietan eta sumarioetan oinarritutako etorkizuneko deialdiak automatikoki aurkitzeko balio du."
+      },
+      "scraper": {
+        "id": "kontsumobide",
+        "file": "scripts/scrapers/kontsumobide.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/kontsumobide.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Scraperrak BOPVren hileroko egutegiak eta sumarioak irakurtzen ditu azken 90 egunetan, Autoridades y Personal ataleko Kontsumobide-Instituto Vasco de Consumo izenburua eta testua duten deialdiak bakarrik hautatzen ditu, izendapenak, ceseak, ebazpenak, emaitzak eta dirulaguntzak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu. Ez du plazo erlatiborik data absolutura bihurtzen ez eta baldintza, plaza-kopuru edo temaririk asmatzen. Ez ditu estaltzen 90 egunetatik kanpoko oharrak, Kontsumobideren webgunean edo beste kanal batzuetan bakarrik argitaratutakoak, ezta Administrazio Orokorraren OPE orokorrak ere (horietako deialdiek ez dute Kontsumobide izenburuan eta ez zaizkio erakunde honi esleitzen)."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean Kontsumobideren webgune ofiziala, gardentasun-orria, sitemapa, robots.txt, IVAPen enplegu-ataria eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren. Ez zen enplegu-zerrenda propiorik, deialdi berririk ez Kontsumobideri esleitutako OPE orokor-ilararik aurkitu. BOPVren bilatzaile eta egutegi-sumario ofizialak berrikusita, 2026ko bi ohar historikoak baino ez dira ageri (jada berrikusitako izendapen askeko deialdia eta ebazpena); azken 90 egunetan ez dago Kontsumobideren deialdirik. BOPVren sumario-egutegietatik abiatzen den `kontsumobide` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako, baina estaldura partziala da: OPE orokorrak eta beste kanal batzuetan bakarrik argitaratutako deialdiak ez dira automatikoki estaltzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

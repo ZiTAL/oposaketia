@@ -4748,6 +4748,44 @@ itxi hori ez da sarbide irekiko hautaketa-deialdi gisa inportatu. Kontsumobide
 `pending` dago oraindik: berrikuspenak ez du erakundearen deialdi guztien
 estaldura edo eskaintzarik eza frogatzen, eta ez da scraper-rik gehitu.
 
+2026-12-29ko estaldura-jarraipenean [Kontsumobideren webgune ofiziala](https://www.kontsumobide.euskadi.eus/inicio/),
+[gardentasun-orria](https://www.kontsumobide.euskadi.eus/kb2-transparencia/webkon01-contmult/es/),
+sitemapa eta robots.txt, [IVAPen enplegu-ataria](https://www.ivap.euskadi.eus/empleo-ivap/) eta
+[Euskadiko enplegu publikoko datu irekien feeda](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+berrikusi ziren. Webgune ofizialak eta gardentasun-orriak ez dute enplegu,
+lanpostu-hutsen edo hautaketa-prozesuen ataririk erakusten. Datu irekien feedak
+9.377 erregistro ditu eta ez dago Kontsumobide aipatzen duenik; IVAPeko
+bilatzailearen `r01kQry` kontsultak zerbitzu ez-eskurako orri generikoa itzuli
+zuen, ez emaitza hutsik. OPE orokorrak Administrazio Orokorra eta erakunde
+autonomoak hartzen ditu, baina ez da Kontsumobideri esleitutako plaza eta
+oinarrien parerik egiaztatu.
+
+Berrikuspen berean [BOPVren bilatzaile ofizialak](https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2)
+Kontsumobide izenburuan eta Autoridades y Personal atalean 29 ohar historiko
+zerrendatzen ditu; 2026ko biak lehendik berrikusitako izendapen askeko deialdia
+([BOPV 2600622a](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/02/2600622a.shtml))
+eta haren ebazpena ([BOPV 2601369a](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/03/2601369a.shtml))
+dira. 2026-09-30etik 2026-12-29ra bitarteko 90 egunetako 62 boletin-sumario
+ofizialak berrikusi ziren eta ez zen Kontsumobideren deialdi berririk aurkitu.
+
+Hala ere, BOPVren hileroko egutegiak eta sumarioak berrerabilgarriak dira
+etorkizuneko erakundearen berariazko deialdietarako. Horregatik [`kontsumobide`
+scraperra](scripts/scrapers/kontsumobide.ts) gehitu da: azken 90 egunetako BOPVko
+egutegiak eta sumarioak irakurtzen ditu, Autoridades y Personal atalean
+Kontsumobide-Instituto Vasco de Consumo izenburua eta testua duten deialdiak
+bakarrik hautatzen ditu, izendapenak, ceseak, ebazpenak, emaitzak eta
+dirulaguntzak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu.
+[`scripts/recurring-sources.ts`](scripts/recurring-sources.ts) fitxategian
+erregistratuta dago, [`scripts/scrape.ts`](scripts/scrape.ts) fitxategian
+konektatuta, [`scripts/sources.ts`](scripts/sources.ts) fitxategian deskribatuta,
+eta bere proba fokuatuak [`tests/kontsumobide.test.ts`](tests/kontsumobide.test.ts)
+fitxategian daude. Ez du plazorik, baldintzarik, plaza-kopururik ez temarik
+asmatzen. Estaldura partziala da: 90 egunetatik kanpoko oharrak,
+Kontsumobideren webgunean edo beste kanal batzuetan bakarrik argitaratutakoak
+eta Kontsumobide izenburuan ez duten Administrazio Orokorraren OPE orokorrak ez
+dira automatikoki estaltzen. Erakundea `connected-partial` egoeran jartzen da,
+baina horrek ez du lanpostu-hutsik eza ezta enplegu-estaldura osoa adierazten.
+
 ## Lehiaren Euskal Agintaritza: enplegu-iturrien berrikuspena
 
 2026-11-26an [erakundearen egitura-orri ofiziala](https://www.competencia.euskadi.eus/avc/estructura/webavc00-container/es/)
