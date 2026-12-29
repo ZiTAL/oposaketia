@@ -12300,7 +12300,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "BANATICen eta prefekturaren agirian erakunde publikoa egiaztatuta. PNR Montagne Basqueren 2025eko langile-lagapeneko akta ez da deialdi publikoa; ez da erakundearen enplegu-atari edo hautaketa-agiri egiaztaturik aurkitu. Zuzeneko estaldura pending da.",
+    "note": "BANATICen eta prefekturaren agirian erakunde publikoa egiaztatuta. PNR Montagne Basqueren 2025eko langile-lagapeneko akta ez da deialdi publikoa. 2026-12-29ko berrikuspenean Emploi Territorialen izenaren bilaketak eta departamenduko 122 eskaintzek ez dute batzorderik; Choisir le service publiceko 214 eskaintzek ere ez; CDG 64ren lagundutako zerrendak 7 eskaintza ditu, batzorderik gabe. Ez da deialdi publikorik, hautaketa-agiririk edo enplegu-atari propiorik egiaztatu; lehendik erregistratutako emploi-territorial scraperrak etorkizuneko Iparraldeko eskaintzak estaltzen ditu. Zuzeneko estaldura pending da.",
     "employmentReview": {
       "checkedAt": "2026-12-03",
       "status": "identity-and-staff-assignment-verified-no-public-call",
@@ -12310,7 +12310,79 @@
       "prefectureOrderSha256": "9175b609be6c7d9e818cf78401f9c6b6daadee469dc0208503433519cec3598d",
       "staffAssignmentUrl": "https://pnr-montagnebasque.com/wp-content/uploads/2025/09/5_Deliberations-CS-du-28.02.2025.pdf",
       "staffAssignmentSha256": "058ca4f1ab6d12f111bda506a26a9ead3719915b4bcf386ef37a937ec0aaef88",
-      "note": "All three official pages or PDFs returned HTTP 200 over verified HTTPS and were read directly. BANATIC identifies the commission as public-law member SIREN 256400987 of the park syndicate. The prefecture's 2019 order gives its seat in Larceveau-Arros-Cibits. The park syndicate's 2025_05 deliberation and annex concern an existing territorial agent assigned to the park project; they are not a recruitment notice or selection bases. Searches for the commission's name and SIREN on public employment sources did not identify an attributable public call or a dedicated official employment page. No selection rules, deadline, requirements or syllabus can be inferred from these records. The review does not establish an absence of vacancies or full employment-source coverage; no scraper or catalogue record was added."
+      "note": "All three official pages or PDFs returned HTTP 200 over verified HTTPS and were read directly. BANATIC identifies the commission as public-law member SIREN 256400987 of the park syndicate. The prefecture's 2019 order gives its seat in Larceveau-Arros-Cibits. The park syndicate's 2025_05 deliberation and annex concern an existing territorial agent assigned to the park project; they are not a recruitment notice or selection bases. Searches for the commission's name and SIREN on public employment sources did not identify an attributable public call or a dedicated official employment page. No selection rules, deadline, requirements or syllabus can be inferred from these records. The review does not establish an absence of vacancies or full employment-source coverage; no scraper or catalogue record was added. See the 2026-12-29 employmentFollowup for the empty official search and listing checks."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-searches-and-listings-empty-no-commission-specific-listing",
+      "territorialKeywordReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Ostabaret",
+        "httpStatus": 200,
+        "bytes": 166319,
+        "sha256": "39a2dc82c4e3069092ede78ded3c5b51c1dc22d4a61582b352599cca9298ff33",
+        "resultCount": 0,
+        "offerLinks": 0,
+        "rssUrl": "https://www.emploi-territorial.fr/rss?adv-search=Ostabaret",
+        "rssHttpStatus": 200,
+        "rssBytes": 652,
+        "rssSha256": "677c2c70a9b9d5d7ac82f435d0364dd1368aed881d0bca6a919ed18ac9f065f2",
+        "note": "The official Emploi territorial keyword search for Ostabaret showed 0 résultat and no offer links; the Oztibarre spelling also showed 0 résultat, and the Ostabaret RSS channel was empty. The RSS timestamp and HTML retrieval snapshot can vary between responses. No reusable institution-filtered listing or employer identifier was exposed by this empty search."
+      },
+      "departmentListingReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+        "httpStatus": 200,
+        "bytes": 252735,
+        "sha256": "936b5122355d2320970e3e5721e1084408f48a7db72637e9ae5f931ecac82756",
+        "resultCount": 122,
+        "pagesReviewed": 7,
+        "matches": 0,
+        "existingRecurringSourceId": "emploi-territorial",
+        "note": "All 7 pages yielded 122 distinct offer URLs matching the displayed total, and all 122 detail pages were retrieved and searched without any Ostabaret or Oztibarre match. The existing registered emploi-territorial scraper starts from this listing and retains future offers whose actual workplace is an Iparralde commune. HTML hashes are retrieval snapshots."
+      },
+      "choisirListingReview": {
+        "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+        "httpStatus": 200,
+        "resultCount": 214,
+        "pageCount": 11,
+        "pagesReviewed": 11,
+        "matches": 0,
+        "page1Bytes": 4569766,
+        "page1Sha256": "5ad728d6d48a85e18a316d5e89aee1347e7e80dc91f29159dd953cee5a4ceac1",
+        "lastPageBytes": 4542906,
+        "lastPageSha256": "a7b32e891d1d47ce6aae012ddf169c14824d8e7200deb407b46c0559f9240ba3",
+        "note": "All 11 pages were checked: 20 offers per page on pages 1-10 and 14 on page 11 formed 214 distinct offers matching the displayed total; none contains Ostabaret or Oztibarre. The portal inserts per-response values, so HTML hashes are retrieval snapshots."
+      },
+      "cdgAssistedRecruitmentReview": {
+        "url": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+        "httpStatus": 200,
+        "bytes": 12788,
+        "sha256": "18afbb0140f37016b76f47910e5530c0911a5fc81ad04bfb2641a4296a7ab43d",
+        "currentOffers": 7,
+        "commissionRows": 0,
+        "robotsUrl": "https://recrutement.cdg-64.fr/robots.txt",
+        "robotsHttpStatus": 404,
+        "robotsBytes": 991,
+        "robotsSha256": "523305af375122f0d8b10ea0e4c50bf69ff9f541917c193ea9e0aff975781182",
+        "note": "CDG 64's assisted-recruitment table listed seven current offers (Ecole Supérieure d'Art et de Design des Pyrénées, Saint-Pierre-d'Irube, Pagolle, CDG 64 twice, Bellocq and Sivom du Canton de Tardets). All seven linked PDF notices were retrieved and none mentions this commission. The page directs candidates to Emploi territorial for the full departmental set, so this is a supplementary channel and not a commission-specific listing."
+      },
+      "officialSiteSearchReview": {
+        "url": "https://www.pyrenees-atlantiques.gouv.fr/contenu/action?SearchText=Ostabaret",
+        "httpStatus": 200,
+        "bytes": 84397,
+        "sha256": "547aa37a082b6cf66e5a0fcbb89ac3716f6eda3449a1996248183208fa06c182",
+        "resultCount": 0,
+        "note": "The official prefecture site search returned no results for Ostabaret. The earlier 2019 prefecture order and 2025 PNR staff-assignment deliberation remain identity and staffing documents, not public calls. No dedicated commission website was verified and the park syndicate website exposes no employment listing. This site search is not a complete index of every PDF or external publication."
+      },
+      "scraperReview": {
+        "existingRecurringSourceId": "emploi-territorial",
+        "registeredInRecurringSources": true,
+        "focusedTests": [
+          "tests/territorial-pagination.test.ts",
+          "tests/inventory-sources.test.ts"
+        ],
+        "note": "No new scraper, registration or catalogue record was added. No commission-specific reusable official employment listing or website was verified; the Emploi territorial keyword search is empty and the existing registered emploi-territorial scraper already discovers future department 64 offers with an explicit Iparralde workplace. CDG 64's table is supplementary and currently has no commission offer. A single notice or closed historical document would not justify a pinned scraper."
+      },
+      "note": "The 2026-12-29 coverage follow-up re-checked official employment listings and found no attributable public call for the Commission Syndicale de l'Ostabaret. Emploi territorial keyword searches returned 0 current offers and an empty RSS feed; all 122 current department 64 offers and all 214 offers in the Choisir le service public department 64 search were checked without a commission match. CDG 64's assisted-recruitment table listed 7 current offers without the commission, and its 7 linked PDFs do not mention it. The prefecture site search returned no Ostabaret results. No new reusable source or one-call scraper was added; pending does not imply absence of vacancies or complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-12-03T13:05:08.042Z",
