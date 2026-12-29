@@ -3746,8 +3746,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Seed Capital Bizkaiaren webguneak Bizkaia Gardenako gardentasun-atal ofiziala lotzen du. Indizatutako 2025eko langile-hautaketaren PDF ofizialak bi prozesu historiko eta administrazio-teknikariaren iragarkia jasotzen ditu, 2025-03-31ko epe amaituarekin. Gardentasun-orriaren eta PDFaren zuzeneko kontsultek giza egiaztapeneko HTMLa itzultzen dute; ez da scraper edo katalogo-fitxarik gehitu. Estaldura pending dago.",
+    "status": "connected-partial",
+    "note": "Seed Capital Bizkaiaren webgune ofizialeko enplegu-atalean sartu da eta Campo & Ochandiano kanal publikoa hauteman da. Enpresaren /ofertas-de-empleo/ orriak hautaketa enpresa baten bidez egiten dela dio eta prozesu aktibo/finalizatuen azpiorriak ditu; aktiboetan bi lanpostu ageri dira baina dokumentu eta inskripzio-estekak `#` placeholder dira, eta finalizatuen orriak 2026ko PDF bakarra 24 aldiz errepikatzen du, beraz ez dira scraper-fiturarik gabeko deialdi fidagarriak. Gardentasun-atariak unean ez dagoela enplegu-eskaintza irekirik dio eta 2023-2025 txostenak lotzen ditu. `seed-capital` scraperrak Campo & Ochandiano enpresaren eskaintza publikoen APIa iragazten du (2026-12-29an 41 eskaintza aktibo, Seed Capitalenik ez); 2026ko deialdi historiko bat eta 2023-2025 txostenak testigantzan geratzen dira. Estaldura partziala da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3767,7 +3767,144 @@
       "officialTransparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/seed-capital/ambito?urlTitle=giza-baliabideak",
       "officialHistoricalDocumentUrl": "https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2025.pdf/f8eb3cd2-918c-edf8-bbd9-2ec7d0822299?t=1752576063646",
       "note": "The Seed Capital Bizkaia homepage identifies the company and links to the Bizkaia transparency portal. The official portal's indexed human-resources page describes recruitment through a selection firm and says no offer was open in the indexed snapshot; that is not a live vacancy check. The indexed official 2025 PDF names Seed Capital Bizkaia SGEIC, S.A., records two completed selection processes, and includes the administration technician notice with required degree, two years' experience, high Euskera and English knowledge, and a 2025-03-31 application deadline. Direct verified-HTTPS requests to the portal page, PDF and robots.txt returned HTTP 200 human-verification HTML, not the published page, PDF bytes or robots rules. The company's own site failed TLS certificate validation in this environment; its content was inspected through the search renderer, without disabling certificate validation. No challenge was bypassed. The historical PDF is not a currently retrievable scraper source; no call or scraper was added. Neither the indexed no-open-offer statement nor this review proves current vacancy absence or complete employment coverage."
-    }
+    },
+    "officialWebsiteUrl": "https://www.seedcapitalbizkaia.eus/ofertas-de-empleo/",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-provider-listing-connected-partial",
+      "listingUrl": "https://www.campo-ochandiano.com/ofertas/list",
+      "apiUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+      "apiSnapshotSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+      "activePublishedOffers": 41,
+      "currentSeedCapitalOffers": 0,
+      "officialEmploymentPageUrl": "https://www.seedcapitalbizkaia.eus/ofertas-de-empleo/",
+      "officialEmploymentPageSha256": "61c196c3169fb7f21ae1ee5c51dd3d5e1f801cb2b4698c01441c5a75988fd9b4",
+      "officialWebsiteUrl": "https://www.seedcapitalbizkaia.eus/",
+      "officialWebsiteSha256": "d82a84247d099cd022a37d6ad4dee1cbf0d470add01221c629560009e6cf3570",
+      "officialActiveProcessesUrl": "https://www.seedcapitalbizkaia.eus/ofertas-de-empleo/procesos-de-seleccion-activos/",
+      "officialActiveProcessesSha256": "ca78fdded46dbdce5ce20814bc002fafbe5c72f9135008f9d5252cfc70724bb9",
+      "officialFinalizedProcessesUrl": "https://www.seedcapitalbizkaia.eus/ofertas-de-empleo/procesos-de-seleccion-finalizados/",
+      "officialFinalizedProcessesSha256": "cf85d217aff184e35621e3018414a9fe0a939463e79e31809716f04c680e194f",
+      "officialRobotsUrl": "https://www.seedcapitalbizkaia.eus/robots.txt",
+      "officialRobotsSha256": "dea20fedf605369b9aec302f17163299e60ef51a27fb7b0a7285d73fcc89ca7c",
+      "robotsUrl": "https://www.campo-ochandiano.com/robots.txt",
+      "robotsResult": "HTTP 200 HTML de la aplicación Angular, sin reglas robots; no es un robots.txt válido.",
+      "officialTransparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/seed-capital/ambito?urlTitle=giza-baliabideak",
+      "officialTransparencySha256": "67e39990c1434891344172dae916a37804dae81ee8e54cb012936fc553b1dc2f",
+      "transparencyRobotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "transparencyRobotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "officialOpenOfferStatement": "La Entidad no tiene abierta en la actualidad ninguna oferta de empleo.",
+      "officialActiveProcessHeadings": [
+        "Técnico de Análisis de gestión",
+        "Oficial de mantenimiento"
+      ],
+      "activePageLimit": "Los enlaces de documentos y de inscripción de ambos procesos son href=\"#\"; no hay PDF, plazo ni enlace de inscripción verificable. La página se modificó el 2026-10-21 y el portal de transparencia declara que no hay oferta abierta, por lo que no se importan como llamadas actuales.",
+      "finalizedPageLimit": "La página de finalizados repite 24 veces el mismo 'Técnico/a de análisis de gestión' (seis bajo cada año 2025, 2024, 2023 y 2022) y los 24 enlaces apuntan al mismo PDF de 2026; el agrupado por año no es fiable.",
+      "officialArchive": [
+        {
+          "year": 2025,
+          "title": "Procesos de selección de personal 2025",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2025.pdf/f8eb3cd2-918c-edf8-bbd9-2ec7d0822299?t=1752576063646",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 1095006,
+          "pages": 3,
+          "sha256": "86ca416f07173e48485cec4de7264138c9d9c423042b2dbb28c6e16838d68ccc",
+          "note": "Relación anual de Seed Capital Bizkaia SGEIC, S.A. La tabla registra dos procesos completados en 2025 (Técnico/a de Análisis y Gestión y Técnico/a de Administración), ambos publicados en El Correo/Deia y la web Campo & Ochandiano, con 127 y 306 personas inscritas y una contratada en cada uno. Las páginas 2-3 reproducen anuncios de Técnico/a de Inversiones (ref. 7008) y Técnico/a de Administración (ref. 7009) con plazo 2025-03-31; el de Inversiones no figura en la tabla anual y no se atribuye como proceso de Seed Capital."
+        },
+        {
+          "year": 2024,
+          "title": "Procesos de selección de personal 2024",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2024.pdf/e3be2bfe-eb3e-bd30-62b7-4dfecaf1c640?t=1758808044553",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 385147,
+          "pages": 2,
+          "sha256": "f452e4ac5468d211587fa4b948d1c5e5a83e613fab783958e652addc96098005",
+          "note": "Relación anual de Seed Capital Bizkaia SGEIC, S.A.: un proceso completado en 2024, Director-a Financiero-a y de Organización, con 98 personas inscritas y una contratada, publicado en El Correo/Deia y la web Campo & Ochandiano."
+        },
+        {
+          "year": 2023,
+          "title": "Procesos de selección de personal 2023",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2023.pdf/9b5ee4e5-6124-bfec-18c3-cc97b04d3e19?t=1758808045617",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 364911,
+          "pages": 2,
+          "sha256": "d3e478f0116593cfe68d39ca76713111cde62740604cf2864667d18b02dc73da",
+          "note": "Relación anual de Seed Capital Bizkaia SGEIC, S.A.: un proceso completado en 2023, Responsable Financiero-a, con 107 personas inscritas y una contratada, publicado en El Correo/Deia y la web Campo & Ochandiano."
+        }
+      ],
+      "historicalCalls": [
+        {
+          "year": 2026,
+          "title": "Técnico/a de Análisis y Gestión",
+          "reference": "7.304",
+          "deadline": "2026-05-24",
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Campo & Ochandiano"
+          ],
+          "requirements": [
+            "Titulación universitaria en Ciencias Sociales y Jurídicas, Económicas, Empresariales, Administración y Dirección de Empresas o similar.",
+            "Experiencia profesional mínima de 5 años en funciones similares.",
+            "Nivel mínimo de perfil lingüístico B2B2 de euskera y nivel B2 de inglés."
+          ],
+          "documents": [
+            {
+              "title": "Análisis y Gestión teknikaria / Técnico/a de Análisis y Gestión",
+              "url": "https://www.seedcapitalbizkaia.eus/wp-content/uploads/2026/09/seed-capital-bizkaia-financiacion-empresas-bizkaia-ofertas-empleo-tecnico-analisis-gestion.pdf",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 100617,
+              "pages": 1,
+              "sha256": "e560bdd8a0dd2ecde5310808ac0c8abb6b7f12470833b53860fc2f9f11e39a40"
+            }
+          ],
+          "note": "Anuncio oficial bilingüe enlazado desde la página de procesos finalizados de Seed Capital; PDF de una página con imagen escaneada (creado el 2026-09-07, subido el 2026-09-09). Ofrece incorporación inmediata en puesto indefinido, inscripción mediante www.campo-ochandiano.com con referencia 7.304 y plazo hasta el 2026-05-24. El plazo está vencido; no se deduce temario ni plaza."
+        },
+        {
+          "year": 2025,
+          "title": "Técnico/a de Administración",
+          "reference": "7.009",
+          "deadline": "2025-03-31",
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Campo & Ochandiano"
+          ],
+          "requirements": [
+            "Titulación superior universitaria en Administración y Dirección de Empresas, Ciencias Económicas, Derecho, Derecho Económico o titulaciones análogas.",
+            "Experiencia mínima de 2 años en funciones similares.",
+            "Altos conocimientos de euskera e inglés."
+          ],
+          "documents": [
+            {
+              "title": "Procesos de selección de personal 2025",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5628786/5630252/empleo_seed_capital_2025.pdf/f8eb3cd2-918c-edf8-bbd9-2ec7d0822299?t=1752576063646",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 1095006,
+              "pages": 3,
+              "sha256": "86ca416f07173e48485cec4de7264138c9d9c423042b2dbb28c6e16838d68ccc"
+            }
+          ],
+          "note": "Proceso histórico cerrado verificado en el informe anual oficial de 2025 y en el anuncio reproducido de El Correo (referencia 7009, inscripción por campo-ochandiano.com). Se ofrecía contrato indefinido; se valoraban experiencia en contratación pública y otros idiomas. No se deduce temario."
+        }
+      ],
+      "accessNote": "Con User-Agent de navegador la web de Seed Capital, sus páginas de empleo y la página de giza-baliabideak de Bizkaia Gardena respondieron HTTP 200 con TLS verificado. Con el User-Agent por defecto de curl la web de Seed Capital también respondió, pero la página de Bizkaia Gardena devolvió HTML de verificación con captcha; no se superó ningún reto. Los tokens de Liferay y los nonces de WordPress varían entre peticiones; los SHA-256 son instantáneas. robots.txt de Seed Capital no excluye las rutas revisadas; el de gardentasuna.bizkaia.eus solo excluye /es|eu|en/web/silver-week.",
+      "scraper": "scripts/scrapers/seed-capital.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/seed-capital.test.ts",
+      "note": "Reviewed on 2026-12-29. The previously indexed 2025 report and the 2023-2025 annual PDFs were directly downloaded from Bizkaia Gardena and verified, and the company website's own /ofertas-de-empleo/ section was found now that the site is reachable over verified TLS. That section lists two active-process headings but every document and enrollment link is href=\"#\", while its finalized page repeats one 2026 PDF 24 times across 2025-2022; the transparency page states no offer is open. Those pages were therefore recorded as a reviewed official source with limits, not parsed into calls. The official 2026 Técnico/a de Análisis y Gestión PDF (deadline 2026-05-24) and the 2023-2025 annual reports identify Campo & Ochandiano as the online publication/application channel. The new recurring seed-capital source reads the public Campo & Ochandiano ProcesoSeleccion/GetActivos listing, filters strictly by the published subtitle tokens Seed and Capital so other clients on the shared portal are excluded, parses title, reference, deadline and attached call documents, and verifies PDF bases by SHA-256. On 2026-12-29 the provider API returned 41 active published offers, none identifying Seed Capital, so it imports zero calls; no current opening is inferred. Partial coverage: offers removed from the active provider list, the company's currently incomplete own employment page, press-only calls, and historical archive documents are not discovered by the scraper."
+    },
+    "sourceIds": [
+      "seed-capital"
+    ],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-bizkaia-mikro",
