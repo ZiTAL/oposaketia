@@ -11824,6 +11824,35 @@ Ez da bilketa automatikoa edo katalogo-fitxarik gehitu; TLS konfiantza eta
 robots arauak egiaztatu ondoren berrikusi behar da. `pending` egoerak ez du
 eskaintzarik eza adierazten.
 
+2026-12-29ko jarraipenean albisteen orria berriro eskuratu da (HTTP 200;
+SHA-256 `acfacd0976876f418683c9f121a6c47c2dd56ad2fe51ef2db9e48874806f53c5`)
+eta 29 enplegu-eskaintzako artxiboa dela egiaztatu da, 2016-12-07tik
+2026-11-30era. 2026-11-30eko 7442 da oraindik azkena eta 2027-01-11ko epea
+du. Aurreko berrikuspenean aipatu gabeko 7391 (Operarios/as Forestales,
+2027-2028 bolsa; 2026-09-07ko oharra eta 2026-10-06ko luzapena) eta 7370
+(Técnico Desarrollo Medio Ambiental, 2026-07-31ko bi PDF eskaneatu, testu-
+geruzarik gabe) deialdiak ere bertan daude. 7391en PDFen SHA-256 balioak
+`3225452d072ee1b4eb823b6198ede923517def4b31380ee45c26f7c0a97c9a68`
+eta `6d19bcaf8380ea797e84affb054fa7c64def1a74bc93f7935287c7103a425644`
+dira; hasierako oharrak 2026-09-21eko epea ematen du eta luzapenak
+2026-10-06tik 2026-10-19ra bitartekoa. 7370ren PDFen SHA-256 balioak
+`b4da53ec100809aa34f6769ce56d0af6d009f6b2a6e376ec40cceabfe279ff91`
+eta `316a76aad593cdddab03f6a2ac61115fab5aebe2ff3bea1e346987aa6a8a102d`
+dira, eta ez da testurik atera haietatik.
+
+[robots.txt](https://basalan.bizkaia.eus/robots.txt) helbideak HTTP 200
+bidez 404 errore-orriaren HTMLa itzultzen du (SHA-256
+`072a9752f7391ce8a96afb8de86f408174b80d123f4daed45ea6df838af0ff12`), ez
+robots arauak. `basalan.bizkaia.eus` eta `www.basalan.bizkaia.eus` helbideek
+ziurtagiri-hoja baino ez dute bidaltzen (`CN=www.bizkaia.eus`, `Izenpe RSA OV
+SSL CA`); `curl` eta `OfficialClient`/Node undici tresnek ziurtagiria
+baliozkotu ezin dutenez, HTTP eskaerek HTTPSera birbideratzen dute eta
+edukia ziurtagiria egiaztatu gabe baino ez da berriro irakurri. Beraz,
+albiste-orria etorkizuneko deialdiak aurkitzeko artxibo berrerabilgarria izan
+daitekeen arren, ez da scraper edo katalogo-fitxarik gehitu balidaturiko
+HTTPS bidezko bilketa automatikoa ez baita oraindik posible; `pending`
+egoerak ez du eskaintzarik eza adierazten.
+
 ## Zugaztel: langileen atalaren sarbide-muga (2026-12-03)
 
 [Euskadiko kontratazio publikoaren fitxak](https://www.euskadi.eus/anuncio_contratacion/contratacion-servicios-asesoria-juridica-zugaztel-m-p-s-a/web01-tramite/es/)

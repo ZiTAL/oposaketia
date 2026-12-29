@@ -3096,7 +3096,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Basalanen albiste-orriak 7442 erreferentziako benetako lan-deialdia eta haren oinarriak lotzen ditu. HTTPS ziurtagiriaren katea ezin da ingurune honetan egiaztatu, eta robots.txt helbideak errore-HTMLa itzultzen du; bilketa automatikoa eta jatorriaren egiaztapen osoa pending daude.",
+    "note": "Basalanen albiste-orriak 7442 erreferentziako benetako lan-deialdia eta haren oinarriak lotzen ditu, baita 2016-2026 arteko 29 enplegu-eskaintzaren artxiboa ere. HTTPS ziurtagiriaren katea ezin da ingurune honetan egiaztatu, eta robots.txt helbideak errore-HTMLa itzultzen du; bilketa automatikoa eta jatorriaren egiaztapen osoa pending daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3122,6 +3122,60 @@
       "officialAnnouncementSha256": "383c1398952b87f4392b659a83ba7d5a04bdf553b076614f4ef1d797e79995f9",
       "robotsUrl": "https://basalan.bizkaia.eus/robots.txt",
       "note": "Albisteen orriak 2026-11-30eko 7442 eskaintza eta haren bi PDF ofizialak lotzen ditu. Oinarriek 25 langile gidariren plaza finko, gutxieneko ikasketak, C gidabaimena, baso-suteak itzaltzeko prestakuntza eta 2027-01-11ko epea zehazten dituzte. Orriak eta PDFek HTTP 200 eman dute, baina tokiko TLS egiaztapenak unable to get local issuer certificate errorea eman du; edukiaren kontsulta egiaztapena desgaituta egin da eta jatorriaren autentifikazioa mugatua da. robots.txt helbideak HTTP 200rekin errore-HTMLa eman du, ez robots arauak. Ez da scraper edo katalogo-fitxarik gehitu. TLS katea eta bilketa-arauak egiaztatzeko geratzen dira; pending egoerak ez du eskaintzarik eza adierazten."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "reusable-listing-observed-transport-unverified",
+      "officialListingUrl": "https://basalan.bizkaia.eus/noticias.asp",
+      "officialListingSha256": "acfacd0976876f418683c9f121a6c47c2dd56ad2fe51ef2db9e48874806f53c5",
+      "listingEntryCount": 29,
+      "listingDateRange": ["2016-12-07", "2026-11-30"],
+      "latestCallReference": "7442",
+      "latestCallDeadline": "2027-01-11",
+      "additionalVerifiedCalls": [
+        {
+          "reference": "7391",
+          "title": "Oferta pública de Operarios/as Forestales (bolsa 2027-2028)",
+          "publishedAt": "2026-09-07",
+          "documents": [
+            {
+              "title": "Anuncio bolsa operarios 2027-2028",
+              "url": "https://basalan.bizkaia.eus/dokumentuak/7391%20-%20anuncio%20bolsa%20operarios%202027-2028.pdf",
+              "sha256": "3225452d072ee1b4eb823b6198ede923517def4b31380ee45c26f7c0a97c9a68"
+            },
+            {
+              "title": "Ampliación de plazo bolsa operarios 2027-2028",
+              "publishedAt": "2026-10-06",
+              "url": "https://basalan.bizkaia.eus/dokumentuak/7391%20-%20anuncio%20bolsa%20operarios%202027-2028%20-%20Ampliacion%20plazo.pdf",
+              "sha256": "6d19bcaf8380ea797e84affb054fa7c64def1a74bc93f7935287c7103a425644"
+            }
+          ],
+          "note": "El anuncio inicial fija el 21/09/2026 y la ampliación fija la recepción del 06/10/2026 al 19/10/2026; proceso histórico cerrado."
+        },
+        {
+          "reference": "7370",
+          "title": "Oferta pública de Técnico Desarrollo Medio Ambiental",
+          "publishedAt": "2026-07-31",
+          "documents": [
+            {
+              "title": "Procedimiento Técnico Desarrollo Ambiental",
+              "url": "https://basalan.bizkaia.eus/dokumentuak/7370%20-%20Procedimiento%20TECNICO%20DESARROLLO%20AMBIENTAL%20Cast.pdf",
+              "sha256": "b4da53ec100809aa34f6769ce56d0af6d009f6b2a6e376ec40cceabfe279ff91"
+            },
+            {
+              "title": "Anuncio Técnico Desarrollo Ambiental",
+              "url": "https://basalan.bizkaia.eus/dokumentuak/7370%20-%20Anuncio%20Tecnico%20Desarrollo%20AMBIENTAL.pdf",
+              "sha256": "316a76aad593cdddab03f6a2ac61115fab5aebe2ff3bea1e346987aa6a8a102d"
+            }
+          ],
+          "note": "Ambos PDF son imágenes escaneadas sin capa de texto extraíble con pdftotext; no se derivan requisitos ni plazos."
+        }
+      ],
+      "robotsUrl": "https://basalan.bizkaia.eus/robots.txt",
+      "robotsSha256": "072a9752f7391ce8a96afb8de86f408174b80d123f4daed45ea6df838af0ff12",
+      "robotsResult": "HTTP 200 text/html; página de error 404, no reglas robots.",
+      "tlsResult": "basalan.bizkaia.eus y www.basalan.bizkaia.eus presentan solo el certificado hoja (CN www.bizkaia.eus, emisor Izenpe RSA OV SSL CA): curl falla con unable to get local issuer certificate y OfficialClient/Node undici con UNABLE_TO_VERIFY_LEAF_SIGNATURE. Las solicitudes HTTP remiten a HTTPS.",
+      "note": "La lista noticias.asp es un archivo de noticias reutilizable con 29 entradas de oferta pública de empleo entre 2016-12-07 y 2026-11-30 y filas <li class=row> con fecha y enlaces a dokumentuak/. La 7442 de 2026-11-30 sigue siendo la más reciente y conserva su plazo de 2027-01-11. También se verificaron las 7391 y 7370 y sus PDF. El contenido solo se leyó con la validación TLS desactivada y robots.txt no devuelve reglas; no se añadió scraper ni ficha de catálogo porque el cliente HTTPS programado no puede verificar el certificado. La lista podría servir para futuras ofertas si se corrige la cadena TLS y se aclaran las reglas de robots; pending no implica ausencia de ofertas."
     }
   },
   {
