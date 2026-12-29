@@ -5961,7 +5961,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Adinberri Fundazioaren nortasuna eta gardentasun-atariko enplegu-atala egiaztatu dira. 2024ko langile-hautaketa historikoaren aipamen ofizialak badaude, baina hautaketa-iragarkia eta oinarriak ezin izan dira zuzenean egiaztatu HTTPS ziurtagiriaren erroreagatik. Zuzeneko enplegu-estaldura berrikusteko dago.",
+    "note": "Adinberri Fundazioaren nortasuna eta Gipuzkoa Irekiko gardentasun-katalogoa 2026-12-29an HTTPS ziurtagiriarekin eskuragarri daude. www.adinberri.eus webgunearen 715 URLko sitemapak eta nabigazioak ez dute enplegu-atalik; gardentasun-orriak 2025eko eta 2024ko Lan eskaintza publikoko XLSX ofizialak lotzen ditu, prentsan argitaratutako bi deialdi historiko BATEA CONSULTORES SLren bidez, baina dokumentuek ez dute eperik ez hautaketa-oinarririk. Ez da gaur egungo deialdirik ez enplegu-zerrenda berrerabilgarririk egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza ezta estaldura osoa adierazten.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5987,6 +5987,154 @@
       "publicationContractUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/trazabilidad/578614?R01HNoPortal=true&idioma=es",
       "publicationContractSha256": "0e2660df1c7387e447408bc8eebf37174adb2a9c187c925348cb6374d4473582",
       "note": "Euskadiko fundazioen erregistroak Adinberri Fundazioa (F-435, G75204867) eta adinberri.eus webgunea identifikatzen ditu (HTTP 200). Gipuzkoa Irekia atari ofizialaren bilaketa-indizeak «Oferta pública de empleo» atala eta 2024ko XLSX dokumentua erakusten ditu, baina atariaren eta fundazioaren webgunearen HTTPS kontsultak, robots.txt barne, ziurtagiriaren balidazioan huts egin dute ingurune honetan; ez da balidazioa saihestu. BOPVko 2026/2815 auditoria ofizialak Adinberrik 2024an zazpi hilabeteko langile bat kanpoko enpresa baten bidez hautatu zuela dio. Kontratazio-atari ofizialeko MER/09/2024 espedienteak administrazio-kudeaketako teknikariaren lan-eskaintzaren argitalpen-zerbitzua jasotzen du; zerbitzu-kontratua ez da lanpostuaren deialdia. Ez da hautaketa-iragarki zehatzaren eta haren oinarri ofizialen pare zuzenean egiaztaturik lortu. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza edo atariaren estaldura osoa frogatzen."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-site-and-transparency-reviewed-annual-ope-documents-no-reusable-listing",
+      "foundationRegisterUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/fundacion-adinberri-fundazioa/",
+      "foundationRegisterHttpStatus": 200,
+      "foundationRegisterSnapshotSha256": "abc2f2a94b9de0cae63cf166e9b00a38959e5cd04e0f1721d9b03936e339203b",
+      "foundationRegisterNote": "Verified-HTTPS snapshot identifies FUNDACION ADINBERRI FUNDAZIOA (F-435, CIF G75204867) in Donostia / San Sebastian, Gipuzkoa, and publishes the website http://adinberri.eus. The apex host still fails local TLS validation, but https://www.adinberri.eus/ works over verified HTTPS and redirects to /eu/.",
+      "officialHomepageUrl": "https://www.adinberri.eus/eu/",
+      "officialHomepageHttpStatus": 200,
+      "officialHomepageSha256": "78440c07b1fa718228f4ea0245ee223a72658f71290e0c4bb28ccc970b603349",
+      "officialHomepageEsUrl": "https://www.adinberri.eus/es/",
+      "officialHomepageEsSha256": "176dd341e17ae06b83a754e80514b69a3571c388782779f6502692d0fe8dd677",
+      "apexHostAccessNote": "On 2026-12-29 https://adinberri.eus/ (without www) still failed verified-HTTPS certificate validation locally, while http://adinberri.eus/ redirects to https://www.adinberri.eus/. TLS validation was not disabled; the www host was used. The previous review tested the apex host, so its HTTPS-blocked conclusion was corrected for the working www host.",
+      "officialRobotsUrl": "https://www.adinberri.eus/robots.txt",
+      "officialRobotsSha256": "d0fba4175ebdac9f536243a07390c66ad4599ff41bfb00db23a5adf569e7a877",
+      "officialRobotsNote": "robots.txt returns HTTP 200. It disallows / for ChatGPT-User, ClaudeBot and several other listed automated agents; for User-agent: * it allows the reviewed homepage, sitemap and contractor-profile paths but disallows search paths, */asset_publisher, */group/ and other portlet paths. No disallowed search or portlet path was fetched.",
+      "sitemapUrl": "https://www.adinberri.eus/sitemap.xml",
+      "sitemapSha256": "c8419d8b1186b341d1d4dfcf9bff3abd7b80b8b6a852c01e80f05d9cffc6f617",
+      "sitemapSubmapCount": 52,
+      "sitemapUrlCount": 715,
+      "sitemapReviewedNote": "The sitemap index links 52 sub-sitemaps that yielded 715 unique URLs (718 entries before deduplication). No URL or navigation path exposes an employment, staff-selection, jobs, convocatoria, bolsa or public-employment-offer section; matches for trabajo/empleo/lan are news, project or event pages. The official site navigation has no employment link and its transparency link points to Gipuzkoa Irekia.",
+      "officialContractorProfileUrl": "https://www.adinberri.eus/es/sobre-nosotros/perfil-contratante",
+      "officialContractorProfileSha256": "2160bfa558f9500bed58eb5f88d62b57ae904ad7ed2a4b1026560b4e6df5bbdb",
+      "officialContractorProfileEuUrl": "https://www.adinberri.eus/eu/guri-buruz/kontratatzailearen-profila",
+      "officialContractorProfileEuSha256": "99561230717a9bd641f26c3c558b95318dc3b015ca7446df9be07d74cf72126e",
+      "officialContractorProfileNote": "The contractor profile publishes procurement notices via contratacion.euskadi.eus (audit, communication, technical assistance, legal/fiscal advisory and other service contracts). These are procurement records, not staff selection calls or an employment listing.",
+      "irekiaOrganizationId": "1628078",
+      "irekiaRobotsUrl": "https://www.gipuzkoairekia.eus/robots.txt",
+      "irekiaRobotsSha256": "8ba5e0b385958bc18b4124a69d9af0e7247307e70caf031c253b1405c9d4c6fd",
+      "irekiaCatalogueUrl": "https://www.gipuzkoairekia.eus/es/gardentasuneko-katalogoa?organizationId=1628078",
+      "irekiaCatalogueHttpStatus": 200,
+      "irekiaCatalogueSha256": "a7ea5d2ae80d337ab881d74085b0917db0f4832035dd4f03f55e56f221155d3f",
+      "irekiaCatalogueEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasuneko-katalogoa?organizationId=1628078",
+      "irekiaCatalogueEuSha256": "deafaccbd0a31abab34027aa674c04197fd809fd9a2666eab3863662bc0e9eab",
+      "irekiaCatalogueItemCount": 5,
+      "irekiaCatalogueItems": [
+        "Economía, finanzas, presupuestos y estadísticas (2026-02-19)",
+        "Institución, su organización, planificación y patrimonio (2026-02-10)",
+        "Contrataciones, convenios y subvenciones (2026-02-09)",
+        "Información sobre las relaciones con la ciudadanía (2026-01-29)",
+        "Información sobre cargos públicos forales (2026-01-23)"
+      ],
+      "irekiaCatalogueNote": "On 2026-12-29 Gipuzkoa Irekia is reachable over verified HTTPS (the 2026-12-03 certificate block no longer occurs); a session cookie from the clean catalogue request was needed for the clean detail pages. The clean public catalogue returns 5 items for Adinberri (organizationId 1628078); none is an active staff-call listing or employment notice page. The clean catalogue URL does not contain the robots.txt-disallowed WAR_DOGGipuzkoaIrekiaPublicportlet parameter.",
+      "irekiaOrganizationPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/erakundearen-antolaketa-plangintza-eta-ondarea/1628078",
+      "irekiaOrganizationPageSha256": "0ad7070d24764b6560aac3d5dc464c45737ccd50d3f66b32c1aadd676f3860fe",
+      "irekiaOrganizationPageEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/erakundearen-antolaketa-plangintza-eta-ondarea/1628078",
+      "irekiaOrganizationPageEuSha256": "ecb515c45c6b6f682a36d43440357e498465b6abb19e5e1ff22af72a328f2f02",
+      "irekiaOrganizationPageNote": "Updated 2026-02-10. The page contains statutes, functions, organisation chart, CVs of managers, headquarters, staff numbers and remuneration, personnel information, collective agreement, compatibility resolutions, activity programmes and an 'Oferta pública de empleo' / 'Lan eskaintza publikoa' section linking exactly two annual XLSX documents (2025 and 2024). It contains no active call listing, selection bases, deadline page or call application form.",
+      "annualPublicEmploymentOfferDocuments": [
+        {
+          "label": "Oferta empleo público 2025 / Lan eskaintza publikoa 2025",
+          "url": "https://www.gipuzkoairekia.eus/documents/1628078/2638985/lan-eskaintza-publikoa_2025.xlsx/f9b2be4b-2a28-4a40-c14c-4c1ea9020cc9?t=1768551327441",
+          "httpStatus": 200,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "bytes": 43308,
+          "lastModified": "2026-01-16T08:15:27Z",
+          "sha256": "7e3dc0ee9f3e9de177c82f9b12bb355c24f798bc8fe4e3eb8382bd575d4ffa0e",
+          "role": "ANTOLAMENDU-ARDURADUNA ADINBERRI LONGEVITY FORUM II / RESPONSABLE DE ORGANIZACIÓN ADINBERRI LONGEVITY FORUM II",
+          "publicationVenues": "Berria, Noticias de Gipuzkoa, El Diario Vasco",
+          "publicationDateSerial": 45998,
+          "publicationDate": "2025-12-07",
+          "selectionProcess": "BATEA CONSULTORES SL",
+          "note": "Official annual OPE spreadsheet for personal laboral. The cell is date-formatted (numFmtId 14, 1900 date system); serial 45998 corresponds to 2025-12-07 and records the press publication date. The document contains no application deadline, requirements, syllabus or selection bases and does not state whether the process is open or closed."
+        },
+        {
+          "label": "Oferta empleo público 2024 / Lan eskaintza publikoa 2024",
+          "url": "https://www.gipuzkoairekia.eus/documents/1628078/2480862/lan-eskaintza-publikoa_2024.xlsx/eab88ffe-c5db-4544-5416-c2abb6b9bf81?t=1739469932679",
+          "httpStatus": 200,
+          "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "bytes": 37486,
+          "lastModified": "2025-02-13T18:05:32Z",
+          "sha256": "793ce361761f1da38fd60762e369d5a68ea9ad178b234db72c198f456e569a0e",
+          "role": "Administrazio Teknikaria / Técnico de Administración",
+          "publicationVenues": "Berria, Noticias de Gipuzkoa, El Diario Vasco",
+          "publicationDateSerial": 45536,
+          "publicationDate": "2024-09-01",
+          "selectionProcess": "BATEA CONSULTORES SL",
+          "note": "Official annual OPE spreadsheet for personal laboral. Component date cell serial 45536 corresponds to 2024-09-01 and records the press publication date. The document contains no application deadline, requirements, syllabus or selection bases and does not state whether the process is open or closed."
+        }
+      ],
+      "verifiedCallCount": 2,
+      "verifiedCalls": [
+        {
+          "title": "Responsable de Organización Adinberri Longevity Forum II / Antolamendu-arduraduna Adinberri Longevity Forum II",
+          "organization": "Adinberri Fundazioa",
+          "year": 2025,
+          "publicationDate": "2025-12-07",
+          "deadline": null,
+          "basesVerified": false,
+          "selectionProcess": "BATEA CONSULTORES SL",
+          "note": "Historical annual OPE record verified in the official 2025 transparency XLSX. No official call notice, selection bases, requirements, syllabus or application deadline was found in the official listing or document; no open status is asserted."
+        },
+        {
+          "title": "Técnico de Administración / Administrazio Teknikaria",
+          "organization": "Adinberri Fundazioa",
+          "year": 2024,
+          "publicationDate": "2024-09-01",
+          "deadline": null,
+          "basesVerified": false,
+          "selectionProcess": "BATEA CONSULTORES SL",
+          "note": "Historical annual OPE record verified in the official 2024 transparency XLSX. No official call notice, selection bases, requirements, syllabus or application deadline was found in the official listing or document; no open status is asserted."
+        }
+      ],
+      "verifiedDocumentCount": 2,
+      "irekiaProcurementPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/kontratazio-hitzarmen-eta-diru-laguntzak/1628078",
+      "irekiaProcurementPageSha256": "68ab02e931c90413f6f1015be8a472636b1d43c5912118eeb0962f20868b0cd6",
+      "irekiaProcurementPageNote": "Updated 2026-02-09. It links awarded contracts, minor contracts, contract assignment/subcontracting lists, annual procurement plans, convenios, management assignments and grants from 2019-2025 plus annual accounts. These are procurement, convenio and grant records, not staff selection calls or an employment listing.",
+      "reusableListingFound": false,
+      "reusableListingNote": "The official website has 715 sitemap URLs and no employment section or job listing. Gipuzkoa Irekia's transparency page has annual OPE XLSX documents for 2024 and 2025 only; these are static yearly offer records without deadlines, requirements, bases, syllabi or active-process status, and the documents state that the calls were published in newspapers and managed by Batea Consultores SL. This is not an official listing, feed or search that can discover future calls with their selection documents. No reusable official listing was found; therefore no scraper, focused test, recurring-source registration or catalogue record was added.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "No record mentions Adinberri."
+        },
+        {
+          "source": "IVAP · enplegu publikoko bilaketa (rrhhSponsor ADINBERRI / Adinberri Fundazioa)",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ADINBERRI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "sha256": "c19010c36cf41aa429b6bb94886e1d48a43b98df8b146f0567feb6049119b1ae",
+          "matches": 0,
+          "note": "The ADINBERRI query and the alternate 'ADINBERRI FUNDAZIOA' query (SHA-256 a4a006b9a4b3173b291527873b5d399226c60c67294641dd3eedf75d97a77729) both returned the generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.'), not an explicit zero-result listing; neither is counted as verified vacancy absence."
+        },
+        {
+          "source": "Campo & Ochandiano · procesos de selección activos",
+          "url": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+          "httpStatus": 200,
+          "sha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+          "activeOffers": 41,
+          "matches": 0,
+          "note": "No active offer mentioned Adinberri."
+        },
+        {
+          "source": "Batea · ofertas de empleo",
+          "url": "https://empleo.batea.com/jobs",
+          "httpStatus": 200,
+          "sha256": "7232b4657f57a04bac8e525a966685326668f3c4b7ad1a8bd3e8b3b312b5aa0d",
+          "matches": 0,
+          "note": "The public Batea jobs page contained no Adinberri mention; Batea is the external selection company named in the OPE spreadsheets, not Adinberri's official listing."
+        }
+      ],
+      "accessNote": "All requests used verified HTTPS and no TLS validation was disabled. The www.adinberri.eus host works while the apex host still fails certificate validation. Gipuzkoa Irekia now works over verified HTTPS; the clean catalogue and detail pages required the session cookie obtained from the clean catalogue request. robots.txt for both hosts disallows / for several listed AI agents, while the User-agent: * rules allow the clean catalogue, detail, document, homepage, sitemap and contractor-profile paths used; no disallowed search or portlet URL was fetched. Liferay session tokens can change between requests, so HTML SHA-256 values are snapshots; the two XLSX document hashes are exact downloads.",
+      "note": "Reviewed on 2026-12-29. The Euskadi foundation register still identifies Adinberri Fundazioa (F-435, G75204867) and lists http://adinberri.eus; the apex host still fails local TLS validation, but the official www.adinberri.eus site is reachable over verified HTTPS (EU/ES homepages HTTP 200) and was reviewed. Its 52 sub-sitemaps yield 715 unique URLs with no employment section, and the contractor profile publishes service procurement only. Gipuzkoa Irekia is now reachable over verified HTTPS; its clean public catalogue lists 5 items for Adinberri (organizationId 1628078). The 'Institución, su organización, planificación y patrimonio' page has an 'Oferta pública de empleo' section with two annual XLSX documents: 2025 records a personal-laboral offer for 'Responsable de Organización Adinberri Longevity Forum II' published in Berria, Noticias de Gipuzkoa and El Diario Vasco on 2025-12-07, and 2024 records 'Técnico de Administración' with the same media on 2024-09-01; both name BATEA CONSULTORES SL as the selection process. These are verified official OPE records but contain no deadline, requirements, syllabus, selection bases or active/closed status, and no separate official call notice was found. Euskadi public-employment open data (9,377 records), Campo & Ochandiano active offers (41) and the Batea public jobs page had no Adinberri record; IVAP sponsor searches returned the generic service-unavailable page, not an explicit empty result. The annual XLSX documents are static yearly evidence, not a reusable official listing, feed or search that can discover future calls with their selection documents; no scraper, focused test, registration or catalogue record was added. Status remains pending; this does not establish vacancy absence or complete employment coverage."
     }
   },
   {
