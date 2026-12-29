@@ -5212,7 +5212,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Etorlurren webgune ofizialeko lanpostu-deialdien orrian 2025eko zuzendari nagusiaren iragarkia egiaztatu da. Eskaera-epea amaituta dago, xehetasun-esteka kanpoko Batea atarira doa eta ez da hautaketa-oinarri ofizialik aurkitu orrian. Robots arauek ChatGPT-User erabiltzaile-agentearen sarbidea baztertzen dute; ez da scraper edo katalogo-fitxarik gehitu. Zuzeneko estaldura pending dago.",
+    "note": "Etorlurren webgune ofizialeko «Lanpostu deialdiak» orriak 2025eko zuzendari nagusiaren iragarki historikoa baino ez du erakusten; epea itxita dago, xehetasun-esteka kanpoko Batea atarira doa (orain HTTP 410) eta ez da hautaketa-oinarri ofizialik aurkitu. 2026-12-29an berrikusitako Gipuzkoa Irekiko gardentasun-katalogoak 9 fitxa ditu Etorlurrentzat; «Oferta pública de empleo» atalak «Ez dauzkagu / No tenemos» dioen dokumentu bat baino ez du lotzen. Ez da enplegu-zerrenda berrerabilgarririk aurkitu eta ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza ezta estaldura osoa adierazten.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5236,6 +5236,113 @@
       "robotsSha256": "12e4c2ef586c9c2acdb95a0462851e9d37838a35ae768c519e70fbc4a0e9007c",
       "externalApplicationUrl": "https://empleo.batea.com/jobs/5550018-zuzendari-nagusia-director-a-general-etorlur",
       "note": "Verified-HTTPS requests returned HTTP 200 for the official homepage, employment page, and text/plain robots.txt. The homepage links to the employment page. The employment page displays one Director General notice with stated qualifications and a 2025-02-23 application deadline; that deadline has passed. Its More information button leads to an external Batea application page. The reviewed notice has no linked official selection bases or syllabus; the /documents/ URL in the page is an image, not selection rules. The robots.txt explicitly disallows / for ChatGPT-User and several other automated agents. No further automated crawl or scraper was made. This page review does not establish full historical or current vacancy coverage, and no catalog record was added."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-site-rechecked-transparency-oep-empty-no-reusable-listing",
+      "officialEmploymentUrl": "https://www.etorlur.eus/eu/lanpostu-deialdiak",
+      "employmentPageSha256": "b7194ab72156721f311e111d5b51657ca2304e7a9c55615446cb74e1ebedc7dc",
+      "officialEmploymentEsUrl": "https://www.etorlur.eus/es/ofertas-de-empleo",
+      "employmentPageEsSha256": "aed0db1f96e4e90e815d109906db057680d39836cbd8e138d46ad988ea730b63",
+      "homepageUrl": "https://www.etorlur.eus/eu/",
+      "homepageSha256": "23356b5880cd8c7eb765e75cd5edaca8cd1eb21af005875e5cd12e04052c141a",
+      "robotsUrl": "https://www.etorlur.eus/robots.txt",
+      "robotsSha256": "12e4c2ef586c9c2acdb95a0462851e9d37838a35ae768c519e70fbc4a0e9007c",
+      "sitemapUrl": "https://www.etorlur.eus/sitemap.xml",
+      "sitemapSha256": "9a4a4ff3d51a528f162fb46f51b883adb508927b836d7cd850f53ae7c53cf005",
+      "sitemapSubmapCount": 23,
+      "sitemapUrlCount": 76,
+      "sitemapReviewedNote": "The 23 sub-sitemaps in the index yielded 76 unique URLs. The only employment URLs are /eu/lanpostu-deialdiak and /es/ofertas-de-empleo. The other-work pages (/eu/bestelako-lanak and /es/otros-trabajos) describe technical assistance services for Gipuzkoa Provincial Council works and projects, not staff recruitment.",
+      "otherWorkPageUrl": "https://www.etorlur.eus/eu/bestelako-lanak",
+      "otherWorkPageSha256": "2c5f15c11f4c51cc8aac826da4b9fef3371047619d3a181b94ba0813a5a68f5b",
+      "verifiedCallCount": 1,
+      "verifiedCalls": [
+        {
+          "title": "Zuzendari Nagusia / Director/a General",
+          "organization": "Etorlur Gipuzkoako Lurra S.A.",
+          "deadline": "2025-02-23",
+          "status": "Cerrada",
+          "note": "The employment page still displays only this 2025 notice with a stated university degree or MBA requirement, at least two years of senior management experience and more than five years in management or technical posts linked to primary-sector development. No new call was published. The More information button still links to Batea; that job page returned HTTP 410 Gone and states that the position was assigned or the application period expired. No official selection bases, syllabus or official PDF is linked from the Etorlur page; the page image is not selection rules.",
+          "externalApplicationUrl": "https://empleo.batea.com/jobs/5550018-zuzendari-nagusia-director-a-general-etorlur",
+          "externalApplicationHttpStatus": 410,
+          "externalApplicationSha256": "e8574ccf4443a8688373ce21d5b172df9e565840113900f0042aeac2b394e82b",
+          "documents": []
+        }
+      ],
+      "verifiedDocumentCount": 0,
+      "reusableListingFound": false,
+      "reusableListingNote": "The official «Lanpostu deialdiak» / «Ofertas de empleo» page is a single embedded editorial block containing one historical notice, not a repeating list of active processes, feed or search. It exposes no official selection document and links only to an external Batea page that is now HTTP 410. The 76-URL sitemap and site navigation reveal no employment listing beyond that page. Gipuzkoa Irekia's clean transparency detail pages are allowed by robots.txt and were reviewed, but its OEP section links only one static Word document stating that there is no public employment offer. No reusable official listing, feed or search that can discover future calls was found; therefore no scraper, focused test, recurring-source registration or catalogue record was added.",
+      "irekiaOrganizationId": "83757",
+      "irekiaCatalogueFilterUrl": "https://www.gipuzkoairekia.eus/es/gardentasuneko-katalogoa?p_p_id=TS_WAR_DOGGipuzkoaIrekiaPublicportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_TS_WAR_DOGGipuzkoaIrekiaPublicportlet_selectedOrganization=83757",
+      "irekiaCatalogueFilterSha256": "831db3680874906ad2da837dca289a5001e1d70b079275f3fdf8a7c73dd7ff09",
+      "irekiaRobotsUrl": "https://www.gipuzkoairekia.eus/robots.txt",
+      "irekiaRobotsSha256": "8ba5e0b385958bc18b4124a69d9af0e7247307e70caf031c253b1405c9d4c6fd",
+      "irekiaCatalogueItemCount": 9,
+      "irekiaCatalogueItems": [
+        "Planes y Programas de la Sociedad",
+        "Información sobre la contratación de la sociedad",
+        "Información sobre los altos cargos y personas de máxima responsabilidad en la sociedad",
+        "Gasto en publicidad de la Sociedad",
+        "Información sobre los convenios de las sociedad",
+        "Presupuestos y cuentas anuales",
+        "Información sobre la sociedad y su organización",
+        "Memoria anual de las peticiones, quejas y sugerencias",
+        "Procesos participativos de la Sociedad"
+      ],
+      "irekiaPersonnelPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/erakunde-eta-bere-antolaketari-buruzko-informazioa/83757",
+      "irekiaPersonnelPageSha256": "2643641683985d60ba940adff54fdcd55acfafde6cc2a635dab0098d4c3962fb",
+      "irekiaPersonnelPageEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/erakunde-eta-bere-antolaketari-buruzko-informazioa/83757",
+      "irekiaPersonnelPageEuSha256": "90b97b3580abd0b44fa0bc7ccf946c4a8a348ef69e16e5de7fe9cd405e2bb5c9",
+      "irekiaPersonnelPageNote": "The 'Información sobre la sociedad y su organización' page contains personnel information, staff remuneration, collective agreement, organisation chart and an 'Oferta pública de empleo' section. None of the nine Etorlur transparency items is an active staff-call listing or employment notice page.",
+      "publicEmploymentOfferDocument": {
+        "title": "30.1.f Lan eskeintzak kudeatzeko tresnak.doc",
+        "url": "https://www.gipuzkoairekia.eus/documents/83757/2570513/30.1.f+Lan+eskeintzak+kudeatzeko+tresnak.doc/e0db004f-b1da-b34a-6542-9078f06f7014?t=1756299647870",
+        "httpStatus": 200,
+        "contentType": "application/msword",
+        "bytes": 299520,
+        "lastModified": "2025-08-27T13:00:47Z",
+        "sha256": "4762e965536d517dce82997257fcf5ea93d47064a9bff09b90da895abbacf3cd",
+        "statement": "Ez dauzkagu / No tenemos"
+      },
+      "publicEmploymentOfferNote": "The OEP section links only this single-page Word document headed 'LAN ESKAINTZA PUBLIKOA EDO LANGILE BEHARRAK KUDEATZEKO ANTZEKO TRESNA, ETA HAUTAKETA PROZESUAK / LA OFERTA PÚBLICA DE EMPLEO U OTRO INSTRUMENTO SIMILAR DE GESTIÓN DE LAS NECESIDADES DE PERSONAL, Y LOS PROCESOS DE SELECCIÓN'. Its complete body states 'Ez dauzkagu / No tenemos' (we have none). It is a static declaration, not an active call, requirement, deadline, syllabus or reusable call listing, and no 2026 offer document is linked there.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "Sin registros que mencionen Etorlur."
+        },
+        {
+          "source": "IVAP · enplegu publikoko bilaketa (rrhhSponsor ETORLUR / Etorlur Gipuzkoako Lurra)",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ETORLUR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "sha256": "8295b2d244e44ccf11dc94f7bd5ca5ad324c0b16ad7d43eb0a83c1d6e084e46b",
+          "matches": 0,
+          "note": "The ETORLUR query and the alternate 'Etorlur Gipuzkoako Lurra' query (SHA-256 671c22cc025164f57a05f9e56b6e3b39dd8a0f453ffb31e000cf0dd04dffe797) both returned the generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.'), not an explicit zero-result listing; neither is counted as verified vacancy absence."
+        },
+        {
+          "source": "Campo & Ochandiano · procesos de selección activos",
+          "url": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+          "httpStatus": 200,
+          "sha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+          "activeOffers": 41,
+          "matches": 0,
+          "note": "No active offer mentioned Etorlur."
+        },
+        {
+          "source": "Batea · ofertas de empleo y ficha histórica de Etorlur",
+          "url": "https://empleo.batea.com/jobs",
+          "httpStatus": 200,
+          "sha256": "7232b4657f57a04bac8e525a966685326668f3c4b7ad1a8bd3e8b3b312b5aa0d",
+          "matches": 0,
+          "note": "The generic Batea jobs page had no Etorlur offer. The historical Etorlur job page returned HTTP 410 Gone (SHA-256 e8574ccf4443a8688373ce21d5b172df9e565840113900f0042aeac2b394e82b) and says the position was assigned or the application deadline expired. Batea is a private recruitment portal and is not an Etorlur-specific official listing."
+        }
+      ],
+      "accessNote": "On 2026-12-29 the Etorlur homepage, employment pages, other-work page, robots.txt and sitemap responded HTTP 200 with verified TLS using curl. Liferay auth tokens and session cookies change between requests, so HTML SHA-256 values are snapshots. Etorlur robots.txt disallows / for ChatGPT-User, ClaudeBot and other listed bots while allowing reviewed public paths to User-agent *; reviewed paths were fetched without changing or bypassing TLS validation. Gipuzkoa Irekia robots.txt disallows URLs containing WAR_DOGGipuzkoaIrekiaPublicportlet (the catalogue filter query) and INSTANCE; the clean transparency detail pages and document were allowed and used for the review. The filter query was consulted only to identify the organization's nine public items; no scraper relies on it.",
+      "note": "Reviewed on 2026-12-29. Etorlur's official site remains accessible over verified HTTPS, with the unchanged robots.txt and a 76-URL sitemap. The «Lanpostu deialdiak» / «Ofertas de empleo» page still contains only the archived 2025 Director General notice with a 2025-02-23 deadline; no new call and no official selection bases or syllabus were found. Its external Batea application page now returns HTTP 410 Gone. The previously unrecorded Gipuzkoa Irekia transparency catalogue lists 9 items for Etorlur Gipuzkoa Lurra SA (organizationId 83757); none is an active employment listing. The 'Información sobre la sociedad y su organización' page has an 'Oferta pública de empleo' section whose only linked document states 'Ez dauzkagu / No tenemos' (we have none), a static declaration rather than a call listing. Euskadi public-employment open data (9,377 records) and Campo & Ochandiano active offers (41) had no Etorlur record; IVAP sponsor searches returned the generic service-unavailable page, not an explicit empty result. Because the single-call editorial page and static transparency declaration are not reusable listings, feeds or searches that can discover future calls, no scraper, focused test, registration or catalogue record was added. Status remains pending; this does not establish vacancy absence or complete employment coverage."
     }
   },
   {
