@@ -13136,7 +13136,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Udalaren lan-eskaintzen zerrenda ofiziala eskuragarri dago eta dagoeneko bidart scraper berrerabilgarriak jarraitzen du. 2025eko Turismo Bulegoko zuzendari-deialdi historikoa Emploi Territorial atari ofizialean egiaztatu da; eskabide-epea amaituta dago. Zerrendak ez du bulegoaren etorkizuneko deialdi guztiak estaltzen dituen frogarik.",
+    "note": "Udalaren lan-eskaintzen zerrenda ofiziala eskuragarri dago eta dagoeneko bidart scraper berrerabilgarriak jarraitzen du. 2025eko Turismo Bulegoko zuzendari-deialdi historikoa Emploi Territorial atari ofizialean egiaztatu da; eskabide-epea amaituta dago. Zerrendak ez du bulegoaren etorkizuneko deialdi guztiak estaltzen dituen frogarik. 2026-12-29ko jarraipenean Emploi Territorial atari ofizialeko O064261215001073 uneko deialdia eta haren PDF ofiziala egiaztatu dira; xehetasunak `employmentFollowup` eremuan daude.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -13155,6 +13155,75 @@
       "archivedJobDescriptionUrl": "https://www.bidart.fr/fileadmin/user_upload/OK_NV_Fiche_de_poste_Direction_OT.pdf",
       "staffingDecisionUrl": "https://www.bidart.fr/fileadmin/user_upload/251020-01-Modif_tableau_effectifs.pdf",
       "note": "Udalaren zerbitzu-direktorioak Turismo Bulegoa eta bidarttourisme.com lotzen ditu. 2026-12-22an udalaren lan-eskaintzen zerrenda HTTPS bidez zuzenean irakurri da: emaitza bakarra errolda-agenteena da, ez Turismo Bulegokoa. Zerrenda ofizial berrerabilgarri hori dagoeneko bidart scraper erregistratuak jarraitzen du. Emploi Territorial atari ofizialeko O064250317001277 fitxak udalaren Turismo Bulegoko zuzendariaren benetako deialdi historikoa, 2025-03-17ko argitalpena eta 2025-04-16ko eskabide-muga egiaztatzen ditu; atariko HTML fitxa hautaketa-agiri ofiziala da eta epea amaitu da. Udalaren artxiboko lanpostu-fitxa deskribatzailea eta 2025-10-20ko plantilla-erabakia ez dira beste hautagaitza-deialdi batzuk. bidarttourisme.com guneko enplegu-zerrenda berrerabilgarririk ez da aurkitu; udalaren zerrendak bulegoaren etorkizuneko deialdi guztiak argitaratuko dituen frogarik ez dago. Ez da scraper berririk gehitu eta pending egoerak ez du estaldura osoa frogatzen."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "current-office-call-verified-through-existing-emploi-territorial-source",
+      "officialSiteReview": {
+        "url": "https://www.bidarttourisme.com/",
+        "robotsUrl": "https://www.bidarttourisme.com/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 2676,
+        "robotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+        "homepageHttpStatus": 403,
+        "sitemapProbes": [
+          {"path": "/sitemap.xml", "httpStatus": 403, "bytes": 5107},
+          {"path": "/sitemap_index.xml", "httpStatus": 403, "bytes": 5136},
+          {"path": "/wp-sitemap.xml", "httpStatus": 403, "bytes": 5119}
+        ],
+        "recruitmentPathProbes": [
+          {"path": "/recrutement/", "httpStatus": 403, "bytes": 5111},
+          {"path": "/offres-emploi/", "httpStatus": 403, "bytes": 5121},
+          {"path": "/emploi/", "httpStatus": 403, "bytes": 5091}
+        ],
+        "note": "Direct HTTPS retrieval of the office site returned Cloudflare HTTP 403 challenge pages (Cf-Mitigated: challenge), including sitemap and common recruitment paths; their nonces vary per response, so challenge-body hashes are snapshots. The robots.txt file returned HTTP 200 and allows general User-agent * paths while disallowing several named crawlers; it exposes no employment path. No current office-site listing or navigation could be read or verified through that challenge."
+      },
+      "municipalReview": {
+        "municipalEmploymentUrl": "https://www.bidart.fr/travailler-pour-bidart",
+        "municipalEmploymentHttpStatus": 200,
+        "municipalEmploymentBytes": 154402,
+        "municipalEmploymentSha256": "35fda03cafe46f77cfad3ea0038ea9bf4a26ae991896c0ca12571bf4e649406b",
+        "municipalOffersUrl": "https://www.bidart.fr/annuaires/offres-demploi",
+        "municipalOffersHttpStatus": 200,
+        "municipalOffersBytes": 113284,
+        "municipalOffersSha256": "619cdd8350ffb462b937381b8a3dc7f6acdd35a93379aa52ecc07791e5850800",
+        "listingResultCount": 1,
+        "listedCall": "Agents recenseurs (H/F)",
+        "note": "The municipal Travailler pour Bidart page links the official municipal offers list. On 2026-12-29 the list still displayed only the closed Agents recenseurs call with its 30 November 2026 deadline; it did not display the separate current Emploi Territorial tourism-office call. The existing registered bidart scraper continues to discover offers from this municipal listing."
+      },
+      "emploiTerritorialReview": {
+        "searchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Office%20de%20Tourisme%20de%20Bidart",
+        "searchHttpStatus": 200,
+        "searchBytes": 174580,
+        "searchSha256": "fe36a0e9ef9900ca37c7ab546acead3bc9799e7d76f744fdadd33071c5293468",
+        "resultCount": 1,
+        "callUrl": "https://www.emploi-territorial.fr/offre/o064261215001073-conseiller-sejour-gestion-communication",
+        "callHttpStatus": 200,
+        "callBytes": 64222,
+        "callSha256": "1fa30c8a8cc719b48426df088c6e0d2e4ad8d421e7d61301ea1156c89f1e9e87",
+        "offerId": "O064261215001073",
+        "title": "Conseiller en séjour - Gestion et communication",
+        "employer": "Commune de bidart",
+        "publishedAt": "2026-12-15",
+        "deadline": "2027-01-14",
+        "startDate": "2027-02-15",
+        "workplace": "Place Atchoarena, Bidart (Pyrénées-Atlantiques (64))",
+        "employmentType": "Emploi permanent - vacance d’emploi",
+        "grades": ["Adjoint administratif", "Adjoint adm. principal de 2ème classe", "Adjoint adm. principal de 1ère classe"],
+        "robotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 138,
+        "robotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
+        "pdfExportUrl": "https://www.emploi-territorial.fr/exportoffres/pdf/o064261215001073-conseiller-sejour-gestion-communication",
+        "pdfExportHttpStatus": 200,
+        "pdfExportBytes": 21978,
+        "pdfExportPages": 2,
+        "pdfExportSha256": "d41177f183bf105612bcc7ed2032867adbfc5ae2c0c701ed41839df0d734e683",
+        "applicationEmail": "rh@bidart.fr",
+        "interviewWeek": "2027-01-21/2027-01-29",
+        "note": "The official Emploi-Territorial query returned one result and a current public call whose description explicitly names the Bidart Office de tourisme and its five-person team. The HTML offer and its two-page exported PDF both state employer Commune de bidart, publication 15 December 2026, application deadline 14 January 2027 and start date 15 February 2027; the call is open at review time. The PDF reproduces the HTML offer and lists grades, profile, working conditions and application by CV and cover letter to rh@bidart.fr. No separate exam syllabus, selection basis PDF or place count was verified. The portal robots.txt disallows /exportoffres/ for automated retrieval, so the PDF was fetched only as manual review evidence; the existing emploi-territorial scraper reads the official HTML listing and detail pages. parseTerritorialDetail recognizes this offer as Bidart with deadline 2027-01-14 and status Abierta."
+      },
+      "note": "No new scraper, registration, focused test or catalogue record was added. The current tourism-office call is already discoverable from the official Emploi Territorial departmental listing through the existing registered emploi-territorial scraper, while the bidart scraper continues to cover the municipal offers list. The office site remained behind a Cloudflare challenge and the municipal list omitted this call. Coverage remains partial: vacancies published only on bidarttourisme.com, social media or other channels are not automatically discovered, and pending does not imply absence of vacancies or complete coverage."
     }
   },
   {
