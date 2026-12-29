@@ -8860,6 +8860,70 @@ eta haren oinarririk egiaztatu. Ez da scraper edo katalogoko fitxarik gehitu;
 erakundearen zuzeneko enplegu-estaldura `pending` da. Orrialde partekatua eta
 berrikusitako dokumentuak ez dira deialdirik ezaren edo estaldura osoaren froga.
 
+2026-12-29ko estaldura-jarraipenean [erakunde-fitxa](https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/)
+(HTTP 200; 33.356 byte; SHA-256
+`f48a9b02f1494ea7a7766a794a37e608c2fb39fbb41dc37282ac2d9bd978bb40`)
+eta haren [datu-fitxa](https://www.euskadi.eus/contenidos/entidad/soc_publica_50/es_def/data/es_r01dtpd1578a4dd20018347eff17224235d618de6c)
+(HTTP 200; 1.827 byte; SHA-256
+`78c3f469413dd9117c53211e72973b123fc16955fb85f486e0dd2d8493b91ec9`)
+berriro irakurri ziren. [Euskotrenen webgune partekatua](https://euskotren.eus/)
+[hasierako orrira](https://euskotren.euskadi.eus/hasiera/) birbideratzen da
+(HTTP 200; 154.993 byte; SHA-256
+`98322ced12933fe316eb56e9ee6ed342e0ac4ec06ced4113f5dd46b43d475789`);
+bertako [gardentasun-orriak](https://euskotren.euskadi.eus/gardentasuna/)
+(HTTP 200; 16.786 byte; SHA-256
+`3315c1c84c4d804170c439c1357925e7eebf004f98fa49208c3a361dead73d63`)
+eta [Trabaja en Euskotren orriak](https://euskotren.euskadi.eus/etren-trabaja-con-nosotros/webetren01-content/es/)
+(HTTP 200; 143.875 byte; SHA-256
+`1601ee1218aec1167f2d92b41ff9852002adce50893b66e43b44a81458c30a06`)
+ez dute Euskotren Participacionesi egotzitako deialdirik. Sitemapak (HTTP 200;
+1.685 byte; SHA-256
+`fafc30681c032716a90a259b8cf2853d1acb8e7e487c0c40cdbe794af9b83c21`)
+enplegu-orri estatikoa baino ez du lotzen. Oraingo enplegu-eskaintzak
+[Euskotrenen atari partekatuan](https://euskotren.iformalia.es/) daude:
+bundleak (HTTP 200; 85.678 byte; SHA-256
+`72587a38028552436edf21e0eb5cd55c1a8b06f25c383034001783c8a234a1c5`)
+15 eskaintza aktibo ditu, guztiek EUSKOTREN/Eusko Trenbideak izendatzen dute
+eta batek ere ez Euskotren Participaciones. Lagin gisa [2026-12-14ko
+barne-promozioko bases PDFa](https://repositorio.iformalia.es/public/foradeccoagencia/docs/00/00/02/08/304.pdf)
+(HTTP 200; 513.884 byte; SHA-256
+`528d3d26444abc8f2c2729239f76f5dc1ad2ce0651d33ca74adb7a8e452a9547`)
+berrikusi da; EUSKOTREN adierazten du. Atari hori lehendik erregistratutako
+[`euskotren` scraperrak](scripts/scrapers/euskotren.ts) estaltzen du; ez da
+Euskotren Participacionesentzako scraper berririk gehitu.
+
+[IVAPen enplegu-ataria](https://www.ivap.euskadi.eus/empleo-ivap/) HTTP 200
+eman zuen (31.192 byte; SHA-256
+`a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984`), baina
+Euskotren Participaciones babeslearen kontsultak zerbitzu ez-eskurako orri
+generikoa itzuli zuen (150.506 byte; SHA-256
+`136ae75ea0ad1b0d8bd390afc3d4c3b08f323527fdc89d01a437b66f43010b04`); ez da
+emaitza-hutsik balioztatzen. [Euskadiko enplegu publikoko datu irekien
+feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`; 9.377
+erregistro) ez du Euskotren Participaciones, Euskotren, Eusko Trenbideak edo
+Ferrocarriles Vascos aipatzen duenik. BOPVren 2008-01-01etik 2026-12-29ra
+bitarteko hileroko egutegiak eta 4.763 boletin-sumario ofizialak berrikusi
+ziren; sozietateari buruzko ohar bakarra [2012-06-01eko 107. boletineko 2465
+Dekretua](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2012/06/1202465a.shtml)
+(HTTP 200; 39.844 byte; SHA-256
+`2fa5294cdd0aeb8ff0ef15d7e44da18cce27ccd29f0c9ba41b606b9bc7becfdf`;
+[PDFa](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2012/06/1202465a.pdf)
+HTTP 200; 233.392 byte; SHA-256
+`b95bb78e0bd9ae7a24c23757e007cf320397bf6be3c04a63a0447a9bdd0312bd`;
+[sumarioa](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2012/06/s12_0107.shtml)
+HTTP 200; 48.728 byte; SHA-256
+`b773ae9ecedecfa1efd04e823e28c6cfb57ec66f9a649d6c2444858b7cf59259`) da,
+estatutuak aldatzeko baimena ematen duena, ez enplegu-deialdia. 2025–2026ko bi
+Euskotren aipamenak tarifak eta Eusko Trenbideak/Ferrocarriles Vascos-en
+hitzarmen kolektiboa dira.
+
+Ez da Euskotren Participacionesi egotzitako deialdi edo oinarririk egiaztatu,
+ez da fitxarik inportatu eta ez da scraper edo proba berririk gehitu; `pending`
+estaldura bere horretan dago eta ez du lanpostu-hutsik eza edo estaldura osoa
+adierazten.
+
 ## Burgui / Burgi: 2025eko zerbitzu anitzeko udal-deialdi historikoa
 
 2026-12-01ean [udal-albistea](https://www.burgui.es/noticias/puesto-de-alguacil-media-jornada/)

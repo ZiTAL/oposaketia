@@ -2367,7 +2367,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Erregistro ofizialak sozietate bereizia dela eta Euskotrenen webgunea erabiltzen duela baieztatzen du. Bertako enplegu-deialdiaren PDFak EUSKOTREN izendatzen du, ez Euskotren Participaciones; ez da sozietate honi egotzitako deialdirik eta oinarririk egiaztatu. Zuzeneko estaldura pending da.",
+    "note": "2026-12-29ko estaldura-jarraipenean erakunde-fitxa, Euskotrenen webgune partekatua, enplegu-atari partekatua (euskotren.iformalia.es), IVAPen bilatzailea, Euskadiko enplegu publikoko datu irekien feeda eta BOPVren 2008–2026ko 4.763 boletin-sumario berrikusi dira. Atari partekatuan 15 eskaintza aktibo daude, guztiak Euskotren/Eusko Trenbideak izendatzen dutenak eta batek ere ez Euskotren Participaciones; BOPVn sozietateari buruzko ohar bakarra 2012ko estatutu-aldaketa da, ez enplegu-deialdia. Ez da sozietate honi egotzitako deialdirik eta ez da scraper berririk gehitu; lehendik erregistratutako `euskotren` scraperrak atari partekatua estaltzen du. Zuzeneko estaldura pending da.",
     "websiteFromDirectory": "https://euskotren.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/",
     "websiteDirectoryName": "Euskotren Participaciones, S.A.",
@@ -2384,12 +2384,125 @@
       ]
     },
     "employmentReview": {
-      "checkedAt": "2026-12-01T05:50:19Z",
+      "checkedAt": "2026-12-29",
       "status": "shared-parent-source-no-attributed-call",
       "officialIdentityUrl": "https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/",
       "sharedEmploymentUrl": "https://euskotren.euskadi.eus/etren-trabaja-con-nosotros/webetren01-content/es/",
+      "sharedCurrentEmploymentPortalUrl": "https://euskotren.iformalia.es/",
       "excludedCallDocumentUrl": "https://euskotren.euskadi.eus/contenidos/informacion/etren_transp_trabaja/es_def/adjuntos/ANUNCIO-DEFINITIVO-WEB.pdf",
-      "note": "Erakundearen fitxa ofiziala HTTP 200 bidez irakurri da: Euskotren Participaciones, S.A. merkataritza-sozietatea da eta Euskotrenen webgunea ematen du (SHA-256 ce470643752af19df4859ddf5cb93d5aaa319e45cf47eaef8556ac84ee6af1d3). Gardentasun-atariaren antzinako /trabaja-con-nosotros bideak Euskotrenen atari berrira birbideratzen du; bertako Trabaja en Euskotren orria HTTP 200 da (SHA-256 24c79e6392129c8d3f465d3a2a4037afc113e63ed96f66d1880e6838359cf5df). Lotutako 2023ko agenteen iragarkiaren PDFa HTTP 200 da (SHA-256 ca5ad118836d602fcd4461c51fd18f0a8b4af9a5270b3001f8d61a1bc62c81ae); deitzaile gisa EUSKOTREN dio, ez Euskotren Participaciones. Izen-emate epea 2023koa eta amaitua da. 2024ko kontu ofizialek sozietatea Eusko Trenbideak-Ferrocarriles Vascos S.A.U.ren %100eko partaidetzakoa dela berresten dute. Webgunea partekatzeak ez du enplegatzailea berdina dela frogatzen. Ez da sozietate honi espresuki egotzitako deialdi eta oinarririk egiaztatu; ez da fitxarik inportatu eta berrikuspenak ez du eskaintzarik eza edo estaldura osoa frogatzen."
+      "note": "Erakundearen fitxa ofiziala HTTP 200 bidez irakurri da: Euskotren Participaciones, S.A. merkataritza-sozietatea da eta Euskotrenen webgunea ematen du (SHA-256 ce470643752af19df4859ddf5cb93d5aaa319e45cf47eaef8556ac84ee6af1d3). Gardentasun-atariaren antzinako /trabaja-con-nosotros bideak Euskotrenen atari berrira birbideratzen du; bertako Trabaja en Euskotren orria HTTP 200 da (SHA-256 24c79e6392129c8d3f465d3a2a4037afc113e63ed96f66d1880e6838359cf5df). Lotutako 2023ko agenteen iragarkiaren PDFa HTTP 200 da (SHA-256 ca5ad118836d602fcd4461c51fd18f0a8b4af9a5270b3001f8d61a1bc62c81ae); deitzaile gisa EUSKOTREN dio, ez Euskotren Participaciones. Izen-emate epea 2023koa eta amaitua da. 2024ko kontu ofizialek sozietatea Eusko Trenbideak-Ferrocarriles Vascos S.A.U.ren %100eko partaidetzakoa dela berresten dute. Webgunea partekatzeak ez du enplegatzailea berdina dela frogatzen. Ez da sozietate honi espresuki egotzitako deialdi eta oinarririk egiaztatu; ez da fitxarik inportatu eta berrikuspenak ez du eskaintzarik eza edo estaldura osoa frogatzen. 2026-12-29ko jarraipenean Euskotrenen uneko enplegu-atari partekatua (https://euskotren.iformalia.es/), bertako 15 eskaintza aktiboak, IVAPen bilatzailea, datu irekien feeda eta BOPVren 2008–2026ko 4.763 sumarioak berrikusi dira; xehetasunak `employmentFollowup` eremuan daude. Atari partekatuan ez da Euskotren Participaciones izendatzen duen eskaintzarik; BOPVn 2012ko estatutu-aldaketa baino ez da ageri."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "shared-parent-portal-no-target-attributed-call-no-new-scraper",
+      "verifiedCalls": 0,
+      "officialIdentity": {
+        "url": "https://www.euskadi.eus/entidad/euskotren-participaciones-s-a/web01-a2ogafin/es/",
+        "httpStatus": 200,
+        "bytes": 33356,
+        "sha256": "f48a9b02f1494ea7a7766a794a37e608c2fb39fbb41dc37282ac2d9bd978bb40",
+        "dataUrl": "https://www.euskadi.eus/contenidos/entidad/soc_publica_50/es_def/data/es_r01dtpd1578a4dd20018347eff17224235d618de6c",
+        "dataHttpStatus": 200,
+        "dataBytes": 1827,
+        "dataSha256": "78c3f469413dd9117c53211e72973b123fc16955fb85f486e0dd2d8493b91ec9",
+        "note": "Fitxak eta entitate-fitxaren datuek Euskotren Participaciones, S.A. (CIF A95292942) merkataritza-sozietate gisa identifikatzen dute, eta webgune gisa www.euskotren.eus adierazten dute; ez dakarte enplegu-atari propiorik."
+      },
+      "officialSite": {
+        "directoryUrl": "https://euskotren.eus/",
+        "finalUrl": "https://euskotren.euskadi.eus/hasiera/",
+        "httpStatus": 200,
+        "bytes": 154993,
+        "sha256": "98322ced12933fe316eb56e9ee6ed342e0ac4ec06ced4113f5dd46b43d475789",
+        "transparencyUrl": "https://euskotren.euskadi.eus/gardentasuna/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 16786,
+        "transparencySha256": "3315c1c84c4d804170c439c1357925e7eebf004f98fa49208c3a361dead73d63",
+        "employmentPageUrl": "https://euskotren.euskadi.eus/etren-trabaja-con-nosotros/webetren01-content/es/",
+        "employmentPageHttpStatus": 200,
+        "employmentPageBytes": 143875,
+        "employmentPageSha256": "1601ee1218aec1167f2d92b41ff9852002adce50893b66e43b44a81458c30a06",
+        "sitemapUrl": "https://euskotren.euskadi.eus/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 1685,
+        "sitemapSha256": "fafc30681c032716a90a259b8cf2853d1acb8e7e487c0c40cdbe794af9b83c21",
+        "note": "Euskotrenen webgune partekatuak ez du Euskotren Participacionesi egotzitako enplegu-zerrendarik. Trabaja en Euskotren orriak 2023ko agenteen iragarki historikoaren PDFa baino ez du lotzen; uneko eskaintzak enplegu-atari partekatuan argitaratzen dira."
+      },
+      "sharedParentEmploymentPortal": {
+        "url": "https://euskotren.iformalia.es/",
+        "httpStatus": 200,
+        "bytes": 943,
+        "sha256": "55308805028c11c3d5571d853645395fc598a47c626ae0a033d4ab802308315b",
+        "bundleUrl": "https://euskotren.iformalia.es/js/app.f7195746.js",
+        "bundleHttpStatus": 200,
+        "bundleBytes": 85678,
+        "bundleSha256": "72587a38028552436edf21e0eb5cd55c1a8b06f25c383034001783c8a234a1c5",
+        "activeOffers": 15,
+        "targetNamedOffers": 0,
+        "existingRecurringSource": "euskotren",
+        "sampleBasesUrl": "https://repositorio.iformalia.es/public/foradeccoagencia/docs/00/00/02/08/304.pdf",
+        "sampleBasesHttpStatus": 200,
+        "sampleBasesBytes": 513884,
+        "sampleBasesSha256": "528d3d26444abc8f2c2729239f76f5dc1ad2ce0651d33ca74adb7a8e452a9547",
+        "note": "Atari partekatuaren bundleak 15 eskaintza aktibo ditu; guztiek EUSKOTREN/Eusko Trenbideak izendatzen dute eta batek ere ez du Euskotren Participaciones. Lagin-bases PDFak (2026-12-14ko barne-promozioaren deialdia) EUSKOTREN adierazten du, ez Euskotren Participaciones. Dagoeneko erregistratutako `euskotren` scraperrak atari bera irakurtzen du; ez da sozietate honetarako scraper berririk gehitu."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryUrl": "https://www.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC%3Aeuskadi%3BtF%3Arrhh%3BtT%3Aempleo_publico%3Bm%3DdocumentLanguage.EQ.es%2CrrhhEndDate.GTE.TODAY%2CrrhhSponsor.EQ.Euskotren+Participaciones%3Bpp%3Ar01PageSize.10%2Cr01NavBarBlockSize.10%3B",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 150506,
+        "ivapQuerySha256": "136ae75ea0ad1b0d8bd390afc3d4c3b08f323527fdc89d01a437b66f43010b04",
+        "ivapQueryResult": "IVAPeko bilatzaileak zerbitzu ez-eskurako orri generikoa itzuli zuen (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado); Euskotren babeslearen kontsultak ere orri bera itzuli zuen. Ez da emaitza-hutsik balioztatzen.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataTargetRecords": 0,
+        "openDataEuskotrenRecords": 0,
+        "existingRecurringSources": [
+          "euskotren",
+          "euskadi"
+        ],
+        "note": "Euskadiko enplegu publikoko datu irekien feedak 9.377 erregistro ditu eta ez du Euskotren Participaciones, Euskotren, Eusko Trenbideak edo Ferrocarriles Vascos aipatzen duenik. Lehendik erregistratutako `euskotren` scraperrak atari partekatuaren 15 eskaintzak irakurtzen ditu Euskotren izenarekin; ez zaio Euskotren Participacionesi egotzi. `euskadi` scraperrak etorkizunean feedean agertzen diren erakunde-deialdi datadunak kodea aldatu gabe aurkitu ahalko lituzke."
+      },
+      "bopvReview": {
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "bulletinsChecked": 4763,
+        "range": [
+          "2008-01-01",
+          "2026-12-29"
+        ],
+        "targetNotices": 1,
+        "targetEmploymentCalls": 0,
+        "officialNotices": [
+          {
+            "reference": "2465",
+            "title": "DECRETO 59/2012, de 24 de abril, por el que se autoriza la modificación de los Estatutos Sociales de la sociedad pública unipersonal Euskotren Participaciones, S.A.",
+            "bulletin": {
+              "number": 107,
+              "publishedAt": "2012-06-01",
+              "summaryUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2012/06/s12_0107.shtml",
+              "summaryHttpStatus": 200,
+              "summaryBytes": 48728,
+              "summarySha256": "b773ae9ecedecfa1efd04e823e28c6cfb57ec66f9a649d6c2444858b7cf59259"
+            },
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2012/06/1202465a.shtml",
+            "httpStatus": 200,
+            "bytes": 39844,
+            "sha256": "2fa5294cdd0aeb8ff0ef15d7e44da18cce27ccd29f0c9ba41b606b9bc7becfdf",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2012/06/1202465a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 233392,
+            "pdfSha256": "b95bb78e0bd9ae7a24c23757e007cf320397bf6be3c04a63a0447a9bdd0312bd",
+            "role": "statute-modification-not-employment-call"
+          }
+        ],
+        "note": "2008-01-01etik 2026-12-29ra bitarteko BOPVren hileroko egutegiak eta 4.763 boletin-sumario ofizialak berrikusi ziren. Euskotren Participaciones izeneko ohar bakarra 2012-06-01eko 107. boletineko 2465 Dekretua da, sozietatearen estatutuak aldatzeko baimena ematen duena; ez da enplegu-deialdia. 2025–2026ko bi Euskotren aipamenak tarifak eta Eusko Trenbideak/Ferrocarriles Vascos-en hitzarmen kolektiboa dira, ez Euskotren Participacionesi egotzitako deialdiak."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean Euskotren Participaciones, S.A.ren fitxa ofiziala eta datuak, Euskotrenen webgune partekatua, enplegu-atari partekatua (euskotren.iformalia.es), IVAPen bilatzailea, Euskadiko enplegu publikoko datu irekien feeda eta BOPVren 2008–2026ko 4.763 boletin-sumarioak berrikusi ziren. Atari partekatuak 15 eskaintza aktibo ditu, guztiak Euskotren/Eusko Trenbideak izendatzen dutenak eta batek ere ez Euskotren Participaciones; lagin-bases ofizialak ere EUSKOTREN adierazten du. Datu irekien feedak ez du Euskotren taldeko erregistrorik. BOPVn sozietateari buruzko ohar bakarra 2012ko estatutu-aldaketa da, ez enplegu-deialdia. Ez da Euskotren Participacionesi egotzitako deialdirik eta oinarririk egiaztatu, ez da fitxarik inportatu eta ez da scraper berririk gehitu: atari partekatua lehendik erregistratutako `euskotren` scraperrak estaltzen du. Berrikuspenak ez du eskaintzarik eza edo enplegu-estaldura osoa frogatzen."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
