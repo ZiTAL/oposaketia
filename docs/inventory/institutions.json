@@ -6375,7 +6375,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "BSTK Fundazioaren nortasuna eta basotik.eus webgune ofiziala egiaztatu dira. Webguneko robots.txt fitxategiak ChatGPT-User agenteari sarbidea debekatzen dio; enplegu-ataria eta hautaketa-agiriak ezin izan dira zuzenean egiaztatu.",
+    "note": "BSTK Fundazioa, basotik.eus webgune ofiziala eta Gipuzkoa Irekiko 8 fitxako gardentasun-katalogoa 2026-12-29an egiaztatu dira. Katalogoak 2025eko eta 2024ko OPE XLS ofizialak lotzen ditu, baina bietan adierazten da ez dela lan eskaintza publikorik egin; ez dago indarreko deialdien zerrendarik. basotik.eus robots.txt fitxategiak ChatGPT-User agenteari sarbidea debekatzen dio eta enplegu-ataria eta hautaketa-agiriak ez ziren zuzenean egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza ezta estaldura osoa adierazten.",
     "employmentReview": {
       "checkedAt": "2026-12-03",
       "status": "official-site-robots-disallowed",
@@ -6389,6 +6389,144 @@
       "followupCheckedAt": "2026-12-22",
       "followupNote": "Gipuzkoako 2024ko aurrekontuaren BSTK memoriak hiru lanposturako hautaketa-prozesuak amaitu zirela eta Batea Consultores-ek kudeatu zituela baieztatzen du (2. or.). Memoria atzera begirako froga da: ez ditu deialdien iragarkiak, oinarriak edo etorkizuneko deialdiak aurkitzeko zerrenda ematen. Basotikeko robots.txt fitxategiak ChatGPT-User agenteari Disallow: / ezartzen jarraitzen du. Ez da scraper edo katalogo-fitxarik gehitu; estaldura pending da.",
       "note": "Euskadiko fundazioen erregistro ofizialak BSTK Fundazioa (F-483, G72868631) identifikatzen du eta www.basotik.eus argitaratzen du haren webgune gisa. Erregistroko orria eta HTTPS bidezko robots.txt fitxategia HTTP 200 bidez eskuratu dira, ziurtagiria egiaztatuta. Robots fitxategiak ChatGPT-User agenteari Disallow: / ezartzen dio; ez da araua saihestu. Ezin izan da enplegu-atal zehatzik, benetako langile-hautaketako deialdirik edo haren oinarri ofizialik zuzenean egiaztatu. Ez da scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-iturri guztien estaldura frogatzen."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-transparency-reviewed-annual-ope-empty-no-reusable-listing",
+      "foundationRegisterUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/bstk-fundazioa/",
+      "foundationRegisterHttpStatus": 200,
+      "foundationRegisterSnapshotSha256": "0eaeb12780c0dc893d3f2ae788c267d140690f3d7aa4b1a882ad915643c2aeed",
+      "foundationRegisterNote": "Verified-HTTPS snapshot identifies BSTK FUNDAZIOA (F-483, CIF G72868631) in Donostia / San Sebastián, Gipuzkoa, and publishes http://www.basotik.eus. Liferay tokens change between requests, so the HTML hash is a snapshot.",
+      "officialSiteUrl": "https://www.basotik.eus/",
+      "officialRobotsUrl": "https://www.basotik.eus/robots.txt",
+      "officialRobotsSha256": "9e66869218112b942f93be458b0ee9a83ec264c8712f6b45d8a3f35cf01d87d1",
+      "officialSiteAccessNote": "On 2026-12-29 https://www.basotik.eus/robots.txt returned HTTP 200 with the same SHA-256 as the 2026-12-03 review (9e668692...). It disallows / for ChatGPT-User, ClaudeBot and a long list of other automated agents; its User-agent: * group allows public pages but disallows search, */asset_publisher, */group/, */o/, */c/portal/ and other portlet paths. The ChatGPT-User restriction was respected: no basotik.eus employment page, staff-call notice or selection document was fetched. No TLS validation was disabled.",
+      "irekiaOrganizationId": "2461992",
+      "irekiaRobotsUrl": "https://www.gipuzkoairekia.eus/robots.txt",
+      "irekiaRobotsSha256": "8ba5e0b385958bc18b4124a69d9af0e7247307e70caf031c253b1405c9d4c6fd",
+      "irekiaCatalogueUrl": "https://www.gipuzkoairekia.eus/es/gardentasuneko-katalogoa?organizationId=2461992",
+      "irekiaCatalogueHttpStatus": 200,
+      "irekiaCatalogueSha256": "48dfaa185fa28a12e1d70e7b10f4d30066e820df94b84c03ad1728174571d3cc",
+      "irekiaCatalogueEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasuneko-katalogoa?organizationId=2461992",
+      "irekiaCatalogueEuSha256": "b6bfc897a616e1744f2d3102009abca0edd4b8cd12f7e8b5c2132aa19dcdecc0",
+      "irekiaCatalogueItemCount": 8,
+      "irekiaCatalogueItems": [
+        "Convenios (2026-03-10)",
+        "Altos cargos y responsables (2026-03-09)",
+        "Organización, Planificación y Patrimonio de BSTK Fundazioa (2026-03-09)",
+        "BSTK Fundazioa- contratos (2026-03-09)",
+        "Subvenciones (2026-03-09)",
+        "Economía, presupuestos y auditoría (2026-03-09)",
+        "Consultas, quejas y sugerencias (2026-03-09)",
+        "Programas y planes de la Fundación BSTK (2026-03-09)"
+      ],
+      "irekiaCatalogueNote": "Gipuzkoa Irekia's clean public transparency catalogue returns 8 items for BSTK Fundazioa (organizationId 2461992) on a single page. All eight detail pages were reviewed; none is an active staff-call listing or employment notice page. The items cover convenios, senior posts, organisation/planning/assets, contracts, grants, budgets/audit, queries/complaints and programmes/plans.",
+      "irekiaOrganizationPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/organizaci%C3%B3n-planificaci%C3%B3n-y-patrimonio/2461992",
+      "irekiaOrganizationPageSha256": "cba8a70890870e070767dcc63a57ef14ed4e40598fff4c9770907474fcda1595",
+      "irekiaOrganizationPageEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/organizaci%C3%B3n-planificaci%C3%B3n-y-patrimonio/2461992",
+      "irekiaOrganizationPageEuSha256": "a1da2e0dfbcca0bb54f48d451bb61ea128dbd4b3c851f252c6e030e756a11d2a",
+      "irekiaOrganizationPageNote": "Updated 2026-03-09. The page contains functions, applicable regulations, organisation chart, manager CV, headquarters, staff numbers and remuneration, annual personnel information PDFs, an 'Oferta pública de empleo' section with 2025 and 2024 XLS files, worker representatives, collective agreement and compatibility resolutions. No active call listing, selection notice, bases, syllabus or deadline is published on the page.",
+      "annualPublicEmploymentOfferDocuments": [
+        {
+          "label": "Lan eskaintza publikoa 2025 / Oferta pública de empleo 2025",
+          "url": "https://www.gipuzkoairekia.eus/documents/2461992/2474650/30.1+Lan+eskaintza+publikoa_2025.xls/130fac1f-5f6a-2a6d-b073-87b4134a28de?t=1771926482841",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 63488,
+          "sha256": "1f20bb3684ce794b6809c927446391da64a1c24c24a8428a17a4396e7cf582d8",
+          "sheetHeaderYear": 2021,
+          "statementEu": "2025. urtean ez da lan eskaintza publikorik egin.",
+          "statementEs": "En el ejercicio 2025 no se han realizado ofertas públicas de empleo."
+        },
+        {
+          "label": "Lan eskaintza publikoa 2024 / Oferta pública de empleo 2024",
+          "url": "https://www.gipuzkoairekia.eus/documents/2461992/2474650/30.1+Lan+eskaintza+publikoa.xls/cf82ed81-aab5-b0cf-432e-6dcc7f163bc7?t=1739526448566",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 64000,
+          "sha256": "640a4900084e320f7c033e6d6e7aee54b8ec66b4091bc330fd6df6641537fdc5",
+          "sheetHeaderYear": 2021,
+          "statementEu": "2024. urtean ez da lan eskaintza publikorik egin.",
+          "statementEs": "En el ejercicio 2024 no se han realizado ofertas públicas de empleo."
+        }
+      ],
+      "annualPersonnelInfoDocuments": [
+        {
+          "label": "Información sobre el personal_2025",
+          "url": "https://www.gipuzkoairekia.eus/documents/2461992/2670469/30.1+LANGILEEI+BURUZKO+INFORMAZIOA.pdf/ea51db53-173d-195a-df38-35c5e651caa0?t=1772805658342",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 417401,
+          "pages": 1,
+          "sha256": "eb25124079988cc7d060723724c7211ebcc3394cd70b6cd17be39001ca85ea85",
+          "updatedAtInDocument": "2025-12-31",
+          "note": "One-page personnel summary naming BSTK FUNDAZIOA: 4 workers, 100% indefinite contracts, 0% temporary contracts, 50% women in posts of responsibility, no assigned linguistic profiles and 1 senior-management contract."
+        },
+        {
+          "label": "Información sobre el personal_2024",
+          "url": "https://www.gipuzkoairekia.eus/documents/2461992/2474650/30.1+LANGILEEI+BURUZKO+INFORMAZIOA.pdf/a2b5ed9c-4514-8cad-fed5-8441f9e34720?t=1739526316864",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 414702,
+          "pages": 1,
+          "sha256": "52b75222bec90a48196dde9e45b0b0041e66d8887bc9967456fb661de2d42519",
+          "updatedAtInDocument": "2024-12-31",
+          "note": "One-page personnel summary naming BSTK FUNDAZIOA: 3 workers, 100% indefinite contracts, 0% temporary contracts, 50% women in posts of responsibility, no assigned linguistic profiles and 1 senior-management contract."
+        }
+      ],
+      "verifiedCallCount": 0,
+      "verifiedDocumentCount": 2,
+      "reusableListingFound": false,
+      "reusableListingNote": "Gipuzkoa Irekia's 8 BSTK transparency items expose no active staff-call listing, selection-notice feed or search. The 'Oferta pública de empleo' section contains only static annual XLS declarations that no public employment offer was made in 2024 or 2025; these are not active calls with requirements, deadlines or selection documents. The 2024 budget activity memo's reference to three selection processes managed by Batea Consultores remains retrospective evidence without the original call notices or bases. No reusable official employment listing, feed or search that can discover future BSTK calls was found; therefore no scraper, focused test or catalogue record was added.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "No record mentions BSTK or Basotik."
+        },
+        {
+          "source": "IVAP · enplegu publikoko bilaketa (rrhhSponsor BSTK, BASOTIK, FUNDACION BSTK, BSTK FUNDAZIOA, BASOTIK FUNDAZIOA)",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.BSTK,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "sha256": "d99876526b5dd05d8bbac86e1781cebfba0433322d858cc9eaf8ef3b69743ed7",
+          "matches": 0,
+          "note": "All five sponsor variants returned the generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.'), not an explicit zero-result listing. Other variant SHA-256 values: BASOTIK 5fa1b6de156e402ec92dc5de0d5e56fe7e546d389a3f955438344c42b2018517, FUNDACION BSTK d2a00a8b18f1b0a854db117f1cd2d71c6232137f8658cf3c799ee8c06b87e6df, BSTK FUNDAZIOA feeaeeac787b795baab0a5a4c62b2fed18421eb685df11030118ea7f9241d2e3, BASOTIK FUNDAZIOA f1063b69d30aa40d9c609cb1c75e9dc4198cd9270e0ce4ae26a163f5df146d6c. None is counted as verified vacancy absence."
+        },
+        {
+          "source": "Gipuzkoako Foru Aldundia · LLEHautaketaProzesuakWEB concursos",
+          "url": "https://egoitza.gipuzkoa.eus/WAS/CORP/LLEHautaketaProzesuakWEB/concursos?locale=es",
+          "httpStatus": 200,
+          "sha256": "3364ce5e9b886f3b5f8cab5726bb0894dd274de9a02c8642da02003ebca2f4d2",
+          "matches": 0,
+          "note": "The public Diputación selection listing showed only Diputación calls and no BSTK/Basotik mention. Uliazpi (concursosC) and Kabia use separate endpoints; no BSTK foundation listing was found."
+        },
+        {
+          "source": "Batea · ofertas de empleo y feed JSON",
+          "url": "https://empleo.batea.com/jobs",
+          "httpStatus": 200,
+          "sha256": "7232b4657f57a04bac8e525a966685326668f3c4b7ad1a8bd3e8b3b312b5aa0d",
+          "jobsJsonUrl": "https://empleo.batea.com/jobs.json",
+          "jobsJsonSha256": "a9cb8795d95c13092c96377a4a8180d967c0b73849fc372794b583b617d15205",
+          "activeOffers": 26,
+          "matches": 0,
+          "note": "No active offer mentioned BSTK or Basotik. Batea is a private/contracted recruitment portal; the 2024 budget activity memo says Batea Consultores managed the three 2023 selection processes (14,202 EUR), but it is not BSTK's official public employment listing."
+        },
+        {
+          "source": "Campo & Ochandiano · procesos de selección activos",
+          "url": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+          "httpStatus": 200,
+          "sha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+          "activeOffers": 41,
+          "matches": 0,
+          "note": "No active offer mentioned BSTK or Basotik."
+        }
+      ],
+      "accessNote": "On 2026-12-29 all requests used verified HTTPS and no TLS validation was disabled. Python urllib strict chain validation failed locally for the Gipuzkoa hosts ('Basic Constraints of CA cert not marked critical'), so curl was used. Liferay tokens and session cookies change between requests, so HTML SHA-256 values are snapshots; the XLS and PDF hashes are exact downloads. basotik.eus robots.txt still disallows / for ChatGPT-User and other listed bots; no basotik.eus employment page, call notice or selection document was fetched. Gipuzkoa Irekia robots.txt allows the clean catalogue query with organizationId, detail pages and document URLs used, while disallowing the WAR_DOGGipuzkoaIrekiaPublicportlet filter parameter.",
+      "note": "Reviewed on 2026-12-29. The Euskadi foundation register still identifies BSTK Fundazioa (F-483, G72868631) and publishes www.basotik.eus; its robots.txt still disallows / for ChatGPT-User and other listed bots, so no basotik.eus employment page or selection document was fetched. Material new evidence was found in Gipuzkoa Irekia's official transparency catalogue for BSTK Fundazioa (organizationId 2461992): 8 public items on one page, all reviewed, none an active staff-call listing or employment notice page. Its 'Organización, Planificación y Patrimonio' page links two official annual OPE XLS files: the 2025 and 2024 files each state that no public employment offer was made in that year (although both sheet headers say 2021), and neither contains a call, post, requirement, deadline, bases or syllabus. The 2025 personnel information PDF records 4 workers (100% indefinite, 1 senior-management contract) and the 2024 PDF records 3 workers; no linguistic profiles are assigned. These static declarations are not a reusable call listing. Euskadi public-employment open data (9,377 records) had no BSTK/Basotik record; five IVAP sponsor searches returned the generic service-unavailable page, not an explicit zero result; the Gipuzkoa Diputación selection listing had no BSTK mention; Batea's public jobs page and JSON feed (26 active offers) and Campo & Ochandiano's active API (41 offers) had no BSTK/Basotik offer. The 2024 budget activity memo's three Batea-managed selection processes remain retrospective evidence without verified call notices or bases. No reusable official employment listing, feed or search was found, so no scraper, focused test, recurring-source registration or catalogue record was added. Status remains pending; this does not establish vacancy absence or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
