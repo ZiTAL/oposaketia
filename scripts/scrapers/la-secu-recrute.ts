@@ -8,6 +8,14 @@ import {baseCall,categoryFor,clean,educationIds} from './shared';
 export const SECU_SEARCH='https://www.lasecurecrute.fr/recherche?regions=75&nbre=tous';
 type SecuListing={url:string;title:string;organization:string;town:string};
 const origin=new URL(SECU_SEARCH).origin;
+// Multi-town alternatives and employee-only mutation notices are not open Iparralde vacancies.
+const alternativeWorkplace=/\bou\b|\bet\b|\//;
+const reservedMobility=/\bmutation\b|\bexclusivement.*interne\b|\bmobilite interne\b/;
+function explicitIparraldeTown(value:string):string|null{
+  const workplace=clean(value);
+  if(alternativeWorkplace.test(normalize(workplace)))return null;
+  return iparraldeWorkplaceTown(workplace);
+}
 export function parseSecuSearch(html:string):SecuListing[]{
   const $=load(html),selected=$('#check-region-75:checked');
   if(selected.attr('value')!=='75'||normalize(clean($('label[for="check-region-75"]').text()))!=='nouvelle aquitaine')throw new Error('Sécu Nouvelle Aquitaine region is not selected');
@@ -24,11 +32,11 @@ export function parseSecuSearch(html:string):SecuListing[]{
     if(url.origin!==origin||url.username||url.password||!/^\/offre-emploi\/[^/]+\/nouvelle-aquitaine\/\d+$/.test(url.pathname))throw new Error('Unexpected Sécu vacancy URL');
     if(seen.has(url.href))throw new Error('Sécu search repeats a vacancy');seen.add(url.href);
     const location=card.find('.ico-localisation').clone();location.find('.sr-only').remove();
-    const town=iparraldeWorkplaceTown(clean(location.text()));
+    const town=explicitIparraldeTown(location.text());
     if(!town)return;
     const title=clean(card.find('h3').first().text()),organization=clean(card.find('h4').first().text());
     // Mobility restricted to existing employees is not an external vacancy.
-    if(/uniquement par mutation|exclusivement.*(?:mutation|interne)|mobilite interne/.test(normalize(title)))return;
+    if(reservedMobility.test(normalize(title)))return;
     if(!title||!organization)throw new Error('Sécu vacancy title or employer is missing');
     listings.push({url:url.href,title,organization,town});
   });
@@ -49,7 +57,7 @@ export function parseSecuVacancy(html:string,listing:SecuListing,now:string):Cal
     try{const parsed=jobSchema.safeParse(JSON.parse($(node).text()));return parsed.success?[parsed.data]:[];}catch{return [];}
   });
   if(jobs.length!==1)throw new Error('Sécu JobPosting is not recognized');
-  const job=jobs[0],title=clean($('h1').first().text()),town=iparraldeWorkplaceTown(job.jobLocation.address.addressLocality);
+  const job=jobs[0],title=clean($('h1').first().text()),town=explicitIparraldeTown(job.jobLocation.address.addressLocality);
   if(town!==listing.town||normalize(clean(job.title))!==normalize(title)||normalize(clean(job.hiringOrganization.name))!==normalize(listing.organization))throw new Error('Sécu offer does not match its listed employer or workplace');
   const call=baseCall('la-secu-recrute',listing.url,now,'País Vasco francés');call.title=title;call.organization=clean(job.hiringOrganization.name);call.location=town;call.province=iparraldeProvince(town);call.category=categoryFor(title);
   call.deadline=isoDay(job.validThrough);const start=isoDay(job.datePosted);
