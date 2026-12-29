@@ -3160,7 +3160,16 @@
           "categories": 2,
           "tags": 2
         },
-        "wordpressSearchQueries": ["empleo", "trabajo", "trabaja", "seleccion", "personal", "bolsa", "rrhh", "oferta"],
+        "wordpressSearchQueries": [
+          "empleo",
+          "trabajo",
+          "trabaja",
+          "seleccion",
+          "personal",
+          "bolsa",
+          "rrhh",
+          "oferta"
+        ],
         "note": "Homepage, robots.txt and all eight child sitemaps returned HTTP 200. The site has no employment, recruitment or selection page; WordPress search returned only general news, legal and privacy pages, and the publication sitemap contains only placeholder/test entries. No vacancy, deadline, syllabus or selection bases are published."
       },
       "officialEntityDirectory": {
@@ -3242,9 +3251,18 @@
           }
         ],
         "otherQueries": [
-          {"query": "BIMEPSA", "results": 0},
-          {"query": "BIMEP SA", "results": 0},
-          {"query": "Biscay Marine Energy Platform", "results": 5}
+          {
+            "query": "BIMEPSA",
+            "results": 0
+          },
+          {
+            "query": "BIMEP SA",
+            "results": 0
+          },
+          {
+            "query": "Biscay Marine Energy Platform",
+            "results": 5
+          }
         ],
         "note": "Full-text BOPV search executed with the official advanced-search form session. None of the five notices is an employment call, selection process, job vacancy or bases document."
       },
@@ -3273,7 +3291,9 @@
         "openDataRecords": 9377,
         "openDataTargetRecords": 0,
         "openDataEveRecords": 46,
-        "existingRecurringSources": ["euskadi"],
+        "existingRecurringSources": [
+          "euskadi"
+        ],
         "openDataNote": "The feed has 9,377 records and none mentions BIMEP, Biscay or Marine Energy. Its 46 Ente Vasco de la Energía records are sponsored by EVE, not BIMEP. The feed is already consumed by the registered euskadi scraper, so future BIMEP-attributed feed records would be discovered without code changes."
       },
       "externalActiveOfferChecks": {
@@ -3403,7 +3423,17 @@
         "robotsHttpStatus": 200,
         "robotsBytes": 112,
         "robotsSha256": "4bd795ba65156c60fa0596dd138081f0fbd33296748ca3da357c61a6b2b16033",
-        "wordpressSearchQueries": ["empleo", "trabajo", "seleccion", "personal", "rrhh", "bolsa", "oferta", "cadem", "contratacion"],
+        "wordpressSearchQueries": [
+          "empleo",
+          "trabajo",
+          "seleccion",
+          "personal",
+          "rrhh",
+          "bolsa",
+          "oferta",
+          "cadem",
+          "contratacion"
+        ],
         "note": "The EVE parent site has no CADEM or staff-selection listing. Its 118-page sitemap contains no employment page, and WordPress searches returned only general news, publications, transparency and procurement pages. The perfil de contratante pages are public purchasing, not staff selection."
       },
       "bopvReview": {
@@ -3469,7 +3499,9 @@
         "openDataRecords": 9377,
         "openDataTargetRecords": 0,
         "openDataEveRecords": 46,
-        "existingRecurringSources": ["euskadi"],
+        "existingRecurringSources": [
+          "euskadi"
+        ],
         "note": "The feed contains 9,377 records and no CADEM, Centro para el Ahorro, Ahorro y Desarrollo, A01025741 or Energético y Minero record. Its 46 Ente Vasco de la Energía records are sponsored by EVE, not CADEM. The feed is already consumed by the registered euskadi scraper, so future CADEM-attributed feed records would be discovered without code changes."
       },
       "note": "2026-12-29 coverage follow-up reviewed the official Euskadi entity sheet and its 2024 financial sheet (0.00 average employees), the EVE CADEM transparency page and updated governance documents (Personal row «Sin plantilla»), the EVE parent-site sitemap and WordPress search, BOPV full-text search (68 dispositions; 8 authorities-and-personnel and 5 announcements reviewed, none a CADEM call), IVAP sponsor queries (generic service-unavailable page, not empty results), and the Euskadi public-employment open-data feed (9,377 records, 0 CADEM, 46 EVE). No CADEM-attributed employment call or official selection bases were verified, and no reusable CADEM employment listing was found. No scraper, focused test, registration or catalogue record was added. Coverage remains pending; this review does not prove absence of future vacancies or complete employment coverage."
@@ -3571,7 +3603,16 @@
         "robotsHttpStatus": 200,
         "robotsBytes": 112,
         "robotsSha256": "4bd795ba65156c60fa0596dd138081f0fbd33296748ca3da357c61a6b2b16033",
-        "wordpressSearchQueries": ["empleo", "trabajo", "seleccion", "personal", "rrhh", "bolsa", "oferta", "shesa"],
+        "wordpressSearchQueries": [
+          "empleo",
+          "trabajo",
+          "seleccion",
+          "personal",
+          "rrhh",
+          "bolsa",
+          "oferta",
+          "shesa"
+        ],
         "participatedCompaniesUrl": "https://www.eve.eus/quienes-somos/sociedades-participadas/",
         "participatedCompaniesHttpStatus": 200,
         "participatedCompaniesBytes": 117000,
@@ -3652,7 +3693,9 @@
           "rrhhRules": "",
           "physicalUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/she_asistente_dire/es_def/index.shtml"
         },
-        "existingRecurringSources": ["euskadi"],
+        "existingRecurringSources": [
+          "euskadi"
+        ],
         "note": "The feed contains one SHESA-attributed record: the closed 2024 Asistente de Dirección call with empty rrhhRules. The feed is already consumed by the registered euskadi scraper, which selects recent Euskadi rows and would discover future SHESA-attributed feed records without code changes. This establishes reusable feed coverage only for calls published there; it does not prove all future SHESA calls will be published in the feed."
       },
       "note": "2026-12-29 coverage follow-up reviewed the official public-employment profile, official entity directory and 2024 financial sheet, the EVE SHESA transparency page, the EVE parent-site sitemap and WordPress searches, the EVE participated-companies page, BOPV full-text search (17 dispositions, none employment), IVAP sponsor queries (generic service-unavailable page), and the 9,377-record Euskadi public-employment open-data feed (1 SHESA record, the closed 2024 call, already consumed by the registered euskadi scraper). The 2024 financial sheet reports 6.00 average employees while the transparency page states «Sin plantilla»/«Langilerik gabe»; the discrepancy is recorded, not reconciled. No SHESA employment call with official selection bases was verified and no new reusable SHESA-specific listing was found. No scraper, focused test, registration or catalogue record was added; no new code was needed because the existing euskadi feed scraper covers future SHESA-attributed feed records. Coverage remains pending; this review does not prove absence of future vacancies or complete employment coverage."
@@ -4055,8 +4098,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 29,
-    "status": "pending",
-    "note": "Txosteneko Agencia Vasca de Protección de Datos izena 16/2023 Legeak sortutako Autoridad Vasca de Protección de Datos izenarekin lotu da. 2024ko OPEa 2026an iraungi zen; 2026ko letraduen merezimendu-lehiaketa karrerako funtzionarioentzat bakarrik da. Ez da txanda irekiko deialdi eta oinarri bikoterik egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "2026-12-29ko estaldura-jarraipenean BOPVren sumario ofizialen indizean oinarritutako `avpd` scraperra gehitu da etorkizuneko erakundearen berariazko deialdi irekietarako. 2024ko OPEa 2026an iraungi zen eta 2025-2026ko barne-konkurtsoak (concurso específico / méritos) karrerako funtzionarioentzat ziren; ez da sarbide irekiko deialdirik aurkitu. Estaldura partziala da: Administrazio Orokorraren OPE orokorrak eta BOPVn 90 egunetik kanpo edo beste kanal batzuetan argitaratutako deialdiak ez dira automatikoki estaltzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -4088,6 +4131,150 @@
       "internalCompetitionUrl": "https://www.euskadi.eus/bopv2/datos/2026/09/2603815a.shtml",
       "internalCompetitionSha256": "84898f5240397a23ef4940456a9581623a1004fa14b7092444296d7edfa33cac",
       "note": "The 2024 official offer identifies the current Autoridad Vasca de Protección de Datos as successor to the Agencia named in the report. The official homepage links to its Empleo público page; both returned HTTP 200 over verified HTTPS, but the retrieved employment-page HTML provided no call records. The 2024 offer of five posts was declared expired by BOPV 2026/3104 and did not itself contain individual selection bases. BOPV 2026/3815 contains full bases for two legal inspector posts but is a merit contest restricted to career civil servants, so it is excluded from the public-entry catalogue. The reviewed paths are permitted by robots.txt. No open-access staff call with official selection documents was verified; no scraper or call was added. This does not prove vacancy absence or complete employment coverage."
+    },
+    "sourceIds": [
+      "avpd"
+    ],
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "bopv-summary-listing-connected-no-current-call",
+      "officialSite": {
+        "homepageUrl": "https://www.avpd.eus/webavpd01-content/es/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 173077,
+        "homepageSha256": "9aef23df08b92814c1102c4e3e7e22f7d2e8f634ddcc8b0a130c5176378eb9cc",
+        "employmentUrl": "https://www.avpd.eus/webavpd01-emppub/es/",
+        "employmentHttpStatus": 200,
+        "employmentBytes": 172244,
+        "employmentSha256": "684bd1b5adfe747e33410da2624e092a05849ad980860a6f11511a8b4d29afeb",
+        "employmentResult": "Recurso no encontrado; sin fichas de convocatorias",
+        "personalUrl": "https://www.avpd.eus/avpd-personal/webavpd01-content/es/",
+        "personalHttpStatus": 200,
+        "personalBytes": 176993,
+        "personalSha256": "4b2e0e02c1b52330de54e8166b9985fc4221e1f72a9255f723486f7100d02fbd",
+        "transparencyUrl": "https://www.avpd.eus/webavpd01-transparencia/es/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 48806,
+        "transparencySha256": "7fdda21fed4cf27811eb7629716a30b346f62c984686510f27992f0fe657a45e",
+        "robotsUrl": "https://www.avpd.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsSha256": "eda26603bfade60dfa21c0e679abfa066f2618b735b6ca7d782af73872b73486",
+        "employmentListingUrls": 0,
+        "note": "Webgunea, Empleo público orria, Personal orria, gardentasun-ataria eta robots.txt berrikusi ziren. Enplegu-orriak \"Recurso no encontrado\" baino ez du itzultzen, deialdi-fitxarik gabe. Personal orriak RPT eta ordainsari-PDFak lotzen ditu, ez hautaketa-deialdietarako zerrenda. Gardentasun-atariak ez du enplegu-zerrenda edo bilaketa bereizirik."
+      },
+      "officialEmploymentSources": {
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataAvpdRecords": 1,
+        "openDataHistoricalRecord": {
+          "title": "Letrado/a Instructor/a Inspector/a. Concurso excepcional de consolidación de empleo",
+          "startDate": "2023-01-16",
+          "endDate": "2023-02-17",
+          "sponsor": "Agencia Vasca de Protección de Datos",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/avpd_letrado_instruc/es_def/index.shtml",
+          "note": "2023ko erregistro historikoa, 365 eguneko leihoa baino zaharragoa; ez da uneko deialdia."
+        },
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap",
+          "gobierno-vasco"
+        ],
+        "note": "Euskadiko enplegu publikoko datu irekien feedak 9.377 erregistro ditu eta haietatik bakarra dago AVPDri egotzita: 2023ko kontzesio historikoko fitxa. Ez dago AVPDri egotzitako 2026ko edo gaur egungo fitxarik. IVAPeko, Euskadiko enplegu publikoko eta/edo gobernu-mailako atari orokorrek deialdi orokorrak barne hartzen dituzte, baina ez dago AVPDri esleitutako sarbide irekiko plaza eta oinarrien parerik egiaztatuta."
+      },
+      "bopvListing": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23900,
+        "calendarSha256": "1c9219aa760fc528a589c0069cc6e6438ca1e544719ad39df0b12a02b875b6bd",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "summaryIndexHttpStatus": 200,
+        "summaryIndexBytes": 37837,
+        "summaryIndexSha256": "9a4010639dd6eb2877c51d4f2b32c395986aceddd063598acab48e036a8de399",
+        "robotsUrl": "https://www.euskadi.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 35749,
+        "robotsSha256": "e6ec55f8b8ef12b4533c12032496d5c264fdeeea8decd32fc07ba279555d4c9f",
+        "recentBulletinsChecked": 62,
+        "recentRange": [
+          "2026-09-30",
+          "2026-12-29"
+        ],
+        "recentAvpdNotices": 1,
+        "recentAvpdCalls": 0,
+        "full2025BulletinsChecked": 252,
+        "full2026BulletinsChecked": 248,
+        "full2025AvpdNotices": 8,
+        "full2026AvpdNotices": 8,
+        "fullYearsOpenAccessCalls": 0,
+        "verifiedHistoricalNotices": [
+          {
+            "reference": "2025/03110",
+            "title": "RESOLUCIÓN de 19 de junio de 2025, del presidente de la Autoridad Vasca de Protección de Datos, por la que se aprueba la convocatoria y las bases del concurso específico para la provisión de un puesto de trabajo de la Escala Administrativa, Subgrupo C1, nivel de complemento de destino 22.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/07/2503110a.shtml",
+            "httpStatus": 200,
+            "bytes": 33841,
+            "sha256": "fc1869b86ad887826cfa2efc52ed31c8aadac05e7314251043f16f78a059e63e",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/07/2503110a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 328176,
+            "pdfSha256": "6105f736da89024ada18126795a0b4d8bfd89d5501fdc48ed55deebe3310ea32",
+            "role": "restricted-internal-specific-contest-excluded"
+          },
+          {
+            "reference": "2025/04941",
+            "title": "RESOLUCIÓN de 9 de octubre de 2025, del presidente de la Autoridad Vasca de Protección de Datos, por la que se aprueba la convocatoria y las bases del concurso específico para la provisión de un puesto de Auditor/a Informático/a Inspector/a de la Autoridad Vasca de Protección de Datos, Escala Superior Facultativa de Sistemas de Información, Subgrupo A1, nivel de complemento de destino 27.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/11/2504941a.shtml",
+            "httpStatus": 200,
+            "bytes": 33983,
+            "sha256": "7809dcc108921ce731e06db693dddbf278bcdefb8d496bdedaf49a7fd9c2d2a0",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/11/2504941a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 268027,
+            "pdfSha256": "1dc5b8feb76b541bf38c02d7f1ae37e8c4ceaada7075e64da95a53ec4bc34572",
+            "role": "restricted-internal-specific-contest-excluded"
+          },
+          {
+            "reference": "2026/03815",
+            "title": "RESOLUCIÓN de 28 de julio de 2026, del presidente de la Autoridad Vasca de Protección de Datos, por la que se aprueba la convocatoria de provisión de dos puestos de trabajo de letrado/a instructor/a inspector/a de la Autoridad Vasca de Protección de Datos.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603815a.shtml",
+            "httpStatus": 200,
+            "bytes": 64857,
+            "sha256": "58b3ef50ef494e6b4a9c397e8d4b7867b9fbb8b7b7f72b6aa5a3355e2092301c",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603815a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 237800,
+            "pdfSha256": "f8619a065e1bf2f413447d16e4d4dbd1b0adc8e7fc8be64896f3f10be42e889e",
+            "role": "restricted-career-civil-servant-merit-contest-excluded",
+            "note": "Lehenago 2026-12-03an egiaztatutako oharra; HTML snapshotaren SHA-256a une honetakoa da."
+          },
+          {
+            "reference": "2026/04668",
+            "title": "RESOLUCIÓN de 19 de octubre de 2026, del presidente de la Autoridad Vasca de Protección de Datos, por la que se convoca la XI Edición de los Premios a la protección de datos de carácter personal.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2604668a.shtml",
+            "httpStatus": 200,
+            "bytes": 61421,
+            "sha256": "088d7fb0f9876898c44e69022a2c090b618aa8700f12358bb97df0ed7f651ed6",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/11/2604668a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 249037,
+            "pdfSha256": "aa25bf26305520010102630a84c61a4e3f792674ccc2b70d211b261039c6ceb2",
+            "role": "non-employment-award-excluded"
+          }
+        ],
+        "note": "2026-09-30etik 2026-12-29ra bitarteko azken 90 eguneko 62 boletin-sumarioak eta 2025-2026ko 500 boletin-sumarioak berrikusi ziren. 2025-2026ko 16 AVPD oharretatik (2025ean 8, 2026an 8) ez dago sarbide irekiko enplegu-deialdirik: 2025eko bi barne-konkurtso espezifiko (2025/03110, 2025/04941), 2026ko karrerako funtzionarioentzako merezimendu-lehiaketa bat (2026/03815) eta beste ebazpen, premio, RPT, estatutu eta administrazio-oharrak dira. Azken 90 egunetan AVPDren ohar bakarra XI. Datuak Babesteko Premioen deialdia da (2026/04668), ez enplegu-deialdia. BOPVren hileroko egutegiak eta sumarioak berrerabilgarriak dira etorkizuneko deialdietarako."
+      },
+      "scraper": {
+        "id": "avpd",
+        "file": "scripts/scrapers/avpd.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/avpd.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Scraperrak azken 90 egunetako BOPVren hileroko egutegiak eta sumarioak irakurtzen ditu, Autoridades y Personal atalean AVPDren izena eta testua dituzten deialdiak hautatzen ditu, barne-konkurtso espezifikoak, merezimendu-lehiaketak, hornidura-prozedurak, premioak, dirulaguntzak, izendapenak, ceseak eta ebazpenak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu. Ez du plazorik, baldintzarik, plaza-kopururik ez temarik asmatzen. Estaldura partziala da: 90 egunetatik kanpoko oharrak, AVPDren webgunean edo beste kanal batzuetan bakarrik argitaratutakoak eta Administrazio Orokorraren OPE orokorrak ez dira automatikoki estaltzen."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean AVPDren webgunea eta enplegu-orria (oraindik \"Recurso no encontrado\" hutsik), gardentasun-ataria, robots.txt, IVAP/Euskadiko enplegu datu irekien feeda eta BOPVren 2025-2026ko 500 boletin-sumarioak berrikusi ziren. Ez da sarbide irekiko deialdi berririk ez AVPDri esleitutako OPE orokorrik aurkitu; 2025-2026ko bi barne-konkurtso espezifikoak eta 2026ko merezimendu-lehiaketa karrerako funtzionarioentzat ziren eta ez dira katalogoan sartu. BOPVren sumario-egutegietatik abiatzen den `avpd` scraperra gehitu da etorkizuneko erakundearen berariazko deialdi irekietarako; estaldura partziala da."
     }
   },
   {
