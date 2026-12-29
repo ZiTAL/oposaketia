@@ -61657,14 +61657,186 @@
     "websiteDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/sauguis-saint-etienne",
     "websiteDirectoryCheckedAt": "2026-11-18T08:56:13.998Z",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-15",
-      "url": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
-      "outcome": "official-general-source-no-verifiable-municipal-call",
-      "note": "The CAPB commune profile and the national public-service mairie directory identify Sauguis-Saint-Étienne and its municipal contact, but neither supplies a municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for territorial authority offers. The accessible CDG-assisted recruitment list did not name Commune de Sauguis Saint Etienne; its nearby Basabürüa school grouping and Tardets SIVOM offers name different employers. Targeted searches of the official employment portals did not yield a call naming this municipality as employer with official selection documents. The CDG-assisted list covers only recruitments supported by CDG 64, and search results cannot establish complete historical or current coverage. No municipal call, deadline, syllabus or scraper was added.",
+      "reviewedAt": "2026-12-29T10:41:00Z",
+      "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-ville=64509&search-distance=20",
+      "outcome": "official-listings-empty-no-municipal-website-or-call",
+      "priorReview": "2026-12-15 (official-general-source-no-verifiable-municipal-call; url https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/; officialMunicipalityDirectoryUrl https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/sauguis-saint-etienne; nationalMunicipalityDirectoryUrl https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/48b1d9c0-aaea-4398-853f-fca4584fc02f; officialEmploymentPortalUrl https://www.emploi-territorial.fr/accueil; cdgAssistedRecruitmentUrl https://recrutement.cdg-64.fr/recrutement/): The CAPB commune profile and the national public-service mairie directory identify Sauguis-Saint-Étienne and its municipal contact, but neither supplies a municipal website or recruitment page. CDG 64 identifies Emploi Territorial as the reference portal for territorial authority offers. The accessible CDG-assisted recruitment list did not name Commune de Sauguis Saint Etienne; its nearby Basabürüa school grouping and Tardets SIVOM offers name different employers. Targeted searches of the official employment portals did not yield a call naming this municipality as employer with official selection documents. The CDG-assisted list covers only recruitments supported by CDG 64, and search results cannot establish complete historical or current coverage. No municipal call, deadline, syllabus or scraper was added.",
+      "note": "Coverage follow-up on 29 December 2026 (retrieval snapshots recorded 29 December 2026 10:35-10:41 UTC); recorded hashes are retrieval snapshots, and dynamic pages such as Emploi Territorial, CDG 64, CAPB, Service Public and Choisir le Service Public insert per-response values so repeated fetches can produce different hashes. No current Sauguis-Saint-Étienne public call, selection document, syllabus or reusable municipal employment listing was verified. The CAPB commune profile (Mise à jour 2 July 2025; https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/sauguis-saint-etienne, SHA-256 3fb5dda1f37750fd412a83419faba3d779a7068140d258118d7233d84ae6fe46) gives mayor Pierre ARROSSAGARAY, 169 inhabitants, telephone 0559285797 and email communedesauguis@gmail.com, with no municipal website or employment listing link; its Basque profile (Eguneratzea 3 July 2025; https://www.communaute-paysbasque.fr/eu/instituzioa/nire-herriari-buruzko-berriak/herriak/zalgize-doneztebe, SHA-256 57b5333be4b4cb1250ec11e0a8f8748639b11d42780290db67de2b613d449210) gives the same details. The national Service Public mairie directory (Modifié le 27 November 2025; https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/48b1d9c0-aaea-4398-853f-fca4584fc02f, SHA-256 1e995cd57a123166c62ab0ef9865eb1c0b4684022a0766c01d07f978c9a19fac) gives 375 Elizako Bidea, 64470 Sauguis-Saint-Étienne, telephone 05 59 28 57 97, email communedesauguis@gmail.com, Monday and Thursday 08:00-12:00, with no website or recruitment link. BANATIC (INSEE 64509, SIREN 216405092; https://www.banatic.interieur.gouv.fr/commune/64509-Sauguis-Saint-Etienne, SHA-256 14950f14bfcb66490a0b8d9852525b33e3e7721a04305c12b6b9546680578864) gives 375 Elizako bidea, 64470, same telephone and email, mayor M. Pierre ARROSSAGARAY and population 176 (172 municipal), with no municipal website or recruitment link. The data.le64.fr commune record (https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records?where=code_insee%3D%2264509%22&limit=1, SHA-256 f12aa3e6cf3f2cfa424b0081927b1530c59555644697d2285be2bad6de0b299b) gives population 169, code INSEE 64509 and EPCI CA PAYS BASQUE (SIREN 200067106), with no website or recruitment field. AFNIC RDAP returned HTTP 404 NOT_FOUND_DOMAIN_NAME_WITH_NAME for all 18 candidate domains; IntraMuros sitemap (SHA-256 9f37267690443eb732645f6ad29b3762f8f85790db1c53621626f29b0017c894, 25,525 URLs) has no Sauguis, Zalgize or Doneztebe page, so no domain-based or directory-based municipal site was found. CDG 64's official employment page https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/ (SHA-256 eb0c1551d9ea30b43f3525396f3dd4a241e9356a64fb20389a85edfff077827e) still directs applicants to Emploi Territorial. Both CDG 64 recruitment tables listed 7 current offers each, including Commune de Pagolle and SIVOM du Canton de Tardets posts but no Sauguis-Saint-Étienne offer: https://recrutement.cdg-64.fr/recrutement/recherche.php (SHA-256 59897066be6671d71bd7b51f5f3ad684504fc17b27f7e72058b466e373722d62) and https://recrutement.cdg-64.fr/recrutement/recherche3.php (SHA-256 18afbb0140f37016b76f47910e5530c0911a5fc81ad04bfb2641a4296a7ab43d). CDG 64 site searches for Sauguis (https://www.cdg-64.fr/recherche/?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5Bsword%5D=Sauguis, SHA-256 795d98ed83413671076c2938fada15655cdcb44c56648a33cde555e396076d98) returned one newsletter result mentioning a 2024 archival mission in the commune, and Sauguis-Saint-Etienne (SHA-256 6daf63f9fa37d6ee5e5f236d5b21a5f2ab354f74837bea2a8d8613d45fe23853) returned one newsletter PDF result; Zalgize (SHA-256 b33de35cb8122134ba62ea52fd4df6eca18441c173f30eb03ce2667380a8f141), Doneztebe (SHA-256 a72fd5083357c6221c11f1682c4375b2c14ab71a3b69deacbec98642ba879818) and 64509 (SHA-256 0ea87f653a90ac629abcc5249ea7d70ed81002270b1b471537a22c07a71c87f4) each returned 'Aucun résultat n'a été trouvé'. CDG 64's public-acts recueil https://www.cdg-64.fr/le-cdg-64/recueil/ (SHA-256 47f3a4fb708e57e0603fd6cf155e08342e250f74deedcfc43798e39b825cae30) listed 215 unique dumpFile documents; all 215 were retrieved HTTP 200, 208 yielded extractable text and 7 were image-only. Sauguis appears only in eight November 2025 governance/board-meeting extracts (documents 13992-13999, including budget, tariffs, subscriptions, inventory and an employment-retirement cumulation convention) as the attendance entry for mayor Pierre ARROSSAGARAY, an excused CDG board member; none is a municipal vacancy or recruitment declaration, and the 7 image-only documents had no extractable text and were not OCRed. Emploi Territorial keyword searches for Sauguis (https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Sauguis, SHA-256 f0d15b2bbfc6334ccd71f39018b7f251ae0f078b3b1b4f7ab756d68ed4bc9728; RSS https://www.emploi-territorial.fr/rss?adv-search=Sauguis, SHA-256 fe1af9e4415384291b282b3fa80fbc7999feee76637bca70acfd9ed51d76dd80, 0 items), Sauguis restricted to department 64 (SHA-256 e1f7fd7c8c4c8b9bd01b6ae4c09548a9302c9c3c857d9e45814cdb536aca99ad), Sauguis-Saint-Etienne (SHA-256 2693515f0d3d0ecfba22fff61f6bda1ad825f14b579cb221d9b7b66fb9b57689), Zalgize (SHA-256 5a505ec21bbf2b3e36bc25b4179e189e5be1a8e2edab10acd1ff568e77e5e918; RSS SHA-256 cf78554f6908c791c6ffd16a4af59c0b77948cd59edf884c15b55f601e4f47ec, 0 items), Zalgize-Doneztebe (SHA-256 53408c9e8bfaede71be00a96b6277b13c7067ebf9ba6ad866a2ea6b60570b1fb) and 64509 (SHA-256 e7f8ba94e13d95e7bc20f5d71fe778e0448bfdbabddd188a6a3f4444391e6c7f) each returned 0 offers. The official commune search for INSEE 64509 at 5 km (https://www.emploi-territorial.fr/emploi-mobilite/?search-ville=64509&search-distance=5, SHA-256 49a14580dc975fb22ca745c1b403a05825905644deb6740fedc456f5ecf31035; RSS SHA-256 76815c4cd3feb03bb2632c99bf2593c36775ae81389798331b082ad82cd70adf, 1 item) returned only O064261224000749 Secrétaire administratif et comptable, SIVOM DU CANTON DE TARDETS, workplace Tardets-Sorholus, published 24/12/2026, deadline 24/01/2027 (SHA-256 c09bce550270c7202ed072f935cfb85b71e6ba187144d95c3f03ba42c5f61004), whose text mentions a possible cumul with the RPI de Basaburua but names the SIVOM as employer; at 20 km (https://www.emploi-territorial.fr/emploi-mobilite/?search-ville=64509&search-distance=20, SHA-256 38efb1b8949a4fddf1dd8615c40271c826e4261ae79bebf938c203b3513873bc; RSS SHA-256 09d0c8bad26fb9dedee8477e41eec175bf44eb8ae31173e15b893e94b99935ed, 2 items) it returned that offer plus O064261214000703 Agent polyvalent d'entretien et des espaces verts, COMMUNE DE PAGOLLE, workplace Pagolle, published 14/12/2026, deadline 17/01/2027 (SHA-256 0e1110acc6fe3951ef7a853b470f65ba91cf5581cfb8dd27b2e60a83d1f8937f); neither is a Sauguis-Saint-Étienne municipal call. The department 064 Emploi Territorial search (https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064, page 1 SHA-256 a1d582c11d2a07e0bfe71084ca90fcb99f343970c290858ed4df6ea82c769f63; RSS SHA-256 8a90d5476da5a7a70752e661bca36325cf7484f0b24b3947bccee6f2dfcb20ea, 100 items) carried 119 current offers across pages 1-6; all 119 detail pages were retrieved and none mentions Sauguis, Zalgize, Doneztebe or 64509. The public advertising list https://www.emploi-territorial.fr/publicite-legale/?etab=65 (SHA-256 63f75e1c71c44cec9c66616307051ae877d2be1c6ecc080124a9e29978c6e77a) showed the latest 10 normal vacancy declarations (06420261224962 dated 24/12/2026 through 06420261023974 dated 26/10/2026) and 10 cancellations; the allowed page names only arrêté numbers, CDG 64 and dates, and the robots.txt-disallowed /arretes/normal/ and /arretes/annul/ PDFs were not fetched. https://www.emploi-territorial.fr/robots.txt was respected (SHA-256 1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d). Choisir le Service Public department 64 https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/ (page 1 SHA-256 76d7a486cf03c01f92d5c0d68ce0f5631b66143147608919b75d8c89bb5f416c, page 11 SHA-256 7d882fabd85d2ce0822a4e1de55b602d2335281d2812c8e21a445c574387303d, page 12 SHA-256 ec1001024ef3d1b686747df89f1dd3028a1e899c92f514334eae5d5349caba12) carried 214 distinct current offers across pages 1-11 (20 each, 14 on page 11, page 12 empty), and none mentions Sauguis, Zalgize, Doneztebe or 64509. CAPB's official employment list https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi (SHA-256 07fe303b6158154d488b237e9c055e7ce0992c6650eefe68b6a6435dabd15ec4) showed five entries (seasonal ALSH animators 139-2026-PLSP deadline 10/01/2027, seasonal ALSH technician 140-2026-PLSP, HGV mechanic 144-2026-PCVD, tourism internship 146-2026-ECO and a spontaneous-application item); all five detail pages were retrieved (including https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi/offres-demploi-et-stages/candidature-spontanee-emploi-stage-et-apprentissage, SHA-256 6e9585278f6aed92c12faa3c5506c1bff326e7b6f43f3d0f7a3a60862ddcfad1) and none mentions Sauguis or Zalgize. The seasonal animator offer https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi/offres-demploi-et-stages/animateurs-saisonniers-alsh-h-f-pour-les-vacances-dhiver-et-de-printemps-139-2026-plsp (SHA-256 0fcea2cd8a9f7c3db6a56e9db1fddea2a44c313333c09d8b90769333d23cf25d), published 10/12/2026 with deadline 10/01/2027, names CAPB as employer, lists Basabürüa-Soule Xiberoa ALSH (3 bascophone childhood animators) and links a 3-page PDF, but is not a Sauguis municipal call. No new or previously missed reusable municipal employment listing was found, so no scraper, registration or catalogue call was added; the existing registered emploi-territorial, choisir-public, capb and cdg64 scrapers cover future live department 64 offers, CAPB vacancies and CDG 64 listings. No current Sauguis-Saint-Étienne municipal public call, application deadline, requirement, selection rules or syllabus was verified, and these point-in-time listings do not establish complete historical coverage or prove absence of future vacancies; the older zero-call recordEvidence is partial catalogue evidence only.",
+      "officialEmploymentGuideUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "officialSourceUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "officialSourceSha256": "eb0c1551d9ea30b43f3525396f3dd4a241e9356a64fb20389a85edfff077827e",
       "officialMunicipalityDirectoryUrl": "https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/sauguis-saint-etienne",
+      "officialMunicipalityDirectorySha256": "3fb5dda1f37750fd412a83419faba3d779a7068140d258118d7233d84ae6fe46",
+      "officialMunicipalityDirectoryBasqueUrl": "https://www.communaute-paysbasque.fr/eu/instituzioa/nire-herriari-buruzko-berriak/herriak/zalgize-doneztebe",
+      "officialMunicipalityDirectoryBasqueSha256": "57b5333be4b4cb1250ec11e0a8f8748639b11d42780290db67de2b613d449210",
+      "officialMunicipalityDirectoryResult": "Mise à jour 2 July 2025; mayor Pierre ARROSSAGARAY, 169 inhabitants, telephone 0559285797, email communedesauguis@gmail.com; no municipal website or employment listing link. Basque profile updated 3 July 2025 with same details.",
       "nationalMunicipalityDirectoryUrl": "https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/pyrenees-atlantiques/48b1d9c0-aaea-4398-853f-fca4584fc02f",
-      "officialEmploymentPortalUrl": "https://www.emploi-territorial.fr/accueil",
-      "cdgAssistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/"
+      "nationalMunicipalityDirectorySha256": "1e995cd57a123166c62ab0ef9865eb1c0b4684022a0766c01d07f978c9a19fac",
+      "nationalMunicipalityDirectoryModifiedAt": "2025-11-27",
+      "nationalMunicipalityDirectoryResult": "375 Elizako Bidea, 64470 Sauguis-Saint-Étienne; telephone 05 59 28 57 97; email communedesauguis@gmail.com; Monday and Thursday 08:00-12:00; no website or recruitment link.",
+      "communeIdentityUrl": "https://www.banatic.interieur.gouv.fr/commune/64509-Sauguis-Saint-Etienne",
+      "communeIdentitySha256": "14950f14bfcb66490a0b8d9852525b33e3e7721a04305c12b6b9546680578864",
+      "communeIdentityResult": "INSEE 64509, SIREN 216405092, 375 Elizako bidea 64470, telephone 05 59 28 57 97, email communedesauguis@gmail.com, mayor M. Pierre ARROSSAGARAY, population 176 (172 municipal); no municipal website or recruitment link.",
+      "le64DirectoryRecordUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records?where=code_insee%3D%2264509%22&limit=1",
+      "le64DirectoryRecordSha256": "f12aa3e6cf3f2cfa424b0081927b1530c59555644697d2285be2bad6de0b299b",
+      "le64DirectoryRecordResult": "Population 169, code INSEE 64509, EPCI CA PAYS BASQUE (SIREN 200067106); no website or recruitment field.",
+      "municipalDomainChecks": {
+        "sauguis-saint-etienne.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "164d71b0387ca2badeffa2fad541a71471b6d39484bcffc2c552232caaf62491"
+        },
+        "sauguis.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "11ea3d3ae71df48ac1f4dede760575bad390de822e6e8fd4a8db644a58cfb937"
+        },
+        "sauguis-saint-etienne.com": {
+          "httpStatus": 404,
+          "rdapSha256": "0efcbb8c7d2852935ab265db116477ea0796370fc182f1206081f539507912ca"
+        },
+        "sauguis-saint-etienne.eus": {
+          "httpStatus": 404,
+          "rdapSha256": "8dbe32d058adb2cb9dfc14bfcf02bb25e99cc1affd6c1eea7b0466f2ecc3bcc5"
+        },
+        "sauguis.eus": {
+          "httpStatus": 404,
+          "rdapSha256": "ff265bf942eb7956126cc5bd761ee8069ce286bebaae0be7bc5f956000b97c6f"
+        },
+        "mairie-sauguis.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "90333e3a90d71b64237750aa515d2804aee143702c54fa1e87bfa7831dca36be"
+        },
+        "mairie-sauguis-saint-etienne.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "bee11b3422fa98367a0b180bc6bed84a5de438e8f75b5b0a39b27b6271f60e19"
+        },
+        "zalgize.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "2ae1734d1d6a8552b6ca4bc6315660efb172634a5a52ef04f71d059379e8a713"
+        },
+        "zalgize-doneztebe.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "6cdf3cff892a9ddb213005eb6a2dd64c8e306334929a4f2cd3abf159656e2b44"
+        },
+        "zalgize-doneztebe.eus": {
+          "httpStatus": 404,
+          "rdapSha256": "23ba93d641b6b969faf53bb44747f0759936c5f17ce06015106ab6d4e621754d"
+        },
+        "zalgize.eus": {
+          "httpStatus": 404,
+          "rdapSha256": "55778b53477bd7b82ee59ed696d14de469260537c6270b87492ac51b0c74edb3"
+        },
+        "mairie-de-sauguis.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "26380cbafde92dc6687ea3039036b7ef12ebcf2539a82dbb42e26df9dccdf01e"
+        },
+        "mairiedesauguis.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "e16c48c2fb0fe4200918986231492fe3459c8e97fa22f2766da24878220ac0c2"
+        },
+        "sauguis64.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "ca77733d66681b8581e08d028acfb1b6324b29b89f0ae398c97e686c85407fb4"
+        },
+        "sauguis-saint-etienne64.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "2dc768fbe81e6992677be4966cc5c0e82d60b4fff4bb0f726d836183f183e92d"
+        },
+        "zalgize-doneztebe.com": {
+          "httpStatus": 404,
+          "rdapSha256": "4a9241042356f2ae3282188df2db3335856a7656bd4a22c2fba15a4fb2279171"
+        },
+        "mairie-sauguis-saint-etienne.com": {
+          "httpStatus": 404,
+          "rdapSha256": "270c30c830880517cccea21e91640d6e27179543fda1506c677940d28d40cc47"
+        },
+        "commune-sauguis.fr": {
+          "httpStatus": 404,
+          "rdapSha256": "61dd28b8463b5bc5443fc0dc0c99597e2362df7c8faabb4e381b08d0bd9da999"
+        }
+      },
+      "municipalDomainChecksResult": "AFNIC RDAP returned HTTP 404 NOT_FOUND_DOMAIN_NAME_WITH_NAME for all 18 candidate domains; no domain-based municipal site was found.",
+      "intramurosSitemapUrl": "https://www.intramuros.org/sitemap.xml",
+      "intramurosSitemapSha256": "9f37267690443eb732645f6ad29b3762f8f85790db1c53621626f29b0017c894",
+      "intramurosSitemapResult": "25,525 URLs with no Sauguis, Zalgize or Doneztebe page.",
+      "territorialKeywordSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Sauguis",
+      "territorialKeywordSearchSha256": "f0d15b2bbfc6334ccd71f39018b7f251ae0f078b3b1b4f7ab756d68ed4bc9728",
+      "territorialKeywordOfferCount": 0,
+      "territorialKeywordRssUrl": "https://www.emploi-territorial.fr/rss?adv-search=Sauguis",
+      "territorialKeywordRssSha256": "fe1af9e4415384291b282b3fa80fbc7999feee76637bca70acfd9ed51d76dd80",
+      "territorialKeywordRssItemCount": 0,
+      "territorialKeywordResult": "Zero current offers and zero RSS items for Sauguis; also 0 offers for Sauguis restricted to department 64 (SHA-256 e1f7fd7c8c4c8b9bd01b6ae4c09548a9302c9c3c857d9e45814cdb536aca99ad), Sauguis-Saint-Etienne (SHA-256 2693515f0d3d0ecfba22fff61f6bda1ad825f14b579cb221d9b7b66fb9b57689), Zalgize (SHA-256 5a505ec21bbf2b3e36bc25b4179e189e5be1a8e2edab10acd1ff568e77e5e918; RSS SHA-256 cf78554f6908c791c6ffd16a4af59c0b77948cd59edf884c15b55f601e4f47ec, 0 items), Zalgize-Doneztebe (SHA-256 53408c9e8bfaede71be00a96b6277b13c7067ebf9ba6ad866a2ea6b60570b1fb) and 64509 (SHA-256 e7f8ba94e13d95e7bc20f5d71fe778e0448bfdbabddd188a6a3f4444391e6c7f).",
+      "territorialCommune5kmSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-ville=64509&search-distance=5",
+      "territorialCommune5kmSearchSha256": "49a14580dc975fb22ca745c1b403a05825905644deb6740fedc456f5ecf31035",
+      "territorialCommune5kmOfferCount": 1,
+      "territorialCommune5kmRssUrl": "https://www.emploi-territorial.fr/rss?search-ville=64509&search-distance=5",
+      "territorialCommune5kmRssSha256": "76815c4cd3feb03bb2632c99bf2593c36775ae81389798331b082ad82cd70adf",
+      "territorialCommune5kmRssItemCount": 1,
+      "territorialCommune20kmSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-ville=64509&search-distance=20",
+      "territorialCommune20kmSearchSha256": "38efb1b8949a4fddf1dd8615c40271c826e4261ae79bebf938c203b3513873bc",
+      "territorialCommune20kmOfferCount": 2,
+      "territorialCommune20kmRssUrl": "https://www.emploi-territorial.fr/rss?search-ville=64509&search-distance=20",
+      "territorialCommune20kmRssSha256": "09d0c8bad26fb9dedee8477e41eec175bf44eb8ae31173e15b893e94b99935ed",
+      "territorialCommune20kmRssItemCount": 2,
+      "territorialCommuneResult": "Five-kilometre search returned only O064261224000749 Secrétaire administratif et comptable, SIVOM DU CANTON DE TARDETS, Tardets-Sorholus, published 24/12/2026, deadline 24/01/2027 (SHA-256 c09bce550270c7202ed072f935cfb85b71e6ba187144d95c3f03ba42c5f61004), whose text mentions possible cumul with RPI de Basaburua but names the SIVOM as employer. Twenty-kilometre search returned that offer plus O064261214000703 Agent polyvalent d'entretien et des espaces verts, COMMUNE DE PAGOLLE, Pagolle, published 14/12/2026, deadline 17/01/2027 (SHA-256 0e1110acc6fe3951ef7a853b470f65ba91cf5581cfb8dd27b2e60a83d1f8937f). Neither is a Sauguis-Saint-Étienne municipal call.",
+      "territorialDepartmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+      "territorialDepartmentSearchSha256": "a1d582c11d2a07e0bfe71084ca90fcb99f343970c290858ed4df6ea82c769f63",
+      "territorialDepartmentOfferCount": 119,
+      "territorialDepartmentDetailPagesChecked": 119,
+      "territorialDepartmentResult": "Department 064 search carried 119 current offers across pages 1-6; all 119 detail pages were retrieved and none mentions Sauguis, Zalgize, Doneztebe or 64509.",
+      "territorialDepartmentRssUrl": "https://www.emploi-territorial.fr/rss?search-dept=064",
+      "territorialDepartmentRssSha256": "8a90d5476da5a7a70752e661bca36325cf7484f0b24b3947bccee6f2dfcb20ea",
+      "territorialDepartmentRssItemCount": 100,
+      "territorialRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+      "territorialRobotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
+      "territorialPublicActsUrl": "https://www.emploi-territorial.fr/publicite-legale/?etab=65",
+      "territorialPublicActsSha256": "63f75e1c71c44cec9c66616307051ae877d2be1c6ecc080124a9e29978c6e77a",
+      "territorialPublicActsListedNormalCount": 10,
+      "territorialPublicActsListedCancellationCount": 10,
+      "territorialPublicActsResult": "Latest normal declaration 06420261224962 dated 24/12/2026 through 06420261023974 dated 26/10/2026; cancellations AN06420261224963 through AN06420261016869; allowed listing shows only arrêté numbers, CDG 64 and dates, and robots-disallowed PDFs were not fetched; no Sauguis mention on the listing.",
+      "cdgEmploymentUrl": "https://www.cdg-64.fr/acces-a-lemploi-territorial/bourse-de-lemploi/recherche-demploi-acceder-aux-offres/",
+      "cdgEmploymentSha256": "eb0c1551d9ea30b43f3525396f3dd4a241e9356a64fb20389a85edfff077827e",
+      "cdgRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+      "cdgRecruitmentSha256": "59897066be6671d71bd7b51f5f3ad684504fc17b27f7e72058b466e373722d62",
+      "cdgRecruitmentOfferCount": 7,
+      "cdgAssistedRecruitmentUrl": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+      "cdgAssistedRecruitmentSha256": "18afbb0140f37016b76f47910e5530c0911a5fc81ad04bfb2641a4296a7ab43d",
+      "cdgAssistedRecruitmentOfferCount": 7,
+      "cdgRecruitmentResult": "Seven current offers in each CDG 64 table, including Commune de Pagolle and SIVOM du Canton de Tardets posts; no Sauguis-Saint-Étienne offer.",
+      "cdgSiteSearchUrls": {
+        "Sauguis": "https://www.cdg-64.fr/recherche/?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5Bsword%5D=Sauguis",
+        "Sauguis-Saint-Etienne": "https://www.cdg-64.fr/recherche/?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5Bsword%5D=Sauguis-Saint-Etienne",
+        "Zalgize": "https://www.cdg-64.fr/recherche/?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5Bsword%5D=Zalgize",
+        "Doneztebe": "https://www.cdg-64.fr/recherche/?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5Bsword%5D=Doneztebe",
+        "64509": "https://www.cdg-64.fr/recherche/?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5Bsword%5D=64509"
+      },
+      "cdgSiteSearchSha256": {
+        "Sauguis": "795d98ed83413671076c2938fada15655cdcb44c56648a33cde555e396076d98",
+        "Sauguis-Saint-Etienne": "6daf63f9fa37d6ee5e5f236d5b21a5f2ab354f74837bea2a8d8613d45fe23853",
+        "Zalgize": "b33de35cb8122134ba62ea52fd4df6eca18441c173f30eb03ce2667380a8f141",
+        "Doneztebe": "a72fd5083357c6221c11f1682c4375b2c14ab71a3b69deacbec98642ba879818",
+        "64509": "0ea87f653a90ac629abcc5249ea7d70ed81002270b1b471537a22c07a71c87f4"
+      },
+      "cdgSiteSearchResult": "Sauguis returned one newsletter result mentioning a 2024 archival mission in the commune; Sauguis-Saint-Etienne returned one newsletter PDF result; Zalgize, Doneztebe and 64509 each returned 'Aucun résultat n'a été trouvé'.",
+      "cdgPublicActsUrl": "https://www.cdg-64.fr/le-cdg-64/recueil/",
+      "cdgPublicActsSha256": "47f3a4fb708e57e0603fd6cf155e08342e250f74deedcfc43798e39b825cae30",
+      "cdgPublicActsDocumentCount": 215,
+      "cdgPublicActsExtractableTextCount": 208,
+      "cdgPublicActsImageOnlyCount": 7,
+      "cdgPublicActsCoverage": "All 215 unique dumpFile documents retrieved fresh with HTTP 200; 208 yielded extractable text and 7 were image-only. Searchable text mentions Sauguis only in eight November 2025 governance/board-meeting extracts (13992-13999) recording mayor Pierre ARROSSAGARAY as an excused CDG board member, not a municipal vacancy or recruitment declaration; the 7 image-only documents had no extractable text and were not OCRed.",
+      "choisirDepartmentSearchUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+      "choisirDepartmentSearchSha256": "76d7a486cf03c01f92d5c0d68ce0f5631b66143147608919b75d8c89bb5f416c",
+      "choisirDepartmentOfferCount": 214,
+      "choisirDepartmentPage11Sha256": "7d882fabd85d2ce0822a4e1de55b602d2335281d2812c8e21a445c574387303d",
+      "choisirDepartmentPage12Sha256": "ec1001024ef3d1b686747df89f1dd3028a1e899c92f514334eae5d5349caba12",
+      "choisirDepartmentResult": "Pages 1-11 carried 214 distinct current offers (pages 1-10 had 20 each, page 11 had 14, page 12 had 0); none mentions Sauguis, Zalgize, Doneztebe or 64509.",
+      "capbEmploymentUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+      "capbEmploymentSha256": "07fe303b6158154d488b237e9c055e7ce0992c6650eefe68b6a6435dabd15ec4",
+      "capbEmploymentOfferCount": 5,
+      "capbEmploymentDetailPagesChecked": 5,
+      "capbEmploymentResult": "Five entries (seasonal ALSH animators 139-2026-PLSP deadline 10/01/2027, seasonal ALSH technician 140-2026-PLSP, HGV mechanic 144-2026-PCVD, tourism internship 146-2026-ECO and a spontaneous-application item); all five detail pages were retrieved and none mentions Sauguis or Zalgize.",
+      "capbSeasonalOfferUrl": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi/offres-demploi-et-stages/animateurs-saisonniers-alsh-h-f-pour-les-vacances-dhiver-et-de-printemps-139-2026-plsp",
+      "capbSeasonalOfferSha256": "0fcea2cd8a9f7c3db6a56e9db1fddea2a44c313333c09d8b90769333d23cf25d",
+      "capbSeasonalOfferResult": "Published 10/12/2026 with deadline 10/01/2027; employer CAPB, lists Basabürüa-Soule Xiberoa ALSH (3 bascophone childhood animators) and a 3-page PDF; not a Sauguis municipal call."
     },
     "provinceNameInSource": "Sauguis-Saint-Etienne",
     "provinceSource": "https://www.eke.eus/fr/culture-basque/pays-basque/pays-basque-nord-ou-iparralde/communes-du-pays-basque-nord",
