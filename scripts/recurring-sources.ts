@@ -18,6 +18,6 @@ export const recurringSourceIds = [
   'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas', 'bizkaikoa', 'gaikuntza', 'zugaztel', 'azpiegiturak', 'crowdfunding-bizkaia', 'seed-capital', 'azkue', 'garbiker', 'palacio-euskalduna', 'sueskola',
   'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'cma-nouvelle-aquitaine', 'ejie',
   'bassussarry', 'guethary', 'guiche', 'hendaye', 'ascain', 'mouguerre', 'briscous', 'ainhoa', 'baigorry', 'arcangues', 'ahetze', 'labastide-clairence', 'hasparren', 'iholdy', 'arancou', 'souraide', 'saint-jean-de-luz', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'saint-palais', 'mauleon-licharre', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
-  'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi',
+  'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi', 'basque-trade',
   'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64',
 ] as const;

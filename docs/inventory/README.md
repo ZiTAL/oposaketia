@@ -12206,6 +12206,83 @@ agiri bereizirik egiaztatu. Basque Traderen webgunea orain irakurgarria da,
 baina ez da bertan langile-deialdietarako zerrenda berrerabilgarririk aurkitu.
 Ez da erakunde honetarako beste scraper bat gehitu.
 
+2026-12-29ko estaldura-jarraipenean [Euskadiko enplegu publikoko datu irekien feeda](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; 9.377 erregistro; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`)
+berriro aztertu zen. Feedak Agencia Vasca de Internacionalización / Basque Trade
+& Investment eta bere Brasil/Singapur/AEB sozietateei egotzitako 68 fitxa ditu,
+izenen aldaerekin. Horietatik 23k Bizkaia lurraldea dute adierazita eta
+lehendik erregistratutako `euskadi` scraperrak estaltzen ditu; gainerako 45ek
+lurralde-adierazpenik ez dute (haien IVAP fitxetan ez dago `Ámbito` eremurik),
+eta `euskadi` scraperrak lehenago baztertzen zituen. 2026-12-29tik 365 eguneko
+leihoan bost fitxa daude, guztiak 2026koak.
+
+Horregatik `basque-trade` scraper berria gehitu da
+(`scripts/scrapers/basque-trade.ts`, `scripts/scrape.ts` eta
+`scripts/sources.ts` fitxategietan lotuta, `scripts/recurring-sources.ts`
+fitxategian erregistratuta eta `tests/basque-trade.test.ts` proba fokuratuekin).
+Feed osoa irakurtzen du, Basque Trade & Investment-i egotzitako eta lurralde
+adierazirik gabeko fitxak hautatzen ditu, IVAP fitxako «¿Quién oferta?»
+eremuan erakundea egiaztatzen du, eta 365 egun baino berriagoak edo etorkizuneko
+deialdiak bakarrik bidaltzen ditu. `euskadi` scraperrak estaltzen dituen
+lurralde-adierazia duten fitxak ez ditu bikoizten. Dokumentu ofizial gisa
+`euskadi.eus` domeinuko bases/temario estekak baino ez ditu lotzen, eta PDFak
+badira SHA-256 bidez egiaztatzen ditu; kanpoko enplegu-atarietako estekek ez
+dira oinarri ofizial gisa gehitzen. Scraperrak ez ditu estaltzen Basque
+Traderen webgunean, Lanbideko bolsan, kanpoko kontratatzaileetan edo erakundeari
+esleitu gabeko deialdi orokorretan bakarrik argitaratutakoak.
+
+[2025eko Project Manager (Reino Unido e Irlanda) fitxa](https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/copia_londres_projectmanager/es_def/index.shtml)
+(HTTP 200; 163.363 byte; SHA-256
+`3e59396e67d991fe836ac6a3bb32b010a45707499ce4bfaecb2ce78f28dea433`),
+2025-07-23tik 2025-08-13ra, eta haren
+[BASES PDF ofiziala](https://www.ivap.euskadi.eus/contenidos/empleo_publico/copia_londres_projectmanager/es_def/adjuntos/RU-E-IRLANDA.pdf)
+(HTTP 200; 184.885 byte; 5 orri; SHA-256
+`d5403c48a29ac9190eac088b3e2c2d324f6cbb4af91eacd21462d0a500229213`)
+egiaztatu ziren. Era berean,
+[2025eko Director/a (Canadá) fitxa](https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/copia_director_canada/es_def/index.shtml)
+(HTTP 200; 197.970 byte; SHA-256
+`9c05296767f45ee058e88687795f50d286f1a5486db025499210a88783d26fcc`),
+2025-07-24tik 2025-08-13ra, eta haren
+[BASES PDF ofiziala](https://www.ivap.euskadi.eus/contenidos/empleo_publico/copia_director_canada/es_def/IREKIA-DIRECTOR-A-CANADA.pdf)
+(HTTP 200; 239.345 byte; 8 orri; SHA-256
+`0b86c970592c08f0b4cc7d8f4266b7266d0b917879449a3bcf43aa79e47de30d`)
+egiaztatu ziren. 2026ko bost deialdi berriagoak (Italia-Milán, Quebec-Kanada,
+Reino Unido-Londres, Brasil-São Paulo eta Washington) IVAPeko fitxa ofizialetan
+egiaztatu ziren, 2026-01-26tik 2026-08-28ra bitarteko epeekin; haien «Bases»
+estekek kanpoko Zoho, Bedard, CV-Library, Vagas edo LinkedIn atarietara
+eramaten dute, eta ez zen hautaketa-oinarrien PDF ofizial bereizirik egiaztatu.
+2026-12-03an berrikusitako Gestor/a Jurídico y de Programas fitxa Bizkaia
+lurraldekoa da eta `euskadi` scraperraren esku geratzen da; haren esteka Lanbideko
+eskaintza-fitxara doa, ez hautaketa-oinarri bereizi batera.
+
+Basque Traderen [webgunea](https://basquetrade.spri.eus/) (HTTP 200; 446.012
+byte; SHA-256
+`f9849188472db6765332f8d0a4db7514efa92c699b51a83043f18f37f2495435`)
+eta haren [sitemap indizea](https://basquetrade.spri.eus/sitemap_index.xml)
+(HTTP 200; 1.068 byte; SHA-256
+`68617e8dcbdfeb904a6e67c6ec7dbd58f2619f1c3e6578c5b75ad1ea5092a671`)
+berrikusi ziren. 238 orriko page-sitemapak ez du enplegu-orririk, eta 1.151
+post-URL eta WordPress bilaketek ez dute langileen hautaketa-deialdirik eman;
+homepageko `/perfil-del-contratante/` kontratazio publikoa da eta
+`/portal-empleado/inicio-sesion/` langilearen barne-sarbidea. `robots.txt` eta
+`/wp-json/` erroak WAFaren «Request Rejected» orria itzuli zuten. SPRI taldearen
+[gardentasun-atariaren](https://www.spri.eus/es/portal-transparencia/basque-trade-investment/)
+(HTTP 200; 74.403 byte; SHA-256
+`7e66772e18280c5b529fccd65d119ba62e697934e72714af27ff10e2e7e4980e`)
+API ofizialak 340 dokumentu zerrendatzen ditu; `Personal` kategorian 115
+dokumentu daude (CVak, ondasun-adierazpenak, kalte-ordainak, zuzendari/eventual/
+liberatu zerrendak eta RPT/plantilla presupuestaria PDFak), baina ez dago
+langileen hautaketa-deialdi edo oinarri ofizialik. IVAPen lau babesle-kontsultak
+(BASQUE TRADE, BASQUE TRADE AND INVESTMENT, AVI eta AGENCIA VASCA DE
+INTERNACIONALIZACION) zerbitzu ez-eskurako orri generikoa itzuli zuten, ez
+emaitza-hutsik.
+
+Feed bidezko etorkizuneko deialdiak `basque-trade` scraperrak estaliko ditu;
+lurralde-adierazia dutenak `euskadi` scraperrak. Estaldura `connected-partial`
+da, eta berrikuspenak ez ditu erakundearen deialdi guztiak edo etorkizuneko
+lanpostu-hutsik eza frogatzen.
+
 ## Consejo Económico y Social Vasco: langileen hautaketa-iturriaren berrikuspena (2026-12-03)
 
 [Euskadiko erakunde-orri ofizialak](https://www.euskadi.eus/gobierno-vasco/-/entidad/consejo-economico-y-social-del-pais-vasco/)

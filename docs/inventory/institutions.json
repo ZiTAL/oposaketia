@@ -3676,8 +3676,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 27,
-    "status": "pending",
-    "note": "Euskadiko erregistroak sozietatearen nortasuna berresten du. IVAPen 2026ko benetako eskaintza egiaztatu da, baina haren 'Bases' estekak Lanbideko eskaintza-fitxara eramaten du eta ez da hautaketa-oinarri bereizirik egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "Euskadiko erregistroak sozietatearen nortasuna berresten du. 2026-12-29ko jarraipenean Euskadiko enplegu publikoko datu irekien feed ofizialak Basque Trade & Investment-i egotzitako 68 fitxa dituela egiaztatu da (45ek lurralde-adierazpenik gabe, eta 2026ko bost deialdi berri barne). Feed horretatik abiatzen den `basque-trade` scraper berria gehitu da lurralde-adierazpenik gabeko fitxentzat; lurralde adierazia dutenak lehendik erregistratutako `euskadi` scraperrak estaltzen ditu. 2025eko UK eta Kanadako deialdien hautaketa-oinarri ofizialak PDF gisa eta 2026ko deialdiak IVAPeko fitxa ofizialetan egiaztatu dira; 2026koen «Bases» estekak kanpoko enplegu-atarietara doaz eta ez dira oinarri ofizial gisa gehitu. Estaldura partziala da: webgune propioan, Lanbideko bolsan edo beste kanal batzuetan bakarrik argitaratutako deialdiak ez daude automatikoki estalita.",
     "recordEvidence": {
       "auditedAt": "2026-12-02T23:27:17.654Z",
       "calls": 0,
@@ -3691,17 +3691,17 @@
       "note": "Published website identity references only, not employment coverage or vacancy absence."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-03",
-      "status": "official-call-seen-selection-bases-unverified",
+      "checkedAt": "2026-12-29",
+      "status": "official-feed-and-ivap-calls-verified-partial-coverage",
       "identityUrl": "https://www.euskadi.eus/entidad/agencia-vasca-de-internacionalizacion-basque-trade-amp-investment-s-a-avi-bti/web01-a2ogafin/es/",
-      "identitySha256": "0b3147a39d2de901a2ca5c474b8299f06bd43edcf590668311e082647281d68e",
+      "identitySha256": "4ec72cc5429d7265c779621c1cfb1ddab08435efef6a7ca2f1a42fb1c1edf974",
       "officialSourceUrl": "https://www.ivap.euskadi.eus/empleo_publico/gestora-juridico-y-de-programas/webivap00-a3lanesk/es/",
-      "officialSourceSha256": "07a7faae05595abc34bbf57476c9b9e9fbb641494a1debbec17f2cbebfc5dde4",
+      "officialSourceSha256": "04f4818b98fa29403a46c58cf3ec4782de2acf1e260a37786e3ca3dd08563e3c",
       "linkedOfferUrl": "https://www.lanbide.euskadi.eus/weblan01-empleo/es/empleo/162026006459?CTRG=1",
-      "linkedOfferSha256": "56a76516a94bc7b6834e9f0904903ea3aba9b6f5db5dba216788add7c06ecb53",
+      "linkedOfferSha256": "71e52e303ef7c43e5af15c5a04f48d1f8329d6bcd4050eeca70912822881f7e7",
       "ownSiteUrl": "https://basquetrade.spri.eus/",
-      "ownSiteResponseSha256": "c88f587092183d2db1b75df267161ed1642b73a468275059b7058cfec4be1543",
-      "note": "Euskadiko fitxa ofizialak Agencia Vasca de Internacionalización-Basque Trade & Investment, S.A. (AVI-BTI) eta A95903027 IFZa identifikatzen ditu. IVAPen orriak Gestor/a Jurídico y de Programas lanpostu bakarreko aldi baterako lan-eskaintza argitaratzen du Bilbon, 2026-06-16tik 2026-06-26ra. Orri horretako 'Bases' atalak 'Información de la oferta' izeneko Lanbideko esteka du, ez hautaketa-oinarrien agiri bereizi bat; estekaren orriaren erantzunak Lanbide izenburua bakarrik erakusten du HTML ikusgarrian. Basque Traderen webgunearen eta robots.txt fitxategiaren HTTPS erantzunek 'Request Rejected' diote (HTTP 200); ez dira enplegu-iturri irakurgarri gisa hartu. Euskadiko eta IVAPeko robots.txt fitxategiek kontsultatutako bideak baimentzen dituzte. Deialdiaren baldintza zehatzak eta erakundearen gainerako deialdien estaldura egiaztatzeko daude; ez da scraper edo fitxarik gehitu eta ez da gaur egungo eskaintzarik eza ondorioztatzen."
+      "ownSiteResponseSha256": "f9849188472db6765332f8d0a4db7514efa92c699b51a83043f18f37f2495435",
+      "note": "Euskadiko fitxa ofizialak Agencia Vasca de Internacionalización-Basque Trade & Investment, S.A. (AVI-BTI) eta A95903027 IFZa identifikatzen ditu. IVAPeko fitxek 2025-2026ko deialdiak argitaratzen dituzte. 2025eko UK eta Kanadako deialdien «Bases» PDF ofizialak IVAPen eskura daude eta SHA-256 bidez egiaztatu dira; 2026ko deialdien estekek kanpoko enplegu-atarietara eramaten dute eta ez da hautaketa-oinarri bereizirik egiaztatu. Basque Traderen webgunea irakurgarria da baina ez du langileen hautaketa-zerrendarik. Euskadiko enplegu publikoko datu irekien feedak 68 fitxa esleitzen dizkio erakundeari; horietatik 45ek lurralde-adierazpenik ez dute eta `basque-trade` scraper berriak estaltzen ditu, gainerako 23ak lehendik erregistratutako `euskadi` scraperraren bidez. Estaldura partziala da eta ez du esparru osorik frogatzen."
     },
     "employmentPageReview": {
       "checkedAt": "2026-12-22",
@@ -3711,6 +3711,240 @@
       "additionalCallUrl": "https://www.ivap.euskadi.eus/empleo_publico/project-manager-brasil-sao-paulo/webivap00-a3lanesk/es/",
       "additionalCallSha256": "626f4f591a066c5f0f5361fd26477364424315c7a8aa80732660cdcbaccbac9f",
       "note": "IVAPen enplegu-atariko 'Ofertas de empleo' esteka deialdi berriak aurki ditzakeen bilaketa orokor batera doa; dagoen ivap scraperra scripts/recurring-sources.ts fitxategian erregistratuta dago eta lehen emaitza-orria irakurtzen du. Orrialdekatzea robots.txt fitxategiak mugatzen du; ez dago Basque Traderako iragazki edo estaldura oso egiaztaturik. IVAPeko beste fitxa ofizial batek Basque Traderen Brasil-Sao Pauloko zuzendari plaza bakarreko kontratu mugagabearen eskaintza jasotzen du, 2026-07-28tik 2026-08-28ra. Fitxako 'Bases' estekak kanpoko izen-emate orrira eramaten du, ez hautaketa-oinarrien agiri bereizi batera. Basque Traderen webgunea orain irakurgarria da, baina ez da langile-hautaketako zerrenda ofizial berrerabilgarririk identifikatu. Ez da scraper bereizirik gehitu; deialdi historikoek ez dute estaldura osoa frogatzen."
+    },
+    "sourceIds": [
+      "basque-trade",
+      "euskadi"
+    ],
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-feed-connected-verified-calls-partial-coverage",
+      "verifiedCalls": 8,
+      "officialFeed": {
+        "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "catalogUrl": "https://opendata.euskadi.eus/catalogo/-/oferta-publica-de-empleo-ope-de-otras-administraciones-publicas-vascas/",
+        "httpStatus": 200,
+        "bytes": 12400756,
+        "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "records": 9377,
+        "basqueTradeRecords": 68,
+        "declaredTerritoryRecords": 23,
+        "undeclaredTerritoryRecords": 45,
+        "undeclaredRecentWithin365Days": 5,
+        "note": "Official Euskadi public-employment open-data feed contains 68 records attributed to Agencia Vasca de Internacionalización / Basque Trade & Investment and its Brazil/Singapore/USA vehicles, with spelling variants. 23 declare Bizkaia territory and remain handled by the registered euskadi scraper; 45 lack a declared Euskadi/Navarra territory and were previously skipped by euskadi because their detail pages publish no Ámbito field. Five undeclared records have dates within 365 days of 2026-12-29 (2026 calls). The feed remains the discovery source; the new basque-trade scraper reads it without polling a fixed notice."
+      },
+      "verifiedOfficialCalls": [
+        {
+          "title": "Project Manager (Reino Unido e Irlanda / Londres)",
+          "startDate": "2025-07-23",
+          "endDate": "2025-08-13",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/copia_londres_projectmanager/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 163363,
+          "detailSha256": "3e59396e67d991fe836ac6a3bb32b010a45707499ce4bfaecb2ce78f28dea433",
+          "documentUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/copia_londres_projectmanager/es_def/adjuntos/RU-E-IRLANDA.pdf",
+          "documentHttpStatus": 200,
+          "documentBytes": 184885,
+          "documentPages": 5,
+          "documentSha256": "d5403c48a29ac9190eac088b3e2c2d324f6cbb4af91eacd21462d0a500229213",
+          "documentStatus": "official-selection-bases-pdf-verified",
+          "note": "IVAP detail attributes the call to Agencia Vasca de Internacionalización – Basque Trade & Investment, S.A.; one indefinite Project Manager post, deadline 2025-08-13. Relative BASES (PDF, 180 KB) link resolves to an official ivap.euskadi.eus PDF with published selection bases."
+        },
+        {
+          "title": "Director/a (Canadá / Quebec)",
+          "startDate": "2025-07-24",
+          "endDate": "2025-08-13",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/copia_director_canada/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 197970,
+          "detailSha256": "9c05296767f45ee058e88687795f50d286f1a5486db025499210a88783d26fcc",
+          "documentUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/copia_director_canada/es_def/IREKIA-DIRECTOR-A-CANADA.pdf",
+          "documentHttpStatus": 200,
+          "documentBytes": 239345,
+          "documentPages": 8,
+          "documentSha256": "0b86c970592c08f0b4cc7d8f4266b7266d0b917879449a3bcf43aa79e47de30d",
+          "documentStatus": "official-selection-bases-pdf-verified",
+          "note": "IVAP detail attributes the call to Agencia Vasca de Internacionalización - Basque Trade and Investment S.A.; one indefinite Director/a post based in Quebec, deadline 2025-08-13. Relative BASES (PDF, 233 KB) link resolves to an official ivap.euskadi.eus PDF with published selection bases."
+        },
+        {
+          "title": "Project Manager (Italia-Milán)",
+          "startDate": "2026-01-26",
+          "endDate": "2026-02-15",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/milan_proje_man_26_01_26/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 158984,
+          "detailSha256": "21c62281d517dcbe5c0364589f7a169e5f4d818a2179f5245bb6ec9d4524c33f",
+          "documentStatus": "external-application-link-no-separate-official-bases-pdf-verified",
+          "note": "Official IVAP ficha publishes one indefinite Project Manager post; its Bases link is an external Zoho Recruit application page, not a separate official selection-bases document."
+        },
+        {
+          "title": "Project Manager Canada job -.(Quebec-Canada)",
+          "startDate": "2026-02-03",
+          "endDate": "2026-02-23",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/canada_proje_man_04_02_26/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 159928,
+          "detailSha256": "a4cb60b53386678f6e4b539442d3c2b1059e0d207958b575192fca037a1ce02d",
+          "documentStatus": "external-application-link-no-separate-official-bases-pdf-verified",
+          "note": "Official IVAP ficha publishes one indefinite Project Manager post; its BASES link is an external Bedard Ressources page, not a separate official selection-bases document."
+        },
+        {
+          "title": "Project Manager (Reino Unido-Londres)",
+          "startDate": "2026-05-20",
+          "endDate": "2026-06-16",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/londres_projec/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 159757,
+          "detailSha256": "74b9ae5a42ae75ff4fb222fc731f02db175d1ca8b4dbbf3ec1484cf23ff92f04",
+          "documentStatus": "external-application-link-no-separate-official-bases-pdf-verified",
+          "note": "Official IVAP ficha publishes one indefinite Project Manager post; its BASES link is an external CV-Library page, not a separate official selection-bases document."
+        },
+        {
+          "title": "Gestor/a Jurídico y de Programas",
+          "startDate": "2026-06-16",
+          "endDate": "2026-06-26",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/spri_gestor_juridico_prog_26/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 159069,
+          "detailSha256": "e872fd66158ef833f75ce92ef6cd7223a497e6ae61dc342e252f27af9103a7c1",
+          "coveredBy": "euskadi",
+          "documentStatus": "external-lanbide-offer-link-no-separate-official-bases-pdf-verified",
+          "note": "Official IVAP ficha is the call already reviewed on 2026-12-03; it declares Bizkaia territory and remains covered by the euskadi scraper. Its Bases link is the Lanbide offer record, not a separate official selection-bases document."
+        },
+        {
+          "title": "DIRECTOR/A (BRASIL-SAO PAULO)",
+          "startDate": "2026-07-28",
+          "endDate": "2026-08-28",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/basquetrade_2026_07_29_saopaul/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 163077,
+          "detailSha256": "6e64ad2c93384681d22c4ac5133d50d70f8d47d23e0298a2e10b2d6808f2974d",
+          "documentStatus": "external-application-link-no-separate-official-bases-pdf-verified",
+          "note": "Official IVAP ficha publishes one indefinite Director/a post; its Bases link is an external Vagas application page, not a separate official selection-bases document."
+        },
+        {
+          "title": "PROJECT MANAGER (WASHINGTON)",
+          "startDate": "2026-07-28",
+          "endDate": "2026-08-25",
+          "detailUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/basquetrade_2026_07_29_washin/es_def/index.shtml",
+          "detailHttpStatus": 200,
+          "detailBytes": 159326,
+          "detailSha256": "fc17a01acfb54ca8229c7413e974ecef5dfbc1a81e3a60c940bae17dea0a042b",
+          "documentStatus": "external-application-link-no-separate-official-bases-pdf-verified",
+          "note": "Official IVAP ficha publishes one indefinite Project Manager post; its Bases link is an external LinkedIn job page, not a separate official selection-bases document."
+        }
+      ],
+      "officialSite": {
+        "homepageUrl": "https://basquetrade.spri.eus/",
+        "httpStatus": 200,
+        "bytes": 446012,
+        "sha256": "f9849188472db6765332f8d0a4db7514efa92c699b51a83043f18f37f2495435",
+        "sitemapIndexUrl": "https://basquetrade.spri.eus/sitemap_index.xml",
+        "sitemapIndexHttpStatus": 200,
+        "sitemapIndexBytes": 1068,
+        "sitemapIndexSha256": "68617e8dcbdfeb904a6e67c6ec7dbd58f2619f1c3e6578c5b75ad1ea5092a671",
+        "pageSitemapUrl": "https://basquetrade.spri.eus/page-sitemap.xml",
+        "pageSitemapHttpStatus": 200,
+        "pageSitemapBytes": 103568,
+        "pageSitemapSha256": "19be2e6da24719e3447741e5097a7a26f887e1d6c008599d78b3c9b00353512d",
+        "pageSitemapUrls": 238,
+        "postSitemaps": [
+          {
+            "url": "https://basquetrade.spri.eus/post-sitemap.xml",
+            "httpStatus": 200,
+            "bytes": 346033,
+            "sha256": "2bde11642692dfd079700a3f657c221e8cc16fd699e23c103d89b30e29b93108",
+            "urls": 991
+          },
+          {
+            "url": "https://basquetrade.spri.eus/post-sitemap2.xml",
+            "httpStatus": 200,
+            "bytes": 58497,
+            "sha256": "8ba064ad30f29bf4a4d972d34d5f7f043b83592881f38fe98b33e33edbd89aeb",
+            "urls": 160
+          }
+        ],
+        "wordpressSearchQueries": [
+          "empleo",
+          "trabajo",
+          "seleccion",
+          "personal",
+          "rrhh",
+          "oferta",
+          "bolsa",
+          "vacante",
+          "candidato",
+          "contratante"
+        ],
+        "employmentListingUrls": 0,
+        "note": "Basque Trade & Investment homepage and WordPress sitemaps were readable on 2026-12-29. The page sitemap has 238 URLs and none is an employment listing. The 1,151 post URLs and WordPress searches returned only news, funding, training, talent-programme and business-development content, not staff-selection calls or bases. Homepage links to /perfil-del-contratante/ (public procurement) and /portal-empleado/inicio-sesion/ (employee login), neither a public employment listing. robots.txt and the /wp-json/ root returned the WAF Request Rejected page during checks; no official employment listing was found on the site."
+      },
+      "transparencyDocuments": {
+        "pageUrl": "https://www.spri.eus/es/portal-transparencia/basque-trade-investment/",
+        "httpStatus": 200,
+        "bytes": 74403,
+        "sha256": "7e66772e18280c5b529fccd65d119ba62e697934e72714af27ff10e2e7e4980e",
+        "apiUrl": "https://www.spri.eus/es/wp-json/mi-tema/v1/filtrar-documentos",
+        "type": "bti",
+        "documentsTotal": 340,
+        "personalCategoryDocuments": 115,
+        "nameSearchResults": {
+          "empleo": 0,
+          "seleccion": 0,
+          "oferta": 0,
+          "oposicion": 0,
+          "convocatoria": 0,
+          "bolsa": 0,
+          "contratacion": 1
+        },
+        "note": "Official SPRI group transparency portal for Basque Trade & Investment and its Brasil/Singapore/USA vehicles lists 340 documents. The Personal category (pt05) has 115 entries: CVs, asset/activity declarations, indemnity records, directivo/eventual/liberado staff records and RPT/plantilla presupuestaria PDFs. Name searches for empleo/seleccion/oferta/oposicion/convocatoria/bolsa returned 0; contratacion returned only Plan Anual de Contratación BTI 2026 (public procurement). No employment call or selection bases were found there."
+      },
+      "ivapSponsorQueries": [
+        {
+          "query": "BASQUE TRADE",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.BASQUE%20TRADE;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "bytes": 150443,
+          "sha256": "d467e6282a24595f05851b52571839c2dfd71f03bdd0f20b94b973458c77e2a8",
+          "result": "generic-service-unavailable-page"
+        },
+        {
+          "query": "BASQUE TRADE AND INVESTMENT",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.BASQUE%20TRADE%20AND%20INVESTMENT;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "bytes": 150466,
+          "sha256": "a7b90fa2ec2e1c5b7dbbe44f1f23cacf081afdc42e7186856dd27fe04e423eed",
+          "result": "generic-service-unavailable-page"
+        },
+        {
+          "query": "AVI",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.AVI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "bytes": 150430,
+          "sha256": "2f63536b592a328a0e2f896a49c92469fbf7a6936f5686da4de9ffee4b8cc875",
+          "result": "generic-service-unavailable-page"
+        },
+        {
+          "query": "AGENCIA VASCA DE INTERNACIONALIZACION",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.AGENCIA%20VASCA%20DE%20INTERNACIONALIZACION;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "bytes": 150476,
+          "sha256": "1743d2ee1eac31f210aaf2556319adcd653d988dc4abbb25529af8592aff17cd",
+          "result": "generic-service-unavailable-page"
+        }
+      ],
+      "ivapNote": "The four sponsor-filtered IVAP searches returned the generic service-unavailable page (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado), not an explicit empty result; they are not counted as evidence of no vacancies. IVAP robots.txt disallows pagination commands, and the existing ivap scraper reads only the permitted first page.",
+      "scraper": {
+        "id": "basque-trade",
+        "file": "scripts/scrapers/basque-trade.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "runner": "scripts/scrape.ts",
+        "source": "scripts/sources.ts",
+        "tests": "tests/basque-trade.test.ts",
+        "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "note": "Reads the complete official Euskadi public-employment feed, selects BTI/AVI-attributed rows with no declared Euskadi/Navarra territory within a 365-day window (including future dates), confirms the publisher from the IVAP detail field ¿Quién oferta?, preserves published dates, places, requirements and location, links only official euskadi.eus bases/temario documents and verifies PDFs by SHA-256. Declared-territory rows remain covered by euskadi to avoid duplicates. External recruitment/application links are not recorded as official selection bases. Does not cover calls published only on the Basque Trade site, Lanbide, external recruiters or untagged general offers."
+      },
+      "note": "2026-12-29 coverage follow-up reviewed the official Euskadi public-employment open-data feed, the Basque Trade & Investment website and its sitemaps/WordPress search, the SPRI group transparency portal API for BTI and subsidiaries, four sponsor-filtered IVAP searches, and the existing IVAP call and linked Lanbide record. The feed has 68 BTI/AVI-attributed records; 23 declared-territory records are handled by euskadi and 45 undeclared records, including five 2026 calls, were previously missed. Eight official IVAP call fichas were verified (two 2025 calls with official selection-bases PDFs and six 2026 calls whose Bases links are external application portals). The new basque-trade scraper is registered and focused-tested for future feed discovery. No official employment listing was found on the entity website or transparency portal. Coverage is connected-partial and does not prove complete coverage or absence of future vacancies."
     }
   },
   {
