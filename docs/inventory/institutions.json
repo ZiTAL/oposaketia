@@ -12153,7 +12153,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Emploi Territorial atarian 2026ko eskaintza itxiak eta CDG 64ren lanpostu hutsen adierazpena egiaztatu dira. Enplegatzailearen bilaketa ofiziala eta departamenduko bilaketa errepikakorra identifikatu dira; aparteko hautaketa-oinarri edo gai-zerrendarik ez da egiaztatu.",
+    "note": "Emploi Territorial atarian 2026ko eskaintza itxiak eta CDG 64ren lanpostu hutsen adierazpena egiaztatu dira. 2026-12-29ko berrikuspenean enplegatzailearen bilaketa ofizialak oraindik 0 emaitza eman du; CDG 64k lagundutako kontratazioen zerrendak 7 eskaintza ditu eta ez du Cize barne hartzen; CDG 64ren 2019ko eta 2022ko deialdi historikoak aurkitu dira, hautaketa-oinarri edo gai-zerrenda bereizirik gabe. Dagoen emploi-territorial scraperrak etorkizuneko deialdiak estaltzen ditu. Zuzeneko estaldura pending da.",
     "officialEmploymentUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39071",
     "employmentReview": {
       "checkedAt": "2026-12-22",
@@ -12172,7 +12172,119 @@
       "vacancyDeclarationSha256": "e2a916b96c9821482e9e3529d8a2025a38a704b345b95ec23cf5d2d026356911",
       "portalRobotsUrl": "https://www.emploi-territorial.fr/robots.txt",
       "portalRobotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
-      "note": "The official employer link on the expired Gérant du chalet Etxola offer resolves to a reusable employer-filtered listing (search-col=39071), which returned 0 current results on 2026-12-22. The existing registered emploi-territorial scraper starts from the official department 64 listing and filters actual Iparralde workplaces, including Saint-Jean-Pied-de-Port; no duplicate institution scraper was added. The two previously reviewed official offers and CDG 64 vacancy-declaration PDF identify this commission and remain historical evidence. No separate selection bases or syllabus were verified. The portal's robots.txt excludes /exportoffres/ PDF exports; that route was not fetched. The zero-result employer view is a point-in-time observation, not proof of complete coverage or a future vacancy absence."
+      "note": "The official employer link on the expired Gérant du chalet Etxola offer resolves to a reusable employer-filtered listing (search-col=39071), which returned 0 current results on 2026-12-22. The existing registered emploi-territorial scraper starts from the official department 64 listing and filters actual Iparralde workplaces, including Saint-Jean-Pied-de-Port; no duplicate institution scraper was added. The two previously reviewed official offers and CDG 64 vacancy-declaration PDF identify this commission and remain historical evidence. No separate selection bases or syllabus were verified. The portal's robots.txt excludes /exportoffres/ PDF exports; that route was not fetched. The zero-result employer view is a point-in-time observation, not proof of complete coverage or a future vacancy absence. See the 2026-12-29 employmentFollowup for the re-verified empty listing, the CDG 64 assisted-recruitment table and historical CDG 64 notices."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "employer-listing-empty-cdg-assisted-listing-without-commission-existing-scraper-verified",
+      "employerListingReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39071",
+        "httpStatus": 200,
+        "bytes": 166652,
+        "sha256": "350d3d4961c6693a4788a19065b69c19331cf2350244d7cfa9e95c89cbcf96a5",
+        "resultCount": 0,
+        "rssUrl": "https://www.emploi-territorial.fr/rss?search-col=39071",
+        "rssHttpStatus": 200,
+        "rssBytes": 648,
+        "rssSha256": "9b501e255ca7bc7721f9bf412f2aba2b20d7239994a77d3f31026ba835f6e01f",
+        "note": "The official employer-filtered listing still shows 0/0 offers and its RSS feed is an empty channel. A later automated request was rejected by the portal's WAF; the recorded retrieval is the valid successful snapshot used for this review."
+      },
+      "departmentListingReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+        "httpStatus": 200,
+        "bytes": 252735,
+        "sha256": "f9bc11f0882bc97eaa5ff70541b0825c6f5e08a58ab556dbf000f01f5813324c",
+        "resultCount": 122,
+        "cardsOnPage1": 20,
+        "cizeMatches": 0,
+        "existingRecurringSourceId": "emploi-territorial",
+        "note": "The department 64 search displayed 122 current offers (20 cards on page 1) and contained no employer or title match for this commission. The registered emploi-territorial scraper starts from this listing and retains offers whose actual workplace is an Iparralde commune, including Saint-Jean-Pied-de-Port and Mendive."
+      },
+      "choisirListingReview": {
+        "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+        "httpStatus": 200,
+        "resultCount": 214,
+        "pageCount": 11,
+        "pagesReviewed": 11,
+        "page1Bytes": 4561191,
+        "page1Sha256": "0c4ff7942fd15f4f77951c9ad071e978a264caabf49122ebd72c9cae1b23a41c",
+        "lastPageBytes": 4534276,
+        "lastPageSha256": "41d975bba7f31f229756fb87ed6dbcfe0c484ff7c9c0c5289c83ddce724d7ec8",
+        "note": "All 11 pages were checked: 20 cards on pages 1-10 and 14 on page 11 yielded 214 distinct offers matching the displayed total. The only Cize string in an offer title was COMMUNE D'UHART-CIZE, a separate municipality, not this commission. The portal inserts per-response values, so HTML hashes are retrieval snapshots."
+      },
+      "cdgAssistedRecruitmentReview": {
+        "url": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+        "httpStatus": 200,
+        "bytes": 12788,
+        "sha256": "18afbb0140f37016b76f47910e5530c0911a5fc81ad04bfb2641a4296a7ab43d",
+        "currentOffers": 7,
+        "cizeRows": 0,
+        "robotsUrl": "https://recrutement.cdg-64.fr/robots.txt",
+        "robotsHttpStatus": 404,
+        "robotsBytes": 991,
+        "robotsSha256": "523305af375122f0d8b10ea0e4c50bf69ff9f541917c193ea9e0aff975781182",
+        "note": "CDG 64's public assisted-recruitment table listed seven current offers (Ecole Supérieure d'Art et de Design des Pyrénées, Saint-Pierre-d'Irube, Pagolle, CDG 64 twice, Bellocq and Sivom du Canton de Tardets) with official PDF notices; none names this commission. The page describes these as recruitments followed by CDG 64 and directs candidates to Emploi territorial for the full set of offers in the department. This channel is supplementary and is not currently Cize-specific; no separate scraper was added."
+      },
+      "cdgHistoricalNotices": [
+        {
+          "url": "https://www.cdg-64.fr/recrutement/pdfOffre/598_AVIS%20RECRUTEMENT%20CIZE.pdf",
+          "httpStatus": 200,
+          "bytes": 344857,
+          "pages": 2,
+          "sha256": "95bf9733cdc97dbc69d12752a9227d2caf3cf88a3fde91ef2ad92d3ef2e4e39d",
+          "title": "Assistant administratif et comptable",
+          "deadline": "2019-04-10",
+          "workplace": "Saint-Jean-Pied-de-Port",
+          "note": "Historical CDG 64 notice (February 2019) for a 21-hour post in the adjoints administratifs and rédacteurs frameworks, to fill on 2 May 2019. Closed; no separate selection bases or syllabus."
+        },
+        {
+          "url": "https://www.cdg-64.fr/recrutement/pdfOffre/1234_Avis%20CIZE.pdf",
+          "httpStatus": 200,
+          "bytes": 242833,
+          "pages": 1,
+          "sha256": "bce0120040ec3c74e68a71313984efc75ebd069a131064645b6323e51f77fcca",
+          "title": "Responsable des travaux",
+          "deadline": "2022-06-20",
+          "workplace": "Saint-Michel",
+          "note": "Historical CDG 64 notice for a full-time post in the adjoints techniques territoriaux and agents de maîtrise frameworks, open to contractual recruitment, to fill on 15 September 2022 at the Saint-Michel technical depot for the commission's 17,000-hectare territory. Closed; no separate selection bases or syllabus."
+        },
+        {
+          "url": "https://www.cdg-64.fr/recrutement/pdfOffre/1185_AVIS%20CIZE.pdf",
+          "httpStatus": 200,
+          "bytes": 207057,
+          "pages": 1,
+          "sha256": "e5a9b3baf7ef6590db5e8d59ce81ea62e0603218794fcaeaf0a99c31e91aa6d8",
+          "title": "Agent animation de l'« ETXOLA »",
+          "deadline": "2022-04-15",
+          "workplace": "Mendive · plateau d'Iraty",
+          "note": "Historical CDG 64 notice (March 2022) for a four-month CDD from 15 June to 15 October 2022, full-time annualised, at the Etxola restaurant and camping area in Mendive. Closed; no separate selection bases or syllabus."
+        }
+      ],
+      "cdgRecueilReview": {
+        "url": "https://www.cdg-64.fr/le-cdg-64/recueil/",
+        "httpStatus": 200,
+        "bytes": 140707,
+        "sha256": "47f3a4fb708e57e0603fd6cf155e08342e250f74deedcfc43798e39b825cae30",
+        "datedDocumentsReviewed": 16,
+        "note": "The public-acts page linked 16 dated 2026 arrêté/cancellation PDFs from 30 October to 24 December 2026; all were retrieved and searched and none names the Commission Syndicale du Pays de Cize. One 18 December 2026 arrêté includes a vacancy declaration for the separate COMMUNE D'UHART-CIZE, not this commission."
+      },
+      "contactProfileReview": {
+        "url": "https://patrimoinenaturel.communaute-paysbasque.fr/fr/node/75",
+        "httpStatus": 200,
+        "bytes": 21190,
+        "sha256": "fbfb6826c4656729c79eeee0ad7f7444ca73adae5764478f00748759ef5589c4",
+        "note": "The CAPB natural-heritage profile identifies the commission's role managing 20 communes' indivisible territory and Natura 2000, and gives postal, telephone and email contacts. It publishes no employment listing, recruitment page or link to a dedicated commission website."
+      },
+      "scraperReview": {
+        "existingRecurringSourceId": "emploi-territorial",
+        "registeredInRecurringSources": true,
+        "focusedTests": [
+          "tests/territorial-pagination.test.ts",
+          "tests/inventory-sources.test.ts"
+        ],
+        "note": "No new scraper, registration or catalogue record was added. The official Emploi territorial employer listing is empty and the existing registered emploi-territorial scraper already discovers future department 64 offers with an explicit Iparralde workplace. The CDG 64 assisted-recruitment table is a supplementary channel currently without any Cize offer, and the historical CDG 64 PDFs are closed notices; adding a scraper pinned to those documents would violate the reusable-listing policy. No dedicated official commission employment listing or website was verified."
+      },
+      "note": "The 2026-12-29 coverage follow-up re-verified that the official Emploi territorial employer listing still returns 0 offers and an empty RSS feed, and that the department 64 listing shows 122 current offers with no commission match. All 11 pages of the Choisir le service public department 64 search (214 distinct offers) were checked and contain only the separate COMMUNE D'UHART-CIZE. CDG 64's assisted-recruitment table listed seven current offers without Cize, while three historical CDG 64 recruitment notices for this commission (2019 and 2022) remain publicly retrievable and are closed job offers without separate selection bases or syllabus. Recent CDG 64 public acts do not name the commission. No new reusable source or one-call scraper was added; pending does not imply absence of vacancies or complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
