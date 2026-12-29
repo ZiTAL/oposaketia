@@ -5574,7 +5574,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "ZIURen webgune ofiziala eta gardentasun-atala egiaztatu dira; ez da langileak hautatzeko deialdirik bere agiriekin egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "note": "Ziurren webgune ofiziala eta Gipuzkoa Irekiko gardentasun-katalogoa HTTPS ziurtagiriarekin eskuragarri daude 2026-12-29an; 1.179 URLko sitemapak ez du enplegu-atalik. Gardentasun-katalogoak 8 fitxa ditu, eta antolaketa-orriko bost Lan eskaintza publikoa XLSek adierazten dute ez dela lan-eskaintza publikorik egin (2021-2025; 2021eko fitxaren barruan 2020). Ez da gaur egungo deialdirik ez enplegu-zerrenda berrerabilgarririk egiaztatu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza ezta estaldura osoa adierazten.",
     "employmentReview": {
       "checkedAt": "2026-12-22",
       "status": "official-site-reviewed-no-documented-staff-call",
@@ -5593,6 +5593,132 @@
       "auditUrl": "https://www.euskadi.eus/bopv2/datos/2026/06/2602815a.shtml",
       "auditSha256": "0b41334490ddbbe521cac6b720ba154bc539280ae65bc82d9413beba8784accb",
       "note": "The official website identifies ZIUR as Gipuzkoa's industrial cybersecurity centre. Its transparency page identifies ZIUR Fundazioa as a public foundation established principally by the Gipuzkoa provincial government and links its Gipuzkoa Irekia transparency catalogue. The previously reviewed public navigation and site map contained no staff recruitment section. The contractor profile publishes calls for works, supplies and services, not staff selection. The official 2026 BOPV publication of the 2024 Gipuzkoa audit (HTTP 200, SHA-256 recorded above) confirms a Ziur permanent-worker selection process managed by external firm Batea; Ziur's response says its notice ran in newspapers, Batea's site and Infojobs from 10 to 26 December 2023 for a senior cybersecurity engineer. This retrospective audit is evidence of a past process, not its original call or selection documents, and provides no reusable official employment listing. A 22 December 2026 recheck of Ziur's site map and transparency page failed verified HTTPS certificate validation locally, so their current navigation could not be confirmed. No attributable staff call with original official selection documents was verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-transparency-reviewed-no-current-call-no-reusable-listing",
+      "homepageUrl": "https://www.ziur.eus/es/",
+      "homepageSha256": "20794875f5fded778d38b6323da16ec63708911cda7d886e29f35c48137cfaf7",
+      "homepageEuUrl": "https://www.ziur.eus/eu/",
+      "homepageEuSha256": "2210a5c8f5d1a886614732729015e86aeff5cd9f2c07311d0a96af94fb9bce21",
+      "transparencyUrl": "https://www.ziur.eus/es/sobre-ziur/catalogo-transparencia",
+      "transparencySha256": "5eccaf9dfe99200fb9e258b74dc01a4cc63f11b660ab235eae90c52234bc6856",
+      "transparencyEuUrl": "https://www.ziur.eus/eu/ziur-zentroa/gardentasuna-katalogoa",
+      "transparencyEuSha256": "9234867e5072152ab53e7b33aa2a5a5ceee449cbe83882009630e290e1d58a68",
+      "procurementUrl": "https://www.ziur.eus/es/sobre-ziur/perfil-contratante",
+      "procurementSha256": "ee17ed189d479e777af53304539a660c94b24d5d486f74282cb7283563fa19bc",
+      "robotsUrl": "https://www.ziur.eus/robots.txt",
+      "robotsSha256": "6b33fb9a46ebebbe44fb371a50f3b5670fac73f15cf1e0f9fdf4e3b0d4b1bfe8",
+      "siteMapUrl": "https://www.ziur.eus/sitemap.xml",
+      "siteMapSha256": "ba4027a2cbc2cd0b84db7ab9073fd9e7dfa309ede6b8ec18f41cae2a7170d73d",
+      "siteMapSubmapCount": 44,
+      "siteMapUrlCount": 1179,
+      "siteMapReviewedNote": "The 44 sub-sitemaps yielded 1,179 unique URLs. No URL or public navigation path exposes an employment, staff-selection, jobs or convocatoria section. The contractor profile continues to publish works, supplies and services procurement only.",
+      "irekiaOrganizationId": "1625581",
+      "irekiaRobotsUrl": "https://www.gipuzkoairekia.eus/robots.txt",
+      "irekiaRobotsSha256": "8ba5e0b385958bc18b4124a69d9af0e7247307e70caf031c253b1405c9d4c6fd",
+      "irekiaCatalogueItemCount": 8,
+      "irekiaCatalogueItems": [
+        "Goi kargudunak eta arduradunak",
+        "Ekonomia, aurrekontuak eta auditoretza",
+        "Ziur Fundazioaren programak eta planak",
+        "Ziur Fundazioa - Kontratuak",
+        "Hitzarmenak",
+        "Antolaketa, plangintza eta ondarea",
+        "Diru Laguntzak",
+        "Kontsulta, kexa eta iradokizunak"
+      ],
+      "irekiaCatalogueNote": "Gipuzkoa Irekia's public transparency catalogue filters 8 items for ZIUR Fundazioa (organizationId 1625581). None is an active staff-call listing or employment notice page. The 'Antolaketa, plangintza eta ondarea' detail page contains personnel information, the collective agreement, compatibility resolutions and a 'Lan eskaintza publikoa' section with annual XLS documents only.",
+      "personnelPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/antolaketa-plangintza-eta-ondarea/1625581",
+      "personnelPageSha256": "5feb0552726257f7aec3cc61604b16d4603167b4856a3b36c2039e19477a2403",
+      "personnelPageEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/antolaketa-plangintza-eta-ondarea/1625581",
+      "personnelPageEuSha256": "fd76bb23dd7511884414b1369f70e2de6e0dc34f9a13ffd9eff1df1f39ed5e77",
+      "annualPublicEmploymentOfferStatementEu": "Ziur Fundazioak ez du lan eskaitza publikorik egin",
+      "annualPublicEmploymentOfferDocuments": [
+        {
+          "label": "Lan eskaintza publikoa 2021",
+          "declaredYearInSheet": 2020,
+          "url": "https://www.gipuzkoairekia.eus/documents/1625581/0/Lan+eskaintza+publikoa/37f61354-6e80-4165-a098-e7f0de2d12d8",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 176640,
+          "sha256": "ad10059ba98d4d87111b9a2d08f26ef33d1d77640320bf29f2bc76e657f72e8d",
+          "statement": "Ziur Fundazioak ez du lan eskaitza publikorik egin"
+        },
+        {
+          "label": "Lan eskaintze publikoa 2022",
+          "declaredYearInSheet": 2022,
+          "url": "https://www.gipuzkoairekia.eus/documents/1625581/0/2022+Lan+eskaintza+publikoa.xls/8513fc05-4028-8836-6241-751781dace9f?t=1677667354709",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 176640,
+          "sha256": "b1661ce63311de20f0cbe86ca655d6c542c9105244a09706497b70626403ada6",
+          "statement": "Ziur Fundazioak ez du lan eskaitza publikorik egin"
+        },
+        {
+          "label": "Lan eskaintze publikoa 2023",
+          "declaredYearInSheet": 2023,
+          "url": "https://www.gipuzkoairekia.eus/documents/1625581/0/2023+Lan+eskaintza+publikoa.xls/6a6466ce-aa77-1c9c-b85d-c9674e34d8bb?t=1710323509767",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 176640,
+          "sha256": "19fab1da17d0d1291552fb5320d9e11184274e6657ffe582fd189e3b1e85484e",
+          "statement": "Ziur Fundazioak ez du lan eskaitza publikorik egin"
+        },
+        {
+          "label": "Lan eskaintze publikoa 2024",
+          "declaredYearInSheet": 2024,
+          "url": "https://www.gipuzkoairekia.eus/documents/1625581/0/2024+Lan+eskaintza+publikoa.xls/12f0122a-4f31-9341-1250-4e52b94eaf0c?t=1738744845139",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 176640,
+          "sha256": "af5b727e9376e96e1e454c17f6d28b134b22f7698968a08f0516cb80e1a0f0bd",
+          "statement": "Ziur Fundazioak ez du lan eskaitza publikorik egin"
+        },
+        {
+          "label": "Lan eskaintze publikoa 2025",
+          "declaredYearInSheet": 2025,
+          "url": "https://www.gipuzkoairekia.eus/documents/1625581/0/2025+Lan+eskaintza+publikoa.xls/eac16382-6fcf-4acc-5fdf-e6769dd4b5f1?t=1769765189504",
+          "httpStatus": 200,
+          "contentType": "application/vnd.ms-excel",
+          "bytes": 176640,
+          "sha256": "359c506fabd377956e2bd1349e211782f1347b092168f6bbea6a570778d271b5",
+          "statement": "Ziur Fundazioak ez du lan eskaitza publikorik egin"
+        }
+      ],
+      "verifiedCallCount": 0,
+      "verifiedDocumentCount": 5,
+      "reusableListingFound": false,
+      "reusableListingNote": "The annual OEP links are static XLS declarations stating that no public employment offer was made, not a list of active calls with requirements, deadlines or selection documents. The transparency catalogue filter query contains a portlet parameter disallowed by Gipuzkoa Irekia robots.txt, while the clean detail pages are allowed. No stable Ziur employment listing, feed or search that can discover future staff calls was found; therefore no scraper, focused test or catalogue record was added.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "Sin registros que mencionen Ziur."
+        },
+        {
+          "source": "IVAP · enplegu publikoko bilaketa (rrhhSponsor ZIUR / ZIUR Fundazioa)",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.ZIUR,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "sha256": "323897df2d95b1045c00c078d7ef92a658b650fdd2a4ac53562b9174c6752fa5",
+          "matches": 0,
+          "note": "The ZIUR query and the alternate 'ZIUR Fundazioa' query (SHA-256 19f55118380b710717c5c0c0d2a493b05c05cb26cadb165a7e3d866bb89b4266) both returned the generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.'), not an explicit zero-result listing; neither is counted as verified vacancy absence."
+        },
+        {
+          "source": "Batea · ofertas de empleo",
+          "url": "https://empleo.batea.com/jobs",
+          "httpStatus": 200,
+          "sha256": "7232b4657f57a04bac8e525a966685326668f3c4b7ad1a8bd3e8b3b312b5aa0d",
+          "matches": 0,
+          "note": "No active offer mentioned Ziur. Batea is a private recruitment portal; the official 2024 audit mentions it as a historical publication channel, but the current official Ziur site/transparency page does not expose a Ziur-specific listing on it."
+        }
+      ],
+      "accessNote": "On 2026-12-29 Ziur's site, robots.txt, sitemap, transparency and procurement pages, the Gipuzkoa Irekia detail pages and the annual XLS documents responded HTTP 200 with verified TLS using curl/undici. A Python urllib strict chain check reported 'Basic Constraints of CA cert not marked critical', so it was not used. Liferay auth tokens change between requests, so HTML SHA-256 values are snapshots. Ziur robots.txt disallows / for a long list of bots including ChatGPT-User and ClaudeBot while User-agent * allows reviewed public paths; it also declares Visit-time: 1700-0700. Gipuzkoa Irekia robots.txt disallows URLs containing WAR_DOGGipuzkoaIrekiaPublicportlet (the filter query) but allows the clean detail pages used here. No TLS validation or robot rule was bypassed for a scraper.",
+      "note": "Reviewed on 2026-12-29. Ziur's official site and its Gipuzkoa Irekia transparency catalogue are now directly accessible over verified HTTPS (HTTP 200), confirming the previously certificate-blocked navigation. The 1,179-URL sitemap (44 sub-sitemaps) and public navigation expose no staff recruitment or employment page; the contractor profile remains works, supplies and services procurement. Gipuzkoa Irekia lists 8 transparency items for Ziur Fundazioa (organizationId 1625581). Its 'Antolaketa, plangintza eta ondarea' page contains a 'Lan eskaintza publikoa' section with five annual official XLS documents (label 2021 and 2022-2025); every sheet states 'Ziur Fundazioak ez du lan eskaitza publikorik egin' (no public employment offer), and the 2021 document's internal header says 2020. These are static declarations of no OEP, not active calls, requirements, deadlines or a reusable call listing, and no 2026 document is published there. No current attributable staff call with official selection documents was verified; the 2023 Batea/Infojobs senior cybersecurity engineer process recorded in the 2024 audit remains retrospective evidence only. Euskadi public-employment open data (9,377 records) had no Ziur record; IVAP sponsor searches returned the generic service-unavailable page, not an explicit zero result; Batea's generic jobs page had no Ziur offer. Because no reusable official employment listing, feed or search exists to discover future calls, no scraper, focused test or catalogue record was added. Status remains pending; this does not establish vacancy absence or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
