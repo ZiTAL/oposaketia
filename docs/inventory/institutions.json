@@ -2899,7 +2899,7 @@
     "province": "Araba / Álava",
     "reportLine": 31,
     "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "note": "2026-12-29an Artiumen webgunea eta kontratazio-atala berrikusi dira: HTTPS bidez HTTP 200 lortzen da, baina bide guztiek (robots.txt eta sitemap.xml barne) gizakia egiaztatzeko TSPD erronka HTMLa itzultzen dute, ez edukia; ez da erronkarik gainditu eta gaur egungo deialdirik edo haren eza ez da egiaztatu. Euskadiko enplegu publikoko datu irekien feed ofizialak eta IVAP fitxak Artiumen 2017ko hautaketa-deialdi historiko bat egiaztatzen dute (2017-03-02/2017-03-17, 1 plaza); haren BASES PDFa artium.org-etik artium.eus erronkara birbideratzen da eta ez da oinarri-agiririk egiaztatu. Feed hori eta Arabako Sector Público Foral zerrenda lehendik `euskadi` eta `araba` scraper erregistratuek estaltzen dituzte; ez da scraper berririk gehitu. Gaur egungo estaldura partziala da.",
     "websiteFromDirectory": "https://artium.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/fundacion-artium-de-alava/web01-a2ogafin/es/",
     "websiteDirectoryName": "Fundación Artium de Álava",
@@ -2916,6 +2916,132 @@
       "officialSourceUrl": "https://www.artium.eus/es/contratacion/becas-y-bolsas-de-trabajo",
       "parentUrl": "https://www.artium.eus/es/contratacion",
       "note": "The official Contratación page identifies Concursos, becas y bolsas de trabajo as Artium Museoa's employment, grants and internships section. A search index previously displayed a statement that there were no open staff selection processes, but that snapshot is not a current vacancy check. On 2026-11-28 direct HTTPS requests failed and fresh page retrieval returned a human-verification challenge rather than the employment content. No challenge was bypassed; no current staff call, selection documents or absence of vacancies was verified. Direct employment coverage remains pending."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-site-challenge-still-blocks-current-listing-historical-2017-call-verified-in-existing-official-listings",
+      "officialSite": {
+        "homeUrl": "https://www.artium.eus/",
+        "homeHttpStatus": 200,
+        "homeContentType": "text/html",
+        "homeBytes": 47101,
+        "homeSha256": "2892cb2f6600711a5c9e49702f1160495a401243c1dd7e932bec705240943df6",
+        "procurementUrl": "https://www.artium.eus/es/contratacion",
+        "procurementHttpStatus": 200,
+        "procurementContentType": "text/html",
+        "procurementBytes": 49073,
+        "procurementSha256": "6c8a9022abcefed0cc8f32add1c22df2656e7dada2209f028e73abc7a69d5797",
+        "employmentUrl": "https://www.artium.eus/es/contratacion/becas-y-bolsas-de-trabajo",
+        "employmentHttpStatus": 200,
+        "employmentContentType": "text/html",
+        "employmentBytes": 48853,
+        "employmentSha256": "2cb84d9bd1d12c3130bde650af3963799a1d43fa4fad9b705ab5767c7ef1c4ea",
+        "robotsUrl": "https://www.artium.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsContentType": "text/html",
+        "robotsBytes": 44921,
+        "robotsSha256": "f5fffc06df65a7d96142d6b1603708a1a15d9ff613a7dd4a760c03b995df638b",
+        "sitemapUrl": "https://www.artium.eus/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapContentType": "text/html",
+        "sitemapBytes": 47717,
+        "sitemapSha256": "f878517c27ffa284d5d8a1ff9587d6dcf71c8cc39bfa9b8665db424c3e4f6cc8",
+        "note": "TLS now validates and direct HTTPS requests return HTTP 200, but every requested path, including robots.txt and sitemap.xml, returns an F5/Volterra TSPD human-verification challenge HTML page (window['bobcmn'] / TSPD) rather than site content or robots rules. TSPD tokens vary between requests, so these HTML SHA-256 values are snapshots. No challenge was bypassed; neither the current Contratación page, the becas y bolsas de trabajo listing, nor current vacancies or their absence were read or verified."
+      },
+      "euskadiFeed": {
+        "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "httpStatus": 200,
+        "bytes": 12400756,
+        "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "recordCount": 9377,
+        "artiumRecordCount": 1,
+        "note": "The official Euskadi open-data public-employment feed contains exactly one Artium record. It is the 2017 call detailed below; the existing registered euskadi scraper reads this feed with its date window and can discover future Artium records without code changes when they appear."
+      },
+      "historicalCall": {
+        "title": "Convocatoria para la provisión de 1 puesto de Coordinador/a de documentación e Innovación",
+        "post": "Coordinador/a de documentación e Innovación",
+        "sponsor": "FUNDACIÓN ARTIUM DE ÁLAVA",
+        "startDate": "2017-03-02",
+        "endDate": "2017-03-17",
+        "territory": "Araba/Álava",
+        "town": "Vitoria-Gasteiz",
+        "vacancies": 1,
+        "contractType": "Laboral fijo",
+        "reference": "201701 Coordinador/a de Documentación e Innovación",
+        "deadlineNote": "Applications had to be registered and stamped at Artium's RRHH department by 14:00 on 2017-03-17.",
+        "requirements": "University degree in Documentación, Bellas Artes, Historia del Arte, or Diplomatura/Grado in Humanidades; IVAP euskera profile 2 (B2) or equivalent; at least 2 years of professional experience as a technician or higher category in documentation in libraries and/or documentation centres.",
+        "ivapUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/artium_coord_doc_innovacion/es_def/index.shtml",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 163125,
+        "ivapSha256": "8b1527afee76bb6854b5a4c583bc754099488f70583bc47494d805c42303e95c",
+        "ivapFriendlyUrl": "https://www.ivap.euskadi.eus/empleo_publico/convocatoria-para-la-provision-de-1-puesto-de-coordinadora-de-documentacion-e-innovacion/webivap00-a2enpleg/es/",
+        "ivapFriendlyBytes": 163441,
+        "ivapFriendlySha256": "1c5aff4fcbb4d8ff0b7eff1b6c983d61dce92339c2bd5a09eeb1d6a8d8c4e58d",
+        "ivapEuUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/eu/contenidos/empleo_publico/artium_coord_doc_innovacion/eu_def/index.shtml",
+        "ivapEuHttpStatus": 200,
+        "ivapEuBytes": 161625,
+        "ivapEuSha256": "d3aeaf4e71d7dfc64f636a3251ed80728518848befc384e30a46a871c6cd4824",
+        "dataXmlUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/artium_coord_doc_innovacion/es_def/data/es_r01dtpd15a88d98e4c1a248de3d4b213d7142be3cf",
+        "dataXmlHttpStatus": 200,
+        "dataXmlBytes": 7776,
+        "dataXmlSha256": "ed848dbd43981a4e56c8f3cc45cf852ea76d384dfbf2cbd066aacf0e04f831f1",
+        "metadataXmlUrl": "https://www.ivap.euskadi.eus/contenidos/empleo_publico/artium_coord_doc_innovacion/r01Index/artium_coord_doc_innovacion-idxContent.xml",
+        "metadataXmlHttpStatus": 200,
+        "metadataXmlBytes": 21684,
+        "metadataXmlSha256": "c30c539229533462d2c0420b2c867bb27c5fe2f1fb7f188a6ed731c361388dc1",
+        "basesUrl": "http://www.artium.org/images/contenido/acerca-de-artium/Contratacion/0117_Bases_proceso_Coordinador_Documentaci%C3%B3n.pdf",
+        "basesStatus": "The official IVAP record links a BASES PDF on the former artium.org domain; that URL now redirects to https://www.artium.eus/ and returns the same TSPD challenge HTML, not a PDF. No bases, syllabus or selection document was verified, and no content beyond the official IVAP page is inferred.",
+        "status": "Closed historical call; not a current vacancy."
+      },
+      "arabaProvincialListing": {
+        "url": "https://enplegupublikoa.araba.eus/es/sector-publico-foral",
+        "httpStatus": 200,
+        "pages": 4,
+        "distinctNotices": 76,
+        "artiumMatches": 0,
+        "pageSnapshots": [
+          {
+            "url": "https://enplegupublikoa.araba.eus/es/sector-publico-foral",
+            "bytes": 173265,
+            "sha256": "0a3f4de774cd52801ca28b188be9ae3c79f4e08db067807b1f820466e77c2daf"
+          },
+          {
+            "url": "https://enplegupublikoa.araba.eus/es/sector-publico-foral?delta=20&start=2",
+            "bytes": 174347,
+            "sha256": "36241355292cf38b94260f73cb36511323267848d9970d4c3dc8716303f11fd8"
+          },
+          {
+            "url": "https://enplegupublikoa.araba.eus/es/sector-publico-foral?delta=20&start=3",
+            "bytes": 173121,
+            "sha256": "c3bdb9926e6d66429889ec8dba76a31663d5794d1b322af387b9992f9794e359"
+          },
+          {
+            "url": "https://enplegupublikoa.araba.eus/es/sector-publico-foral?delta=20&start=4",
+            "bytes": 168205,
+            "sha256": "c63e4ac635a2c26b9f19a819b72051b5600be7edbf682545763df7bc77beaf75"
+          }
+        ],
+        "robotsUrl": "https://enplegupublikoa.araba.eus/robots.txt",
+        "robotsSha256": "d87ca79460c1845980ba304c6264c247cfcdafb059ee47c443acb15b1b90f728",
+        "sitemapUrl": "https://enplegupublikoa.araba.eus/sitemap.xml",
+        "sitemapSha256": "8eba05010b3ed9606d657a62e7d224643b55e47b39c865a0da67d78a879bf3c7",
+        "sitemapSubmaps": 21,
+        "sitemapSubmapsOk": 19,
+        "sitemapSubmapsNotFound": 2,
+        "sitemapDistinctUrls": 588,
+        "artiumSitemapMatches": 0,
+        "note": "All four listing pages and all 21 sitemap index children were checked; no Artium notice appears. Liferay tokens vary between requests, so HTML hashes are snapshots. The existing registered araba scraper reads this dated official listing and follows its published pagination."
+      },
+      "ivapSearch": {
+        "queries": [
+          "ARTIUM",
+          "FUNDACIÓN ARTIUM DE ÁLAVA"
+        ],
+        "httpStatus": 200,
+        "note": "Both sponsor-filtered IVAP employment search requests returned the generic 'Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.' page rather than a specific result or empty-result page. The single historical record was verified through the official open-data feed and its IVAP detail page instead."
+      },
+      "existingListingsNote": "The official Euskadi open-data feed and the Araba Sector Público Foral listing are already covered by the registered euskadi and araba scrapers in scripts/recurring-sources.ts. No new reusable official listing was found, and one closed historical call is not a reason to add a single-call scraper. No scraper, focused test, registration or catalogue record was added; only Artium's own site (blocks current access with a challenge) and channels outside these listings remain uncovered automatically.",
+      "note": "A real 2017 Artium public staff call was verified from the official Euskadi open-data feed and its IVAP detail page, but its bases PDF is not retrievable behind the current Artium challenge. The current Artium Contratación and becas/bolsas pages remain unreadable behind the human-verification challenge, so current vacancies and absence of vacancies are still unverified. No new scraper added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
