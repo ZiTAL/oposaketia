@@ -14603,8 +14603,11 @@
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 81,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "SDIS 64ren webgune ofizialeko Offres d’emploi WordPress kategoria eta haren REST API publikoa berrikusi dira 2026-12-30ean (zortzi eskaintza, Iparraldeko lantokirik gabe). `sdis64` scraperra gehitu eta erregistratu da etorkizuneko Iparraldeko eskaintzak aurkitzeko. Xehetasunak `employmentFollowup` eremuan daude; estaldura partziala da.",
+    "sourceIds": [
+      "sdis64"
+    ],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -14628,6 +14631,151 @@
       "reviewedOfferUrl": "https://www.sdis64.fr/officier-expert-3/",
       "reviewedOfferSha256": "71115c349fe44d2feb115c897c2ff4b532399ceedafb64a78e8d59683d4cd56f",
       "note": "Verified HTTPS 200 on the official offers category, a sampled detail page, and the standing seasonal-employment page. The category listed eight 2026 offers; its 8 December officer-expert notice explicitly places the post at CIS Pau and gives an 11 January 2027 deadline. The separate seasonal page now invites 2027 summer beach-rescue applications for Bidart, Ciboure, Guéthary, Hendaye and Saint-Pée-sur-Nivelle by 1 March 2027, with BNSSA, current PSE2, SSA training (or SSA and current PSE2), and specified vaccinations. The official HTML page is the verified call document; it links to a government application form, not separate selection bases or syllabus. The seasonal page is a standing page updated for a particular campaign and is absent from the offers category, so it is evidence of this call rather than a reusable discovery listing. The existing offers category can discover future category posts, but no Iparralde workplace was verified from its current posts; it does not cover this beach campaign. No recurring scraper or catalogue call was added; coverage remains incomplete."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-wordpress-offers-listing-connected-no-current-local-offer",
+      "offersPageUrl": "https://www.sdis64.fr/categorie/offres-demploi/",
+      "offersPageHttpStatus": 200,
+      "offersPageBytes": 47035,
+      "offersPageSha256": "af01f0a3622283eae78a84b1d0695bbec292c8f7ec6ef2123d3705e2f0737c89",
+      "offersPageNote": "WordPress inserts response-dependent assets and nonces, so the HTML SHA-256 is a retrieval snapshot.",
+      "listingUrl": "https://www.sdis64.fr/wp-json/wp/v2/posts?categories=22",
+      "listingQueryUrl": "https://www.sdis64.fr/wp-json/wp/v2/posts?categories=22&per_page=100&page=1&orderby=date&order=desc&_fields=id,date,modified,link,title",
+      "listingHttpStatus": 200,
+      "listingBytes": 1530,
+      "listingSha256": "1015a7cda3cb85587e1386c01ae20c144e9a1dea6f79b23cd2d8eef20cf0b73c",
+      "listingResults": 8,
+      "listingNote": "Official WordPress category 22 REST API response. Offer content is stored in custom detail-page fields rather than post content, so each detail page is read before workplace filtering.",
+      "robots": {
+        "url": "https://www.sdis64.fr/robots.txt",
+        "httpStatus": 200,
+        "bytes": 1367,
+        "sha256": "c61f16a67657e03114b3fc957be375b9a93d23688f5b0e46030ecc9ae792d934",
+        "note": "Allows the offers category, the WordPress REST API and offer detail pages; disallows /feed/ and */feed, search URLs and /wp-admin/ except admin-ajax. The category RSS feed was therefore not used."
+      },
+      "seasonalPage": {
+        "url": "https://www.sdis64.fr/nous-rejoindre/emplois-saisonniers-plages-montagne/",
+        "httpStatus": 200,
+        "bytes": 45594,
+        "sha256": "77859401014fe170e9b83382bcff56e14459f2d88c83c263f00974d37fc65243",
+        "note": "Standing seasonal page remains outside the offers category and still advertises 2027 summer beach-rescue applications for Bidart, Ciboure, Guéthary, Hendaye and Saint-Pée-sur-Nivelle by 1 March 2027, with BNSSA, current PSE2 and SSA training requirements. The official HTML page is the verified call document and links a government application form, not separate selection bases or a syllabus. It is not a reusable listing for this scraper and no catalogue record was added in this follow-up."
+      },
+      "volunteerCisPage": {
+        "url": "https://www.sdis64.fr/nous-rejoindre/les-cis-qui-recrutent/",
+        "httpStatus": 200,
+        "bytes": 44833,
+        "sha256": "d5de6144ced43a24be38aabef2714b9436b72572df626b7fd9c95fc8a05c6aed",
+        "note": "Lists CIS currently recruiting volunteer firefighters, including Iparralde centres, but publishes no dated offer notice, deadline or selection document. It is a contact list, not an offer listing."
+      },
+      "reviewedOffers": [
+        {
+          "id": 36797,
+          "title": "OFFICIER EXPERT",
+          "publishedAt": "2026-12-08",
+          "workplace": "CIS Pau (Béarn)",
+          "deadline": "2027-01-11",
+          "url": "https://www.sdis64.fr/officier-expert-3/",
+          "httpStatus": 200,
+          "bytes": 191685,
+          "sha256": "7ca3aab42423476f38b9240bb2a9d8b48e82bf3b562d1a9947cd3517d0911d0e",
+          "note": "Explicitly places the post at CIS Pau. Only current offer with a future deadline on 2026-12-30; outside Iparralde."
+        },
+        {
+          "id": 36783,
+          "title": "OFFICIER EXPERT",
+          "publishedAt": "2026-11-23",
+          "workplace": "No specific workplace town published; service opérations prévision (SOPE), groupement des services opérationnels (GOPS).",
+          "deadline": "2026-12-20",
+          "url": "https://www.sdis64.fr/officier-expert-2/",
+          "httpStatus": 200,
+          "bytes": 191607,
+          "sha256": "7e4c660c34e1f102b602c450bea26466b1282d17c2a6da751bbd71561240c61b",
+          "note": "Deadline passed by 2026-12-30. No Iparralde workplace stated."
+        },
+        {
+          "id": 36777,
+          "title": "TECHNICIEN ADMINISTRATEUR SYSTEME ET RESEAU",
+          "publishedAt": "2026-11-17",
+          "workplace": "No specific workplace town published; service infrastructure et application (SINA), groupement des systèmes d’information (GDSI).",
+          "deadline": "2026-12-18",
+          "url": "https://www.sdis64.fr/technicien-administrateur-systeme-et-reseau/",
+          "httpStatus": 200,
+          "bytes": 193859,
+          "sha256": "8ce872e0ecc4647049944fff8c8a5dbc7c63d744897a2145417c9034699981aa",
+          "note": "Deadline passed by 2026-12-30. No Iparralde workplace stated."
+        },
+        {
+          "id": 36772,
+          "title": "CHEF DE SALLE OPERATIONNELLE",
+          "publishedAt": "2026-10-22",
+          "workplace": "No specific workplace town published; CTA-CODIS (CTAC), groupement des services opérationnels (GOPS).",
+          "deadline": "2026-11-25",
+          "url": "https://www.sdis64.fr/chef-de-salle-operationnelle-4/",
+          "httpStatus": 200,
+          "bytes": 191669,
+          "sha256": "dc3fd3423203ebfeefa2f898f873fdb15b6fb2aaeb8a6ed1b1a08d1b7dbe9d75",
+          "note": "Deadline passed by 2026-12-30. No Iparralde workplace stated."
+        },
+        {
+          "id": 36770,
+          "title": "DATA STEWARD",
+          "publishedAt": "2026-10-21",
+          "workplace": "Direction départementale à Pau (Béarn).",
+          "deadline": "2026-11-22",
+          "url": "https://www.sdis64.fr/data-steward/",
+          "httpStatus": 200,
+          "bytes": 193072,
+          "sha256": "49198a1fdd4db1983b303db2ac96235251febd25d2702d98bc4ae142ec8f9b89",
+          "note": "Explicitly based at direction départementale à Pau; deadline passed by 2026-12-30."
+        },
+        {
+          "id": 36764,
+          "title": "DATA CUSTODIAN (EXPERT INTEROPERABILITE ETL)",
+          "publishedAt": "2026-10-21",
+          "workplace": "No specific workplace town published; service projets et gouvernance de la donnée (SPGD), groupement pilotage de projets et appui (GPPA).",
+          "deadline": "2026-11-22",
+          "url": "https://www.sdis64.fr/data-custodian-expert-interoperabilite-etl/",
+          "httpStatus": 200,
+          "bytes": 192917,
+          "sha256": "bf41ab32e5a382fa4db31100fbe4ce697fddd77b7b21fb1f8ad1041862021a2a",
+          "note": "Deadline passed by 2026-12-30. No Iparralde workplace stated."
+        },
+        {
+          "id": 36756,
+          "title": "OFFICIER EXPERT FORMATION",
+          "publishedAt": "2026-10-08",
+          "workplace": "Direction départementale à Pau (Béarn).",
+          "deadline": "2026-11-08",
+          "url": "https://www.sdis64.fr/officier-expert-formation-3/",
+          "httpStatus": 200,
+          "bytes": 192065,
+          "sha256": "6694ba36255e45f7cd071d57d54dc7a4cc296c74b3ecb4af5d1b2d6b1ccdf2b2",
+          "note": "Explicitly based at direction départementale à Pau; deadline passed by 2026-12-30."
+        },
+        {
+          "id": 18119,
+          "title": "Renforts permanences hivernales SPV-SPVS",
+          "publishedAt": "2026-08-11",
+          "workplace": "Gourette and La Pierre-Saint-Martin altitude stations (Béarn).",
+          "deadline": "2026-10-05",
+          "url": "https://www.sdis64.fr/renforts-permanences-hivernales/",
+          "httpStatus": 200,
+          "bytes": 196842,
+          "sha256": "1fe330fbd801f0916095459c8d6c56803d0106378ab076bb458bb663a256ba55",
+          "note": "Links two same-site DOCX application forms; explicitly limited to Gourette and La Pierre-Saint-Martin, outside Iparralde. Deadline passed by 2026-12-30."
+        }
+      ],
+      "scraper": {
+        "id": "sdis64",
+        "file": "scripts/scrapers/sdis64.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/sdis64.test.ts",
+        "sourceUrl": "https://www.sdis64.fr/wp-json/wp/v2/posts?categories=22",
+        "listingUrl": "https://www.sdis64.fr/categorie/offres-demploi/",
+        "note": "Reads all pages of the official WordPress Offres d’emploi category REST API, fetches each official offer detail page, keeps only offers whose official text explicitly places a single workplace in an Iparralde commune, links the official page and same-site documents, verifies explicit deadlines and never invents places, requirements, selection bases or syllabi. Excludes Pau, Gourette, La Pierre-Saint-Martin, unlocated posts and mixed alternatives. A live client run completed 10 permitted requests (robots.txt, one listing page and eight offer details) and returned zero Iparralde calls."
+      },
+      "note": "On 2026-12-30 the official WordPress offers category, its public REST API (category 22), robots.txt, all eight current offer detail pages, the seasonal-employment page and the CIS volunteer-recruitment page were directly accessible over HTTPS with HTTP 200. The offers category is a reusable official listing for future SDIS 64 offers; its category RSS feed is disallowed by robots.txt, so the scraper uses the allowed paginated WordPress REST API. All eight current offers were reviewed: four explicitly place the post in Béarn (three at Pau and one at Gourette/La Pierre-Saint-Martin), and the other four do not publish a specific workplace town; none has a verified Iparralde workplace. Only the 8 December 2026 OFFICIER EXPERT notice at CIS Pau still had a future deadline (2027-01-11), and it is outside Iparralde. The seasonal page advertises 2027 beach-rescue applications in Iparralde by 2027-03-01, outside the offers category; the CIS volunteer page has no dated offers or selection documents. The new registered sdis64 scraper connects the reusable offers listing and keeps offers whose official detail page explicitly places a single workplace in an Iparralde commune. No catalogue record was added because no in-scope call with its official documents was verified from the listing. Coverage remains partial: seasonal campaigns and volunteer CIS recruitment outside the offers category, offers published only elsewhere, and offers without an explicit single Iparralde workplace are not automatically discovered; connected-partial does not imply absence of vacancies or complete coverage."
     }
   },
   {

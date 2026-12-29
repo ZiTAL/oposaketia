@@ -12,6 +12,7 @@ import {scrapeAberinBricklayer2020} from './scrapers/aberin-bricklayer-2020';
 import {scrapeArellanoPeons2025_2026} from './scrapers/arellano-peons-2025-2026';
 import {scrapeArronizMusic2025} from './scrapers/arroniz-music-2025';
 import { scrapeCdg64 } from './scrapers/cdg64';
+import { scrapeSdis64 } from './scrapers/sdis64';
 import { scrapeEitb } from './scrapers/eitb';
 import { scrapeAraba } from './scrapers/araba';
 import { scrapeDonostia } from './scrapers/donostia';
@@ -1273,7 +1274,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'gobierno-vasco':()=>scrapeGobiernoVasco(client,now,warn),'emploi-territorial':()=>scrapeEmploiTerritorial(client,now,warn),'biarritz':()=>scrapeBiarritz(client,now,warn),
           cpen:()=>scrapeCpen(client,now,warn),gipuzkoa:()=>scrapeGipuzkoa(client,now,warn),
           capb:()=>scrapeCapb(client,now,warn),
-          lanbide:()=>scrapeLanbide(client,now,warn),vitoria:()=>scrapeVitoria(client,now,warn),euskotren:()=>scrapeEuskotren(client,now),euskadi:()=>scrapeEuskadi(client,now,since,warn),'basque-trade':()=>scrapeBasqueTrade(client,now,warn),navarra:()=>scrapeNavarra(client,now,warn),cdg64:()=>scrapeCdg64(client,now,warn),
+          lanbide:()=>scrapeLanbide(client,now,warn),vitoria:()=>scrapeVitoria(client,now,warn),euskotren:()=>scrapeEuskotren(client,now),euskadi:()=>scrapeEuskadi(client,now,since,warn),'basque-trade':()=>scrapeBasqueTrade(client,now,warn),navarra:()=>scrapeNavarra(client,now,warn),cdg64:()=>scrapeCdg64(client,now,warn),sdis64:()=>scrapeSdis64(client,now,warn),
           eitb:()=>scrapeEitb(client,now,warn),araba:()=>scrapeAraba(client,now,warn),donostia:()=>scrapeDonostia(client,now,warn),
           ehu:()=>scrapeEhu(client,now,warn),ivap:()=>scrapeIvap(client,now,warn),osakidetza:()=>scrapeOsakidetza(client,now,warn),
         };

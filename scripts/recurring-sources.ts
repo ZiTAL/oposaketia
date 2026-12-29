@@ -19,5 +19,5 @@ export const recurringSourceIds = [
   'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'ght-navarre-cote-basque', 'cma-nouvelle-aquitaine', 'ars-nouvelle-aquitaine', 'msa-sud-aquitaine', 'banque-de-france', 'ejie',
   'bassussarry', 'guethary', 'guiche', 'hendaye', 'ascain', 'mouguerre', 'briscous', 'ainhoa', 'baigorry', 'arcangues', 'ahetze', 'labastide-clairence', 'hasparren', 'iholdy', 'arancou', 'souraide', 'saint-jean-de-luz', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'saint-palais', 'mauleon-licharre', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
   'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi', 'basque-trade',
-  'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64',
+  'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64', 'sdis64',
 ] as const;
