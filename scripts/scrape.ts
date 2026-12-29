@@ -52,6 +52,7 @@ import {scrapeSaintPierreDirube} from './scrapers/saint-pierre-dirube';
 import { scrapeBizkaia } from './scrapers/bizkaia';
 import { scrapeBizkaikoa } from './scrapers/bizkaikoa';
 import { scrapeGaikuntza } from './scrapers/gaikuntza';
+import { scrapeZugaztel } from './scrapers/zugaztel';
 import { scrapeAzpiegiturak } from './scrapers/azpiegiturak';
 import { scrapeCrowdfundingBizkaia } from './scrapers/crowdfunding-bizkaia';
 import { scrapeSeedCapital } from './scrapers/seed-capital';
@@ -1234,6 +1235,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           bizkaia:()=>scrapeBizkaia(client,now,warn),
           bizkaikoa:()=>scrapeBizkaikoa(client,now,warn),
           gaikuntza:()=>scrapeGaikuntza(client,now,warn),
+          zugaztel:()=>scrapeZugaztel(client,now,warn),
           azpiegiturak:()=>scrapeAzpiegiturak(client,now,warn),
           'crowdfunding-bizkaia':()=>scrapeCrowdfundingBizkaia(client,now,warn),
           'seed-capital':()=>scrapeSeedCapital(client,now,warn),

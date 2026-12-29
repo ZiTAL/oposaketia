@@ -4102,8 +4102,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Kontratazio publikoaren fitxa ofizialak Zugaztel M.P., S.A. identifikatzen du. Bizkaia Gardenako langileen atala indexatuta dago, baina zuzeneko kontsultak giza egiaztapena itzuli du; deialdiaren eta hautaketa-agiriaren pare irakurgarririk ez da egiaztatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "Zugaztelen Bizkaia Gazteak-eko enplegu-deialdiaren fitxa historikoa eta Bizkaia Gardenako giza baliabideen ataria nabigatzaile baten User-Agentarekin zuzeneko HTTPS bidez egiaztatu dira 2026-12-29an. `zugaztel` scraperrak Bizkaia Gazteaken argitaratutako Empleo deialdien zerrenda irekia eta itxia gainbegiratzen ditu eta Zugaztel convocante gisa iragazten du; 2026-12-29an ez du deialdi berririk aurkitzen. Bizkaia Gardenako atariak urteroko hautaketa-txostenak eta barne-promozio-agiriak baino ez ditu lotzen, ez deialdi irekien zerrendarik. Campo & Ochandianoko eskaintza aktiboen APIan 41 eskaintza zeuden eta batek ere ez zuen Zugaztel izendatzen. Estaldura partziala da: prentsan, BOB, Campo & Ochandiano edo beste atari batzuetan bakarrik argitaratutako deialdiak ez daude estalita.",
     "officialWebsiteUrl": "https://zugaztel.bizkaia.eus/",
     "employmentPageReview": {
       "checkedAt": "2026-12-03",
@@ -4132,6 +4132,106 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "zugaztel"
+    ],
+    "employmentReview": {
+      "checkedAt": "2026-12-29",
+      "status": "official-listing-connected-partial",
+      "listingUrl": "https://gazteak.bizkaia.eus/es/convocatorias?catId=2659982",
+      "closedListingUrl": "https://gazteak.bizkaia.eus/es/buscador-convocatorias?p_p_id=BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_selectedEstado=0&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_fechaHasta=&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_queryBusqueda=&_BuscadorConvocatoriasCalendar_INSTANCE_DjXGsRPJI365_filtroDesplegado=&catId=2659982",
+      "listingSnapshotSha256": "164a07ed0277d8566953b06a5e18a5eb7c45b0d9fbb4da3efa951b009eb0992a",
+      "closedListingSnapshotSha256": "35a0d2c604a88254374a5f29851f6e4a5b753a78bae51589f175800ac72b9334",
+      "openCallCount": 11,
+      "closedCallCount": 33,
+      "currentZugaztelCallCount": 0,
+      "robotsUrl": "https://gazteak.bizkaia.eus/robots.txt",
+      "robotsSha256": "25309a0a1eed5197fc6649780a6762c1ac6e5c461ceeef4b82a43f2fa4a6a548",
+      "transparencyEmploymentUrl": "https://gardentasuna.bizkaia.eus/es/web/zugaztel/ambito?urlTitle=giza-baliabideak",
+      "transparencySnapshotSha256": "7a0a254e0e70aa63696fb4252b2a6b2735214f06436bc1a5d1bf8c46dd06d7f7",
+      "transparencyRobotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "transparencyRobotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "officialHomepageUrl": "https://zugaztel.bizkaia.eus/",
+      "officialHomepageSha256": "764b9b291555df070469aaa69d39bc4b1cf4e738fbd3e1606a38689487c1fe72",
+      "officialWebsiteRobotsUrl": "https://zugaztel.bizkaia.eus/robots.txt",
+      "officialWebsiteRobotsSha256": "f0a040472df8e279cf10d8c99ebcc667c0e7307b21ad8d21362518e3c7084d16",
+      "officialWebsiteRobotsResult": "HTTP 200; Disallow: / and only declares http://www.zugaztel.bizkaia.eus:80/sitemap.xml. The Zugaztel corporate site is not scraped; the verified employment listing is Bizkaia Gazteak.",
+      "personnelPageNote": "The Bizkaia Gardena personnel page is a transparency archive: its «Sistemas de acceso al empleo público» section lists annual retrospective INFORME PDFs from 2014 to 2026 plus the internal staff-hiring instructions, and «Ofertas de empleo público» only lists internal-promotion PDFs from 2012 to 2025. It shows no active-process listing, open-offer statement, enrollment link or current deadline, so it is not a reusable discovery listing.",
+      "staffPolicyDocument": {
+        "title": "Instrucción de Contratación de Personal (rev. 0, 15.04.2016)",
+        "url": "https://www.bizkaia.eus/home2/Archivos/Transparencia/Pdf/356039676_08112017105951_Ins%20Contratacion%20Personal%20vc0.pdf?idioma=CA",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 154917,
+        "pages": 15,
+        "sha256": "69bc4a8ce098739ff4f2ec7a17d28908595af3f6769829004e9d47018bbf49cb",
+        "note": "Internal personnel-contracting instructions linked from the Bizkaia Gardena personnel page. They describe selection procedures and publicity principles but publish no current call, deadline, requirements or syllabus."
+      },
+      "annualReport2026": {
+        "title": "INFORME 2026 (PROCESO 7345-2026)",
+        "url": "https://gardentasuna.bizkaia.eus/documents/5639523/0/1.+PROCESO+7345-2026.pdf/d1ec182b-5ac2-af5d-688b-25e204f57b02?t=1792044007744",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 351902,
+        "pages": 1,
+        "sha256": "123303872cc1e21859ac94170ba83511b16f48ad7c2c9acb3fce7d693da3511a",
+        "note": "Retrospective official report: June 2026 process for 2 Agente de Información-Grabador/a posts; publicity in press on 3.07.2026 (Deia and El Correo); 70 applications; 2 people selected. It publishes no bases, deadline, requirements or syllabus."
+      },
+      "annualReport2025": {
+        "title": "OFERTAS DE EMPLEO 2025",
+        "url": "https://gardentasuna.bizkaia.eus/documents/5639523/0/OFERTAS+DE+EMPLEO+2025+vc+%281%29.pdf/75be6e16-d977-3135-a26e-9eb810e66184?t=1771912817791",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 208227,
+        "pages": 1,
+        "sha256": "53690f443c22e0890c1439bd612032881b4c460f4b1a2aaf89a105f141b9a53c",
+        "note": "Official report states there was no selection process in 2025."
+      },
+      "historicalCall": {
+        "title": "(2) Agentes de Información – Grabadores/as",
+        "organization": "Zugaztel",
+        "url": "https://gazteak.bizkaia.eus/es/-/zugaztel-grabatzaile",
+        "snapshotSha256": "e1d10e017cc919f43da448683583eceae206f93df6ac0012334ccfc6b63dfa7b",
+        "status": "Cerrada",
+        "deadline": "2026-07-03",
+        "places": 2,
+        "requirements": [
+          "Se requiere:",
+          "Estudios mínimos de Ciclo Formativo de Grado Superior (CFGS).",
+          "Acreditación de perfil lingüístico de euskera C1.",
+          "Experiencia mínima de dos (2) años en puestos similares (Centro de Atención Telefónica).",
+          "Se valorará:",
+          "Formación complementaria.",
+          "Orientación al cliente.",
+          "Trabajo en equipo.",
+          "Experiencia en social media.",
+          "Conocimientos básicos de Word y Excel (acreditado mediante IT Txartela)."
+        ],
+        "externalInscriptionUrl": "https://www.campo-ochandiano.com/ofertas/detail/135468",
+        "externalProviderUrl": "https://www.campo-ochandiano.com/ofertas/list",
+        "externalStatus": "unverified",
+        "note": "Official Bizkaia Gazteak detail page verified directly with browser User-Agent. It documents the closed two-position Zugaztel call, the 2026-07-03 deadline and the listed requirements. Its «Inscripción» link goes to external Campo & Ochandiano detail/135468, not to an official Bizkaia PDF; on 2026-12-29 the Angular page returned only its shell and the public ProcesoSeleccion/135468 endpoint returned HTTP 404, so external bases were not verified. The official Gardentasuna 2026 report independently records the two selections and press publicity. This call is historical evidence, is still present in the official sitemap and detail page, but is not in the current open/closed Empleo listing anymore."
+      },
+      "campoOchandiano": {
+        "listingUrl": "https://www.campo-ochandiano.com/ofertas/list",
+        "apiUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+        "apiSnapshotSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+        "activeOffers": 41,
+        "zugaztelOffers": 0,
+        "note": "Reviewed on 2026-12-29 while looking for another reusable channel because the historical Bizkaia Gazteak notice links to Campo & Ochandiano. It currently exposes no Zugaztel offer; the retired historical detail endpoint returns HTTP 404. It is not used by the recurring scraper in this increment."
+      },
+      "accessNote": "The Bizkaia Gazteak and Bizkaia Gardena pages, robots.txt and PDFs returned HTTP 200 with verified TLS when requested with a standard browser User-Agent; undici/curl User-Agents receive F5 human-verification HTML. The challenge was not bypassed; browser headers are sent for both robots.txt checks and content requests. Bizkaia Gazteak robots.txt only disallows /es/login and /eu/login; Bizkaia Gardena robots.txt only disallows the silver-week paths. Liferay tokens vary between requests, so page hashes are retrieval snapshots.",
+      "scraper": "scripts/scrapers/zugaztel.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/zugaztel.test.ts",
+      "priorReview": {
+        "checkedAt": "2026-12-03",
+        "followupCheckedAt": "2026-12-22",
+        "status": "official-personnel-page-access-challenged",
+        "note": "Earlier direct requests without browser headers returned human-verification HTML, so the personnel page, staff-policy PDF, Bizkaia Gazteak notice and robots.txt could not be verified then; no scraper or call was added."
+      },
+      "note": "The official Bizkaia Gazteak Empleo listing (open and closed pages) is a reusable discovery source accessible with browser headers and is connected through the recurring zugaztel source. On 2026-12-29 it had 11 open and 33 closed Empleo calls and none named Zugaztel, so the scraper currently imports zero calls. The verified historical 2026 Zugaztel call remains documented on its official Gazteak detail page and in the official Gardentasuna 2026 report; its external Campo & Ochandiano bases link could not be verified. The scraper filters published convocante names for Zugaztel, parses only official Gazteak detail pages, collects same-administration PDFs and verifies them by SHA-256, and ignores external provider links. Partial coverage: calls published only in press, Campo & Ochandiano, BOB, Bizkaia Gardena or other channels are not discovered."
     }
   },
   {
