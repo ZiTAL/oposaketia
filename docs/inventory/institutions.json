@@ -3494,7 +3494,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Euskadiko enplegu publikoko fitxa ofizialak SHESAren 2024ko Zuzendaritzako Laguntzailearen deialdi historikoa berresten du, baina ez du hautaketa-agiri ofizialik lotzen. EEEren SHESA gardentasun-orriak «Langilerik gabe» dio; shesa.es ezin izan da eskuratu. Zuzeneko enplegu-estaldura pending dago.",
+    "note": "Euskadiko enplegu publikoko fitxa ofizialak SHESAren 2024ko Zuzendaritzako Laguntzailearen deialdi historikoa berresten du, baina ez du hautaketa-agiri ofizialik lotzen. EEEren SHESA gardentasun-orriak «Langilerik gabe» / «Sin plantilla» dio, baina 2024ko fitxa finantziario ofizialak 6.00 batez besteko langile-kopurua ematen du; shesa.es ezin izan da eskuratu. 2026-12-29ko estaldura-jarraipenean kontu-fitxa, gardentasun-orria, EVEren sitemapa eta bilaketa, BOPVren 17 oharrak, IVAPen babesle-kontsultak eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren; feedak SHESAren 2024ko deialdi historiko bat du eta lehendik erregistratutako `euskadi` scraperrak kontsumitzen du. Xehetasunak `employmentFollowup` eremuan daude. Zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://shesa.es/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/sociedad-de-hidrocarburos-de-euskadi-s-a-shesa/web01-a2ogafin/es/",
     "websiteDirectoryName": "Sociedad de Hidrocarburos de Euskadi, S.A.U. (SHESA)",
@@ -3507,16 +3507,155 @@
       "error": "fetch failed"
     },
     "employmentReview": {
-      "checkedAt": "2026-12-22T02:25:00Z",
+      "checkedAt": "2026-12-29",
       "status": "historical-official-call-no-selection-document",
       "officialIdentityUrl": "https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/",
-      "officialIdentitySha256": "38aa9c7f77ace5a8b10eb766177760feea80f1e72dac1d05ff41dcb45eeed1d2",
+      "officialIdentitySha256": "57d866fd78bd2528b13274709bb84cd2b7871a3ed218df9eb8ce978619564946",
       "officialTransparencyUrl": "https://www.eve.eus/eu/gardentasun-ataria/shesa/",
-      "officialTransparencySha256": "e7709644e92ea1c9bfd09c2513767364a9b7a95d81b71f48cdd429439ac9af71",
+      "officialTransparencySha256": "f5ebbd5446ac8e9f906f52a1ad3aeeff075384515b94dd63d2b222eec8b16342",
       "officialEmploymentListingUrl": "https://www.euskadi.eus/empleo-publico/",
       "historicalCallUrl": "https://www.euskadi.eus/empleo_publico/asistente-de-direccion/web01-sedeopec/es/",
-      "historicalCallSha256": "552daeb17f18b2e007bc29671c965f6356aa3d64745f7a0094bef0a9e4c2a62d",
-      "note": "Euskadiko enplegu publikoko fitxa ofizialak SHESA izendatzen du eskaintzaile: Zuzendaritzako Laguntzailea, plaza bat, 2024-07-22tik 2024-09-08ra. Fitxak hautaketa-agiri ofizialik gabe kanpoko Campo & Ochandianoren eskaintzen zerrendara lotzen du. Euskadiko enplegu publikoaren indize orokorra berrerabilgarria da, baina ez da SHESAren etorkizuneko deialdien agiri ofizialak bertatik eskuratzeko biderik egiaztatu. EEEren SHESA gardentasun-orriak Langilerik gabe dio; shesa.es helbideak berriro proxyaren CONNECT 502 errorea eman du. Ez da scraper edo deialdi-fitxarik gehitu. Gardentasun-adierazpenak ez du etorkizuneko deialdirik eza frogatzen."
+      "historicalCallSha256": "75541f39141398d4b7f911b50866e9973b0c1edd1f9de30cc33004b708df4812",
+      "note": "Euskadiko enplegu publikoko fitxa ofizialak SHESA izendatzen du eskaintzaile: Zuzendaritzako Laguntzailea, plaza bat, 2024-07-22tik 2024-09-08ra. Fitxak hautaketa-agiri ofizialik gabe kanpoko Campo & Ochandianoren eskaintzen zerrendara lotzen du. Euskadiko enplegu publikoaren indize orokorra berrerabilgarria da, eta 2026-12-29an egiaztatu da datu irekien feedak SHESAren deialdi historiko hori duela eta lehendik erregistratutako `euskadi` scraperrak kontsumitzen duela; ez da SHESAren etorkizuneko deialdi guztien estaldura frogatzen. EEEren SHESA gardentasun-orriak Langilerik gabe dio, baina 2024ko fitxa finantziarioak 6.00 batez besteko langile-kopurua ematen du. shesa.es helbideak berriro proxyaren CONNECT 502 errorea eman du. Ez da scraper edo deialdi-fitxarik gehitu. Xehetasunak `employmentFollowup` eremuan daude."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-transparency-financial-sheet-staff-discrepancy-historical-feed-call-no-new-scraper",
+      "verifiedCalls": 0,
+      "officialIdentityProfile": {
+        "url": "https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/",
+        "httpStatus": 200,
+        "bytes": 38368,
+        "sha256": "57d866fd78bd2528b13274709bb84cd2b7871a3ed218df9eb8ce978619564946",
+        "note": "Official Euskadi public-employment entity profile identifies Sociedad de Hidrocarburos de Euskadi, S.A. (contact shesa@eve.es) and lists https://www.eve.eus/eu/gardentasun-ataria/shesa/ as its web portal. It publishes no SHESA employment listing, vacancy or selection call."
+      },
+      "officialEntityDirectory": {
+        "url": "https://www.euskadi.eus/entidad/sociedad-de-hidrocarburos-de-euskadi-s-a-shesa/web01-a2ogafin/es/",
+        "httpStatus": 200,
+        "bytes": 33646,
+        "sha256": "2ffe743314d0edc42d6aea02178378a212228474ba33545a181e1e440f99114e",
+        "note": "Official Euskadi financial-information entity sheet identifies Sociedad de Hidrocarburos de Euskadi, S.A.U. (SHESA), CIF A48149462, links the 2024 financial sheet and lists https://shesa.es/ as its website. It publishes no separate employment portal or call."
+      },
+      "officialFinancialSheet2024": {
+        "url": "https://www.euskadi.eus/contenidos/entidad/soc_publica_24/es_def/adjuntos/2024511.pdf",
+        "httpStatus": 200,
+        "bytes": 111360,
+        "pages": 3,
+        "sha256": "05c46d80718290277e80be7f94fa21c5624dfe048862789da69d7fb1039e96b0",
+        "quotes": [
+          "Batez besteko langile-kopurua 6.00",
+          "Nº medio de empleados 6.00"
+        ],
+        "note": "Official 2024 Sector Público CAE y entidades participadas financial sheet reports 6.00 average employees for SHESA, while the EVE transparency page states «Personal: Sin plantilla». Both published statements are recorded without reconciliation: the financial sheet is not an employment listing or call, and neither statement proves absence of future vacancies."
+      },
+      "officialTransparencyPage": {
+        "url": "https://www.eve.eus/portal-de-la-transparencia/shesa/",
+        "httpStatus": 200,
+        "bytes": 128053,
+        "sha256": "e44c311ad3495fa66bce639cb2278301fb2f4bbc896fd8d94057f189523536de",
+        "personalRow": "Sin plantilla",
+        "note": "The Spanish EVE SHESA transparency page states «Personal: Sin plantilla» with no linked staff document or employment listing. The Basque page at https://www.eve.eus/eu/gardentasun-ataria/shesa/ (HTTP 200; 127239 bytes; SHA-256 f5ebbd5446ac8e9f906f52a1ad3aeeff075384515b94dd63d2b222eec8b16342) states «Langilerik gabe». Linked contracts, agreements and encomiendas are public procurement, not staff selection."
+      },
+      "officialParentSite": {
+        "parentHomepageUrl": "https://www.eve.eus/",
+        "sitemapUrl": "https://www.eve.eus/wp-sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 2004,
+        "sitemapSha256": "d5e6a407deaffa0f38fb1cdddd2888aeae3d3999bc4dddb7109af45dd368041e",
+        "pagesSitemapUrl": "https://www.eve.eus/wp-sitemap-posts-page-1.xml",
+        "pagesSitemapHttpStatus": 200,
+        "pagesSitemapBytes": 17538,
+        "pagesSitemapSha256": "d32339df704745c1d3220a1148eb992424b3bec608861f7edb39c623d10c47e9",
+        "pagesSitemapUrlCount": 118,
+        "robotsUrl": "https://www.eve.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 112,
+        "robotsSha256": "4bd795ba65156c60fa0596dd138081f0fbd33296748ca3da357c61a6b2b16033",
+        "wordpressSearchQueries": ["empleo", "trabajo", "seleccion", "personal", "rrhh", "bolsa", "oferta", "shesa"],
+        "participatedCompaniesUrl": "https://www.eve.eus/quienes-somos/sociedades-participadas/",
+        "participatedCompaniesHttpStatus": 200,
+        "participatedCompaniesBytes": 117000,
+        "participatedCompaniesSha256": "12b1675bb753d7a56804467353fd01dcf5c2b8a3b3e310329dd3021e1262d826",
+        "participatedCompaniesQuote": "EXPLORACIÓN DE HIDROCARBUROS SHESA (Cese de actividad) – 100%",
+        "note": "The 118-page EVE sitemap contains no SHESA employment page, and WordPress searches returned only general publications, transparency and procurement pages with no employment listing or call. The EVE participated-companies page marks SHESA as «Cese de actividad» (activity ceased), which is company-status context, not proof that no future call can arise."
+      },
+      "officialSiteAccess": {
+        "url": "https://shesa.es/",
+        "error": "proxy CONNECT tunnel failed, response 502 for http://shesa.es/, http://www.shesa.es/ and https://shesa.es/robots.txt",
+        "note": "The directory-listed shesa.es website remained unreachable through the proxy on 2026-12-29. It could not be reviewed directly and no official call or listing is inferred from its absence."
+      },
+      "bopvReview": {
+        "searchUrl": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2",
+        "method": "POST",
+        "query": "textoDisposicion=SHESA",
+        "httpStatus": 200,
+        "pagesReviewed": 2,
+        "page1Bytes": 74834,
+        "page1Sha256": "bbe09514f1c74c5c7239faa549c68f9f295f0aca3fdd72bcb70e4f495e94eacd",
+        "page2Bytes": 72093,
+        "page2Sha256": "2652eaf4510ecd6556149ad5dd2d233b23f83beeef46de9604abe8e7378cec4b",
+        "results": 17,
+        "employmentCalls": 0,
+        "note": "Official BOPV advanced full-text search for SHESA returned 17 dispositions across two result pages and no authorities-and-personnel section results. Results cover hydrocarbon permit extensions/renunciations/extinction, public-charge catalogues, an EVE audit and public works/services procurement notices; none is an employment call, vacancy, selection bases, application deadline or syllabus. Snapshot hashes include the per-session jsessionid page state."
+      },
+      "officialEmploymentSources": {
+        "generalIndexUrl": "https://www.euskadi.eus/empleo-publico/",
+        "generalIndexHttpStatus": 200,
+        "generalIndexBytes": 33134,
+        "generalIndexSha256": "6a05292084713b3dbd94191437ec9f1359491e094b66514bd99902fe67dbe4e0",
+        "historicalCall": {
+          "url": "https://www.euskadi.eus/empleo_publico/asistente-de-direccion/web01-sedeopec/es/",
+          "httpStatus": 200,
+          "bytes": 32132,
+          "sha256": "75541f39141398d4b7f911b50866e9973b0c1edd1f9de30cc33004b708df4812",
+          "sponsor": "Sociedad de Hidrocarburos de Euskadi, S.A.",
+          "title": "Asistente de Dirección",
+          "startDate": "2024-07-22",
+          "endDate": "2024-09-08",
+          "places": 1,
+          "convenerUrl": "https://www.campo-ochandiano.com/#/ofertas/list",
+          "note": "Historical closed call. The page links «Convocatoria» only to the external Campo & Ochandiano offers list and publishes no official selection bases or syllabus; no current vacancy is inferred."
+        },
+        "ivapHomeUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapRobotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+        "ivapRobotsBytes": 34290,
+        "ivapRobotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+        "ivapQueries": [
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.SOCIEDAD+DE+HIDROCARBUROS+DE+EUSKADI;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150471,
+            "sha256": "533c7bf960a55f3fb14b9f3d5c8fc1959776d6b270ef9564d3c4413d1d09c805",
+            "result": "generic-service-unavailable-page"
+          },
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.SHESA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150432,
+            "sha256": "f0b8bdba0da477072c21a18c479e5ae3e3a641d311715ce146fd4b8307ce0841",
+            "result": "generic-service-unavailable-page"
+          }
+        ],
+        "ivapNote": "Both IVAP sponsor queries returned the generic service-unavailable page («Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado»), not an explicit no-results message, so they are not counted as empty results. IVAP robots.txt disallows pagination commands; only the permitted first public page was requested.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataTargetRecords": 1,
+        "openDataHistoricalTargetCall": {
+          "documentName": "Asistente de Dirección",
+          "rrhhSponsor": "Sociedad de Hidrocarburos Euskadi, S.A",
+          "rrhhStartDate": "22/07/2024",
+          "rrhhEndDate": "08/09/2024",
+          "rrhhVacancies": "1",
+          "rrhhRules": "",
+          "physicalUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/she_asistente_dire/es_def/index.shtml"
+        },
+        "existingRecurringSources": ["euskadi"],
+        "note": "The feed contains one SHESA-attributed record: the closed 2024 Asistente de Dirección call with empty rrhhRules. The feed is already consumed by the registered euskadi scraper, which selects recent Euskadi rows and would discover future SHESA-attributed feed records without code changes. This establishes reusable feed coverage only for calls published there; it does not prove all future SHESA calls will be published in the feed."
+      },
+      "note": "2026-12-29 coverage follow-up reviewed the official public-employment profile, official entity directory and 2024 financial sheet, the EVE SHESA transparency page, the EVE parent-site sitemap and WordPress searches, the EVE participated-companies page, BOPV full-text search (17 dispositions, none employment), IVAP sponsor queries (generic service-unavailable page), and the 9,377-record Euskadi public-employment open-data feed (1 SHESA record, the closed 2024 call, already consumed by the registered euskadi scraper). The 2024 financial sheet reports 6.00 average employees while the transparency page states «Sin plantilla»/«Langilerik gabe»; the discrepancy is recorded, not reconciled. No SHESA employment call with official selection bases was verified and no new reusable SHESA-specific listing was found. No scraper, focused test, registration or catalogue record was added; no new code was needed because the existing euskadi feed scraper covers future SHESA-attributed feed records. Coverage remains pending; this review does not prove absence of future vacancies or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",

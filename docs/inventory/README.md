@@ -11133,6 +11133,76 @@ Direktorioan agertzen den [`shesa.es` webguneak](https://shesa.es/) proxyaren CO
 
 2026-12-22ko jarraipenean [Euskadiko enplegu publikoaren indize orokorra](https://www.euskadi.eus/empleo-publico/) eta [SHESAren Zuzendaritzako Laguntzailearen fitxa ofiziala](https://www.euskadi.eus/empleo_publico/asistente-de-direccion/web01-sedeopec/es/) eskuratu dira (HTTP 200; fitxaren SHA-256: `552daeb17f18b2e007bc29671c965f6356aa3d64745f7a0094bef0a9e4c2a62d`). Fitxak SHESA eskaintzaile gisa izendatzen du, plaza bat eta 2024-07-22tik 2024-09-08ra arteko epea erakusten ditu. Hala ere, ez du hautaketa-agiri ofizialik lotzen: «Convocatoria» estekak Campo & Ochandianoren eskaintzen zerrenda orokorrera eramaten du. Indize orokorra berrerabilgarria bada ere, ez da bertatik SHESAren etorkizuneko deialdi eta agiri ofizialak egiaztatzeko biderik frogatu. `shesa.es`-ek CONNECT 502 eman du berriro. Horregatik, deialdi historikoa inbentarioko ebidentzia da, baina ez da aldizkako scraperrik edo deialdi-fitxarik gehitu.
 
+2026-12-29ko estaldura-jarraipenean [Euskadiko enplegu publikoko SHESAren fitxa ofiziala](https://www.euskadi.eus/sociedad-de-hidrocarburos-de-euskadi-s-a/web01-sedeopec/es/)
+(HTTP 200; 38.368 byte; SHA-256
+`57d866fd78bd2528b13274709bb84cd2b7871a3ed218df9eb8ce978619564946`)
+eta [Euskadiko finantza-fitxa ofiziala](https://www.euskadi.eus/entidad/sociedad-de-hidrocarburos-de-euskadi-s-a-shesa/web01-a2ogafin/es/)
+(HTTP 200; 33.646 byte; SHA-256
+`2ffe743314d0edc42d6aea02178378a212228474ba33545a181e1e440f99114e`)
+berriro irakurri ziren. Finantza-fitxak SHESA (A48149462) identifikatzen du,
+https://shesa.es/ webgunea lotzen du eta haren
+[2024ko fitxa finantziarioa](https://www.euskadi.eus/contenidos/entidad/soc_publica_24/es_def/adjuntos/2024511.pdf)
+(HTTP 200; 111.360 byte; 3 orri; SHA-256
+`05c46d80718290277e80be7f94fa21c5624dfe048862789da69d7fb1039e96b0`)
+lotzen du. Fitxa horrek «Batez besteko langile-kopurua 6.00» / «Nº medio de
+empleados 6.00» dio. [EEEren SHESA gardentasun-orri espainiarrak](https://www.eve.eus/portal-de-la-transparencia/shesa/)
+(HTTP 200; 128.053 byte; SHA-256
+`e44c311ad3495fa66bce639cb2278301fb2f4bbc896fd8d94057f189523536de`)
+«Personal: Sin plantilla» dio, lotutako langile-agiririk edo enplegu-zerrendarik
+gabe; [euskarazko bertsioak](https://www.eve.eus/eu/gardentasun-ataria/shesa/)
+(HTTP 200; 127.239 byte; SHA-256
+`f5ebbd5446ac8e9f906f52a1ad3aeeff075384515b94dd63d2b222eec8b16342`)
+«Langilerik gabe» dio. Bi adierazpenak argitaratutako moduan jaso dira,
+bateratu gabe; finantza-fitxa ez da enplegu-deialdi edo hautaketa-agiri.
+
+[EVEren gune nagusiaren sitemapak](https://www.eve.eus/wp-sitemap.xml)
+(HTTP 200; 2.004 byte; SHA-256
+`d5e6a407deaffa0f38fb1cdddd2888aeae3d3999bc4dddb7109af45dd368041e`)
+118 orriko
+[orri-sitemap bateratura](https://www.eve.eus/wp-sitemap-posts-page-1.xml)
+(HTTP 200; 17.538 byte; SHA-256
+`d32339df704745c1d3220a1148eb992424b3bec608861f7edb39c623d10c47e9`)
+eramaten du, eta ez du SHESAren enplegu-orririk. `empleo`, `trabajo`,
+`seleccion`, `personal`, `rrhh`, `bolsa`, `oferta` eta `shesa` bilaketek ez
+zuten enplegu-deialdi edo zerrendarik eman. [EVEren sozietate partaidetuen orriak](https://www.eve.eus/quienes-somos/sociedades-participadas/)
+(HTTP 200; 117.000 byte; SHA-256
+`12b1675bb753d7a56804467353fd01dcf5c2b8a3b3e310329dd3021e1262d826`)
+SHESA «Cese de actividad» gisa markatzen du, baina hori ez da etorkizuneko
+deialdirik eza frogatzen.
+
+[BOPVren bilaketa aurreratu ofizialak](https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2)
+`SHESA` testu osoko kontsultarekin 17 disposizio eman zituen bi orrietan
+(1. orria: 74.834 byte; SHA-256
+`bbe09514f1c74c5c7239faa549c68f9f295f0aca3fdd72bcb70e4f495e94eacd`;
+2. orria: 72.093 byte; SHA-256
+`2652eaf4510ecd6556149ad5dd2d233b23f83beeef46de9604abe8e7378cec4b`);
+«Autoridades y personal» atalaren emaitzarik gabe. Hidrokarburo-baimenei,
+kargu publikoei, EVEren kontu-fiskalizazioari eta obra/servizio
+kontratazio-oharrei dagozkienak dira; ez dago enplegu-deialdi, plaza, oinarri,
+epe edo temariorik. IVAPen `SOCIEDAD DE HIDROCARBUROS DE EUSKADI` eta `SHESA`
+babesle-kontsultzek zerbitzu ez-eskurako orri generikoa itzuli zuten (150.471
+byte; SHA-256
+`533c7bf960a55f3fb14b9f3d5c8fc1959776d6b270ef9564d3c4413d1d09c805`;
+150.432 byte; SHA-256
+`f0b8bdba0da477072c21a18c479e5ae3e3a641d311715ce146fd4b8307ce0841`),
+ez emaitza-hutsik. [Euskadiko enplegu publikoko datu irekien feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`; 9.377
+erregistro) SHESAri egotzitako erregistro bakarra du: 2024ko Asistente de
+Dirección deialdi itxia, 2024-07-22tik 2024-09-08ra, `rrhhRules` hutsik.
+Lehendik erregistratutako `euskadi` scraperrak feeda kontsumitzen du, beraz
+etorkizunean feedean argitaratutako SHESAri egotzitako deialdiak kodea aldatu
+gabe aurkituko lituzke; horrek ez du frogatzen deialdi guztiak feedean agertuko
+direnik. `shesa.es` helbideak proxyaren CONNECT 502 errorea eman zuen
+berriro, baita http/https eta www aldaerekin ere.
+
+Ez da SHESAri egotzitako enplegu-deialdi eta hautaketa-agiri ofizialen bikoterik
+egiaztatu, eta ez da SHESAren berariazko enplegu-zerrenda berrerabilgarririk
+aurkitu. Feedaren bidezko etorkizuneko estaldura lehendik `euskadi` scraperrak
+estaltzen du; beraz, ez da scraper, proba fokuratu, erregistro edo
+katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da; berrikuspenak ez ditu
+etorkizuneko lanpostu-hutsik eza edo enplegu-estaldura osoa frogatzen.
+
 ## San Martín de Unx: udal-webgunea berrikusia, hautaketa-oinarririk egiaztatu gabe
 
 2026-12-02an [Nafarroako toki-entitateen erregistroko fitxa](https://administracionelectronica.navarra.es/IDECAL.OpenData.Web/Detalle.aspx?codigo=2170000)
