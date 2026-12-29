@@ -13579,8 +13579,11 @@
     "territory": "País Vasco francés",
     "province": null,
     "reportLine": 79,
-    "status": "pending",
-    "note": "MSAren webgune ofizialak bere kontratazio-ataria lotzen du. Berrikusitako sei eskaintzetatik bostek Iparraldetik kanpoko lantokia adierazten dute eta batek ez du lantoki zehatzik; ez da hautaketa-agiri bereizirik aurkitu. Iparraldeko zuzeneko estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "MSA Sud Aquitaineren webgune ofizialak erakundearen iragazki ofizialera lotzen du. 2026-12-30an lau eskaintza zeuden, Iparraldeko lantokirik gabe. `msa-sud-aquitaine` scraperra gehitu eta erregistratu da etorkizuneko Iparraldeko eskaintzak aurkitzeko. Xehetasunak `employmentFollowup` eremuan daude; estaldura partziala da.",
+    "sourceIds": [
+      "msa-sud-aquitaine"
+    ],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -13604,6 +13607,109 @@
         "1057402"
       ],
       "note": "The MSA Sud Aquitaine official employment page links directly to the filtered MSA recruitment portal. Both pages, both robots.txt files, and all six listed offer details returned HTTP 200 over verified HTTPS using the configured proxy CA; robots rules permit these paths. Five details locate work outside the French Basque Country: Saint-Pierre-du-Mont, Oloron-Sainte-Marie, Pau, Pau or Mont-de-Marsan, and Saint-Pierre-du-Mont or Parentis-en-Born. Offer 1110227 does not state a precise workplace. None of the six detail pages linked a separate selection document or syllabus. The offers are real public employment listings, but none has a verified Iparralde workplace and selection document pair for this inventory. No scraper or catalogue record was added. Pending does not establish vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-filtered-listing-connected-no-current-local-offer",
+      "officialEmploymentUrl": "https://sudaquitaine.msa.fr/lfp/nos-offres-d-emploi",
+      "officialEmploymentHttpStatus": 200,
+      "officialEmploymentBytes": 283813,
+      "officialEmploymentSha256": "c61f1d6e5bbd63d7a792de4089d449ac09c9478e36e6c48c03792abac67c0d77",
+      "officialEmploymentNote": "The page inserts per-response session values, so its SHA-256 is a retrieval snapshot.",
+      "listingUrl": "https://recrutement.msa.fr/nos-offres-demploi/?q=&checkOrgas%5B%5D=MSA+Sud+Aquitaine#offres",
+      "listingHttpStatus": 200,
+      "listingBytes": 133119,
+      "listingSha256": "759c980eeec665120f1e7c7204319ea914fc8cff3adf7df56394a8ceab35e36b",
+      "listingResults": 4,
+      "currentOffers": [
+        {
+          "id": "1110227",
+          "title": "Gestionnaire de l'Action Sanitaire et Sociale - CDD",
+          "publishedAt": "2026-10-26",
+          "workplace": "No location field and no precise workplace published in the offer body.",
+          "url": "https://recrutement.msa.fr/nos-offres-demploi/?offre=1110227",
+          "httpStatus": 200,
+          "bytes": 69035,
+          "sha256": "5919ede6c2215d43440ac90b045027d4ed06838e9e7b4a86650c01947b5e05f1"
+        },
+        {
+          "id": "1123649",
+          "title": "ASSISTANT(E) RH Généraliste CDI",
+          "publishedAt": "2026-10-22",
+          "workplace": "MSA Sud Aquitaine à Pau",
+          "url": "https://recrutement.msa.fr/nos-offres-demploi/?offre=1123649",
+          "httpStatus": 200,
+          "bytes": 71595,
+          "sha256": "6906dd0043321ebd10573f0a64afda04e41f921695c65b74255fb90341f10614"
+        },
+        {
+          "id": "1081848",
+          "title": "MEDECIN DU TRAVAIL CHEF DE SERVICES MSA site 40 ou 64",
+          "publishedAt": "2026-08-06",
+          "workplace": "MSA Sud Aquitaine à Pau; offer body also names Pau (64) or Mont-de-Marsan (40).",
+          "url": "https://recrutement.msa.fr/nos-offres-demploi/?offre=1081848",
+          "httpStatus": 200,
+          "bytes": 69552,
+          "sha256": "3d63da3620d4a5544e5c9f58467458c7fe766a5bd537e3299e88a46afc781542"
+        },
+        {
+          "id": "1057402",
+          "title": "2 Médecins du Travail ou Médecin collaborateur F/H (Landes) - CDI",
+          "publishedAt": "2026-06-17",
+          "workplace": "No location field; offer body names Saint-Pierre-du-Mont or Parentis-en-Born (Landes).",
+          "url": "https://recrutement.msa.fr/nos-offres-demploi/?offre=1057402",
+          "httpStatus": 200,
+          "bytes": 73674,
+          "sha256": "6992ed2e707120bd76aa985b5e8eca772c091b1614426de4510dc6f0380cbe19"
+        }
+      ],
+      "removedOfferIds": [
+        {
+          "id": "1130147",
+          "url": "https://recrutement.msa.fr/nos-offres-demploi/?offre=1130147",
+          "httpStatus": 200,
+          "bytes": 62560,
+          "sha256": "6230814bc3362d2a73f03d17db242c02e43fee0c1f3bfbdbf863feb7f24238eb",
+          "note": "Page states Cette offre n'existe pas; the offer no longer appears in the filtered listing."
+        },
+        {
+          "id": "1126508",
+          "url": "https://recrutement.msa.fr/nos-offres-demploi/?offre=1126508",
+          "httpStatus": 200,
+          "bytes": 62560,
+          "sha256": "438c5c875a65360e9896d3f64e36ea5fb75826c02850db805ec787053b648fa9",
+          "note": "Page states Cette offre n'existe pas; the offer no longer appears in the filtered listing."
+        }
+      ],
+      "selectionDocuments": "None of the four current detail pages links a PDF, selection document, exam bases or syllabus; each links an external Jobaffinity application form. No application deadline is printed on the MSA detail pages.",
+      "robots": [
+        {
+          "requestedUrl": "https://sudaquitaine.msa.fr/robots.txt",
+          "url": "https://sudaquitaine.msa.fr/lfp/robots.txt",
+          "httpStatus": 200,
+          "bytes": 3789,
+          "sha256": "2fb6acfa6cfded81a9604a1da5b9fc083349356ea4a6e754b2b7ccf79317195f",
+          "note": "Redirects to /lfp/robots.txt; rules allow the reviewed employment page while disallowing paths with query strings."
+        },
+        {
+          "url": "https://recrutement.msa.fr/robots.txt",
+          "httpStatus": 200,
+          "bytes": 176,
+          "sha256": "87860541332b2d02ebc66d1a6232095df7fa26b9f60f4529190666c566ce158b",
+          "note": "User-agent * has an empty Disallow; the filtered listing and offer detail query pages are permitted."
+        }
+      ],
+      "scraper": {
+        "id": "msa-sud-aquitaine",
+        "file": "scripts/scrapers/msa-sud-aquitaine.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "runner": "scripts/scrape.ts",
+        "source": "scripts/sources.ts",
+        "tests": "tests/msa-sud-aquitaine.test.ts",
+        "sourceUrl": "https://recrutement.msa.fr/nos-offres-demploi/?q=&checkOrgas%5B%5D=MSA+Sud+Aquitaine#offres",
+        "note": "Reads the official MSA recruitment portal filtered to MSA Sud Aquitaine, validates the declared card count and organization filter, fetches each detail page and keeps only offers whose published location is an unambiguous Iparralde commune. It excludes Pau, Landes, mixed workplaces and offers without a published location; it parses mission, contract and profile without inventing deadlines, selection bases, syllabi or place counts. Future Iparralde offers posted to this filtered listing are discoverable without code changes."
+      },
+      "note": "On 2026-12-30 the MSA Sud Aquitaine employment page returned HTTP 200 and still links the MSA recruitment portal filtered with checkOrgas[]=MSA Sud Aquitaine. The filtered listing declared and returned four offers, down from six in the 2026-12-03 review; 1130147 and 1126508 now return the portal's Cette offre n'existe pas page. The four current offers are Gestionnaire de l'Action Sanitaire et Sociale - CDD (unlocated), ASSISTANT(E) RH Généraliste CDI (Pau), MEDECIN DU TRAVAIL CHEF DE SERVICES MSA site 40 ou 64 (Pau or Mont-de-Marsan) and 2 Médecins du Travail ou Médecin collaborateur F/H (Saint-Pierre-du-Mont or Parentis-en-Born). None has a verified Iparralde workplace, and none links a separate selection document, syllabus or application deadline. The filtered listing is a reusable official discovery source, so the registered msa-sud-aquitaine scraper was added with focused tests and a live client check returning zero Iparralde calls from six permitted requests. No catalogue record was added because no in-scope call with its official documents was verified. Coverage remains partial: offers published outside this portal or without an explicit Iparralde location field are not automatically discovered, and connected-partial does not imply absence of vacancies or complete coverage."
     }
   },
   {
