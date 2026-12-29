@@ -33,6 +33,8 @@ function matches(entity:z.infer<typeof entitySchema>,call:Call) {
     && normalize(call.title).includes('traductor/a-interprete de euskera')) return true;
   // The MPTMD processes-selectivos scraper keeps only calls whose bases explicitly list a Navarra delegation destination row.
   if (entity.id === 'institution-delegacion-del-gobierno-en-navarra' && call.sourceId === 'mptmd-navarra') return true;
+  // The MPTMD processes-selectivos scraper keeps only calls whose bases explicitly list a País Vasco delegation or subdelegation destination row.
+  if (entity.id === 'institution-delegacion-del-gobierno-en-el-pais-vasco' && call.sourceId === 'mptmd-pais-vasco') return true;
   // Resolution 3773/2025 assigns all three sports posts to this institute.
   if (entity.id === 'institution-instituto-navarro-del-deporte'
     && call.sourceId === 'navarra'

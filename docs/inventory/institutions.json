@@ -14876,8 +14876,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "Estatuko DIR3 direktorioak administrazio-unitate gisa egiaztatzen du. AGEren enplegu-iturri orokorra eta BOEko funtzionarioen hornidura-prozesu historiko bat identifikatu dira; ez da Ordezkaritzak deitutako sarbide libreko hautaketa-deialdirik egiaztatu. Zuzeneko estaldura pending da.",
+    "status": "connected-partial",
+    "note": "2026-12-30ko estaldura-berrikuspenean MPTMDren enplegu publikoko Procesos selectivos zerrenda ofiziala eta Ordezkaritzaren zein bere hiru azpiordezkaritzetako OEP informazio-orriak berrikusi dira. Ordezkaritzak berak ez du enplegu-zerrenda propiorik, baina ministerioaren OEP 2023-2024ko lan-kontratudun finkoen deialdiak (BOE-A-2026-15059, 2026-07-10) hamabi lanpostu ditu Euskadin: lau Vitoria-Gasteizen (Delegación del Gobierno en el País Vasco: MPT084, MPT129, MPT167 eta MPT197), lau Donostia-San Sebastiánen (Subdelegación del Gobierno en Gipuzkoa: MPT028, MPT085, MPT130 eta MPT168) eta lau Bilbon (Subdelegación del Gobierno en Bizkaia: MPT086, MPT131, MPT132 eta MPT181). `mptmd-pais-vasco` scraperra erregistratu da; MPTMDren procesos-selectivos zuhaitz publikoko PDF ofizialak SHA-256 bidez egiaztatzen ditu eta Euskadiko ordezkaritza edo azpiordezkaritzen destinoa duten deialdiak soilik jasotzen ditu. Deialdiaren epea 20 egun balioduneko erlatiboa da eta ez da data absolutua kalkulatu; ez da temarik edo titulaziorik asmatu. Estaldura partziala da: BOEn soilik edo concursos/libres designaciones ataletan argitaratutako deialdiak ez dira automatikoki estaltzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -14908,6 +14908,208 @@
       "followupCheckedAt": "2026-12-22",
       "followupNote": "The ministry delegation page and its linked Información OEP listing were fetched directly over verified HTTPS (HTTP 200) with the environment CA. The listing links to Álava, Bizkaia and Gipuzkoa pages; all three were fetched (HTTP 200). Their documents are lists of interim candidates, assessments and status notes for AGE OEP processes, not new selection calls with application bases. The ministry's general Procesos selectivos listing is reusable for ministry-wide recruitment but does not establish this delegation as the calling body or identify its posts in a call. No attributable open-access selection call was verified from the delegation listing, so no recurring scraper or catalogue record was added. This is partial source coverage only.",
       "note": "The official DIR3 page, read via the web index, identifies this delegation as AGE unit EA0040512 in Vitoria-Gasteiz with the three Basque subdelegations beneath it. The PAG employment search and guide were read via the web index; the guide covers AGE calls and location filters, which do not identify the delegation as calling body. PAG robots.txt was fetched directly over verified HTTPS (HTTP 200) and limits visits to 01:00–06:45 GMT and one request per minute, so no direct PAG content fetch was attempted at the review time. BOE-A-2026-11732 and its resolution BOE-A-2026-16101 were fetched directly over verified HTTPS (HTTP 200). The former includes a Gipuzkoa subdelegation post but is a ministry subsecretariat free-appointment provision restricted to public officials; the latter records its award. The ministry delegation page failed TLS certificate validation at the initial review; see the verified follow-up. No open-access selection call attributable to the delegation with its official selection documents was verified. This does not establish vacancy absence or complete employment coverage."
+    },
+    "sourceIds": [
+      "mptmd-pais-vasco"
+    ],
+    "officialEmploymentUrl": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-mptmd-processes-listing-connected-verified-pais-vasco-delegation-posts",
+      "delegationSite": {
+        "pageUrl": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/paisvasco.html",
+        "httpStatus": 200,
+        "bytes": 1309314,
+        "sha256": "a1783b984c364ff6fa2a1e9baa7d8eb1da68307cfbcd13ec4a97b4fa1c3fd741",
+        "oepListingUrl": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/paisvasco/sub_alava/proyectos-e-informacion/informaci-n-oep",
+        "oepListingHttpStatus": 200,
+        "oepListingBytes": 1294903,
+        "oepListingSha256": "187fee659ed1580be61745f12244f92effae811691860dd8bd6dc716bf7fc06b",
+        "subdelegationOepPages": [
+          {
+            "name": "Información OEP Álava",
+            "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/paisvasco/sub_alava/proyectos-e-informacion/informaci-n-oep/alava",
+            "httpStatus": 200,
+            "bytes": 1307632,
+            "sha256": "5ce6b41d142b6ca2d3f20ddf74678d1f5f2e0ced0a29b1b86b5b2ffadd526a34"
+          },
+          {
+            "name": "Información OEP Bizkaia",
+            "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/paisvasco/sub_alava/proyectos-e-informacion/informaci-n-oep/bizkaia",
+            "httpStatus": 200,
+            "bytes": 1304062,
+            "sha256": "b502bb13ed9bbf5552e0373a69d315be4ad37cc2fc4e208e12ed4d6606733816"
+          },
+          {
+            "name": "Información OEP Gipuzkoa",
+            "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/paisvasco/sub_alava/proyectos-e-informacion/informaci-n-oep/gipuzkoa",
+            "httpStatus": 200,
+            "bytes": 1286947,
+            "sha256": "ff8988c16e1891e1b866dee9a250e4a3464681656e7ffb8cc8b60ca613919c63"
+          }
+        ],
+        "note": "The delegation page links its delegate, projects, services and the three subdelegations (Álava, Bizkaia and Gipuzkoa). The OEP information pages are lists of interim candidates, assessments and status notes for AGE OEP processes, not new selection calls with application bases. No delegation-only selection call was found on these pages."
+      },
+      "listing": {
+        "url": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos",
+        "httpStatus": 200,
+        "bytes": 940384,
+        "sha256": "53da19cd41367863b1f1d59e9f9cdf9e3ed76bffe3cd2d5ff359374e6271c884",
+        "processPagesCrawled": 23,
+        "note": "The official MPTMD processes-selectivos tree is public and links OEP process pages for personal laboral (acceso libre, promoción interna, estabilización, temporal, exterior) and personal funcionario. The scraper crawls this bounded tree and follows future process pages linked from it. It does not crawl the separate concursos de traslados, libres designaciones or press sections. The listing HTML is a retrieval snapshot."
+      },
+      "robots": {
+        "url": "https://mptmd.gob.es/robots.txt",
+        "httpStatus": 200,
+        "bytes": 280,
+        "sha256": "aedb756458942550b2d2caa5b43b59f387f50f2d4c69fff511771a4d34d8d418",
+        "result": "User-Agent: * plus sitemap declarations only; no Disallow rules for the reviewed paths."
+      },
+      "verifiedCall": {
+        "pageUrl": "https://mptmd.gob.es/portal/ministerio/procesos-selectivos/laboral-al-pi/laboral-al/oep-20232024",
+        "pageHttpStatus": 200,
+        "pageBytes": 961696,
+        "pageSha256": "ab49ee9428e7aedcc1c5c2b1263053b2c0f6d5b8cebb03c990552d8f6d937817",
+        "title": "OEP 2023 2024 - Resolución de 6 de julio de 2026 (BOE de 10 de julio)",
+        "resolutionDate": "2026-07-06",
+        "boeId": "BOE-A-2026-15059",
+        "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15059",
+        "boeHttpStatus": 200,
+        "boeBytes": 28931,
+        "boeSha256": "7bc22354629a6e1927ebcf37fb58905253567dda31e89891c4fb12966877b976",
+        "boePublishedAt": "2026-07-10",
+        "basesUrl": "https://mptmd.gob.es/content/dam/mpt/ministerio/procesos-selectivos/laboral-al-pi/laboral-al/oep-2023-2024/Bases%20genericas%20Convocatoria%20PL%20OEP%2023-24_MPTMD.pdf",
+        "basesHttpStatus": 200,
+        "basesBytes": 1728144,
+        "basesSha256": "0cae475bb1ddba1358ba78fc6a41dd73066bdf495438cf3edd2f95b2a6e67609",
+        "boeSummaryUrl": "https://mptmd.gob.es/content/dam/mpt/ministerio/procesos-selectivos/laboral-al-pi/laboral-al/oep-2023-2024/Rese%C3%B1a%20convocatoria%20BOE.pdf",
+        "boeSummaryHttpStatus": 200,
+        "boeSummaryBytes": 225733,
+        "boeSummarySha256": "0e200e7fab2d9d4a03eadcf029d64d13931465b847c9887384a8a8b72e48e18d",
+        "totalCallPlaces": 261,
+        "destinationPostCount": 12,
+        "destinationPosts": [
+          {
+            "order": 28,
+            "code": "MPT028",
+            "group": "M3",
+            "specialty": "Ciencias de la Información",
+            "destination": "SUBDEL.GOB. EN GIPUZKOA - S.GRAL.",
+            "province": "Gipuzkoa",
+            "locality": "Donostia-San Sebastián"
+          },
+          {
+            "order": 148,
+            "code": "MPT084",
+            "group": "M1",
+            "specialty": "Mantenimiento General",
+            "destination": "DEL.GOB. EN EL PAIS VASCO - S.GRAL.",
+            "province": "Araba / Álava",
+            "locality": "Vitoria-Gasteiz"
+          },
+          {
+            "order": 149,
+            "code": "MPT085",
+            "group": "M1",
+            "specialty": "Mantenimiento General",
+            "destination": "SUBDEL.GOB. EN GIPUZKOA - S.GRAL.",
+            "province": "Gipuzkoa",
+            "locality": "Donostia-San Sebastián"
+          },
+          {
+            "order": 150,
+            "code": "MPT086",
+            "group": "M1",
+            "specialty": "Mantenimiento General",
+            "destination": "SUBDEL.GOB. EN BIZKAIA - S.GRAL.",
+            "province": "Bizkaia",
+            "locality": "Bilbao"
+          },
+          {
+            "order": 193,
+            "code": "MPT129",
+            "group": "E2",
+            "specialty": "Conducción de vehículos por carretera",
+            "destination": "DEL.GOB. EN EL PAIS VASCO - S.GRAL.",
+            "province": "Araba / Álava",
+            "locality": "Vitoria-Gasteiz"
+          },
+          {
+            "order": 194,
+            "code": "MPT130",
+            "group": "E2",
+            "specialty": "Conducción de vehículos por carretera",
+            "destination": "SUBDEL.GOB. EN GIPUZKOA - S.GRAL.",
+            "province": "Gipuzkoa",
+            "locality": "Donostia-San Sebastián"
+          },
+          {
+            "order": 195,
+            "code": "MPT131",
+            "group": "E2",
+            "specialty": "Conducción de vehículos por carretera",
+            "destination": "SUBDEL.GOB. EN BIZKAIA - S.GRAL.",
+            "province": "Bizkaia",
+            "locality": "Bilbao"
+          },
+          {
+            "order": 196,
+            "code": "MPT132",
+            "group": "E2",
+            "specialty": "Conducción de vehículos por carretera",
+            "destination": "SUBDEL.GOB. EN BIZKAIA - S.GRAL.",
+            "province": "Bizkaia",
+            "locality": "Bilbao"
+          },
+          {
+            "order": 231,
+            "code": "MPT167",
+            "group": "E2",
+            "specialty": "Mantenimiento General",
+            "destination": "DEL.GOB. EN EL PAIS VASCO - S.GRAL.",
+            "province": "Araba / Álava",
+            "locality": "Vitoria-Gasteiz"
+          },
+          {
+            "order": 232,
+            "code": "MPT168",
+            "group": "E2",
+            "specialty": "Mantenimiento General",
+            "destination": "SUBDEL.GOB. EN GIPUZKOA - S.GRAL.",
+            "province": "Gipuzkoa",
+            "locality": "Donostia-San Sebastián"
+          },
+          {
+            "order": 245,
+            "code": "MPT181",
+            "group": "E1",
+            "specialty": "Servicios Administrativos",
+            "destination": "SUBDEL.GOB. EN BIZKAIA - S.GRAL.",
+            "province": "Bizkaia",
+            "locality": "Bilbao"
+          },
+          {
+            "order": 261,
+            "code": "MPT197",
+            "group": "E1",
+            "specialty": "Servicios Administrativos",
+            "destination": "DEL.GOB. EN EL PAIS VASCO - S.GRAL.",
+            "province": "Araba / Álava",
+            "locality": "Vitoria-Gasteiz"
+          }
+        ],
+        "deadlineRule": "20 días hábiles desde el día siguiente a la publicación de la convocatoria en el BOE (2026-07-10); no se calcula una fecha absoluta de cierre.",
+        "status": "Cerrada para solicitudes por el plazo publicado; en fase de ejercicios y listados en la fecha de revisión.",
+        "note": "The official signed bases PDF lists 261 fixed labour posts across M3, M2, M1, E2 and E1 groups. Its destination table contains twelve rows in the Basque Country: four direct Delegación del Gobierno en el País Vasco posts in Vitoria-Gasteiz (orders 148 MPT084, 193 MPT129, 231 MPT167 and 261 MPT197), four Subdelegación del Gobierno en Gipuzkoa posts in Donostia-San Sebastián (orders 28 MPT028, 149 MPT085, 194 MPT130 and 232 MPT168) and four Subdelegación del Gobierno en Bizkaia posts in Bilbao (orders 150 MPT086, 195 MPT131, 196 MPT132 and 245 MPT181). The BOE summary gives BOE-A-2026-15059, published 10 July 2026, and the bases set a relative 20-working-day application period. Later notices on the same process page show admit lists and questionnaires for exams on 28 November 2026, so the process is in a later phase. No absolute deadline, qualifications or syllabus topics were inferred from the multi-specialty bases; qualifications and topics are in the bases and their annexes. Only these twelve Basque Country territorial posts are attributed here, not the other 249 places in the ministry-wide call."
+      },
+      "scraper": {
+        "id": "mptmd-pais-vasco",
+        "file": "scripts/scrapers/mptmd-pais-vasco.ts",
+        "registeredIn": "scripts/recurring-sources.ts",
+        "focusedTests": "tests/mptmd-pais-vasco.test.ts",
+        "note": "The recurring scraper crawls the bounded official MPTMD processes-selectivos tree, extracts official convocatoria/bases PDF links, verifies each PDF by SHA-256 and keeps only process pages whose bases explicitly list a País Vasco delegation or Basque subdelegation destination row. It counts only those destination posts, deduplicates pages sharing the same bases document, does not extract a single qualification or syllabus from multi-specialty bases, and does not calculate relative deadlines. It does not cover calls published only in the BOE or in transfer/free-designation sections outside procesos selectivos."
+      },
+      "note": "2026-12-30 coverage follow-up. The delegation site and its three Información OEP pages still publish interim candidate lists, assessments and status notes rather than new selection calls. The previously missed material source is the ministry procesos-selectivos listing and its signed bases PDF: the OEP 2023-2024 fixed-labour call has twelve explicit destination rows in this delegation and its Basque subdelegations (four in Vitoria-Gasteiz, four in Donostia-San Sebastián and four in Bilbao). The new registered mptmd-pais-vasco scraper discovers calls from that listing tree and filters to bases that explicitly assign posts to this delegation or its subdelegations. No call-specific qualifications, syllabus or absolute deadline were invented. Coverage is partial and does not prove absence of other calls or vacancies."
     }
   },
   {
