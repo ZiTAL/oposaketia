@@ -2931,8 +2931,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Bizkaiko gardentasun-atariaren BizkaiKOAren giza baliabideen orriak indarreko eta amaitutako hautaketa-prozesuen zerrenda dauka bilaketa-indizean; zuzeneko sarbideak, ordea, giza egiaztapena eskatzen du. Hautaketa-agiriak ezin izan dira egiaztatu, eta ezin da zerrendatik aldizkako scraper fidagarririk abiarazi. Zuzeneko enplegu-estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "Bizkaia Gardena atariaren BizkaiKOAren giza baliabideen orria nabigatzaile baten User-Agentarekin eskuragarri dago (HTTP 200) eta indarreko eta amaitutako hautaketa-prozesuak haien deialdi-PDFekin lotzen ditu. `bizkaikoa` scraperrak zerrenda errepikagarri hori gainbegiratzen du etorkizuneko deialdietarako: El Pobaleko zuzendaritza teknikoa indarrean dago eta 14 prozesu amaitu zerrendatzen dira, 13 deialdi-dokumenturekin. Estaldura partziala da; ez ditu BOB, Campo & Ochandiano edo beste bide batzuetako deialdiak estaltzen.",
     "employmentPageReview": {
       "checkedAt": "2026-12-03",
       "status": "official-site-reviewed-selection-documents-inaccessible",
@@ -2949,23 +2949,60 @@
       "note": "The first-party BizkaiKOA site identifies it as a provincial public business entity. Its homepage and site map expose cultural activities and procurement, with no staff-recruitment section in the reviewed navigation. The procurement page lists tenders and awards, not staff selection. These four pages returned HTTP 200, but bizkaikoa.bizkaia.eus failed TLS certificate validation in this environment; their responses and hashes were obtained with certificate checking disabled, limiting origin assurance. Its robots.txt returned HTTP 404. Direct requests to the provincial transparency employment page and an older selection PDF surfaced by search returned HTTP 200 human-verification HTML, not readable employment content or a PDF. The indexed PDF is only a lead and no call details or documents were verified. No scraper or call was added; this does not establish vacancy absence or complete employment coverage."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-22",
-      "status": "official-recurring-listing-inaccessible",
-      "listingUrl": "https://gardentasuna.bizkaia.eus/eu/web/bizkaikoa/eremua?urlTitle=giza-baliabideak",
-      "note": "Search indexing of the official Bizkaia Gardena BizkaiKOA human-resources page exposes a public-employment section with separate current and completed process lists, including a listed El Pobal technical-direction process and multiple completed selections. This is a reusable discovery listing in principle, a material lead missed by the previous navigation review. On direct retrieval on 2026-12-22 it returned HTTP 200 human-verification HTML (JavaScript/image challenge), rather than the listing or document links. The search snapshot cannot establish the live status of any process; no official selection document was readable. No recurring scraper or call was added because the listing cannot currently be fetched by the scheduled worker. Provincial Diputacion employment pages concern the Diputacion and were not assumed to cover BizkaiKOA."
+      "checkedAt": "2026-12-29",
+      "status": "official-listing-connected-partial",
+      "listingUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaikoa/ambito?urlTitle=giza-baliabideak",
+      "listingSnapshotSha256": "4128a05bc49363ef8c4c072a4fdaebbe0abaa32c212d6f7f58fdcfd1c72a5f1c",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "currentProcessCount": 1,
+      "finalizedProcessCount": 14,
+      "matchedCallDocuments": 14,
+      "unmatchedProcesses": [
+        {
+          "title": "Administrativo/a",
+          "note": "La lista de procesos finalizados incluye Administrativo/a, pero el único PDF con ese título enlazado es un listado codificado de solicitudes recibidas; no se emparejó como documento de convocatoria y no se creó ficha."
+        }
+      ],
+      "currentProcess": {
+        "title": "Dirección Técnica de El Pobal",
+        "reference": "7295",
+        "callDocumentUrl": "https://gardentasuna.bizkaia.eus/documents/5632213/5632827/Campo+Correo+24mayo+35Mod.pdf/8cf0268a-cc58-8dac-b033-ee7f675fdfa0?t=1781071218300",
+        "callDocumentSha256": "976c4bf73896c90073db32d2eca2012ef46a37fad03d2725c9c3a5321409b4b0",
+        "note": "PDF oficial enlazado desde la página: anuncio de El Correo fechado el 24.05.26 que pide incorporar Dirección Técnica de El Pobal (ref. 7295), con recepción de candidaturas hasta el 8 de junio de 2026 e inscripción y consulta de bases en campo-ochandiano.com. Las bases de ese portal externo no se verificaron. La página mantiene el proceso en PROCESOS EN VIGOR; el estado En curso no implica que el plazo siga abierto."
+      },
+      "verifiedPhaseDocumentSha256": [
+        "0e78f2c2d4c854bde0d0a0e9263b57a2a28863d379ac27a8df0b2de4d14bc4ea",
+        "e9c5db3bffbe1a1293edecab8a26f33f1c5dfdaddcac45bee4467a139b6df08e",
+        "aaa19eb67579c9565aa9d44a86fed832c1a6e1a0a1d0b23a5051f39b4d4ed755",
+        "5b1387394b6a4c2a56932c9568a12685ee3b8324836b2e2dabb52512084a4db1"
+      ],
+      "accessNote": "Con User-Agent de navegador la página y los PDF responden HTTP 200 con TLS verificado; con User-Agent undici/curl la misma URL devuelve HTML de verificación F5 (window[\"bobcmn\"], TSPD). robots.txt consultado con las mismas cabeceras permite las rutas revisadas y solo excluye /es|eu|en/web/silver-week. El token Liferay authToken y el prefijo del acordeón cambian entre peticiones; los hashes de página son instantáneas.",
+      "scraper": "scripts/scrapers/bizkaikoa.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/bizkaikoa.test.ts",
+      "note": "The official Bizkaia Gardena BizkaiKOA human-resources page is a reusable public-employment listing accessible with a standard browser User-Agent (HTTP 200, TLS verified), while undici/curl receive an F5 human-verification HTML page. It contains PROCESOS EN VIGOR (1: Dirección Técnica de El Pobal) and PROCESOS FINALIZADOS (14 titles) plus a flat list of official PDFs under /documents/. The linked El Pobal call PDF (ref. 7295, El Correo ad dated 24.05.26, SHA-256 976c4bf73896c90073db32d2eca2012ef46a37fad03d2725c9c3a5321409b4b0) sets a reception deadline of 8 June 2026 and directs applicants to campo-ochandiano.com for the bases; those external bases were not independently verified. Four linked phase result PDFs returned HTTP 200 and confirm the 7295 selection phases (hashes recorded). The PDF list also includes candidate lists, phase results, tribunal appointments and commission documents; those are excluded. One finalized title (Administrativo/a) has no matching call PDF, only a candidate-list PDF, and is skipped with a warning. The new recurring source bizkaikoa parses the official listing, matches current/finalized process titles to official call PDFs, assigns En curso/Cerrada from the listing section without inferring deadlines, places, requirements or syllabi, and verifies the current PDF by SHA-256 each run. Registered in scripts/recurring-sources.ts with focused tests in tests/bizkaikoa.test.ts. Partial coverage: calls published only in BOB, Campo & Ochandiano or other portals, and the external bases, are not covered.",
+      "priorReview": {
+        "checkedAt": "2026-12-22",
+        "status": "official-recurring-listing-inaccessible",
+        "listingUrl": "https://gardentasuna.bizkaia.eus/eu/web/bizkaikoa/eremua?urlTitle=giza-baliabideak",
+        "note": "Search indexing of the official Bizkaia Gardena BizkaiKOA human-resources page exposes a public-employment section with separate current and completed process lists, including a listed El Pobal technical-direction process and multiple completed selections. This is a reusable discovery listing in principle, a material lead missed by the previous navigation review. On direct retrieval on 2026-12-22 it returned HTTP 200 human-verification HTML (JavaScript/image challenge), rather than the listing or document links. The search snapshot cannot establish the live status of any process; no official selection document was readable. No recurring scraper or call was added because the listing cannot currently be fetched by the scheduled worker. Provincial Diputacion employment pages concern the Diputacion and were not assumed to cover BizkaiKOA."
+      }
     },
     "recordEvidence": {
-      "auditedAt": "2026-11-23T07:57:46.942Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-29T12:30:51.749Z",
+      "calls": 14,
+      "sourceIds": ["bizkaikoa"],
+      "matching": "Normalized organization name; local audit of the 14 calls extracted from the official BizkaiKOA listing. Presence proves partial coverage only, not complete employment coverage."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
-    }
+    },
+    "sourceIds": ["bizkaikoa"],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-gaikuntza",

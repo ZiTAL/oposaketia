@@ -49,8 +49,9 @@ export class OfficialClient {
       // Content redirects require the destination's rules. Retrieving the
       // rules themselves must not recursively request them again; all hops
       // still pass the URL allowlist and the redirect limit (RFC 9309 §2.3.1.2).
-      if (!robotsRequest&&next.pathname !== '/robots.txt') await this.checkRobots(next);
-      return this.request(next, {}, redirects + 1,undefined,robotsRequest);
+      const redirectHeaders = Object.fromEntries(Object.entries(headers).filter(([key]) => !/^(?:if-none-match|if-modified-since)$/i.test(key)));
+      if (!robotsRequest&&next.pathname !== '/robots.txt') await this.checkRobots(next, redirectHeaders);
+      return this.request(next, redirectHeaders, redirects + 1,undefined,robotsRequest);
     }
     if (response.status === 304) return { body: Buffer.alloc(0), type: '', notModified: true };
     if (!response.ok) { await response.body?.cancel(); throw new Error(`HTTP ${response.status} en ${url.hostname}${url.pathname}`); }
@@ -59,11 +60,11 @@ export class OfficialClient {
     if (reader) while (true) { const part = await reader.read(); if (part.done) break; size += part.value.byteLength; if (size > 30_000_000) { await reader.cancel(); throw new Error('Documento demasiado grande'); } chunks.push(part.value); }
     return { body: Buffer.concat(chunks), type: response.headers.get('content-type') ?? '', etag: response.headers.get('etag') ?? undefined, modified: response.headers.get('last-modified') ?? undefined };
   }
-  private async checkRobots(url: URL) {
+  private async checkRobots(url: URL, requestHeaders: Record<string, string> = {}) {
     if (!this.robots.has(url.origin)) {
       let text = '';
       try {
-        const result = await this.request(new URL('/robots.txt', url),{},0,undefined,true);
+        const result = await this.request(new URL('/robots.txt', url),requestHeaders,0,undefined,true);
         if (/^text\/plain/i.test(result.type) || /^\s*(?:#|User-agent:)/i.test(result.body.toString())) text = result.body.toString();
       } catch (error) {
         if (!(error instanceof Error && /HTTP (404|410) /.test(error.message))) throw error;
@@ -76,13 +77,13 @@ export class OfficialClient {
     const rules = this.robots.get(url.origin)!;
     if (rules.isAllowed(url.href, agent) === false) throw new Error(`robots.txt no permite ${url.hostname}${url.pathname}`);
   }
-  async get(value: string) {
-    const url = allowedUrl(value, this.options.approvedHosts); await this.checkRobots(url);
+  async get(value: string, requestHeaders: Record<string, string> = {}) {
+    const url = allowedUrl(value, this.options.approvedHosts); await this.checkRobots(url, requestHeaders);
     await mkdir(this.cacheDir, { recursive: true });
     const file = join(this.cacheDir, hash(url.href) + '.json');
     let cached: { body: string; type: string; etag?: string; modified?: string } | undefined;
     try { cached = JSON.parse(await readFile(file, 'utf8')); } catch {}
-    const headers: Record<string, string> = {};
+    const headers: Record<string, string> = { ...requestHeaders };
     if (cached?.etag) headers['If-None-Match'] = cached.etag;
     if (cached?.modified) headers['If-Modified-Since'] = cached.modified;
     let result;
@@ -113,8 +114,8 @@ export class OfficialClient {
     if(!/text|html/i.test(result.type))throw new Error('Public search did not return HTML');
     return decodeOfficialText(result.body,result.type);
   }
-  async text(url: string) {
-    const result = await this.get(url);
+  async text(url: string, requestHeaders: Record<string, string> = {}) {
+    const result = await this.get(url, requestHeaders);
     if (!/text|json|xml|html/i.test(result.type)) throw new Error('Se esperaba HTML, JSON o XML');
     return decodeOfficialText(result.body,result.type);
   }
@@ -127,7 +128,7 @@ export class OfficialClient {
   }
   async json(url: string, headers: Record<string, string> = {}): Promise<unknown> {
     const parsed=allowedUrl(url,this.options.approvedHosts);
-    await this.checkRobots(parsed);
+    await this.checkRobots(parsed, headers);
     const result=await this.request(parsed,headers);
     if(!/json/i.test(result.type))throw new Error('Se esperaba JSON');
     return JSON.parse(decodeOfficialText(result.body,result.type));
