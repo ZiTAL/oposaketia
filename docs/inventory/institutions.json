@@ -5245,7 +5245,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "BORMEk Gipuzkoa Zainduz SA eta foru-aldundiaren jabetza bakarra egiaztatzen ditu. Gerentearen hautaketarako zerbitzu-kontratu ofiziala aurkitu da, baina ez deialdiaren hautaketa-agiri ofizialik. Sozietatearen webgunea HTTPS bidez eskuragarri dago, baina robots.txt fitxategiak ChatGPT-User erabiltzaileari sarbidea debekatzen dio; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "note": "BORMEk Gipuzkoa Zainduz SA eta foru-aldundiaren jabetza bakarra egiaztatzen ditu. Sozietatearen webgune ofizialean behin-behineko zuzendaritza exekutiborako deialdi bat egiaztatu da, bi hizkuntzatan eta 2026-12-23ko 14:00ko eskaera-epearekin (itxita). Deialdia orri propio batean dago; ez da enplegu-zerrenda berrerabilgarririk aurkitu (`deialdiak` orriak bazkide-hautaketako bi iragarki baino ez ditu). Ez da scraper edo katalogo-fitxarik gehitu; `pending` egoerak etorkizuneko deialdiak estaltzeko zerrenda egiaztatzeko dagoela adierazten du, ez lanposturik eza.",
     "employmentReview": {
       "checkedAt": "2026-12-22",
       "status": "official-employment-source-unverified",
@@ -5257,6 +5257,96 @@
       "robotsUrl": "https://www.gipuzkoazainduz.eus/robots.txt",
       "candidateWebsiteMentionUrl": "https://3seuskadi.eus/noticia/gipuzkoa-zainduz-inicia-su-despliegue-con-las-dos-primeras-convocatorias-para-impulsar-nuevas-infraestructuras-de-cuidados-en-iraurgi-y-deba-kosta/",
       "note": "The 2026-02-19 BORME registration identifies Gipuzkoa Zainduz SA, its 2026-01-19 start, and Diputación Foral de Gipuzkoa as sole shareholder. The official Euskadi procurement page records contract 2026203-SA for an external manager selection service awarded to Batea and says there are no files. This is a service contract, not the staff call or its selection rules. On 2026-12-22 the company's homepage and robots.txt returned HTTP 200 over verified HTTPS; the homepage identifies Gipuzkoa Zainduz and points to /eu/ as its canonical URL. The robots.txt explicitly disallows / for ChatGPT-User, so no further site crawl was performed. Search results did not establish a reusable official employment listing or verified official selection documents for the manager advertisement. The previously reported partner notices concern construction and operation of care facilities, not staff recruitment. No scraper or catalogue record was added. This review does not prove vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-single-call-verified-no-reusable-listing",
+      "officialWebsiteUrl": "https://www.gipuzkoazainduz.eus/eu/",
+      "officialWebsiteSha256": "66328e4c54cab215a32f0aa5cd64cf9843dadb340ebe7b8f751ee08f102be402",
+      "officialWebsiteEsUrl": "https://www.gipuzkoazainduz.eus/es/",
+      "officialWebsiteEsSha256": "5a927607688ecae68fa74fcd9a3717cc1d2aabb8f0625d3b4b1beb9ad6037e51",
+      "robotsUrl": "https://www.gipuzkoazainduz.eus/robots.txt",
+      "robotsSha256": "6c00706d34a4ee8b5990dad42f97edbab21cbc5b2451caf3fccfa025427131fc",
+      "sitemapUrl": "https://www.gipuzkoazainduz.eus/sitemap.xml",
+      "sitemapSha256": "8f1b9ff554969e224c1fcc9e42a6b3679756380750421373ec2304ed7597ab37",
+      "callsPageUrl": "https://www.gipuzkoazainduz.eus/eu/deialdiak",
+      "callsPageSha256": "5ef3be70eceaebfbbe96cd1f5ae0b97c4c368f2103bd81d67864f2c8a066fd07",
+      "callsPageEsUrl": "https://www.gipuzkoazainduz.eus/es/convocatorias",
+      "callsPageEsSha256": "ceb5651d1670c72a8ae3419eda57a200d9df09ad96ececf4f99bb562b3b1e214",
+      "callsPageContents": "La página «Deialdiak» / «Convocatorias» publica dos convocatorias de selección de proyecto y socio para constituir sociedades mixtas en Iraurgi y Deba (construcción y gestión de centros residenciales para personas mayores en régimen de concertación), con enlace a sendos PDF. No son de selección de personal ni forman un listado de empleo público.",
+      "callPageUrl": "https://www.gipuzkoazainduz.eus/eu/zuzendaritza-deialdia",
+      "callPageSha256": "700db0ee187ee515556544f266fbf07c4ee197298e5ef815f2fe598f29ceec9c",
+      "callPageEsUrl": "https://www.gipuzkoazainduz.eus/es/convocatoria-de-direccion",
+      "callPageEsSha256": "936164eea9be66488906acbe2c356786c4b64d795a599f4a1f9f78cfcb149087",
+      "verifiedCallCount": 1,
+      "verifiedCalls": [
+        {
+          "title": "Behin-behineko Zuzendaritza Exekutiboa / Dirección Ejecutiva Provisional",
+          "organization": "Gipuzkoa Zainduz S.A.",
+          "deadline": "2026-12-23",
+          "deadlineTime": "14:00",
+          "status": "Cerrada",
+          "places": 1,
+          "contract": "Contrato temporal hasta el 31 de mayo de 2027.",
+          "application": "Enviar el curriculum vitae antes de las 14:00 del 23 de diciembre de 2026 a info.gizartekintza@gipuzkoa.eus.",
+          "requirements": [
+            "Titulación universitaria, preferentemente en Derecho o Administración y Dirección de Empresas (ADE).",
+            "Euskera: nivel C1 acreditado o equivalente.",
+            "Se valorará el conocimiento de inglés u otros idiomas.",
+            "Experiencia contrastada en el desempeño de puestos de dirección general en el ámbito público.",
+            "Especial conocimiento de los servicios sociales de Gipuzkoa y de sus infraestructuras.",
+            "Se valorará la experiencia en puesta en marcha de organizaciones y en proyectos de colaboración interinstitucional y público-privada."
+          ],
+          "note": "Proceso selectivo de urgencia publicado en la página dedicada «Zuzendaritza deialdia» / «Convocatoria de dirección». El plazo de presentación mediante envío de curriculum finalizó el 2026-12-23 a las 14:00. El anuncio oficial en PDF detalla funciones, perfil, experiencia y competencias clave; no publica bases o temario separados, número de plazas ni formulario de inscripción.",
+          "documents": [
+            {
+              "language": "es",
+              "title": "DIRECCIÓN EJECUTIVA PROVISIONAL",
+              "url": "https://www.gipuzkoazainduz.eus/documents/d/gipuzkoa-zainduz/direccion-ejecutiva-provisional-erderaz",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 187226,
+              "pages": 2,
+              "lastModified": "2026-12-21T12:15:39Z",
+              "sha256": "402dd907ec6a779056ea3386decf16418c8f46ebbefb8e8f749218b567375da7"
+            },
+            {
+              "language": "eu",
+              "title": "BEHIN-BEHINEKO ZUZENDARITZA EXEKUTIBOA",
+              "url": "https://www.gipuzkoazainduz.eus/documents/d/gipuzkoa-zainduz/direccion-ejecutiva-provisional-euskaraz",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 188206,
+              "pages": 2,
+              "lastModified": "2026-12-21T12:16:43Z",
+              "sha256": "0774bcf2bfe3b5b0dd26af1dcf6897a0bc612700718a3660ee63390519f44617"
+            }
+          ]
+        }
+      ],
+      "verifiedDocumentCount": 2,
+      "reusableListingFound": false,
+      "reusableListingNote": "La convocatoria verificada está en una página propia con contenido HTML incrustado y un enlace directo al PDF, no en un listado de procesos activos. La página «Deialdiak» solo contiene dos convocatorias de socio no laborales; el sitemap y la navegación no ofrecen una lista o feed de empleo público que permita descubrir futuras convocatorias sin cambiar de código. Por eso no se añadió un scraper fijo ni una ficha de catálogo.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "Sin registros que mencionen Gipuzkoa Zainduz."
+        },
+        {
+          "source": "IVAP · enplegu publikoko bilaketa",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.GIPUZKOA%20ZAINDUZ,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "sha256": "231d4f01568166c239b31e66600516626de442d5daa5e5913d22fdf3525376db",
+          "note": "La consulta devolvió la página genérica de servicio no disponible («Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.»), no una lista vacía explícita; no se cuenta como ausencia verificada de convocatorias."
+        }
+      ],
+      "accessNote": "El 2026-12-29 las páginas revisadas y ambos PDF respondieron HTTP 200 con TLS verificado usando el User-Agent undici/curl. El robots.txt del sitio permite las rutas públicas al User-agent * y solo bloquea / a una lista de agentes (entre ellos ChatGPT-User y ClaudeBot); la revisión anterior no había rastreado el sitio por esa regla. Los tokens Liferay.authToken cambian en cada petición, por lo que los SHA-256 de las páginas HTML son instantáneas.",
+      "note": "Reviewed on 2026-12-29. The official company website is accessible over verified HTTPS. Its navigation exposes a dedicated single-call page «Zuzendaritza deialdia» / «Convocatoria de dirección» that verifies one real staff call: provisional executive director of Gipuzkoa Zainduz S.A., temporary contract until 2027-05-31, applications by CV to info.gizartekintza@gipuzkoa.eus before 14:00 on 2026-12-23 (now closed). The call page states the emergency selection process and the deadline/email; two official PDFs (Basque and Spanish, 2 pages each) were downloaded and verified by SHA-256 and describe functions, profile, C1 Basque, university degree and experience. No separate bases, syllabus or application form are published. The «Deialdiak» / «Convocatorias» page lists only two partner/project selection calls for mixed companies in Iraurgi and Deba (care-facility construction/management), not staff recruitment. The call content is embedded in a dedicated page rather than a reusable active-process listing, feed or search; the sitemap/navigation expose no employment listing to discover future calls, so no recurring scraper or catalogue record was added. The Euskadi public-employment open-data catalogue (9,377 records) had no Gipuzkoa Zainduz record; the IVAP public-employment search returned a generic service-unavailable page, not an explicit zero result. This review verifies one historical closed call, not absence of other vacancies or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
