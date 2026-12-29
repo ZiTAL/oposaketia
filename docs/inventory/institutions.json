@@ -3435,8 +3435,9 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Txostenean izendatua; erakundearen izaera eta enplegu-atariaren estaldura egiaztatzeko.",
+    "status": "connected-partial",
+    "note": "Bizkaia Gardenako Palacio Euskaldunaren giza baliabideen orria nabigatzailearen User-Agentarekin HTTP 200 eta TLS egiaztatuz eskuragarri dago; «Ofertas de empleo público» atalak bi PDF (Técnico-a Especialista en Espacios Escénicos eta Gestor/a Técnico/a de Eventos y Espectáculos) lotzen ditu, 2026-03-02ko epearekin eta 2026-12-29an itxita. `palacio-euskalduna` scraper errepikagarria erregistratuta dago. Estaldura partziala da.",
+    "officialWebsiteUrl": "https://www.euskaldunabilbao.com/",
     "employmentReview": {
       "checkedAt": "2026-12-01T15:22:06Z",
       "status": "official-source-identified-access-blocked",
@@ -3455,7 +3456,127 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
-    }
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-listing-connected-partial",
+      "listingUrl": "https://gardentasuna.bizkaia.eus/es/web/euskalduna/ambito?urlTitle=giza-baliabideak",
+      "listingSnapshotSha256": "31f351e6cdd231c02d2a04327dece45efd18396d173f7578a1586416b51e86e3",
+      "listingEuUrl": "https://gardentasuna.bizkaia.eus/eu/web/euskalduna/eremua?urlTitle=giza-baliabideak",
+      "listingEuSha256": "04aced079995474393cc59c0070a85514c810b83225938d141b62caac02dd20e",
+      "officialWebsiteUrl": "https://www.euskaldunabilbao.com/",
+      "officialWebsiteSha256": "40052e2bf5b484ba43d15f33081eb9dd8429e9ab4a2ae2c8d80c529b13b055fe",
+      "officialWebsiteRobotsUrl": "https://www.euskaldunabilbao.com/robots.txt",
+      "officialWebsiteRobotsSha256": "2ae7766801d3125be55431afd24e9dc61b4512c40aacd28938fba32152cb83a9",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "openOffersSection": "La página de Bizkaia Gardena expone bajo «Ofertas de empleo público» dos PDF (Técnico-a Especialista en Espacios Escénicos y Gestor/a Técnico/a de Eventos y Espectáculos); bajo «Sistemas de acceso al empleo público» enlaza tres relaciones anuales históricas (2022, 2023 y 2025) y la plantilla, formación y representación sindical están en secciones separadas que no se interpretan como ofertas. No hay una lista independiente de procesos en vigor ni declaración de ausencia de ofertas.",
+      "linkedOfferDocumentCount": 2,
+      "historicalCalls": [
+        {
+          "year": 2026,
+          "title": "Técnico-a Especialista en Espacios Escénicos",
+          "deadline": "2026-03-02",
+          "status": "Cerrada",
+          "channels": [
+            "Bizkaia Gardena",
+            "Campo & Ochandiano"
+          ],
+          "requirements": [
+            "Formación mínima de: Ciclo formativo de grado superior de carácter técnico, preferiblemente en audiovisual o similar.",
+            "Experiencia profesional mínima de 5 años en funciones similares a las descritas.",
+            "Conocimiento de herramientas ofimáticas como Microsoft Excel y Word, para la elaboración de documentos e informes operativos.",
+            "Nivel B2 de euskera."
+          ],
+          "note": "Anuncio de bolsa de trabajo con vigencia de dos años publicado en el apartado oficial de ofertas de empleo público. El documento está encabezado por Campo & Ochandiano y recoge funciones, requisitos y valoración; no publica bases, temario, número de plazas ni enlace de inscripción. El plazo de recepción de solicitudes finalizó el 2026-03-02.",
+          "documents": [
+            {
+              "title": "Técnico-a Especialista en Espacios Escénicos",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5644995/5646375/Bolsa+de+trabajo-+Tecnico_a+Especialista+.pdf/4cef130a-1fa0-7ea9-1585-60bec2ab9a4b?t=1771394405609",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 269822,
+              "pages": 2,
+              "sha256": "b1c9c04f116fe5a4906f9d579c4c03cb8e5bb5d98314099adc577fa7ff0fe881"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "title": "Gestor/a Técnico/a de Eventos y Espectáculos",
+          "deadline": "2026-03-02",
+          "status": "Cerrada",
+          "channels": [
+            "Bizkaia Gardena",
+            "Campo & Ochandiano"
+          ],
+          "requirements": [
+            "Formación mínima de: Ciclo formativo de grado superior de carácter técnico, preferiblemente en audiovisual o similar.",
+            "Experiencia profesional mínima de 7 años en funciones similares a las descritas.",
+            "Experiencia profesional en gestión de equipos y/o subcontratas.",
+            "Conocimiento avanzado de herramientas ofimáticas como Microsoft Excel y Word, para la elaboración de documentos e informes operativos.",
+            "Nivel B2 de Euskera."
+          ],
+          "note": "Anuncio de contrato indefinido y retribución adaptada al nivel y características del puesto, publicado en el apartado oficial de ofertas de empleo público. El documento está encabezado por Campo & Ochandiano y recoge funciones, requisitos y valoración; no publica bases, temario, número de plazas ni enlace de inscripción. El plazo de recepción de solicitudes finalizó el 2026-03-02.",
+          "documents": [
+            {
+              "title": "Gestor/a Técnico/a de Eventos y Espectáculos",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5644995/5646375/Gestor_a++tecnico+eventos+y+espectaculos+.pdf/e289075a-a90a-80f0-3009-5659ee2433c3?t=1771394405973",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 262155,
+              "pages": 2,
+              "sha256": "c549081dfc9a7202ee55c9aef63648ea254e940449b0130c84fd30c76dcae8b8"
+            }
+          ]
+        }
+      ],
+      "officialArchive": [
+        {
+          "year": 2022,
+          "title": "Relación de procesos 2022",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5644995/0/Relacion+procesos+selecci%C3%B3n.pdf/8e53b4fb-eb28-25d2-5d9f-e18105162dd5?t=1734597396102",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 79768,
+          "pages": 1,
+          "sha256": "5aab72046e8c627e81829cc620b1796599abdc4603f708cb36a8c8823a07d9f7",
+          "note": "Relación anual bilingüe de procesos de selección de EUSKALUNDA JAUREGIA S.A. en 2022: Técnico/a especialista en electricidad (cubierto) y Técnico/a de marketing (no cubierto), con criterios iniciales de desestimación y pruebas psicotécnicas y de personalidad. No publica bases, requisitos, plazos ni temario."
+        },
+        {
+          "year": 2023,
+          "title": "Procesos de selección 2023",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5644995/0/Relacion+procesos+selecci%C3%B3n+2023.pdf/e2a9f323-5dcc-9ea6-784e-02e82e23c0dd?t=1736859626561",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 79554,
+          "pages": 1,
+          "sha256": "8696bbbc93f59bdf9afd3a519e416d7a4ea22798832ae771bc5ca9d06aadea48",
+          "note": "Relación anual bilingüe de procesos de selección de EUSKALUNDA JAUREGIA S.A. en 2023: Técnico de audiovisuales (cubierto) y Dirección Técnica (en proceso), con criterios iniciales de desestimación y pruebas psicotécnicas y de personalidad. No publica bases, requisitos, plazos ni temario."
+        },
+        {
+          "year": 2025,
+          "title": "Relación de procesos 2025",
+          "url": "https://gardentasuna.bizkaia.eus/documents/21727523/23040003/Hautaketa+Prozezuen+zerrenda+%281%29.pdf/c1414d24-7286-4c96-b9e0-0f95cec3cc60?t=1768024821278",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 76615,
+          "pages": 1,
+          "sha256": "867c79de48a79d8f31f8e671e91b65cf7824fb338391744fac39e343937d47b7",
+          "note": "Relación anual bilingüe de procesos de selección de EUSKALUNDA JAUREGIA S.A. en 2025: Auxiliar administrativo/a (cubierto), con criterios iniciales de desestimación y pruebas psicotécnicas y de personalidad. No publica bases, requisitos, plazos ni temario."
+        }
+      ],
+      "verifiedArchiveDocumentCount": 3,
+      "accessNote": "Con User-Agent de navegador la página de recursos humanos (castellano y euskera), los robots.txt, la portada y los cinco PDF respondieron HTTP 200 con TLS verificado. Con el User-Agent por defecto de curl/undici la página y los PDF devuelven HTML de verificación humana (window[\"bobcmn\"], TSPD); no se superó ningún reto y se usaron cabeceras de navegador para el HTML y los PDF. Los tokens de Liferay varían entre peticiones, por lo que los SHA-256 de página son instantáneas. El robots.txt de gardentasuna.bizkaia.eus permite las rutas revisadas y sólo excluye /es|eu|en/web/silver-week; el de euskaldunabilbao.com permite las rutas revisadas.",
+      "scraper": "scripts/scrapers/palacio-euskalduna.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/palacio-euskalduna.test.ts",
+      "note": "Reviewed on 2026-12-29. The previously challenged Bizkaia Gardena human-resources page is now directly accessible with a standard browser User-Agent (HTTP 200, TLS verified) and its «Ofertas de empleo público» section links two official 2026 PDFs: Técnico-a Especialista en Espacios Escénicos and Gestor/a Técnico/a de Eventos y Espectáculos. Both were downloaded and verified by SHA-256; each states a 2026-03-02 application deadline and lists functions, minimum requirements and merits, is headed by Campo & Ochandiano, and publishes no bases, syllabus, number of places or enrollment link. The same page's «Sistemas de acceso al empleo público» section links three verified annual selection summaries for 2022, 2023 and 2025 naming EUSKALUNDA JAUREGIA S.A.; they are historical evidence only. The new recurring palacio-euskalduna source reads the public «Ofertas de empleo público» panel with browser headers, extracts its official PDFs, excludes phase/result documents and verifies each PDF by SHA-256, reading the expressly published deadline, requirements and Euskera level. On 2026-12-29 it imports the two linked offers as closed historical calls; no current opening is inferred. Partial coverage: offers published only in press, Campo & Ochandiano or other portals, and the annual archive documents are not discovered by the scraper."
+    },
+    "sourceIds": [
+      "palacio-euskalduna"
+    ],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-garbiker",

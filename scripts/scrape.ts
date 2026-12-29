@@ -58,6 +58,7 @@ import { scrapeCrowdfundingBizkaia } from './scrapers/crowdfunding-bizkaia';
 import { scrapeSeedCapital } from './scrapers/seed-capital';
 import { scrapeAzkue } from './scrapers/azkue';
 import { scrapeGarbiker } from './scrapers/garbiker';
+import { scrapePalacioEuskalduna } from './scrapers/palacio-euskalduna';
 import { scrapeEjie } from './scrapers/ejie';
 import { scrapeTracasa } from './scrapers/tracasa';
 import { scrapeChcb } from './scrapers/chcb';
@@ -1242,6 +1243,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'seed-capital':()=>scrapeSeedCapital(client,now,warn),
           azkue:()=>scrapeAzkue(client,now,warn),
           garbiker:()=>scrapeGarbiker(client,now,warn),
+          'palacio-euskalduna':()=>scrapePalacioEuskalduna(client,now,warn),
           'gobierno-vasco':()=>scrapeGobiernoVasco(client,now,warn),'emploi-territorial':()=>scrapeEmploiTerritorial(client,now,warn),'biarritz':()=>scrapeBiarritz(client,now,warn),
           cpen:()=>scrapeCpen(client,now,warn),gipuzkoa:()=>scrapeGipuzkoa(client,now,warn),
           capb:()=>scrapeCapb(client,now,warn),

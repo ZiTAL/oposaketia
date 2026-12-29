@@ -76,8 +76,8 @@ export function extractTopics(text: string) {
   }
   return topics;
 }
-export async function pdfText(client: OfficialClient, url: string, layout = true) {
-  const result = await client.get(url);
+export async function pdfText(client: OfficialClient, url: string, layout = true, headers: Record<string, string> = {}) {
+  const result = await client.get(url, headers);
   if (!result.body.subarray(0,5).equals(Buffer.from('%PDF-'))) throw new Error('El enlace no contiene un PDF');
   const dir = await mkdtemp(join(tmpdir(), 'oposaketia-pdf-'));
   try {
