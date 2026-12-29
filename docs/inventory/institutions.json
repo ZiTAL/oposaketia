@@ -3913,7 +3913,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Foru-sozietatearen izaera webgune ofizialean egiaztatu da. Webguneko nabigazioan ez da langileen hautaketa-atalik aurkitu; gardentasun-atariaren giza baliabideen atalak giza egiaztapena itzuli du. Ez da deialdi eta oinarri ofizialen bikoterik egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "note": "Bizkaia Gardenako giza baliabideen orria nabigatzaile baten User-Agentarekin eskuragarri dago (HTTP 200, TLS egiaztatua) eta 2026-12-29an egiaztatu zen 2023, 2024 eta 2025eko hautaketa-prozesuen urteko laburpen-PDFak baino ez dituela lotzen, ez deialdi irekirik ez hautaketa-oinarrien zerrendarik. Hiru txosten ofizialak deskargatu eta egiaztatu ziren: urte bakoitzean prozesu bat amaitu zen eta pertsona bat kontratatu zen. Ez da enplegu-zerrenda berrerabilgarririk aurkitu etorkizuneko deialdiak automatikoki aurkitzeko; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak zuzeneko deialdi-estaldura eta hautagai-kanala egiaztatzeko dagoela adierazten du, ez lanposturik eza.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3942,6 +3942,158 @@
       "transparencyRobotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
       "transparencyRobotsResponseSha256": "694258ee286edbe91d0eeef37b54233a92ea83b932c5f678235a9dd015ed4738",
       "note": "The official website identifies Bizkaia Mikro as a foral company and links its Bizkaia Gardena transparency portal. The homepage, identity page, news listing, and robots.txt returned HTTP 200 over verified HTTPS; the reviewed site navigation contained no staff selection section. Both the transparency human-resources URL and its robots.txt returned HTTP 200 human-verification HTML, not published content or robot rules; the challenge was not bypassed. No specific staff call paired with official selection documents was verified. No scraper or call was added. This does not establish vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-personnel-page-verified-historical-archive-only",
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/bizkaia-mikro/ambito?urlTitle=giza-baliabideak",
+      "officialPersonnelSha256": "d837a784ecc365d7fa9d0251ee905fc67d25f595bcecbe427c777661d6cfc266",
+      "officialPersonnelEuUrl": "https://gardentasuna.bizkaia.eus/eu/web/bizkaia-mikro/eremua?urlTitle=giza-baliabideak",
+      "officialPersonnelEuSha256": "f417366efc8a358a5cd0aa3059e5b3957aa9ea1f9f4caf5ac82e6e52a8a91344",
+      "officialHomepageUrl": "https://www.bizkaiamikro.eus/",
+      "officialHomepageSha256": "305c13901f2bb086da5b2741968c84545c377386cc7d1ba568d1c4726c51e1c3",
+      "officialWebsiteRobotsUrl": "https://www.bizkaiamikro.eus/robots.txt",
+      "officialWebsiteRobotsSha256": "a70589ebb873ccc61a86750f56864242e334493a9f9ad0433445eabf25641c0c",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "openOffersSection": "El apartado «Oferta de empleo público» solo contiene el desplegable «Sistemas de acceso al empleo público» con tres PDF anuales retrospectivos (2023, 2024 y 2025); no incluye listado de procesos en vigor, declaración de ausencia de ofertas, inscripción ni enlaces a bases o anuncios de convocatorias.",
+      "openOfferDocumentCount": 0,
+      "reviewedHomepageNavigation": "La portada, el mapa web y los sitemaps de WordPress de bizkaiamikro.eus no exponen sección de empleo ni de selección de personal; las noticias son de programación y actividad de la sociedad. El listado público de Campo & Ochandiano (GetActivos) se revisó el 2026-12-29 con 41 ofertas activas y ninguna identificaba a Bizkaia Mikro; los informes anuales oficiales nombran la prensa (El Correo y Deia) y la web de OTEIC como canales de publicidad, no Campo & Ochandiano.",
+      "campoOchandianoActiveOffers": 41,
+      "campoOchandianoMatches": 0,
+      "campoOchandianoSnapshotSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+      "historicalArchive": [
+        {
+          "year": 2023,
+          "title": "Procesos Selección 2023",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5641674/5642276/Procesos+Selecci%C3%B3n+2023.pdf/1da08c83-0ee7-4be3-6e91-5ca9d6b49c82?t=1778738409209",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 531164,
+          "pages": 2,
+          "sha256": "c1d013c9a8f5ae0527934eb05fcf0d42df6a12a294f219363b09265f461471e3",
+          "note": "Relación oficial bilingüe de los procesos de selección de personal realizados del 2023-01-01 al 2023-12-31. Documenta un proceso (Finantza-arduraduna / Responsable Financiero/a), 20 personas inscritas, 6 preseleccionadas, 3 finalistas y 1 contratada. No publica plazas, requisitos, bases, plazo ni temario."
+        },
+        {
+          "year": 2024,
+          "title": "Procesos Selección 2024",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5613298/5613642/Procesos+Selecci%C3%B3n+2024.pdf/7fbd8be1-999f-a61c-2aab-9c1ec94c47be?t=1778738418214",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 618932,
+          "pages": 2,
+          "sha256": "ab424483026a321e75ae63a365f3e9b3c6c61a8ca8a9b186c08bd35c4d98af73",
+          "note": "Relación oficial bilingüe de los procesos de selección de personal realizados del 2024-01-01 al 2024-12-31. Documenta un proceso (Finantza-kudeaketako erdi-mailako teknikaria / Técnico/a Medio de Gestión Financiera), 23 personas inscritas, 6 preseleccionadas, 2 finalistas y 1 contratada. No publica plazas, requisitos, bases, plazo ni temario."
+        },
+        {
+          "year": 2025,
+          "title": "Procesos Selección 2025",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5613298/5613642/procesos+Selecci%C3%B3n+2025.pdf/4e937873-deaa-646d-5056-28fe8bb01b82?t=1778738418825",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 586741,
+          "pages": 2,
+          "sha256": "98004078bc363ab2d01b74e09db16c8ed9a4088971e143092033567763e539a1",
+          "note": "Relación oficial bilingüe de los procesos de selección de personal realizados del 2025-01-01 al 2025-12-31. Documenta un proceso (Kreditu-analisiko goi-mailako teknikaria / Técnico/a Superior de Análisis de Crédito), 17 personas inscritas, 8 preseleccionadas, 4 finalistas y 1 contratada. No publica plazas, requisitos, bases, plazo ni temario."
+        }
+      ],
+      "historicalCalls": [
+        {
+          "year": 2023,
+          "title": "Finantza-arduraduna / Responsable Financiero/a",
+          "period": "2023-01-01/2023-12-31",
+          "status": "Cerrada",
+          "channels": [
+            "Prensa: El Correo y Deia",
+            "Online: Web OTEIC"
+          ],
+          "registeredCandidates": 20,
+          "preselected": 6,
+          "finalists": 3,
+          "hired": 1,
+          "documents": [
+            {
+              "title": "Procesos Selección 2023",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5641674/5642276/Procesos+Selecci%C3%B3n+2023.pdf/1da08c83-0ee7-4be3-6e91-5ca9d6b49c82?t=1778738409209",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 531164,
+              "pages": 2,
+              "sha256": "c1d013c9a8f5ae0527934eb05fcf0d42df6a12a294f219363b09265f461471e3"
+            }
+          ],
+          "stages": [
+            "1) Criterios de desestimación iniciales (titulación, requisitos del puesto, experiencia...): 6 personas preseleccionadas.",
+            "2) Entrevista individual, pruebas psicotécnicas e idiomas: 3 personas finalistas."
+          ],
+          "note": "Proceso histórico cerrado documentado en la relación anual oficial de Bizkaia Mikro; no se publican plazas, bases, requisitos, plazo ni temario y no se deducen."
+        },
+        {
+          "year": 2024,
+          "title": "Finantza-kudeaketako erdi-mailako teknikaria / Técnico/a Medio de Gestión Financiera",
+          "period": "2024-01-01/2024-12-31",
+          "status": "Cerrada",
+          "channels": [
+            "Prensa: El Correo y Deia",
+            "Online: Web OTEIC"
+          ],
+          "registeredCandidates": 23,
+          "preselected": 6,
+          "finalists": 2,
+          "hired": 1,
+          "documents": [
+            {
+              "title": "Procesos Selección 2024",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5613298/5613642/Procesos+Selecci%C3%B3n+2024.pdf/7fbd8be1-999f-a61c-2aab-9c1ec94c47be?t=1778738418214",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 618932,
+              "pages": 2,
+              "sha256": "ab424483026a321e75ae63a365f3e9b3c6c61a8ca8a9b186c08bd35c4d98af73"
+            }
+          ],
+          "stages": [
+            "1) Criterios de desestimación iniciales (titulación, requisitos del puesto, experiencia...): 6 personas preseleccionadas.",
+            "2) Entrevista individual, pruebas psicotécnicas e idiomas: 2 personas finalistas."
+          ],
+          "note": "Proceso histórico cerrado documentado en la relación anual oficial de Bizkaia Mikro; no se publican plazas, bases, requisitos, plazo ni temario y no se deducen."
+        },
+        {
+          "year": 2025,
+          "title": "Kreditu-analisiko goi-mailako teknikaria / Técnico/a Superior de Análisis de Crédito",
+          "period": "2025-01-01/2025-12-31",
+          "status": "Cerrada",
+          "channels": [
+            "Prensa: El Correo y Deia",
+            "Online: Web OTEIC"
+          ],
+          "registeredCandidates": 17,
+          "preselected": 8,
+          "finalists": 4,
+          "hired": 1,
+          "documents": [
+            {
+              "title": "Procesos Selección 2025",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5613298/5613642/procesos+Selecci%C3%B3n+2025.pdf/4e937873-deaa-646d-5056-28fe8bb01b82?t=1778738418825",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 586741,
+              "pages": 2,
+              "sha256": "98004078bc363ab2d01b74e09db16c8ed9a4088971e143092033567763e539a1"
+            }
+          ],
+          "stages": [
+            "1) Criterios de desestimación iniciales (titulación, requisitos del puesto, experiencia...): 8 personas preseleccionadas.",
+            "2) Entrevista individual, pruebas psicotécnicas e idiomas: 4 personas finalistas."
+          ],
+          "note": "Proceso histórico cerrado documentado en la relación anual oficial de Bizkaia Mikro; no se publican plazas, bases, requisitos, plazo ni temario y no se deducen."
+        }
+      ],
+      "verifiedDocumentCount": 3,
+      "verifiedHistoricalProcessCount": 3,
+      "robotsResult": "gardentasuna.bizkaia.eus/robots.txt (HTTP 200, text/plain) permite las rutas revisadas y solo excluye /es|eu|en/web/silver-week; bizkaiamikro.eus/robots.txt (HTTP 200) no excluye ninguna ruta y declara el sitemap de WordPress.",
+      "accessNote": "Con User-Agent de navegador la página en castellano y euskera, la portada, los robots.txt y los tres PDF respondieron HTTP 200 con TLS verificado. Con el User-Agent por defecto de curl la página de personal devolvió 44.937 byte de HTML de verificación humana (TSPD, window[\"bobcmn\"]), no el contenido; no se superó ningún reto. Los tokens de Liferay varían entre peticiones; los SHA-256 son instantáneas. Los PDF anuales tienen dos páginas, la segunda en blanco.",
+      "note": "Reviewed on 2026-12-29. The previously challenged Bizkaia Gardena human-resources page is directly accessible with a browser User-Agent (HTTP 200, TLS verified). Its «Oferta de empleo público» section contains only the «Sistemas de acceso al empleo público» accordion with three retrospective annual selection-summary PDFs (2023, 2024 and 2025), all downloaded as application/pdf and verified. Each report documents one completed process per year (Responsable Financiero/a in 2023 with 20 registered and 1 hired; Técnico/a Medio de Gestión Financiera in 2024 with 23 registered and 1 hired; Técnico/a Superior de Análisis de Crédito in 2025 with 17 registered and 1 hired), naming El Correo/Deia and the OTEIC website as publicity channels. The reports are retrospective annual summaries: they publish no current open offer, deadline, bases, requirements, place count or syllabus, and the page has no itemized active-process listing or enrollment links. The company homepage, web map and WordPress sitemaps expose no employment section; the shared Campo & Ochandiano active-offer API had 41 offers, none naming Bizkaia Mikro, and the annual reports do not designate it as a channel. The three historical calls are recorded as inventory evidence only; because the official page cannot discover future calls before or while they are open, no recurring scraper or catalogue entry was added. Future updates of the page and the OTEIC/press channel should be re-reviewed. This review does not prove vacancy absence or complete employment coverage."
     }
   },
   {
