@@ -5398,8 +5398,8 @@
     "territory": "Euskadi",
     "province": "Gipuzkoa",
     "reportLine": 35,
-    "status": "pending",
-    "note": "Euskadiko fundazioen erregistroak Sueskola eta haren webgunea egiaztatzen ditu. Gipuzkoako Aldizkari Ofizialak 2024ko deialdi amaitu bat baieztatzen du. Fundazioaren lan-eskaintzen atalaren HTTPS ziurtagiriak huts egiten du; etorkizuneko deialdietarako estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "Fundazioaren lan-eskaintzen atala HTTPS egiaztatuarekin eskuragarri dago www.sueskola.eus helbidean (2026-12-29an 200; gero tarteka 503/timeout). 2024ko Ordiziako mantentze-lanetako laguntzaile finkoaren deialdi historikoa 5 orrialdeko oinarri ofizialekin egiaztatu da (2024-10-31ko epea) eta beste hiru deialdi historiko ataleko testuan agertzen dira kanpoko estekekin. `sueskola` scraper errepikagarria erregistratuta dago; estaldura partziala da, bigarren orrialdetik aurrerakoa ez baita arakatzen robots.txt dela medio.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5428,7 +5428,121 @@
         "officialNoticeSha256": "e7384fd135eb080cf422d03f2677cb502cf606036f7dfcde247c31a8069d2259",
         "note": "Gipuzkoa Official Gazette 200 of 16 October 2024 returned a verified-HTTPS PDF (HTTP 200). Its text confirms Sueskola's fixed-staff maintenance assistant selection call in Ordizia, an application deadline of 31 October 2024, and the foundation's /eu/lan-eskaintzak page as the information source. The Euskadi public-employment call record also returned HTTP 200 and links this gazette notice and a Sueskola-hosted information document. Fresh verified-HTTPS requests to Sueskola's employment page (with and without www) and robots.txt still fail certificate validation. Search access to that page is blocked by robots.txt. The historical notice is evidence of one closed call; no accessible reusable official listing or verified current call was established, so no recurring scraper was added. Employment coverage remains unverified."
       }
-    }
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-listing-connected-partial",
+      "listingUrl": "https://www.sueskola.eus/eu/lan-eskaintzak",
+      "listingSnapshotSha256": "e07bcb4901c83695cb015ff0fabdb8b2460f385b9ec49f720eb5357c78b0e6a7",
+      "listingPageEntries": 8,
+      "listingReportedTotalEntries": 25,
+      "officialWebsiteUrl": "https://www.sueskola.eus/",
+      "robotsUrl": "https://www.sueskola.eus/robots.txt",
+      "robotsSha256": "7cab93cb1480bfe1c42256c4730c870e2db115bdca7ba5931b73e120a45d07e0",
+      "sitemapUrl": "https://www.sueskola.eus/sitemap.xml",
+      "sitemapSha256": "62051a38f24e12f3b592d52231d1c754b1511f7a3e5e7d8d0cf5c992599441f1",
+      "listingScopeNote": "La primera página muestra 8 de 25 entradas e incluye convocatorias de selección de personal y listas de resultados. robots.txt permite la ruta del listado a User-agent * pero excluye las rutas con asset_publisher, que son las que usa la paginación de Liferay; no se siguieron las páginas 2-4 ni se rastrearon enlaces externos de inscripción.",
+      "accessNote": "El 2026-12-29 el listado de empleo, robots.txt y sitemap respondieron HTTP 200 con TLS verificado en www.sueskola.eus; el host sin www falló la validación del certificado y no se usó. Los PDF oficiales enlazados respondieron HTTP 200 con TLS verificado. Pruebas posteriores durante la misma revisión devolvieron 503 o timeout, por lo que la disponibilidad es intermitente; no se desactivó la validación de certificados.",
+      "historicalCalls": [
+        {
+          "year": 2024,
+          "title": "Ordiziako (Gipuzkoa) lantokian mantentze-lanetako laguntzaile lanpostua betetzeko langile lan-kontratadun finkoa kontratatzeko hautaketa-prozesuaren deialdia",
+          "workplace": "Ordizia (Gipuzkoa)",
+          "startDate": "2024-10-21",
+          "deadline": "2024-10-31",
+          "status": "Cerrada",
+          "contract": "Langile lan-kontratu finkoa, %100eko lanaldia, 6 hilabeteko probaldia.",
+          "group": "VI. TALDEA: ASKOTARIKO LANBIDEAK",
+          "places": null,
+          "requirements": [
+            "Hamasei urte beteta izatea eta erretiro arrunta hartzeko legez ezarritako gehieneko adinetik gorakoa ez izatea.",
+            "Behar besteko gaitasun funtzionala izatea lanpostuak berezkoak dituen funtzioak betetzeko.",
+            "Derrigorrezko Bigarren Hezkuntzako titulazioa, Eskola Graduatua edo baliokidea izatea.",
+            "B motako gida-baimena indarrean izatea.",
+            "Euskararen ezagutza maila: B1B2 (B1 irakurmen eta idazmenean; B2 entzumen eta mintzamenean). Maizpide Euskaltegiak egingo ditu egiaztapen-probak."
+          ],
+          "application": "Eskaerak 2024ko urriaren 21etik urriaren 31ra bitartean aurkeztu behar ziren sueskola@lksnext.com helbide elektronikoan, lanpostuaren erreferentzia adierazita. Dokumentazioa: curriculuma, NANaren/AIZaren/pasaportearen fotokopia, tituluen ziurtagiriak, euskararen egiaztagiria (izatekotan) eta lan-bizitzaren txostena.",
+          "note": "Deialdi historiko itxia. Bost orrialdeko oinarriak PDFak lanpostuko eginkizunak, baldintzak, sei hautaketa-faseak eta eskaera-bidea zehazten ditu. Ez du azterketa-temariorik ez plaza-kopururik argitaratzen. Behin-behineko eta behin betiko onartu/baztertu zerrenden PDFak ere egiaztatu dira, datu pertsonalak erreproduzitu gabe.",
+          "documents": [
+            {
+              "title": "Mantentze-lanetako laguntzaile baten kontratazio prozesua. Deialdia eta hautaketa-prozesua arautzeko oinarriak",
+              "url": "https://www.sueskola.eus/documents/51775872/78479545/SUESKOLA%20Mantentze%20lanen%20laguntzaile%20baten%20kontratazioa_20241016.pdf/f72a2dfc-c596-dd87-2d62-3b06dff6d909",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 338603,
+              "pages": 5,
+              "lastModified": "2024-10-15T07:47:20Z",
+              "sha256": "72f6dfb10decbbbdb90b6bf4bf809911c3e5632ff9aea379b79c1f6e136d6973"
+            }
+          ],
+          "relatedProcessDocuments": [
+            {
+              "title": "Behin-behineko zerrenda",
+              "url": "https://www.sueskola.eus/documents/51775872/79286292/SUESKOLA_Mantentze%20laguntzailea.%20Behin-behineko%20zerrenda.pdf/f4f9d6d3-57a8-271d-33d8-65edcf52aedf",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 213078,
+              "pages": 2,
+              "lastModified": "2024-11-07T17:41:01Z",
+              "sha256": "fe5e3c71b575a791630acbe2d4855f42d748489911c54c6089c62c588e7e59d8"
+            },
+            {
+              "title": "Behin betiko zerrenda",
+              "url": "https://www.sueskola.eus/documents/51775872/79662294/SUESKOLA_Mantentze%20laguntzailea.%20Behin%20betiko%20zerrenda.pdf/ab3054dc-d70e-cfa3-cd0d-09d40aeb33d9",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 175202,
+              "pages": 2,
+              "lastModified": "2024-11-20T07:14:15Z",
+              "sha256": "19b4def5f0cd931c0ee8f92dea5455de83cd40777b06fae2111de32a5f2d973a"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "title": "ORDIZIAKO (GIPUZKOA) LANTOKIAN ADMINISTRARI LANPOSTUA ALDI BATERAKO BETETZEKO HAUTAKETA PROZESUAREN DEIALDIA",
+          "workplace": "Ordizia (Gipuzkoa)",
+          "deadline": "2023-07-05",
+          "status": "Cerrada",
+          "channels": [
+            "https://careers.talentclue.com/es/node/98564865/12623479"
+          ],
+          "note": "Ataleko fitxak administrari eta formatzaile deialdia aipatzen ditu, 2023-07-05eko eskaera-epearekin eta TalentClue kanpoko estekarekin. Kanpoko orria ez da arakatu eta ez dago PDF ofizialik egiaztatu."
+        },
+        {
+          "year": 2022,
+          "title": "ISPASTERGO (BIZKAIA) LANTOKIAN FORMATZAILE LANPOSTUA ALDI BATERAKO BETETZEKO HAUTAKETA PROZESUAREN DEIALDIA",
+          "workplace": "Ispaster (Bizkaia)",
+          "deadline": "2022-10-15",
+          "status": "Cerrada",
+          "channels": [
+            "https://careers.talentclue.com/es/node/89987766/12623479"
+          ],
+          "note": "Ataleko fitxan agertzen den deialdi historikoa, 2022-10-15eko eskaera-epearekin. Kanpoko TalentClue orria ez da arakatu eta ez dago PDF ofizialik egiaztatu."
+        },
+        {
+          "year": 2021,
+          "title": "ISPASTERGO (BIZKAIA) LANTOKIAN MANTENTZE-LANETAKO TEKNIKARI LANPOSTUA ALDI BATERAKO BETETZEKO HAUTAKETA PROZESUAREN DEIALDIA. INFORMAZIO GEHIAGORAKO SENTSIBILIZAZIOA ATALEAN KLIKATU",
+          "workplace": "Ispaster (Bizkaia)",
+          "deadline": "2021-09-30",
+          "status": "Cerrada",
+          "channels": [
+            "https://bit.ly/3huFx58"
+          ],
+          "note": "Ataleko fitxan agertzen den deialdi historikoa, 2021-09-30eko eskaera-epearekin. Kanpoko bit.ly esteka ez da arakatu eta ez dago PDF ofizialik egiaztatu."
+        }
+      ],
+      "verifiedCallDocumentCount": 1,
+      "relatedProcessDocumentCount": 2,
+      "scraper": "scripts/scrapers/sueskola.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/sueskola.test.ts",
+      "note": "Reviewed on 2026-12-29. The official Sueskola Gipuzkoa employment listing is accessible over verified HTTPS at www.sueskola.eus and exposes eight entries on its first page (of 25 reported). It publishes staffing selection calls, not only result notices. The 2024 fixed-staff maintenance assistant call in Ordizia was verified with its official five-page bases PDF (SHA-256 72f6dfb10decbbbdb90b6bf4bf809911c3e5632ff9aea379b79c1f6e136d6973), which sets a 2024-10-21 to 2024-10-31 application period, email application to sueskola@lksnext.com, ESO/equivalent, B driver licence and B1B2 Basque, and six selection phases; no syllabus or number of places is published. Provisional and final candidate-list PDFs (two pages each) were also verified, without reproducing personal identifiers. Three older listing entries (2023 Ordizia administrative/formatzaile, 2022 Ispaster formatzaile, 2021 Ispaster maintenance technician) link to external TalentClue or bit.ly pages rather than official PDFs; their listing text and deadlines are recorded, but the external pages were not fetched. No current open call was found. The recurring sueskola source reads the official listing, keeps call entries, excludes result/score lists, deduplicates repeated cards and verifies linked official PDFs by SHA-256; it discovers future calls from the first listing page. Because robots.txt disallows asset_publisher query paths, pagination beyond the first eight entries is not crawled; calls published only in press or external portals are not covered. Partial coverage."
+    },
+    "sourceIds": [
+      "sueskola"
+    ],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-naturklima",
