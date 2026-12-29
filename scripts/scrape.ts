@@ -327,6 +327,7 @@ import {scrapeVillatuertaServices2026} from './scrapers/villatuerta-services-202
 import {scrapePeraltaRegistro2026} from './scrapers/peralta-registro-2026';
 import {scrapeBonLocal} from './scrapers/bon-local';
 import {scrapeOanaBon} from './scrapers/oana-bon';
+import {scrapeConsejoNavarraBon} from './scrapers/consejo-navarra-bon';
 import {scrapeValdizarbe} from './scrapers/valdizarbe';
 import {scrapeComptos} from './scrapers/comptos';
 import {scrapeMcp} from './scrapers/mcp';
@@ -861,6 +862,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'peralta-registro-2026':()=>scrapePeraltaRegistro2026(client,now),
           'bon-local':()=>scrapeBonLocal(client,now,warn),
           'oana-bon':()=>scrapeOanaBon(client,now,warn),
+          'consejo-navarra-bon':()=>scrapeConsejoNavarraBon(client,now,warn),
           valdizarbe:()=>scrapeValdizarbe(client,now,warn),
           comptos:()=>scrapeComptos(client,now,warn),
           mcp:()=>scrapeMcp(client,now,warn),

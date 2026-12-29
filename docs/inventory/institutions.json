@@ -7200,13 +7200,14 @@
     "territory": "Navarra",
     "province": "Navarra",
     "reportLine": 41,
-    "status": "pending",
-    "note": "Kontseiluaren webgune ofiziala, plantilla organikoa eta lotutako BONeko 2025eko bi erabakiak egiaztatu dira. Plantilla eta letradu nagusiaren lanpostua sortzeko aldaketa ez dira langileen hautaketa-deialdiak. Deialdi eta oinarri ofizialen pare egiaztaturik gabe, zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "2026-12-29an Nafarroako Kontseiluaren webgune ofiziala, gardentasun-orria, plantilla organikoa, sitemapa eta BONeko indize eta sumarioak berrikusi dira. Webguneak ez du enplegu-zerrenda bereizirik eta 2026ko bi plantilla-agiri berri (BON 2026/26/5 eta 2026/61/5) plantilla huts bat dute aipagai, deialdi publikorik ez. 2025-2026ko BONeko 11 aipamenetatik bat ere ez da hautaketa-deialdia edo oinarridun prozesua. BONeko indize publikotik azken 90 eguneko deialdiak aurkitzeko `consejo-navarra-bon` scraperra erregistratu da; BONeko bilatzailearen kontsulta-bideak robots.txt-ek baztertzen ditu. Ez da deialdi, baldintza, eperik ez temarik egiaztatu ezta katalogoko fitxarik gehitu; estaldura partziala da.",
     "websiteFromDirectory": "https://consejonavarra.navarra.es/es/",
     "websiteDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sector-publico-foral",
     "websiteDirectoryName": "Consejo de Navarra",
     "websiteDirectoryCheckedAt": "2026-11-20T09:00:48.395Z",
     "websiteDirectoryStatus": "verified",
+    "officialEmploymentUrl": "https://bon.navarra.es/es/indice-boletines",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -7227,6 +7228,108 @@
       "officialAmendmentUrl": "https://bon.navarra.es/es/anuncio/-/texto/2025/120/7",
       "officialAmendmentSha256": "1b5ffc0d4bc90b1eedc688c266ab015b2b04e51d133b50b2a0510156e74844c2",
       "note": "The official homepage and transparency navigation link to the organic staffing roster. The roster page links to two official 2025 BON agreements; the later agreement creates the senior counsel post in the roster, but neither document is a public staff selection call with application rules. All reviewed pages returned HTTP 200 over HTTPS with the configured CA certificate verified; robots.txt permits these paths. No dedicated recruitment source or attributable call with selection documents was verified on the reviewed pages. No scraper or call was added. This does not prove vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "bon-index-connected-90-day-discovery-no-selection-call-verified",
+      "officialSite": {
+        "homepageUrl": "https://consejonavarra.navarra.es/es/inicio",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 133346,
+        "homepageSha256": "924537c4b6f70dc33cd6fafd3e2f886f37522d64cdf61771a09a4fa6503f7c8e",
+        "transparencyUrl": "https://consejonavarra.navarra.es/es/transparencia",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 127243,
+        "transparencySha256": "13261373a73a3ff29921d4b2eadb80e218e7894087a68dbee9b216b046ab8383",
+        "plantillaUrl": "https://consejonavarra.navarra.es/es/plantilla-organica",
+        "plantillaHttpStatus": 200,
+        "plantillaBytes": 115388,
+        "plantillaSha256": "0215e66f52b128c29ce08e93bd69ee575397fea7a586836cf0c3826d3c43c3e2",
+        "robotsUrl": "https://consejonavarra.navarra.es/robots.txt",
+        "robotsBytes": 80,
+        "robotsSha256": "99454e84c95ce0841fc9d849e6c7b2a7c9d108b94b21feac4317862a3981f9ad",
+        "sitemapUrl": "https://consejonavarra.navarra.es/sitemap.xml",
+        "sitemapBytes": 10261,
+        "sitemapSha256": "5a1de424b4ea81c4c54812fed654cd25cf6fc30c14afdc0b8475136904d9e2cf",
+        "sitemapSubmaps": 54,
+        "sitemapDistinctUrls": 117,
+        "employmentUrls": 0,
+        "note": "Official site sitemap index and all 54 child maps were fetched: 117 distinct URLs, with only the Spanish and Basque organic roster pages related to personnel. No employment, selection, vacancy or pool page exists on the site. Liferay tokens vary per request, so HTML SHA-256 values are snapshots. robots.txt allows public paths."
+      },
+      "bonIndex": {
+        "url": "https://bon.navarra.es/es/indice-boletines",
+        "httpStatus": 200,
+        "bytes": 590227,
+        "sha256": "a26ce7ea3fc7d3692fe6c14aa0e9eb3801756e7092f0c6a2aca872f18ebc902d",
+        "robotsUrl": "https://bon.navarra.es/robots.txt",
+        "robotsBytes": 378,
+        "robotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
+        "note": "The BON search form filters by publishing entity and employment section, but robots.txt disallows /es/busquedas? query URLs, so the search query is not polled. The official index, monthly bulletin maps, summaries and articles are allowed and used."
+      },
+      "bonSummaries": {
+        "yearsChecked": [
+          2025,
+          2026
+        ],
+        "bulletinsChecked": "All existing numbers tested in each year (1-270); 11 bulletins mention Consejo de Navarra",
+        "matchingBulletins": [
+          "2025/52",
+          "2025/73",
+          "2025/88",
+          "2025/92",
+          "2025/120",
+          "2025/144",
+          "2025/166",
+          "2025/258",
+          "2026/26",
+          "2026/29",
+          "2026/61"
+        ],
+        "selectionCalls": 0,
+        "note": "All 11 matching notices were reviewed: regulation, organic roster and annual official roster, member appointments/cessation, salary increases and a senior-counsel designation. None is a public staff-selection call with bases, deadline or syllabus. No catalogue record was added."
+      },
+      "newRosterDocuments": [
+        {
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/26/5",
+          "httpStatus": 200,
+          "bytes": 86190,
+          "sha256": "6425bfe2b4246f89a8b6759b01f5a26131a1a9dc5616930046a2ac52e4c6c703",
+          "note": "Agreement of 22 December 2025 modifying the organic roster. It records one Presidency Secretariat post, one senior counsel (Letrada/o Mayor) post and one vacant counsel (Letrada/o) post, and adjusts the latter post complement to 40%. This is a roster act, not a selection call."
+        },
+        {
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/61/5",
+          "httpStatus": 200,
+          "bytes": 84360,
+          "sha256": "1b2c87534666e4ada9242ca5e38983f2be831c2cecc9c2ba6a3b1bc730345e69",
+          "note": "Agreement of 20 February 2026 approving the organic roster at 31 December 2025 and the annual civil-servant roster. This is a roster act, not a selection call."
+        },
+        {
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/120/7",
+          "httpStatus": 200,
+          "bytes": 83935,
+          "sha256": "694e8cac543ac0bc7bbcfc001b1213af9a1f3fd02352de0316299b3693097783",
+          "note": "Agreement of 20 May 2025 creating the senior counsel post as a free-designation position among qualified civil servants. The prior review recorded this already; the current HTML hash is a snapshot because Liferay tokens vary."
+        },
+        {
+          "url": "https://bon.navarra.es/es/anuncio/-/texto/2025/144/27",
+          "httpStatus": 200,
+          "bytes": 84280,
+          "sha256": "90eeda37520ee007637ed05c416b9f71c88d290fff26d069b711c2b37b6bf7e5",
+          "note": "Agreement of 30 June 2025 designating the senior counsel. This is a designation, not a public selection call."
+        }
+      ],
+      "scraper": {
+        "id": "consejo-navarra-bon",
+        "file": "scripts/scrapers/consejo-navarra-bon.ts",
+        "registeredIn": "scripts/recurring-sources.ts",
+        "focusedTests": "tests/consejo-navarra-bon.test.ts",
+        "windowDays": 90,
+        "liveCheckAt": "2026-12-29",
+        "liveCheckCalls": 0,
+        "liveCheckWarnings": 0,
+        "note": "Scans the official BON index and recent summaries, recognizes calls in section 1.6 Consejo de Navarra or titles identifying the Consejo de Navarra, verifies the article bulletin, chapter, title and bases/annex, excludes rosters, salaries, appointments, corrections and results, and does not infer deadlines, places, requirements or syllabus."
+      },
+      "note": "A reusable official BON index/summary listing is now connected as consejo-navarra-bon with focused tests. No public selection call is verified in 2025-2026; the two new 2026 BON roster documents are material evidence of staffing structure and one vacant counsel post but are not selection calls. Coverage is partial: notices outside BON, older than the rolling 90-day window, or published only on the Consejo de Navarra site are not automatically covered. This does not prove vacancy absence or complete employment coverage."
     },
     "officialWebsiteReview": {
       "url": "https://consejonavarra.navarra.es/es/inicio",
