@@ -5,10 +5,11 @@ import { baseCall, categoryFor, clean, stableId } from './shared';
 
 export const AZPIEGITURAK_LIST = 'https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos';
 export const AZPIEGITURAK_OFFERS = 'https://www.campo-ochandiano.com/ofertas/list';
-export const AZPIEGITURAK_HEADERS = {
+export const CAMPO_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
   'Accept-Language': 'es-ES,es;q=0.9,eu;q=0.8,en;q=0.7',
 };
+export const AZPIEGITURAK_HEADERS = CAMPO_HEADERS;
 const CAMPO_API = 'https://www.campo-ochandiano.com/conexiones/api';
 const CAMPO_DETAIL = 'https://www.campo-ochandiano.com/ofertas/detail/';
 const CALL_DOCUMENT = /(?:^|[^a-z])(?:bases?|oinarri\w*|convocatoria|procedimiento|anuncio|oferta)(?:[^a-z]|$)/;
@@ -78,7 +79,7 @@ function callDocuments(item: CampoProcess): Call['documents'] {
   return result;
 }
 
-function parseProcess(raw: CampoProcess, now: string, sourceHash: string): Call {
+function parseProcess(raw: CampoProcess, now: string, sourceHash: string, sourceId: string, sourceLabel: string): Call {
   const title = titleFor(raw);
   const organization = clean(subtitle(raw));
   if (!title || !organization) throw new Error('La oferta de Campo & Ochandiano no tiene título u organismo');
@@ -86,8 +87,8 @@ function parseProcess(raw: CampoProcess, now: string, sourceHash: string): Call 
   const deadline = isoDay(raw.fechaFinInscripcion);
   const publicationStart = isoDay(raw.fechaInicioPublicacionInternet);
   const today = now.slice(0, 10);
-  const call = baseCall('azpiegiturak', url, now, 'Euskadi');
-  call.id = stableId('azpiegiturak', url);
+  const call = baseCall(sourceId, url, now, 'Euskadi');
+  call.id = stableId(sourceId, url);
   call.title = title;
   call.organization = organization;
   call.province = 'Bizkaia';
@@ -107,16 +108,22 @@ function parseProcess(raw: CampoProcess, now: string, sourceHash: string): Call 
   call.languageStatus = 'unknown';
   call.documents = callDocuments(raw);
   call.sourceHash = sourceHash;
-  call.description = `Oferta publicada en el listado público de procesos de selección de Campo & Ochandiano, canal de inscripción indicado por Azpiegiturak (referencia ${raw.referencia}). Consulta el anuncio y las bases oficiales para confirmar plazas, requisitos y condiciones; no se deduce temario ni grupo.`;
+  call.description = `Oferta publicada en el listado público de procesos de selección de Campo & Ochandiano, canal de inscripción indicado por ${sourceLabel} (referencia ${raw.referencia}). Consulta el anuncio y las bases oficiales para confirmar plazas, requisitos y condiciones; no se deduce temario ni grupo.`;
   return callSchema.parse(call);
 }
 
-export function parseCampoListing(payload: unknown, now: string, include: (item: CampoProcess) => boolean = () => true): Call[] {
+export function parseCampoListing(
+  payload: unknown,
+  now: string,
+  include: (item: CampoProcess) => boolean = () => true,
+  sourceId = 'azpiegiturak',
+  sourceLabel = 'Azpiegiturak',
+): Call[] {
   const parsed = z.array(processSchema).parse(payload);
   const calls: Call[] = [];
   for (const item of parsed) {
     if (!include(item)) continue;
-    calls.push(parseProcess(item, now, hash(JSON.stringify(item))));
+    calls.push(parseProcess(item, now, hash(JSON.stringify(item)), sourceId, sourceLabel));
   }
   return calls;
 }
@@ -129,7 +136,7 @@ export async function verifyCampoDocuments(client: OfficialClient, calls: Call[]
   for (const call of calls) {
     for (const document of call.documents) {
       try {
-        const result = await client.get(document.url, AZPIEGITURAK_HEADERS);
+        const result = await client.get(document.url, CAMPO_HEADERS);
         if (!result.body.subarray(0, 5).equals(Buffer.from('%PDF-'))) throw new Error('El enlace no contiene un PDF');
         document.checkedAt = now;
         document.sha256 = hash(result.body);
@@ -141,7 +148,7 @@ export async function verifyCampoDocuments(client: OfficialClient, calls: Call[]
 }
 
 export async function scrapeAzpiegiturak(client: OfficialClient, now: string, warn: (message: string) => void = () => {}): Promise<Call[]> {
-  const payload = await client.json(AZPIEGITURAK_LIST, AZPIEGITURAK_HEADERS);
+  const payload = await client.json(AZPIEGITURAK_LIST, CAMPO_HEADERS);
   const calls = parseAzpiegiturakListing(payload, now);
   await verifyCampoDocuments(client, calls, now, warn);
   return calls;

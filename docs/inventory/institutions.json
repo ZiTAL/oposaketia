@@ -3330,8 +3330,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "CNMVren erregistroak foru-sozietatea eta haren webgunea egiaztatzen ditu. Webguneak Bizkaia Gardenako gardentasun-atarira lotzen du, baina langileen atalaren zuzeneko kontsultak giza egiaztapena itzuli du. Ez da deialdi eta hautaketa-agiri irakurgarrien parerik egiaztatu; zuzeneko enplegu-estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "Bizkaia Gardena atariaren Crowdfunding Bizkaiaren giza baliabideen orria nabigatzaile baten User-Agentarekin eskuragarri dago (HTTP 200) eta unean ez du hautaketa-prozesu irekirik adierazten; 2023ko eta 2025eko hautaketa-prozesuen PDF historikoak lotzen ditu. 2025eko txosten ofizialak Campo & Ochandiano webgunea online kanal gisa izendatzen du; `crowdfunding-bizkaia` scraperrak Campo & Ochandiano enpresaren eskaintza publikoen zerrenda iragazten du, baina 2026-12-29an ez zegoen Crowdfunding Bizkaiaren deialdi aktiborik. Estaldura partziala da: zerrenda aktibotik kendutako deialdiak eta prentsan edo beste bide batzuetan bakarrik argitaratutakoak ez dira aurkitzen.",
     "officialWebsiteUrl": "https://crowdfundingbizkaia.com/es/",
     "employmentPageReview": {
       "checkedAt": "2026-12-03",
@@ -3344,6 +3344,74 @@
       "personnelPageUrl": "https://gardentasuna.bizkaia.eus/es/web/crowdfunding/ambito?urlTitle=giza-baliabideak",
       "note": "The CNMV registry returned HTTP 200 over verified HTTPS and identifies Crowdfunding Bizkaia, P.S.F.P., S.L., registry number 14, with Diputacion Foral de Vizcaya as 100% shareholder and crowdfundingbizkaia.com as its website. The website homepage and contact page returned HTTP 200 and link to Bizkaia Gardena; the reviewed navigation did not expose a staff recruitment listing. TLS certificate validation for crowdfundingbizkaia.com failed in this environment, so its HTML and SHA-256 were obtained without certificate verification and have limited origin assurance. Its robots.txt returned HTTP 200 and disallows /back/, not the reviewed public pages. Direct verified-HTTPS requests to the Bizkaia Gardena personnel URL and robots.txt returned HTTP 200 human-verification HTML, not personnel content or robots rules. The challenge was not bypassed. No specific staff call and official selection document were directly verified, so no scraper or call was added. This review does not prove vacancy absence or complete employment coverage."
     },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-provider-listing-connected-partial",
+      "listingUrl": "https://www.campo-ochandiano.com/ofertas/list",
+      "apiUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+      "apiSnapshotSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+      "activePublishedOffers": 41,
+      "currentCrowdfundingBizkaiaOffers": 0,
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/crowdfunding/ambito?urlTitle=giza-baliabideak",
+      "officialPersonnelSha256": "4c8fec552900260a51c0cb6c0fff12c02f56b64b8c71134308cf6fa3c7f0ce0a",
+      "officialRobotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "officialRobotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "officialOpenOfferStatement": "La Entidad no tiene abierta en la actualidad ninguna oferta de empleo.",
+      "officialArchive": [
+        {
+          "year": 2025,
+          "title": "Procesos de selección de personal 2025",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5956715/5957367/empleo_crowdfunding_2025.pdf/bbfdea31-8aef-b807-3f28-52a9e88a3012?t=1775633515561",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 234102,
+          "pages": 2,
+          "sha256": "3d54842538ecac85a3fd855ea8ebf553a73a3cb5f46a1b444c4be38b6fc1ec9e",
+          "note": "Relación anual de procesos de selección de Crowdfunding Bizkaia P.S.F.P, S.L.U. La primera página relaciona el proceso de Técnico de Inversiones (83 inscritas, 15 preseleccionadas, 5 finalistas, 2 contratadas) con prensa El Correo/Deia y web Campo & Ochandiano; la segunda reproduce el anuncio de El Correo de 2025-03-16, que incluye referencia 7008 y plazo hasta 2025-03-31. La misma página reproduce también un anuncio de Técnico/a de Administración (ref. 7009) con el mismo plazo, pero la tabla anual solo relaciona el proceso de Técnico de Inversiones, por lo que no se atribuye como segundo proceso verificado de la entidad."
+        },
+        {
+          "year": 2023,
+          "title": "Procesos de selección de personal 2023",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5956715/5957367/empleo_crowdfunding_2023.pdf/c853f691-a28f-4da4-4c9e-f4ef13de0547?t=1775633502747",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 974553,
+          "pages": 2,
+          "sha256": "c9a57e6cb130490a908843150990d3628fc47b747e3cf0e8032b14511a1f6194",
+          "note": "Relación anual de procesos de selección de Crowdfunding Bizkaia P.S.F.P, S.L.U. La primera página relaciona el proceso de Técnico de Inversiones (29 inscritas, 9 preseleccionadas, 2 finalistas, 2 contratadas) con prensa El Correo/Deia y web Campo & Ochandiano, sin plazo; la segunda es una portada interna de Campo & Ochandiano y no contiene anuncio ni requisitos legibles."
+        }
+      ],
+      "historicalCalls": [
+        {
+          "year": 2025,
+          "title": "Técnico/a de Inversiones",
+          "reference": "7008",
+          "deadline": "2025-03-31",
+          "channels": ["El Correo", "Deia", "Campo & Ochandiano"],
+          "requirements": [
+            "Titulación universitaria en Ciencias Económicas, Empresariales, Administración y Dirección de Empresas o similar.",
+            "Experiencia profesional mínima de 4 años en funciones similares, preferentemente en análisis y valoración de inversiones, capital riesgo, banca de inversión, plataformas de financiación participativa o consultoría financiera.",
+            "Altos conocimientos de euskera e inglés."
+          ],
+          "note": "Proceso histórico cerrado verificado en el informe anual oficial de 2025 y en el anuncio reproducido de El Correo (referencia 7008, inscripción por campo-ochandiano.com). Se ofrecía contrato temporal con posibilidad de indefinido tras superar el período de prueba y bolsa de trabajo de 12 a 18 meses; no se deduce temario ni plaza adicional."
+        },
+        {
+          "year": 2023,
+          "title": "Técnico de Inversiones",
+          "deadline": null,
+          "channels": ["El Correo", "Deia", "Campo & Ochandiano"],
+          "requirements": [],
+          "note": "Proceso histórico cerrado relacionado en el informe anual oficial de 2023; el documento no publica plazo, requisitos ni número de plazas."
+        }
+      ],
+      "accessNote": "La página de giza-baliabideak de Crowdfunding Bizkaia en Bizkaia Gardena y robots.txt respondieron HTTP 200 con TLS verificado usando un User-Agent de navegador; con el cliente por defecto la página devuelve HTML de verificación F5. robots.txt permite las rutas revisadas y solo excluye /es|eu|en/web/silver-week. La página contiene tokens Liferay que varían entre peticiones; el SHA-256 es una instantánea. La sección de sistemas de acceso indica que la selección se encarga a una empresa externa, y el informe oficial de 2025 identifica Campo & Ochandiano como canal online.",
+      "robotsUrl": "https://www.campo-ochandiano.com/robots.txt",
+      "robotsResult": "HTTP 200 HTML de la aplicación Angular, sin reglas robots; no es un robots.txt válido.",
+      "scraper": "scripts/scrapers/crowdfunding-bizkaia.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/crowdfunding-bizkaia.test.ts",
+      "note": "The previously missed reusable listing is the public Campo & Ochandiano selection-process portal, identified as the online channel in Crowdfunding Bizkaia's official 2025 and 2023 annual selection reports linked from the now-accessible Bizkaia Gardena human-resources page. The new recurring crowdfunding-bizkaia source reads ProcesoSeleccion/GetActivos, filters strictly by published subtitle tokens containing both Crowdfunding and Bizkaia so unrelated clients on the shared portal are excluded, parses title, reference, deadline and call documents, and verifies attached PDF bases by SHA-256. On 2026-12-29 the provider API returned 41 active published offers, none identifying Crowdfunding Bizkaia, so it imports zero calls. The official 2025 and 2023 annual archives verify closed historical Técnico/a de Inversiones processes; they are historical inventory evidence only, not current openings. The transparency page currently states that the entity has no open employment offer. Partial coverage: offers removed from the active provider list, press-only calls not also published online, and historical archive documents are not discovered by the scraper."
+    },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3355,7 +3423,11 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
-    }
+    },
+    "sourceIds": [
+      "crowdfunding-bizkaia"
+    ],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-palacio-euskalduna",
