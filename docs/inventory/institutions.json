@@ -2065,7 +2065,7 @@
     "province": null,
     "reportLine": 25,
     "status": "pending",
-    "note": "Euskadiko direktorioak BRTA partzuergo gisa identifikatzen du. Bere enplegu-orri ofizialak ez du partzuergoaren deialdi-zerrendarik; SPRIren 2019ko albisteak zuzendaritza nagusirako hautaketa historikoa berresten du, baina ez ditu hautaketa-agiriak ematen. Zuzeneko estaldura egiaztatzeko dago.",
+    "note": "2026-12-29ko estaldura-jarraipenean BRTAren webgune ofiziala, sitemapa, enplegu-orri estatikoak, gardentasun-orriak, BOPVren 2019–2026ko 2.021 boletin-sumarioak, IVAPen enplegu-ataria eta Euskadiko enplegu publikoko datu irekien feeda berrikusi dira. BOPVn 2025eko lanpostuen erlazioa (RPT) eta 2022ko zuzendari nagusiaren izendapena egiaztatu dira, baina ez dago BRTAren hautaketa-deialdirik ez langile-hautaketarako zerrendarik; feedean ere ez dago BRTAren erregistrorik. Ez da scraper berririk gehitu; gaur egungo deialdirik eta estaldura osoa egiaztatzeko dago.",
     "websiteFromDirectory": "https://brta.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/consorcio-cientifico-tecnologico-vasco-basque-research-and-technology-alliance-brta/web01-a2ogafin/es/",
     "websiteDirectoryName": "Consorcio Científico-Tecnológico Vasco Basque Research and Technology Alliance (BRTA)",
@@ -2077,13 +2077,212 @@
       "candidates": []
     },
     "employmentReview": {
-      "checkedAt": "2026-12-22T02:19:09Z",
+      "checkedAt": "2026-12-29",
       "status": "official-employment-page-no-reusable-listing",
       "officialSourceUrl": "https://brta.euskadi.eus/empleo/webbrta00-content/es/",
       "historicalSelectionAnnouncementUrl": "https://www.spri.eus/es/blog/tecnologia-comunicacion/iniciado-el-proceso-de-seleccion-de-la-direccion-general-del-consorcio-cientifico-tecnologico-vasco-basque-research-and-technology-brta/",
       "transparencyUrl": "https://brta.euskadi.eus/es/portal-de-transparencia/",
       "citizenRelationsUrl": "https://brta.euskadi.eus/relacion-con-la-ciudadania/webbrta00-content/es/",
-      "note": "BRTAren enplegu-orriak aliantzako zentroetako lan-baldintzak eta kontaktua azaltzen ditu, baina ez partzuergoaren deialdi-zerrenda. SPRIren 2019-04-08ko albiste ofizialak BRTA partzuergoaren zuzendaritza nagusirako hautaketa historikoa berresten du; xehetasun eta izen-emateetarako kanpoko Spring atarira bidaltzen zuen, 2019-04-23 baino lehen. Ez da hautaketa-oinarrien edo emaitzen agiri ofizialik egiaztatu; SPRIren albiste orokorrak ez du BRTAren etorkizuneko deialdiak aurkitzeko zerrenda erabilgarririk osatzen. 2019ko kontratazio-espediente batek beste hiru lanposturen hautaketa-zerbitzua aipatzen du, baina ez da hautaketa-deialdia bera. Gardentasuneko aurreko berrikuspenean ez zen zerrendarik aurkitu. Aliantzako kideen enplegua ez zaio partzuergoari egotzi. Ez da fitxarik edo aldizkako scraperrik gehitu; berrikuspenak ez du artxibo osoa estaltzen edo gaurko lanpostu hutsik eza frogatzen."
+      "note": "BRTAren enplegu-orriak aliantzako zentroetako lan-baldintzak eta kontaktua azaltzen ditu, baina ez partzuergoaren deialdi-zerrenda. SPRIren 2019-04-08ko albiste ofizialak BRTA partzuergoaren zuzendaritza nagusirako hautaketa historikoa berresten du; xehetasun eta izen-emateetarako kanpoko Spring atarira bidaltzen zuen, 2019-04-23 baino lehen. Ez da hautaketa-oinarrien edo emaitzen agiri ofizialik egiaztatu; SPRIren albiste orokorrak ez du BRTAren etorkizuneko deialdiak aurkitzeko zerrenda erabilgarririk osatzen. 2019ko kontratazio-espediente batek beste hiru lanposturen hautaketa-zerbitzua aipatzen du, baina ez da hautaketa-deialdia bera. Gardentasuneko aurreko berrikuspenean ez zen zerrendarik aurkitu. Aliantzako kideen enplegua ez zaio partzuergoari egotzi. Ez da fitxarik edo aldizkako scraperrik gehitu; berrikuspenak ez du artxibo osoa estaltzen edo gaurko lanpostu hutsik eza frogatzen. 2026-12-29ko jarraipenean webgunearen sitemapa eta 67 albisteak, BOPVren 2019–2026ko 2.021 sumarioak, IVAPen kontsultak eta Euskadiko enplegu publikoko datu irekien feeda (9.377 erregistro) berrikusi dira. BOPVn BRTAri buruzko 7 ohar ofizial daude (2019–2025), tartean 2025eko lanpostuen erlazioa eta 2022ko zuzendari nagusiaren izendapena, baina ez hautaketa-deialdirik; feedean 0 BRTA erregistro daude. Xehetasunak `employmentFollowup` eremuan daude."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-site-static-bopv-notices-not-employment-calls-no-verified-listing-no-new-scraper",
+      "verifiedCalls": 0,
+      "officialSite": {
+        "homepageUrl": "https://brta.euskadi.eus/es/inicio/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 42888,
+        "homepageSha256": "65e80ca8539631a8f50c6be6a42d51092a6b5b84842c03d3b6b136776e12f922",
+        "directoryUrl": "https://brta.eus/",
+        "directoryFinalUrl": "https://brta.euskadi.eus/eu/hasiera/",
+        "directoryHttpStatus": 200,
+        "directoryBytes": 40941,
+        "directorySha256": "54caa77cd9fa4d2b6245ed88d803b56a8f1d6d34bddb05401f620ccbffa252ca",
+        "employmentUrl": "https://brta.euskadi.eus/empleo/webbrta00-content/es/",
+        "employmentHttpStatus": 200,
+        "employmentBytes": 152535,
+        "employmentSha256": "c0922c053109fc72ca8e6c2319c7dd98db29bfde66c582405c817696c6a59fbe",
+        "legacyEmploymentResourceUrl": "https://brta.euskadi.eus/contenidos/informacion/brta_talento/es_def/index.shtml",
+        "legacyEmploymentResourceHttpStatus": 200,
+        "legacyEmploymentResourceBytes": 3945,
+        "legacyEmploymentResourceSha256": "2423479efe4750e707875c372309fb5272f5c7275934f84a2475356b742366fc",
+        "transparencyUrl": "https://brta.euskadi.eus/es/portal-de-transparencia/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 152064,
+        "transparencySha256": "97585a13c03cda0aa1297cadb802d1df4f083faa96ff50e595bc9a410f352f6a",
+        "peopleUrl": "https://brta.euskadi.eus/brta-personas/webbrta00-content/es/",
+        "peopleHttpStatus": 200,
+        "peopleBytes": 152250,
+        "peopleSha256": "afcde0c467cfd8c37ab4b4455f7134f52c760d6be4f094b7bf936c48d15e02ba",
+        "newsUrl": "https://brta.euskadi.eus/webbrta00-news/es/?r01kPageContents=/webbrta00-newsdet/es/&r01kQry=tC:euskadi;tF:prensa_comunicacion;tT:noticia;m=documentLanguage.EQ.es;o:commDate.DESC;cA:r01etpd1736b8980e24539fa9019f0e4985cd8ad70;p:Inter;pp:r01PageSize.10,r01NavBarBlockSize.5",
+        "newsHttpStatus": 200,
+        "newsBytes": 168426,
+        "newsSha256": "46d5fecc00d816fa133adb654fe47ffe542dd8fdf1bc88557e8d275ade033732",
+        "newsItemsReviewed": 67,
+        "sitemapUrl": "https://brta.euskadi.eus/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 425,
+        "sitemapSha256": "5ca03618aa43b608fbe4844762c94a694f2133387bb8ce041c5e07b74afad48a",
+        "sitemapUrlCount": 105,
+        "sitemapTalentRouteUrl": "https://brta.euskadi.eus/talento/webbrta00-content/es",
+        "sitemapTalentRouteHttpStatus": 404,
+        "robotsUrl": "https://brta.euskadi.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 34238,
+        "robotsSha256": "c53effb06447c48052b581cf343efa8f27f53039a6b04a80b4354647d3973fa4",
+        "employmentListingUrls": 0,
+        "note": "Hasierako orria, enplegu-orria, legatutako brta_talento baliabidea, gardentasun-orria, 'Personas y sociedad' orria, 67 albisteak, sitemaparen 105 URLak (35 hizkuntza bakoitzeko; /talento bidea 404 da) eta robots.txt berrikusi ziren. /empleo orria eta brta_talento baliabide zaharra lan-baldintzei eta kontaktuari buruzko testu estatiko bera dira; ez dute deialdi-zerrendarik, lanpostu-hutsik, hautaketa-prozesurik edo bolsarik, eta 'Carrera profesional' estekan href-rik ez du. Ez da BRTAren enplegu-deialdietarako zerrenda berrerabilgarririk aurkitu."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhEndDate.GTE.TODAY,rrhhSponsor.EQ.BRTA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 150431,
+        "ivapQuerySha256": "ffa42167a5b531d8071316f7742b3c509e745a1c783dd0ec14b9d1710f8a80df",
+        "ivapQueryResult": "IVAPeko bilatzaileak zerbitzu ez-eskurako orri generikoa itzuli zuen (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado); BRTA eta Consorcio Científico-Tecnológico Vasco kontsultetan ere orri bera itzuli zuen, eta ez da emaitza-hutsik balioztatzen.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataBrtaRecords": 0,
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap"
+        ],
+        "note": "Dagoeneko erregistratutako `euskadi` scraperrak datu-multzo osoa irakurtzen du: 9.377 erregistroetan ez dago BRTA, Basque Research, Consorcio Científico-Tecnológico Vasco edo antzeko izenik. Etorkizunean BRTAren deialdi datadunak feedean argitaratzen badira, kodea aldatu gabe aurkitu ahalko lituzke. IVAPen enplegu-atariak eta BRTA babeslearen kontsultak zerbitzu ez-eskurako orri generikoa itzuli zuten; ez da emaitza-hutsik balioztatzen."
+      },
+      "bopvReview": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23900,
+        "calendarSha256": "1c9219aa760fc528a589c0069cc6e6438ca1e544719ad39df0b12a02b875b6bd",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "summaryIndexHttpStatus": 200,
+        "summaryIndexBytes": 37837,
+        "summaryIndexSha256": "9a4010639dd6eb2877c51d4f2b32c395986aceddd063598acab48e036a8de399",
+        "bulletinsChecked": 2021,
+        "bulletinsCheckedByPeriod": {
+          "2019-2024": 1521,
+          "2025": 252,
+          "2026": 248
+        },
+        "range": [
+          "2019-01-01",
+          "2026-12-29"
+        ],
+        "brtaNotices": 7,
+        "brtaEmploymentSelectionCalls": 0,
+        "officialNotices": [
+          {
+            "reference": "2019/00640",
+            "bulletin": {
+              "number": 26,
+              "publishedAt": "2019-02-06"
+            },
+            "title": "RESOLUCIÓN 1/2019, de 24 de enero, del Director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Convenio de colaboración suscrito para la creación del Consorcio Científico-Tecnológico Vasco Basque Research and Technology Alliance.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2019/02/1900640a.shtml",
+            "httpStatus": 200,
+            "bytes": 151931,
+            "sha256": "79d49f19baea532c28f0877b62a74c07d21cbd4bc937b43079a49e1348369baa",
+            "role": "constitution-convenio-not-employment-call"
+          },
+          {
+            "reference": "2019/01526",
+            "bulletin": {
+              "number": 58,
+              "publishedAt": "2019-03-25"
+            },
+            "title": "DECRETO 43/2019, de 20 de marzo, por el que se aprueba el Presupuesto y la plantilla presupuestaria del Consorcio Científico Tecnológico Vasco - Basque Research and Technology Aliance (BRTA) para el ejercicio 2019.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2019/03/1901526a.shtml",
+            "httpStatus": 200,
+            "bytes": 35267,
+            "sha256": "9dfd8820c4397e4a0fa44ebd6b5f260ca3de5bcfb2c3dea1f79b1ca1667e19ca",
+            "role": "budget-and-staff-establishment-not-employment-call"
+          },
+          {
+            "reference": "2019/04192",
+            "bulletin": {
+              "number": 174,
+              "publishedAt": "2019-09-13"
+            },
+            "title": "RESOLUCIÓN 56/2019, de 29 de julio, del Director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación de los anexos de adhesión suscritos por las Diputaciones Forales de Bizkaia y Gipuzkoa al Convenio de colaboración para la creación del Consorcio Científico-Tecnológico Vasco Basque Research and Technology Alliance.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2019/09/1904192a.shtml",
+            "httpStatus": 200,
+            "bytes": 48466,
+            "sha256": "b8cc8513a4ab10a0b98a5e0198df0bfef6d25ea7216f44afd0500a6566575171",
+            "role": "adhesion-annex-not-employment-call"
+          },
+          {
+            "reference": "2019/05117",
+            "bulletin": {
+              "number": 212,
+              "publishedAt": "2019-11-07"
+            },
+            "title": "RESOLUCIÓN 100/2019, de 25 de octubre, del Director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Anexo de adhesión suscrito por la Diputación Foral de Álava al Convenio de colaboración para la creación del Consorcio Científico-Tecnológico Vasco Basque Research and Technology Alliance.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2019/11/1905117a.shtml",
+            "httpStatus": 200,
+            "bytes": 40655,
+            "sha256": "8762522cbdacf86eba47736231607b53d3e8d26818496c2014f6f164884c76f2",
+            "role": "adhesion-annex-not-employment-call"
+          },
+          {
+            "reference": "2022/00141",
+            "bulletin": {
+              "number": 7,
+              "publishedAt": "2022-01-12"
+            },
+            "title": "ANUNCIO del Consorcio Científico Tecnológico Vasco - Basque Research and Technology Alliance (BRTA) por el que se publica el nombramiento del Director General de la entidad y la fecha de inicio de la prestación del servicio.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2022/01/2200141a.shtml",
+            "httpStatus": 200,
+            "bytes": 32081,
+            "sha256": "db4a661119eec6356f67d397f3758cef734f38a3281f9bc4149e2c03efdedf8b",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2022/01/2200141a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 222609,
+            "pdfSha256": "d15094cd898964177c16ddbd84c59b5af15aa3f2320429ed12baa11553974611",
+            "role": "director-general-appointment-not-employment-call",
+            "note": "2021-12-21eko oharrak Ricardo Bueno Zabaloren izendapena eta 2019-06-17ko zerbitzu-hasiera argitaratzen ditu; ez du hautaketa-deialdi, oinarri edo eperik."
+          },
+          {
+            "reference": "2022/01602",
+            "bulletin": {
+              "number": 72,
+              "publishedAt": "2022-04-11"
+            },
+            "title": "RESOLUCIÓN 39/2022, de 4 de abril, del Director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Anexo de Adhesión de Leartiker, S. Coop. al Convenio de colaboración para la creación del Consorcio Científico-Tecnológico Vasco - Basque Research and Technology Alliance.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2022/04/2201602a.shtml",
+            "httpStatus": 200,
+            "bytes": 32526,
+            "sha256": "6f98b3d54160de1a26408894f2547d271fef3ebcd2f86e9ba787cff837949fbf",
+            "role": "adhesion-annex-not-employment-call"
+          },
+          {
+            "reference": "2025/00731",
+            "bulletin": {
+              "number": 31,
+              "publishedAt": "2025-02-14"
+            },
+            "title": "RESOLUCIÓN de 31 de enero de 2025, del Director del Consorcio Científico-Tecnológico Vasco – Basque Research and Technology Alliance, BRTA, por la que se ordena la publicación de la relación de puestos de trabajo del personal laboral aprobada por la Asamblea General el 9 de diciembre de 2024.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/02/2500731a.shtml",
+            "httpStatus": 200,
+            "bytes": 34035,
+            "sha256": "70d28b0e5d8f703dd3508e6365dfeea34c25b9e3c3497bc156cb8a1f1b5f6ca3",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/02/2500731a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 142803,
+            "pdfSha256": "0e5b257e334182f30467db670cf0178beba4c9d7045625b9d67665b60a01d345",
+            "role": "laboral-rpt-published-not-employment-call",
+            "note": "PDF ofizialak lau lanpostu ditu (RT01, RT02, TC01, A01), bana dotazioa, Mendaro eta dedikazio osoa. Lanpostuen erlazioa da, ez deialdia, bolsa edo lanpostu-hutsik; ez du eskaera-eperik, oinarririk edo temariorik."
+          }
+        ],
+        "note": "BOPVren 2019–2026ko 2.021 boletin-sumarioak berrikusi ziren eta BRTAri edo Consorcio Científico-Tecnológico Vasco izenari lotutako 7 ohar daude. Horietatik 6 konstitutzio/hitzarmen, aurrekontu/plantilla, atxikipen-annexu eta zuzendari nagusiaren izendapenekoak dira; 2025eko 31. boletineko 731 oharrak lanpostuen erlazioa (RPT) argitaratzen du, ez hautaketa-deialdia. Ez dago eskaera-eperik, oinarri edo temariorik duen BRTAren hautaketa-deialdirik 2019–2026 aldian. BOPVren sumarioak berrerabilgarriak dira erakundearen etorkizuneko ohar ofizialetarako, baina ez dago BRTAren hautaketa-deialdi egiaztaturik bertatik eta, beraz, ez da scraper berririk gehitu."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean BRTAren webgune ofiziala, sitemapa, enplegu-orri estatikoak, 67 albisteak, gardentasun-orriak, BOPVren 2019–2026ko 2.021 sumarioak, IVAPen enplegu-ataria eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren. Materialki berria den froga BOPVko bi ohar ofizialak dira: 2025eko otsailaren 14ko 731 ebazpenak langileen lanpostuen erlazioa (RPT) argitaratzen du, eta 2022ko urtarrilaren 12ko 141 oharrak zuzendari nagusiaren izendapena. Biak ez dira hautaketa-deialdiak, ez dute eskaera-eperik edo oinarririk eta ez dira katalogora inportatu. BOPVn ez da BRTAren hautaketa-deialdirik aurkitu 2019–2026 aldian; datu irekien feedean 0 BRTA erregistro daude. Ez da scraper edo fitxa berririk gehitu: deialdi berririk ez dago eta lehendik erregistratutako `euskadi` scraperrak etorkizuneko feed-erregistro datadunak estal ditzake; BOPVko oharrak ez dira deialdi bihurtzen. `pending` egoerak bere horretan dirau eta ez du lanposturik eza ezta enplegu-estaldura osoa adierazten."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
