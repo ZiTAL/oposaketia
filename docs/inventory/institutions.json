@@ -12398,14 +12398,165 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "BANATICek 256401068 SIRENeko erakunde publiko gisa identifikatzen du. PNR Montagne Basqueko 2024ko eta 2025eko agiri ofizialek lehendik dauden langileen lagapena jasotzen dute, ez hautaketa-deialdia. Ez da egiaztatu deialdi publiko esleigarririk edo enplegu-atari propio irisgarririk; zuzeneko HTTPS kontsultak TLS ziurtagiriaren balidazioan huts egin du. Ez da scraper edo katalogo-fitxarik gehitu; hutsuneak ez du lanposturik eza frogatzen.",
+    "note": "BANATICek 256401068 SIRENeko erakunde publiko gisa identifikatzen du. PNR Montagne Basqueko 2024ko eta 2025eko agiri ofizialek lehendik dauden langileen lagapena jasotzen dute, ez hautaketa-deialdia. 2026-12-29ko berrikuspenean Emploi Territorialen izenaren eta SIRENaren bilaketak 0 emaitza eman du; departamenduko 122 eskaintzek, Choisir le service publiceko 214 eskaintzek, CDG 64ren lagundutako 7 eskaintzek eta CDG 64ren 215 agiri publikok ez dute batzorderik. cspsoule.fr Gandi parke-domino bat da, ez atari ofizial bat. Ez da deialdi publikorik, hautaketa-agiririk edo enplegu-atari berrerabilgarririk egiaztatu; lehendik erregistratutako emploi-territorial scraperrak etorkizuneko Iparraldeko eskaintzak estaltzen ditu. Zuzeneko estaldura pending da.",
     "employmentReview": {
       "checkedAt": "2026-12-03",
       "status": "identity-and-staff-assignment-verified-employment-source-unverified",
       "banaticUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque",
       "staffAssignment2024Url": "https://pnr-montagnebasque.com/wp-content/uploads/2025/09/2_Deliberations-CS-du-12.06.2024.pdf",
       "staffAssignment2025Url": "https://pnr-montagnebasque.com/wp-content/uploads/2025/11/8_Deliberations-CS-du-10.10.2025.pdf",
-      "note": "BANATIC's public-law member table identifies the commission as SIREN 256401068. The park syndicate's 2024_14 resolution assigns two existing commission employees to the park project; the 2025_11 resolution amends one assignment. These are not recruitment notices, selection bases or syllabi. The official BANATIC page and both official PDFs were readable through the web index, but direct HTTPS fetches from this worktree failed certificate verification (Basic Constraints of CA cert not marked critical); the candidate cspsoule.fr host also ended its TLS handshake. Searches by institution name and SIREN did not establish an attributable public call or a usable dedicated employment page. No deadline, requirements or vacancy absence can be inferred, and this review does not establish full employment-source coverage."
+      "note": "BANATIC's public-law member table identifies the commission as SIREN 256401068. The park syndicate's 2024_14 resolution assigns two existing commission employees to the park project; the 2025_11 resolution amends one assignment. These are not recruitment notices, selection bases or syllabi. The official BANATIC page and both official PDFs were readable through the web index, but direct HTTPS fetches from this worktree failed certificate verification (Basic Constraints of CA cert not marked critical); the candidate cspsoule.fr host also ended its TLS handshake. Searches by institution name and SIREN did not establish an attributable public call or a usable dedicated employment page. No deadline, requirements or vacancy absence can be inferred, and this review does not establish full employment-source coverage. See the 2026-12-29 employmentFollowup for direct HTTPS retrieval, official listing checks, and the parked candidate domain."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-searches-and-listings-empty-parked-candidate-domain-existing-scraper-verified",
+      "officialIdentityReview": {
+        "banaticUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/200103570-sm-de-prefiguration-du-parc-naturel-regional-montagne-basque",
+        "banaticHttpStatus": 200,
+        "banaticBytes": 49477,
+        "banaticSha256": "e1f6bbd08b88b9d2ab7babb1547dbd6fb00c3bf0ca7457e13899076dc906fa37",
+        "staffAssignment2024Url": "https://pnr-montagnebasque.com/wp-content/uploads/2025/09/2_Deliberations-CS-du-12.06.2024.pdf",
+        "staffAssignment2024HttpStatus": 200,
+        "staffAssignment2024Bytes": 11934167,
+        "staffAssignment2024Sha256": "c8a30b87b13dc43f1af6cced9cec65f150161c5a47d40db6f938340c6d3e0c1e",
+        "staffAssignment2025Url": "https://pnr-montagnebasque.com/wp-content/uploads/2025/11/8_Deliberations-CS-du-10.10.2025.pdf",
+        "staffAssignment2025HttpStatus": 200,
+        "staffAssignment2025Bytes": 1129503,
+        "staffAssignment2025Sha256": "a50f4c3e0b201154c32658db5ceb459b185fd011756829b4b3661b1dffa61929",
+        "candidateWebsiteUrl": "http://www.cspsoule.fr/",
+        "candidateWebsiteHttpStatus": 200,
+        "candidateWebsiteBytes": 2326,
+        "candidateWebsiteSha256": "5dffc04287687d2f4a85e994c9a98137e2c72e69c5043219933b64bb227f4a85",
+        "note": "Direct HTTPS from the worktree now retrieved BANATIC and both PNR PDFs with HTTP 200; the PDFs remain staff-assignment resolutions, not recruitment notices. The candidate cspsoule.fr host resolves to a Gandi.net parked-domain page stating the domain is unavailable, not an official commission site or employment listing; its HTTPS endpoint closes the TLS handshake."
+      },
+      "territorialKeywordReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Commission%20Syndicale%20du%20Pays%20de%20Soule",
+        "httpStatus": 200,
+        "bytes": 165999,
+        "sha256": "0f07c079c1445f919895d705be68b70e5c55c8ee14664aaf9c301e56ca708475",
+        "resultCount": 0,
+        "offerLinks": 0,
+        "rssUrl": "https://www.emploi-territorial.fr/rss?adv-search=Commission%20Syndicale%20du%20Pays%20de%20Soule",
+        "rssHttpStatus": 200,
+        "rssBytes": 690,
+        "rssSha256": "00f4affad376f763ff3bb0b98c6630ac3125ae7eddfae643c4f3df7f7e7405cf",
+        "rssItems": 0,
+        "sirenQueryUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=256401068",
+        "sirenQueryHttpStatus": 200,
+        "sirenQueryBytes": 165905,
+        "sirenQuerySha256": "7bcc577252179d760aebd486fc09c95adcb7e6141c3b3ad6a6a00739340b8de3",
+        "sirenQueryResultCount": 0,
+        "broaderQueries": [
+          {
+            "query": "Pays de Soule",
+            "url": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Pays%20de%20Soule",
+            "httpStatus": 200,
+            "bytes": 179317,
+            "sha256": "c4cb746db659c583eeaf7a2121db4d0e16d54cd5a970f702d1a2288c48bafbf2",
+            "resultCount": 2,
+            "note": "Both offers are CAPB offers (Mécanicien Poids lourd and seasonal ALSH animators that mention Soule Xiberoa as a service sector), not commission calls."
+          },
+          {
+            "query": "Soule",
+            "url": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Soule",
+            "httpStatus": 200,
+            "bytes": 202303,
+            "sha256": "7ca2a96c537dd07dfcb7b5cb66309ad6e53028d41e02b2dad521d8e5bdffad01",
+            "resultCount": 6,
+            "note": "The six offers are CAPB (two), Marseille, Tournefeuille, Tarbes and Chaponost; none is attributable to this commission."
+          }
+        ],
+        "note": "Emploi territorial keyword searches showed 0 résultat for the full commission name and SIREN and an empty RSS channel. HTML hashes are retrieval snapshots because the portal inserts per-response values. No employer-filtered listing identifier was exposed by the empty search."
+      },
+      "departmentListingReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+        "httpStatus": 200,
+        "bytes": 252735,
+        "sha256": "e6ae4ae9a910a05f2fe4d69e1ac9a37cc14ccfbec4b04957aa19bfbac57c9afa",
+        "resultCount": 122,
+        "pagesReviewed": 7,
+        "detailPagesReviewed": 122,
+        "matches": 0,
+        "existingRecurringSourceId": "emploi-territorial",
+        "note": "All 7 pages yielded 122 distinct offer URLs matching the displayed total, and all 122 detail pages were retrieved and searched without any commission name or SIREN match; only two CAPB offers mention Soule as a service area. The registered emploi-territorial scraper starts from this listing and retains future offers whose actual workplace is an Iparralde commune, including Mauléon-Licharre, Tardets-Sorholus and Larrau."
+      },
+      "choisirListingReview": {
+        "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+        "httpStatus": 200,
+        "resultCount": 214,
+        "pageCount": 11,
+        "pagesReviewed": 11,
+        "matches": 0,
+        "page1Bytes": 4569766,
+        "page1Sha256": "12d4a2f417c49d980b4afc1fe1c2c88ebf1a254d1948eb021b6d541f5215978f",
+        "lastPageBytes": 4542906,
+        "lastPageSha256": "5c499b06fe35a1b2b5f793222d1d6edc1d31f7f8eb6f96b280317e35fecb05ce",
+        "note": "All 11 pages were checked: 20 cards on pages 1-10 and 14 on page 11 formed 214 distinct offers matching the displayed total; none contains Soule or Commission Syndicale. The portal inserts per-response values, so HTML hashes are retrieval snapshots."
+      },
+      "cdgAssistedRecruitmentReview": {
+        "url": "https://recrutement.cdg-64.fr/recrutement/recherche3.php",
+        "httpStatus": 200,
+        "bytes": 12788,
+        "sha256": "18afbb0140f37016b76f47910e5530c0911a5fc81ad04bfb2641a4296a7ab43d",
+        "currentOffers": 7,
+        "commissionRows": 0,
+        "alternateUrl": "https://recrutement.cdg-64.fr/recrutement/recherche.php",
+        "alternateHttpStatus": 200,
+        "alternateBytes": 9826,
+        "alternateSha256": "59897066be6671d71bd7b51f5f3ad684504fc17b27f7e72058b466e373722d62",
+        "robotsUrl": "https://recrutement.cdg-64.fr/robots.txt",
+        "robotsHttpStatus": 404,
+        "robotsBytes": 991,
+        "robotsSha256": "523305af375122f0d8b10ea0e4c50bf69ff9f541917c193ea9e0aff975781182",
+        "linkedPdfCount": 7,
+        "note": "CDG 64's assisted-recruitment table listed seven current offers (Ecole Supérieure d'Art et de Design des Pyrénées, Saint-Pierre-d'Irube, Pagolle, CDG 64 twice, Bellocq and Sivom du Canton de Tardets). All seven linked PDF notices were retrieved and searched and none names this commission. The page directs candidates to Emploi territorial for the full departmental set, so this is a supplementary channel and not a commission-specific listing."
+      },
+      "cdgRecueilReview": {
+        "url": "https://www.cdg-64.fr/le-cdg-64/recueil/",
+        "httpStatus": 200,
+        "bytes": 140707,
+        "sha256": "47f3a4fb708e57e0603fd6cf155e08342e250f74deedcfc43798e39b825cae30",
+        "documentsReviewed": 215,
+        "matches": 0,
+        "note": "The CDG 64 public-acts page linked 215 unique dumpFile PDFs; all were retrieved and searched and none mentions this commission or SIREN 256401068."
+      },
+      "capbEmploymentReview": {
+        "url": "https://www.communaute-paysbasque.fr/linstitution/nos-offres-demploi",
+        "httpStatus": 200,
+        "bytes": 176389,
+        "sha256": "571744f5e42f8d33261ffbed2e33599a9b1e57cf64b52602d4f43d0b0b55d578",
+        "entries": 5,
+        "commissionMatches": 0,
+        "note": "CAPB's official employment list showed four named offers (seasonal ALSH animators, seasonal ALSH technician, HGV mechanic and tourism internship) plus a spontaneous-application card; none names the Commission Syndicale du Pays de Soule. The seasonal ALSH and HGV mechanic offers mention Soule Xiberoa only as a CAPB service sector and name CAPB as employer."
+      },
+      "officialSiteSearchReview": {
+        "url": "https://www.pyrenees-atlantiques.gouv.fr/contenu/action?SearchText=Commission%20Syndicale%20du%20Pays%20de%20Soule",
+        "httpStatus": 200,
+        "bytes": 84594,
+        "sha256": "f154c90e0f9d5e3b9e20cd972168d0fa69c3acf436675e9b8cd51e3ea3e26302",
+        "resultCount": 0,
+        "sirenQueryUrl": "https://www.pyrenees-atlantiques.gouv.fr/contenu/action?SearchText=256401068",
+        "sirenQueryHttpStatus": 200,
+        "sirenQueryBytes": 84399,
+        "sirenQuerySha256": "203d8fdd762d4cb5d55eab2cbf9ee6f453d54bd31ff09d469ab565663ced1091",
+        "sirenQueryResultCount": 0,
+        "broaderSouleQueryUrl": "https://www.pyrenees-atlantiques.gouv.fr/contenu/action?SearchText=Soule",
+        "broaderSouleQueryHttpStatus": 200,
+        "broaderSouleQueryBytes": 108420,
+        "broaderSouleQuerySha256": "1a040280c9db0277f364592dc431cac411bd100cc6f2e4b4979e114729bc138f",
+        "broaderSouleQueryResultCount": 35,
+        "note": "The official prefecture site search returned no results for the commission name or SIREN. The broader 'Soule' query returned 35 environmental, regulatory and territorial items, none an employment listing or commission recruitment notice. This site search is not a complete index of every PDF or external publication."
+      },
+      "scraperReview": {
+        "existingRecurringSourceId": "emploi-territorial",
+        "registeredInRecurringSources": true,
+        "focusedTests": [
+          "tests/territorial-pagination.test.ts",
+          "tests/inventory-sources.test.ts"
+        ],
+        "note": "No new scraper, registration or catalogue record was added. No commission-specific reusable official employment listing or website was verified; the candidate cspsoule.fr domain is parked, Emploi territorial keyword/SIREN searches are empty, all current department 64 offers were checked without a commission match, and the existing registered emploi-territorial scraper already discovers future department 64 offers with an explicit Iparralde workplace. CDG 64's table is supplementary and currently has no commission offer. A single notice or closed historical document would not justify a pinned scraper."
+      },
+      "note": "The 2026-12-29 coverage follow-up re-checked official employment listings and found no attributable public call for the Commission Syndicale du Pays de Soule. Emploi territorial keyword and SIREN searches returned 0 current offers and an empty RSS feed; all 122 current department 64 offers and all 214 offers in the Choisir le service public department 64 search were checked without a commission match. CDG 64's assisted-recruitment table listed 7 current offers without the commission, its 7 linked PDFs do not mention it, and its 215 public-act PDFs contain no commission or SIREN mention. CAPB's 5-entry employment list also has no commission offer. The prefecture site search returned no results for the commission name or SIREN, and the candidate cspsoule.fr domain is a Gandi parked page, not an official site. No new reusable source or one-call scraper was added; pending does not imply absence of vacancies or complete coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-12-03T13:08:38.469Z",
