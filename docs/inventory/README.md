@@ -11972,6 +11972,66 @@ egiaztatu; ez da scraper-rik gehitu. Gardentasun-orriaren uneko adierazpenak
 ez du etorkizuneko lanposturik eza edo atari guztien estaldura frogatzen;
 inbentarioko egoera `pending` mantentzen da.
 
+2026-12-29ko estaldura-jarraipenean [Euskadiko erakunde-fitxa](https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/)
+(HTTP 200; 33.828 byte; SHA-256
+`9e68b12e9b862f65a6119c72f264028999e42a95c4d527f9114adb8a46eb679a`)
+eta haren [2024ko fitxa finantziario ofiziala](https://www.euskadi.eus/contenidos/entidad/soc_publica_21/es_def/adjuntos/2024510.pdf)
+(HTTP 200; 101.760 byte; 4 orri; SHA-256
+`b3afc0b07ac1b91ef2dc30ab5b0283194edd0c59d7ad221f6107906ed378d5af`)
+berriro irakurri ziren. Fitxa finantziarioak CADEM SA eta A01025741 IFZa
+identifikatzen ditu eta 2024ko «Batez besteko langile-kopurua 0.00» /
+«Nº medio de empleados 0.00» ematen du. [EEEren CADEM gardentasun-orriak](https://www.eve.eus/portal-de-la-transparencia/cadem/)
+(HTTP 200; 126.986 byte; snapshot SHA-256
+`acc597b215f988e55ce762e2ad97b888ffae81b99c6cb23bf7447a3e3969715f`)
+«Personal: Sin plantilla» dio, estekarik edo langile-zerrendarik gabe. Orrian
+lotutako [2025-06-30eko estatutuak](https://www.eve.eus/assets/media/05.-Estatutos-CADEM-rev-30-06-2025.pdf)
+(HTTP 200; 127.956 byte; 10 orri; SHA-256
+`dc9de945f68303f8bdbfa3924fb131662f6f8b91c03c36a18981ca210e83141f`)
+eta [2026-07-31ko kontseiluaren osaera](https://www.eve.eus/assets/media/06.-Consejo-Administracion-CADEM-31-07-2026.pdf)
+(HTTP 200; 162.589 byte; orri 1; SHA-256
+`54e038dd3c8189ef58c6fc7c238e4b0a8e8483a4c414b96c137ae001a76c5ad1`)
+gobernantza-agiriak dira, ez enplegu-deialdiak. EEEren webgune nagusiak
+(118 orriko orri-sitemapa, HTTP 200; SHA-256
+`d32339df704745c1d3220a1148eb992424b3bec608861f7edb39c623d10c47e9`;
+robots.txt, HTTP 200; 112 byte; SHA-256
+`4bd795ba65156c60fa0596dd138081f0fbd33296748ca3da357c61a6b2b16033`)
+ez du CADEMen enplegu-zerrendarik; bilaketa-atal ez du enplegu-orri edo
+hautaketa-deialdirik eman, eta kontratazio-orriak erosketak dira.
+
+[BOPVren bilaketa aurreratu ofizialak](https://www.euskadi.eus/p43aBOPVWebWar/realizarBusquedaAvanzada.do?submit=cargar)
+`CADEM` testu osoko kontsultarekin 68 disposizio eman zituen (HTTP 200; 56.144
+byte; SHA-256 `d537683653850bb112c4a490c8c193d14e263f2e1e6e9eb65e47aeec45d408b2`).
+«Autoridades y personal» ataleko 8 oharrak berrikusi ziren (HTTP 200; 49.833
+byte; SHA-256 `73a69e035223acca8419f9babde01de560121c2edfb31020c1e703b2da8ed7c6`):
+1985/01951, 1994/02999, 1994/03000 eta 1999/05114 CADEMeko zuzendari
+nagusiaren izendapen edo kaleratzeak dira, eta 1986/00359, 1986/00424,
+1988/00266 eta 2002/03886 Osakidetzako edo Administrazio Orokorreko deialdiak,
+ez CADEM deitzaile gisa. «Anuncios» ataleko 5 oharrak (HTTP 200; 46.654 byte;
+SHA-256 `24ab25dcac4fe83c670fa07ff6b0ab35e3723d7d976798424831abc62b4ceb65`)
+etxebizitza-sustaketak dira. Ez da CADEMen enplegu-deialdi, oinarri, epe edo
+temariorik aurkitu.
+
+IVAPen `CADEM` eta `CENTRO PARA EL AHORRO Y DESARROLLO ENERGETICO Y MINERO`
+babesle-kontsultzek zerbitzu ez-eskurako orri generikoa itzuli zuten («Lo
+sentimos, pero en estos momentos no podemos proporcionarle el servicio
+solicitado»), ez emaitza-hutsik (150.432 byte; SHA-256
+`c985c89c6d612425b3307ee562361bac228635c631b874f59726ffa5a2c0fd64`;
+150.497 byte; SHA-256
+`1866f5945bda43ec7f9d9ba8491439a75ec4c32bfdaf9f38c08261dbb611a31c`).
+[Euskadiko enplegu publikoko datu irekien feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`; 9.377
+erregistro) 0 CADEM erregistro ditu; 46 erregistro Ente Vasco de la Energía
+babeslearenak dira, ez CADEMenak. Lehendik erregistratutako `euskadi`
+scraperrak feeda kontsumitzen du.
+
+Ez da CADEMi egotzitako enplegu-deialdi edo hautaketa-agiri ofizialik
+egiaztatu, eta ez dago etorkizuneko deialdiak kodea aldatu gabe aurkitzeko
+iturri ofizial berrerabilgarririk. Beraz, ez da scraper, proba fokuratu,
+erregistro edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da;
+berrikuspenak ez ditu etorkizuneko lanpostu-hutsik eza edo enplegu-estaldura
+osoa frogatzen.
+
 ## Zumaiako Kirol Portua: 2025eko langilerik gabeko urteko kontuak (2026-12-03)
 
 [Euskadiko erakunde-fitxa ofizialak](https://www.euskadi.eus/entidad/zumaiako-kirol-portua-s-a/web01-a2ogafin/es/)

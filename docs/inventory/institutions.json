@@ -3300,7 +3300,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "Euskadiko fitxa ofizialak CADEM SA identifikatzen du. EEEren CADEM gardentasun-orriak «Personal: Sin plantilla» dio 2026-12-03ko kontsultan. Ez da CADEMen langile-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu; zuzeneko enplegu-estaldura pending dago.",
+    "note": "Euskadiko fitxa ofizialak CADEM SA identifikatzen du. EEEren CADEM gardentasun-orriak «Personal: Sin plantilla» dio 2026-12-29ko kontsultan, eta 2024ko fitxa finantziario ofizialak 0.00 batez besteko langile-kopurua ematen du. 2026-12-29ko estaldura-jarraipenean webgunea, fitxa finantziarioa, BOPVren bilaketa, IVAPen babesle-kontsultak eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren; ez da CADEMen langile-deialdi eta hautaketa-agiri ofizialen bikoterik egiaztatu. Xehetasunak `employmentFollowup` eremuan daude. Zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://euskadi.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/",
     "websiteDirectoryName": "Centro para el Ahorro y Desarrollo Energético y Minero, S.A. (CADEM)",
@@ -3329,13 +3329,150 @@
       ]
     },
     "employmentReview": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-29",
       "status": "official-transparency-no-staff-listed",
       "officialIdentityUrl": "https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/",
-      "officialIdentitySha256": "74005cda98b1fc77835e4fb3f51ef77895c163020a01c9f23e7fddd8103ae47c",
+      "officialIdentitySha256": "9e68b12e9b862f65a6119c72f264028999e42a95c4d527f9114adb8a46eb679a",
       "officialTransparencyUrl": "https://www.eve.eus/portal-de-la-transparencia/cadem/",
-      "officialTransparencySha256": "72ed2573e63d7aa2703444838853b67a277060fdeee9004ffe1bfbbc6981f94a",
-      "note": "Bi orri ofizialek HTTP 200 itzuli dute. Euskadiko fitxak CADEM SA eta A01025741 IFZa identifikatzen ditu; EEEren CADEM gardentasun-orriko Personal errenkadak Sin plantilla dio. Lehenagoko prospekzioak aurkitutako Euskadiko enplegu-esteka orokorrek ez dute CADEM deitzaile gisa edo haren hautaketa-agiririk identifikatzen. EEEren kontratazio-ataleko prozedurak erosketak dira, ez langileen hautaketa. Ez da CADEMen lanpostu-deialdi eta oinarri ofizialen bikoterik egiaztatu; ez da scraper edo fitxarik gehitu. Uneko gardentasun-adierazpenak ez du etorkizuneko lanposturik eza edo atari guztien estaldura frogatzen."
+      "officialTransparencySha256": "acc597b215f988e55ce762e2ad97b888ffae81b99c6cb23bf7447a3e3969715f",
+      "note": "Bi orri ofizialek HTTP 200 itzuli dute 2026-12-29ko kontsultan (snapshot SHA-256ak eremu honetan eta `employmentFollowup` eremuan daude). Euskadiko fitxak CADEM SA eta A01025741 IFZa identifikatzen ditu; EEEren CADEM gardentasun-orriko Personal errenkadak Sin plantilla dio, eta 2024ko fitxa finantziario ofizialak 0.00 batez besteko langile-kopurua ematen du. Lehenagoko prospekzioak aurkitutako Euskadiko enplegu-esteka orokorrek ez dute CADEM deitzaile gisa edo haren hautaketa-agiririk identifikatzen. EEEren kontratazio-ataleko prozedurak erosketak dira, ez langileen hautaketa. Ez da CADEMen lanpostu-deialdi eta oinarri ofizialen bikoterik egiaztatu; ez da scraper edo fitxarik gehitu. Uneko gardentasun-adierazpenak ez du etorkizuneko lanposturik eza edo atari guztien estaldura frogatzen."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-transparency-and-2024-financial-sheet-no-staff-no-cadem-call-no-new-scraper",
+      "verifiedCalls": 0,
+      "officialIdentity": {
+        "url": "https://www.euskadi.eus/entidad/centro-para-el-ahorro-y-desarrollo-energetico-y-minero-s-a-cadem/web01-a2ogafin/es/",
+        "httpStatus": 200,
+        "bytes": 33828,
+        "sha256": "9e68b12e9b862f65a6119c72f264028999e42a95c4d527f9114adb8a46eb679a",
+        "note": "Official Euskadi entity sheet identifies Centro para el Ahorro y Desarrollo Energético y Minero, S.A. (CADEM), CIF A01025741, and links the 2024 financial sheet. The directory website field is the generic https://euskadi.eus; no separate CADEM employment portal is linked."
+      },
+      "officialFinancialSheet2024": {
+        "url": "https://www.euskadi.eus/contenidos/entidad/soc_publica_21/es_def/adjuntos/2024510.pdf",
+        "httpStatus": 200,
+        "bytes": 101760,
+        "pages": 4,
+        "sha256": "b3afc0b07ac1b91ef2dc30ab5b0283194edd0c59d7ad221f6107906ed378d5af",
+        "quotes": [
+          "Batez besteko langile-kopurua 0.00",
+          "Nº medio de empleados 0.00"
+        ],
+        "note": "Official 2024 Sector Público CAE y entidades participadas financial sheet (exercise 2024) reports 0.00 average employees for CADEM and no separate staff call or staffing list. This is material staffing evidence, not proof that no future call or vacancy can arise."
+      },
+      "officialTransparencyPage": {
+        "url": "https://www.eve.eus/portal-de-la-transparencia/cadem/",
+        "httpStatus": 200,
+        "bytes": 126986,
+        "sha256": "acc597b215f988e55ce762e2ad97b888ffae81b99c6cb23bf7447a3e3969715f",
+        "personalRow": "Sin plantilla",
+        "linkedDocuments": [
+          {
+            "label": "Estatutos",
+            "url": "https://www.eve.eus/assets/media/05.-Estatutos-CADEM-rev-30-06-2025.pdf",
+            "httpStatus": 200,
+            "bytes": 127956,
+            "pages": 10,
+            "sha256": "dc9de945f68303f8bdbfa3924fb131662f6f8b91c03c36a18981ca210e83141f",
+            "note": "Statutes updated 30 June 2025 (internal update date 31/12/2024); governance document, not an employment listing."
+          },
+          {
+            "label": "Consejo Administración",
+            "url": "https://www.eve.eus/assets/media/06.-Consejo-Administracion-CADEM-31-07-2026.pdf",
+            "httpStatus": 200,
+            "bytes": 162589,
+            "pages": 1,
+            "sha256": "54e038dd3c8189ef58c6fc7c238e4b0a8e8483a4c414b96c137ae001a76c5ad1",
+            "note": "Board composition dated 31 July 2026; governance document, not an employment listing."
+          }
+        ],
+        "note": "The page returns HTTP 200 and its Personal row states «Sin plantilla» without a link to a staff listing or selection document. No CADEM employment call, vacancy board or selection-process section is published. The linked statutes and board composition are governance documents. Snapshot SHA-256 is recorded for the retrieved 2026-12-29 response."
+      },
+      "officialSite": {
+        "parentHomepageUrl": "https://www.eve.eus/",
+        "sitemapUrl": "https://www.eve.eus/wp-sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 2004,
+        "sitemapSha256": "d5e6a407deaffa0f38fb1cdddd2888aeae3d3999bc4dddb7109af45dd368041e",
+        "pagesSitemapUrl": "https://www.eve.eus/wp-sitemap-posts-page-1.xml",
+        "pagesSitemapHttpStatus": 200,
+        "pagesSitemapBytes": 17538,
+        "pagesSitemapSha256": "d32339df704745c1d3220a1148eb992424b3bec608861f7edb39c623d10c47e9",
+        "pagesSitemapUrlCount": 118,
+        "robotsUrl": "https://www.eve.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 112,
+        "robotsSha256": "4bd795ba65156c60fa0596dd138081f0fbd33296748ca3da357c61a6b2b16033",
+        "wordpressSearchQueries": ["empleo", "trabajo", "seleccion", "personal", "rrhh", "bolsa", "oferta", "cadem", "contratacion"],
+        "note": "The EVE parent site has no CADEM or staff-selection listing. Its 118-page sitemap contains no employment page, and WordPress searches returned only general news, publications, transparency and procurement pages. The perfil de contratante pages are public purchasing, not staff selection."
+      },
+      "bopvReview": {
+        "searchUrl": "https://www.euskadi.eus/p43aBOPVWebWar/realizarBusquedaAvanzada.do?submit=cargar",
+        "method": "POST",
+        "query": "textoDisposicion=CADEM",
+        "httpStatus": 200,
+        "bytes": 56144,
+        "sha256": "d537683653850bb112c4a490c8c193d14e263f2e1e6e9eb65e47aeec45d408b2",
+        "results": 68,
+        "employmentCalls": 0,
+        "sectionReviews": {
+          "autoridadesYPersonal": {
+            "sectionCode": "030",
+            "results": 8,
+            "bytes": 49833,
+            "sha256": "73a69e035223acca8419f9babde01de560121c2edfb31020c1e703b2da8ed7c6",
+            "note": "Four CADEM director appointment/cessation decrees (1985/01951, 1994/02999, 1994/03000, 1999/05114) and four general Osakidetza or Administración General calls (1986/00359, 1986/00424, 1988/00266, 2002/03886) that do not name CADEM as convener; none is a CADEM employment call, bases or deadline."
+          },
+          "anuncios": {
+            "sectionCode": "060",
+            "results": 5,
+            "bytes": 46654,
+            "sha256": "24ab25dcac4fe83c670fa07ff6b0ab35e3723d7d976798424831abc62b4ceb65",
+            "note": "Five public-housing promotion notices (2001/03139, 2001/03477, 2001/05101, 2001/03757, 2003/00264); none is an employment call."
+          }
+        },
+        "note": "Official BOPV advanced full-text search returned 68 dispositions for CADEM. The authorities-and-personnel section and announcements section were reviewed in full; no CADEM employment call, vacancy, selection bases, application deadline or syllabus was found."
+      },
+      "officialEmploymentSources": {
+        "ivapHomeUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHomeHttpStatus": 200,
+        "ivapHomeBytes": 31192,
+        "ivapHomeSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueries": [
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.CADEM;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150432,
+            "sha256": "c985c89c6d612425b3307ee562361bac228635c631b874f59726ffa5a2c0fd64",
+            "result": "generic-service-unavailable-page"
+          },
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.CADEM;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150408,
+            "sha256": "cbd12f1ca75ac637be1bfe65ed44c75f0d2be725139db5bb5d6fc9fecaa3b15e",
+            "result": "generic-service-unavailable-page"
+          },
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.CENTRO+PARA+EL+AHORRO+Y+DESARROLLO+ENERGETICO+Y+MINERO;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150497,
+            "sha256": "1866f5945bda43ec7f9d9ba8491439a75ec4c32bfdaf9f38c08261dbb611a31c",
+            "result": "generic-service-unavailable-page"
+          }
+        ],
+        "ivapNote": "The IVAP sponsor queries returned the generic service-unavailable page («Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado»), not an explicit no-results message, so they are not counted as empty results. IVAP robots.txt disallows pagination commands; only the permitted first public page was requested.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataTargetRecords": 0,
+        "openDataEveRecords": 46,
+        "existingRecurringSources": ["euskadi"],
+        "note": "The feed contains 9,377 records and no CADEM, Centro para el Ahorro, Ahorro y Desarrollo, A01025741 or Energético y Minero record. Its 46 Ente Vasco de la Energía records are sponsored by EVE, not CADEM. The feed is already consumed by the registered euskadi scraper, so future CADEM-attributed feed records would be discovered without code changes."
+      },
+      "note": "2026-12-29 coverage follow-up reviewed the official Euskadi entity sheet and its 2024 financial sheet (0.00 average employees), the EVE CADEM transparency page and updated governance documents (Personal row «Sin plantilla»), the EVE parent-site sitemap and WordPress search, BOPV full-text search (68 dispositions; 8 authorities-and-personnel and 5 announcements reviewed, none a CADEM call), IVAP sponsor queries (generic service-unavailable page, not empty results), and the Euskadi public-employment open-data feed (9,377 records, 0 CADEM, 46 EVE). No CADEM-attributed employment call or official selection bases were verified, and no reusable CADEM employment listing was found. No scraper, focused test, registration or catalogue record was added. Coverage remains pending; this review does not prove absence of future vacancies or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
