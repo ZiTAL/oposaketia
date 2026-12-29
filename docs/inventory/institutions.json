@@ -5475,7 +5475,7 @@
     "province": "Gipuzkoa",
     "reportLine": 35,
     "status": "pending",
-    "note": "Euskadiko fundazioen erregistroak Kirolgi Fundazioa egiaztatzen du, baina argitaratutako web-erreferentzia Gipuzkoako atari orokorra da. Atariaren robots arauek kontsulta automatikoa baztertzen dute; langileen deialdi zehatza eta haren agiri ofizialak egiaztatzeko daude.",
+    "note": "Euskadiko fundazioen erregistroak Kirolgi Fundazioa egiaztatzen du eta argitaratutako web-erreferentzia Gipuzkoako atari orokorra da, 2026-12-29an HTTP 503 mantentze-lanetan zegoena. Aurreko robots arauek kontsulta automatikoa baztertzen dute. Gipuzkoa Irekiko gardentasun-katalogoak 13 fitxa ditu Kirolgirentzat; bat ere ez da enplegu-deialdien zerrenda edo lan-eskaintza publikoko dokumentua. 2026ko kontratuen zerrendak fundazioaren kudeaketa zerbitzu kanporatua jasotzen du (Kirol Management SLU), ez langile-hautaketa. Ez da enplegu-zerrenda ofizial berrerabilgarririk aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak ez du lanposturik eza ezta estaldura osoa adierazten.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -5497,6 +5497,120 @@
       "officialSiteRobotsUrl": "https://www.gipuzkoa.eus/robots.txt",
       "officialSiteRobotsSha256": "0b39b8239e726b05e472bd87d6e265d4d48416b9175f5574a6dc871443abe169",
       "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies KIROLGI FUNDAZIOA (F-61, G20633897) in Donostia. Its published website is the generic http://www.gipuzkoa.eus, not a dedicated staff recruitment page; officialWebsiteUrl records the HTTPS form of that host, not verified employment coverage. The Gipuzkoa robots.txt returned HTTP 200 over verified HTTPS and disallows all paths for ChatGPT-User and other listed agents. Those rules were respected; no Gipuzkoa employment page or selection document was fetched. Indexed Kirolgi grant calls concern athletes, and the indexed foundation-management contract concerns an external service, not a verified staff vacancy. No specific staff call paired with directly verified official selection documents was established; no scraper or catalogue record was added. Pending does not establish vacancy absence."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-general-site-unavailable-transparency-catalogue-reviewed-no-reusable-listing",
+      "foundationRegisterUrl": "https://www.euskadi.eus/gobierno-vasco/-/fundacion/kirolgi-fundazioa/",
+      "foundationRegisterHttpStatus": 200,
+      "foundationRegisterSnapshotSha256": "888abf7f40620194aa62949b54283f319075699aab1123e507357238ccee3a7e",
+      "foundationRegisterNote": "Verified-HTTPS snapshot identifies KIROLGI FUNDAZIOA (F-61, G20633897) in Donostia / San Sebastián and publishes the generic website http://www.gipuzkoa.eus. Liferay/session tokens can change between requests, so the HTML hash is a snapshot; the published website remains the generic Gipuzkoa portal, not a dedicated staff recruitment site.",
+      "officialSiteUrl": "https://www.gipuzkoa.eus/",
+      "officialSiteRobotsUrl": "https://www.gipuzkoa.eus/robots.txt",
+      "officialSiteCurrentHttpStatus": 503,
+      "officialSiteCurrentSnapshotSha256": "b4125fee27f0f4692f2d4ae4e52e40a571ac2b6dd7f7f1e4d9bba805c74b8b1f",
+      "officialSitePreviousRobotsSha256": "0b39b8239e726b05e472bd87d6e265d4d48416b9175f5574a6dc871443abe169",
+      "officialSiteAccessNote": "On 2026-12-29 the Gipuzkoa host returned HTTP 503 maintenance pages for robots.txt, as it also did for the reviewed Gipuzkoa paths during the 2026-12-03 review. The previous verified robots.txt disallowed all paths for ChatGPT-User and other listed agents. No Gipuzkoa portal page, contractor profile or selection document was fetched; the contractor-profile link on the Kirolgi transparency page points to the same inaccessible Gipuzkoa host.",
+      "irekiaOrganizationId": "1403700",
+      "irekiaRobotsUrl": "https://www.gipuzkoairekia.eus/robots.txt",
+      "irekiaRobotsSha256": "8ba5e0b385958bc18b4124a69d9af0e7247307e70caf031c253b1405c9d4c6fd",
+      "irekiaCatalogueUrl": "https://www.gipuzkoairekia.eus/es/gardentasuneko-katalogoa?organizationId=1403700",
+      "irekiaCatalogueHttpStatus": 200,
+      "irekiaCatalogueSha256": "14f4e6dc9dfd060785e5688f18b5df60498ff3be891365bc113b538e7c1a3e5b",
+      "irekiaCatalogueEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasuneko-katalogoa?organizationId=1403700",
+      "irekiaCatalogueEuSha256": "37ae97bfdc3c085b3d7ef7671e55608fa9796eab26a5433d87a85470efe6f5e8",
+      "irekiaCatalogueItemCount": 13,
+      "irekiaCatalogueItems": [
+        "Contrataciones, Convenios y Subvenciones (2026-12-23)",
+        "Presupuestos de la Fundación Kirolgi",
+        "Organización, Planificación y Patrimonio",
+        "Información de altos cargos y personas responsables de Kirolgi Fundazioa",
+        "Consultas, quejas y sugerencias",
+        "Contrataciones, Convenios y Subvenciones (2024-12-27)",
+        "Contrataciones, Convenios y Subvenciones (2024-12-26)",
+        "Programas y planes de acción de Fundación Kirolgi",
+        "Subvenciones concedidas por Kirolgi Fundazioa",
+        "Contrataciones de la Fundación Kirolgi",
+        "Convenios de la Fundación Kirolgi",
+        "Información general de Kirolgi Fundazioa",
+        "Recursos administrativos presentados ante Kirolgi Fundazioa"
+      ],
+      "irekiaCatalogueNote": "Gipuzkoa Irekia's clean public transparency catalogue returns 13 items for Fundación Kirolgi (organizationId 1403700). None is an active staff-call listing, employment notice page or public employment offer (OPE) document. Unlike the Etorlur and Ziur organisation pages, Kirolgi's organisation page has no personnel-information, collective-agreement or 'Oferta pública de empleo' section. Its high-officials page publishes CVs, salaries, declarations and integrity information for appointed officeholders, not staff selection. The clean catalogue URL used here does not contain the robots.txt-disallowed WAR_DOGGipuzkoaIrekiaPublicportlet parameter.",
+      "irekiaOrganizationPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/antolaketa-plangintza-eta-ondarea/1403700",
+      "irekiaOrganizationPageSha256": "ef334b2d9830a9f04bb90c89387ce934e674e94f94a7d8c102640df723a1c4e8",
+      "irekiaOrganizationPageEuUrl": "https://www.gipuzkoairekia.eus/eu/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/antolaketa-plangintza-eta-ondarea/1403700",
+      "irekiaOrganizationPageEuSha256": "7c05a00da715b8f13ca10c941dfe98ca2c4498faf829367228ab1fe4b66c9267",
+      "irekiaOrganizationPageNote": "The organisation page contains functions, mission, applicable regulations, organisation chart, CVs, headquarters and opening hours, 2024-2026 action and management programmes, 2023-2025 annual reports, participatory processes and publicity data. It contains no staff recruitment section, call listing, selection bases or OPE document.",
+      "irekiaProcurementPageUrl": "https://www.gipuzkoairekia.eus/es/gardentasun-xehetasun/-/asset_publisher/vKGEW9OM3Hqd/content/kontratazio-hitzarmen-eta-dirulaguntzei-buruzko-informazioa/1403700",
+      "irekiaProcurementPageSha256": "e41b0b16bb861a3d250eec5f8eefd7c955fafd373b753604f7f403a666bc4db8",
+      "irekiaProcurementPageUpdated": "2026-12-23",
+      "irekiaProcurementPageNote": "The updated 'Contrataciones, Convenios y Subvenciones' page publishes quarterly contract, convenio and grant spreadsheets from 2023 through 2026 (contracts through 2026 Q2 and convenios through 2026 Q3), annual economic summaries, budget-award percentages, the annual public procurement plan and the strategic grant plan. Its 'Perfil del contratante' link points to the Gipuzkoa host that returned HTTP 503 and was not fetched. These are procurement, agreement and grant records, not staff selection calls or an employment listing.",
+      "contractListDocument": {
+        "title": "Kontratuak - Contratos 2026-2.xls",
+        "url": "https://www.gipuzkoairekia.eus/documents/1403700/2685656/Kontratuak+-+Contratos+2026-2.xls/e44aa56a-8d81-81a1-4406-14c719e82ec9?t=1784018816394",
+        "httpStatus": 200,
+        "contentType": "application/vnd.ms-excel",
+        "bytes": 157696,
+        "lastModified": "2026-07-14T08:46:56Z",
+        "sha256": "afc569a857c708c9f48be667bd0c6b03e51c5a064bea2fcfff522dfe5cb2d6c4",
+        "note": "The 2026 Q2 contract list records 'Kirolgi Fundazioko kudeaketa / Gestión de la Kirolgi Fundazioa' as a 3-year service contract, open procedure, tender 143,857 EUR, awarded for 142,417 EUR to Kirol Management SLU, and 'Kirolariei laguntza ematea programako kudeaketa / Gestión del Programa acompañamiento a deportistas' ending 2026-12-31 as a minor service contract awarded for 17,424 EUR to Kirol Management SLU. These are external management and athlete-accompaniment service contracts, not staff vacancies or selection calls."
+      },
+      "annualDocumentsReviewed": [
+        {
+          "title": "Memoria 2025",
+          "url": "https://www.gipuzkoairekia.eus/documents/1403700/2461474/Memoria+2025.pdf/379d6120-7169-8472-8e5c-cc55e01fd004?t=1769588993967",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 513258,
+          "pages": 13,
+          "sha256": "b7e7e0d3bf17a711e6706171c38c403abe6d5e8cdbe503f07a30cbb0e0150aac",
+          "note": "Reports the 2025 budget (90% sport, 10% management) and lists aided teams and athletes. It contains no staff call, OPE, selection bases or recruitment listing."
+        },
+        {
+          "title": "Programa de Actuación y Gestión 2026",
+          "url": "https://www.gipuzkoairekia.eus/documents/1403700/2461474/Programa+actuacion+Kirolgi+2026.pdf/d07a4994-ddcf-7dda-4187-289c0de8471e?t=1769589315722",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 339360,
+          "pages": 9,
+          "sha256": "36fbb5561c8ee6b58cb5eb3369018a6a45830d363e287fbc3c4c3aee4acc0210",
+          "note": "Sets out the 2026 action and management programme. Its reference to training directors and managers of sports entities is not Kirolgi staff recruitment; the document contains no staff call, OPE or listing."
+        }
+      ],
+      "verifiedCallCount": 0,
+      "verifiedDocumentCount": 0,
+      "reusableListingFound": false,
+      "reusableListingNote": "Gipuzkoa Irekia's 13 Kirolgi transparency items and the reviewed official documents expose no active staff-call listing, no public employment offer (OPE) document and no recurring selection listing, feed or search. The only current contract evidence concerns external foundation-management and athlete-accompaniment services, not recruitment. The official Gipuzkoa portal is unavailable (HTTP 503) and its previous robots rules block the relevant automated agents. No reusable official listing that can discover future calls was found; therefore no scraper, focused test, recurring-source registration or catalogue record was added.",
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "Sin registros que mencionen Kirolgi."
+        },
+        {
+          "source": "IVAP · enplegu publikoko bilaketa (rrhhSponsor KIROLGI / Kirolgi Fundazioa)",
+          "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.KIROLGI,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+          "httpStatus": 200,
+          "sha256": "c705fc96fe5f44387864e779152bf99bda92ed6d77dd1ffecec8df7024ed3bd3",
+          "matches": 0,
+          "note": "The KIROLGI query and the alternate 'Kirolgi Fundazioa' query (SHA-256 389c5c0e98deacce0367bc2d64b81b17d8c596da823d61b0fbe3d976852bbdc8) both returned the generic service-unavailable page ('Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.'), not an explicit zero-result listing; neither is counted as verified vacancy absence."
+        },
+        {
+          "source": "Campo & Ochandiano · procesos de selección activos",
+          "url": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+          "httpStatus": 200,
+          "sha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+          "activeOffers": 41,
+          "matches": 0,
+          "note": "No active offer mentioned Kirolgi."
+        }
+      ],
+      "accessNote": "On 2026-12-29 all Gipuzkoa Irekia requests used verified HTTPS and the public robots.txt allow-listed paths; the clean catalogue query with organizationId and the clean transparency detail/document URLs were used, avoiding the robots.txt-disallowed WAR_DOGGipuzkoaIrekiaPublicportlet parameter. Liferay auth tokens and session cookies change between requests, so HTML SHA-256 values are snapshots. The Gipuzkoa host returned HTTP 503 maintenance pages and no Gipuzkoa portal content was fetched. No TLS validation was disabled.",
+      "note": "Reviewed on 2026-12-29. The Euskadi foundation register still identifies Kirolgi Fundazioa (F-61, G20633897) and its published website as the generic Gipuzkoa portal; the Gipuzkoa host returned HTTP 503 maintenance pages and its previous robots rules disallow the listed automated agents, so no Gipuzkoa page or contractor profile was fetched. The previously unrecorded Gipuzkoa Irekia transparency catalogue lists 13 items for Fundación Kirolgi (organizationId 1403700); none is an active staff-call listing or public employment offer (OPE), and the organisation page has no personnel or OPE section. The 2026 Q2 contract list verifies a 3-year 'Kirolgi Fundazioko kudeaketa / Gestión de la Kirolgi Fundazioa' service contract awarded to Kirol Management SLU, plus an athlete-accompaniment programme management minor contract; these are service contracts, not staff recruitment. Euskadi public-employment open data (9,377 records) and Campo & Ochandiano active offers (41) had no Kirolgi record; IVAP sponsor searches returned the generic service-unavailable page, not an explicit empty result. No verified staff call or selection document and no reusable official listing, feed or search that can discover future calls was found; no scraper, focused test, registration or catalogue record was added. Status remains pending; this does not establish vacancy absence or complete employment coverage."
     }
   },
   {
