@@ -4240,8 +4240,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Euskadiko fundazioen erregistroak Azkue Fundazioa identifikatzen du. Webgune ofizialaren HTTPS ziurtagiria ezin izan da egiaztatu, eta Bizkaia Gardenako langileen atalak giza egiaztapena itzuli du. Ez da lanpostu-deialdi eta hautaketa-agiri ofizialen pare egiaztaturik aurkitu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "Webgune ofiziala HTTPS egiaztatuarekin eskuragarri dago (www => azkuefundazioa.eus) eta ez du enplegu-atalik; Bizkaia Gardenako giza baliabideen orriak, nabigatzaile-baten User-Agentarekin, 2009-2024 hautaketa-artxibo historikoa eta 2024ko hiru lanposturen iragarki ofiziala (6.932, 6.933 eta 6.934 erref., 2025-01-12ko epea) lotzen ditu, baina ez du indarreko deialdien zerrendarik. Iragarkiak Campo & Ochandiano webgunea izendatzen du informaziorako; `azkue` scraperrak Campo & Ochandiano enpresaren eskaintza publikoen APIa iragazten du, 2026-12-29an Azkue Fundazioaren deialdi aktiborik gabe (41 eskaintza aktibo, 0 Azkue). Estaldura partziala da.",
     "recordEvidence": {
       "auditedAt": "2026-12-03T04:47:10.725Z",
       "calls": 0,
@@ -4266,7 +4266,427 @@
       "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
       "robotsResponseSha256": "0885b2ea253d53b9f308abfb93e12aeb978662fd0ccf984506351e34b11f0906",
       "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Azkue Fundazioa (F-249, G95546396), Bilbao, and azkuefundazioa.eus. Direct HTTPS requests to the foundation website with and without www failed certificate validation in this environment; validation was not disabled. The Bizkaia Gardena Azkue Fundazioa personnel URL and robots.txt returned HTTP 200 human-verification HTML, not the published personnel content or robots rules. The challenge was not bypassed. Search results did not establish a specific staff call together with its official selection documents; a public-procurement record for museum services was excluded as a service tender. No scraper or catalogue call was added. This review does not prove vacancy absence or complete employment coverage."
-    }
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-provider-listing-connected-partial",
+      "listingUrl": "https://www.campo-ochandiano.com/ofertas/list",
+      "apiUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+      "apiSnapshotSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+      "activePublishedOffers": 41,
+      "currentAzkueOffers": 0,
+      "officialWebsiteUrl": "https://www.azkuefundazioa.eus/",
+      "officialWebsiteFinalUrl": "https://azkuefundazioa.eus/",
+      "officialWebsiteSha256": "41e8d13e87a1076a2866a96bf2de03bc0de7d070c5642dff6b0c55a1c961b4b0",
+      "officialWebsiteRobotsUrl": "https://azkuefundazioa.eus/robots.txt",
+      "officialWebsiteRobotsSha256": "bc7a38e6d9a56a9789b3c11598c71c9a2f4245e19dbb13feb63e55c32e9ff7ae",
+      "reviewedHomepageNavigation": "La portada, el mapa web y los sitemaps de WordPress de azkuefundazioa.eus no exponen sección de empleo ni de selección de personal; las páginas públicas son portada, noticias, proyectos, colaboraciones, quiénes somos y avisos legales. La portada enlaza «Kontratazio Publikoa» a apps.bizkaia.eus/sede-lantik/site/16/login, que corresponde a contratación pública/licitación, no a ofertas de empleo. El listado público de Campo & Ochandiano (GetActivos) se revisó el 2026-12-29 con 41 ofertas activas y ninguna identificaba a Azkue.",
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/azkue-fundazioa/ambito?urlTitle=giza-baliabideak",
+      "officialPersonnelSha256": "e9934382e12e59ac53693d34fac05adf42ec3207597c082cf902f6c402f303ed",
+      "officialPersonnelEuUrl": "https://gardentasuna.bizkaia.eus/eu/web/azkue-fundazioa/eremua?urlTitle=giza-baliabideak",
+      "officialPersonnelEuSha256": "8cd4125acc1974cd244a452e0c02d495683bb1eed562f83243a1c1b413e556c4",
+      "transparencyRobotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "transparencyRobotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "openOffersSection": "La página de Bizkaia Gardena expone bajo «Ofertas de empleo público» siete PDF históricos (2009, 2010, 2013, 2016, dos de 2018 y el anuncio de 2024); la sección «Sistemas de acceso al empleo público» no tiene contenido enlazado (href vacío) y no hay listado de procesos en vigor, declaración de ausencia de ofertas, inscripción ni enlaces a bases vigentes.",
+      "openOfferDocumentCount": 0,
+      "officialArchive": [
+        {
+          "year": 2009,
+          "title": "Procesos de selección 2009",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155628_G_Hautaketa_prozesuak_2009.pdf/7be195bd-07de-e4c0-0127-c2ebcf3e021e?t=1733857504014",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 221445,
+          "pages": 1,
+          "sha256": "284081e4ad8a4b98547ce8626a24df9293189709149a4f787cc4b5698acce06f",
+          "note": "Relación oficial bilingüe de procesos de selección de 2009: Técnico/a (11/01/2009, 2 contratados; 185 inscritos, 16 en pruebas) y Director/a-Gerente (05/04/2009, 1 contratado; 110 inscritos, 13 en pruebas). Canales: prensa El Correo, Deia y Berria; web campo-ochandiano.com. No publica bases, requisitos, plazo ni temario."
+        },
+        {
+          "year": 2010,
+          "title": "Procesos de selección 2010",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155706_G_Hautaketa_prozesuak_2010.pdf/06ac3fec-661a-6070-65fb-9dff7471efcf?t=1733857505290",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 214252,
+          "pages": 1,
+          "sha256": "ec721a9ca73b62477f8eac950e9ebc53983efbee435b5e49d9591f9d1e2eaa11",
+          "note": "Relación oficial bilingüe de procesos de selección de 2010: Técnico/a (12/12/2010; objeto contratar 1 técnico, 221 inscritos, 18 en pruebas, 2 contratados). Canales: prensa El Correo, Deia y Berria; web campo-ochandiano.com. No publica bases, requisitos, plazo ni temario."
+        },
+        {
+          "year": 2013,
+          "title": "Procesos de selección 2013",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155726_G_Hautaketa_prozesuak_2013.pdf/81e82e14-17e8-f1a2-edc1-782e58aa313d?t=1733857506653",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 214992,
+          "pages": 1,
+          "sha256": "92b83ed052d0039aebd5ebe8993687169cf3da95e060daff239609067591ca1c",
+          "note": "Relación oficial bilingüe de procesos de selección de 2013: Director/a-Gerente (03/02/2013, 1 contratado; 202 inscritos, 9 en pruebas). Canales: prensa El Correo, Deia y Berria; web campo-ochandiano.com. No publica bases, requisitos, plazo ni temario."
+        },
+        {
+          "year": 2016,
+          "title": "Procesos de selección 2016",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017160833_G_Hautaketa_prozesuak_2016.pdf/99c3baa1-58d4-33d6-ec0f-dc8a45008761?t=1733857507769",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 218241,
+          "pages": 1,
+          "sha256": "1e664d8a1345312ade341e19af0d1244bc35d4f39b6df58c968b43229c84d39d",
+          "note": "Relación oficial bilingüe de procesos de selección de 2016: Técnico/a temporal (15/04/2016, 1 contratado; 93 inscritos, 8 entrevistados; valoración de currículum y entrevista). Canales: prensa El Correo, Deia y Berria; webs azkuefundazioa.eus y lansarean.eus; portal de transparencia de la DFB. El pie del PDF conserva el identificador interno 2013. No publica bases, requisitos, plazo ni temario."
+        },
+        {
+          "year": 2018,
+          "title": "Procesos de selección 2018",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/362471411_21072018132620_G_Hautaketa_prozesuak_2018.pdf/fc20e208-8537-bfc4-a3eb-74178bc7a3c6?t=1733857510056",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 225114,
+          "pages": 1,
+          "sha256": "82becf802c52c71f7776715a5edfe8dca9b9d5234965698e7d44b0fd5cba4e6a",
+          "note": "Relación oficial bilingüe de procesos de selección de 2018: Técnico/a del área de la lengua, temporal (25/03/2018, 1 contratado; 49 inscritos, 15 entrevistados) y Técnico/a del área de la tecnología, indefinido (25/03/2018, 1 contratado; 48 inscritos, 6 entrevistados); valoración de currículum, tests y entrevista. Canales: prensa El Correo, Deia y Berria; webs campo-ochandiano.com y lansarean.eus; portal de transparencia de la DFB. No publica bases, requisitos, plazo ni temario."
+        },
+        {
+          "year": 2018,
+          "title": "Procesos de selección 2018 02",
+          "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/323927294_06022019183024_G_Hautaketa_prozesuak_2018_2.pdf/11d5d8a9-3c77-31c8-ecd1-87c644c31e44?t=1733857508909",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 219553,
+          "pages": 1,
+          "sha256": "b47093610dc8a2662691f674471e3abd7869c800944a6c48223c6d67299eb35a",
+          "note": "Relación oficial bilingüe de procesos de selección de 2018: Técnico/a del área de comunicación, indefinido (11/11/2018, 1 contratado; 79 inscritos, 13 entrevistados; valoración de currículum, tests y entrevista). Canales: prensa El Correo, Deia y Berria; webs campo-ochandiano.com y lansarean.eus; portal de transparencia de la DFB. No publica bases, requisitos, plazo ni temario."
+        },
+        {
+          "year": 2024,
+          "title": "Procesos de selección 2024",
+          "url": "https://gardentasuna.bizkaia.eus/documents/21727523/22584651/3x3_Iragarkia_Azkue_Fundazioa.pdf/7ec24e39-1a3e-3382-2a6d-dafcbf463e24?t=1759927477031",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 90281,
+          "pages": 1,
+          "sha256": "7f30285a8b7efef50c3468500908ea0b7b526b44f6100387c27727bf01438bcb",
+          "note": "Anuncio oficial bilingüe en euskera enlazado como «Procesos de selección 2024»: tres puestos en la sede de Bilbao (Hizkuntza arloko proiektu arduradun eta garatzailea, ref. 6.932; Teknologia arloko proiektu arduradun eta garatzailea, ref. 6.933; Komunikazio proiektuaren arduraduna eta garatzailea (lan-poltsa), ref. 6.934), con última fecha de candidaturas 2025-01-12 y remisión a www.campo-ochandiano.com para información sobre funciones y perfiles. No publica requisitos, bases, temario ni número de plazas."
+        }
+      ],
+      "historicalCalls": [
+        {
+          "year": 2024,
+          "title": "Hizkuntza arloko proiektu arduradun eta garatzailea",
+          "reference": "6.932",
+          "deadline": "2025-01-12",
+          "status": "Cerrada",
+          "channels": [
+            "www.campo-ochandiano.com"
+          ],
+          "requirements": [],
+          "note": "Anuncio oficial histórico enlazado desde Bizkaia Gardena como «Procesos de selección 2024»; sede de Bilbao, plazo de candidaturas hasta 2025-01-12 y remisión a www.campo-ochandiano.com para información sobre funciones y perfil. El plazo está vencido; no se deduce temario ni plaza.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2024",
+              "url": "https://gardentasuna.bizkaia.eus/documents/21727523/22584651/3x3_Iragarkia_Azkue_Fundazioa.pdf/7ec24e39-1a3e-3382-2a6d-dafcbf463e24?t=1759927477031",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 90281,
+              "pages": 1,
+              "sha256": "7f30285a8b7efef50c3468500908ea0b7b526b44f6100387c27727bf01438bcb"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "title": "Teknologia arloko proiektu arduradun eta garatzailea",
+          "reference": "6.933",
+          "deadline": "2025-01-12",
+          "status": "Cerrada",
+          "channels": [
+            "www.campo-ochandiano.com"
+          ],
+          "requirements": [],
+          "note": "Anuncio oficial histórico enlazado desde Bizkaia Gardena como «Procesos de selección 2024»; sede de Bilbao, plazo de candidaturas hasta 2025-01-12 y remisión a www.campo-ochandiano.com para información sobre funciones y perfil. El plazo está vencido; no se deduce temario ni plaza.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2024",
+              "url": "https://gardentasuna.bizkaia.eus/documents/21727523/22584651/3x3_Iragarkia_Azkue_Fundazioa.pdf/7ec24e39-1a3e-3382-2a6d-dafcbf463e24?t=1759927477031",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 90281,
+              "pages": 1,
+              "sha256": "7f30285a8b7efef50c3468500908ea0b7b526b44f6100387c27727bf01438bcb"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "title": "Komunikazio proiektuaren arduraduna eta garatzailea (lan-poltsa)",
+          "reference": "6.934",
+          "deadline": "2025-01-12",
+          "status": "Cerrada",
+          "channels": [
+            "www.campo-ochandiano.com"
+          ],
+          "requirements": [],
+          "note": "Anuncio oficial histórico enlazado desde Bizkaia Gardena como «Procesos de selección 2024»; sede de Bilbao, bolsa de trabajo, plazo de candidaturas hasta 2025-01-12 y remisión a www.campo-ochandiano.com para información sobre funciones y perfil. El plazo está vencido; no se deduce temario ni plaza.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2024",
+              "url": "https://gardentasuna.bizkaia.eus/documents/21727523/22584651/3x3_Iragarkia_Azkue_Fundazioa.pdf/7ec24e39-1a3e-3382-2a6d-dafcbf463e24?t=1759927477031",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 90281,
+              "pages": 1,
+              "sha256": "7f30285a8b7efef50c3468500908ea0b7b526b44f6100387c27727bf01438bcb"
+            }
+          ]
+        },
+        {
+          "year": 2018,
+          "title": "Técnico/a del área de comunicación",
+          "processDate": "2018-11-11",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com",
+            "lansarean.eus",
+            "Portal de transparencia de la DFB"
+          ],
+          "registrationType": "indefinido",
+          "registeredCandidates": 79,
+          "interviewedCandidates": 13,
+          "hired": 1,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; valoración de currículum, tests y entrevista. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2018 02",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/323927294_06022019183024_G_Hautaketa_prozesuak_2018_2.pdf/11d5d8a9-3c77-31c8-ecd1-87c644c31e44?t=1733857508909",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 219553,
+              "pages": 1,
+              "sha256": "b47093610dc8a2662691f674471e3abd7869c800944a6c48223c6d67299eb35a"
+            }
+          ]
+        },
+        {
+          "year": 2018,
+          "title": "Técnico/a del área de la lengua",
+          "processDate": "2018-03-25",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com",
+            "lansarean.eus",
+            "Portal de transparencia de la DFB"
+          ],
+          "registrationType": "temporal",
+          "registeredCandidates": 49,
+          "interviewedCandidates": 15,
+          "hired": 1,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; valoración de currículum, tests y entrevista. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2018",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/362471411_21072018132620_G_Hautaketa_prozesuak_2018.pdf/fc20e208-8537-bfc4-a3eb-74178bc7a3c6?t=1733857510056",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 225114,
+              "pages": 1,
+              "sha256": "82becf802c52c71f7776715a5edfe8dca9b9d5234965698e7d44b0fd5cba4e6a"
+            }
+          ]
+        },
+        {
+          "year": 2018,
+          "title": "Técnico/a del área de la tecnología",
+          "processDate": "2018-03-25",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com",
+            "lansarean.eus",
+            "Portal de transparencia de la DFB"
+          ],
+          "registrationType": "indefinido",
+          "registeredCandidates": 48,
+          "interviewedCandidates": 6,
+          "hired": 1,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; valoración de currículum, tests y entrevista. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2018",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/362471411_21072018132620_G_Hautaketa_prozesuak_2018.pdf/fc20e208-8537-bfc4-a3eb-74178bc7a3c6?t=1733857510056",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 225114,
+              "pages": 1,
+              "sha256": "82becf802c52c71f7776715a5edfe8dca9b9d5234965698e7d44b0fd5cba4e6a"
+            }
+          ]
+        },
+        {
+          "year": 2016,
+          "title": "Técnico/a temporal",
+          "processDate": "2016-04-15",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "azkuefundazioa.eus",
+            "lansarean.eus",
+            "Portal de transparencia de la DFB"
+          ],
+          "registeredCandidates": 93,
+          "interviewedCandidates": 8,
+          "hired": 1,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; valoración de currículum y entrevista. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2016",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017160833_G_Hautaketa_prozesuak_2016.pdf/99c3baa1-58d4-33d6-ec0f-dc8a45008761?t=1733857507769",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 218241,
+              "pages": 1,
+              "sha256": "1e664d8a1345312ade341e19af0d1244bc35d4f39b6df58c968b43229c84d39d"
+            }
+          ]
+        },
+        {
+          "year": 2013,
+          "title": "Director/a-Gerente",
+          "processDate": "2013-02-03",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com"
+          ],
+          "registeredCandidates": 202,
+          "testedCandidates": 9,
+          "hired": 1,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; pruebas psicotécnicas y de idiomas. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2013",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155726_G_Hautaketa_prozesuak_2013.pdf/81e82e14-17e8-f1a2-edc1-782e58aa313d?t=1733857506653",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 214992,
+              "pages": 1,
+              "sha256": "92b83ed052d0039aebd5ebe8993687169cf3da95e060daff239609067591ca1c"
+            }
+          ]
+        },
+        {
+          "year": 2010,
+          "title": "Técnico/a",
+          "processDate": "2010-12-12",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com"
+          ],
+          "registeredCandidates": 221,
+          "testedCandidates": 18,
+          "hired": 2,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; el objeto del anuncio era contratar 1 técnico y la relación registra 2 personas contratadas; pruebas psicotécnicas y de idiomas. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2010",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155706_G_Hautaketa_prozesuak_2010.pdf/06ac3fec-661a-6070-65fb-9dff7471efcf?t=1733857505290",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 214252,
+              "pages": 1,
+              "sha256": "ec721a9ca73b62477f8eac950e9ebc53983efbee435b5e49d9591f9d1e2eaa11"
+            }
+          ]
+        },
+        {
+          "year": 2009,
+          "title": "Técnico/a",
+          "processDate": "2009-01-11",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com"
+          ],
+          "registeredCandidates": 185,
+          "testedCandidates": 16,
+          "hired": 2,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; objeto contratar 2 técnicos; pruebas psicotécnicas y de idiomas. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2009",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155628_G_Hautaketa_prozesuak_2009.pdf/7be195bd-07de-e4c0-0127-c2ebcf3e021e?t=1733857504014",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 221445,
+              "pages": 1,
+              "sha256": "284081e4ad8a4b98547ce8626a24df9293189709149a4f787cc4b5698acce06f"
+            }
+          ]
+        },
+        {
+          "year": 2009,
+          "title": "Director/a-Gerente",
+          "processDate": "2009-04-05",
+          "deadline": null,
+          "status": "Cerrada",
+          "channels": [
+            "El Correo",
+            "Deia",
+            "Berria",
+            "campo-ochandiano.com"
+          ],
+          "registeredCandidates": 110,
+          "testedCandidates": 13,
+          "hired": 1,
+          "note": "Proceso histórico cerrado documentado en la relación oficial de Bizkaia Gardena; pruebas psicotécnicas y de idiomas. No publica bases, requisitos, plazo ni temario.",
+          "documents": [
+            {
+              "title": "Procesos de selección 2009",
+              "url": "https://gardentasuna.bizkaia.eus/documents/5626601/5627215/65736823_13012017155628_G_Hautaketa_prozesuak_2009.pdf/7be195bd-07de-e4c0-0127-c2ebcf3e021e?t=1733857504014",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 221445,
+              "pages": 1,
+              "sha256": "284081e4ad8a4b98547ce8626a24df9293189709149a4f787cc4b5698acce06f"
+            }
+          ]
+        }
+      ],
+      "verifiedArchiveDocumentCount": 7,
+      "robotsUrl": "https://www.campo-ochandiano.com/robots.txt",
+      "robotsResult": "HTTP 200 HTML de la aplicación Angular, sin reglas robots; no es un robots.txt válido.",
+      "accessNote": "Con User-Agent de navegador la web de Azkue Fundazioa, la página de giza-baliabideak de Bizkaia Gardena (castellano y euskera), los robots.txt y los siete PDF respondieron HTTP 200 con TLS verificado. La web redirige www.azkuefundazioa.eus a azkuefundazioa.eus. Los tokens de Liferay varían entre peticiones; los SHA-256 son instantáneas. robots.txt de azkuefundazioa.eus permite las rutas revisadas y declara el sitemap de WordPress; el de gardentasuna.bizkaia.eus solo excluye /es|eu|en/web/silver-week.",
+      "scraper": "scripts/scrapers/azkue.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/azkue.test.ts",
+      "note": "Reviewed on 2026-12-29. The previously inaccessible foundation website now responds over verified HTTPS (www redirects to azkuefundazioa.eus); its homepage, web map and WordPress sitemaps expose no employment section. The previously challenged Bizkaia Gardena human-resources page is directly accessible with a browser User-Agent and links seven historical PDFs under «Ofertas de empleo público»: annual selection summaries for 2009, 2010, 2013, 2016, two for 2018, and a 2024 advertisement for three Bilbao posts (references 6.932, 6.933 and 6.934) with a 2025-01-12 deadline directing applicants to www.campo-ochandiano.com. All seven PDFs were downloaded and verified by SHA-256; the page has no active-process listing, no open-offer statement, no enrollment links and the «Sistemas de acceso al empleo público» heading has an empty href. The 2024 official advertisement identifies Campo & Ochandiano as the public online information channel. The new recurring azkue source reads the public Campo & Ochandiano ProcesoSeleccion/GetActivos listing, filters strictly by the published subtitle token Azkue so other clients on the shared portal are excluded, parses title, reference, deadline and attached call documents, and verifies PDF bases by SHA-256. On 2026-12-29 the provider API returned 41 active published offers, none identifying Azkue, so it imports zero calls; no current opening is inferred. The 2009-2024 historical processes remain verified inventory evidence only, not catalogue calls. Partial coverage: offers removed from the active provider list, calls advertised only in newspapers, lansarean.eus or other channels, and historical archive documents are not discovered by the scraper."
+    },
+    "sourceIds": [
+      "azkue"
+    ],
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "institution-biscaytik",
