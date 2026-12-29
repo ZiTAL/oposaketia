@@ -3463,8 +3463,8 @@
     "territory": "Euskadi",
     "province": "Bizkaia",
     "reportLine": 33,
-    "status": "pending",
-    "note": "Garbikerren enplegu-atari ofiziala identifikatu da, baina zuzeneko kontsultak giza egiaztapeneko orria itzuli du (HTTP 200). BOPVko kontu-auditoriak erakundea eta hautaketa-prozesuen gardentasun-ataria berresten ditu; ez da deialdi zehatzik bere hautaketa-agiriekin batera zuzenean egiaztatu. Zuzeneko estaldura berrikusteko dago.",
+    "status": "connected-partial",
+    "note": "Garbikerren enplegu-atari ofizialak eta prozesu aktibo/finalizatuen zerrendek nabigatzaile-buruko User-Agentarekin HTTP 200 eta TLS egiaztatuz erantzuten dute; 2026-12-29an prozesu aktiborik ez zegoen eta bost amaitu ziren 2026ko prozesu beren hautaketa-irizpideen PDFekin egiaztatu ziren. `garbiker` scraper errepikagarria erregistratuta dago. Estaldura partziala da: zerrendan argitaratzen ez diren deialdiak eta kanpoko atarietako xehetasunak ez dira estaltzen.",
     "officialWebsiteUrl": "https://garbiker.bizkaia.eus/es/empleo",
     "employmentPageReview": {
       "url": "https://garbiker.bizkaia.eus/es/empleo",
@@ -3480,16 +3480,183 @@
       "note": "The official Garbiker employment page and completed-process page are indexed with selection-criteria links, but direct HTTPS GETs to the employment, active, completed and robots.txt URLs returned HTTP 200 human-verification HTML instead of the published content. The official 2025 BOPV audit PDF was directly downloaded with verified TLS; it identifies Garbiker as a Bizkaia public company and records Garbiker's statement that selection-process information is published in its transparency portal. The Euskadi public-procurement record for outsourced staff selection was also directly accessible, but is a service contract, not a staff call. Indexed content was not treated as a directly verified call or document. No scraper, call, requirement, deadline or syllabus was added; the access limit does not prove vacancy absence or complete employment coverage."
     },
     "recordEvidence": {
-      "auditedAt": "2026-12-03T04:06:42.403Z",
-      "calls": 0,
-      "sourceIds": [],
-      "matching": "Normalized organization name; it can identify a publishing body rather than each contractual employer in joint calls. Partial presence only, not complete coverage."
+      "auditedAt": "2026-12-29T13:15:43.000Z",
+      "calls": 5,
+      "sourceIds": ["garbiker"],
+      "matching": "Normalized organization name; local audit of the 5 closed calls extracted from the official Garbiker finalized listing. Presence proves partial coverage only, not complete live-employment coverage."
     },
     "directoryReview": {
       "sourceUrl": "https://opendata.euskadi.eus/contenidos/ds_localizaciones/sector_publico_cae_y_entidades/opendata/sector-publico.json",
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "garbiker"
+    ],
+    "checkedAt": "2026-12-29",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-listing-connected-partial",
+      "officialEmploymentUrl": "https://garbiker.bizkaia.eus/es/empleo",
+      "officialEmploymentSha256": "de2b600150fdec65752646e8394d9086c13b794f676c1cf9c3ee00d794dbb360",
+      "activeProcessesUrl": "https://garbiker.bizkaia.eus/es/procesos-activos",
+      "activeProcessesSha256": "95ace8124397bc9893a63fb7b1bb0de33caf6c9bb002c3acd236c53dcbb0e276",
+      "activeProcessCount": 0,
+      "activeProcessStatement": "Actualmente no hay información a mostrar.",
+      "finalizedProcessesUrl": "https://garbiker.bizkaia.eus/es/procesos-finalizados",
+      "finalizedProcessesSha256": "9573da01b67f63d87d772c6561dff2984f240b924cccfa3a970291481db8c49d",
+      "finalizedProcessCount": 5,
+      "transparencyUrl": "https://gardentasuna.bizkaia.eus/es/web/garbiker/ambito?urlTitle=giza-baliabideak",
+      "transparencySha256": "6ce684ed5babb478534ce65621142d906ee55e393512dd080e72001686348280",
+      "transparencyOpenOfferStatement": "En la actualidad no tenemos ningún proceso abierto de oferta de empleo.",
+      "robotsUrl": "https://garbiker.bizkaia.eus/robots.txt",
+      "robotsSha256": "99934451d7ab00fa6e0e98890c9a29a54a8637cfaeeba584f1ced44f6069565d",
+      "robotsResult": "HTTP 200; permite /es/empleo, /es/procesos-activos, /es/procesos-finalizados y /documents/...; sólo excluye /es/login, /eu/login, /es/prueba, /eu/prueba, /es/novedades, /eu/berritasunak, /es/novedades-detalle, /eu/berritasunaren-azalpena, /es/talleres-didacticos y /eu/tailer-didaktikoak.",
+      "accessNote": "Con User-Agent de navegador, las páginas y robots.txt respondieron HTTP 200 con contenido real y TLS verificado; con User-Agent undici devuelven HTML de verificación humana. Los hashes son snapshots porque Liferay incluye tokens que varían entre peticiones.",
+      "historicalCalls": [
+        {
+          "title": "Oficial/a de mantenimiento de flota/maquinaria (2 plazas)",
+          "reference": "7279",
+          "places": 2,
+          "status": "Cerrada",
+          "deadline": null,
+          "enrollmentUrl": "https://www.campo-ochandiano.com/ofertas/detail/135450",
+          "documents": [
+            {
+              "title": "Oficial/a de mantenimiento de flota/maquinaria (2 plazas) - Procedimiento y criterios de selección",
+              "url": "https://garbiker.bizkaia.eus/documents/1391228/28299482/7279%20-%20Oficial-a%20Mantenimiento%20Flota-Maquinaria%20-%20procedimiento%20y%20criterios%20de%20seleccion",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 270360,
+              "pages": 4,
+              "sha256": "333c4bfb01dfa4560c572c3a028325857513c8f59499cac1cfb13a08e20c95b7"
+            }
+          ],
+          "requirements": [
+            "Formación mínima de CFGM y/o CFGS vinculada con mantenimiento y reparación de vehículos y/u otras titulaciones de nivel asimilable.",
+            "Experiencia profesional en trabajos de mantenimiento y reparación de vehículos y/o maquinaria o instalaciones.",
+            "Carnet de conducir tipo CE.",
+            "Se valora experiencia de 3 meses en Garbiker y euskera desde B1."
+          ],
+          "note": "Proceso finalizado verificado en el listado oficial y en el PDF de procedimiento (referencia 7279). Incluye generación de bolsa de trabajo; el listado y las bases enlazadas no publican fecha de cierre."
+        },
+        {
+          "title": "Oficiales/as y operarios/as",
+          "reference": "7257",
+          "places": null,
+          "status": "Cerrada",
+          "deadline": null,
+          "enrollmentUrl": "https://www.campo-ochandiano.com/ofertas/detail/135422",
+          "documents": [
+            {
+              "title": "Oficiales-as - Procedimiento y criterios de selección",
+              "url": "https://garbiker.bizkaia.eus/documents/1391228/27944403/Oficiales-as%20-%20Procedimiento%20y%20criterios%20de%20seleccion",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 279253,
+              "pages": 4,
+              "sha256": "0be2333c68526d2f9ada808b9b6085a2b09fcacbcb0f7610b157eb13e0f72cd9"
+            },
+            {
+              "title": "Operarios-as - Procedimiento y criterios de seleccion",
+              "url": "https://garbiker.bizkaia.eus/documents/1391228/27944403/Operarios-as%20-%20Procedimiento%20y%20criterios%20de%20seleccion",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 285823,
+              "pages": 5,
+              "sha256": "9cd184cd3a5c84cccae63e7ecec4ab2fb20f8a8e7d2f1435139093c86de719d8"
+            }
+          ],
+          "requirements": [
+            "Oficiales/as (conductores/as y maquinistas): enseñanza mínima obligatoria, carnet de conducir C y/o CE y CAP en vigor o con posibilidad de renovación; se valora euskera desde B1.",
+            "Operarios/as: enseñanza mínima obligatoria y trayectoria profesional adecuada; se valora carnet B y euskera desde B1."
+          ],
+          "note": "Proceso finalizado verificado en el listado oficial con dos PDF de criterios separados (referencia 7257) para Oficiales/as y Operarios/as. Ambos contemplan generación de bolsa de trabajo; no se publica número de plazas ni fecha de cierre en el listado o las bases enlazadas."
+        },
+        {
+          "title": "Auxiliar administrativo/a",
+          "reference": "7255",
+          "places": 1,
+          "status": "Cerrada",
+          "deadline": null,
+          "enrollmentUrl": "https://www.campo-ochandiano.com/ofertas/detail/135420",
+          "documents": [
+            {
+              "title": "Auxiliar Administrativo-a - Procedimiento y criterios de selección",
+              "url": "https://garbiker.bizkaia.eus/documents/1391228/27944405/Auxiliar%20Administrativo-a%20-%20Procedimiento%20y%20criterios%20de%20seleccion",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 264914,
+              "pages": 4,
+              "sha256": "336f66342c8111831443b07d4ea9e52e023c8137cfa685e7e8943ee0f79794e1"
+            }
+          ],
+          "requirements": [
+            "Formación mínima de Bachiller y/o CFGM y/o CFGS u otras titulaciones equivalentes.",
+            "Experiencia profesional mínima de 5 años en trabajos administrativos.",
+            "Perfil lingüístico B2 de euskera mediante certificado oficial o nivel equivalente acreditable."
+          ],
+          "note": "Proceso finalizado verificado en el listado oficial y en el PDF de procedimiento (referencia 7255). Las bases declaran una plaza y bolsa de trabajo; no se publica fecha de cierre."
+        },
+        {
+          "title": "(2 plazas) Oficial/a de mantenimiento de flota/maquinaria",
+          "reference": "7256",
+          "places": 2,
+          "status": "Cerrada",
+          "deadline": null,
+          "enrollmentUrl": "https://www.campo-ochandiano.com/ofertas/detail/135421",
+          "documents": [
+            {
+              "title": "Oficial-a Mantenimiento Flota-Maquinaria - Procedimiento y criterios de selección",
+              "url": "https://garbiker.bizkaia.eus/documents/1391228/27944407/Oficial-a%20Mantenimiento%20Flota-Maquinaria%20-%20Procedimiento%20y%20criterios%20de%20seleccion",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 268626,
+              "pages": 4,
+              "sha256": "aff88ace388cf484b868c8bacbc7dd35bb220bc1800dcb3298aae3234e47c8f0"
+            }
+          ],
+          "requirements": [
+            "Formación de CFGM y/o CFGS vinculada con mantenimiento y reparación de vehículos y/u otras titulaciones afines.",
+            "Experiencia profesional mínima de 5 años en mantenimiento y reparación de vehículos industriales.",
+            "Carnet de conducir tipo CE y CAP en vigor o con posibilidad de renovación.",
+            "Se valora experiencia de 3 meses en Garbiker y euskera desde B1."
+          ],
+          "note": "Proceso finalizado verificado en el listado oficial (referencia 7256); la documentación generada incluye una Resolución de desistimiento. No se publica fecha de cierre en el listado ni en las bases enlazadas."
+        },
+        {
+          "title": "Responsable de instalaciones y PRL",
+          "reference": "7254",
+          "places": 1,
+          "status": "Cerrada",
+          "deadline": null,
+          "enrollmentUrl": "https://www.campo-ochandiano.com/ofertas/detail/135419",
+          "documents": [
+            {
+              "title": "Responsable Instalaciones y PRL - Procedimiento y criterios de selección",
+              "url": "https://garbiker.bizkaia.eus/documents/1391228/27944409/Responsable%20Instalaciones%20y%20PRL%20-%20Procedimiento%20y%20criterios%20de%20seleccion",
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "bytes": 268543,
+              "pages": 4,
+              "sha256": "fba0386c9e6b1519802e96acbcb9e5c2f66c50362e02221ef0e62511efc80315"
+            }
+          ],
+          "requirements": [
+            "Formación universitaria media o superior de índole técnica.",
+            "Experiencia profesional mínima de 5 años en funciones similares en sectores de servicios.",
+            "Formación mínima de Técnica/o Básica/o en Prevención de Riesgos Laborales.",
+            "Perfil lingüístico B2 de euskera mediante certificado oficial o nivel equivalente acreditable."
+          ],
+          "note": "Proceso finalizado verificado en el listado oficial y en el PDF de procedimiento (referencia 7254). Las bases declaran una plaza y bolsa de trabajo; no se publica fecha de cierre."
+        }
+      ],
+      "verifiedDocumentCount": 6,
+      "scraper": "scripts/scrapers/garbiker.ts",
+      "registration": "scripts/recurring-sources.ts",
+      "tests": "tests/garbiker.test.ts",
+      "note": "The previously missed reusable listing is Garbiker's own official active and finalized selection-process pages, now directly accessible with a browser User-Agent. The new recurring garbiker source reads both pages, extracts each process title, explicit place counts in the title, and official procedure-and-selection-criteria PDFs, and uses the linked Campo & Ochandiano enrollment URL only as metadata/identity; generated phase and result documents are excluded. It verifies active-process PDFs by SHA-256; finalized historical PDFs remain linked without automatic revalidation. On 2026-12-29 the active listing was empty and the finalized listing exposed five closed 2026 processes with six verified official PDFs, with no deadline published in the listing or linked bases. Partial coverage: processes not published in these lists, press-only calls, and details behind Campo & Ochandiano offer pages are not discovered."
     }
   },
   {
