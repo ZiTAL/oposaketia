@@ -10867,7 +10867,7 @@
     "province": null,
     "reportLine": 85,
     "status": "pending",
-    "note": "Espetxe Erakundeen hautaketa-prozesuen atari ofiziala egiaztatu da. Aztertutako 2026ko Estatuko deialdiak ez du EAEri esleitutako lanposturik zehazten; Euskadiko estaldura egiaztatzeko dago.",
+    "note": "2026-12-29ko estaldura-jarraipenean Espetxe Erakundeen hautaketa-atari ofiziala, IPSko Convocatorias Abiertas bilaketa eta 2026ko abenduko lau deialdi irekien BOE agiriak berrikusi dira. Deialdi nazional horiek ez dute Araba, Bizkaia edo Gipuzkoako destinorik esleitzen; IPSren robots.txt fitxategiak HTTP 403 itzultzen du eta ez da Euskadiri egotz dakiokeen deialdirik edo scraper berririk gehitu. pending egoerak ez du lanposturik eza frogatzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -10882,9 +10882,9 @@
     },
     "employmentPageReview": {
       "url": "https://www.institucionpenitenciaria.es/es/web/home/administracion-penitenciaria/recursos-humanos/procesos-selectivos",
-      "status": "official-source-verified-no-euskadi-assignment-in-reviewed-call",
-      "checkedAt": "2026-12-22",
-      "sourceSha256": "95deb67f78812c50bd3711dcc1f572dcc305912ac2ce65f7ff64170c74eb3ef7",
+      "status": "official-source-verified-ips-open-calls-no-euskadi-assignment",
+      "checkedAt": "2026-12-29",
+      "sourceSha256": "fb632e1d1e3f4650d4a03d1540ac9726b8056379e51b7d0e001df29e831afa61",
       "reviewedCallUrl": "https://www.institucionpenitenciaria.es/es/web/home/administracion-penitenciaria/recursos-humanos/cuerpo-de-ayudantes",
       "reviewedCallSha256": "96915864afa56a3cbbef68b3a54adf7d6171d598d2c4bb485dcc05089e211bd5",
       "officialBasesUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13226",
@@ -10892,15 +10892,36 @@
       "robotsUrl": "https://www.institucionpenitenciaria.es/robots.txt",
       "robotsSha256": "1a64ba72fb329dda8e1b4cada84d07776d28b86e3a4fc4df7e4d6688195b77bf",
       "ministrySourceUrl": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/",
+      "ipsOpenCallsUrl": "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+      "ipsOpenCallsSearch": "INSTITUCIONES PENITENCIARIAS",
+      "ipsOpenCallsCount": 4,
+      "ipsOpenCallsSha256": "98b3ac5a43d5d51791f8d23030175c16b81e902f85e9fdbfa6dd3ad2d457e9c1",
+      "ipsOpenCallsDocumentUrl": "https://ips.redsara.es/IPSC/secure/descargarDocumento?ent=Convocatorias&id=11107985",
+      "ipsOpenCallsDocumentSha256": "bb8dd44271cce773329f5b15b012085ab03466518925d6b4f2aef1b7d18fc7da",
+      "ipsRobotsUrl": "https://ips.redsara.es/robots.txt",
+      "ipsRobotsHttpStatus": 403,
+      "ipsRobotsSha256": "95181c707db4694bd210ef3eb19c17113e36c076c15546049cb433690bf423ab",
+      "boeRobotsUrl": "https://www.boe.es/robots.txt",
+      "boeRobotsSha256": "950341b32864854fac36fee76b19516ca37d174cdf601f5336ab5e4da17c0a74",
       "additionalReviewedCallUrls": [
         "https://www.institucionpenitenciaria.es/documents/20126/1437148/Bases+convocatoria+C.+FACULTATIVO+OEP+2026.pdf/5b526f0e-e483-71a3-e501-bda77ea37089",
-        "https://www.institucionpenitenciaria.es/documents/20126/1436962/CONVOCATORIA+CUERPO+DE+ENFERMEROS+OEP+2026.pdf/4862c39c-05e0-eac5-2ea7-6e1cba4ef7f4"
+        "https://www.institucionpenitenciaria.es/documents/20126/1436962/CONVOCATORIA+CUERPO+DE+ENFERMEROS+OEP+2026.pdf/4862c39c-05e0-eac5-2ea7-6e1cba4ef7f4",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-26508",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-26507",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-26123",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-26122",
+        "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-14786"
       ],
       "additionalReviewedCallSha256": [
         "93c62b8e8d0bd7dc5c935d3571d00b5ff8ded56f9576a584ccf3644f9f1308c9",
-        "bfd2f203b7ac977d67cee06a77e99f74c0d9041974e641abe9013cc5a6f091e7"
+        "bfd2f203b7ac977d67cee06a77e99f74c0d9041974e641abe9013cc5a6f091e7",
+        "49d76a7527a061bab821d85a365c1128d146f5b5cce9dc5eff555a8ac3377c43",
+        "30d93a5b304bcc33ec80132f529279b6b065f92fa8179185e8ab69a183d9525e",
+        "207139f1cc4413f7660fe565a88fc51c0978f3378f0a023789a23bcf5917d8c0",
+        "816253b41a3cceaabcceed4b4b2981682bc628604a186db8bc095deddd11a345",
+        "6d51f95e66d5103f8d95f4259c3e9c63ccb242f57f570e9f268f6a281859ef60"
       ],
-      "note": "The Secretariat's official selection-process index links separate corps pages and says calls are published in the BOE. The index and corps pages returned HTTP 200 over certificate-validated HTTPS using the configured CA bundle. The prior review verified the 14 June 2026 Ayudantes public-access call, BOE-A-2026-13226, which offers 1,050 places without assigning any to Euskadi. This follow-up found 2026 public-access calls for the Cuerpo Facultativo de Sanidad Penitenciaria and Cuerpo de Enfermeros on their corps pages; both linked official BOE call PDFs returned HTTP 200 and contain the bases, but neither assigns places to Euskadi. The Ministry of the Interior's parallel corps index still returned HTTP 403 to direct HTTPS GET. The Secretariat's reusable index covers future nationwide calls, but the reviewed calls do not support Euskadi-specific records or a regional discovery scraper. This is a review of the index and examples, not proof of vacancy absence or complete penitentiary recruitment coverage."
+      "note": "Coverage follow-up on 2026-12-29: the Secretariat's official selection-process index and its corps pages (Ayudantes, Especial, Superior de Técnicos, Facultativo de Sanidad Penitenciaria, Enfermeros and Personal laboral) returned HTTP 200 over certificate-validated HTTPS. Liferay p_auth tokens change between requests, so the recorded HTML SHA-256 values are snapshots; the Secretariat robots.txt returned HTTP 200 and allows User-agent: *. The prior review's verified 2026 Ayudantes, Facultativo de Sanidad Penitenciaria and Enfermeros calls remain unchanged and assign no Euskadi places. A previously missed official Inscripción de Pruebas Selectivas open-calls search, POST search=INSTITUCIONES PENITENCIARIAS, returned four open calls for Ministerio del Interior / Secretaría General de Instituciones Penitenciarias: Cuerpo Especial de Instituciones Penitenciarias access-free 126 places and internal-promotion 159 places, both ending 20/01/2027; Cuerpo Superior de Técnicos de Instituciones Penitenciarias access-free 46 places and internal-promotion 54 places, both ending 13/01/2027. The first row links a one-page instructions PDF; the other three rows show no documents. The IPS robots.txt URL returned HTTP 403 and IPS session identifiers change between requests; no challenge was bypassed. The four open calls were verified in the official BOE: BOE-A-2026-26508 (Resolution 16 December 2026, published 18 December, 126 access-free places), BOE-A-2026-26507 (Resolution 15 December 2026, published 18 December, 159 internal-promotion places), BOE-A-2026-26123 (Resolution 8 December 2026, published 12 December, 46 access-free places) and BOE-A-2026-26122 (Resolution 8 December 2026, published 12 December, 54 internal-promotion places). All four BOE pages returned HTTP 200 and set a relative 20-working-day application window from the day after publication without assigning any Araba, Bizkaia, Gipuzkoa or Euskadi destination; the only Vizcaya/Bilbao mentions are part of the BBVA bank name. The Secretariat's Cuerpo Especial page had not yet posted the December 2026 calls, while the Cuerpo Superior de Técnicos page linked its two calls. The 3 July 2026 personal-laboral call BOE-A-2026-14786 includes SGIP destination rows but none in Araba, Bizkaia or Gipuzkoa; its Bizkaia/Gipuzkoa rows belong to Guardia Civil commands, not SGIP. The Ministry of the Interior's parallel corps index still returned HTTP 403 Cloudflare. No Euskadi-attributable Instituciones Penitenciarias call or official bases were verified. No recurring scraper, test, source registration or catalogue record was added: the IPS listing returns HTTP 403 for robots.txt, the available calls are nationwide without Euskadi allocation, and the Secretariat's corps pages do not currently index all new calls. This is a review of the official listing and examples, not proof of vacancy absence or complete penitentiary recruitment coverage."
     }
   },
   {
