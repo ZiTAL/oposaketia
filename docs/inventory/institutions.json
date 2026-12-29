@@ -2500,7 +2500,7 @@
     "province": "Araba / Álava",
     "reportLine": 31,
     "status": "pending",
-    "note": "Arabako Foru Suhiltzaileak erakunde autonomoaren enplegu-atari ofiziala egiaztatu da. 2026ko enplegu publikoaren eskaintzak 12 sarjentu-plaza jasotzen ditu, horietatik 3 txanda irekikoak; ez da izena emateko deialdia. Sarjentu-prozesuaren oinarriak zirriborro hutsak dira; hiru buru gainbegiraleen deialdia karrerako funtzionarioentzako zerbitzu-eginkizuna da. 2022ko suhiltzaile-deialdi bateratu historikoak ez du gaurko izen-emate irekirik frogatzen. Zuzeneko estaldura partzialki berrikusita dago.",
+    "note": "Arabako Foru Suhiltzaileak erakunde autonomoaren enplegu-ataria eta Araba/Euskadi iturri ofizialak 2026-12-29an berrikusi dira. Atariak 2027ko telelan-eskaerako barne-deialdia (2026-12-31ra arte) eta bomberoen dei-zerrendaren indarraldia erakusten ditu; ez da kanpoko hautaketa-deialdi irekirik. 2026ko enplegu publikoaren eskaintzak 12 sarjentu-plaza ditu (3 txanda irekian, 9 barne-sustapenean), baina ez du izen-emate-eperik irekitzen. `araba` eta `euskadi` scraper erregistratuek etorkizuneko deialdiak aurkitu ditzakete beren zerrenda ofizialetatik; ez da scraper berririk gehitu. Estaldura partziala da.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -2526,6 +2526,105 @@
       "offer2026Url": "https://www.araba.eus/botha/Boletines/2026/133/2026_133_03249_C.pdf",
       "restrictedListProcedureUrl": "https://www.araba.eus/botha/Boletines/2026/077/2026_077_01983_C.pdf",
       "note": "Atari ofiziala eta aurretik aipatutako PDFak egiaztatu dira. BOTHA 133/2026ko 703/2026 Erabakiak 12 sarjentu-plazako enplegu publikoaren eskaintza onartu du: 3 txanda irekian eta 9 barne-sustapenean. Eskaintzak ez du izena emateko eperik irekitzen. Atariak sarjentu-prozesurako oinarrien zirriborroak balio juridikorik ez duela espresuki dio; ez da behin betiko deialdi gisa hartu. BOTHA 77/2026ko suhiltzaileen poltsak eratzeko prozedura lehendik dauden kontratazio-zerrendetako kideentzat bakarrik da. 2026ko ekainaren 1eko hiru buru gainbegiraleen deialdiko oinarriak zerbitzu-eginkizunetarako dira eta erakundeko karrerako funtzionario aktiboak bakarrik onartzen dituzte. Atariak 2022ko EAEko suhiltzaile-deialdi bateratuaren PDF ofiziala ere lotzen du, baina prozesu historikoa da. Ez da gaurko kanpoko deialdi irekirik egiaztatu; atariak etorkizunean argitaratuko dituen deialdien estaldura ez dago bermatuta. Ez da scraper-rik edo katalogo-fitxarik gehitu."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-portal-rechecked-internal-telework-and-list-notices-reusable-regional-listings-already-covered",
+      "officialSourceUrl": "https://suhiltzaileak.araba.eus/es/portal-de-empleo",
+      "officialSourceSnapshotSha256": "70a92a2203d8606a6b567edf115226458454afa0f6ede0e3587ff2221803149b",
+      "robotsUrl": "https://suhiltzaileak.araba.eus/robots.txt",
+      "robotsSha256": "5d73414762865d4cbb35d52f5673a3b798226bac8b9c3d01f4f0f0921d34e911",
+      "portalSnapshotNote": "Liferay tokens change between requests, so the HTML SHA-256 is a snapshot. The portal remains the institution's official employment publication page; reviewed paths and documents are allowed by robots.txt.",
+      "teleworkCall2027": {
+        "url": "https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/convcocatoria-2027-teletrabajo-firmado-pdf",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 678798,
+        "pages": 15,
+        "sha256": "2a7d6a33cc0f5ed4902c8488f91c16779197943e8316bac443d0cfe4b320f1aa",
+        "signedDate": "2026-12-15",
+        "deadline": "2026-12-31",
+        "title": "Convocatoria 2027 teletrabajo personal oficina / Urrutiko lana egiteko 2027. urterako deialdia",
+        "note": "Resolution 2026/65/S010102 approves the 2027 telework request call for non-operational office staff and sets 31 December 2026 as the request deadline. It is an internal work-arrangement call, not a public employment selection or vacancy call. The deadline is still open on 2026-12-29, but this is not counted as a public selection call."
+      },
+      "bomberCallingListResolution2026": {
+        "url": "https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/rg-aprobacion-lista-llamamiento-bombero-fdo-1-pdf",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 282167,
+        "pages": 4,
+        "sha256": "ee148dd04a07867db6c792bcfea8e5d86d8eaad39fa91a976cc89c9b55862979",
+        "signedDate": "2026-10-05",
+        "informationNoteUrl": "https://suhiltzaileak.araba.eus/documents/d/suhiltzaileak/nota-informativa-entrada-en-vigor-lista-llamamientos",
+        "informationNoteBytes": 39266,
+        "informationNotePages": 1,
+        "informationNoteSha256": "5e54a656e1fa9a61e286d268269346b27456807cc11cdafeb85588711e175f9b",
+        "note": "Resolution 2026/434 approves the constitution and entry into force of the calling list for category bombero/a (positions bombero/a-conductor/a); the information note records that availability declarations are now required. It is not a new selection call. The training list remains pending publication before the Arkaute training call."
+      },
+      "offer2026": {
+        "url": "https://www.araba.eus/botha/Boletines/2026/133/2026_133_03249_C.pdf",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 164893,
+        "pages": 3,
+        "sha256": "54dd8b55bbdde438e4d87d08d875ca0f61f957ace9c410f2ff5aedc165bf8d01",
+        "publishedDate": "2026-11-18",
+        "gazette": "BOTHA no. 133",
+        "agreement": "Acuerdo 703/2026, de 27 de octubre",
+        "note": "Approves the 2026 public employment offer of Arabako Foru Suhiltzaileak-Bomberos Forales de Álava: 12 sergeant posts (3 turno libre, 9 promoción interna). It opens no application period."
+      },
+      "restrictedListProcedure2026": {
+        "url": "https://www.araba.eus/botha/Boletines/2026/077/2026_077_01983_C.pdf",
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "bytes": 153847,
+        "pages": 3,
+        "sha256": "0f1800d75b5effded5b06bd63381590a8a2528561b9fc9558bfc7e971a04aaa8",
+        "publishedDate": "2026-07-08",
+        "gazette": "BOTHA no. 77",
+        "note": "Resolución de Gerencia 2026/269 of 21 June 2026 approves the procedure to constitute the calling and training pools for category bombero. It is limited to people already on the organism's contracting list or the former joint Gipuzkoa-Araba list; it is not open to the general public."
+      },
+      "arabaProvincialListing": {
+        "url": "https://enplegupublikoa.araba.eus/es/sector-publico-foral",
+        "httpStatus": 200,
+        "bytes": 173247,
+        "sha256": "db87248719e27c6e6bd4633cedf671ef8933eb5fb4c46b74d6fe845079677ff8",
+        "robotsUrl": "https://enplegupublikoa.araba.eus/robots.txt",
+        "robotsSha256": "d87ca79460c1845980ba304c6264c247cfcdafb059ee47c443acb15b1b90f728",
+        "noticeTitle": "Aprobar la Oferta de Empleo Público del Organismo Autónomo Bomberos Forales de Álava para el 2026",
+        "noticeUrl": "https://enplegupublikoa.araba.eus/es/-/aprobar-la-oferta-de-empleo-publico-del-organismo-autonomo-bomberos-forales-de-alava-2026?p_l_back_url=%2Fes%2Fsector-publico-foral",
+        "noticeHttpStatus": 200,
+        "noticeBytes": 102285,
+        "noticeSha256": "a76f026ec04b40023ec218ef40c6d9e84a5cfc85b8844d77bed62a1ebdac09fb",
+        "publishedDate": "2026-11-19",
+        "organization": "Bomberos y Bomberas Forales de Álava",
+        "linkedOfficialDocumentUrl": "https://www.araba.eus/botha/Boletines/2026/133/2026_133_03249_C.pdf",
+        "note": "The dated public notice on Álava's official provincial employment listing links to the BOTHA 133/2026 offer. The existing registered 'araba' recurring scraper reads this sector-publico-foral listing and parses dated notices, so future Bomberos Forales calls published there are discoverable without code changes."
+      },
+      "euskadiOpenDataFeed": {
+        "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "httpStatus": 200,
+        "bytes": 12400756,
+        "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "records": 9377,
+        "matches": [
+          {
+            "documentName": "Convocatoria para el ingreso como funcionario/a de carrera en la escala de administración especial, clase servicio de prevención y extinción de incendios, subescala operativa, categoría de bombero/a",
+            "rrhhSponsor": "BOMBEROS FORALES DE ÁLAVA",
+            "startDate": "2017-03-15",
+            "endDate": "2017-04-25",
+            "vacancies": "94",
+            "physicalUrl": "https://www.ivap.euskadi.eus/webivap00-a2enpleg/es/contenidos/empleo_publico/suhiltzaileak_araba/es_def/index.shtml",
+            "note": "One historical 2017 record only; not current and outside the scraper's date window. Its bases were not re-verified in this follow-up."
+          }
+        ],
+        "note": "The official Euskadi open-data JSON contains one historical 2017 Bomberos Forales call and no current record. The existing registered 'euskadi' recurring scraper consumes this feed, applies its date window and would discover future Bomberos Forales calls published there without code changes."
+      },
+      "verifiedCurrentPublicSelectionCallCount": 0,
+      "reusableListingFound": true,
+      "reusableListingNote": "Two reusable official listings are already covered by registered scrapers: 'araba' for the dated Álava provincial listing and 'euskadi' for the Euskadi public-employment open-data feed. The institution's own portal is an official publication page, but its current documents are undated in the listing structure and the new entry is an internal telework call plus a list resolution, not an external selection call. No new scraper, focused test, recurring-source registration or catalogue record was added; calls published only on the institution's own portal without a dated listing record remain outside automated coverage.",
+      "accessNote": "On 2026-12-29 all requests used verified HTTPS and TLS validation was not disabled. The portal, robots.txt, linked PDFs, provincial listing and open-data feed returned HTTP 200. The portal's Liferay tokens change between requests, so its HTML SHA-256 is a snapshot; PDF and JSON hashes are exact downloads. The reviewed portal and provincial listing paths are allowed by their robots.txt rules.",
+      "note": "Reviewed on 2026-12-29. The official portal now shows a new 2027 telework-resolution call open until 2026-12-31 for non-operational office staff (15-page signed PDF, SHA-256 2a7d6a33...), a resolved calling list for bombero/a (resolution signed 2026-10-05, SHA-256 ee148dd0...), and the same 2026 sergeant offer (12 posts, no application period), draft bases, internal supervisor call and historical 2022 joint call. The new telework call is an internal work arrangement, not a public selection call; the list resolution is not a new call. No current external public selection call with final bases was verified. Material new reusable-source evidence: the dated 2026-11-19 Bomberos Forales notice on Álava's sector-publico-foral listing links to BOTHA 133/2026, and is already covered by the registered 'araba' scraper; the official Euskadi open-data feed (9,377 records) contains one historical 2017 Bomberos Forales call and is already covered by the registered 'euskadi' scraper, which will discover future calls in its date window. No new scraper, test, registration or catalogue record was added. Status remains pending; this does not establish vacancy absence or complete employment coverage."
     }
   },
   {
