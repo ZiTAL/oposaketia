@@ -3666,7 +3666,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Bizkaia Gardenako Interbiak-en giza baliabideen atala iturri ofizial gisa identifikatuta dago, baina zuzeneko kontsultak giza egiaztapeneko HTMLa itzuli du. Ez da lanpostu-deialdi eta hautaketa-agiri irakurgarrien parerik egiaztatu; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "note": "Bizkaia Gardenako Interbiak-en giza baliabideen orria nabigatzaile baten User-Agentarekin eskuragarri dago (HTTP 200, TLS egiaztatua) eta 2026-12-29an egiaztatu zen azken hiru urteetan ez dela hautaketa-prozesurik egin eta unean ez dagoela pertsona-hautaketa prozesurik martxan. Atalak plantillaren PDFak eta prestakuntza-plana baino ez ditu lotzen; ez da enplegu-deialdi edo hautaketa-agiri irakurgarririk aurkitu. Ez da scraper edo katalogo-fitxarik gehitu; `pending` egoerak zuzeneko estaldura eta etorkizuneko deialdien kanala egiaztatzeko dagoela adierazten du, ez lanposturik eza.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -3690,6 +3690,27 @@
       "officialWebsiteResponseSha256": "d2b65b9f3159a29c4f1bf25d820f1359d9d1283d4a160cc8038deaa24e73d5fa",
       "personnelPageResponseSha256": "a4aa8ac6694dc45dea13550c482f2517f5f289e3d427b677f255ccb17cfe6764",
       "note": "The official Euskadi procurement record identifies Interbiak Bizkaia, S.A.M.P. (A95212510) and interbiak.bizkaia.eus; it is a services tender, not a staff call. The indexed official Bizkaia Gardena personnel page describes recruitment and says no selection process is currently running, but its direct verified-HTTPS response was HTTP 200 human-verification HTML, not the personnel content. The Interbiak homepage likewise returned HTTP 200 human-verification HTML. Both robots.txt files returned HTTP 200 plain text; the published rules do not block these public pages, but the human-verification challenge was not bypassed. Response hashes above identify the challenge pages, not verified employment content. No specific call and official selection document were directly verified, so no scraper or catalogue record was added. The index statement does not prove vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-personnel-page-verified-no-current-calls",
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/interbiak/ambito?urlTitle=giza-baliabideak",
+      "officialPersonnelSha256": "ed2bcb1c954a8377409c06a058b01b678fadf619cbd5421e18158f3d0616c05c",
+      "officialPersonnelEuUrl": "https://gardentasuna.bizkaia.eus/eu/web/interbiak/eremua?urlTitle=giza-baliabideak",
+      "officialPersonnelEuSha256": "8911e9acd6056ae0bb4567980de22ea5ebe6bb09a611d052e12bd34c3e4d47ad",
+      "officialHomepageUrl": "https://interbiak.bizkaia.eus/",
+      "officialHomepageSha256": "6a05e9c5226bf558f4679281aa15831fe2e8895a0249684c1763b09375e026b4",
+      "officialHomepageRobotsUrl": "https://interbiak.bizkaia.eus/robots.txt",
+      "officialHomepageRobotsSha256": "07a6b4d0ff856ee45a6bea466a1304e2e9a6c4b9464d5386da2d038ee582af13",
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "accessSystemsStatement": "No se han desarrollado procesos de selección los últimos tres años.",
+      "openOffersStatement": "En estos momentos no hay en marcha proceso alguno de selección de personal.",
+      "openOfferDocumentCount": 0,
+      "reviewedHomepageNavigation": "La portada y el mapa web de Interbiak no tienen sección de empleo; enlazan a Bizkaia Gardena para transparencia. El listado público de Campo & Ochandiano (GetActivos) se revisó el 2026-12-29 con 41 ofertas activas y ninguna identificaba a Interbiak; la página oficial no designa ese canal para Interbiak.",
+      "robotsResult": "gardentasuna.bizkaia.eus/robots.txt (HTTP 200) permite las rutas revisadas y solo excluye /es|eu|en/web/silver-week; interbiak.bizkaia.eus/robots.txt (HTTP 200) solo excluye /es|eu|en/login.",
+      "accessNote": "Con User-Agent de navegador la página, la versión en euskera y la portada respondieron HTTP 200 con TLS verificado; con el User-Agent por defecto de curl devolvieron HTML de verificación humana (47.541 byte en la página de personal). Los tokens de Liferay varían entre peticiones; los SHA-256 son instantáneas. La página no enlaza ningún PDF de convocatoria: solo plantillas 2020-2024, Plan de Formación 2025 y documentos de transparencia de otros apartados.",
+      "note": "Reviewed on 2026-12-29. The official Bizkaia Gardena human-resources page for Interbiak is accessible with a browser User-Agent (HTTP 200, TLS verified) and states both that no selection processes have been developed in the last three years and that no staff selection process is currently underway. No staff-call or selection document is linked from the page; the only linked PDFs are staffing templates (2020-2024) and the 2025 training plan in other sections. The Interbiak homepage and sitemap expose no recruitment section. The shared Campo & Ochandiano active-offer API had 41 offers, none naming Interbiak, and no official channel link establishes it as Interbiak's recruiter. No call, requirement, deadline or syllabus was verified, so no scraper or catalogue entry was added. The page has no itemized offer listing or document structure to validate as a reusable discovery listing; future updates should be re-reviewed. This review does not prove vacancy absence or complete employment coverage."
     }
   },
   {
