@@ -166,13 +166,16 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 21,
-    "status": "pending",
-    "note": "IVAPen enplegu-atari ofizialak erakunde autonomoen OPE orokorra jasotzen du, baina ez da Emakunderi berariaz atxikitako sarbide irekiko plaza eta oinarrien pare egiaztatu. Emakunderen dirulaguntza-orriak ez dira enplegu-deialdiak. BOPVko 2025eko izendapen askeko prozesua karrerako funtzionarioentzat zen; zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "2026ko BOPVko izendapen askeko prozesu historikoa eta haren ebazpena egiaztatu dira; 2026-12-29ko jarraipenean BOPVren sumario ofizialen indizean oinarritutako `emakunde` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako. Estaldura partziala da: Administrazio Orokorraren OPE orokorrak eta BOPVn erakundearen izena ez daramaten deialdiak ez dira erakunde honi automatikoki esleitzen.",
     "websiteFromDirectory": "https://emakunde.euskadi.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/emakunde-instituto-vasco-de-la-mujer/web01-a2ogafin/es/",
     "websiteDirectoryName": "Emakunde-Instituto Vasco de la Mujer",
     "websiteDirectoryCheckedAt": "2026-11-20T13:59:14.548Z",
     "websiteDirectoryStatus": "verified",
+    "sourceIds": [
+      "emakunde"
+    ],
     "employmentDiscovery": {
       "status": "no-link-found",
       "checkedAt": "2026-11-19T08:26:50.204Z",
@@ -198,6 +201,118 @@
       "secondaryOfficialSourceUrl": "https://www.euskadi.eus/bopv2/datos/2025/11/2504758a.pdf",
       "note": "IVAPek 2026ko OPEa EAEko Administrazio Orokorraren eta erakunde autonomoen esparruan aurkezten du; orri orokorrak ez du Emakunderi esleitutako plaza zehatzik egiaztatzen. Emakunderen 'Subvenciones y convocatorias' orriak laguntzak, bekak eta sariak zerrendatzen ditu, ez langileen hautaketa. BOPV 216/2025eko 4758 ebazpen ofizialak 520010 kodeko, 114 dotazioko goi-kargudunaren idazkari lanpostuaren izendapen askeko prozesua jasotzen du; parte-hartzea baldintzak betetzen dituzten karrerako funtzionarioentzat zen eta 15 egun balioduneko epea zuen. Prozesu historiko hori ez da sarbide irekiko deialdi gisa inportatu. Berrikuspenak ez du deialdi guztien estaldura edo eskaintzarik eza frogatzen. BOPV 229/2026ko 5104 ebazpenaren I. eranskina ere zuzenean egiaztatu da (PDF, HTTP 200): 163 plaza ageri dira EAEko Administrazio Orokorraren eta erakunde autonomoen multzoan, baina ez dira erakundeka banatzen eta ez da Emakunde aipatzen. Akordioaren bosgarren puntuak dio geroagoko deialdiek zehaztuko dituztela prozedura eta sarbide-baldintzak; OPE hau ez da Emakunderi esleitutako deialdi edo oinarri gisa inportatu.",
       "latestOfficialSourceUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2605104a.pdf"
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "bopv-summary-listing-connected-no-current-call",
+      "officialSite": {
+        "homepageUrl": "https://www.emakunde.euskadi.eus/",
+        "homepageFinalUrl": "https://www.emakunde.euskadi.eus/hasiera/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 50220,
+        "homepageSha256": "e29bd6162a89a23998e7ff89d020d9c0d33afbd4b41c0f6fa6123e625fa352e4",
+        "transparencyUrl": "https://www.emakunde.euskadi.eus/informacion/transparencia-emakunde/webema01-contentemakunde/es/",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 173192,
+        "transparencySha256": "db8dc2725dd52c717454b8bcf84cf3420ff280c37d6ac5e2da8e8bc7527f28df",
+        "grantsUrl": "https://www.emakunde.euskadi.eus/informacion/relacion-de-subvenciones-de-emakunde/webema01-contentservi/es/",
+        "grantsHttpStatus": 200,
+        "grantsBytes": 180392,
+        "grantsSha256": "571ff6d8598d5a2db19b2b0086d866be5ee90dbf4f95cbe7611e677fcf22cffb",
+        "sitemapUrl": "https://www.emakunde.euskadi.eus/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 752,
+        "sitemapSha256": "c44f13d332a6f5ec9f4529f0ce67648ad245645be181e09584f76136c1864ec8",
+        "robotsUrl": "https://www.emakunde.euskadi.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 34189,
+        "robotsSha256": "583d2350cc498dcc1457eccb40693fe0d4c5b04c107bf16ea3cbba34087400e2",
+        "employmentListingUrls": 0,
+        "note": "Webgunea, gardentasun-orria, dirulaguntza-orria, sitemapa eta robots.txt berrikusi ziren. Sitemapak ez du enplegu, lanpostu-hutsen, hautaketa-prozesuen edo bolsen URLik. Dirulaguntza-orriak laguntzak, bekak eta sariak zerrendatzen ditu; ez dira langileen hautaketa-deialdiak. Ez dago erakundearen enplegu-zerrenda edo bilaketa atari propiorik."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.EMAKUNDE;cA:r01epd0138eb7a3ff01dd518b2674b188306d26df;p:Inter;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 151752,
+        "ivapQuerySha256": "fdd8d8e6a61b327047d005c0bf7337b2b6af0b086538b96b7c660f5755aba5e1",
+        "ivapQueryResult": "IVAPeko bilatzaileak \"Su búsqueda no ha obtenido ningún resultado\" itzuli zuen (0 fitxa); datarik gabeko kontsulta berak ere 0 fitxa eman zituen.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataEmakundeRecords": 0,
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap",
+          "gobierno-vasco"
+        ],
+        "note": "Dagoeneko erregistratutako euskadi scraperrak datu-multzo ofizial osoa irakurtzen du, baina 9.377 erregistroetan ez dago Emakunde aipatzen duenik. IVAPen kontsultek 0 fitxa eman dute. IVAPen eta Euskadiko enplegu publikoko atarien ope orokorrak Administrazio Orokorra eta erakunde autonomoak hartzen dituzte, baina ez dago Emakunderi esleitutako plaza eta oinarrien parerik egiaztatuta."
+      },
+      "bopvListing": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23900,
+        "calendarSha256": "1c9219aa760fc528a589c0069cc6e6438ca1e544719ad39df0b12a02b875b6bd",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "summaryIndexBytes": 37837,
+        "summaryIndexSha256": "9a4010639dd6eb2877c51d4f2b32c395986aceddd063598acab48e036a8de399",
+        "advancedSearchUrl": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2",
+        "recentBulletinsChecked": 62,
+        "recentRange": [
+          "2026-09-30",
+          "2026-12-29"
+        ],
+        "recentEmakundeCalls": 0,
+        "recentEmakundeNotices": 15,
+        "full2025BulletinsChecked": 252,
+        "full2026BulletinsChecked": 248,
+        "full2025EmakundeNotices": 62,
+        "full2026EmakundeNotices": 67,
+        "fullYearsEmakundeEmploymentCalls": 1,
+        "officialHistoricalNotices": [
+          {
+            "reference": "2025/04758",
+            "title": "RESOLUCIÓN de 17 de octubre de 2025, de la directora de Emakunde-Instituto Vasco de la Mujer, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretaria de alto cargo de la Dirección de Emakunde-Instituto Vasco de la Mujer.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/11/2504758a.shtml",
+            "httpStatus": 200,
+            "bytes": 40280,
+            "sha256": "d6e6c28c8765a6150fb5ea5f8c268799bea91857b298f2902640f87c93694416",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/11/2504758a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 152064,
+            "pdfSha256": "2cfe7b015a25bbd763357b5301fa4944d7105619b3d503fe96c0f6108937a798",
+            "role": "historical-restricted-call-already-reviewed"
+          },
+          {
+            "reference": "2026/00417",
+            "title": "RESOLUCIÓN de 30 de diciembre de 2025, de la directora de Emakunde-Instituto Vasco de la Mujer, por la que se declara desierta la convocatoria para la provisión, por el sistema de libre designación, de un puesto de trabajo vacante en Emakunde-Instituto Vasco de la Mujer.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/01/2600417a.shtml",
+            "httpStatus": 200,
+            "bytes": 32960,
+            "sha256": "14a5324708d8f3285c7977f8389fa73a65ffe524e2723a0f6910ba93c6fc13b5",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/01/2600417a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 126337,
+            "pdfSha256": "a530fc270cccd0f576454606cdace2c00c486bed22aa086c54cc51a568a1ea04",
+            "role": "historical-resolution-declares-call-vacant"
+          }
+        ],
+        "note": "2025eko 252 eta 2026ko 248 boletin-sumario ofizialak berrikusi ziren. Emakunde izenburuan duten 129 oharretatik (2025ean 62, 2026an 67) lau baino ez daude Autoridades y Personal atalean: 2025eko izendapena (2025/00839), 2025eko cesea (2025/03403), 2025eko izendapen askeko deialdi historikoa (2025/04758) eta 2026ko ebazpena deialdi hori desiertua dela deklaratzeko (2026/00417). Gainerako oharrak dirulaguntzak, bekak, sariak eta entitate kolaboratzailearen aitortzak dira, Otras Disposiciones atalean. 2026-09-30etik 2026-12-29ra bitarteko azken 90 egunetako 62 boletin-sumarioetan 15 Emakunde ohar daude, denak ez-enplegukoak; ez dago Emakunderen enplegu-deialdirik ez sarbide irekiko oposizio-deialdirik. BOPVren hileroko egutegiak eta sumarioak berrerabilgarriak dira etorkizuneko erakundearen berariazko deialdietarako."
+      },
+      "scraper": {
+        "id": "emakunde",
+        "file": "scripts/scrapers/emakunde.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/emakunde.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Scraperrak BOPVren hileroko egutegiak eta sumarioak irakurtzen ditu azken 90 egunetan, Autoridades y Personal ataleko Emakunde-Instituto Vasco de la Mujer / Instituto Vasco de la Mujer / Emakumearen Euskal Erakundea izenburua eta testua duten deialdiak bakarrik hautatzen ditu, izendapenak, ceseak, ebazpenak, emaitzak, bekak, premioak, dirulaguntzak, laguntzak, convenioak eta akatsen zuzenketak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu. Ez du plazo erlatiborik data absolutura bihurtzen ez eta baldintza, plaza-kopuru edo temaririk asmatzen. Ez ditu estaltzen 90 egunetatik kanpoko oharrak, Emakunderen webgunean edo beste kanal batzuetan bakarrik argitaratutakoak, ezta Administrazio Orokorraren OPE orokorrak ere (horietako deialdiek ez dute Emakunde izenburuan eta ez zaizkio erakunde honi esleitzen)."
+      },
+      "note": "2026-12-29ko estaldura-jarraipenean Emakunderen webgune ofiziala, gardentasun-orria, dirulaguntza-orria, sitemapa, robots.txt, IVAPen enplegu-ataria eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren. Ez zen enplegu-zerrenda propiorik, deialdi berririk ez Emakunderi esleitutako OPE orokor-ilararik aurkitu. IVAPen kontsultek 0 fitxa eman zuten eta datu irekietako 9.377 erregistroetan ez dago Emakunde aipatzen duenik. BOPVren 2025-2026ko 500 boletin-sumario ofizialak berrikusita, 2025eko izendapen askeko deialdi historiko bakarra dago eta 2026an haren ebazpena desiertua deklaratzen duena; azken 90 egunetan ez dago Emakunderen deialdirik. BOPVren sumario-egutegietatik abiatzen den `emakunde` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako, baina estaldura partziala da: OPE orokorrak eta beste kanal batzuetan bakarrik argitaratutako deialdiak ez dira automatikoki estaltzen."
     }
   },
   {
