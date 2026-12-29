@@ -11864,7 +11864,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "BANATICek erakundea eta 256404278 SIRENa egiaztatzen ditu. Erakundearen webguneak 403 ematen jarraitzen du, baina Emploi territorial atariko enplegatzaile-bilaketa ofiziala eskuragarri dago eta 2026ko deialdi historiko bat egiaztatu da. Dagoen emploi-territorial scraper erregistratuak Bayonneko eskaintzak aurki ditzake; estaldura osoa egiaztatu gabe dago.",
+    "note": "BANATICek erakundea eta 256404278 SIRENa egiaztatzen ditu. 2026-12-29ko berrikuspenean webgunea eskuragarri dago (HTTP 200) eta haren enplegu-orriak 2019ko deialdi historiko bakarra erakusten du, hautaketa-dokumentu bereizirik gabe; ez da enplegu-zerrenda berrerabilgarririk. Emploi territorialeko enplegatzaile-bilaketa ofizialak zero eskaintza ditu eta lehendik erregistratutako emploi-territorial scraperrak etorkizuneko Bayonneko eskaintzak aurkitu ditzake; estaldura osoa egiaztatu gabe dago.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -11873,19 +11873,40 @@
     },
     "employmentPageReview": {
       "url": "https://www.scot-pbs.fr/offre-demploi/",
-      "status": "official-site-access-forbidden",
-      "checkedAt": "2026-12-03",
-      "httpStatus": 403,
-      "responseBytes": 199,
-      "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+      "status": "official-page-accessible-historical-offer-only",
+      "checkedAt": "2026-12-29",
+      "httpStatus": 200,
+      "responseBytes": 174947,
+      "sha256": "7afa489fe9985a45fb4898a183699b8c3bd89ee7968d452ec83f89407a0a4638",
       "homepageUrl": "https://www.scot-pbs.fr/",
+      "homepageHttpStatus": 200,
+      "homepageBytes": 223266,
+      "homepageSha256": "3f27d1077ddefc5e3908246965c52d1980aca18cc5f17f43d6840a1702d0302a",
       "robotsUrl": "https://www.scot-pbs.fr/robots.txt",
+      "robotsHttpStatus": 200,
+      "robotsBytes": 67,
+      "robotsSha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7",
       "officialIdentityUrl": "https://www.banatic.interieur.gouv.fr/intercommunalite/256404278-sm-du-scot-du-pays-basque-et-du-seignanx",
       "officialIdentityHttpStatus": 200,
       "officialIdentitySha256": "6e380211592ec8442cfbee74bbcb6925a9712b26cc7457247a617c240fb9058d",
       "siren": "256404278",
-      "previousReview": "2026-11-23 review found a 2019 employment posting with a 20 May 2019 closing date; this historical observation was not reverified from the institution website in the current request.",
-      "note": "BANATIC identifies this body as a syndicat mixte fermé, SIREN 256404278 (page updated 8 October 2026). Direct HTTPS GET requests to the institution employment page, homepage and robots.txt each returned the same 199-byte HTTP 403 Forbidden response. The earlier inventory review identified a historical 2019 posting, but the institution page cannot now be inspected for current calls or their official selection documents. No scraper or call was added. This does not establish vacancy absence or complete coverage."
+      "pagePublishedAt": "2019-04-24",
+      "pageModifiedAt": "2025-01-28",
+      "historicalOffer": {
+        "title": "Chargée de mission SCoT",
+        "contractType": "Contrat à durée déterminée de 1 an pour renfort temporaire d’activité",
+        "location": "Bayonne",
+        "education": "Formation supérieure (Bac+5) en aménagement du territoire, urbanisme, développement local ou environnement.",
+        "requirements": [
+          "Permis B indispensable pour les déplacements sur le périmètre du Syndicat voire au-delà."
+        ],
+        "applicationDeadline": "2019-05-20",
+        "interviews": "4 et 5 juin 2019",
+        "selectionDocumentUrl": null,
+        "note": "The live page states the post was full-time in Bayonne, open to technicien or ingénieur territorial frameworks or public-law contract staff, with application by typed motivation letter and CV to the President at 19 rue Jean Molinié, 64100 Bayonne or by email to contact@scot-pbs.fr. No separate selection bases, syllabus or PDF is linked."
+      },
+      "previousReview": "2026-12-03 review: direct HTTPS requests to the employment page, homepage and robots.txt each returned the same 199-byte HTTP 403 Forbidden response (SHA-256 5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10). The 2026-11-23 review had observed a 2019 employment posting with a 20 May 2019 closing date, not then reverified; it is now verified from the live page.",
+      "note": "BANATIC identifies this body as a syndicat mixte fermé, SIREN 256404278 (page updated 8 October 2026). On 2026-12-29 the institution employment page, homepage and robots.txt are directly accessible (HTTP 200); robots.txt only disallows /wp-admin/ and allows /wp-admin/admin-ajax.php. The employment page is a static single posting last modified 28 January 2025 that still displays the expired 2019 Chargée de mission SCoT CDD offer in Bayonne with a 20 May 2019 deadline, not an examination call. It links no separate selection document, syllabus or application form and has no listing, feed or search for other calls. No scraper or catalogue record was added."
     },
     "employmentReview": {
       "checkedAt": "2026-12-22",
@@ -11898,7 +11919,70 @@
       "offerPublishedAt": "2026-06-29",
       "offerDeadline": "2026-07-29",
       "existingRecurringSourceId": "emploi-territorial",
-      "note": "The official Emploi territorial employer link from offer O064260629002253 resolves to a reusable employer-filtered search (search-col=39408). Its live search returned zero results after the offer closed. The official detail verifies a Chef de projet permanent vacancy for this employer in Bayonne, published 29 June 2026 with a 29 July 2026 deadline. It is an employment offer, not an examination announcement; its detail contains duties, profile and application terms, with no separate selection bases or syllabus linked. The PDF export redirects anonymous users to login. The already registered department-64 Emploi territorial scraper can discover future Bayonne offers; no institution-specific scraper was added. The syndicate website still returned HTTP 403 for its homepage, employment page, feed and WordPress search. Neither the empty current employer search nor the inaccessible website establishes complete coverage or absence of other calls."
+      "note": "The official Emploi territorial employer link from offer O064260629002253 resolves to a reusable employer-filtered search (search-col=39408). Its live search returned zero results after the offer closed. The official detail verifies a Chef de projet permanent vacancy for this employer in Bayonne, published 29 June 2026 with a 29 July 2026 deadline. It is an employment offer, not an examination announcement; its detail contains duties, profile and application terms, with no separate selection bases or syllabus linked. The PDF export redirects anonymous users to login. The already registered department-64 Emploi territorial scraper can discover future Bayonne offers; no institution-specific scraper was added. The syndicate website still returned HTTP 403 for its homepage, employment page, feed and WordPress search at this review. Neither the empty current employer search nor the inaccessible website establishes complete coverage or absence of other calls. See the 2026-12-29 employmentFollowup: the website is now accessible and its single 2019 posting is historical only."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-site-accessible-historical-2019-offer-only-employer-search-empty-existing-scraper-verified",
+      "websiteReview": {
+        "employmentPageUrl": "https://www.scot-pbs.fr/offre-demploi/",
+        "httpStatus": 200,
+        "bytes": 174947,
+        "sha256": "7afa489fe9985a45fb4898a183699b8c3bd89ee7968d452ec83f89407a0a4638",
+        "homepageUrl": "https://www.scot-pbs.fr/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 223266,
+        "homepageSha256": "3f27d1077ddefc5e3908246965c52d1980aca18cc5f17f43d6840a1702d0302a",
+        "robotsUrl": "https://www.scot-pbs.fr/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 67,
+        "robotsSha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7",
+        "wordpressPagesSearchUrl": "https://www.scot-pbs.fr/wp-json/wp/v2/pages?search=emploi&per_page=100",
+        "wordpressPagesSearchHttpStatus": 200,
+        "wordpressPagesSearchBytes": 60891,
+        "wordpressPagesSearchSha256": "a251aa16c3b587d5545f935e2c58935ee70d897ec20d7fc5c2dcb210eb9749f3",
+        "wordpressPostsSearchResult": "The WordPress posts REST searches for emploi and recrut returned HTTP 200 with an empty JSON array (2 bytes; SHA-256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945); the site search for recrutement returned 0 results, and the site search for emploi returned the historical Offre d'emploi page plus unrelated pages.",
+        "sitemapUrl": "https://www.scot-pbs.fr/wp-sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapSha256": "4820c367d4f73cbdd7e558d493a43232ef5d0ae02dbcaa2f8e8ca4645df3e024",
+        "pageSitemapUrls": 59,
+        "postSitemapUrls": 13,
+        "documentSitemapUrls": 321,
+        "attachmentSitemapUrls": 280,
+        "feedUrl": "https://www.scot-pbs.fr/feed/",
+        "feedHttpStatus": 200,
+        "feedSha256": "cd8a3e72418056f97805c25538f3f8f71ea10c66ec6423c85c0a10a77462aaf6",
+        "feedItemCount": 3,
+        "note": "The 2026-12-03 HTTP 403 access block is resolved. The live employment page contains one expired 2019 CDD offer and links no separate selection document. WordPress pages search found only the historical Offre d'emploi page and a test page; post searches returned no recruitment items; the feed contains three recent general news items (October, August and June 2026); and the sitemaps list no other employment listing. The page is not a reusable listing, feed or search."
+      },
+      "listingReview": {
+        "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-col=39408",
+        "httpStatus": 200,
+        "bytes": 166806,
+        "sha256": "235b098338fd04e9ba55a3e83af865337e8338983e23f0153f4f0f1de18ee8ec",
+        "resultCount": 0,
+        "rssUrl": "https://www.emploi-territorial.fr/rss?search-col=39408",
+        "rssHttpStatus": 200,
+        "rssBytes": 648,
+        "rssSha256": "9833975d85b6806bb757403427b7bd3bdd3dfaa34a031708abe7c9989175e493",
+        "rssItemCount": 0,
+        "departmentSearchUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=064",
+        "departmentSearchHttpStatus": 200,
+        "departmentSearchBytes": 252735,
+        "departmentSearchSha256": "51d64d077769f011cccd6a6e2ad4dfd28fe08756d92a7a6dcb143ecc17e0da21",
+        "departmentSearchDisplayedTotal": 122,
+        "note": "The employer-filtered search still shows 0 offers (0/0) and its official RSS feed is an empty channel. The same review found the department-64 search displaying 122 current offers, 20 on the first page; its single SCoT text match is a job-title filter option, not an offer. Offer O064260629002253 remains HTTP 200 at the same URL (20,640 bytes; SHA-256 5fa2287b4ef35378269d439869f48150a8e6b214c05020bb902a4284a4b9d3d4) but now states the offer is no longer published. No current call attributable to the syndicate was found."
+      },
+      "scraperReview": {
+        "existingRecurringSourceId": "emploi-territorial",
+        "registeredInRecurringSources": true,
+        "focusedTests": [
+          "tests/territorial-pagination.test.ts",
+          "tests/inventory-sources.test.ts"
+        ],
+        "note": "No new scraper, registration or catalogue record was added. The syndicate employment page is a single static historical 2019 posting without a listing, feed or search, so a scraper pinned to it would violate the reusable-listing policy. The already registered emploi-territorial scraper reads the official department-64 listing and can discover future Bayonne offers with an explicit Iparralde workplace without code changes. Coverage remains partial because offers without a named local workplace or published only on the syndicate website are not discovered."
+      },
+      "note": "The 2026-12-29 coverage follow-up verified that the syndicate website is now directly accessible after the earlier 403. Its employment page verifies the expired 2019 Chargée de mission SCoT CDD offer in Bayonne closing 20 May 2019; it is a historical employment offer, not an examination call, and links no separate selection bases or syllabus. WordPress REST, RSS, sitemaps and site search found no other employment listing or current call. The Emploi territorial employer search and RSS remain empty while the registered department-64 scraper covers future Bayonne offers. No new reusable official listing was found and no one-call scraper was added. Pending does not imply absence of vacancies or complete coverage."
     }
   },
   {
