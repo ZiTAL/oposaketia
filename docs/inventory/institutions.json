@@ -4816,7 +4816,7 @@
     "province": "Bizkaia",
     "reportLine": 33,
     "status": "pending",
-    "note": "Euskadiko fundazioen erregistroak BiscayTIK eta haren webgunea identifikatzen ditu. Bizkaia Gardenako langileen atala bilaketa-indizean ageri da, baina zuzeneko kontsultak giza egiaztapeneko orria itzuli du. Ez da hautaketa-deialdi zehatzik eta haren agiri ofizialik egiaztatu; zuzeneko estaldura pending dago.",
+    "note": "Bizkaia Gardenako giza baliabideen orria nabigatzaile baten User-Agentarekin eskuragarri dago (HTTP 200, TLS egiaztatua) eta 2026-12-29an egiaztatu zen ez duela hautaketa-deialdi irekirik: «La Entidad no tiene abierta en la actualidad ninguna oferta de empleo». Orriak kanpoko hautaketa-enpresa baten bidez eta prentsan (El Correo/Deia) argitaratutako prozesua deskribatzen du, enpresa horren izena edo webgunea eman gabe, eta ez du indarreko deialdien zerrendarik ez deialdi-dokumenturik. Bost plantilla-PDF historiko (2015-2019) egiaztatu ziren eta plantilla-dokumentuak dira, ez deialdiak. Ez da enplegu-zerrenda berrerabilgarririk aurkitu; ez da scraper edo katalogo-fitxarik gehitu. `pending` egoerak zuzeneko deialdi-estaldura eta hautagai-kanala egiaztatzeko dagoela adierazten du, ez lanposturik eza.",
     "employmentReview": {
       "checkedAt": "2026-12-03",
       "status": "official-employment-page-access-blocked",
@@ -4829,6 +4829,125 @@
       "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
       "robotsResponseSha256": "b5743de8e4ad2835165846ec549910d5c083c14e3e0037f265c0409662e998b1",
       "note": "The Euskadi foundation register returned HTTP 200 over verified HTTPS and identifies Fundación BiscayTIK (F-236, G95555850) and biscaytik.eus. The official homepage also returned HTTP 200; its reviewed navigation did not expose a recruitment link. Bizkaia Gardena's indexed human-resources page describes recruitment through newspaper notices and an external selection firm, and displays a no-open-offers statement, but that indexed snapshot is not a current vacancy check. Direct HTTPS requests to the employment page and its robots.txt returned HTTP 200 human-verification HTML instead of the published content or robots rules. The challenge was not bypassed. No specific staff call and its official selection documents were verified together, so no scraper or catalogue record was added. This review does not prove vacancy absence or complete employment coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-personnel-page-verified-no-open-offers",
+      "officialPersonnelUrl": "https://gardentasuna.bizkaia.eus/es/web/biscaytik/ambito?urlTitle=giza-baliabideak",
+      "officialPersonnelSha256": "6ae7eadf5ad74984a1983f76341ac86d2a2b47f3a5d89348fa8bffa6ae657737",
+      "officialPersonnelEuUrl": "https://gardentasuna.bizkaia.eus/eu/web/biscaytik/eremua?urlTitle=giza-baliabideak",
+      "officialPersonnelEuSha256": "d250ae1f6b28aca6db4e0a6eabccbc297811d00d5c133d67ab4465023f0f2c24",
+      "officialHomepageUrl": "https://www.biscaytik.eus/",
+      "officialHomepageSha256": "e68c233d13cc66fa0cac73c1ad6d6445ecbfa96ad039fb1bf8936e4f430b55fb",
+      "officialHomepageEsUrl": "https://www.biscaytik.eus/es-ES/Paginas/default.aspx",
+      "officialHomepageEsSha256": "a3f2218635734de5793a167780f19fdbe248a918ee85960f5d3b3d20146a158f",
+      "officialWebsiteRobotsUrl": "https://www.biscaytik.eus/robots.txt",
+      "officialWebsiteRobotsSha256": "cf23fa2e6681e61559ecc12d76c5b8b299061c84b813fec0441daf0f83fc5c47",
+      "officialWebsiteSitemapUrl": "https://www.biscaytik.eus/sitemap.xml",
+      "officialWebsiteSitemapSha256": "57cc96c045a6479709ae4a9e526df48c84887ebffde4dafd8f314800b0329186",
+      "officialWebsiteSitemapChildUrl": "https://www.biscaytik.eus/sitemap0.xml",
+      "officialWebsiteSitemapChildSha256": "5d40d03635d334f49f90a0feda428698ac97af61574439c8f2bd0dcb3ee3c371",
+      "officialWebsiteSitemapUrlCount": 500,
+      "robotsUrl": "https://gardentasuna.bizkaia.eus/robots.txt",
+      "robotsSha256": "a35ed9376f463490642e42d7e28a3a18a7246b39da557b45da9d5d2bc34ae84f",
+      "gardenaSitemapUrl": "https://gardentasuna.bizkaia.eus/sitemap.xml",
+      "gardenaSitemapSha256": "79d43da6d6cdc55f5225f12b173ce21cb6d242fbfe0417ae15fd8e46bbc936b6",
+      "openOffersStatementEs": "La Entidad no tiene abierta en la actualidad ninguna oferta de empleo.",
+      "openOffersStatementEu": "Momentu honetan erakundeak ez du lan-eskaintzarik irekita.",
+      "openOfferDocumentCount": 0,
+      "selectionProcess": "La página explica que BiscayTIK es una Fundación sin ánimo de lucro que gestiona sus puestos como una empresa privada y que las vacantes se gestionan mediante una empresa externa encargada de los procesos de selección, entrevistas y reclutamiento. El proceso consiste en publicación en prensa (El Correo y Deia Noticias de Bizkaia) y en la página web de la empresa de selección, recepción de candidaturas, preselección por análisis de CV, fase de entrevistas con cuestionario de personalidad psicométrico, prueba específica del ámbito profesional e idiomas, entrevista personal y selección final y designación del puesto.",
+      "selectionChannels": [
+        "Prensa: El Correo y Deia Noticias de Bizkaia",
+        "Página web de la empresa de selección (la página no nombra ni enlaza la empresa)"
+      ],
+      "externalSelectionFirmNamed": false,
+      "reviewedHomepageNavigation": "La portada oficial (castellano, euskera e inglés), su robots.txt y su sitemap de 500 URL no exponen sección de empleo ni de selección de personal; las URL revisadas son noticias, eventos, newsletters, páginas de la fundación y transparencia municipal. El sitemap de Bizkaia Gardena solo incluye la carta de servicios de BiscayTIK, no una lista de vacantes.",
+      "plantillaDocuments": [
+        {
+          "year": 2019,
+          "url": "https://gardentasuna.bizkaia.eus/documents/5630893/5631504/7027-Plantilla+Biscaytik-19+%282%29.pdf/aebe8850-52b1-751a-00fa-e2af81590ca6?t=1733900401881",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 82776,
+          "pages": 1,
+          "sha256": "3575eb6effa22a322eb155a66ac452ae47ee2c0cbe0b66d3b437982a85841a29",
+          "note": "Plantilla de Personal del Presupuesto General del Territorio Histórico de Bizkaia (2019); tabla de plazas y efectivos por categoría y retribuciones. No es una oferta de empleo ni una convocatoria de selección."
+        },
+        {
+          "year": 2018,
+          "url": "https://gardentasuna.bizkaia.eus/documents/5630893/5631504/7027-Plantilla+Biscaytik-18.pdf/95ffb923-8e2e-ba34-598a-349101fb584c?t=1733900400780",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 39575,
+          "pages": 1,
+          "sha256": "9d98c200f1c332d965e69e66b66a17400cb51420d991e4f9eef2fc489a651d0c",
+          "note": "Plantilla de Personal del Presupuesto General del Territorio Histórico de Bizkaia (2018); tabla de plazas y efectivos por categoría y retribuciones. No es una oferta de empleo ni una convocatoria de selección."
+        },
+        {
+          "year": 2017,
+          "url": "https://gardentasuna.bizkaia.eus/documents/5630893/5631504/7025-Plantilla+Biscaytik-17-CABE-.pdf/73c4226f-b445-7ec2-8f59-6e0d3159c855?t=1733900403076",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 41450,
+          "pages": 1,
+          "sha256": "d530417a938893dbe0736703301b097e043d39183b84139f3865b42ee0cd40d4",
+          "note": "Plantilla de Personal del Presupuesto General del Territorio Histórico de Bizkaia (2017); tabla de plazas y efectivos por categoría y retribuciones. No es una oferta de empleo ni una convocatoria de selección."
+        },
+        {
+          "year": 2016,
+          "url": "https://gardentasuna.bizkaia.eus/documents/5630893/5631504/7027-Copia+de+Plantilla+Biscaytik-16+%283%29-definitivo.pdf/f5b3c9ba-cb8a-026c-22fe-41609f33a07b?t=1733900404165",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 10638,
+          "pages": 1,
+          "sha256": "d806b8019d3accf323556cc76b13151f51341dbef9d2851ee8fe800f3bbdc22a",
+          "note": "Plantilla de Personal del Presupuesto General del Territorio Histórico de Bizkaia (2016); tabla de plazas y efectivos por categoría y retribuciones. No es una oferta de empleo ni una convocatoria de selección."
+        },
+        {
+          "year": 2015,
+          "url": "https://gardentasuna.bizkaia.eus/documents/5630893/5631504/7027-Plantilla+Biscaytik-14+%282%29.pdf/4ccfb9bb-ad8d-bdbc-8c88-d58c13595192?t=1733900399622",
+          "httpStatus": 200,
+          "contentType": "application/pdf",
+          "bytes": 10310,
+          "pages": 1,
+          "sha256": "e4ab4301bcb43672ed0ac675c51fa5ac177e79b05bc90a08adaf64304f82ec71",
+          "note": "Plantilla de Personal del Presupuesto General del Territorio Histórico de Bizkaia (2015); tabla de plazas y efectivos por categoría y retribuciones. No es una oferta de empleo ni una convocatoria de selección."
+        }
+      ],
+      "additionalSourcesReviewed": [
+        {
+          "source": "Euskadiko enplegu publikoko datu irekien katalogoa",
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "records": 9377,
+          "matches": 0,
+          "note": "Sin registros que mencionen BiscayTIK."
+        },
+        {
+          "source": "Campo & Ochandiano · ProcesoSeleccion/GetActivos",
+          "url": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+          "httpStatus": 200,
+          "sha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+          "activeOffers": 41,
+          "matches": 0,
+          "note": "Ninguna oferta activa nombraba BiscayTIK; la página oficial no designa Campo & Ochandiano como canal."
+        },
+        {
+          "source": "Grupo OTEIC · Procesos de selección",
+          "url": "https://oteic.com/procesos-de-seleccion/",
+          "httpStatus": 200,
+          "sha256": "70d728e86c08db57aeee77a66f65819cff279641c6a2fd68d6f093bd23fbfaa7",
+          "publishedOffers": 15,
+          "matches": 0,
+          "note": "Ninguna oferta publicada nombraba BiscayTIK; la página oficial no designa a OTEIC como canal."
+        }
+      ],
+      "verifiedDocumentCount": 5,
+      "verifiedCallCount": 0,
+      "robotsResult": "gardentasuna.bizkaia.eus/robots.txt (HTTP 200, text/plain) permite las rutas revisadas y solo excluye /es|eu|en/web/silver-week; biscaytik.eus/robots.txt (HTTP 200) excluye /_layouts/, /_vti_bin/, /_catalogs/ y /NOINDEX/ y declara el sitemap de SharePoint; oteic.com/robots.txt (HTTP 200) no excluye rutas; campo-ochandiano.com/robots.txt devuelve el HTML de la aplicación Angular, no reglas válidas.",
+      "accessNote": "Con User-Agent de navegador la página de personal en castellano y euskera, la portada, los robots.txt, los sitemaps y los cinco PDF respondieron HTTP 200 con TLS verificado. Con el User-Agent por defecto de curl la página de personal devuelve HTML de verificación humana, no el contenido; no se superó ningún reto. Los tokens de Liferay varían entre peticiones; los SHA-256 son instantáneas. Los cinco PDF de plantilla tienen una página.",
+      "note": "Reviewed on 2026-12-29. The previously challenged Bizkaia Gardena human-resources page is directly accessible with a browser User-Agent (HTTP 200, TLS verified), in Spanish and Basque. Its «Ofertas de empleo público» section states that the entity currently has no open employment offer; there are no active-process listings, enrollment links or call PDFs. The «Sistemas de acceso al empleo público» section describes recruitment through an external selection firm, with publication in El Correo/Deia and on the selection firm's website; neither the firm's name nor a URL is given. The five linked PDFs (2015-2019) were downloaded and verified: they are annual budget staffing-structure tables (plantilla), not job calls or selection bases. The official homepage, robots.txt and 500-URL sitemap expose no employment section. The Euskadi public-employment open-data catalogue (9,377 records) had no BiscayTIK record; the shared Campo & Ochandiano active-offer API (41 offers) and OTEIC public selection-process page (15 offers) had no BiscayTIK offers and are not designated as channels by the official page. No specific call and its official selection documents were verified; because the official page has no reusable active-call listing or document structure to discover future calls, no recurring scraper or catalogue entry was added. Future updates of the page and press/external-firm channel should be re-reviewed. This review does not prove vacancy absence or complete employment coverage."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
