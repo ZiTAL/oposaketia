@@ -8239,7 +8239,7 @@
     "province": "Navarra",
     "reportLine": 45,
     "status": "pending",
-    "note": "CPENen erakunde-fitxa ofizialak START UPek langile propiorik ez duela eta SODENAk operatiboki kudeatzen duela dio. Ez da START UPen langile-deialdirik hautaketa-agiri ofizialekin egiaztatu; etorkizuneko estaldura ez dago frogatuta.",
+    "note": "2026-12-29an START UPen gardentasun-atal guztiak, CPENen enplegu-atari partekatua eta CPENen orri estekak berrikusi dira. CPENen erakunde-fitxak eta START UPen gardentasun-atalak bat datoz: ez du langile propiorik ezta administrazio-bulegorik ere, SODENAk kudeatzen du eta ez du enplegu-zerrenda propiorik. Ez da START UPen langile-deialdirik hautaketa-agiri ofizialekin egiaztatu; CPENen atari partekatuko 15 eskaintza aktiboen artean ez dago START UPena eta lehendik erregistratutako `cpen` scraperrak estaltzen du atari hori. Etorkizuneko estaldura partziala da.",
     "websiteFromDirectory": "https://www.startup.es/index.php/transparencia",
     "websiteDirectoryUrl": "https://gobiernoabierto.navarra.es/es/transparencia/sociedades-publicas",
     "websiteDirectoryName": "START UP, S.L.",
@@ -8262,6 +8262,88 @@
       "institutionalSha256": "d82a000be8dc593edc1dbd498c73d66920cd2a03e563edafcfa8d33d95e750a6",
       "sharedEmploymentUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-nsp/unete-a-nuestro-equipo/ofertas-laborales",
       "note": "The Navarra public companies directory identifies START UP, S.L. and links to its transparency site. CPEN's official START UP profile states that the company has no own staff or administrative offices and is managed operationally by SODENA. START UP's own institutional transparency section explicitly states it has no staff and links under selection processes to CPEN's shared public-company job offers. That shared board is not evidence of a START UP call; none with official selection documents was verified. SODENA jobs must not be attributed to START UP. No START UP-specific scraper or call was added; this review does not guarantee future employment-source coverage."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-transparency-no-own-staff-shared-cpen-listing-covered-no-verified-call",
+      "officialSite": {
+        "homepageUrl": "https://www.startup.es/index.php",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 14068,
+        "homepageSha256": "e00e151129a6220497cf2d97abab454cd9f9be7b5e2fb375df6e8730c4fdc017",
+        "transparencyUrl": "https://www.startup.es/index.php/transparencia",
+        "transparencyHttpStatus": 200,
+        "transparencyBytes": 15475,
+        "transparencySha256": "328bdedbcfdcd7229a8b72842289b6e5291d8130bf0b1dd64d77921f3d270cc4",
+        "institutionalUrl": "https://www.startup.es/index.php/transparencia/informacion-institucional-organizativa-y-de-planificacion",
+        "institutionalHttpStatus": 200,
+        "institutionalBytes": 21795,
+        "institutionalSha256": "d82a000be8dc593edc1dbd498c73d66920cd2a03e563edafcfa8d33d95e750a6",
+        "transparencySectionsChecked": 10,
+        "employmentListingUrls": 0,
+        "robotsUrl": "https://www.startup.es/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 865,
+        "robotsSha256": "4d508a7340a4cedc3b3f893e245a412adc6e861b37562762ab5c6ed43144c6ee",
+        "robotsResult": "Joomla robots.txt allows public paths and disallows only /administrator/, /cache/, /components/, /images/, /includes/, /installation/, /language/, /libraries/, /logs/, /media/, /modules/, /plugins/, /templates/ and /tmp/. There is no employment listing on the site to poll.",
+        "note": "All ten transparency sections returned HTTP 200. Only Información institucional, organizativa y de planificación addresses personnel: it explicitly states that Start Up Capital Navarra has no own staff, no labour agreement, no union representation and no compatibility authorisations, and that SODENA manages it. Under Procesos de selección it links to CPEN's shared public-company offers page. No job title, call, bases, deadline or syllabus is published on the site."
+      },
+      "sharedLink": {
+        "linkedUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-nsp/unete-a-nuestro-equipo/ofertas-laborales",
+        "linkedHttpStatus": 404,
+        "linkedBytes": 75653,
+        "linkedSha256": "9a0637f94ba8f43d7c6022d319e8b8f7f992115cadff60a74d7bf7599bd23589",
+        "currentCpenPageUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo",
+        "currentCpenPageHttpStatus": 200,
+        "currentCpenPageBytes": 79244,
+        "currentCpenPageSha256": "5686ca6d48e5accdcfcc98a69ff52e3db7784953247d0e5ad71ad14820b77f65",
+        "currentOffersInfoUrl": "https://www.sociedadespublicasdenavarra.es/es/la-voz-de-cpen/unete-a-nuestro-equipo/ofertas-laborales",
+        "currentOffersInfoHttpStatus": 200,
+        "currentOffersInfoBytes": 76826,
+        "currentOffersInfoSha256": "ab7f40ad40871605533923cb039e84a91e1f3c5488162638de0e355412744fea",
+        "note": "The old /la-voz-de-nsp/ shared offers URL still linked from START UP's transparency section now returns HTTP 404. The current /la-voz-de-cpen/ page and its Ofertas laborales subpage return HTTP 200 but are static narrative pages with no offers, job links or selection documents; the live shared listing is the separate empleo.sociedadespublicasdenavarra.es portal."
+      },
+      "cpenSharedListing": {
+        "jobsListingUrl": "https://empleo.sociedadespublicasdenavarra.es/jobs/",
+        "httpStatus": 200,
+        "pagesChecked": 3,
+        "currentOfferCount": 15,
+        "currentStartUpOffers": 0,
+        "pageSnapshots": [
+          {
+            "url": "https://empleo.sociedadespublicasdenavarra.es/jobs/",
+            "bytes": 19891,
+            "sha256": "b9c9dca7dae17fa7d2d61976f2b05f019ae3a13129df21ad455f63334f6b8cf9",
+            "cards": 10
+          },
+          {
+            "url": "https://empleo.sociedadespublicasdenavarra.es/jobs/?page=2",
+            "bytes": 14285,
+            "sha256": "f24d33ce41b40447d8cc8f7ee77e66a99e55f78d1c2dbd2d84837a9388051c5a",
+            "cards": 5
+          },
+          {
+            "url": "https://empleo.sociedadespublicasdenavarra.es/jobs/?page=3",
+            "bytes": 8234,
+            "sha256": "0596f5806ffd623159a9d1651bf78b3abea77e372e743b28bb953eace617de40",
+            "cards": 0
+          }
+        ],
+        "offerDetailsChecked": 15,
+        "startUpMentionsInDetails": 0,
+        "siteFilterOptions": 14,
+        "startUpInSiteFilter": false,
+        "robotsUrl": "https://empleo.sociedadespublicasdenavarra.es/robots.txt",
+        "robotsBytes": 130,
+        "robotsSha256": "5e6e8229b086f04dc55886bfc462d904dbc00eec2d6cef38f779815e1425b79d",
+        "robotsResult": "User-agent: * Disallow: /admin; listing paths are allowed.",
+        "existingRecurringSourceId": "cpen",
+        "existingScraper": "scripts/scrapers/cpen.ts",
+        "existingRegistration": "scripts/recurring-sources.ts",
+        "note": "Three listing pages were checked (10, 5 and 0 cards) for 15 active offers. The site_id filter lists 14 public companies and excludes START UP. All 15 detail pages were checked: their authors are other public companies (including SODENA, which must not be attributed to START UP) and none mentions START UP. CSRF tokens vary per request, so HTML SHA-256 values are snapshots. The already registered cpen scraper reads all listing pages and would discover a future START UP posting without code changes."
+      },
+      "existingListingsNote": "The CPEN shared job portal is already covered by the registered cpen scraper in scripts/recurring-sources.ts. START UP's own transparency site states it has no own staff and has no separate employment listing, so no START UP-specific scraper, focused test, registration or catalogue record was added. Coverage is partial: a call published only on START UP's own site or outside the covered shared board would not be discovered automatically.",
+      "note": "The 2026-12-29 coverage follow-up rechecked all START UP transparency sections, its robots.txt, the CPEN shared employment links and the CPEN job portal. START UP still declares no own staff or administrative offices and is managed operationally by SODENA. Its transparency page links to an old CPEN offers URL that now returns 404; the current CPEN informational pages have no offers, while the live shared job portal has 15 active offers, none attributable to START UP. The existing cpen recurring scraper already covers that portal. No START UP selection call, bases, deadline or syllabus was verified, and no catalogue record was added."
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
