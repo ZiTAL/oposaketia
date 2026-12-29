@@ -7,7 +7,7 @@ export const recurringSourceIds = [
   ...Object.keys(municipalPortals),
   ...Object.keys(accordionMunicipalities),
   'bos', 'tvcp', 'boucau-ccas', 'ura', 'unibasq', 'orkestra', 'hazi',
-  'defensor-navarra', 'ribera', 'mairaga', 'lekunberri', 'villava', 'baranain',
+  'defensor-navarra', 'ribera', 'mairaga', 'montejurra', 'lekunberri', 'villava', 'baranain',
   'tafalla', 'bon-local', 'oana-bon', 'consejo-navarra-bon', 'valdizarbe', 'comptos', 'mcp', 'egues', 'los-arcos',
   'arkaute', 'euskalmet', 'neiker', 'maneru', 'leioa', 'getxo', 'aulesti', 'ondarroa', 'orduna', 'otxandio', 'orozko', 'abadino', 'amorebieta-etxano', 'amoroto', 'arakaldo', 'arantzazu', 'artea', 'berriatua', 'bilbao', 'ea', 'elantxobe', 'ereno', 'ermua', 'etxebarri', 'forua', 'fruiz', 'gamiz-fika', 'gautegiz-arteaga', 'gizaburuaga', 'gordexola', 'ibarrangelu', 'manaria', 'maruri-jatabe', 'morga', 'mundaka', 'sukarrieta', 'santurtzi', 'sestao', 'balmaseda', 'atxondo', 'urduliz', 'kortezubi', 'murueta', 'nabarniz', 'iurreta', 'sopela',
   'abanto-zierbena', 'berrioplano', 'orkoien', 'la-secu-recrute', 'bedia', 'zalla', 'azkoitia', 'olaberria', 'aizarnazabal',

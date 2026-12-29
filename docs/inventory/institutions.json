@@ -8576,8 +8576,8 @@
     "territory": "Navarra",
     "province": "Navarra",
     "reportLine": 51,
-    "status": "pending",
-    "note": "Webgune ofizialak HTTP 202ko reload erronka itzuli du. 2026ko bulego teknikoko iragarkiaren enplegatzailea Servicios de Montejurra S.A. da; mankomunitatearen 2023ko interventore-prozesua kide diren udaletako funtzionarioentzat soilik zen. Sarbide irekiko deialdiaren eta oinarrien parerik ez da egiaztatu; zuzeneko estaldura pending da.",
+    "status": "connected-partial",
+    "note": "2026-12-29ko estaldura-jarraipenean mankomunitatearen webgune ofizialak HTTP 202ko reload erronka bera itzuli du eta ez da saihestu; /empleo-ofertas/ zerrenda ofizialak horrela jarraitzen du. Aurretik aurkitu gabeko adierazle ofiziala konektatu da: IVAPeko enplegu publikoko bilaketa ofiziala zortzi babesle-izen zehatzekin, `montejurra` scraperrarekin eta proba fokusean. Zortzi kontsulta aktiboek eta zortzi denbora osokoek IVAPen zerbitzu ez-eskurako orri generikoa itzuli dute; ez da gaur egungo deialdirik egiaztatu. Euskadiko enplegu publikoko datu irekien katalogoan (9.377 fitxa) ez dago Montejurrako aipamenik; BONen argitaratzaile gisa egiaztatutako enplegu-sailkapeneko ohar bakarra 2018ko estatutu-zuzenketa da, ez hautaketa-deialdia. Egoitza elektronikoak eta ANIMSAren gardentasun-atalak ez dute enplegu-zerrendarik; iragarki-taula robots bidez baztertuta dago. Servicios de Montejurra S.A. eta SERTECMA S.L. enplegatuak bereizi dira. Estaldura partziala da.",
     "websiteFromDirectory": "https://www.montejurra.com/",
     "websiteDirectoryUrl": "https://datosabiertos.navarra.es/dataset/entidades-locales-de-navarra",
     "websiteDirectoryName": "Mancomunidad de Montejurra",
@@ -8630,6 +8630,176 @@
       "listingReviewedAt": "2026-12-22",
       "listingHttpStatus": 202,
       "listingSha256": "e335258f89edab80e54a2637101fe344b9ca6401d50dda6289130bcbb6668824"
+    },
+    "sourceIds": [
+      "montejurra"
+    ],
+    "officialEmploymentUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "ivap-search-connected-official-site-challenge-company-listing-separate-no-verified-call",
+      "officialSite": {
+        "homepageUrl": "https://www.montejurra.com/",
+        "listingUrl": "https://www.montejurra.com/empleo-ofertas/",
+        "robotsUrl": "https://www.montejurra.com/robots.txt",
+        "httpStatus": 202,
+        "bytes": 1484,
+        "sha256": "e335258f89edab80e54a2637101fe344b9ca6401d50dda6289130bcbb6668824",
+        "note": "Homepage, /empleo-ofertas/ and robots.txt all returned the same HTTP 202 JavaScript cookie/reload challenge (1,484 bytes); the challenge was not solved and no listing content was read. The indexed official listing and its pages name Servicios de Montejurra S.A. or SERTECMA S.L. as employers; those are separate employers and are not attributed to the Mancomunidad."
+      },
+      "electronicOffice": {
+        "url": "https://sedeelectronica.montejurra.com/",
+        "httpStatus": 200,
+        "bytes": 31527,
+        "sha256": "aba829fda4cc79976cb7b260ae8623f86febdeeb3037fe6d79c0559409b1d7da",
+        "robotsUrl": "https://sedeelectronica.montejurra.com/robots.txt",
+        "robotsSha256": "d9363ee7601125b72108dc4c81b2e6a1f5c3ab642ec65dfc6f9ebc37b55c3600",
+        "catalogUrl": "https://sedeelectronica.montejurra.com/catalogoservicios.aspx?area=&ambito=",
+        "catalogHttpStatus": 200,
+        "catalogBytes": 23061,
+        "catalogSha256": "5d77644816d599e6c07b7b8ebd94a47b513caf0bd5017879e93955c3fb5e91f8",
+        "note": "The root and full procedure catalogue identify the Mancomunidad; latest announcements shown on the root are budget and ordinance notices, not employment calls. The catalogue contains no staff selection or job vacancy procedure. robots.txt disallows /tablondeanuncios, /firma, /portafirmas and /tsa; the notice board was not crawled. Dynamic page tokens make the HTML hashes retrieval snapshots."
+      },
+      "transparencyPortal": {
+        "url": "https://transparencia.animsa.es/P3113452A",
+        "httpStatus": 200,
+        "note": "Official ANIMSA transparency portal linked from the sede identifies Mancomunidad de Montejurra; the rendered page exposes only the Ley Foral 5/2018 information-request procedure and no job or selection listing. The page is a dynamic Blazor application, so no static HTML hash is claimed."
+      },
+      "ivapSearch": {
+        "outcome": "service-unavailable-generic",
+        "variantsChecked": 8,
+        "activeRecordCount": 0,
+        "allTimeFirstPageRecordCount": 0,
+        "allTimePaginationPresent": false,
+        "robotsUrl": "https://www.ivap.euskadi.eus/robots.txt",
+        "robotsSha256": "16440734f0539cee74e456306e1ab61f310aafbffcd91d7a7b6b339e18fdf651",
+        "robotsNote": "Pagination commands (r01kPgCmd, r01kTgtPg) are disallowed; the scraper reads only the first permitted public results page per query.",
+        "notice": "Each of the eight active queries (rrhhEndDate.GTE.TODAY) and eight all-time queries returned HTTP 200 with the generic service-unavailable page (\"Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado.\"), not an explicit no-results message and not records. They are not counted as empty results; no current IVAP call or deadline is verified.",
+        "variants": [
+          {
+            "label": "MANCOMUNIDAD DE MONTEJURRA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "d0708d58c08be18c67523e84539fc49ecba5a48309beac53206d378d81ca95f1",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "da29ab1d08ea6434034c4e89fac42fecee430ebde41039ce068047b238519fc6",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "MANCOMUNIDAD MONTEJURRA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20MONTEJURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "94e650ededf8f6ccfb3ff2f23400245bd56ed06e19ae4474111a4c65b77bc01f",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20MONTEJURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "49073312f27dd9f9f6c35c101afe8bed5d40922d28b85305fcb313d85b503b79",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "JURRAMENDIKO MANKOMUNITATEA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JURRAMENDIKO%20MANKOMUNITATEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "1d0869883aed5d4c01818253b2669d1a3d7c836154132923f613becf10e91dbc",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JURRAMENDIKO%20MANKOMUNITATEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "5ab7d20d0472769c5331e4ac47135c189d825b52b0eb0d63323c31e135833a0f",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "MONTEJURRAKO MANKOMUNITATEA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONTEJURRAKO%20MANKOMUNITATEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "59480d390a1d7aabf5e120319a073be78375228ecc8b53c124028fae3ae3856e",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MONTEJURRAKO%20MANKOMUNITATEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "8549cde92b9d4e0edb1e43e3a8e81cad14b02b9be7dd277d1646ce3b61312d04",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "MANCOMUNIDAD DE MONTEJURRA / JURRAMENDIKO MANKOMUNITATEA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA%20%2F%20JURRAMENDIKO%20MANKOMUNITATEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "7c5436b4b4b92018e044e05fd56867dadc2cc98dc9e231cc8a47db6b8204cac9",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA%20%2F%20JURRAMENDIKO%20MANKOMUNITATEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "4c59a17a2dd07a9457e8d1b334ef6a3d3bb5db65f03298b467f5178b3ab9414b",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "MANCOMUNIDAD DE MONTEJURRA/JURRAMENDIKO MANKOMUNITATEA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA%2FJURRAMENDIKO%20MANKOMUNITATEA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "73c0e4327802a0d63165d12e3fa593cc53160cf12bce693869a847464e38c79a",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.MANCOMUNIDAD%20DE%20MONTEJURRA%2FJURRAMENDIKO%20MANKOMUNITATEA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "67167724af65a7f5e0023aa5252188b913672b68ee2230eb6dd974f0e2c6417d",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "JURRAMENDIKO MANKOMUNITATEA / MANCOMUNIDAD DE MONTEJURRA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JURRAMENDIKO%20MANKOMUNITATEA%20%2F%20MANCOMUNIDAD%20DE%20MONTEJURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "953d4a3023ff5c07ee3b2db0d28da78eafa92cf95fc49cc35cec0dc110831d13",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JURRAMENDIKO%20MANKOMUNITATEA%20%2F%20MANCOMUNIDAD%20DE%20MONTEJURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "92766dfc745fe660a935f95d1614e21028c653a3e49d22c4392b8772b3bd7730",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          },
+          {
+            "label": "JURRAMENDIKO MANKOMUNITATEA/MANCOMUNIDAD DE MONTEJURRA",
+            "activeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JURRAMENDIKO%20MANKOMUNITATEA%2FMANCOMUNIDAD%20DE%20MONTEJURRA,rrhhEndDate.GTE.TODAY;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "activeSearchSha256": "ddaac7b27c071183b007a49c297d63b82a739d0dd14720ca40e500d28a88e35b",
+            "activeSearchOutcome": "service-unavailable-generic",
+            "activeRecordCount": 0,
+            "allTimeSearchUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=documentLanguage.EQ.es,rrhhSponsor.EQ.JURRAMENDIKO%20MANKOMUNITATEA%2FMANCOMUNIDAD%20DE%20MONTEJURRA;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "allTimeSearchSha256": "674674ff1f7072c76ed5bfa733460d22e805c579afa8a86a497a6c6a12dd3cbf",
+            "allTimeSearchOutcome": "service-unavailable-generic",
+            "allTimeFirstPageRecordCount": 0,
+            "allTimePaginationPresent": false
+          }
+        ]
+      },
+      "euskadiOpenDataCatalog": {
+        "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "httpStatus": 200,
+        "bytes": 12400756,
+        "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "rows": 9377,
+        "montejurraMatches": 0,
+        "serviciosMontejurraMatches": 0,
+        "sertecmaMatches": 0,
+        "existingRecurringSourceId": "euskadi",
+        "note": "The official Euskadi public-employment open-data catalogue contains historical Navarra mancomunidad rows but no row mentioning Montejurra, Servicios de Montejurra or SERTECMA. The registered euskadi source reads this catalogue for future Navarra rows."
+      },
+      "bon": {
+        "url": "https://bon.navarra.es/es/busquedas",
+        "robotsUrl": "https://bon.navarra.es/robots.txt",
+        "robotsSha256": "8f821823a8aadfa6386e6bf444f5e3c546b4133385db70db4c93ff0364340a32",
+        "note": "robots.txt disallows /es/busquedas? query URLs, so the BON search is not polled by scrapers. The existing bon-local source covers section 2.1 of the last 90 days from official indices. A one-off check of the employment classification with publisher MANCOMUNIDAD DE MONTEJURRA returned a single notice, BON 2018/45/12 (https://bon.navarra.es/es/anuncio/-/texto/2018/45/12, sampled SHA-256 7941561202c6745a830ef446e1c93dcaf75b5d84b8e5f554f77e5f6fa5dc4d27, code L1802343), which is a correction to the 2018 statutes modification, not a selection call. No Mancomunidad staff call was verified."
+      },
+      "scraper": {
+        "id": "montejurra",
+        "file": "scripts/scrapers/montejurra.ts",
+        "registeredIn": "scripts/recurring-sources.ts",
+        "focusedTests": "tests/montejurra.test.ts",
+        "note": "The new recurring source queries eight exact IVAP sponsor labels, accepts explicit no-results or real records, validates Mancomunidad de Montejurra identity and rejects Servicios de Montejurra S.A., SERTECMA S.L., member municipalities, concejos, agrupaciones and other entities; preserves card data and drops mismatched detail requirements and documents. It covers only future IVAP-published calls under those labels, not calls published solely on montejurra.com, the notice board, BON or BOE."
+      },
+      "note": "2026-12-29 coverage follow-up. The official Mancomunidad website and its /empleo-ofertas/ listing remain behind the HTTP 202 JavaScript challenge and were not bypassed. A previously missed reusable official search was connected instead: the IVAP public-employment search filtered by eight exact Mancomunidad sponsor labels. All active and all-time queries currently return the generic IVAP service-unavailable page, so no current call or deadline is verified. The official Euskadi open-data employment catalogue has 9,377 rows and no Montejurra, Servicios de Montejurra or SERTECMA record; the registered euskadi source already reads it. Electronic-office catalogue has no job listing, the notice board is robots-disallowed, and the ANIMSA transparency portal only offers an information-request form. BON employment-classification check with publisher MANCOMUNIDAD DE MONTEJURRA returns only one non-employment 2018 statutes correction; existing bon-local already covers future section 2.1 calls. Servicios de Montejurra S.A. and SERTECMA S.L. offerings are not attributed to the Mancomunidad. The new montejurra scraper and focused tests are registered; coverage is partial and does not prove absence of vacancies."
     }
   },
   {
