@@ -3097,7 +3097,7 @@
     "province": null,
     "reportLine": 27,
     "status": "pending",
-    "note": "BIMEPen webgune ofiziala, robots.txt eta argitaratutako orri eta albisteen sitemapak berrikusi dira; ez da langileak hautatzeko deialdi zehatzik eta haren oinarri ofizialik egiaztatu. Zuzeneko enplegu-estaldura pending dago.",
+    "note": "BIMEPen webgune ofiziala, robots.txt eta argitaratutako orri eta albisteen sitemapak berrikusi dira; ez da langileak hautatzeko deialdi zehatzik eta haren oinarri ofizialik egiaztatu. 2026-12-29ko estaldura-jarraipenean BIMEPen webgunea eta sitemapak, EVEren BIMEP gardentasun-orria eta bertako «Personal» 2025 PDFa, BOPVren bilaketa, IVAPen kontsultak eta Euskadiko enplegu publikoko datu irekien feeda berrikusi ziren. Gardentasun-orriko «Personal» errenkadak 2025-12-31ko 4 langileren laburpen PDFa lotzen du; ez dago deialdi-zerrendarik. Xehetasunak `employmentFollowup` eremuan daude. Zuzeneko enplegu-estaldura pending dago.",
     "websiteFromDirectory": "https://bimep.com/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/biscay-marine-energy-platform-s-a-bimep/web01-a2ogafin/es/",
     "websiteDirectoryName": "Biscay Marine Energy Platform, S.A. (BIMEP)",
@@ -3121,7 +3121,7 @@
       "note": "Published website identity references only, not employment coverage or vacancy absence."
     },
     "employmentReview": {
-      "checkedAt": "2026-12-22T02:22:49Z",
+      "checkedAt": "2026-12-29",
       "status": "official-site-reviewed-no-attributed-call",
       "officialHomepageUrl": "https://www.bimep.com/",
       "officialRobotsUrl": "https://www.bimep.com/robots.txt",
@@ -3130,7 +3130,167 @@
       "officialNewsSitemapUrl": "https://www.bimep.com/wp-sitemap-posts-post-1.xml",
       "institutionDirectoryUrl": "https://www.euskadi.eus/entidad/biscay-marine-energy-platform-s-a-bimep/web01-a2ogafin/es/",
       "parentTransparencyUrl": "https://www.eve.eus/portal-de-la-transparencia/bimep/",
-      "note": "Euskadiko erakunde-direktorio ofizialak Biscay Marine Energy Platform, S.A. (BIMEP) eta bimep.com webgunea lotzen ditu. Aurreko berrikuspenean webgunearen hasierak, albisteen orriak, robots.txt fitxategiak eta WordPress sitemap ofizialak HTTP 200 eman zuten; hasierako nabigazioan eta argitaratutako 15 orrien eta 24 albisteen sitemapetan ez zegoen enplegu edo langileen hautaketa atalik edo deialdirik. 2026-12-22ko jarraipenean EVEren BIMEP gardentasun-orri ofiziala aztertu da: «Personal» errenkadak ez du estekarik edo agiri erantsirik, eta orriak ez du enplegu-deialdien zerrendarik. BIMEPen webguneko albisteak proiektu teknologikoei buruzkoak dira. Ez da BIMEPi espresuki esleitutako lanpostu-deialdirik eta haren oinarri ofizialik batera egiaztatu, ezta etorkizuneko deialdiak aurkitzeko enplegu-zerrenda berrerabilgarririk ere; ez da scraper-rik edo fitxarik gehitu. Berrikuspen honek ez du iragarki historiko guztien estaldura edo lanposturik eza frogatzen."
+      "note": "Euskadiko erakunde-direktorio ofizialak Biscay Marine Energy Platform, S.A. (BIMEP) eta bimep.com webgunea lotzen ditu. Aurreko berrikuspenean webgunearen hasierak, albisteen orriak, robots.txt fitxategiak eta WordPress sitemap ofizialak HTTP 200 eman zuten; hasierako nabigazioan eta argitaratutako 15 orrien eta 24 albisteen sitemapetan ez zegoen enplegu edo langileen hautaketa atalik edo deialdirik. 2026-12-22ko jarraipenean EVEren BIMEP gardentasun-orri ofiziala aztertu zen, baina «Personal» errenkadari buruzko oharra okerra zen: 2026-12-29an egiaztatu da errenkadak 2025-12-31ko langile-laburpenaren PDFa lotzen duela (4 langile; izenik, lanpostu-hutsik edo hautaketa-prozesurik gabe), eta orriak ez duela enplegu-deialdien zerrendarik. BIMEPen webguneko albisteak proiektu teknologikoei buruzkoak dira. Ez da BIMEPi espresuki esleitutako lanpostu-deialdirik eta haren oinarri ofizialik batera egiaztatu, ezta etorkizuneko deialdiak aurkitzeko enplegu-zerrenda berrerabilgarririk ere; ez da scraper-rik edo fitxarik gehitu. Berrikuspen honek ez du iragarki historiko guztien estaldura edo lanposturik eza frogatzen. 2026-12-29ko xehetasunak `employmentFollowup` eremuan daude."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-29",
+      "status": "official-transparency-staff-summary-no-attributed-call-no-new-scraper",
+      "verifiedCalls": 0,
+      "officialSite": {
+        "homepageUrl": "https://www.bimep.com/",
+        "homepageHttpStatus": 200,
+        "homepageBytes": 76346,
+        "homepageSha256": "97474ef6e35886161e55ebdb5d8de34a0e72de7e6cfbf464260564631f49cde0",
+        "robotsUrl": "https://www.bimep.com/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 186,
+        "robotsSha256": "c44aee16a325f02e72e9da1b7ec85764bc37c350f73beb90db6c8c23ab99b25b",
+        "sitemapUrl": "https://www.bimep.com/wp-sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 963,
+        "sitemapSha256": "20b971d778b26b5d17d15b2355d122c6041c491d7c65da343723009e665ba84a",
+        "sitemapChildCount": 8,
+        "sitemapInventory": {
+          "pages": 15,
+          "posts": 24,
+          "contentParts": 6,
+          "sliders": 2,
+          "projects": 8,
+          "publications": 7,
+          "categories": 2,
+          "tags": 2
+        },
+        "wordpressSearchQueries": ["empleo", "trabajo", "trabaja", "seleccion", "personal", "bolsa", "rrhh", "oferta"],
+        "note": "Homepage, robots.txt and all eight child sitemaps returned HTTP 200. The site has no employment, recruitment or selection page; WordPress search returned only general news, legal and privacy pages, and the publication sitemap contains only placeholder/test entries. No vacancy, deadline, syllabus or selection bases are published."
+      },
+      "officialEntityDirectory": {
+        "url": "https://www.euskadi.eus/entidad/biscay-marine-energy-platform-s-a-bimep/web01-a2ogafin/es/",
+        "httpStatus": 200,
+        "bytes": 33476,
+        "sha256": "d6b1780b1bbcc78d46e71e9c2d44c8d976b024270bce9a3d142af218bd8910d6",
+        "note": "Official Euskadi entity directory identifies Biscay Marine Energy Platform, S.A. (BIMEP) and links bimep.com. It publishes no separate employment portal or staff call."
+      },
+      "parentTransparencyPage": {
+        "url": "https://www.eve.eus/portal-de-la-transparencia/bimep/",
+        "httpStatus": 200,
+        "bytes": 127878,
+        "sha256": "98282b4482c1d883886eb115aa7e74ab221079d262bd2f5bcf22c2c0b034215e",
+        "personalRow": {
+          "label": "Personal",
+          "documentUrl": "https://www.eve.eus/assets/media/04.-Personal-BIMEPSA_2025.pdf",
+          "httpStatus": 200,
+          "bytes": 113334,
+          "sha256": "e836cca9b3664b7af24980cd229b8c12d574ecaf3085911d7d3f8b78026da662",
+          "pages": 1,
+          "documentDate": "2026-01-22",
+          "asOf": "2025-12-31",
+          "staffCount": 4,
+          "summary": "Biscay Marine Energy Platform, S.A. at 31 December 2025: 4 people (department/area row shows «-» and 4); 1 woman and 3 men; categories Directivo 1, Responsable 2 1, Técnica 4 1, Técnica 3 1; 4 indefinite, 0 eventual.",
+          "note": "The Personal row does link to this one-page aggregate staff summary. It lists no names, vacancies, recruitment process, deadline or selection bases. This corrects the earlier 2026-12-22 note that the row had no link or attached document."
+        },
+        "otherUpdatedDocuments": [
+          {
+            "label": "Estatutos",
+            "url": "https://www.eve.eus/assets/media/01.-BIMEP-Estatutos-act.-14-01-2026.pdf",
+            "httpStatus": 200,
+            "bytes": 251697,
+            "sha256": "555c95f0ede20fe83bfaa8d7d0d7a234662649d41ca4cd72bb73b873b7dde125",
+            "pages": 14,
+            "note": "Updated statutes dated 14 January 2026; governance document, not an employment listing."
+          },
+          {
+            "label": "Consejo Administración",
+            "url": "https://www.eve.eus/assets/media/03.-Consejo-Administracion-BIMEPSA-rev-31-07-2026.pdf",
+            "httpStatus": 200,
+            "bytes": 98929,
+            "sha256": "6594acbbb61454f0b94df306a548dab5782b1bd949a4b61da42dbdbdcb0e29f056",
+            "pages": 1,
+            "note": "Board composition revision dated 31 July 2026; governance document, not an employment listing."
+          }
+        ],
+        "note": "The page contains no employment listing, vacancy board or selection-process section. The Personal PDF is a static annual aggregate staff disclosure, not a reusable listing of future calls. The updated statutes and board composition are governance documents."
+      },
+      "bopvSearch": {
+        "searchUrl": "https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2",
+        "method": "POST",
+        "query": "textoDisposicion=BIMEP",
+        "httpStatus": 200,
+        "bytes": 69539,
+        "sha256": "ac35c0ed6a64da3ecd04899c0a55a7d8e0e606c91ffe26f3b1b7e41838e2677f",
+        "results": 5,
+        "employmentCalls": 0,
+        "notices": [
+          {
+            "id": "2026/05025",
+            "summary": "Decreto 187/2026, de 10 de noviembre: authorises EVE participation in BIMEP capital increase and a change to article 6 of the bylaws."
+          },
+          {
+            "id": "2026/04789",
+            "summary": "Anuncio del director de Puertos, Asuntos Marítimos y Litoral: public information on a Fundación Azti maritime-domain occupation application in the Bimep area."
+          },
+          {
+            "id": "2025/05485",
+            "summary": "Decreto 239/2025, de 9 de diciembre: authorises EVE participation in a BIMEP capital increase and a change to article 6 of the bylaws."
+          },
+          {
+            "id": "2018/04679",
+            "summary": "Acuerdo del Pleno del Tribunal Vasco de Cuentas Públicas: definitive approval of the 2016 EVE audit report."
+          },
+          {
+            "id": "2011/06306",
+            "summary": "Decreto 270/2011, de 20 de diciembre: authorises EVE participation in the new BIMEP company."
+          }
+        ],
+        "otherQueries": [
+          {"query": "BIMEPSA", "results": 0},
+          {"query": "BIMEP SA", "results": 0},
+          {"query": "Biscay Marine Energy Platform", "results": 5}
+        ],
+        "note": "Full-text BOPV search executed with the official advanced-search form session. None of the five notices is an employment call, selection process, job vacancy or bases document."
+      },
+      "officialEmploymentSources": {
+        "ivapQueries": [
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.BIMEP;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150432,
+            "sha256": "6d8b66908cbcf1902e041d67e31eba696eeb257b281df20910d78b47d7618f9c",
+            "result": "generic-service-unavailable-page"
+          },
+          {
+            "url": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m=rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.BISCAY+MARINE+ENERGY+PLATFORM;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+            "httpStatus": 200,
+            "bytes": 150462,
+            "sha256": "ced81450b3fcd27ea9e8178e0fde55b4ff5376f4181ce757c1c7ad8ea2d854d4",
+            "result": "generic-service-unavailable-page"
+          }
+        ],
+        "ivapNote": "Both sponsor queries returned the generic service-unavailable page (Lo sentimos, pero en estos momentos no podemos proporcionarle el servicio solicitado), not an explicit no-results message, so they are not counted as empty results.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataTargetRecords": 0,
+        "openDataEveRecords": 46,
+        "existingRecurringSources": ["euskadi"],
+        "openDataNote": "The feed has 9,377 records and none mentions BIMEP, Biscay or Marine Energy. Its 46 Ente Vasco de la Energía records are sponsored by EVE, not BIMEP. The feed is already consumed by the registered euskadi scraper, so future BIMEP-attributed feed records would be discovered without code changes."
+      },
+      "externalActiveOfferChecks": {
+        "campoOchandianoUrl": "https://www.campo-ochandiano.com/conexiones/api/ProcesoSeleccion/GetActivos",
+        "campoOchandianoHttpStatus": 200,
+        "campoOchandianoBytes": 688733,
+        "campoOchandianoSha256": "b7a31dbc2d98a101e8a242374b6f58244a32a71aa24899016160e6c3873bfe37",
+        "campoOchandianoActiveOffers": 41,
+        "campoOchandianoBimepMatches": 0,
+        "bateaUrl": "https://empleo.batea.com/jobs.json",
+        "bateaHttpStatus": 200,
+        "bateaBytes": 420943,
+        "bateaSha256": "a9cb8795d95c13092c96377a4a8180d967c0b73849fc372794b583b617d15205",
+        "bateaBimepMatches": 0,
+        "note": "These private selection portals are not official BIMEP listings and are not a reusable official source; they were checked only for cross-evidence and contained no BIMEP/Biscay/Marine Energy offer."
+      },
+      "note": "2026-12-29 coverage follow-up reviewed the BIMEP homepage, robots.txt, all eight WordPress child sitemaps and WordPress search; the official Euskadi entity directory; EVE's BIMEP transparency page and its linked 2025 staff summary, updated statutes and board composition; BOPV full-text search; IVAP sponsor queries; the Euskadi public-employment open-data feed; and private-provider active-offer portals. The transparency Personal row links to an official one-page 2025 staff summary showing 4 staff as of 2025-12-31, correcting the earlier note that no link or document existed. The summary contains aggregate staffing data only, not a vacancy or selection listing. BOPV returned five BIMEP-related notices, all governance, public-domain or audit notices, with no employment call. BOPV and the BIMEP site contain no reusable official employment listing; EVE's page has no selection listing; IVAP queries returned a generic service-unavailable page; and the open-data feed has no BIMEP record (the existing euskadi scraper already consumes it). No BIMEP-attributed employment call or official selection basis was verified, so no scraper, focused test, registration or catalogue record was added. Coverage remains pending; this review does not prove absence of future vacancies or complete employment coverage."
     }
   },
   {

@@ -14038,3 +14038,75 @@ webgunean agertzen diren 2026ko psikologo, fisioterapeuta eta terapeuta
 okupazionalaren prozesuak gizarte-zerbitzuetako mankomunitatearenak dira,
 ez Lumbierko Udalarenak. Zuzeneko udal-estaldura `connected-partial` da;
 ez da gaurko lanpostu hutsik egiaztatu.
+
+## BIMEP: gardentasuneko langile-laburpena eta deialdirik gabeko iturriak (2026-12-29)
+
+2026-12-29ko estaldura-jarraipenean [BIMEPen webgune ofiziala](https://www.bimep.com/)
+(HTTP 200; 76.346 byte; SHA-256 `97474ef6e35886161e55ebdb5d8de34a0e72de7e6cfbf464260564631f49cde0`),
+[`robots.txt`](https://www.bimep.com/robots.txt) (HTTP 200; 186 byte;
+SHA-256 `c44aee16a325f02e72e9da1b7ec85764bc37c350f73beb90db6c8c23ab99b25b`),
+[WordPress sitemap indizea](https://www.bimep.com/wp-sitemap.xml) (HTTP 200;
+963 byte; SHA-256 `20b971d778b26b5d17d15b2355d122c6041c491d7c65da343723009e665ba84a`)
+eta haren zortzi azpi-sitemapak berrikusi ziren: 15 orri, 24 albiste, 6
+`content_part`, 2 slider, 8 proiektu, 7 publikazio, 2 kategoria eta 2 etiketa.
+Webguneak ez du enplegu, kontratazio edo hautaketa atalik; WordPress bilaketek
+(`empleo`, `trabajo`, `trabaja`, `seleccion`, `personal`, `bolsa`, `rrhh`,
+`oferta`) albiste, lege- eta pribatutasun-orri orokorrak baino ez dituzte
+erakutsi, eta publikazioen sitemapa proba-placeholderrez osatuta dago.
+
+[Euskadiko erakunde-fitxak](https://www.euskadi.eus/entidad/biscay-marine-energy-platform-s-a-bimep/web01-a2ogafin/es/)
+(HTTP 200; 33.476 byte; SHA-256
+`d6b1780b1bbcc78d46e71e9c2d44c8d976b024270bce9a3d142af218bd8910d6`)
+Biscay Marine Energy Platform, S.A. (BIMEP) eta bimep.com lotzen ditu, baina ez
+du enplegu-atari propiorik. [EVEren BIMEP gardentasun-orriak](https://www.eve.eus/portal-de-la-transparencia/bimep/)
+(HTTP 200; 127.878 byte; SHA-256
+`98282b4482c1d883886eb115aa7e74ab221079d262bd2f5bcf22c2c0b034215e`)
+baliozko esteka du «Personal» errenkadan, eta horrek [2025eko langile-laburpenaren PDFa](https://www.eve.eus/assets/media/04.-Personal-BIMEPSA_2025.pdf)
+lotzen du (HTTP 200; 113.334 byte; orri 1; SHA-256
+`e836cca9b3664b7af24980cd229b8c12d574ecaf3085911d7d3f8b78026da662`;
+2026-01-22ko dokumentua, 2025-12-31ko datuekin). Laburpenak 4 langile
+ditu: 4 langile, sail/atal-erreferentziarik gabe; 1 emakume eta 3 gizon; kategoriaz 1 zuzendari, 1
+2. arduradun, 1 4. teknikari eta 1 3. teknikari; 4 finko eta 0
+behin-behineko. Ez ditu
+izenik, lanpostu-hutsik, hautaketa-prozesurik, eperik edo oinarririk
+jasotzen. Honek zuzentzen du 2026-12-22ko oharrak «Personal» errenkadak
+estekarik edo agiririk ez zuela zioena. Orri berean lotutako [2026-01-14ko estatutuak](https://www.eve.eus/assets/media/01.-BIMEP-Estatutos-act.-14-01-2026.pdf)
+(HTTP 200; 251.697 byte; 14 orri; SHA-256
+`555c95f0ede20fe83bfaa8d7d0d7a234662649d41ca4cd72bb73b873b7dde125`)
+eta [2026-07-31ko kontseiluaren osaera](https://www.eve.eus/assets/media/03.-Consejo-Administracion-BIMEPSA-rev-31-07-2026.pdf)
+(HTTP 200; 98.929 byte; orri 1; SHA-256
+`6594acbbb61454f0b94df306a548dab5782b1bd949a4b61da42dbdcb0e29f056`)
+gobernantza-agiriak dira, ez enplegu-deialdiak. Errenkadak eta laburpenak
+ez dute etorkizuneko deialdiak aurkitzeko hautaketagune berrerabilgarririk
+osatzen.
+
+[BOPVren bilaketa aurreratu ofizialak](https://www.euskadi.eus/web01-bopv/es/p43aBOPVWebWar/buscarAvanzada.do?idioma=es&tipoBusqueda=2)
+`BIMEP` testu osoko kontsultarekin 5 ohar eman zituen (HTTP 200; 69.539 byte;
+SHA-256 `ac35c0ed6a64da3ecd04899c0a55a7d8e0e606c91ffe26f3b1b7e41838e2677f`):
+2026/05025 eta 2025/05485 (EVEren kapital-handitzeen eta estatutuen
+baimen-dekretuak), 2026/04789 (Fundación Aztiren itsas eremuaren
+informazio publikoa), 2018/04679 (EVEren 2016ko kontu-fiskalizazioa) eta
+2011/06306 (BIMEPen sorrera-baimena). Inork ez du enplegu-deialdi, plaza,
+oinarri edo epeplaririk. `BIMEPSA` eta `BIMEP SA` bilaketek 0 emaitza eman zuten;
+`Biscay Marine Energy Platform` bilaketak 5 ohar berak. IVAPen `BIMEP` eta
+`BISCAY MARINE ENERGY PLATFORM` babesle-kontsultzek zerbitzu ez-eskurako orri
+generikoa itzuli zuten (150.432 byte, SHA-256
+`6d8b66908cbcf1902e041d67e31eba696eeb257b281df20910d78b47d7618f9c`;
+150.462 byte, SHA-256
+`ced81450b3fcd27ea9e8178e0fde55b4ff5376f4181ce757c1c7ad8ea2d854d4`), ez
+emaitza-hutsik. [Euskadiko enplegu publikoko datu irekien feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`; 9.377
+erregistro) ez du BIMEP, Biscay edo Marine Energy aipatzen duen erregistrorik;
+46 erregistro Ente Vasco de la Energía babeslearenak dira, ez BIMEPenak.
+Lehendik erregistratutako `euskadi` scraperrak feeda kontsumitzen du.
+Campo & Ochandianoren 41 eskaintza aktiboen APIak eta Batearen eskaintzek
+ere ez zuten BIMEP aipamenik; atari pribatuak dira eta ez dira BIMEPen
+iturri ofizial berrerabilgarri gisa hartu.
+
+Ez da BIMEPi egotzitako enplegu-deialdi edo hautaketa-agiri ofizialik
+egiaztatu, eta ez dago etorkizuneko deialdiak kodea aldatu gabe aurkitzeko
+iturri ofizial berrerabilgarririk. Beraz, ez da scraper, proba fokuratu,
+erregistro edo katalogo-fitxarik gehitu. Zuzeneko estaldura `pending` da;
+berrikuspenak ez ditu etorkizuneko lanpostu-hutsik eza edo enplegu-estaldura
+osoa frogatzen.
