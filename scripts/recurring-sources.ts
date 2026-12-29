@@ -17,7 +17,7 @@ export const recurringSourceIds = [
   'itelazpi', 'gizain', 'navarrabiomed', 'choisir-public',
   'biogipuzkoa', 'musikene', 'kabia', 'alokabide', 'ifas',
   'uliazpi', 'lantik', 'uppa', 'tracasa', 'chcb', 'cma-nouvelle-aquitaine', 'ejie',
-  'bassussarry', 'guethary', 'guiche', 'hendaye', 'ascain', 'mouguerre', 'briscous', 'ainhoa', 'baigorry', 'arcangues', 'ahetze', 'labastide-clairence', 'hasparren', 'iholdy', 'arancou', 'souraide', 'saint-jean-de-luz', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'saint-palais', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
+  'bassussarry', 'guethary', 'guiche', 'hendaye', 'ascain', 'mouguerre', 'briscous', 'ainhoa', 'baigorry', 'arcangues', 'ahetze', 'labastide-clairence', 'hasparren', 'iholdy', 'arancou', 'souraide', 'saint-jean-de-luz', 'villefranque', 'saint-pierre-dirube', 'bidart', 'espelette', 'saint-palais', 'mauleon-licharre', 'biarritz', 'bizkaia', 'gobierno-vasco', 'emploi-territorial', 'cpen',
   'gipuzkoa', 'capb', 'lanbide', 'euskotren', 'euskadi',
   'eitb', 'araba', 'donostia', 'ivap', 'navarra', 'cdg64',
 ] as const;

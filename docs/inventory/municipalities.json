@@ -57639,7 +57639,7 @@
     "officialCode": "64371",
     "aliases": [],
     "type": "municipality",
-    "sourceIds": [],
+    "sourceIds": ["mauleon-licharre"],
     "note": "64 departamenduko datu ofizialetan CAPBko kide gisa egiaztatua (SIREN 200067106). Enplegu-atariaren estaldura bereizita egiaztatu behar da.",
     "directoryStatus": "verified",
     "directoryUrl": "https://data.le64.fr/api/explore/v2.1/catalog/datasets/communes-64/records",
@@ -57658,15 +57658,71 @@
     "provinceClassification": "historical-cultural",
     "provinceLookupStatus": "classified",
     "employmentPageReview": {
-      "reviewedAt": "2026-12-22T01:11:04Z",
+      "reviewedAt": "2026-12-29T09:25:00Z",
       "url": "https://www.mauleon-licharre.fr/blog/categories/actualites",
-      "outcome": "official-notices-found-document-unverified",
-      "note": "The official municipal ACTUALITES listing publishes recruitment notices. A previously missed 16 June 2026 manager de commerce posting states a 15 July 2026 application deadline and links a complete PDF through a Wix download button. The 11 September 2026 technical-services posting states a 2 October 2026 deadline; a 30 December 2025 technical-services posting is also historical. The rendered Wix buttons expose no direct PDF URL, so the complete documents and selection conditions remain unverified. The site also exposes a rolling, 20-item official RSS feed at /blog-feed.xml; it contained no recruitment item on this review and does not provide a complete archive. The feed and listing were fetched successfully with curl, while Python requests failed certificate verification with its local trust store. No recurring scraper or call record is added pending reliable document verification and a focused feed parser. This review does not establish complete coverage or current vacancies.",
+      "outcome": "reusable-official-news-listing-connected-no-current-mauleon-call",
+      "note": "Coverage follow-up on 29 December 2026: the official municipal ACTUALITES listing and its Wix Blog JSON endpoints returned HTTP 200 with the scheduled undici client; robots.txt allows crawling except *?lightbox=, and download-files.wixmp.com robots.txt allows its /ugd/ PDF paths. The official listing API (authenticated with the anonymous Wix Blog token issued by the site's /_api/v1/access-tokens endpoint) was paged through all 8 pages of 50 posts, yielding 398 unique posts. All 398 titles and excerpts were reviewed and recruitment-title candidates were read through the site's post-page API, which exposes the complete rich-text notice and each attached file's Wix file id. The rendered Wix download buttons hide their URLs, but resolving each file id through the official media path yields stable public PDFs at https://download-files.wixmp.com/ugd/{fileId}. All six municipal recruitment PDFs returned HTTP 200, application/pdf and valid %PDF signatures with recorded SHA-256 hashes. Verified historical municipal calls are: 11 September 2026 agent polyvalent des services techniques à temps complet, application deadline 2 October 2026, PDF SHA-256 a88a94e7cde9d5044b4bdf4480392b13ce31cc0bc8d61804ec548f7dd2698f90; 16 June 2026 manager de commerce, deadline 15 July 2026, PDF SHA-256 3ba629afbfc8ccc8dcd2b4573edae1f2609e7d4ac4b0db4703f206df3d521245; 30 December 2025 agent polyvalent des services techniques de la Mairie, deadline 6 February 2026, PDF SHA-256 1a93cb655bc133d24863c3a27796fc17ed496c55ea832f1c831455f5f37eca96; 9 September 2025 La Mairie recrute un électricien, deadline 15 November 2025, PDF SHA-256 adffec566dcb579292791dd4f56b850f6cbf8fe8bddea29e713091026fccef6c; 17 October 2023 agent polyvalent des services techniques, deadline 3 November 2023, PDF SHA-256 8eb0018563a677d5d85cedadb531720b8babfbe892deb1c8aaa687594ac77cab; and 2 August 2023 ATSEM replacement, whose post text states no application deadline but whose official PDF states 18 August 2023, PDF SHA-256 9aa103b8bc3080617a36e85172457c043c45eb54e393208b418a4be03afb6508. The 'Offre d'emploi : service civique' post (10 September 2026, plus 2024 and 2023 school service civique posts) is volunteer service, not public employment, and is excluded; Office 64 de l'Habitat (3 November 2023) and Château de Libarrenx (1 September 2025) are other employers and excluded; the 26 June 2025 'Offre emploi : électricien' post had no readable rich text or attached file and was skipped. A new recurring mauleon-licharre scraper now starts at the official ACTUALITES listing API, pages through the complete category archive, filters recruitment titles, verifies that the commune or mairie de Mauléon-Licharre is named as employer, excludes service civique, other employers and Emploi Territorial offer links, extracts only explicit deadlines stated in the post text, attaches verified PDFs from download-files.wixmp.com with SHA-256, and leaves deadlines stated only in PDFs pending (for example the 18 August 2023 ATSEM deadline). The rolling 20-item /blog-feed.xml feed remains documented but is not the archive source because it rolls off older posts. No current open Mauleon-Licharre municipal call was verified on 29 December 2026; title filtering can miss notices worded without recruitment terms, other categories or image-only posts can be missed, and the existing emploi-territorial departmental scraper continues to cover Mauleon-Licharre offers published there. Coverage remains partial and does not establish absence of future vacancies.",
+      "priorReview": "2026-12-22T01:11:04Z (official-notices-found-document-unverified; url https://www.mauleon-licharre.fr/blog/categories/actualites; rssFeedUrl https://www.mauleon-licharre.fr/blog-feed.xml; additionalNoticeUrl https://www.mauleon-licharre.fr/post/offre-d-emploi-manager-de-commerce; observedNoticeUrl https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-des-services-techniques-%C3%A0-temps-complet; olderNoticeUrl https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-dans-les-services-techniques-de-la-mairie; unpublishedNationalOfferUrl https://choisirleservicepublic.gouv.fr/offre-emploi/agent-des-interventions-techniques-polyvalent-en-milieu-rural-hf---commune-de-maulon-licharre-reference-O064260908000839/): The official municipal ACTUALITES listing publishes recruitment notices. A previously missed 16 June 2026 manager de commerce posting states a 15 July 2026 application deadline and links a complete PDF through a Wix download button. The 11 September 2026 technical-services posting states a 2 October 2026 deadline; a 30 December 2025 technical-services posting is also historical. The rendered Wix buttons expose no direct PDF URL, so the complete documents and selection conditions remain unverified. The site also exposes a rolling, 20-item official RSS feed at /blog-feed.xml; it contained no recruitment item on this review and does not provide a complete archive. The feed and listing were fetched successfully with curl, while Python requests failed certificate verification with its local trust store. No recurring scraper or call record is added pending reliable document verification and a focused feed parser. This review does not establish complete coverage or current vacancies.",
+      "officialListingUrl": "https://www.mauleon-licharre.fr/blog/categories/actualites",
+      "listingApiUrl": "https://www.mauleon-licharre.fr/_api/blog-frontend-adapter-public/v2/post-feed-page?page=1&pageSize=50&languageCode=fr&categoryOptions.id=actualites&type=CATEGORY",
+      "listingPostCount": 398,
+      "listingPagesChecked": 8,
       "rssFeedUrl": "https://www.mauleon-licharre.fr/blog-feed.xml",
       "additionalNoticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-manager-de-commerce",
       "observedNoticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-des-services-techniques-%C3%A0-temps-complet",
       "olderNoticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-dans-les-services-techniques-de-la-mairie",
-      "unpublishedNationalOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-des-interventions-techniques-polyvalent-en-milieu-rural-hf---commune-de-maulon-licharre-reference-O064260908000839/"
+      "unpublishedNationalOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-des-interventions-techniques-polyvalent-en-milieu-rural-hf---commune-de-maulon-licharre-reference-O064260908000839/",
+      "verifiedHistoricalCalls": [
+        {
+          "title": "Offre d'emploi : agent polyvalent des services techniques à temps complet",
+          "noticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-des-services-techniques-%C3%A0-temps-complet",
+          "publishedAt": "2026-09-11",
+          "deadline": "2026-10-02",
+          "pdfUrl": "https://download-files.wixmp.com/ugd/4a7145_7c00c4b677fb4aa78e3ba238c2a8881b.pdf",
+          "pdfSha256": "a88a94e7cde9d5044b4bdf4480392b13ce31cc0bc8d61804ec548f7dd2698f90"
+        },
+        {
+          "title": "Offre d'emploi : manager de commerce",
+          "noticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-manager-de-commerce",
+          "publishedAt": "2026-06-16",
+          "deadline": "2026-07-15",
+          "pdfUrl": "https://download-files.wixmp.com/ugd/4a7145_7b51f681489d4a07a8d74abcceef109c.pdf",
+          "pdfSha256": "3ba629afbfc8ccc8dcd2b4573edae1f2609e7d4ac4b0db4703f206df3d521245"
+        },
+        {
+          "title": "Offre d'emploi : agent polyvalent dans les services techniques de la Mairie",
+          "noticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi-agent-polyvalent-dans-les-services-techniques-de-la-mairie",
+          "publishedAt": "2025-12-30",
+          "deadline": "2026-02-06",
+          "pdfUrl": "https://download-files.wixmp.com/ugd/4a7145_1628333aa5de43eb949fa32f4a0f0bc2.pdf",
+          "pdfSha256": "1a93cb655bc133d24863c3a27796fc17ed496c55ea832f1c831455f5f37eca96"
+        },
+        {
+          "title": "La Mairie recrute un électricien",
+          "noticeUrl": "https://www.mauleon-licharre.fr/post/la-mairie-recrute-un-%C3%A9lectricien",
+          "publishedAt": "2025-09-09",
+          "deadline": "2025-11-15",
+          "pdfUrl": "https://download-files.wixmp.com/ugd/4a7145_23784a923ec6428a8e8201a0c2fc7b9d.pdf",
+          "pdfSha256": "adffec566dcb579292791dd4f56b850f6cbf8fe8bddea29e713091026fccef6c"
+        },
+        {
+          "title": "La Commune de Mauléon-Licharre recrute un agent polyvalent des Services Techniques",
+          "noticeUrl": "https://www.mauleon-licharre.fr/post/la-commune-de-maul%C3%A9on-licharre-recrute-un-agent-polyvalent-des-services-techniques",
+          "publishedAt": "2023-10-17",
+          "deadline": "2023-11-03",
+          "pdfUrl": "https://download-files.wixmp.com/ugd/4a7145_c6273c9c447c4531941cfc54e63cf4ed.pdf",
+          "pdfSha256": "8eb0018563a677d5d85cedadb531720b8babfbe892deb1c8aaa687594ac77cab"
+        },
+        {
+          "title": "Offre d'emploi",
+          "noticeUrl": "https://www.mauleon-licharre.fr/post/offre-d-emploi",
+          "publishedAt": "2023-08-02",
+          "deadline": null,
+          "pdfDeadline": "2023-08-18",
+          "pdfUrl": "https://download-files.wixmp.com/ugd/4a7145_39a1a47816564831b59d217bd5019066.pdf",
+          "pdfSha256": "9aa103b8bc3080617a36e85172457c043c45eb54e393208b418a4be03afb6508"
+        }
+      ]
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
