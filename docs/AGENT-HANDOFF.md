@@ -75,7 +75,7 @@ lantzen zuen cron-a gelditzeko agindu zuen, eta geroago esplizituki eskatu zuen
 `scripts/continue-inventory.py --loop` sarrera berriro aktibatzea. Crontab-ak
 orduro, `:00` minutuan, exekutatzen du sarrera hori OpenCode bidez; `--check-only`
 probak OpenCode CLIa erabilgarri dagoela egiaztatzen du. `oposaketia_scraper_1`
-kontainerra martxan zegoen 2026-12-30ean, baina **ikus beheko hedapen-desadostasuna**.
+kontainerra martxan zegoen 2026-12-30ean, ikus beheko hedapen-atala.
 `app`, `web` eta `db` kontainerrak ere martxan eta APIa osasuntsu zeuden.
 Cron-aren sarrerak `~/.config/oposaketia/inventory.env` kargatzen du;
 sekretuak ez kopiatu. Scheduler-ak OpenCode erabiltzen du, eta tokiko deploy-a
@@ -97,23 +97,14 @@ entitate berririk hautatzen. `git pull --ff-only`-ek `main` adarra `d9c93ce`-ra
 ekarri zuen; ordura arte logean `main` eta `origin/main` desberdinak zirelako
 saltatutako exekuzioak ageri ziren.
 
-### Azken commit-aren hedapen-desadostasuna
+### Eguneroko scraper-aren hedapena
 
-`d9c93ce` commit-ak (`README.md`, `docker/docker-compose.yml`) scraper
-kontainerra `tail -f /dev/null` komandoarekin geldi uzteko eta hosteko cron-ak
-`podman exec oposaketia_scraper_1 npm run scrape` **egunean behin 00:00etan**
-abiarazteko asmoa ezarri du. 2026-12-30eko egiaztapenean, ordea, hosteko
-`crontab`-ean **inbentarioaren orduko sarrera soilik** zegoen; ez zegoen
-scraper-aren eguneroko sarrerarik. Gainera, martxan zegoen
-`oposaketia_scraper_1` kontainerraren benetako komandoa oraindik
-`npm run scrape:worker` zen: commit berria **ez zegoen hedatuta**. Horregatik,
-READMEk deskribatutako eguneroko exekuzioa ez zen une hartako egoera erreala.
-Hau berriro egiaztatu eta hedatze/cron konfigurazioa koordinatu behar da;
-kontainerra berritu aurretik eguneko cron-a instalatuta dagoela ziurtatu,
-bestela inportazio automatikoa geldituko da. «Iturriak» interfazeko testuak
-oraindik sei orduko tartea dio eta erabakitako maiztasunarekin lerrokatu behar da.
-READMEren hasierak ikasketak `localStorage`-n gordetzen direla ere badio;
-ikasketen hautaketa kendu zenez, azalpen hori berrikusi behar da.
+2026-12-30ean konpondu zen lehengo desadostasuna: `oposaketia_scraper_1`
+kontainerra geldi dago, eta hosteko crontab-ak `scripts/run-scrape-cron.sh`
+abiarazten du egunero 00:00etan. Erregistroa
+`~/.local/state/oposaketia/scrape-cron.log` fitxategian dago. Lehen exekuzio
+automatikoa 2026-12-31ko 00:00etakoa da: egiaztatu erregistroa eta
+txostenik gabeko aldizkako iturriak.
 
 ## Kodearen mapa
 
@@ -121,8 +112,10 @@ ikasketen hautaketa kendu zenez, azalpen hori berrikusi behar da.
   egoerak, iturri ofizialak, berrikuspenak eta estaldura-mugak.
 - `scripts/sources.ts`: APIan azaltzen diren iturrien erregistroa.
 - `scripts/recurring-sources.ts`: aldizkako exekuzioaren zerrenda zuria.
-- `scripts/scrapers/`: atari zehatzen parseatzaileak; `scripts/scrape.ts`-k
-  lotzen eta datu-basean gordetzen ditu.
+- `scripts/scrapers/`: atari zehatzen parseatzaileak.
+- `scripts/scraper-registry/`: iturri bakoitzaren IDa bere parseatzailearekin
+  lotzen du; aldizkakoak `recurring.ts`-n, historikoak `archive.ts`-n.
+- `scripts/scrape.ts`: exekuzioa, txostenak eta datu-basean gordetzea.
 - `scripts/continue-inventory.py`: OpenCode bidezko inbentario-automatizazioa;
   cron bidez aktibo dago eta pending estaldura-zikloaren aurrerapena tokiko
   egoeran gordetzen du, baita hautaketa, worktree, egiaztapena eta push ere;
@@ -135,10 +128,9 @@ ikasketen hautaketa kendu zenez, azalpen hori berrikusi behar da.
 
 ## Hurrengo lana, lehentasunez
 
-1. **Eguneroko scraper-cronaren migrazioa amaitu edo atzera bota:** goiko
-   desadostasuna konpondu, scraper-ak datuak inportatzen jarraitzen duela
-   egiaztatu, eta README/interfazeko maiztasuna benetako konfigurazioarekin
-   lerrokatu. Inbentarioaren orduko cron-a beste mekanismo bat da.
+1. **Eguneroko scraper-cronaren lehen exekuzioa egiaztatu:** erregistroa eta
+   `scrape_sources` taulako txostenak begiratu. Inbentarioaren orduko cron-a
+   beste mekanismo bat da.
 2. **Aldizkako 334 konektoreak auditatu:** bakoitzak benetan aurkitzen al ditu
    etorkizuneko deialdiak? Prozesu finkoetara mugatutakoak `recurring-sources.ts`
    zerrendatik atera edo zerrenda ofizialaren parser orokor bihurtu.

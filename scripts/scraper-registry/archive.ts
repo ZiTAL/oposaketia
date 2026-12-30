@@ -1,0 +1,694 @@
+import type {ExtractorFactory} from './types';
+import {scrapeAberinBricklayer2020} from '../scrapers/aberin-bricklayer-2020';
+import {scrapeArellanoPeons2025_2026} from '../scrapers/arellano-peons-2025-2026';
+import {scrapeArronizMusic2025} from '../scrapers/arroniz-music-2025';
+import { scrapeEhu } from '../scrapers/ehu';
+import { scrapeOsakidetza } from '../scrapers/osakidetza';
+import { scrapeVitoria } from '../scrapers/vitoria';
+import {scrapeZierbenaOperario2026} from '../scrapers/zierbena-operario-2026';
+import {scrapeLegazpiPeons2026} from '../scrapers/legazpi-peons-2026';
+import {scrapeArratzuServices2025} from '../scrapers/arratzu-services-2025';
+import {scrapeAltzagaCulture2026} from '../scrapers/altzaga-culture-2026';
+import {scrapeZiortzaBolibarMuseum2019} from '../scrapers/ziortza-bolibar-museum-2019';
+import {scrapeUsansoloServices2026} from '../scrapers/usansolo-services-2026';
+import {scrapeBerrizServices2026} from '../scrapers/berriz-services-2026';
+import {scrapeBasauriMaintenance2026} from '../scrapers/basauri-maintenance-2026';
+import {scrapeBermeoSecretary2025} from '../scrapers/bermeo-secretary-2025';
+import {scrapeMuskizArchitect2026} from '../scrapers/muskiz-architect-2026';
+import {scrapeIspasterCleaner2023} from '../scrapers/ispaster-cleaner-2023';
+import {scrapeMendexaOta2026} from '../scrapers/mendexa-ota-2026';
+import {scrapeMendexaOta2023} from '../scrapers/mendexa-ota-2023';
+import {scrapeMenakaStabilization2023} from '../scrapers/menaka-stabilization-2023';
+import {scrapeMuxikaPools2021} from '../scrapers/muxika-pools-2021';
+import {scrapeBusturiaAnimador2025} from '../scrapers/busturia-animador-2025';
+import {scrapePortugaleteDumper2026} from '../scrapers/portugalete-dumper-2026';
+import {scrapePlentziaAuxiliar2023} from '../scrapers/plentzia-auxiliar-2023';
+import {scrapeErrigoitiOperario2026} from '../scrapers/errigoiti-operario-2026';
+import {scrapeTrapagaranAuxiliar2026} from '../scrapers/trapagaran-auxiliar-2026';
+import {scrapeOrtuellaInnovation2026} from '../scrapers/ortuella-innovation-2026';
+import {scrapeLezamaAparejador2022} from '../scrapers/lezama-aparejador-2022';
+import {scrapeElorrioLibraryTechnician2026} from '../scrapers/elorrio-library-technician-2026';
+import {scrapeSondikaOficios2025} from '../scrapers/sondika-oficios-2025';
+import {scrapeZamudioAdministrativo2022} from '../scrapers/zamudio-administrativo-2022';
+import {scrapeLoiuPolice2026} from '../scrapers/loiu-police-2026';
+import {scrapeMungiaPolice2026} from '../scrapers/mungia-police-2026';
+import {scrapeBerangoPolice2026} from '../scrapers/berango-police-2026';
+import {scrapeMundakaCoordinator2025} from '../scrapers/mundaka-coordinator-2025';
+import {scrapeKarrantzaTractor2025} from '../scrapers/karrantza-tractor-2025';
+import {scrapeArrankudiagaSecretary2025} from '../scrapers/arrankudiaga-secretary-2025';
+import {scrapeArrietaAdmin2022} from '../scrapers/arrieta-admin-2022';
+import {scrapeArrigorriagaTag2026} from '../scrapers/arrigorriaga-tag-2026';
+import {scrapeUbideAdminPool2016} from '../scrapers/ubide-admin-pool-2016';
+import {scrapeAulestiPeon2022} from '../scrapers/aulesti-peon-2022';
+import {scrapeLaukizCleaner2022} from '../scrapers/laukiz-cleaner-2022';
+import {scrapeBakioOperario2026} from '../scrapers/bakio-operario-2026';
+import {scrapeLarrabetzuServices2018} from '../scrapers/larrabetzu-services-2018';
+import {scrapeAngletTourisme} from '../scrapers/anglet-tourisme';
+import {scrapeSarePool2026} from '../scrapers/sare-pool-2026';
+import {scrapeSaintPeeCensus2027} from '../scrapers/saint-pee-census-2027';
+import {scrapeUrrugneAnimators2027} from '../scrapers/urrugne-animators-2027';
+import {scrapeSaintJustIbarreSecretary2020} from '../scrapers/saint-just-ibarre-secretary-2020';
+import {scrapeMendiondeCook2026} from '../scrapers/mendionde-cook-2026';
+import {scrapeIdauxMendySecretary2024} from '../scrapers/idaux-mendy-secretary-2024';
+import {scrapeLarressoreTechnical2025} from '../scrapers/larressore-technical-2025';
+import {scrapeCiboureEmployment} from '../scrapers/ciboure-employment-2026-2027';
+import {scrapeUrtRecruitment} from '../scrapers/urt-recruitment-2024';
+import {scrapeMacayeCensus2026} from '../scrapers/macaye-census-2026';
+import {scrapeDgtTraffic2025} from '../scrapers/dgt-traffic-2025';
+import {scrapeJusticeEuskadi2025} from '../scrapers/justice-euskadi-2025';
+import {scrapeAmurrioSports2025} from '../scrapers/amurrio-sports-2025';
+import {scrapeAlegriaDulantziYouthSports2026} from '../scrapers/alegria-dulantzi-youth-sports-2026';
+import {scrapeVillatuertaServices2026} from '../scrapers/villatuerta-services-2026';
+import {scrapePeraltaRegistro2026} from '../scrapers/peralta-registro-2026';
+import {scrapeArarteko} from '../scrapers/ararteko';
+import {scrapeEtxepare} from '../scrapers/etxepare';
+import {scrapeCrlLhk} from '../scrapers/crl-lhk';
+import {scrapeElankidetza} from '../scrapers/elankidetza';
+import {scrapeIvf} from '../scrapers/ivf';
+import {scrapeEts} from '../scrapers/ets';
+import {scrapeEkp} from '../scrapers/ekp';
+import {scrapeMobilityLab} from '../scrapers/mobility-lab';
+import {scrapeAad} from '../scrapers/aad';
+import {scrapeIndesa} from '../scrapers/indesa';
+import {scrapeNaturgolf} from '../scrapers/naturgolf';
+import {scrapeBeaz} from '../scrapers/beaz';
+import {scrapeFundapa} from '../scrapers/fundapa';
+import {scrapeMoncayo} from '../scrapers/moncayo';
+import {scrapeAllo} from '../scrapers/allo';
+import {scrapeAllinAdmin2023} from '../scrapers/allin-admin-2023';
+import {scrapeAibar} from '../scrapers/aibar';
+import {scrapeAduna} from '../scrapers/aduna';
+import {scrapeBarasoain} from '../scrapers/barasoain';
+import {scrapeBarbarin2021} from '../scrapers/barbarin-2021';
+import {scrapeLuquinSecretary2022} from '../scrapers/luquin-secretary-2022';
+import {scrapeBargotaPeon2023} from '../scrapers/bargota-peon-2023';
+import {scrapeBarillasServices2024} from '../scrapers/barillas-services-2024';
+import {scrapeObanosServices2024} from '../scrapers/obanos-services-2024';
+import {scrapeSantacaraServices2025} from '../scrapers/santacara-services-2025';
+import {scrapeDoneztebeEducator2026} from '../scrapers/doneztebe-educator-2026';
+import {scrapeMelidaCulture2024} from '../scrapers/melida-culture-2024';
+import {scrapeBerbinzanaAdmin2023} from '../scrapers/berbinzana-admin-2023';
+import {scrapeMarcillaEconomic2026} from '../scrapers/marcilla-economic-2026';
+import {scrapeCarcarAdmin2022} from '../scrapers/carcar-admin-2022';
+import {scrapeLeacheSecretary2022} from '../scrapers/leache-secretary-2022';
+import {scrapeBertizaranaStabilization2022} from '../scrapers/bertizarana-stabilization-2022';
+import {scrapeErgoienaStabilization2022} from '../scrapers/ergoiena-stabilization-2022';
+import {scrapeBasaburuaEducators2026} from '../scrapers/basaburua-educators-2026';
+import {scrapeAraitzJointServices2026} from '../scrapers/araitz-joint-services-2026';
+import {scrapeAgurain} from '../scrapers/agurain';
+import {scrapeSmbam} from '../scrapers/smbam';
+import {scrapeArbizu} from '../scrapers/arbizu';
+import {scrapeArasServices2022} from '../scrapers/aras-services-2022';
+import {scrapeAreso} from '../scrapers/areso';
+import {scrapeGoizuetaAux2026} from '../scrapers/goizueta-aux-2026';
+import {scrapeHuarteConserje2026} from '../scrapers/huarte-conserje-2026';
+import {scrapeUharteArakilForest2026} from '../scrapers/uharte-arakil-forest-2026';
+import {scrapeBeriainCoordinator2026} from '../scrapers/beriain-coordinator-2026';
+import {scrapeIgantziServices2025} from '../scrapers/igantzi-services-2025';
+import {scrapeImotzGardeners2026} from '../scrapers/imotz-gardeners-2026';
+import {scrapeAntzuola} from '../scrapers/antzuola';
+import {scrapeAnoetaAot2026} from '../scrapers/anoeta-aot-2026';
+import {scrapeAretxabaleta} from '../scrapers/aretxabaleta';
+import {scrapeAblitas} from '../scrapers/ablitas';
+import {scrapeAndosillaCleaner2026} from '../scrapers/andosilla-cleaner-2026';
+import {scrapeAgoitz} from '../scrapers/agoitz';
+import {scrapeArtajonaFamiliar} from '../scrapers/artajona-familiar';
+import {scrapeCaseda} from '../scrapers/caseda';
+import {scrapeGallipienzoJointSecretary2025} from '../scrapers/gallipienzo-joint-secretary-2025';
+import {scrapeCastejonArchitect2026} from '../scrapers/castejon-architect-2026';
+import {scrapeCadreita} from '../scrapers/cadreita';
+import {scrapeAyegui} from '../scrapers/ayegui';
+import {scrapeAzagraAdmin2026} from '../scrapers/azagra-admin-2026';
+import {scrapeBakaikuServices2023} from '../scrapers/bakaiku-services-2023';
+import {scrapeAzueloServices2022} from '../scrapers/azuelo-services-2022';
+import {scrapeEtxarriAux} from '../scrapers/etxarri-aux';
+import {scrapeEtxalarCleaner} from '../scrapers/etxalar-cleaner-2025';
+import {scrapeEtxauri2026} from '../scrapers/etxauri-2026';
+import {scrapeErro2026} from '../scrapers/erro-2026';
+import {scrapeEzprogui2022} from '../scrapers/ezprogui-2022';
+import {scrapeBurguiServices2025} from '../scrapers/burgui-services-2025';
+import {scrapeJaurrietaServices2022} from '../scrapers/jaurrieta-services-2022';
+import {scrapeJavierAdmin2022} from '../scrapers/javier-admin-2022';
+import {scrapeLakuntzaLibrary2024} from '../scrapers/lakuntza-library-2024';
+import {scrapeLapoblacionServices2022} from '../scrapers/lapoblacion-services-2022';
+import {scrapeFalcesPorters} from '../scrapers/falces-porters-2026';
+import {scrapeFiteroServices} from '../scrapers/fitero-services-2026';
+import {scrapeFontellasServices} from '../scrapers/fontellas-services-2026';
+import {scrapeFunesServices} from '../scrapers/funes-services-2026';
+import {scrapeFustinana2026} from '../scrapers/fustinana-2026';
+import {scrapeGalarElectricity2025} from '../scrapers/galar-electricity-2025';
+import {scrapeEzcabarte2025} from '../scrapers/ezcabarte-2025';
+import {scrapeIturmendi2025} from '../scrapers/iturmendi-2025';
+import {scrapeIsaba} from '../scrapers/isaba';
+import {scrapeLarragaAdmin} from '../scrapers/larraga-admin';
+import {scrapeLarraona} from '../scrapers/larraona';
+import {scrapeLarraun} from '../scrapers/larraun';
+import {scrapeAnikoteLeitza} from '../scrapers/anikote-leitza';
+import {scrapeLeitzaAux2026} from '../scrapers/leitza-aux-2026';
+import {scrapeLerinServices2025} from '../scrapers/lerin-services-2025';
+import {scrapeLergaStabilization} from '../scrapers/lerga-stabilization-2022';
+import {scrapeLesakaPeoi2026} from '../scrapers/lesaka-peoi-2026';
+import {scrapeLezaunServices2025} from '../scrapers/lezaun-services-2025';
+import {scrapeLiedenaStabilization2022} from '../scrapers/liedena-stabilization-2022';
+import {scrapeLezaLifeguards2026} from '../scrapers/leza-lifeguards-2026';
+import {scrapeLaudioPoliceChief2026} from '../scrapers/laudio-police-chief-2026';
+import {scrapeZiordiaStabilization2022} from '../scrapers/ziordia-stabilization-2022';
+import {scrapeCintruenigoBibliopiscina2026} from '../scrapers/cintruenigo-bibliopiscina-2026';
+import {scrapeArangurenStabilization2022} from '../scrapers/aranguren-stabilization-2022';
+import {scrapeAranoStabilization2022} from '../scrapers/arano-stabilization-2022';
+import {scrapeArakilServices2025} from '../scrapers/arakil-services-2025';
+import {scrapeArguedasStabilization2022} from '../scrapers/arguedas-stabilization-2022';
+import {scrapeUrdazubiStabilization2022} from '../scrapers/urdazubi-stabilization-2022';
+import {scrapeUrdiainStabilization2022} from '../scrapers/urdiain-stabilization-2022';
+import {scrapeAltsasuServices2026} from '../scrapers/altsasu-services-2026';
+import {scrapeLuzaideCleaner2022} from '../scrapers/luzaide-cleaner-2022';
+import {scrapeBeraCleaning2026} from '../scrapers/bera-cleaning-2026';
+import {scrapeUrraulAltoStabilization2022} from '../scrapers/urraul-alto-stabilization-2022';
+import {scrapeBurladaTreasury2025} from '../scrapers/burlada-treasury-2025';
+import {scrapeEsteribarSecretary2025} from '../scrapers/esteribar-secretary-2025';
+import {scrapeEulateStabilization2022} from '../scrapers/eulate-stabilization-2022';
+import {scrapeElortzibarPolice2026} from '../scrapers/elortzibar-police-2026';
+import {scrapeMendaviaCulture2025} from '../scrapers/mendavia-culture-2025';
+import {scrapeMirandaDeArgaServices2026} from '../scrapers/miranda-de-arga-services-2026';
+import {scrapeMonteagudoServices2026} from '../scrapers/monteagudo-services-2026';
+import {scrapeMurchanteServices2026} from '../scrapers/murchante-services-2026';
+import {scrapePitillasServices2024} from '../scrapers/pitillas-services-2024';
+import {scrapeRibaforadaPeones2025} from '../scrapers/ribaforada-peones-2025';
+import {scrapeRomanzadoAdmin2022} from '../scrapers/romanzado-admin-2022';
+import {scrapeSanAdrianCocina2026} from '../scrapers/san-adrian-cocina-2026';
+import {scrapeSanguesaCulture2026} from '../scrapers/sanguesa-culture-2026';
+import {scrapeMurilloFrutoDining2025} from '../scrapers/murillo-fruto-dining-2025';
+import {scrapeAparkabisaWorks2026} from '../scrapers/aparkabisa-works-2026';
+import {scrapeAmescoaBaja} from '../scrapers/amescoa-baja';
+import {scrapeAbarzuzaPools2026} from '../scrapers/abarzuza-pools-2026';
+import {scrapeVillafrancaServices2026} from '../scrapers/villafranca-services-2026';
+import {scrapeDicastilloPools2026} from '../scrapers/dicastillo-pools-2026';
+import {scrapeOchagaviaServices2025} from '../scrapers/ochagavia-services-2025';
+import {scrapeOlazti} from '../scrapers/olazti';
+import {scrapeOliteMusic2023} from '../scrapers/olite-music-2023';
+import {scrapeValtierraGaita2025} from '../scrapers/valtierra-gaita-2025';
+import {scrapeOlzaGardening2025} from '../scrapers/olza-gardening-2025';
+import {scrapeCortesAdmin2025} from '../scrapers/cortes-admin-2025';
+import {scrapeTorralbaSecretary2024} from '../scrapers/torralba-secretary-2024';
+import {scrapeAsparrenaSecretary2024} from '../scrapers/asparrena-secretary-2024';
+import {scrapeAsparrenaSecretary2026} from '../scrapers/asparrena-secretary-2026';
+import {scrapeKuartangoSecretary2024} from '../scrapers/kuartango-secretary-2024';
+import {scrapeLagranSecretary2026} from '../scrapers/lagran-secretary-2026';
+import {scrapeLabastidaAuxiliar2019} from '../scrapers/labastida-auxiliar-2019';
+import {scrapeLantaronSecretary2025} from '../scrapers/lantaron-secretary-2025';
+import {scrapeHaranaAdmin2024} from '../scrapers/harana-admin-2024';
+import {scrapeVillabuenaAdmin2025} from '../scrapers/villabuena-admin-2025';
+import {scrapeLegutioCulture2025} from '../scrapers/legutio-culture-2025';
+import {scrapeYecoraLifeguards2026} from '../scrapers/yecora-lifeguards-2026';
+import {scrapeZalduondoStabilization2022} from '../scrapers/zalduondo-stabilization-2022';
+import {scrapeZambranaServices2025} from '../scrapers/zambrana-services-2025';
+import {scrapeZuiaAdmin2022} from '../scrapers/zuia-admin-2022';
+import {scrapeIrunaOcaTagPool2025} from '../scrapers/iruna-oca-tag-pool-2025';
+import {scrapeLaguardiaOperarios2026} from '../scrapers/laguardia-operarios-2026';
+import {scrapeBerantevillaStabilization2022} from '../scrapers/berantevilla-stabilization-2022';
+import {scrapeMoredaStabilization2022} from '../scrapers/moreda-stabilization-2022';
+import {scrapeNavaridasStabilization2022} from '../scrapers/navaridas-stabilization-2022';
+import {scrapeValdegoviaStabilization2022} from '../scrapers/valdegovia-stabilization-2022';
+import {scrapeUrkabustaizStabilization2022} from '../scrapers/urkabustaiz-stabilization-2022';
+import {scrapeElvillarStabilization2022} from '../scrapers/elvillar-stabilization-2022';
+import {scrapeOkondoYouth2026} from '../scrapers/okondo-youth-2026';
+import {scrapeOyonAdminPool2025} from '../scrapers/oyon-admin-pool-2025';
+import {scrapeHernialdeServices2022} from '../scrapers/hernialde-services-2022';
+import {scrapeArtziniegaSecretary2024} from '../scrapers/artziniega-secretary-2024';
+import {scrapeAramaioStabilization2023} from '../scrapers/aramaio-stabilization-2023';
+import {scrapeGaraiStabilization2022} from '../scrapers/garai-stabilization-2022';
+import {scrapeLemoaPeon2022} from '../scrapers/lemoa-peon-2022';
+import {scrapeMungiaModernization2023} from '../scrapers/mungia-modernization-2023';
+import {scrapeOrdunaManagement2022} from '../scrapers/orduna-management-2022';
+import {scrapeOrdunaAdministrative2026} from '../scrapers/orduna-administrative-2026';
+import {scrapeLemoizAdmin2021} from '../scrapers/lemoiz-admin-2021';
+import {scrapeLekeitioWorksHead2021} from '../scrapers/lekeitio-works-head-2021';
+import {scrapeMallabiaAdmin2023} from '../scrapers/mallabia-admin-2023';
+import {scrapeMarkinaBrigade2026} from '../scrapers/markina-brigade-2026';
+import {scrapeUgaoPools2026} from '../scrapers/ugao-pools-2026';
+import {scrapeGatikaPeon2026} from '../scrapers/gatika-peon-2026';
+import {scrapeZeanuriPeoi2022} from '../scrapers/zeanuri-peoi-2022';
+import {scrapeAjangizOperario2023} from '../scrapers/ajangiz-operario-2023';
+import {scrapeAlonsotegiSociocultural2022} from '../scrapers/alonsotegi-sociocultural-2022';
+import {scrapeSopuertaArchitect2023} from '../scrapers/sopuerta-architect-2023';
+import {scrapeTruciosAuxAdmin2023} from '../scrapers/trucios-aux-admin-2023';
+import {scrapeBarrikaArchitect2024} from '../scrapers/barrika-architect-2024';
+import {scrapeAreatzaOficios2022} from '../scrapers/areatza-oficios-2022';
+import {scrapeAlegiaServices2024} from '../scrapers/alegia-services-2024';
+import {scrapeIgorreAuxAdmin2022} from '../scrapers/igorre-aux-admin-2022';
+import {scrapeDerioTag2024} from '../scrapers/derio-tag-2024';
+import {scrapeErandioSocialWorker2023} from '../scrapers/erandio-social-worker-2023';
+import {scrapeZaldibarAdmin2024} from '../scrapers/zaldibar-admin-2024';
+import {scrapeZeberioLibrary2022} from '../scrapers/zeberio-library-2022';
+import {scrapeGaldamesArchitect2026} from '../scrapers/galdames-architect-2026';
+import {scrapeArceAdmin2026} from '../scrapers/arce-admin-2026';
+import {scrapeGaldakaoFontanero2026} from '../scrapers/galdakao-fontanero-2026';
+import {scrapeZaratamoLibrary2022} from '../scrapers/zaratamo-library-2022';
+import {scrapeDimaPeon2022} from '../scrapers/dima-peon-2022';
+import {scrapeDebaSecretary2025} from '../scrapers/deba-secretary-2025';
+import {scrapeEibarContractsAdmin2026} from '../scrapers/eibar-contracts-admin-2026';
+import {scrapeDurangoAdminPool2020} from '../scrapers/durango-admin-pool-2020';
+import {scrapeEtxebarriaServices2025} from '../scrapers/etxebarria-services-2025';
+import {scrapeAyalaSecretary2024} from '../scrapers/ayala-secretary-2024';
+import {scrapeArminonStabilization2022} from '../scrapers/arminon-stabilization-2022';
+import {scrapeBarrundiaMaintenance2022} from '../scrapers/barrundia-maintenance-2022';
+import {scrapeCampezoOperario2026} from '../scrapers/campezo-operario-2026';
+import {scrapeBernedoAuxPool2024} from '../scrapers/bernedo-aux-pool-2024';
+import {scrapeElburgoCompostador2025} from '../scrapers/elburgo-compostador-2025';
+import {scrapeRiberaAltaPeon2025} from '../scrapers/ribera-alta-peon-2025';
+import {scrapeRiberaBajaAdminPool2025} from '../scrapers/ribera-baja-admin-pool-2025';
+import {scrapeAnanaCleaner2022} from '../scrapers/anana-cleaner-2022';
+import {scrapeLanciegoStabilization2022} from '../scrapers/lanciego-stabilization-2022';
+import {scrapeKripanOperario2022} from '../scrapers/kripan-operario-2022';
+import {scrapeLapueblaOperario2021} from '../scrapers/lapuebla-operario-2021';
+import {scrapeMutrikuPeonPool2025} from '../scrapers/mutriku-peon-pool-2025';
+import {scrapeIzurtzaAlguacilPool2018} from '../scrapers/izurtza-alguacil-pool-2018';
+import {scrapeLanestosaWorkerPool2022} from '../scrapers/lanestosa-worker-pool-2022';
+import {scrapeSeguraMultitask2022} from '../scrapers/segura-multitask-2022';
+import {scrapeArrasateAotPool2026} from '../scrapers/arrasate-aot-pool-2026';
+import {scrapeIdiazabalArchitect2025} from '../scrapers/idiazabal-architect-2025';
+import {scrapeUrnietaAot2025} from '../scrapers/urnieta-aot-2025';
+import {scrapeUsurbilAdmin2025} from '../scrapers/usurbil-admin-2025';
+import {scrapeElgetaCleanersPool2024} from '../scrapers/elgeta-cleaners-pool-2024';
+import {scrapeEskoriatzaEconomicTechnician2026} from '../scrapers/eskoriatza-economic-technician-2026';
+import {scrapeGetariaPolice2025} from '../scrapers/getaria-police-2025';
+import {scrapeZumaiaAot2026} from '../scrapers/zumaia-aot-2026';
+import {scrapeBerriozarMonitor2026} from '../scrapers/berriozar-monitor-2026';
+import {scrapeLodosaServices2026} from '../scrapers/lodosa-services-2026';
+import {scrapeLasarteOriaItopPool2025} from '../scrapers/lasarte-oria-itop-pool-2025';
+import {scrapeElduainStabilization2022} from '../scrapers/elduain-stabilization-2022';
+import {scrapeZaldibiaCare2024} from '../scrapers/zaldibia-care-2024';
+import {scrapeZegamaPeon2023} from '../scrapers/zegama-peon-2023';
+import {scrapeZerainSharedSecretary2020} from '../scrapers/zerain-shared-secretary-2020';
+import {scrapeMutiloaServices2025} from '../scrapers/mutiloa-services-2025';
+import {scrapeOlaberriaMultitask2024} from '../scrapers/olaberria-multitask-2024';
+import {scrapeZumarragaUrbanism2024} from '../scrapers/zumarraga-urbanism-2024';
+import {scrapeGaintzaPeaceJudge2026} from '../scrapers/gaintza-peace-judge-2026';
+import {scrapeArruazuPeaceJudge2025} from '../scrapers/arruazu-peace-judge-2025';
+import {scrapeBeizamaSecretary2018} from '../scrapers/beizama-secretary-2018';
+import {scrapeBelauntzaLibrary2005} from '../scrapers/belauntza-library-2005';
+import {scrapeMunitibarLibrary2022} from '../scrapers/munitibar-library-2022';
+import {scrapeArtzentalesPeon2021} from '../scrapers/artzentales-peon-2021';
+import {scrapeSoraluzeCare2026} from '../scrapers/soraluze-care-2026';
+import {scrapeErrezilServices2022} from '../scrapers/errezil-services-2022';
+import {scrapeOiartzunPolice2026} from '../scrapers/oiartzun-police-2026';
+import {scrapeTolosaLibrarian2026} from '../scrapers/tolosa-librarian-2026';
+import {scrapeBergaraAdmin2026} from '../scrapers/bergara-admin-2026';
+import {scrapeOnatiEuskaltegi2024} from '../scrapers/onati-euskaltegi-2024';
+import {scrapeLezoMusicDirector2026} from '../scrapers/lezo-music-director-2026';
+import {scrapeLegorretaMonitors2026} from '../scrapers/legorreta-monitors-2026';
+import {scrapeAzpeitiaServicesCoordinator2026} from '../scrapers/azpeitia-services-coordinator-2026';
+import {scrapeOrdiziaElectrician2026} from '../scrapers/ordizia-electrician-2026';
+import {scrapeAstigarragaSocialWorker2026} from '../scrapers/astigarraga-social-worker-2026';
+import {scrapeBeasainEuskaltegi2026} from '../scrapers/beasain-euskaltegi-2026';
+import {scrapeZestoaSummerPools2025} from '../scrapers/zestoa-summer-pools-2025';
+import {scrapeArraiaMaeztuPools2026} from '../scrapers/arraia-maeztu-pools-2026';
+import {scrapeIruraizGaunaServices2025} from '../scrapers/iruraiz-gauna-services-2025';
+import {scrapeAenaVitoria2026} from '../scrapers/aena-vitoria-2026';
+import {scrapeElciegoMonitors2025} from '../scrapers/elciego-monitors-2025';
+import {scrapeZigoitiaPeons2026} from '../scrapers/zigoitia-peons-2026';
+import {scrapeArratzuaUbarrundiaPeons2025} from '../scrapers/arratzua-ubarrundia-peons-2025';
+import {scrapeIrunPolice2026} from '../scrapers/irun-police-2026';
+import {scrapeLazkaoAdmin2026} from '../scrapers/lazkao-admin-2026';
+import {scrapeLeaburuAdmin2022} from '../scrapers/leaburu-admin-2022';
+import {scrapeBanosDeEbroLifeguards2026} from '../scrapers/banos-de-ebro-lifeguards-2026';
+import {scrapeChambreAgriculturePaOvins2026} from '../scrapers/chambre-agriculture-pa-ovins-2026';
+import {scrapeIfbsRiskPrevention2026} from '../scrapers/ifbs-risk-prevention-2026';
+import {scrapeTorresDelRioAdmin2022} from '../scrapers/torres-del-rio-admin-2022';
+import {scrapeGenevillaCleaning2022} from '../scrapers/genevilla-cleaning-2022';
+import {scrapeLosArcosAdminPool2025} from '../scrapers/los-arcos-admin-pool-2025';
+import {scrapeBunuelServices2019} from '../scrapers/bunuel-services-2019';
+import {scrapeAguilarDeCodesServices2022} from '../scrapers/aguilar-de-codes-services-2022';
+import {scrapeSorladaSharedAdmin2025} from '../scrapers/sorlada-shared-admin-2025';
+import {scrapeSesmaAuxAdmin2024} from '../scrapers/sesma-aux-admin-2024';
+import {scrapeSartagudaPeon2025} from '../scrapers/sartaguda-peon-2025';
+import {scrapeTudelaServices2026} from '../scrapers/tudela-services-2026';
+import {scrapeTulebrasServices2024} from '../scrapers/tulebras-services-2024';
+import {scrapeSunbillaServices2024} from '../scrapers/sunbilla-services-2024';
+import {scrapeUjueServices2024} from '../scrapers/ujue-services-2024';
+import {scrapeUltzamaForest2026} from '../scrapers/ultzama-forest-2026';
+import {scrapeUztarrozServices2026} from '../scrapers/uztarroz-services-2026';
+import {scrapeYerriAnimador2026} from '../scrapers/yerri-animador-2026';
+import {scrapeYesaServices2026} from '../scrapers/yesa-services-2026';
+import {scrapeVianaProtection2026} from '../scrapers/viana-protection-2026';
+import {scrapeAtetzAdmin2025} from '../scrapers/atetz-admin-2025';
+import {scrapeZugarramurdiServices2026} from '../scrapers/zugarramurdi-services-2026';
+import {scrapeOrbaizetaServices2025} from '../scrapers/orbaizeta-services-2025';
+import {scrapeOlloStabilization2022} from '../scrapers/ollo-stabilization-2022';
+import {scrapePamplonaEmad2026} from '../scrapers/pamplona-emad-2026';
+import {scrapeIrurtzunMusic2026} from '../scrapers/irurtzun-music-2026';
+import {scrapeGaresArchitect2026} from '../scrapers/gares-architect-2026';
+import {scrapePetillaStabilization2022} from '../scrapers/petilla-stabilization-2022';
+import {scrapeRoncalServices2025} from '../scrapers/roncal-services-2025';
+import {scrapeLumbierServices2023} from '../scrapers/lumbier-services-2023';
+import {scrapeGorlizGardeners2025} from '../scrapers/gorliz-gardeners-2025';
+import {scrapeGuenesAdmin2026} from '../scrapers/guenes-admin-2026';
+import {scrapeGernikaAuxAdmin2023} from '../scrapers/gernika-aux-admin-2023';
+
+export const archiveExtractors:ExtractorFactory=({client,now,warn})=>({
+    'aberin-bricklayer-2020':()=>scrapeAberinBricklayer2020(client,now),
+    'arellano-peons-2025-2026':()=>scrapeArellanoPeons2025_2026(client,now),
+    'arroniz-music-2025':()=>scrapeArronizMusic2025(client,now),
+    olazti:()=>scrapeOlazti(client,now),
+    'olite-music-2023':()=>scrapeOliteMusic2023(client,now),
+    'valtierra-gaita-2025':()=>scrapeValtierraGaita2025(client,now),
+    'olza-gardening-2025':()=>scrapeOlzaGardening2025(client,now),
+    'cortes-admin-2025':()=>scrapeCortesAdmin2025(client,now),
+    'torralba-secretary-2024':()=>scrapeTorralbaSecretary2024(client,now),
+    'asparrena-secretary-2024':()=>scrapeAsparrenaSecretary2024(client,now),
+    'asparrena-secretary-2026':()=>scrapeAsparrenaSecretary2026(client,now),
+    'kuartango-secretary-2024':()=>scrapeKuartangoSecretary2024(client,now),
+    'lagran-secretary-2026':()=>scrapeLagranSecretary2026(client,now),
+    'labastida-auxiliar-2019':()=>scrapeLabastidaAuxiliar2019(client,now),
+    'lantaron-secretary-2025':()=>scrapeLantaronSecretary2025(client,now),
+    'harana-admin-2024':()=>scrapeHaranaAdmin2024(client,now),
+    'villabuena-admin-2025':()=>scrapeVillabuenaAdmin2025(client,now),
+    'legutio-culture-2025':()=>scrapeLegutioCulture2025(client,now),
+    'yecora-lifeguards-2026':()=>scrapeYecoraLifeguards2026(client,now),
+    'zalduondo-stabilization-2022':()=>scrapeZalduondoStabilization2022(client,now),
+    'zambrana-services-2025':()=>scrapeZambranaServices2025(client,now),
+    'zuia-admin-2022':()=>scrapeZuiaAdmin2022(client,now),
+    'iruna-oca-tag-pool-2025':()=>scrapeIrunaOcaTagPool2025(client,now),
+    'laguardia-operarios-2026':()=>scrapeLaguardiaOperarios2026(client,now),
+    'berantevilla-stabilization-2022':()=>scrapeBerantevillaStabilization2022(client,now),
+    'moreda-stabilization-2022':()=>scrapeMoredaStabilization2022(client,now),
+    'navaridas-stabilization-2022':()=>scrapeNavaridasStabilization2022(client,now),
+    'valdegovia-stabilization-2022':()=>scrapeValdegoviaStabilization2022(client,now),
+    'urkabustaiz-stabilization-2022':()=>scrapeUrkabustaizStabilization2022(client,now),
+    'elvillar-stabilization-2022':()=>scrapeElvillarStabilization2022(client,now),
+    'okondo-youth-2026':()=>scrapeOkondoYouth2026(client,now),
+    'oyon-admin-pool-2025':()=>scrapeOyonAdminPool2025(client,now),
+    'hernialde-services-2022':()=>scrapeHernialdeServices2022(client,now),
+    'artziniega-secretary-2024':()=>scrapeArtziniegaSecretary2024(client,now),
+    'aramaio-stabilization-2023':()=>scrapeAramaioStabilization2023(client,now),
+    'garai-stabilization-2022':()=>scrapeGaraiStabilization2022(client,now),
+    'lemoa-peon-2022':()=>scrapeLemoaPeon2022(client,now),
+    'mungia-modernization-2023':()=>scrapeMungiaModernization2023(client,now),
+    'orduna-management-2022':()=>scrapeOrdunaManagement2022(client,now),
+    'orduna-administrative-2026':()=>scrapeOrdunaAdministrative2026(client,now),
+    'lemoiz-admin-2021':()=>scrapeLemoizAdmin2021(client,now),
+    'lekeitio-works-head-2021':()=>scrapeLekeitioWorksHead2021(client,now),
+    'mallabia-admin-2023':()=>scrapeMallabiaAdmin2023(client,now),
+    'markina-brigade-2026':()=>scrapeMarkinaBrigade2026(client,now),
+    'ugao-pools-2026':()=>scrapeUgaoPools2026(client,now),
+    'gatika-peon-2026':()=>scrapeGatikaPeon2026(client,now),
+    'gorliz-gardeners-2025':()=>scrapeGorlizGardeners2025(client,now),
+    'guenes-admin-2026':()=>scrapeGuenesAdmin2026(client,now),
+    'gernika-aux-admin-2023':()=>scrapeGernikaAuxAdmin2023(client,now),
+    'zeanuri-peoi-2022':()=>scrapeZeanuriPeoi2022(client,now),
+    'ajangiz-operario-2023':()=>scrapeAjangizOperario2023(client,now),
+    'alonsotegi-sociocultural-2022':()=>scrapeAlonsotegiSociocultural2022(client,now),
+    'sopuerta-architect-2023':()=>scrapeSopuertaArchitect2023(client,now),
+    'trucios-aux-admin-2023':()=>scrapeTruciosAuxAdmin2023(client,now),
+    'barrika-architect-2024':()=>scrapeBarrikaArchitect2024(client,now),
+    'areatza-oficios-2022':()=>scrapeAreatzaOficios2022(client,now),
+    'alegia-services-2024':()=>scrapeAlegiaServices2024(client,now),
+    'igorre-aux-admin-2022':()=>scrapeIgorreAuxAdmin2022(client,now),
+    'derio-tag-2024':()=>scrapeDerioTag2024(client,now),
+    'erandio-social-worker-2023':()=>scrapeErandioSocialWorker2023(client,now),
+    'zaldibar-admin-2024':()=>scrapeZaldibarAdmin2024(client,now),
+    'zeberio-library-2022':()=>scrapeZeberioLibrary2022(client,now),
+    'galdames-architect-2026':()=>scrapeGaldamesArchitect2026(client,now),
+    'arce-admin-2026':()=>scrapeArceAdmin2026(client,now),
+    'galdakao-fontanero-2026':()=>scrapeGaldakaoFontanero2026(client,now),
+    'zaratamo-library-2022':()=>scrapeZaratamoLibrary2022(client,now),
+    'dima-peon-2022':()=>scrapeDimaPeon2022(client,now),
+    'deba-secretary-2025':()=>scrapeDebaSecretary2025(client,now),
+    'eibar-contracts-admin-2026':()=>scrapeEibarContractsAdmin2026(client,now),
+    'durango-admin-pool-2020':()=>scrapeDurangoAdminPool2020(client,now),
+    'etxebarria-services-2025':()=>scrapeEtxebarriaServices2025(client,now),
+    'ayala-secretary-2024':()=>scrapeAyalaSecretary2024(client,now),
+    'arminon-stabilization-2022':()=>scrapeArminonStabilization2022(client,now),
+    'barrundia-maintenance-2022':()=>scrapeBarrundiaMaintenance2022(client,now),
+    'campezo-operario-2026':()=>scrapeCampezoOperario2026(client,now),
+    'bernedo-aux-pool-2024':()=>scrapeBernedoAuxPool2024(client,now),
+    'elburgo-compostador-2025':()=>scrapeElburgoCompostador2025(client,now),
+    'ribera-alta-peon-2025':()=>scrapeRiberaAltaPeon2025(client,now),
+    'ribera-baja-admin-pool-2025':()=>scrapeRiberaBajaAdminPool2025(client,now),
+    'anana-cleaner-2022':()=>scrapeAnanaCleaner2022(client,now),
+    'lanciego-stabilization-2022':()=>scrapeLanciegoStabilization2022(client,now),
+    'kripan-operario-2022':()=>scrapeKripanOperario2022(client,now),
+    'lapuebla-operario-2021':()=>scrapeLapueblaOperario2021(client,now),
+    'mutriku-peon-pool-2025':()=>scrapeMutrikuPeonPool2025(client,now),
+    'izurtza-alguacil-pool-2018':()=>scrapeIzurtzaAlguacilPool2018(client,now),
+    'lanestosa-worker-pool-2022':()=>scrapeLanestosaWorkerPool2022(client,now),
+    'segura-multitask-2022':()=>scrapeSeguraMultitask2022(client,now),
+    'arrasate-aot-pool-2026':()=>scrapeArrasateAotPool2026(client,now),
+    'idiazabal-architect-2025':()=>scrapeIdiazabalArchitect2025(client,now),
+    'urnieta-aot-2025':()=>scrapeUrnietaAot2025(client,now),
+    'usurbil-admin-2025':()=>scrapeUsurbilAdmin2025(client,now),
+    'elgeta-cleaners-pool-2024':()=>scrapeElgetaCleanersPool2024(client,now),
+    'eskoriatza-economic-technician-2026':()=>scrapeEskoriatzaEconomicTechnician2026(client,now),
+    'getaria-police-2025':()=>scrapeGetariaPolice2025(client,now),
+    'zumaia-aot-2026':()=>scrapeZumaiaAot2026(client,now),
+    'berriozar-monitor-2026':()=>scrapeBerriozarMonitor2026(client,now),
+    'lodosa-services-2026':()=>scrapeLodosaServices2026(client,now),
+    'lasarte-oria-itop-pool-2025':()=>scrapeLasarteOriaItopPool2025(client,now),
+    'elduain-stabilization-2022':()=>scrapeElduainStabilization2022(client,now),
+    'zaldibia-care-2024':()=>scrapeZaldibiaCare2024(client,now),
+    'zegama-peon-2023':()=>scrapeZegamaPeon2023(client,now),
+    'zerain-shared-secretary-2020':()=>scrapeZerainSharedSecretary2020(client,now),
+    'mutiloa-services-2025':()=>scrapeMutiloaServices2025(client,now),
+    'olaberria-multitask-2024':()=>scrapeOlaberriaMultitask2024(client,now),
+    'zumarraga-urbanism-2024':()=>scrapeZumarragaUrbanism2024(client,now),
+    'gaintza-peace-judge-2026':()=>scrapeGaintzaPeaceJudge2026(client,now),
+    'arruazu-peace-judge-2025':()=>scrapeArruazuPeaceJudge2025(client,now),
+    'zestoa-summer-pools-2025':()=>scrapeZestoaSummerPools2025(client,now),
+    'beizama-secretary-2018':()=>scrapeBeizamaSecretary2018(client,now),
+    'belauntza-library-2005':()=>scrapeBelauntzaLibrary2005(client,now),
+    'munitibar-library-2022':()=>scrapeMunitibarLibrary2022(client,now),
+    'artzentales-peon-2021':()=>scrapeArtzentalesPeon2021(client,now),
+    'soraluze-care-2026':()=>scrapeSoraluzeCare2026(client,now),
+    'errezil-services-2022':()=>scrapeErrezilServices2022(client,now),
+    'oiartzun-police-2026':()=>scrapeOiartzunPolice2026(client,now),
+    'tolosa-librarian-2026':()=>scrapeTolosaLibrarian2026(client,now),
+    'bergara-admin-2026':()=>scrapeBergaraAdmin2026(client,now),
+    'onati-euskaltegi-2024':()=>scrapeOnatiEuskaltegi2024(client,now),
+    'lezo-music-director-2026':()=>scrapeLezoMusicDirector2026(client,now),
+    'legorreta-monitors-2026':()=>scrapeLegorretaMonitors2026(client,now),
+    'azpeitia-services-coordinator-2026':()=>scrapeAzpeitiaServicesCoordinator2026(client,now),
+    'ordizia-electrician-2026':()=>scrapeOrdiziaElectrician2026(client,now),
+    'astigarraga-social-worker-2026':()=>scrapeAstigarragaSocialWorker2026(client,now),
+    'beasain-euskaltegi-2026':()=>scrapeBeasainEuskaltegi2026(client,now),
+    'arraia-maeztu-pools-2026':()=>scrapeArraiaMaeztuPools2026(client,now),
+    'iruraiz-gauna-services-2025':()=>scrapeIruraizGaunaServices2025(client,now),
+    'aena-vitoria-2026':()=>scrapeAenaVitoria2026(client,now),
+    'elciego-monitors-2025':()=>scrapeElciegoMonitors2025(client,now),
+    'zigoitia-peons-2026':()=>scrapeZigoitiaPeons2026(client,now),
+    'arratzua-ubarrundia-peons-2025':()=>scrapeArratzuaUbarrundiaPeons2025(client,now),
+    'irun-police-2026':()=>scrapeIrunPolice2026(client,now),
+    'lazkao-admin-2026':()=>scrapeLazkaoAdmin2026(client,now),
+    'leaburu-admin-2022':()=>scrapeLeaburuAdmin2022(client,now),
+    'banos-de-ebro-lifeguards-2026':()=>scrapeBanosDeEbroLifeguards2026(client,now),
+    'chambre-agriculture-pa-ovins-2026':()=>scrapeChambreAgriculturePaOvins2026(client,now),
+    'ifbs-risk-prevention-2026':()=>scrapeIfbsRiskPrevention2026(client,now),
+    'torres-del-rio-admin-2022':()=>scrapeTorresDelRioAdmin2022(client,now),
+    'genevilla-cleaning-2022':()=>scrapeGenevillaCleaning2022(client,now),
+    'los-arcos-admin-pool-2025':()=>scrapeLosArcosAdminPool2025(client,now),
+    'bunuel-services-2019':()=>scrapeBunuelServices2019(client,now),
+    'aguilar-de-codes-services-2022':()=>scrapeAguilarDeCodesServices2022(client,now),
+    'sorlada-shared-admin-2025':()=>scrapeSorladaSharedAdmin2025(client,now),
+    'sesma-aux-admin-2024':()=>scrapeSesmaAuxAdmin2024(client,now),
+    'sartaguda-peon-2025':()=>scrapeSartagudaPeon2025(client,now),
+    'tudela-services-2026':()=>scrapeTudelaServices2026(client,now),
+    'tulebras-services-2024':()=>scrapeTulebrasServices2024(client,now),
+    'sunbilla-services-2024':()=>scrapeSunbillaServices2024(client,now),
+    'ujue-services-2024':()=>scrapeUjueServices2024(client,now),
+    'ultzama-forest-2026':()=>scrapeUltzamaForest2026(client,now),
+    'uztarroz-services-2026':()=>scrapeUztarrozServices2026(client,now),
+    'yerri-animador-2026':()=>scrapeYerriAnimador2026(client,now),
+    'yesa-services-2026':()=>scrapeYesaServices2026(client,now),
+    'viana-protection-2026':()=>scrapeVianaProtection2026(client,now),
+    'atetz-admin-2025':()=>scrapeAtetzAdmin2025(client,now),
+    'zugarramurdi-services-2026':()=>scrapeZugarramurdiServices2026(client,now),
+    'orbaizeta-services-2025':()=>scrapeOrbaizetaServices2025(client,now),
+    'ollo-stabilization-2022':()=>scrapeOlloStabilization2022(client,now),
+    'pamplona-emad-2026':()=>scrapePamplonaEmad2026(client,now),
+    'irurtzun-music-2026':()=>scrapeIrurtzunMusic2026(client,now),
+    'gares-architect-2026':()=>scrapeGaresArchitect2026(client,now),
+    'petilla-stabilization-2022':()=>scrapePetillaStabilization2022(client,now),
+    'roncal-services-2025':()=>scrapeRoncalServices2025(client,now),
+    'lumbier-services-2023':()=>scrapeLumbierServices2023(client,now),
+    'anglet-tourisme':()=>scrapeAngletTourisme(client,now,warn),
+    'sare-pool-2026':()=>scrapeSarePool2026(client,now),
+    'saint-pee-census-2027':()=>scrapeSaintPeeCensus2027(client,now),
+    'urrugne-animators-2027':()=>scrapeUrrugneAnimators2027(client,now),
+    'saint-just-ibarre-secretary-2020':()=>scrapeSaintJustIbarreSecretary2020(client,now),
+    'mendionde-cook-2026':()=>scrapeMendiondeCook2026(client,now),
+    'idaux-mendy-secretary-2024':()=>scrapeIdauxMendySecretary2024(client,now),
+    'larressore-technical-2025':()=>scrapeLarressoreTechnical2025(client,now),
+    'ciboure-employment-2026-2027':()=>scrapeCiboureEmployment(client,now),
+    'urt-recruitment-2024':()=>scrapeUrtRecruitment(client,now),
+    'macaye-census-2026':()=>scrapeMacayeCensus2026(client,now),
+    'dgt-traffic-2025':()=>scrapeDgtTraffic2025(client,now),
+    'justice-euskadi-2025':()=>scrapeJusticeEuskadi2025(client,now),
+    'amurrio-sports-2025':()=>scrapeAmurrioSports2025(client,now),
+    'alegria-dulantzi-youth-sports-2026':()=>scrapeAlegriaDulantziYouthSports2026(client,now),
+    'villatuerta-services-2026':()=>scrapeVillatuertaServices2026(client,now),
+    'peralta-registro-2026':()=>scrapePeraltaRegistro2026(client,now),
+    ararteko:()=>scrapeArarteko(client,now,warn),
+    etxepare:()=>scrapeEtxepare(client,now,warn),
+    'crl-lhk':()=>scrapeCrlLhk(client,now),
+    elankidetza:()=>scrapeElankidetza(client,now,warn),
+    ivf:()=>scrapeIvf(client,now,warn),
+    ets:()=>scrapeEts(client,now),
+    ekp:()=>scrapeEkp(client,now,warn),
+    'mobility-lab':()=>scrapeMobilityLab(client,now,warn),
+    aad:()=>scrapeAad(client,now),
+    indesa:()=>scrapeIndesa(client,now),
+    naturgolf:()=>scrapeNaturgolf(client,now),
+    beaz:()=>scrapeBeaz(client),
+    fundapa:()=>scrapeFundapa(client,now),
+    moncayo:()=>scrapeMoncayo(client,now),
+    allo:()=>scrapeAllo(client,now),
+    'allin-admin-2023':()=>scrapeAllinAdmin2023(client,now),
+    'amescoa-baja':()=>scrapeAmescoaBaja(client,now),
+    'abarzuza-pools-2026':()=>scrapeAbarzuzaPools2026(client,now),
+    'villafranca-services-2026':()=>scrapeVillafrancaServices2026(client,now),
+    'dicastillo-pools-2026':()=>scrapeDicastilloPools2026(client,now),
+    aibar:()=>scrapeAibar(client,now),
+    aduna:()=>scrapeAduna(client,now),
+    barasoain:()=>scrapeBarasoain(client,now),
+    'barbarin-2021':()=>scrapeBarbarin2021(client,now),
+    'luquin-secretary-2022':()=>scrapeLuquinSecretary2022(client,now),
+    'bargota-peon-2023':()=>scrapeBargotaPeon2023(client,now),
+    'barillas-services-2024':()=>scrapeBarillasServices2024(client,now),
+    'obanos-services-2024':()=>scrapeObanosServices2024(client,now),
+    'santacara-services-2025':()=>scrapeSantacaraServices2025(client,now),
+    'doneztebe-educator-2026':()=>scrapeDoneztebeEducator2026(client,now),
+    'melida-culture-2024':()=>scrapeMelidaCulture2024(client,now),
+    'berbinzana-admin-2023':()=>scrapeBerbinzanaAdmin2023(client,now),
+    'marcilla-economic-2026':()=>scrapeMarcillaEconomic2026(client,now),
+    'carcar-admin-2022':()=>scrapeCarcarAdmin2022(client,now),
+    'leache-secretary-2022':()=>scrapeLeacheSecretary2022(client,now),
+    'bertizarana-stabilization-2022':()=>scrapeBertizaranaStabilization2022(client,now),
+    'ergoiena-stabilization-2022':()=>scrapeErgoienaStabilization2022(client,now),
+    'basaburua-educators-2026':()=>scrapeBasaburuaEducators2026(client,now),
+    'araitz-joint-services-2026':()=>scrapeAraitzJointServices2026(client,now),
+    agurain:()=>scrapeAgurain(client,now),
+    smbam:()=>scrapeSmbam(client,now),
+    arbizu:()=>scrapeArbizu(client,now),
+    'aras-services-2022':()=>scrapeArasServices2022(client,now),
+    areso:()=>scrapeAreso(client,now),
+    'goizueta-aux-2026':()=>scrapeGoizuetaAux2026(client,now),
+    'huarte-conserje-2026':()=>scrapeHuarteConserje2026(client,now),
+    'uharte-arakil-forest-2026':()=>scrapeUharteArakilForest2026(client,now),
+    'beriain-coordinator-2026':()=>scrapeBeriainCoordinator2026(client,now),
+    'igantzi-services-2025':()=>scrapeIgantziServices2025(client,now),
+    'imotz-gardeners-2026':()=>scrapeImotzGardeners2026(client,now),
+    antzuola:()=>scrapeAntzuola(client,now),
+    'anoeta-aot-2026':()=>scrapeAnoetaAot2026(client,now),
+    aretxabaleta:()=>scrapeAretxabaleta(client,now),
+    ablitas:()=>scrapeAblitas(client,now),
+    'andosilla-cleaner-2026':()=>scrapeAndosillaCleaner2026(client,now),
+    agoitz:()=>scrapeAgoitz(client,now),
+    'artajona-familiar':()=>scrapeArtajonaFamiliar(client,now),
+    caseda:()=>scrapeCaseda(client,now),
+    'gallipienzo-joint-secretary-2025':()=>scrapeGallipienzoJointSecretary2025(client,now),
+    'castejon-architect-2026':()=>scrapeCastejonArchitect2026(client,now),
+    cadreita:()=>scrapeCadreita(client,now),
+    ayegui:()=>scrapeAyegui(client,now),
+    'azagra-admin-2026':()=>scrapeAzagraAdmin2026(client,now),
+    'bakaiku-services-2023':()=>scrapeBakaikuServices2023(client,now),
+    'azuelo-services-2022':()=>scrapeAzueloServices2022(client,now),
+    'etxarri-aux':()=>scrapeEtxarriAux(client,now),
+    'etxalar-cleaner-2025':()=>scrapeEtxalarCleaner(client,now),
+    'etxauri-2026':()=>scrapeEtxauri2026(client,now),
+    'erro-2026':()=>scrapeErro2026(client,now),
+    'ezprogui-2022':()=>scrapeEzprogui2022(client,now),
+    'burgui-services-2025':()=>scrapeBurguiServices2025(client,now),
+    'ochagavia-services-2025':()=>scrapeOchagaviaServices2025(client,now),
+    'jaurrieta-services-2022':()=>scrapeJaurrietaServices2022(client,now),
+    'javier-admin-2022':()=>scrapeJavierAdmin2022(client,now),
+    'lakuntza-library-2024':()=>scrapeLakuntzaLibrary2024(client,now),
+    'lapoblacion-services-2022':()=>scrapeLapoblacionServices2022(client,now),
+    'falces-porters-2026':()=>scrapeFalcesPorters(client,now),
+    'fitero-services-2026':()=>scrapeFiteroServices(client,now),
+    'fontellas-services-2026':()=>scrapeFontellasServices(client,now),
+    'funes-services-2026':()=>scrapeFunesServices(client,now),
+    'fustinana-2026':()=>scrapeFustinana2026(client,now),
+    'galar-electricity-2025':()=>scrapeGalarElectricity2025(client,now),
+    'ezcabarte-2025':()=>scrapeEzcabarte2025(client,now),
+    'iturmendi-2025':()=>scrapeIturmendi2025(client,now),
+    isaba:()=>scrapeIsaba(client,now),
+    'larraga-admin':()=>scrapeLarragaAdmin(client,now),
+    larraona:()=>scrapeLarraona(client,now),
+    larraun:()=>scrapeLarraun(client,now),
+    'anikote-leitza':()=>scrapeAnikoteLeitza(client,now),
+    'leitza-aux-2026':()=>scrapeLeitzaAux2026(client,now),
+    'lerin-services-2025':()=>scrapeLerinServices2025(client,now),
+    'lerga-stabilization-2022':()=>scrapeLergaStabilization(client,now),
+    'lesaka-peoi-2026':()=>scrapeLesakaPeoi2026(client,now),
+    'lezaun-services-2025':()=>scrapeLezaunServices2025(client,now),
+    'liedena-stabilization-2022':()=>scrapeLiedenaStabilization2022(client,now),
+    'leza-lifeguards-2026':()=>scrapeLezaLifeguards2026(client,now),
+    'laudio-police-chief-2026':()=>scrapeLaudioPoliceChief2026(client,now),
+    'ziordia-stabilization-2022':()=>scrapeZiordiaStabilization2022(client,now),
+    'cintruenigo-bibliopiscina-2026':()=>scrapeCintruenigoBibliopiscina2026(client,now),
+    'aranguren-stabilization-2022':()=>scrapeArangurenStabilization2022(client,now),
+    'arano-stabilization-2022':()=>scrapeAranoStabilization2022(client,now),
+    'arakil-services-2025':()=>scrapeArakilServices2025(client,now),
+    'arguedas-stabilization-2022':()=>scrapeArguedasStabilization2022(client,now),
+    'urdazubi-stabilization-2022':()=>scrapeUrdazubiStabilization2022(client,now),
+    'urdiain-stabilization-2022':()=>scrapeUrdiainStabilization2022(client,now),
+    'altsasu-services-2026':()=>scrapeAltsasuServices2026(client,now),
+    'luzaide-cleaner-2022':()=>scrapeLuzaideCleaner2022(client,now),
+    'bera-cleaning-2026':()=>scrapeBeraCleaning2026(client,now),
+    'urraul-alto-stabilization-2022':()=>scrapeUrraulAltoStabilization2022(client,now),
+    'burlada-treasury-2025':()=>scrapeBurladaTreasury2025(client,now),
+    'esteribar-secretary-2025':()=>scrapeEsteribarSecretary2025(client,now),
+    'eulate-stabilization-2022':()=>scrapeEulateStabilization2022(client,now),
+    'elortzibar-police-2026':()=>scrapeElortzibarPolice2026(client,now),
+    'loiu-police-2026':()=>scrapeLoiuPolice2026(client,now),
+    'mungia-police-2026':()=>scrapeMungiaPolice2026(client,now),
+    'berango-police-2026':()=>scrapeBerangoPolice2026(client,now),
+    'mendavia-culture-2025':()=>scrapeMendaviaCulture2025(client,now),
+    'miranda-de-arga-services-2026':()=>scrapeMirandaDeArgaServices2026(client,now),
+    'monteagudo-services-2026':()=>scrapeMonteagudoServices2026(client,now),
+    'murchante-services-2026':()=>scrapeMurchanteServices2026(client,now),
+    'pitillas-services-2024':()=>scrapePitillasServices2024(client,now),
+    'ribaforada-peones-2025':()=>scrapeRibaforadaPeones2025(client,now),
+    'romanzado-admin-2022':()=>scrapeRomanzadoAdmin2022(client,now),
+    'san-adrian-cocina-2026':()=>scrapeSanAdrianCocina2026(client,now),
+    'sanguesa-culture-2026':()=>scrapeSanguesaCulture2026(client,now),
+    'murillo-fruto-dining-2025':()=>scrapeMurilloFrutoDining2025(client,now),
+    'aparkabisa-works-2026':()=>scrapeAparkabisaWorks2026(client,now),
+    'zierbena-operario-2026':()=>scrapeZierbenaOperario2026(client,now),
+    'legazpi-peons-2026':()=>scrapeLegazpiPeons2026(client,now),
+    'elorrio-library-technician-2026':()=>scrapeElorrioLibraryTechnician2026(client,now),
+    'arratzu-services-2025':()=>scrapeArratzuServices2025(client,now),
+    'altzaga-culture-2026':()=>scrapeAltzagaCulture2026(client,now),
+    'ziortza-bolibar-museum-2019':()=>scrapeZiortzaBolibarMuseum2019(client,now),
+    'usansolo-services-2026':()=>scrapeUsansoloServices2026(client,now),
+    'berriz-services-2026':()=>scrapeBerrizServices2026(client,now),
+    'basauri-maintenance-2026':()=>scrapeBasauriMaintenance2026(client,now),
+    'bermeo-secretary-2025':()=>scrapeBermeoSecretary2025(client,now),
+    'muskiz-architect-2026':()=>scrapeMuskizArchitect2026(client,now),
+    'ispaster-cleaner-2023':()=>scrapeIspasterCleaner2023(client,now),
+    'mendexa-ota-2026':()=>scrapeMendexaOta2026(client,now),
+    'mendexa-ota-2023':()=>scrapeMendexaOta2023(client,now),
+    'menaka-stabilization-2023':()=>scrapeMenakaStabilization2023(client,now),
+    'muxika-pools-2021':()=>scrapeMuxikaPools2021(client,now),
+    'busturia-animador-2025':()=>scrapeBusturiaAnimador2025(client,now),
+    'portugalete-dumper-2026':()=>scrapePortugaleteDumper2026(client,now),
+    'plentzia-auxiliar-2023':()=>scrapePlentziaAuxiliar2023(client,now),
+    'errigoiti-operario-2026':()=>scrapeErrigoitiOperario2026(client,now),
+    'trapagaran-auxiliar-2026':()=>scrapeTrapagaranAuxiliar2026(client,now),
+    'ortuella-innovation-2026':()=>scrapeOrtuellaInnovation2026(client,now),
+    'lezama-aparejador-2022':()=>scrapeLezamaAparejador2022(client,now),
+    'sondika-oficios-2025':()=>scrapeSondikaOficios2025(client,now),
+    'zamudio-administrativo-2022':()=>scrapeZamudioAdministrativo2022(client,now),
+    'mundaka-coordinator-2025':()=>scrapeMundakaCoordinator2025(client,now),
+    'karrantza-tractor-2025':()=>scrapeKarrantzaTractor2025(client,now),
+    'arrankudiaga-secretary-2025':()=>scrapeArrankudiagaSecretary2025(client,now),
+    'arrieta-admin-2022':()=>scrapeArrietaAdmin2022(client,now),
+    'arrigorriaga-tag-2026':()=>scrapeArrigorriagaTag2026(client,now),
+    'ubide-admin-pool-2016':()=>scrapeUbideAdminPool2016(client,now),
+    'aulesti-peon-2022':()=>scrapeAulestiPeon2022(client,now),
+    'laukiz-cleaner-2022':()=>scrapeLaukizCleaner2022(client,now),
+    'bakio-operario-2026':()=>scrapeBakioOperario2026(client,now),
+    'larrabetzu-services-2018':()=>scrapeLarrabetzuServices2018(client,now),
+    vitoria:()=>scrapeVitoria(client,now,warn),
+    ehu:()=>scrapeEhu(client,now,warn),
+    osakidetza:()=>scrapeOsakidetza(client,now,warn),
+});
