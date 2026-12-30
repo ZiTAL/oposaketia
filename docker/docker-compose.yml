@@ -100,7 +100,8 @@ services:
     volumes:
       - scrape_exports:/app/data/imports
       - scrape_cache:/app/data/scrape-cache
-    command: ["npm", "run", "scrape:worker"]
+    # Bilduma hosteko cron-ak abiarazten du (`npm run scrape`); edukiontzia geldi.
+    command: ["tail", "-f", "/dev/null"]
     depends_on:
       db:
         condition: service_healthy

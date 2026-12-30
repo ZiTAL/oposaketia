@@ -69,15 +69,18 @@ Iturri baten hutsegiteak ez ditu gainerako iturrietako datuak ezabatzen.
 
 ## Katalogoa eguneratzea
 
-`scraper` zerbitzuak abiaraztean egiten du lehen bilketa. Bilketa bakoitza
-amaitu eta sei ordura berriro exekutatzen da. Tartea `docker/.env` fitxategiko
-`SCRAPE_INTERVAL_SECONDS` aldagaiaren bidez ezartzen da: `21600` lehenespenez,
-eta gutxienez `3600`. Aldaketa aplikatzeko, birsortu `scraper` edukiontzia.
+`scraper` edukiontzia geldi egoten da: ez du bilketarik egiten abiaraztean.
+Bilketa egunean behin abiarazten du hosteko cron-ak, `00:00`etan,
+`podman exec oposaketia_scraper_1 npm run scrape` komandoarekin (erregistroa
+`~/.local/state/oposaketia/scrape-cron.log` fitxategian gordetzen da).
+`SCRAPE_INTERVAL_SECONDS` aldagaia, beraz, ez du edukiontziko barne-begizta
+abiarazten (`docker/.env` fitxategian balio handian utzita). Aldaketa
+aplikatzeko, birsortu `scraper` edukiontzia.
 
 Hedapen honetako eguneratzea berehala abiarazteko:
 
 ```sh
-podman restart oposaketia_scraper_1
+podman exec oposaketia_scraper_1 npm run scrape
 ```
 
 Aurreko bilketa martxan badago, utzi amaitzen berrabiarazi aurretik.
