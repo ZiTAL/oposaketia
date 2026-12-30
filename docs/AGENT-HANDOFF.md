@@ -1,6 +1,6 @@
 # Oposaketia: hurrengo agentearentzako erreleboa
 
-Egoera egiaztatua: **2026-12-22, Europe/Madrid**. Dokumentu hau lanaren testuinguru
+Egoera egiaztatua: **2026-12-30, Europe/Madrid**. Dokumentu hau lanaren testuinguru
 eraginkorra da; kopuruak eta kanpoko atariak berriro egiaztatu behar dira lanean hasi aurretik.
 
 ## Helburua eta erabiltzailearen erabakiak
@@ -46,13 +46,24 @@ ezabatzen. `src/app/api/v1/sources/route.ts`-k `refreshMode` argitaratzen du.
 
 ## Egungo egoera
 
-| Neurria | 2026-12-22ko balioa | Esanahia |
+| Neurria | 2026-12-30eko balioa | Esanahia |
 | --- | ---: | --- |
 | Inbentarioko entitateak | 895 | 682 udalerri eta 213 erakunde |
-| `pending` egoeran | 430 | 330 udalerri eta 100 erakunde; denek dute lehen berrikuspena |
-| Erregistratutako iturriak | 447 | `scripts/sources.ts` |
-| Aldizkako iturriak | 102 | `scripts/recurring-sources.ts` |
-| Katalogoko fitxak | 3113 | APIko uneko zenbaketa; alda daiteke |
+| `pending` egoeran | 213 | 148 udalerri eta 65 erakunde; denek dute lehen berrikuspena |
+| `connected-partial` egoeran | 610 | 504 udalerri eta 106 erakunde; estaldura partziala |
+| Erregistratutako iturriak | 679 | `scripts/sources.ts` |
+| Aldizkako iturriak | 334 | `scripts/recurring-sources.ts` |
+| Katalogoko fitxak | 3256 | APIko uneko zenbaketa; alda daiteke |
+
+2026-12-22ko `36bb101` erreleboaren ondoren **411 commit** gehitu dira
+`d9c93ce` arte. 220 scraper-fitxategi berri daude, iturri erregistratuak
+447tik 679ra eta aldizkakoak 102tik 334ra igo dira. `pending` entitateak
+430etik 213ra jaitsi dira. Hainbat udal-konektore berri IVAPeko bilaketa
+ofizialetik abiatu dira; erakundeetan, besteak beste, AEAT, DDFIP,
+Cyberzaintza, Eustat, Correos, RENFE, Gendarmerie, SDIS 64, France Travail,
+Emakunde eta Kontsumobide gehitu edo zabaldu dira. Xehetasun eta mugak
+dagokien commit, proba eta inbentarioko berrikuspenean egiaztatu.
+Commit guztiak ikusteko: `git log --oneline 36bb101..d9c93ce`.
 
 `pending` egoerak ez du esan nahi deialdirik ez dagoenik. Lehen berrikuspena
 eginda egon arren, atari zuzena blokeatuta edo estaldura osatu gabe egon
@@ -64,10 +75,11 @@ lantzen zuen cron-a gelditzeko agindu zuen, eta geroago esplizituki eskatu zuen
 `scripts/continue-inventory.py --loop` sarrera berriro aktibatzea. Crontab-ak
 orduro, `:00` minutuan, exekutatzen du sarrera hori OpenCode bidez; `--check-only`
 probak OpenCode CLIa erabilgarri dagoela egiaztatzen du. `oposaketia_scraper_1`
-kontainerra martxan dago: erregistratutako iturriak sei orduko tartearekin
-kontsultatzen ditu. `app`, `web` eta `db` kontainerrak ere martxan eta APIa
-osasuntsu zeuden. `main` adarreko azken scheduler commit-ak OpenCode erabiltzen
-du, eta crontabeko sarrera aktibo dago.
+kontainerra martxan zegoen 2026-12-30ean, baina **ikus beheko hedapen-desadostasuna**.
+`app`, `web` eta `db` kontainerrak ere martxan eta APIa osasuntsu zeuden.
+Cron-aren sarrerak `~/.config/oposaketia/inventory.env` kargatzen du;
+sekretuak ez kopiatu. Scheduler-ak OpenCode erabiltzen du, eta tokiko deploy-a
+saltatzen du `--deploy-local` esplizituki eman ezean.
 
 Cron-aren aurreko hautatzaileak 30 eguneko atzerapena aplikatzen zuen bigarren
 berrikuspenen ondoren, eta horregatik `pending` hautagairik gabe geratu zen.
@@ -80,6 +92,29 @@ entitatea `pending` gera daiteke. Aurreko
 `~/.local/state/oposaketia/second-pass-candidates.json` fitxategia historia
 lokal gisa mantentzen da, baina ez du ziklo berria blokeatzen.
 
+**2026-12-30ean 1. zikloa amaituta zegoen (430/430 saiakera);** cron-ak ez zuen
+entitate berririk hautatzen. `git pull --ff-only`-ek `main` adarra `d9c93ce`-ra
+ekarri zuen; ordura arte logean `main` eta `origin/main` desberdinak zirelako
+saltatutako exekuzioak ageri ziren.
+
+### Azken commit-aren hedapen-desadostasuna
+
+`d9c93ce` commit-ak (`README.md`, `docker/docker-compose.yml`) scraper
+kontainerra `tail -f /dev/null` komandoarekin geldi uzteko eta hosteko cron-ak
+`podman exec oposaketia_scraper_1 npm run scrape` **egunean behin 00:00etan**
+abiarazteko asmoa ezarri du. 2026-12-30eko egiaztapenean, ordea, hosteko
+`crontab`-ean **inbentarioaren orduko sarrera soilik** zegoen; ez zegoen
+scraper-aren eguneroko sarrerarik. Gainera, martxan zegoen
+`oposaketia_scraper_1` kontainerraren benetako komandoa oraindik
+`npm run scrape:worker` zen: commit berria **ez zegoen hedatuta**. Horregatik,
+READMEk deskribatutako eguneroko exekuzioa ez zen une hartako egoera erreala.
+Hau berriro egiaztatu eta hedatze/cron konfigurazioa koordinatu behar da;
+kontainerra berritu aurretik eguneko cron-a instalatuta dagoela ziurtatu,
+bestela inportazio automatikoa geldituko da. «Iturriak» interfazeko testuak
+oraindik sei orduko tartea dio eta erabakitako maiztasunarekin lerrokatu behar da.
+READMEren hasierak ikasketak `localStorage`-n gordetzen direla ere badio;
+ikasketen hautaketa kendu zenez, azalpen hori berrikusi behar da.
+
 ## Kodearen mapa
 
 - `docs/inventory/municipalities.json` eta `institutions.json`: entitateak,
@@ -90,7 +125,8 @@ lokal gisa mantentzen da, baina ez du ziklo berria blokeatzen.
   lotzen eta datu-basean gordetzen ditu.
 - `scripts/continue-inventory.py`: OpenCode bidezko inbentario-automatizazioa;
   cron bidez aktibo dago eta pending estaldura-zikloaren aurrerapena tokiko
-  egoeran gordetzen du, baita hautaketa, worktree, egiaztapena, push eta deploy ere.
+  egoeran gordetzen du, baita hautaketa, worktree, egiaztapena eta push ere;
+  tokiko deploy-ak `--deploy-local` aukera behar du.
 - `src/app/api/v1/`, `src/lib/api/contracts.ts`, `src/lib/api/openapi.ts`:
   API publikoa eta Swagger kontratua.
 - `src/components/sources-view.tsx`, `src/lib/i18n/messages.ts`: «Iturriak»
@@ -99,33 +135,38 @@ lokal gisa mantentzen da, baina ez du ziklo berria blokeatzen.
 
 ## Hurrengo lana, lehentasunez
 
-1. **Aldizkako 101 konektoreak auditatu:** bakoitzak benetan aurkitzen al ditu
+1. **Eguneroko scraper-cronaren migrazioa amaitu edo atzera bota:** goiko
+   desadostasuna konpondu, scraper-ak datuak inportatzen jarraitzen duela
+   egiaztatu, eta README/interfazeko maiztasuna benetako konfigurazioarekin
+   lerrokatu. Inbentarioaren orduko cron-a beste mekanismo bat da.
+2. **Aldizkako 334 konektoreak auditatu:** bakoitzak benetan aurkitzen al ditu
    etorkizuneko deialdiak? Prozesu finkoetara mugatutakoak `recurring-sources.ts`
    zerrendatik atera edo zerrenda ofizialaren parser orokor bihurtu.
    BOS konektorea horrela konpondu zen: 2026ko abenduan agertutako
    `ENT202605` audizio berria aurkitu eta 2027-01-24ko epea inportatu zuen.
-2. **Artxiboko konektoreak zerrenda orokorrekin ordezkatu, probintzien
+3. **Artxiboko konektoreak zerrenda orokorrekin ordezkatu, probintzien
    hurrenkerari jarraituz.** `tvcp` dagoeneko zerrenda orokorretik aurkisten
    ditu ebazpen berriak eta aldizkako zerrendan dago. `ehu`, `osakidetza` eta
    `vitoria` OPE-urte jakinei lotuta daude oraindik. Ez sartu zerrenda zurian
    etorkizuneko deialdien aurkikuntza frogatu arte.
-3. **430 `pending` entitateen estaldura hobetu:** dagoen berrikuspena irakurri
+4. **213 `pending` entitateen estaldura hobetu:** dagoen berrikuspena irakurri
    lehenik, eta atari orokor erabilgarria edo beste bide ofizial egonkor bat
    bilatu. Eskuzko/robots/blokeatutako atariak hala adierazi. Iturri agregatuek
    egindako aurkikuntza ez da udalaren estaldura zuzen osoaren parekoa.
-4. **Scraper-en erroreak eta datuen kalitatea jarraitu:** azken exekuzioan
+5. **Scraper-en erroreak eta datuen kalitatea jarraitu:** aurreko exekuzio batean
    Bizkaiko BAOko PDF batzuen estekek ez zuten PDF itzuli; `euskadi`-ren
    txostena berrikusi, eta ez asmatu ez dauden oinarriak edo gai-zerrendak.
    Plazo erlatiboak eta hizkuntza-eskakizun anbiguoak egiaztatu gabe utzi.
-5. **Kontratuak eta interfazea eguneratzean** hiru hizkuntzetako testuak,
+6. **Kontratuak eta interfazea eguneratzean** hiru hizkuntzetako testuak,
    Swagger eta API-probak batera eguneratu. Iturriaren `refreshMode`-k benetako
    exekuzioarekin bat etorri behar du.
 
 ## Lan egiteko eta egiaztatzeko jarraibideak
 
 1. Hasi `git status --short`, `git log -1 --oneline` eta `crontab -l`
-   begiratuz. `codex.sh` aurretik zegoen fitxategi **jarraitu gabea** da;
-   ez ukitu eta ez gehitu commit-era. Ez kopiatu `docker/.env` edo bestelako
+   begiratuz. `codex.sh` eta `opencode.sh` aurretik zeuden fitxategi
+   **jarraitu gabeak** dira; ez ukitu eta ez gehitu commit-era. Ez kopiatu
+   `docker/.env` edo bestelako
    sekreturik dokumentuetara.
 2. Next.js fitxategiak editatu aurretik, irakurri dagokion gida
    `node_modules/next/dist/docs/` barruan, [AGENTS.md](../AGENTS.md)-k agintzen
@@ -157,4 +198,6 @@ lokal gisa mantentzen da, baina ez du ziklo berria blokeatzen.
 > exekutatzen da (Codex erabili gabe); ez gelditu ez birkonfiguratu baimen
 > berririk gabe. Mantendu webgunearen anonimotasuna, API ingelesez,
 > interfazearen hiru hizkuntzak eta iturri historikoen fitxak. Ez ukitu
-> jarraitu gabeko `codex.sh`.
+> jarraitu gabeko `codex.sh` eta `opencode.sh` fitxategiak. Egiaztatu
+> `d9c93ce`-ko eguneko scraper-cronaren migrazioa: azken egiaztapenean
+> cron-sarrera falta zen eta martxan zegoen kontainerra kode zaharrarekin zebilen.
