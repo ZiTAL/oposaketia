@@ -1,11 +1,11 @@
 'use client';
 import {useEffect, useRef, useState, useCallback} from 'react';
 import {apiGet} from './api/client';
-import {callListSchema} from './api/contracts';
+import {callSummaryListSchema} from './api/contracts';
 import {loadCataloguePages, loadedCalls, type CatalogueSnapshot} from './catalogue-loading';
-import type {Call} from './catalogue';
+import type {CallSummary} from './catalogue';
 
-type State = {calls:Call[];loaded:number;total:number|null;loading:boolean;unavailable:boolean;partialError:boolean};
+type State = {calls:CallSummary[];loaded:number;total:number|null;loading:boolean;unavailable:boolean;partialError:boolean};
 const initialState:State = {calls:[],loaded:0,total:null,loading:true,unavailable:false,partialError:false};
 
 export function useCatalogue(){
@@ -16,7 +16,7 @@ export function useCatalogue(){
   const controller=new AbortController();
   if(attempt===0)snapshot.current={pages:new Map(),total:null,pageCount:null};
   setState(previous=>({...previous,loading:true,unavailable:false,partialError:false}));
-  const fetchPage=(page:number,token?:string)=>apiGet(`/calls?limit=200${page===1?'':`&page=${page}`}${token?`&snapshot=${token}`:''}`,callListSchema,controller.signal);
+  const fetchPage=(page:number,token?:string)=>apiGet(`/calls?limit=200&view=summary${page===1?'':`&page=${page}`}${token?`&snapshot=${token}`:''}`,callSummaryListSchema,controller.signal);
   const progress=()=>{
    if(controller.signal.aborted)return;
    const calls=loadedCalls(snapshot.current);

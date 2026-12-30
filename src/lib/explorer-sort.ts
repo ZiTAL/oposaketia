@@ -1,8 +1,8 @@
-import { effectiveStatus, statusSortOrder, type Call } from './catalogue';
+import { effectiveStatus, statusSortOrder, type CallSummary } from './catalogue';
 
 export type ExplorerSort = 'status' | 'title' | 'province';
 
-function compareByStatus(first: Call, second: Call, locale: string) {
+function compareByStatus(first: CallSummary, second: CallSummary, locale: string) {
   const priorityDifference = statusSortOrder.indexOf(effectiveStatus(first)) - statusSortOrder.indexOf(effectiveStatus(second));
   if (priorityDifference !== 0) return priorityDifference;
 
@@ -10,21 +10,21 @@ function compareByStatus(first: Call, second: Call, locale: string) {
   return deadlineDifference || first.title.localeCompare(second.title, locale);
 }
 
-function compareByProvince(first: Call, second: Call, locale: string) {
+function compareByProvince(first: CallSummary, second: CallSummary, locale: string) {
   const provinceDifference = (first.province ?? 'zzz').localeCompare(second.province ?? 'zzz', locale);
   return provinceDifference || first.title.localeCompare(second.title, locale);
 }
 
-function compareByTitle(first: Call, second: Call, locale: string) {
+function compareByTitle(first: CallSummary, second: CallSummary, locale: string) {
   return first.title.localeCompare(second.title, locale);
 }
 
-const comparators: Record<ExplorerSort, (first: Call, second: Call, locale: string) => number> = {
+const comparators: Record<ExplorerSort, (first: CallSummary, second: CallSummary, locale: string) => number> = {
   status: compareByStatus,
   title: compareByTitle,
   province: compareByProvince,
 };
 
-export function sortCalls(calls: readonly Call[], sort: ExplorerSort, locale: string): Call[] {
+export function sortCalls<T extends CallSummary>(calls: readonly T[], sort: ExplorerSort, locale: string): T[] {
   return calls.toSorted((first, second) => comparators[sort](first, second, locale));
 }

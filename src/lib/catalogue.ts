@@ -167,6 +167,7 @@ export const catalogueSchema = z.array(callSchema).superRefine((items, ctx) => {
   if (new Set(items.map(item => item.id)).size !== items.length) ctx.addIssue({ code: 'custom', message: 'Hay identificadores duplicados.' });
 });
 export type Call = z.infer<typeof callSchema>;
+export type CallSummary = Pick<Call,'id'|'title'|'organization'|'territory'|'province'|'location'|'category'|'group'|'status'|'deadline'|'isDemo'>;
 export const provinceChoices = [...provinces, 'Sin concretar'] as const;
 export const statusChoices = ['Abierta', 'Próximamente', 'En curso', 'Cerrada', 'Calendario', 'Pendiente de confirmar'] as const;
 export const statusSortOrder = ['Abierta', 'Próximamente', 'En curso', 'Calendario', 'Pendiente de confirmar', 'Cerrada', 'Ejemplo'] as const;
@@ -195,11 +196,11 @@ export function assess(call: Call, profile: {qualifications:Call['acceptedQualif
   const language = call.languageStatus === 'unknown' || !call.language || languageLevels.indexOf(profile[call.language.name]??'Sin acreditar') >= languageLevels.indexOf(call.language.level);
   return { education, educationKnown: required.length > 0, language, pending, matches: education && language };
 }
-export function effectiveStatus(call: Call, today = new Date().toISOString().slice(0, 10)) {
+export function effectiveStatus(call: Pick<Call,'status'|'deadline'>, today = new Date().toISOString().slice(0, 10)) {
   return call.status === 'Abierta' && call.deadline && call.deadline < today ? 'Cerrada' : call.status;
 }
 export function normalize(value: string) { return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
-export function filterCalls(calls: Call[], profile: Profile, saved = false, localize: (value: string) => string = value => value) {
+export function filterCalls<T extends CallSummary>(calls: T[], profile: Profile, saved = false, localize: (value: string) => string = value => value):T[] {
   const query = normalize(profile.search.trim());
   return calls.filter(call =>
     (!profile.provinces.length || profile.provinces.some(province => province === 'Sin concretar' ? call.province === null : call.province === province)) &&

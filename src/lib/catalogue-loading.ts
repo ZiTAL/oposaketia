@@ -1,19 +1,19 @@
 import type {z} from 'zod';
-import type {Call} from './catalogue';
-import type {callListSchema} from './api/contracts';
+import type {CallSummary} from './catalogue';
+import type {callSummaryListSchema} from './api/contracts';
 import {ApiError} from './api/client';
 
-type CallPage = z.infer<typeof callListSchema>;
+type CallPage = z.infer<typeof callSummaryListSchema>;
 
 export type CatalogueSnapshot = {
-  pages: Map<number, Call[]>;
+  pages: Map<number, CallSummary[]>;
   total: number | null;
   pageCount: number | null;
   token?: string;
 };
 
-export function loadedCalls(snapshot: CatalogueSnapshot): Call[] {
-  const unique = new Map<string, Call>();
+export function loadedCalls(snapshot: CatalogueSnapshot): CallSummary[] {
+  const unique = new Map<string, CallSummary>();
   for (const [, calls] of [...snapshot.pages].sort(([a], [b]) => a - b)) {
     for (const call of calls) unique.set(call.id, call);
   }

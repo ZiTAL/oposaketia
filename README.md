@@ -350,7 +350,7 @@ handler-ek soilik atzitzen dute PostgreSQL. Webguneko gogokoak eta bilaketak ez 
 | --- | --- |
 | Swagger interaktiboa | <http://localhost:8080/api/docs> |
 | OpenAPI 3.1 zehaztapena | <http://localhost:8080/api/v1/openapi.json> |
-| `GET /api/v1/calls` | Deialdien zerrenda orrialdekatua. Tamaina murrizteko, dokumentu, baldintza eta gaien array-ak hutsik datoz. |
+| `GET /api/v1/calls` | Deialdien zerrenda orrialdekatua. Tamaina murrizteko, dokumentu, baldintza eta gaien array-ak hutsik datoz; `view=summary` aukerak txartelaren eremuak soilik bidaltzen ditu. |
 | `GET /api/v1/calls/{id}` | Fitxa osoa eta eskuragarri dauden dokumentuak eta gai-zerrenda. |
 | `GET /api/v1/sources` | Iturriak, estaldura eta eguneratze-txosten publikoak. |
 | `GET /api/v1/options` | APIko iragazkietan erabil daitezkeen balioak. |
