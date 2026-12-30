@@ -101,7 +101,8 @@ services:
       - scrape_exports:/app/data/imports
       - scrape_cache:/app/data/scrape-cache
     # Bilduma hosteko cron-ak abiarazten du (`npm run scrape`); edukiontzia geldi.
-    command: ["tail", "-f", "/dev/null"]
+    # `tail`/`sleep` zuzenak ez du TERM jasaten PID 1 bezala; shell-ak bai.
+    command: ["sh", "-c", "trap 'exit 0' TERM INT; while true; do sleep 3600 & wait; done"]
     depends_on:
       db:
         condition: service_healthy
