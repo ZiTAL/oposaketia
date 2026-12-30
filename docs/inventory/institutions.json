@@ -17097,7 +17097,7 @@
     "province": null,
     "reportLine": 89,
     "status": "pending",
-    "note": "ADIFen enplegu-atari ofiziala eta 2026ko PNI26/01 prozesua berrikusi dira. Ez da Euskadiko destino zehatzik egiaztatu; zuzeneko estaldurak pending jarraitzen du.",
+    "note": "ADIFen 2026ko PNI26/02 eta PNI26/03 deialdietan Euskadiko 16 lanpostu (15 Bilbo/Bizkaia eta 1 Donostia/San Sebastián/Gipuzkoa) egiaztatu dira oinarri ofizialetan. ADIFen ataria zuzenean HTTP 403 bidez blokeatuta dago; ez da scraper berririk gehitu eta zuzeneko estaldurak pending jarraitzen du.",
     "employmentReview": {
       "reviewedAt": "2026-12-03",
       "status": "pending",
@@ -17105,7 +17105,258 @@
       "resolutionList": "https://www.adif.es/empleo/oferta-empleo-publico/proceso-resolucion",
       "reviewedCall": "https://www.adif.es/w/pni26-01-personal-operativo",
       "access": "Official pages were readable through the web index on 2026-12-03. Direct HTTPS requests from this worktree to www.adif.es/robots.txt returned HTTP 403 with TLS verification successful; the call pages and linked PDFs were not downloaded directly.",
-      "note": "The official portal reports 2026 public employment for Adif and Adif AV separately. Its resolution list identifies PNI26/01 as 1,079 Adif operational posts called on 2026-07-14 and still in resolution. The call page links common and profile-specific syllabus PDFs. It does not identify a confirmed Euskadi work destination in the reviewed material. Examination venues and candidates' residences must not be treated as job destinations. No territorial call with directly verified selection documents was established; no scraper or catalogue record was added. This review does not establish an absence of Euskadi vacancies or complete coverage of Adif hiring."
+      "note": "The official portal reports 2026 public employment for Adif and Adif AV separately. Its resolution list identifies PNI26/01 as 1,079 Adif operational posts called on 2026-07-14 and still in resolution. The call page links common and profile-specific syllabus PDFs. It does not identify a confirmed Euskadi work destination in the reviewed material. Examination venues and candidates' residences must not be treated as job destinations. No territorial call with directly verified selection documents was established; no scraper or catalogue record was added. This review does not establish an absence of Euskadi vacancies or complete coverage of Adif hiring. The 2026-12-30 coverage follow-up supersedes the destination-limit finding: see coverageFollowup for verified Euskadi residencies in PNI26/02 and PNI26/03 while direct ADIF access remains HTTP 403.",
+      "coverageFollowup": {
+        "checkedAt": "2026-12-30",
+        "status": "official-2026-calls-verified-with-euskadi-destinations-direct-adif-access-blocked",
+        "officialPortal": "https://www.adif.es/empleo/oferta-empleo-publico",
+        "openList": {
+          "url": "https://www.adif.es/empleo/oferta-empleo-publico/plazo-solicitud-abierto",
+          "pageUpdated": "2026-12-18",
+          "declared": "En estos momentos no hay ninguna oferta de empleo público.",
+          "readerSnapshotBytes": 26083,
+          "readerSnapshotSha256": "4437d20236d627e3363b8f90796e20d9c2b32ea6987bb06dbfb05affe78a1d72",
+          "note": "The public open-calls list showed no open offer at this snapshot; this does not establish absence of future or differently published vacancies."
+        },
+        "resolutionList": {
+          "url": "https://www.adif.es/empleo/oferta-empleo-publico/proceso-resolucion",
+          "readerSnapshotBytes": 26960,
+          "readerSnapshotSha256": "33144ddd4208cd63f57492fbd1e200b0cb3e2aad52cca48c7d619fe866f72c19",
+          "processes": [
+            {
+              "reference": "PNI26/02",
+              "title": "PNI26/02 - Convocatoria Pública de Ingreso en categoría de Mando Intermedio y Cuadro",
+              "date": "2026-07-14",
+              "places": 311,
+              "status": "En proceso de resolución"
+            },
+            {
+              "reference": "PNI26/03",
+              "title": "PNI26/03 - Convocatoria Pública de Ingreso en categoría de Técnico",
+              "date": "2026-07-14",
+              "places": 128,
+              "status": "En proceso de resolución"
+            },
+            {
+              "reference": "PNI26/01",
+              "title": "PNI26/01 - Convocatoria Pública de Ingreso en categorías de Personal Operativo",
+              "date": "2026-07-14",
+              "places": 1079,
+              "status": "En proceso de resolución"
+            },
+            {
+              "reference": "LD26/07",
+              "title": "LD26/07 - Secretaría General",
+              "date": "2026-10-16",
+              "places": 1,
+              "status": "Resolución de la Convocatoria"
+            }
+          ]
+        },
+        "resolvedList": {
+          "url": "https://www.adif.es/empleo/oferta-empleo-publico/resueltas",
+          "readerSnapshotBytes": 31466,
+          "readerSnapshotSha256": "8524b7a72f3baf2143878ea8450b0541601103169f1bf0c7321abb052bc923bd",
+          "note": "Listed older processes grouped by year (2026 administrative interadministrative calls, 2021-2025 calls); no new open application period."
+        },
+        "directAccess": {
+          "httpStatus": 403,
+          "robotsUrl": "https://www.adif.es/robots.txt",
+          "robotsHttpStatus": 403,
+          "note": "Direct HTTPS requests with TLS verification from this worktree returned HTTP 403 (Akamai Access Denied) for the portal, all three OEP lifecycle lists, the ADIF process pages, robots.txt and ADIF-hosted PDFs. Page and PDF contents in this follow-up were read only through r.jina.ai public-reader retrieval snapshots, not direct downloads; raw ADIF-hosted PDF bytes and SHA-256 were not obtained. Direct automated retrieval remains blocked, so no scraper was added."
+        },
+        "boeAnnouncement": {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-24123",
+          "pdfUrl": "https://www.boe.es/boe/dias/2026/07/14/pdfs/BOE-B-2026-24123.pdf",
+          "publishedAt": "2026-07-14",
+          "httpStatus": 200,
+          "htmlBytes": 14433,
+          "htmlSha256": "c3df52860671b050d1fb09b4b9bc911906328774cefd14a5d28f5d56d09938d5",
+          "pdfBytes": 200860,
+          "pdfSha256": "51f36d0022113c752e390d7c1bb5c2aa831a085626d515cc39991bb8aea402ad",
+          "note": "Official BOE notice for the three 2026 ADIF calls (Personal Operativo, Mando Intermedio y Cuadro, Técnico), published in BOE 170 of 14 July 2026. It refers to www.adif.es and administracion.gob.es for bases and publishes no destinations."
+        },
+        "boeDailySummary": {
+          "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20260714",
+          "acceptHeader": "application/xml",
+          "httpStatus": 200,
+          "bytes": 162501,
+          "sha256": "6aebbaf2cbbb9eecd704a8789b44d28f8e0f982609599370b5c8fac9ed240eb2",
+          "note": "The official BOE daily-summary API returned the 14 July 2026 issue including BOE-B-2026-24123. It is a possible official discovery feed, but BOE notices publish no Euskadi destination or bases and direct ADIF retrieval remains HTTP 403, so no scraper can verify Euskadi destinations from it."
+        },
+        "verifiedCalls": [
+          {
+            "reference": "PNI26/02",
+            "title": "PNI26/02 - Convocatoria Pública de Ingreso en categoría de Mando Intermedio y Cuadro",
+            "processUrl": "https://www.adif.es/w/pni26-02-mando-intermedio-y-cuadro",
+            "basesUrl": "https://www.adif.es/documents/20124/55154890/Bases+Mando+Intermedio+y+Cuadro+T%C3%A9cnico+OEP+2026_FE.pdf/4b969890-36d9-a598-2916-4c8a2936e376?t=1784013924279",
+            "distributionResolutionUrl": "https://www.adif.es/documents/20124/55154890/Resoluci%C3%B3n+distribuci%C3%B3n+plazas+Adif+OEP+2026_FE.pdf/1fc83288-10e9-419e-c901-044243afcbfd?t=1784013984597",
+            "convocatoriaDate": "2026-07-14",
+            "totalPlaces": 311,
+            "phase": "En proceso de resolución; application period closed",
+            "applicationPeriodRule": "15 días hábiles desde el día siguiente a la publicación del anuncio de la convocatoria; no se calcula fecha límite absoluta",
+            "readerSnapshotEvidence": {
+              "processPageBytes": 40552,
+              "processPageSha256": "7bd11b96cee187b47bd08632e71daa3a78978baf7e8b77c5b41e65f6fe14bd6a",
+              "basesBytes": 127996,
+              "basesSha256": "cd37ccd500e80b6a81c4780f56215f8f73ca3a727c0fcab914c62e1d7e7c16a8",
+              "distributionResolutionBytes": 8521,
+              "distributionResolutionSha256": "6fa39977df848720232baed71d3102ccc4a29cb6ede85bd3d60c7aa825eda26d"
+            },
+            "euskadiDestinations": [
+              {
+                "profile": "26/17CT Cuadro Técnico – Área Jurídica",
+                "profilePlaces": 9,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/18CT Cuadro Técnico - Área Económica",
+                "profilePlaces": 17,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/22CT Cuadro Técnico – Enfermería del Trabajo",
+                "profilePlaces": 1,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/23CT Cuadro Técnico - Arquitectura Técnica y Edificación",
+                "profilePlaces": 9,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/24CT Cuadro Técnico - Ingeniería Civil",
+                "profilePlaces": 80,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/25CT Cuadro Técnico - Ingeniería Industrial",
+                "profilePlaces": 89,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 5
+              }
+            ],
+            "euskadiPlaces": 10,
+            "note": "The official bases Annex I publish Residencia/s per profile. Ten posts are listed in Bilbao (Bizkaia); other destinations are outside Euskadi. Pamplona (2 posts in 26/19CT) is in Navarra, not Euskadi, and is not counted. The distribution resolution publishes category totals only, not provincial destinations."
+          },
+          {
+            "reference": "PNI26/03",
+            "title": "PNI26/03 - Convocatoria Pública de Ingreso en categoría de Técnico",
+            "processUrl": "https://www.adif.es/w/pni26-03-tecnico",
+            "basesUrl": "https://www.adif.es/documents/20124/55213191/Bases+T%C3%A9cnico+OEP+2026_FE.pdf/67e5cce6-7bbb-3fa4-c4b9-95a17ab05b8c?t=1784014049633",
+            "distributionResolutionUrl": "https://www.adif.es/documents/20124/55213191/Resoluci%C3%B3n+distribuci%C3%B3n+plazas+Adif+OEP+2026_FE.pdf/6f641a61-dd56-8c76-e9a5-3eb10c794c7f?t=1784014088600",
+            "convocatoriaDate": "2026-07-14",
+            "totalPlaces": 128,
+            "phase": "En proceso de resolución; application period closed",
+            "applicationPeriodRule": "15 días hábiles desde el día siguiente a la publicación del anuncio de la convocatoria; no se calcula fecha límite absoluta",
+            "readerSnapshotEvidence": {
+              "processPageBytes": 41845,
+              "processPageSha256": "411341368bb9da67fe9d221345aea2b3ea7cc2c83bb033921507b418c397a68e",
+              "basesBytes": 145858,
+              "basesSha256": "349279b1f2a62113fe58551901b167558151f56943c5ba0acd2b9e8bf40e5b45",
+              "distributionResolutionBytes": 8521,
+              "distributionResolutionSha256": "140517c1c59fc06b417f34f349f001f0b1d052ab1068c0f687302a8e4a5777dd"
+            },
+            "euskadiDestinations": [
+              {
+                "profile": "26/30EA Técnico de Gestión",
+                "profilePlaces": 9,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 2
+              },
+              {
+                "profile": "26/36EA Técnico de Ingeniería Civil",
+                "profilePlaces": 41,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/36EA Técnico de Ingeniería Civil",
+                "profilePlaces": 41,
+                "place": "San Sebastián",
+                "province": "Gipuzkoa",
+                "places": 1
+              },
+              {
+                "profile": "26/38EA Técnico de Ingeniería de Telecomunicación",
+                "profilePlaces": 13,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              },
+              {
+                "profile": "26/39EA Técnico Informático",
+                "profilePlaces": 6,
+                "place": "Bilbao",
+                "province": "Bizkaia",
+                "places": 1
+              }
+            ],
+            "euskadiPlaces": 6,
+            "note": "The official bases Annex I publish Residencia/s per profile. Six posts are listed in Euskadi: five in Bilbao (Bizkaia) and one in San Sebastián (Gipuzkoa). Other destinations are outside Euskadi. Pamplona is in Navarra and is not counted. The distribution resolution publishes category totals only, not provincial destinations."
+          }
+        ],
+        "unattributedCall": {
+          "reference": "PNI26/01",
+          "title": "PNI26/01 - Convocatoria Pública de Ingreso en categorías de Personal Operativo",
+          "processUrl": "https://www.adif.es/w/pni26-01-personal-operativo",
+          "basesUrl": "https://www.adif.es/documents/20124/55031380/Bases+Personal+Operativo+OEP+2026_FE.pdf/b548b3ce-2fac-7b1b-52ef-486b86168025?t=1784013840262",
+          "totalPlaces": 1079,
+          "readerSnapshotEvidence": {
+            "processPageBytes": 44832,
+            "processPageSha256": "b09ca002fb8c56eb715461ce5cdeba1d3b55bb999c057ab47d2055e2ed7e2335",
+            "basesBytes": 167221,
+            "basesSha256": "641874f01bd395e928c127186d251eea793a2c414ff2b455869bcc3081b1d35c",
+            "distributionResolutionBytes": 8521,
+            "distributionResolutionSha256": "b8f58d9e5ac7da5bf4f5fb3c24c7490c653a70b4d919a5d47cdc5242882dc691"
+          },
+          "note": "The official bases of the 1,079 operational posts do not publish a per-profile Residencia/s list or any Araba/Álava, Bizkaia or Gipuzkoa destination; no Euskadi post is attributed and later adjudication is not inferred."
+        },
+        "euskadiFeed": {
+          "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+          "httpStatus": 200,
+          "bytes": 12400756,
+          "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+          "recordCount": 9377,
+          "adifRecordCount": 2,
+          "records": [
+            {
+              "documentName": "OEP ADIF 2022",
+              "sponsor": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+              "startDate": "2022-07-20",
+              "endDate": "2022-08-03",
+              "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1658319400994/es_def/index.shtml"
+            },
+            {
+              "documentName": "49 puestos técnicos de Estructura de Apoyo en Adif",
+              "sponsor": "Adif",
+              "startDate": "2026-07-22",
+              "endDate": "2026-08-04",
+              "detailUrl": "https://www.gazteaukera.euskadi.eus/webgaz00-tramite3/es/contenidos/empleo_publico/empleo_publico_1784700766559/es_def/index.shtml",
+              "detailHttpStatus": 200,
+              "detailBytes": 148326,
+              "detailSha256": "52b0e15c711aef619f2fd96e5bd30a87d9ba8ab9771fbdcfa8a0b005b14073b7",
+              "note": "The feed card title says 49 posts but the official detail content states 128 plazas; its Ámbito is 'Resto de paises' and Fuente BOE 170 de 14-07-2026. It links the ADIF PNI26/03 process page and a BOE notice; it does not list Euskadi destinations."
+            }
+          ],
+          "note": "The official Euskadi open-data feed includes ADIF rows but the existing euskadi scraper excludes them because their declared territory is empty and the detail Ámbito is 'Resto de paises', not Euskadi or Navarra. The feed is not an ADIF-specific listing and does not carry the bases residency table."
+        },
+        "outcome": "Material new evidence verified: PNI26/02 and PNI26/03 official bases list 16 Euskadi residencies (15 Bilbao/Bizkaia and 1 San Sebastián/Gipuzkoa); both calls are closed/in resolution and the official open list showed no open offers. No new reusable listing that is both directly accessible and can verify Euskadi destinations was found: the ADIF portal and its PDFs return HTTP 403 directly and the BOE announcement/Euskadi feed do not publish destination assignments. No scraper, registration or catalogue record was added; direct coverage remains pending.",
+        "note": "This coverage follow-up verified material new Euskadi destination evidence in the 2026 ADIF selection bases and recorded the direct-access limit. It did not establish complete ADIF coverage or the absence of future/current vacancies."
+      }
     },
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
