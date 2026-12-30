@@ -11,7 +11,7 @@ import {GET as options} from '../src/app/api/v1/options/route';
 import {GET as health} from '../src/app/api/v1/health/route';
 import {GET as specification} from '../src/app/api/v1/openapi.json/route';
 import {OPTIONS} from '../src/lib/api/http';
-import {callListSchema,callSummaryListSchema,callDetailSchema,sourceListSchema,optionsSchema} from '../src/lib/api/contracts';
+import {callListSchema,callSummaryListSchema,callDetailSchema,sourceListSchema,sourceSummaryListSchema,optionsSchema} from '../src/lib/api/contracts';
 import data from '../data/demo.json';
 const calls=catalogueSchema.parse(data);
 test('public queries combine multi-select filters, normalize accents, paginate and retain stable ordering',()=>{
@@ -41,7 +41,12 @@ test('public routes return documented schemas, CORS, 400/404/503 and no credenti
   const invalid=await list(new Request('http://localhost/api/v1/calls?limit=999'));assert.equal(invalid.status,400);assert.equal((await invalid.json()).error.message,'limit must be an integer between 1 and 200');
   const call=calls[0];const item=await detail(new Request('http://localhost'),{params:Promise.resolve({id:call.id})});callDetailSchema.parse(await item.json());
   assert.equal((await detail(new Request('http://localhost'),{params:Promise.resolve({id:'does-not-exist'})})).status,404);
-  const publicSources=sourceListSchema.parse(await(await sourceList()).json()).sources;
+  const publicSources=sourceListSchema.parse(await(await sourceList(new Request('http://localhost/api/v1/sources'))).json()).sources;
+  const sourceSummary=sourceSummaryListSchema.parse(await(await sourceList(new Request('http://localhost/api/v1/sources?view=summary'))).json()).sources;
+  assert.deepEqual(sourceSummary.map(source=>source.id),publicSources.map(source=>source.id));assert.equal('coverage' in sourceSummary[0],false);
+  const selectedSources=sourceListSchema.parse(await(await sourceList(new Request('http://localhost/api/v1/sources?id=bos&id=beaz'))).json()).sources;
+  assert.deepEqual(selectedSources.map(source=>source.id).sort(),['beaz','bos']);assert.ok(selectedSources[0].coverage);
+  for(const query of ['id=does-not-exist','view=compact','view=full&view=summary'])assert.equal((await sourceList(new Request(`http://localhost/api/v1/sources?${query}`))).status,400);
   assert.equal(publicSources.find(source=>source.id==='navarra')?.refreshMode,'recurring');
   assert.equal(publicSources.find(source=>source.id==='bos')?.refreshMode,'recurring');
   assert.equal(publicSources.find(source=>source.id==='tvcp')?.refreshMode,'recurring');

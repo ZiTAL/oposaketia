@@ -352,7 +352,7 @@ handler-ek soilik atzitzen dute PostgreSQL. Webguneko gogokoak eta bilaketak ez 
 | OpenAPI 3.1 zehaztapena | <http://localhost:8080/api/v1/openapi.json> |
 | `GET /api/v1/calls` | Deialdien zerrenda orrialdekatua. Tamaina murrizteko, dokumentu, baldintza eta gaien array-ak hutsik datoz; `view=summary` aukerak txartelaren eremuak soilik bidaltzen ditu. |
 | `GET /api/v1/calls/{id}` | Fitxa osoa eta eskuragarri dauden dokumentuak eta gai-zerrenda. |
-| `GET /api/v1/sources` | Iturriak, estaldura eta eguneratze-txosten publikoak. |
+| `GET /api/v1/sources` | Iturriak, estaldura eta eguneratze-txosten publikoak. `view=summary` aukerak `id`, `name` eta `refreshMode` soilik bidaltzen ditu; `id` errepikatuz (gehienez 50) iturri zehatzak eskura daitezke. |
 | `GET /api/v1/options` | APIko iragazkietan erabil daitezkeen balioak. |
 | `GET /api/v1/health` | Zerbitzuaren egoera. |
 
@@ -390,6 +390,12 @@ JSON erantzunek eta OPTIONS aurretiazko eskaerek CORS goiburuak dituzte.
 
 v1eko gaztelaniazko bideek bateragarritasun-alias gisa jarraitzen dute.
 `/api/convocatorias` endpoint zaharrak ere aurreko erantzuna mantentzen du.
+
+`vendor/domutils-compat` paketeak `domutils` 4ren segurtasun-zuzenketak
+`cheerio` 1.2rekin erabiltzeko aukera ematen du: bertsio horrek kendutako
+`domhandler` laguntzaileak berriro esportatzen ditu. `cheerio`-k `domutils`
+zuzendua zuzenean erabiltzen duenean, kendu paketea eta `package.json`-eko
+override-a. CIk `npm audit --omit=dev --audit-level=high` exekutatzen du.
 
 Swagger `swagger-ui-dist` paketearen tokiko baliabideekin zerbitzatzen da,
 CDNrik edo kanpoko baliozkotze-zerbitzurik gabe. `npm run dev` eta `npm run build`

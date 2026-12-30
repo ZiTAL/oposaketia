@@ -1,7 +1,8 @@
 import {z} from 'zod';
 import {callSchema} from '../catalogue';
 import {filterDefinitions} from './query';
-import {sourceSchema,paginationSchema,optionsSchema,sortChoices,callSummarySchema} from './contracts';
+import {maxSourceIds} from './sources';
+import {sourceSchema,paginationSchema,optionsSchema,sortChoices,callSummarySchema,sourceSummarySchema} from './contracts';
 function schema(value:z.ZodType){const result=z.toJSONSchema(value,{target:'draft-2020-12',unrepresentable:'any'});const {$schema,...rest}=result;void $schema;return rest;}
 const ref=(name:string)=>({$ref:`#/components/schemas/${name}`});
 const response=(description:string,value:unknown)=>({description,headers:{'Access-Control-Allow-Origin':{schema:{type:'string'},description:'* — Public API without credentials'}},content:{'application/json':{schema:value}}});
@@ -20,13 +21,16 @@ export const openapi={
    ...Object.entries(filterDefinitions).map(([name,values])=>({name,in:'query',style:'form',explode:true,description:name==='province'?'Use Sin concretar for calls without a confirmed province':'Repeat this parameter to select multiple values',schema:{type:'array',items:{type:'string',enum:values},uniqueItems:true}})),
   ],responses:{'200':response('Page of public employment calls',{anyOf:[{type:'object',required:['calls','pagination'],properties:{calls:{type:'array',items:ref('Call')},pagination:ref('Pagination')}},{type:'object',required:['calls','pagination'],properties:{calls:{type:'array',items:ref('CallSummary')},pagination:ref('Pagination')}}]}),...errors}}},
   '/calls/{id}':{get:{operationId:'getCall',tags:['Calls'],summary:'Get a full call, eligibility requirements, documents and syllabus',parameters:[{name:'id',in:'path',required:true,schema:{type:'string',pattern:'^[a-z0-9-]+$',maxLength:150}}],responses:{'200':response('Full call',{type:'object',required:['call'],properties:{call:ref('Call')}}),'404':response('Call not found',ref('Error')),'429':errors['429'],'503':errors['503']}}},
-  '/sources':{get:{operationId:'listSources',tags:['Sources'],summary:'List sources, coverage and update status',responses:{'200':response('Sources with their latest public update report',{type:'object',required:['sources'],properties:{sources:{type:'array',items:ref('Source')}}}),'429':errors['429'],'503':errors['503']}}},
+  '/sources':{get:{operationId:'listSources',tags:['Sources'],summary:'List sources, coverage and update status',parameters:[
+   {name:'view',in:'query',description:'Use summary for id, name and refresh mode only; full is the compatible default',schema:{type:'string',enum:['full','summary'],default:'full'}},
+   {name:'id',in:'query',style:'form',explode:true,description:'Repeat this parameter to retrieve specific sources',schema:{type:'array',items:{type:'string'},uniqueItems:true,maxItems:maxSourceIds}},
+  ],responses:{'200':response('Sources with their latest public update report',{anyOf:[{type:'object',required:['sources'],properties:{sources:{type:'array',items:ref('Source')}}},{type:'object',required:['sources'],properties:{sources:{type:'array',items:ref('SourceSummary')}}}]}),'400':errors['400'],'429':errors['429'],'503':errors['503']}}},
   '/options':{get:{operationId:'getOptions',tags:['Catalogs'],summary:'Get available filter values',responses:{'200':response('Stable filter values',ref('Options')),'429':errors['429']}}},
   '/health':{get:{operationId:'getHealth',tags:['Service'],summary:'Check service health and catalogue connectivity',responses:{'200':response('Available',{type:'object',required:['status','mode'],properties:{status:{type:'string',const:'ok'},mode:{type:'string',enum:['demo','catalogue']}}}),'429':errors['429'],'503':response('Unavailable',{type:'object',required:['status'],properties:{status:{type:'string',const:'unavailable'}}})}}},
   '/openapi.json':{get:{operationId:'getOpenApi',tags:['Service'],summary:'Download this OpenAPI specification',responses:{'200':response('OpenAPI 3.1 document',{type:'object'}),'429':errors['429']}}},
  },
  components:{schemas:{
-  Call:schema(callSchema), CallSummary:schema(callSummarySchema), Source:schema(sourceSchema), Pagination:schema(paginationSchema), Options:schema(optionsSchema),
+  Call:schema(callSchema), CallSummary:schema(callSummarySchema), Source:schema(sourceSchema), SourceSummary:schema(sourceSummarySchema), Pagination:schema(paginationSchema), Options:schema(optionsSchema),
   Error:{type:'object',required:['error'],properties:{error:{type:'object',required:['code','message'],properties:{code:{type:'string',enum:['INVALID_QUERY','NOT_FOUND','SNAPSHOT_EXPIRED','RATE_LIMITED','UNAVAILABLE']},message:{type:'string'}}}}},
  }},
 };

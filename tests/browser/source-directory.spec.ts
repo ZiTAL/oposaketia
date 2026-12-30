@@ -1,5 +1,22 @@
 import { test, expect } from '@playwright/test';
 
+test('source details are requested only when a group is opened', async ({ page }) => {
+  const requests: string[] = [];
+  page.on('request', request => { if (request.url().includes('/api/v1/sources')) requests.push(new URL(request.url()).search); });
+  await page.goto('/es/fuentes');
+  const group = page.locator('.source-group').filter({ has: page.getByRole('heading', { name: 'Osakidetza', exact: true }) });
+  await expect(group).toBeVisible();
+  expect(requests.every(query => query === '?view=summary')).toBe(true);
+  await group.locator('summary').click();
+  await expect(group.getByRole('link', { name: 'Consultar fuente oficial' }).first()).toBeVisible();
+  const loaded = requests.length;
+  expect(requests.at(-1)).toContain('id=osakidetza');
+  await group.locator('summary').click();
+  await group.locator('summary').click();
+  await expect(group.getByRole('link', { name: 'Consultar fuente oficial' }).first()).toBeVisible();
+  expect(requests).toHaveLength(loaded);
+});
+
 test('sources list institutions before municipalities grouped by province, with text search only', async ({ page }) => {
   await page.goto('/es');
   await expect(page.getByRole('group', { name: 'Organismos' })).toHaveCount(0);

@@ -3,14 +3,14 @@ import { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { Header } from './header';
 import { LocaleLink as Link, useLocale } from './i18n';
-import { sourceListSchema, type PublicSource } from '@/lib/api/contracts';
+import { sourceListSchema, sourceSummaryListSchema, type PublicSource, type SourceSummary } from '@/lib/api/contracts';
 import { normalize } from '@/lib/catalogue';
 import { directoryProvinceOrder, sourceInstitution, sourceMunicipality } from '@/lib/source-directory';
 import { useApi } from '@/lib/use-api';
 import { ApiState } from './api-state';
 
-function groupSources(sources: PublicSource[]) {
-  const groups = new Map<string, PublicSource[]>();
+function groupSources(sources: SourceSummary[]) {
+  const groups = new Map<string, SourceSummary[]>();
   for (const source of sources) {
     const institution = sourceInstitution(source.name);
     groups.set(institution, [...(groups.get(institution) ?? []), source]);
@@ -18,34 +18,47 @@ function groupSources(sources: PublicSource[]) {
   return [...groups];
 }
 
-function SourceGroup({ institution, sources, municipal = false }: { institution: string; sources: PublicSource[]; municipal?: boolean }) {
+function SourceDetail({ source }: { source: PublicSource }) {
   const { t, date } = useLocale();
+  const report = source.report;
+  const stale = report?.last_success ? Date.now() - Date.parse(report.last_success) > 48 * 3600000 : true;
+  return <div className="source-detail">
+    <strong className="source-detail-title">{t(source.name)}</strong>
+    <p><strong>{t(source.refreshMode === 'recurring' ? 'Actualización automática' : source.refreshMode === 'manual' ? 'Consulta manual' : 'Ficha histórica')}</strong></p>
+    <p>{t(source.coverage)}</p>
+    {source.refreshMode === 'recurring' ? <p><strong>{t('Última importación con datos:')}</strong> {report?.last_success ? date(report.last_success, { dateStyle: 'medium', timeStyle: 'short' }) : t('Todavía no registrada')}{stale ? ' · ' + t('Pendiente de actualizar') : ''}<br />
+      <strong>{t('Último intento:')}</strong> {report ? date(report.attemptedAt, { dateStyle: 'medium', timeStyle: 'short' }) : t('No registrado')}<br />
+      <strong>{t('Resultado:')}</strong> {t(!report ? 'Sin consultar' : report.status === 'ok' ? 'Correcto' : report.status === 'partial' ? 'Parcial · {count} incidencias' : 'No se pudo actualizar; se conservan las fichas anteriores', { count: report?.warningCount ?? 0 })}
+      {report && <><br /><strong>{t('Fichas en el último intento:')}</strong> {report.count}</>}
+    </p> : <p>{t(source.refreshMode === 'manual' ? 'Consulta el portal oficial para conocer sus nuevas convocatorias.' : 'Esta fuente documenta convocatorias anteriores y no se consulta periódicamente.')}</p>}
+    <a className="back-link" href={source.url} target="_blank" rel="noopener noreferrer">{t('Consultar fuente oficial')} <ArrowUpRight size={14}/></a>
+  </div>;
+}
+
+function SourceDetails({ ids }: { ids: string[] }) {
+  const { t } = useLocale();
+  const { data, loading, error, retry } = useApi(`/sources?${ids.map(id => `id=${encodeURIComponent(id)}`).join('&')}`, sourceListSchema);
+  if (error) return <div className="source-detail" role="alert"><p>{t('No hemos podido cargar los datos.')}</p><button type="button" onClick={retry}>{t('Volver a intentar')}</button></div>;
+  if (loading || !data) return <p className="source-detail" role="status">{t('Cargando datos…')}</p>;
+  return data.sources.map(source => <SourceDetail key={source.id} source={source} />);
+}
+
+function SourceGroup({ institution, sources, municipal = false }: { institution: string; sources: SourceSummary[]; municipal?: boolean }) {
+  const { t } = useLocale();
+  // Details stay mounted after the first opening, so reopening does not refetch.
+  const [opened, setOpened] = useState(false);
   const Heading = municipal ? 'h4' : 'h3';
   return <section className="detail-section source-group">
     <Heading>{t(institution)}</Heading>
-    <details>
+    <details onToggle={event => { if (event.currentTarget.open) setOpened(true); }}>
       <summary>{t('Ver cobertura y enlaces verificados')} · {sources.length}</summary>
-      {sources.map(source => {
-        const report = source.report;
-        const stale = report?.last_success ? Date.now() - Date.parse(report.last_success) > 48 * 3600000 : true;
-        return <div key={source.id} className="source-detail">
-          <strong className="source-detail-title">{t(source.name)}</strong>
-          <p><strong>{t(source.refreshMode === 'recurring' ? 'Actualización automática' : source.refreshMode === 'manual' ? 'Consulta manual' : 'Ficha histórica')}</strong></p>
-          <p>{t(source.coverage)}</p>
-          {source.refreshMode === 'recurring' ? <p><strong>{t('Última importación con datos:')}</strong> {report?.last_success ? date(report.last_success, { dateStyle: 'medium', timeStyle: 'short' }) : t('Todavía no registrada')}{stale ? ' · ' + t('Pendiente de actualizar') : ''}<br />
-            <strong>{t('Último intento:')}</strong> {report ? date(report.attemptedAt, { dateStyle: 'medium', timeStyle: 'short' }) : t('No registrado')}<br />
-            <strong>{t('Resultado:')}</strong> {t(!report ? 'Sin consultar' : report.status === 'ok' ? 'Correcto' : report.status === 'partial' ? 'Parcial · {count} incidencias' : 'No se pudo actualizar; se conservan las fichas anteriores', { count: report?.warningCount ?? 0 })}
-            {report && <><br /><strong>{t('Fichas en el último intento:')}</strong> {report.count}</>}
-          </p> : <p>{t(source.refreshMode === 'manual' ? 'Consulta el portal oficial para conocer sus nuevas convocatorias.' : 'Esta fuente documenta convocatorias anteriores y no se consulta periódicamente.')}</p>}
-          <a className="back-link" href={source.url} target="_blank" rel="noopener noreferrer">{t('Consultar fuente oficial')} <ArrowUpRight size={14}/></a>
-        </div>;
-      })}
+      {opened && <SourceDetails ids={sources.map(source => source.id)} />}
     </details>
   </section>;
 }
 
 export function SourcesView() {
-  const { data, loading, error, retry } = useApi('/sources', sourceListSchema);
+  const { data, loading, error, retry } = useApi('/sources?view=summary', sourceSummaryListSchema);
   const { t, locale } = useLocale();
   const [search, setSearch] = useState('');
   const grouped = useMemo(() => groupSources(data?.sources ?? [])
