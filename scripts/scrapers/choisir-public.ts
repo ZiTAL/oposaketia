@@ -1,4 +1,4 @@
-import {load} from 'cheerio';
+import {load,type CheerioAPI} from 'cheerio';
 import {callSchema,normalize,type Call} from '../../src/lib/catalogue';
 import {OfficialClient,hash} from './http';
 import {baseCall,clean,categoryFor,linkList,parseDate} from './shared';
@@ -27,19 +27,59 @@ function parseList(html:string){
   return {total,urls,lastPage};
 }
 
+function explicitWorkplaceCandidates($:CheerioAPI){
+  const main=$('main').clone();
+  main.find('br').replaceWith('\n');
+  main.find('p, div, li, ul, h1, h2, h3, h4, section').each((_,node)=>{$(node).append('\n');});
+  const lines=main.text().split(/\r?\n/).map(clean);
+  const label=/^(?:Lieu d['’]affectation|Localisation administrative(?: et géographique)?(?:\s*\/\s*Affectation)?|Affectation)\s*:\s*(.*)$/i;
+  const boundary=/^(?:Code RMFP|Code REMI|SAA\b|SAO\b|Durée attendue|Voir le formulaire|formulaire unique|Qui contacter|Date limite|Groupe RIFSEEP|Tél\b)/i;
+  const result:string[]=[];
+  for(let i=0;i<lines.length;i++){
+    const match=lines[i].match(label);
+    if(!match)continue;
+    if(match[1])result.push(match[1]);
+    const collected:string[]=[];
+    for(let j=i+1;j<lines.length&&j<=i+4;j++){
+      const line=lines[j];
+      if(!line||label.test(line)||boundary.test(line))break;
+      collected.push(line);
+    }
+    if(collected.length){
+      result.push(collected.join(' '));
+      for(const line of collected)if(/\b\d{5}\b|\b(?:rue|avenue|boulevard|chemin|route|place|impasse|all[ée]e|quai|cours|passage)\b/i.test(line))result.push(line);
+    }
+  }
+  return [...new Set(result)];
+}
+
 export function parseChoisirDetail(html:string,url:string,now:string):Call|null{
   const $=load(html);
   const workplace=clean($('main li.ic--pin').first().text()).replace(/^Localisation\s*:\s*/i,'');
   if(!workplace)throw new Error('Actual workplace is missing from the offer');
   // Do not use the employer description or JobPosting addressLocality: the
   // latter frequently contains only the department, even for a Pau vacancy.
-  const town=iparraldeWorkplaceTown(workplace);
+  // When the top location label is a generic service (for example DIPN 64 -
+  // SIPAF), only explicit labelled affectation/administrative workplace
+  // fields may supply the commune; free-text duties and travel are ignored.
+  let town=iparraldeWorkplaceTown(workplace),location=workplace;
+  if(!town){
+    const matches=new Map<string,string>();
+    for(const candidate of explicitWorkplaceCandidates($)){
+      const candidateTown=iparraldeWorkplaceTown(candidate);
+      if(candidateTown&&!matches.has(candidateTown))matches.set(candidateTown,candidate);
+    }
+    if(matches.size===1){
+      const [[candidateTown,candidateLocation]]=matches;
+      town=candidateTown;location=candidateLocation;
+    }
+  }
   if(!town)return null;
   const title=clean($('main h1').first().text());
   const employer=$('main li.ic--user').first().contents().toArray().filter(node=>node.type==='text').map(node=>clean($(node).text())).find(Boolean);
   if(!title||!employer)throw new Error('Offer title or employer is missing');
   const call=baseCall('choisir-public',url,now,'País Vasco francés');
-  call.title=title;call.organization=employer;call.location=workplace;call.category=categoryFor(title);
+  call.title=title;call.organization=employer;call.location=location;call.category=categoryFor(title);
   // The portal sometimes gives only the employer's category in its employer
   // field and JSON-LD. Use the institution explicitly named in the title.
   const category=words(employer),namedEmployer=title.split(/\s[-–]\s/).at(-1)!;

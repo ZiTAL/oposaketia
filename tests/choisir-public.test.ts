@@ -20,6 +20,16 @@ test('Choisir recognizes explicit Iparralde commune labels in the workplace fiel
   assert.equal(parseChoisirDetail(workplace('Avenue de Bayonne, 64000 Pau'),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now),null);
 });
 
+test('Choisir reads explicit labelled affectation fields when the top workplace label is generic',()=>{
+  const generic=(body:string,title='SIPAF 64 - BLSO - Agent de maintenance et de manutention')=>`<main><h1>${title}</h1><ul><li class="ic--user"><span class="sr-only">Employeur :</span> Direction zonale de Police Nationale – SUD-OUEST</li><li class="ic--pin"><span class="sr-only">Localisation :</span> DIPN 64 - SIPAF</li></ul><p>Date limite de candidature : 31/12/2026</p>${body}</main>`;
+  const multiLine=parseChoisirDetail(generic('<p>Localisation administrative et géographique / Affectation :<br>SIPAF<br>1 Rue Joliot Curie – 64700 Hendaye<br><br>Code RMFP : ERLOG008</p>'),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now)!;
+  assert.equal(multiLine.province,'Lapurdi');assert.equal(multiLine.location,'SIPAF 1 Rue Joliot Curie – 64700 Hendaye');
+  const inline=parseChoisirDetail(generic('<p>Lieu d’affectation:<br>SIPAF Hendaye 5 Rue Joliot Curie 64700 HENDAYE<br></p>'),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now)!;
+  assert.equal(inline.province,'Lapurdi');assert.equal(inline.location,'SIPAF Hendaye 5 Rue Joliot Curie 64700 HENDAYE');
+  assert.equal(parseChoisirDetail(generic('<p>Déplacements fréquents sur la côte basque (Hendaye, Biarritz, Bayonne)</p>'),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now),null);
+  assert.equal(parseChoisirDetail(generic('<p>Localisation administrative:<br>Bayonne<br>Pau</p>'),'https://choisirleservicepublic.gouv.fr/offre-emploi/test/',now),null);
+});
+
 test('Choisir reads the full declared departmental result count and rejects repeated pages',async()=>{
   const offer=(id:string)=>`<div class="fr-card--offer"><h3><a href="/offre-emploi/${id}/">Poste</a></h3></div>`;
   const page=(ids:string[])=>`<div><input class="js-search-input" data-slug="locations" value="242" checked><label>Pyrénées Atlantiques</label></div><p class="focus-on-ajax">3 offres d'emploi trouvées</p>${ids.map(offer).join('')}<a href="${CHOISIR_LIST}page/2/">Dernière page</a>`;
