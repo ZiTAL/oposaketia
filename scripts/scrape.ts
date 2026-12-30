@@ -13,6 +13,7 @@ import {scrapeArellanoPeons2025_2026} from './scrapers/arellano-peons-2025-2026'
 import {scrapeArronizMusic2025} from './scrapers/arroniz-music-2025';
 import { scrapeCdg64 } from './scrapers/cdg64';
 import { scrapeSdis64 } from './scrapers/sdis64';
+import { scrapeGendarmerie } from './scrapers/gendarmerie';
 import { scrapeEitb } from './scrapers/eitb';
 import { scrapeAraba } from './scrapers/araba';
 import { scrapeDonostia } from './scrapers/donostia';
@@ -1254,6 +1255,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           gizain:()=>scrapeGizain(client,now,warn),
           navarrabiomed:()=>scrapeNavarrabiomed(client,now,warn),
           'choisir-public':()=>scrapeChoisirPublic(client,now,warn),
+          gendarmerie:()=>scrapeGendarmerie(client,now,warn),
           biogipuzkoa:()=>scrapeBiogipuzkoa(client,now,warn),
           musikene:()=>scrapeMusikene(client,now),
           kabia:()=>scrapeKabia(client,now),alokabide:()=>scrapeAlokabide(client,now,warn),
