@@ -8,10 +8,12 @@ test('all locale URLs render translated HTML, metadata and source pages on the s
 test('language switches preserve filters, favorites, the current page and original official content',async({page,request})=>{
  const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));
  await page.goto('/es');await page.getByRole('checkbox',{name:'Bizkaia',exact:true}).check();
+ await expect(page.locator('.opposition-card').first()).toBeVisible();await expect(page.getByRole('progressbar',{name:'Carga del catálogo'})).toHaveCount(0,{timeout:15000});
  const first=page.locator('.opposition-card').first();const title=await first.getByRole('heading').innerText();const href=await first.getByRole('link',{name:'Ver ficha',exact:true}).getAttribute('href');
  await first.locator('.bookmark-button').click();
  await page.getByRole('button',{name:'Euskara',exact:true}).click();await expect(page).toHaveURL(/\/eu$/);await expect(page.locator('html')).toHaveAttribute('lang','eu');
  await expect(page.getByRole('heading',{name:titles.eu,exact:true})).toBeVisible();await expect(page.getByRole('checkbox',{name:'Bizkaia',exact:true})).toBeChecked();
+ await expect(page.locator('.opposition-card').first()).toBeVisible();await expect(page.getByRole('progressbar',{name:'Katalogoaren karga'})).toHaveCount(0,{timeout:15000});
  await page.getByRole('link',{name:'Ikusi fitxa',exact:true}).first().click();await expect(page).toHaveURL(/\/eu\/oposaketak\//);await expect(page.getByRole('heading',{name:title,exact:true})).toBeVisible();
  await page.getByRole('button',{name:'Français',exact:true}).click();await expect(page).toHaveURL(/\/fr\/concours\//);await expect(page.locator('html')).toHaveAttribute('lang','fr');
  await expect(page.getByRole('heading',{name:title,exact:true})).toBeVisible();await expect(page.getByRole('heading',{name:'Quelles conditions remplir ?',exact:true})).toBeVisible();await expect(page.getByRole('button',{name:'Enregistré',exact:true})).toHaveAttribute('aria-pressed','true');
