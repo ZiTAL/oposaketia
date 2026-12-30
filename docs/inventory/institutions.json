@@ -119,13 +119,16 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 21,
-    "status": "pending",
-    "note": "Eustaten webgune ofizialeko robots.txt fitxategiak bilketa automatikoa debekatzen du. BOPVko 2025eko azaroaren 18ko ebazpen ofiziala egiaztatu da, baina karrerako funtzionarioentzako izendapen askeko lanpostu historikoa da; ez da sarbide irekiko hautaketa-deialdi gisa inportatu. Zuzeneko enplegu-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "2026-12-30eko estaldura-jarraipenean BOPVren sumario ofizialen indizean oinarritutako `eustat` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako. 2025eko bi izendapen askeko deialdi historikoak eta haien ondorengo izendapena/correkzioa egiaztatu dira; 2026an ez dago Eustaten enplegu-deialdirik. Eustaten webgune ofizialeko robots.txt fitxategiak bilketa automatikoa debekatzen jarraitzen du. Estaldura partziala da: Administrazio Orokorraren OPE orokorrak eta BOPVn Eustat izena ez daramaten deialdiak ez dira erakunde honi automatikoki esleitzen.",
     "websiteFromDirectory": "https://eustat.eus/",
     "websiteDirectoryUrl": "https://www.euskadi.eus/entidad/eustat-instituto-vasco-de-estadistica/web01-a2ogafin/es/",
     "websiteDirectoryName": "Eustat-Instituto Vasco de Estadística",
     "websiteDirectoryCheckedAt": "2026-11-20T13:59:14.144Z",
     "websiteDirectoryStatus": "verified",
+    "sourceIds": [
+      "eustat"
+    ],
     "employmentDiscovery": {
       "status": "unavailable",
       "checkedAt": "2026-11-19T08:26:50.203Z",
@@ -149,15 +152,108 @@
       "status": "official-site-robots-disallowed",
       "officialSourceUrl": "https://www.eustat.eus/robots.txt",
       "secondaryOfficialSourceUrl": "https://www.euskadi.eus/bopv2/datos/2025/12/2505185a.shtml",
-      "note": "Eustaten robots.txt fitxategiak User-agent: * / Disallow: / adierazten du (HTTP 200). BOPV 235/2025eko 5185 ebazpenak Eustaten Estatistika Ekoizpen eta Azterketako zuzendariordearen 512036-2 lanpostua jasotzen du, izendapen askearen bidez; parte-hartzea karrerako funtzionarioentzako da eta eskabide-epea argitalpenaren biharamunetik 15 egun baliodunekoa zen. Ebazpen historiko horrek ez du sarbide irekiko deialdirik edo Eustaten enplegu-atariaren estaldura osoa frogatzen. Ez da scraper-rik edo fitxarik gehitu."
+      "note": "Eustaten robots.txt fitxategiak User-agent: * / Disallow: / adierazten du (HTTP 200). BOPV 235/2025eko 5185 ebazpenak Eustaten Estatistika Ekoizpen eta Azterketako zuzendariordearen 512036-2 lanpostua jasotzen du, izendapen askearen bidez; parte-hartzea karrerako funtzionarioentzako da eta eskabide-epea argitalpenaren biharamunetik 15 egun baliodunekoa zen. Ebazpen historiko horrek ez du sarbide irekiko deialdirik edo Eustaten enplegu-atariaren estaldura osoa frogatzen. Ez da scraper-rik edo fitxarik gehitu. 2026-12-30eko jarraipenean beste izendapen askeko deialdi historiko bat eta BOPVren sumario-egutegietatik abiatzen den `eustat` scraperra gehitu dira; xehetasunak `employmentFollowup` eremuan daude."
     },
     "employmentFollowup": {
-      "checkedAt": "2026-12-22T07:57:38Z",
-      "status": "no-eustat-specific-reusable-listing-verified",
+      "checkedAt": "2026-12-30",
+      "status": "bopv-summary-listing-connected-no-current-call",
       "officialEmploymentPortalUrl": "https://sede.euskadi.eus/empleo-publico/",
       "officialAgreementUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2605092a.shtml",
       "officialDatasetUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
-      "note": "Gobernuaren enplegu-atariak Administrazio Orokorraren eta erakunde autonomoen hautaketa-prozesuetara eramaten du, baina ez da Eustaten deialdien zerrenda bereizirik egiaztatu. Dagoeneko erregistratutako euskadi scraper-ak eskaintza publikoen datu-multzo ofizial berrerabilgarria kontsultatzen du; 2026-12-22an haren 9300 erregistroetan ez zegoen Eustat aipatzen zuenik. BOPV 228/2026ko 5092 ebazpenak Eustateko elkarrizketatzaile eta ikuskatzaile lanpostuei 'a extinguir' izaera kentzeko akordioa argitaratu du, behin betiko hornidura ahalbidetzeko. Ez da hautaketa-deialdia, ez du eskabide-eperik edo oinarririk, eta ez du estaldura osoa frogatzen. Eustaten webgunearen robots muga indarrean dago; ez da scraper edo fitxa berririk gehitu."
+      "officialSite": {
+        "robotsUrl": "https://www.eustat.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 375,
+        "robotsSha256": "a9170480827713d3f12e0c428bbc8e220325aa953736fdd676f648041399d09f",
+        "robotsRule": "User-agent: * / Disallow: /",
+        "entityDirectoryUrl": "https://www.euskadi.eus/entidad/eustat-instituto-vasco-de-estadistica/web01-a2ogafin/es/",
+        "note": "Eustaten robots.txt fitxategiak User-agent: * / Disallow: / indarrean jarraitzen du, beraz ez da eustat.eus webgunea arakatu eta ez da bertako enplegu-zerrendarik egiaztatu. Euskadiko erakunde-fitxak Eustat eta eustat.eus identifikatzen ditu, baina ez du enplegu-atari bereizirik lotzen."
+      },
+      "officialEmploymentSources": {
+        "ivapUrl": "https://www.ivap.euskadi.eus/empleo-ivap/",
+        "ivapHttpStatus": 200,
+        "ivapBytes": 31192,
+        "ivapSha256": "a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984",
+        "ivapQueryUrl": "https://www.ivap.euskadi.eus/webivap00-a3lanesk/es/?r01kQry=tC:euskadi;tF:rrhh;tT:empleo_publico;m:rrhhEndDate.GTE.TODAY,documentLanguage.EQ.es,rrhhSponsor.EQ.EUSTAT;cA:r01epd0138eb7a3ff01dd518b2674b188306d26df;p:Inter;pp:r01PageSize.10,r01NavBarBlockSize.10;",
+        "ivapQueryHttpStatus": 200,
+        "ivapQueryBytes": 151750,
+        "ivapQueryResult": "IVAPeko bilatzaileak \"Su búsqueda no ha obtenido ningún resultado\" itzuli zuen (0 fitxa).",
+        "temporaryOffersPortalUrl": "https://www.ivap.euskadi.eus/webivap00-a2app/es/q41auUdaWar/E6/?locale=es",
+        "temporaryOffersEndpoint": "https://www.ivap.euskadi.eus/q41auUdaWar/E6/convocatorias/filter",
+        "temporaryOffersResult": "El listado oficial de ofertas temporales del Gobierno Vasco devolvió 5 convocatorias (2023 y 2025) y ninguna menciona a Eustat; no es un listado específico de Eustat.",
+        "openDataUrl": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "openDataHttpStatus": 200,
+        "openDataBytes": 12400756,
+        "openDataSha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "openDataRecords": 9377,
+        "openDataEustatRecords": 0,
+        "existingRecurringSources": [
+          "euskadi",
+          "ivap",
+          "gobierno-vasco"
+        ],
+        "note": "Dagoeneko erregistratutako euskadi scraperrak datu-multzo ofizial osoa irakurtzen du, baina 9.377 erregistroetan ez dago Eustat aipatzen duenik. IVAPen Eustat babesle-kontsultak 0 fitxa eman du. Gaur egungo deialdietan erakundearen izen bereizirik ez badago, OPE orokorrak ez dira Eustatri automatikoki esleitzen."
+      },
+      "bopvListing": {
+        "calendarUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml",
+        "calendarHttpStatus": 200,
+        "calendarBytes": 23902,
+        "calendarSha256": "ae520a9418775d205232182c12e35f06aa1f30b49a7df82153f617a6f8c1bbc1",
+        "summaryIndexUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "summaryIndexHttpStatus": 200,
+        "summaryIndexBytes": 37839,
+        "summaryIndexSha256": "fe10007be63e05fa59419f39db2d0a04d9da0cb395fb4a45cfe2b4c3d820bf89",
+        "recentBulletinsChecked": 62,
+        "recentRange": [
+          "2026-09-30",
+          "2026-12-29"
+        ],
+        "recentEustatCalls": 0,
+        "recentEustatNotices": 4,
+        "full2025BulletinsChecked": 252,
+        "full2026BulletinsChecked": 248,
+        "full2025EustatNotices": 16,
+        "full2026EustatNotices": 13,
+        "fullYearsEustatEmploymentCalls": 2,
+        "officialHistoricalNotices": [
+          {
+            "reference": "2025/02859",
+            "title": "RESOLUCIÓN de 29 de mayo de 2025, de la directora de Eustat-Instituto Vasco de Estadística, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo secretario/a de alto cargo de la Dirección General de Eustat-Instituto Vasco de Estadística.",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/06/2502859a.shtml",
+            "httpStatus": 200,
+            "bytes": 41430,
+            "sha256": "4fcafb7759c933c4af5f0afb75bf3a9ef32d9ea0b6cee96ac26acb46ffdf488b",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/06/2502859a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 151313,
+            "pdfSha256": "e9d07ef81f5362b6803e341b72b97ac22dd4d93d119dcfb5c22dbee7efb93bdf",
+            "role": "historical-restricted-call-newly-recorded"
+          },
+          {
+            "reference": "2025/05185",
+            "title": "RESOLUCIÓN de 18 de noviembre de 2025, de la directora de Eustat-Instituto Vasco de Estadística, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo subdirector/a de Producción y Análisis Estadístico (512036-2).",
+            "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505185a.shtml",
+            "httpStatus": 200,
+            "bytes": 44165,
+            "sha256": "1a63d3a3208ba8523dc8520a5e18b4f7cc140cbf872961e0bdaf38d7c12b6d36",
+            "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505185a.pdf",
+            "pdfHttpStatus": 200,
+            "pdfBytes": 170889,
+            "pdfSha256": "0c447331fec274f08149d75e9d8a019bd7996af6ce52842afcb28d966716df85",
+            "role": "historical-restricted-call-already-reviewed"
+          }
+        ],
+        "note": "2025eko 252 eta 2026ko 248 boletin-sumario ofizialak berrikusi ziren (500/500 irakurrita). Eustat izenburuan duten 29 oharretatik (2025ean 16, 2026an 13) bi baino ez dira enplegu-deialdiak: 2025eko bi izendapen askeko deialdi historikoak, karrerako funtzionarioentzat eta jada itxita; 2026an ez dago deialdirik. Gainerako oharrak estatistika-emaitzen iragarkiak, izendapenak, deialdi historiko baten akatsen zuzenketa, 2026ko izendapena eta BOPV 2026/05092 akordioa dira, ez hautaketa-deialdiak. Azken 90 egunetako 62 boletin-sumarioetan 4 Eustat ohar daude eta ez batek ere ez da deialdia. BOPVren hileroko egutegiak eta sumarioak berrerabilgarriak dira etorkizuneko erakundearen berariazko deialdietarako."
+      },
+      "scraper": {
+        "id": "eustat",
+        "file": "scripts/scrapers/eustat.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/eustat.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Scraperrak BOPVren hileroko egutegiak eta sumarioak irakurtzen ditu azken 90 egunetan, Autoridades y Personal ataleko Eustat-Instituto Vasco de Estadística / Instituto Vasco de Estadística / Euskal Estatistika Erakundea izenburua eta testua duten deialdiak bakarrik hautatzen ditu, estatistika-emaitzen iragarkiak, izendapenak, ceseak, ebazpenak, emaitzak, bekak, premioak, dirulaguntzak, laguntzak, convenioak, akordioak eta akatsen zuzenketak baztertzen ditu, eta argitalpen ofiziala eta PDFa lotzen ditu. Ez du plaza-kopururik, baldintzarik, eperik ez temarik asmatzen. Ez ditu estaltzen 90 egunetatik kanpoko oharrak, eustat.eus webgunean (robots.txt-ak baztertua) edo beste kanal batzuetan bakarrik argitaratutakoak, ezta Administrazio Orokorraren OPE orokorrak ere (horietako deialdiek ez dute Eustat izenburuan eta ez zaizkio erakunde honi esleitzen)."
+      },
+      "note": "2026-12-30eko estaldura-jarraipenean eustat.eus webgunearen robots muga (HTTP 200; User-agent: * / Disallow: /), IVAPen enplegu-ataria eta Eustat babesle-kontsulta, aldi baterako eskaintzen ataria, Euskadiko enplegu publikoko datu irekiak eta BOPVren 2025-2026ko 500 boletin-sumario ofizialak berrikusi ziren. Feedak 9.377 erregistro ditu eta ez du Eustat aipatzen; IVAPen kontsultak 0 fitxa eman du. BOPVn 2025eko bi izendapen askeko deialdi historikoak besterik ez daude, eta 2026an ez dago Eustaten deialdirik. BOPVren sumario-egutegietatik abiatzen den `eustat` scraperra gehitu da etorkizuneko erakundearen berariazko deialdietarako, baina estaldura partziala da: OPE orokorrak, eustat.eus jatorrikoak eta beste kanal batzuetakoak ez dira automatikoki estaltzen."
     }
   },
   {

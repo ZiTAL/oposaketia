@@ -347,6 +347,7 @@ import {scrapeKontsumobide} from './scrapers/kontsumobide';
 import {scrapeAvc} from './scrapers/avc';
 import {scrapeAukerak} from './scrapers/aukerak';
 import {scrapeEmakunde} from './scrapers/emakunde';
+import {scrapeEustat} from './scrapers/eustat';
 import {scrapeAvpd} from './scrapers/avpd';
 import {scrapeValdizarbe} from './scrapers/valdizarbe';
 import {scrapeComptos} from './scrapers/comptos';
@@ -890,6 +891,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           avc:()=>scrapeAvc(client,now,warn),
           aukerak:()=>scrapeAukerak(client,now,warn),
           emakunde:()=>scrapeEmakunde(client,now,warn),
+          eustat:()=>scrapeEustat(client,now,warn),
           avpd:()=>scrapeAvpd(client,now,warn),
           valdizarbe:()=>scrapeValdizarbe(client,now,warn),
           comptos:()=>scrapeComptos(client,now,warn),

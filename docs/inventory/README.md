@@ -4995,6 +4995,57 @@ ez da hautaketa-deialdia eta ez dakar eskabide-eperik edo oinarririk. Eustaten
 webgunearen robots muga eta zuzeneko estaldura-hutsunea indarrean dira; ez da
 konektore edo fitxa berririk gehitu.
 
+2026-12-30eko estaldura-jarraipenean [eustat.eus](https://www.eustat.eus/) domeinuko
+[robots.txt](https://www.eustat.eus/robots.txt) fitxategiak HTTP 200 itzuli zuen
+(375 byte; SHA-256 `a9170480827713d3f12e0c428bbc8e220325aa953736fdd676f648041399d09f`)
+eta `User-agent: * / Disallow: /` araua indarrean jarraitzen du, beraz ez zen
+webgunea arakatu. [IVAPen enplegu-ataria](https://www.ivap.euskadi.eus/empleo-ivap/)
+(HTTP 200; 31.192 byte; SHA-256 `a6fb14c97cf682ed43854d2b5b087c5381da17190412a80eee8f0d53d3cb8984`)
+eta Eustat babeslearen kontsulta berrikusi ziren: kontsultak «Su búsqueda no ha
+obtenido ningún resultado» itzuli zuen (0 fitxa). IVAPen aldi baterako eskaintzen
+atariak 5 deialdi historiko (2023 eta 2025) ditu baina ez du Eustat aipatzen.
+[Euskadiko enplegu publikoko datu irekien feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256 `cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`;
+9.377 erregistro) ez du Eustat aipatzen duen fitxarik; lehendik erregistratutako
+`euskadi` scraperrak feed bera irakurtzen du.
+
+[BOPVren azken 90 eguneko](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml)
+(2026-09-30etik 2026-12-29ra; 62 boletin-sumario; [hilabeteko egutegia](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/122026.shtml)
+HTTP 200; 23.902 byte; SHA-256 `ae520a9418775d205232182c12e35f06aa1f30b49a7df82153f617a6f8c1bbc1`)
+eta [2025-2026ko 500 boletin-sumario ofizialak](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml)
+(252+248; guztiak irakurrita) berrikusi ziren. Eustat izenburuan duten 29 oharretatik
+(2025ean 16, 2026an 13) bi baino ez dira enplegu-deialdiak, biak 2025eko
+izendapen askeko prozesu historikoak eta karrerako funtzionarioentzat:
+[BOPV 2025/02859](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/06/2502859a.shtml)
+(HTTP 200; 41.430 byte; SHA-256 `4fcafb7759c933c4af5f0afb75bf3a9ef32d9ea0b6cee96ac26acb46ffdf488b`;
+[PDFa](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/06/2502859a.pdf) 151.313 byte;
+SHA-256 `e9d07ef81f5362b6803e341b72b97ac22dd4d93d119dcfb5c22dbee7efb93bdf`) eta
+[BOPV 2025/05185](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505185a.shtml)
+(HTTP 200; 44.165 byte; SHA-256 `1a63d3a3208ba8523dc8520a5e18b4f7cc140cbf872961e0bdaf38d7c12b6d36`;
+[PDFa](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2025/12/2505185a.pdf) 170.889 byte;
+SHA-256 `0c447331fec274f08149d75e9d8a019bd7996af6ce52842afcb28d966716df85`).
+Gainerako oharrak estatistika-emaitzen iragarkiak, izendapenak, akatsen zuzenketa
+eta BOPV 2026/05092 akordioa dira; azken 90 egunetan ez dago Eustaten deialdirik.
+
+BOPVren hileroko egutegiak eta sumarioak berrerabilgarriak dira etorkizuneko
+erakundearen berariazko deialdiak aurkitzeko. Horregatik [`eustat` scraperra](scripts/scrapers/eustat.ts)
+gehitu da: azken 90 egunetako BOPVko egutegiak eta sumarioak irakurtzen ditu,
+Autoridades y Personal ataleko Eustat-Instituto Vasco de Estadística / Instituto
+Vasco de Estadística / Euskal Estatistika Erakundea izenburua eta testua duten
+deialdiak bakarrik hautatzen ditu, estatistika-emaitzen iragarkiak, izendapenak,
+ceseak, ebazpenak, emaitzak, premioak, dirulaguntzak, laguntzak, convenioak,
+akordioak eta akatsen zuzenketak baztertzen ditu, eta argitalpen ofiziala eta
+PDFa lotzen ditu. [`scripts/recurring-sources.ts`](scripts/recurring-sources.ts)
+fitxategian erregistratuta dago, [`scripts/scrape.ts`](scripts/scrape.ts)
+fitxategian konektatuta, [`scripts/sources.ts`](scripts/sources.ts) fitxategian
+deskribatuta, eta bere proba fokuatuak [`tests/eustat.test.ts`](tests/eustat.test.ts)
+fitxategian daude. Ez du plazorik, baldintzarik, plaza-kopururik ez temarik
+asmatzen. Estaldura partziala da: 90 egunetatik kanpoko oharrak, eustat.eus
+webgunean (robots.txt-ak baztertua) edo beste kanal batzuetan argitaratutakoak
+eta Administrazio Orokorraren OPE orokorrak ez dira automatikoki estaltzen.
+Erakundea `connected-partial` egoeran jartzen da, baina horrek ez du
+lanpostu-hutsik eza ezta enplegu-estaldura osoa adierazten.
+
 ## Emakunde: enplegu-iturrien berrikuspena
 
 2026-11-26an [IVAPen enplegu-atari ofiziala](https://www.ivap.euskadi.eus/empleo-ivap/)
