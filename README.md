@@ -1,8 +1,8 @@
 # Oposaketia
 
 Euskal Herriko enplegu publikoa bilatzeko webgunea: Euskadiko, Nafarroako eta
-Iparraldeko deialdiak biltzen ditu, konturik sortu gabe. Ikasketak, hizkuntzak,
-bilaketak eta gogokoak nabigatzaileko `localStorage` biltegian gordetzen dira.
+Iparraldeko deialdiak biltzen ditu, konturik sortu gabe. Bilaketak, iragazkiak
+eta gogokoak nabigatzaileko `localStorage` biltegian gordetzen dira.
 Deialdien katalogo partekatua PostgreSQL datu-basean gordetzen da.
 
 Webgunea euskaraz, gaztelaniaz eta frantsesez erabil daiteke; euskara da hizkuntza
@@ -286,6 +286,8 @@ Nabigatzaileko API-probek CORS, orrialdekatzea, Swagger bidezko kontsultak,
 bilaketa, nabigatzaileko hobespenak, berriz saiatzea, teklatua eta mugikorreko
 irisgarritasuna egiaztatzen dituzte. `tests/browser/` direktorioan aurreko
 fluxuetarako proba-multzoak ere badaude.
+GitHub Actions-ek `typecheck`, `test` eta `build` exekutatzen ditu push eta
+pull request bakoitzean.
 
 ## Probintziak eta iragazkiak
 
@@ -372,7 +374,13 @@ curl --get 'http://localhost:8080/api/v1/calls' \
 
 Erantzunak `calls` eta `pagination: { page, limit, total, pages }` ditu.
 Tartetik kanpoko orriak array hutsa itzultzen du. Parametro ezezagun edo okerrek
-400 ematen dute; existitzen ez den fitxak, 404; katalogoaren hutsegiteak, 503.
+400 ematen dute; existitzen ez den fitxak, 404; eskaera gehiegik, 429;
+katalogoaren hutsegiteak, 503. Nginx-ek API publikoari IP bakoitzeko
+20 eskaera/segundo eta 100eko une bateko tartea ezartzen dio. Zaharreko
+`/api/convocatorias` bideak muga estuagoa du: eskaera bat/segundo eta
+5eko tartea. Aurreko proxyak eskaera guztiak IP bakarretik bidaltzen baditu,
+muga partekatuko dute; egokitu Nginx-eko IP errealaren konfigurazioa proxy
+fidagarriaren helbidea ezagutzen denean.
 v1eko erroreen formatua `{ "error": { "code": "...", "message": "..." } }` da.
 JSON erantzunek eta OPTIONS aurretiazko eskaerek CORS goiburuak dituzte.
 

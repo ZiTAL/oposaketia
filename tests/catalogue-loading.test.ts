@@ -41,3 +41,15 @@ test('failed pages keep the visible calls and a retry fetches only missing pages
  assert.deepEqual(requested,[2]);
  assert.equal(loadedCalls(snapshot).length,3);
 });
+
+test('rate limited pages are retried without losing catalogue progress',async()=>{
+ const snapshot:CatalogueSnapshot={pages:new Map(),total:null,pageCount:null};
+ let attempts=0;
+ const fetchPage=async(number:number)=>{
+  if(number===2&&attempts++===0)throw new ApiError(429,'rate limited');
+  return page(number);
+ };
+ assert.deepEqual(await loadCataloguePages(snapshot,fetchPage,()=>{},new AbortController().signal),[]);
+ assert.equal(attempts,2);
+ assert.equal(loadedCalls(snapshot).length,3);
+});

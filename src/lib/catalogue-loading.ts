@@ -33,7 +33,7 @@ async function fetchWithRetry(page: number, fetchPage: (page: number) => Promise
     if (signal.aborted) throw signal.reason;
     try { return await fetchPage(page); }
     catch (error) {
-      if (signal.aborted || attempt >= 2 || (error instanceof ApiError && error.status >= 400 && error.status < 500)) throw error;
+      if (signal.aborted || attempt >= 2 || (error instanceof ApiError && error.status >= 400 && error.status < 500 && error.status !== 429)) throw error;
       await pause(400 * (attempt + 1), signal);
     }
   }
