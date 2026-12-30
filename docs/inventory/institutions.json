@@ -16143,7 +16143,25 @@
       "followupAt": "2026-12-22",
       "followupListingUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/cadre-d-appui-aux-collectivites-locales-soutien-au-developpement-des-territoires-reference-MINT_BA064ATA-130089/",
       "followupListingSha256": "62aabb4dd9e9315cea6e75d6f7c02215c53baa51a2cfa34351fab3cd8773bfc1",
-      "followupNote": "A newer official portal offer, MINT_BA064ATA-130089, identifies the same prefecture as employer and the Oloron sous-prefecture as workplace, with a 28 February 2027 application deadline. The detail returned HTTP 200 over certificate-verified HTTPS. Its PDF is again under the portal's robots-disallowed /wp-content/uploads/pdf-offers/ path; the detail links the generic Interior Ministry mobility form, but no separate selection rules or syllabus were verified. The portal's general /nos-offres/ search returned HTTP 404 to direct certificate-verified requests on this follow-up, so a reliable institution-specific recurring discovery route was not established. The new job remains outside the inventory's Iparralde territory. No in-scope call, catalogue record or scraper was added; coverage remains pending."
+      "followupNote": "A newer official portal offer, MINT_BA064ATA-130089, identifies the same prefecture as employer and the Oloron sous-prefecture as workplace, with a 28 February 2027 application deadline. The detail returned HTTP 200 over certificate-verified HTTPS. Its PDF is again under the portal's robots-disallowed /wp-content/uploads/pdf-offers/ path; the detail links the generic Interior Ministry mobility form, but no separate selection rules or syllabus were verified. The portal's general /nos-offres/ search returned HTTP 404 to direct certificate-verified requests on this follow-up, so a reliable institution-specific recurring discovery route was not established. The new job remains outside the inventory's Iparralde territory. No in-scope call, catalogue record or scraper was added; coverage remains pending.",
+      "coverageFollowup": {
+        "checkedAt": "2026-12-30",
+        "status": "official-department-listing-accessible-existing-discovery-scraper-out-of-scope-workplace",
+        "portalListingUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/",
+        "portalListingHttpStatus": 200,
+        "portalListingBytes": 4571031,
+        "portalListingSha256": "174633d9c8a0edc2897f4043af2d5b0c536249b21bc26b2c0040a80c9c1cf577",
+        "portalListingLastPageUrl": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/localisation/242/page/11/",
+        "portalListingLastPageBytes": 4550519,
+        "portalListingLastPageSha256": "f95f1a286b0f6094c679063a7457da2d6d03576f4c764c414d92147aa76c3c02",
+        "portalListingResultCount": 217,
+        "portalListingPageCount": 11,
+        "verifiedOfferUrl": "https://choisirleservicepublic.gouv.fr/offre-emploi/cadre-d-appui-aux-collectivites-locales-soutien-au-developpement-des-territoires-reference-MINT_BA064ATA-130089/",
+        "verifiedOfferBytes": 219817,
+        "verifiedOfferSha256": "d02e89c679cd73d9ab35e772928226c58ba555a199827f7a68eafec1b42a0b27",
+        "existingRecurringSourceId": "choisir-public",
+        "note": "The identity and recruitment pages were unchanged (same SHA-256 snapshots as the 2026-12-03 review), and the portal robots.txt still disallowed /wp-content/uploads/pdf-offers/, so the offer PDF was not retrieved. The official Pyrénées-Atlantiques department-64 filtered search was directly accessible on this follow-up (HTTP 200; 217 offers across 11 pages; portal response values vary, so HTML hashes are retrieval snapshots) and is consumed by the already registered choisir-public scraper. The search and its Oloron keyword query still exposed offer MINT_BA064ATA-130089, employer Préfecture des Pyrénées Atlantiques, workplace Sous-préfecture d'Oloron Sainte marie, deadline 28 February 2027, and no additional Oloron sous-prefecture offer. Because its workplace is Oloron-Sainte-Marie, outside the inventory's 158 Iparralde communes, choisir-public excludes it; future department offers with an explicit Iparralde workplace remain discoverable without code changes. No new in-scope call, catalogue record or scraper was added; coverage remains pending."
+      }
     }
   },
   {
