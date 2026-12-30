@@ -15118,8 +15118,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "AEATen kontratazio-atari ofiziala eta 2026ko I2 taldeko BOE deialdia egiaztatu dira. Deialdi horren lurralde-banaketa orientagarriak ez du Euskadiko plazarik; beste deialdien tokiko estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "2026-12-30eko estaldura-berrikuspenean AEATen enplegu-atari ofizialeko bi zerrendak berrikusi dira: lan-kontratudun langileen deialdien zerrenda eta funtzionarioen OPE urtekarien zerrendak. `aeat` scraperrak bi bideak ezagutzen ditu eta BOEko lurralde-banaketan Euskadiko plaza duten deialdiak bakarrik jasotzen ditu; BOE-A-2025-27151 lan-deialdiak Bizkaia eta Gipuzkoa ditu. 2025eko funtzionarioen 11 prozesu-orriek 7 BOE deialdi bakarrak lotzen dituzte, baina horiek ez dute lurralde-banaketa argitaratzen; 2026ko hiru prozesu-orriak oraindik hutsik daude. Estaldura partziala da: lurralde-banaketarik gabeko deialdiak, concursos, libre designazioa eta azken destinoak ez dira automatikoki estaltzen.",
     "employmentReview": {
       "checkedAt": "2026-12-03",
       "status": "official-national-source-verified-no-euskadi-allocation-in-reviewed-call",
@@ -15144,6 +15144,127 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "aeat"
+    ],
+    "officialEmploymentUrl": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-aeat-portal-labour-and-funcionario-oep-listings-connected-no-euskadi-allocation-in-reviewed-funcionario-calls",
+      "homeUrl": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html",
+      "homeHttpStatus": 200,
+      "homeBytes": 14388,
+      "homeSha256": "2144cca052a076f393acc5047363683b09f67645417fc4ff938e453d2d2bc17a",
+      "labourListingUrl": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/personal-laboral-convenio-colectivo-aeat.html",
+      "labourListingHttpStatus": 200,
+      "labourListingBytes": 17654,
+      "labourListingSha256": "7d786fdf4957711f6f2937cf946a14d98df03758dbce5c41dc8596a9006c14d2",
+      "funcionarioListingUrl": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria.html",
+      "robots": {
+        "url": "https://sede.agenciatributaria.gob.es/robots.txt",
+        "httpStatus": 200,
+        "bytes": 301,
+        "sha256": "16a6199b483668923c83b8f0ba52b89d5a44a8ff6800b0808494750e297093ed",
+        "note": "User-Agent: * disallows /robots.txt and NoIx paths including /static_files/Sede/Tema/Agencia_tributaria/Trabajar_AEAT/NoIx/. Reviewed listing, year and process HTML paths are allowed; the scraper only reads BOE HTML documents, not those NoIx PDFs."
+      },
+      "oepYearListings": [
+        {
+          "year": 2026,
+          "url": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/convocatorias-ofertas-empleo-publico-2026.html",
+          "httpStatus": 200,
+          "bytes": 14666,
+          "sha256": "1fd60e47dcfca8508927c4c271e5d13b9fe017e5eb815eb74d4e17845649b094",
+          "processPages": 3,
+          "boeConvocatorias": 0,
+          "note": "Three current process pages (Inspectores de Hacienda, Agentes de la Hacienda Pública turno libre and promoción interna) were empty when checked and linked no BOE convocatoria."
+        },
+        {
+          "year": 2025,
+          "url": "https://sede.agenciatributaria.gob.es/Sede/trabajar-agencia-tributaria/convocatorias-ofertas-empleo-publico-2025.html",
+          "httpStatus": 200,
+          "bytes": 18521,
+          "sha256": "8c917800e9959279c942fd9570ed296d535b5bcfc14af66ce1eaa245a0a424c0",
+          "processPages": 11,
+          "uniqueBoeConvocatorias": 7,
+          "note": "Eleven process pages link seven unique BOE convocatorias; paired turno libre and promoción interna pages share the same BOE document. None of the seven BOE texts publishes a territorial distribution table or assigns any post to Euskadi."
+        }
+      ],
+      "reviewedBoeCalls": [
+        {
+          "id": "BOE-A-2025-27056",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27056",
+          "sha256": "fc12d4e57c6232173a9c07a542d9880b1d0c7869ef12997120f96a3281392256",
+          "title": "Cuerpo General Administrativo de la Administración del Estado, especialidad Agentes de la Hacienda Pública",
+          "publishedAt": "2025-12-30",
+          "euskadiAllocation": false
+        },
+        {
+          "id": "BOE-A-2025-27143",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27143",
+          "sha256": "095e4077e503d7dafd905bfeeda9966ed5e8ea37efb56142a5a55dbce9496548",
+          "title": "Cuerpo de Agentes del Servicio de Vigilancia Aduanera, turno libre",
+          "publishedAt": "2025-12-31",
+          "euskadiAllocation": false
+        },
+        {
+          "id": "BOE-A-2025-27145",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27145",
+          "sha256": "d04482eecbf9b7494a335ca5e7a096c9c35d8c43df261b2abb9fefa7dd999883",
+          "title": "Cuerpo de Profesores Químicos de Laboratorio de Aduanas, turno libre",
+          "publishedAt": "2025-12-31",
+          "euskadiAllocation": false
+        },
+        {
+          "id": "BOE-A-2025-27146",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27146",
+          "sha256": "a2c139c98f25c1e23693cb4dfbaeffbe030753d1a72cd960822422b2d96b63f6",
+          "title": "Cuerpo Ejecutivo del Servicio de Vigilancia Aduanera, turno libre y promoción interna",
+          "publishedAt": "2025-12-31",
+          "euskadiAllocation": false
+        },
+        {
+          "id": "BOE-A-2025-27147",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27147",
+          "sha256": "91f1f5af6e06f0bf906ed68c5dbdfed55611c467c73f684335ee3475bcf0df5e",
+          "title": "Cuerpo Superior de Inspectores de Hacienda del Estado, turno libre y promoción interna",
+          "publishedAt": "2025-12-31",
+          "euskadiAllocation": false
+        },
+        {
+          "id": "BOE-A-2025-27148",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27148",
+          "sha256": "37a23a2073d76933b7577f770de152869d8b304200903eb880534a104f5100cd",
+          "title": "Cuerpo Superior de Vigilancia Aduanera, turno libre y promoción interna",
+          "publishedAt": "2025-12-31",
+          "euskadiAllocation": false
+        },
+        {
+          "id": "BOE-A-2025-27149",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27149",
+          "sha256": "0654f85448fc04e33921208bc01f3f8ec86f0765546754ee70a2858292556fb0",
+          "title": "Cuerpo Técnico de Hacienda, turno libre y promoción interna",
+          "publishedAt": "2025-12-31",
+          "euskadiAllocation": false
+        }
+      ],
+      "labourListingCurrentResult": {
+        "boeId": "BOE-A-2025-27151",
+        "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27151",
+        "boeSha256": "7c539e9d5e85c1bd54fcc4b81228d4a6aaf85d639ef993af2c93bb483bff5bc9",
+        "provinces": [
+          "Bizkaia",
+          "Gipuzkoa"
+        ],
+        "note": "The registered scraper still returns the 2025 labour call with the two Basque delegation posts. The 2026 labour calls BOE-A-2026-20167 and BOE-A-2026-22557 publish no Euskadi allocation."
+      },
+      "scraper": {
+        "id": "aeat",
+        "file": "scripts/scrapers/aeat.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/aeat.test.ts"
+      },
+      "note": "The AEAT employment portal is the reusable official index: it links the labour listing and yearly Convocatorias Ofertas de Empleo Público pages, from which the scraper follows current and future process pages without code changes. It reads the latest two yearly OEP pages, extracts each process page's Convocatoria BOE link, deduplicates calls shared by turno libre and promoción interna pages, verifies the BOE HTML by SHA-256 and keeps only calls with an explicit País Vasco delegation/province allocation row. The seven reviewed funcionario calls publish no territorial allocation, so none can be attributed to Euskadi from the official text; no qualifications, syllabi, deadlines or place counts were inferred. Concurso and libre-designación listings are staff-provision channels outside this scraper, and connected-partial does not imply absence of vacancies or complete coverage."
     }
   },
   {
