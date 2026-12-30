@@ -12,6 +12,7 @@ import {GET as health} from '../src/app/api/v1/health/route';
 import {GET as specification} from '../src/app/api/v1/openapi.json/route';
 import {OPTIONS} from '../src/lib/api/http';
 import {callListSchema,callSummaryListSchema,callDetailSchema,sourceListSchema,sourceSummaryListSchema,optionsSchema} from '../src/lib/api/contracts';
+import {sortCalls} from '../src/lib/explorer-sort';
 import data from '../data/demo.json';
 const calls=catalogueSchema.parse(data);
 test('public queries combine multi-select filters, normalize accents, paginate and retain stable ordering',()=>{
@@ -22,6 +23,13 @@ test('public queries combine multi-select filters, normalize accents, paginate a
  const nursing=selectCalls(calls,parseListQuery(new URLSearchParams('qualification=enfermeria')));assert.ok(nursing.calls.some(c=>c.id==='enfermeria'));
  const sorted=selectCalls(calls,parseListQuery(new URLSearchParams('limit=200')));assert.deepEqual(sorted.calls.map(c=>c.id),selectCalls(calls.toReversed(),parseListQuery(new URLSearchParams('limit=200'))).calls.map(c=>c.id));
  assert.ok(sorted.calls.every(c=>c.status===effectiveStatus(c)));
+});
+test('status order matches the explorer so progressive pages never move visible cards',()=>{
+ const base={...calls[0],isDemo:false,verifiedAt:'2026-01-01T00:00:00.000Z'};
+ const mixed=([['a','Cerrada','2020-01-01'],['b','Abierta','2999-02-01'],['c','Abierta','2999-01-01'],['d','Abierta','2020-01-01'],['e','Próximamente',null],['f','Cerrada',null],['g','Abierta','2999-01-01']] as const).map(([id,status,deadline])=>({...base,id,title:`Título ${id==='g'?'0':id}`,status,deadline}));
+ const pages=[1,2,3,4].flatMap(page=>selectCalls(mixed,parseListQuery(new URLSearchParams(`sort=status&limit=2&page=${page}`))).calls);
+ assert.deepEqual(pages.map(call=>call.id).slice(0,3),['g','c','b']);
+ for(let loaded=2;loaded<=mixed.length;loaded++)assert.deepEqual(sortCalls(pages.slice(0,loaded),'status','es').map(call=>call.id),pages.slice(0,loaded).map(call=>call.id));
 });
 test('invalid, excessive and ambiguous queries return validation errors',()=>{
  for(const query of ['limit=0','limit=201','limit=1.5','limit=abc','page=-1','page=100001','sort=nope','province=Atlantis','secret=x','page=1&page=2','q='+ 'a'.repeat(201),'status=Abierta,Cerrada','snapshot=bad','view=compact'])assert.throws(()=>parseListQuery(new URLSearchParams(query)),InvalidQuery);

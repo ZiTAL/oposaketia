@@ -16,7 +16,9 @@ export function useCatalogue(){
   const controller=new AbortController();
   if(attempt===0)snapshot.current={pages:new Map(),total:null,pageCount:null};
   setState(previous=>({...previous,loading:true,unavailable:false,partialError:false}));
-  const fetchPage=(page:number,token?:string)=>apiGet(`/calls?limit=200&view=summary${page===1?'':`&page=${page}`}${token?`&snapshot=${token}`:''}`,callSummaryListSchema,controller.signal);
+  // Pages arrive in the explorer's default order, so later pages append cards
+  // instead of moving the ones the visitor is already using.
+  const fetchPage=(page:number,token?:string)=>apiGet(`/calls?limit=200&view=summary&sort=status${page===1?'':`&page=${page}`}${token?`&snapshot=${token}`:''}`,callSummaryListSchema,controller.signal);
   const progress=()=>{
    if(controller.signal.aborted)return;
    const calls=loadedCalls(snapshot.current);

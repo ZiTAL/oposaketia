@@ -22,12 +22,15 @@ export function parseListQuery(params:URLSearchParams){
  return {page,limit,q,snapshot,view: view as 'full'|'summary',sort:sort as typeof sortChoices[number],...filters};
 }
 export function selectCalls(calls:Call[],query:ReturnType<typeof parseListQuery>){
+ const today=new Date().toISOString().slice(0,10);
+ const byDeadline=(a:Call,b:Call)=>(a.deadline??'9999').localeCompare(b.deadline??'9999');
+ const statusRank=(call:Call)=>statusSortOrder.indexOf(effectiveStatus(call,today));
  const matches=(values:string[],value:string)=>!values.length||values.includes(value);
- const filtered=calls.filter(call=>matches(query.province,call.province??'Sin concretar')&&matches(query.category,call.category)&&matches(query.status,effectiveStatus(call))&&matches(query.territory,call.territory)&&matches(query.source,call.sourceId??'')&&(!query.qualification.length||assess(call,{qualifications:query.qualification as Call['acceptedQualifications']}).education)&&(!query.q||normalize(`${call.title} ${call.organization} ${call.location} ${call.province??''}`).includes(normalize(query.q))));
+ const filtered=calls.filter(call=>matches(query.province,call.province??'Sin concretar')&&matches(query.category,call.category)&&matches(query.status,effectiveStatus(call,today))&&matches(query.territory,call.territory)&&matches(query.source,call.sourceId??'')&&(!query.qualification.length||assess(call,{qualifications:query.qualification as Call['acceptedQualifications']}).education)&&(!query.q||normalize(`${call.title} ${call.organization} ${call.location} ${call.province??''}`).includes(normalize(query.q))));
  const ordered=filtered.toSorted((a,b)=>{
-  const order=query.sort==='deadline'?(a.deadline??'9999').localeCompare(b.deadline??'9999'):query.sort==='province'?(a.province??'zzz').localeCompare(b.province??'zzz'):query.sort==='status'?statusSortOrder.indexOf(effectiveStatus(a))-statusSortOrder.indexOf(effectiveStatus(b)):a.title.localeCompare(b.title,'es');
+  const order=query.sort==='deadline'?byDeadline(a,b):query.sort==='province'?(a.province??'zzz').localeCompare(b.province??'zzz'):query.sort==='status'?statusRank(a)-statusRank(b)||byDeadline(a,b):a.title.localeCompare(b.title,'es');
   return order||a.title.localeCompare(b.title,'es')||a.id.localeCompare(b.id);
  });
  const start=(query.page-1)*query.limit;
- return {calls:ordered.slice(start,start+query.limit).map(call=>({...call,status:effectiveStatus(call)})),pagination:{page:query.page,limit:query.limit,total:ordered.length,pages:Math.ceil(ordered.length/query.limit)}};
+ return {calls:ordered.slice(start,start+query.limit).map(call=>({...call,status:effectiveStatus(call,today)})),pagination:{page:query.page,limit:query.limit,total:ordered.length,pages:Math.ceil(ordered.length/query.limit)}};
 }
