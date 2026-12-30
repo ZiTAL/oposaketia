@@ -13644,7 +13644,7 @@
     "province": null,
     "reportLine": 59,
     "status": "pending",
-    "note": "Hendaiako udalaren turismo-orriak bulegoaren webgunea lotzen du, eta bulegoaren batzorde-aktak EPIC izaera baieztatzen du. 2024ko enplegu-iragarki zaharra aurkitu da, baina ez da hautaketa-agiri ofizialen parerik egiaztatu. Zuzeneko HTTPS kontsultak ziurtagiriaren balidazioan huts egin du; enplegu-estaldura berrikusteko dago.",
+    "note": "Hendaiako udalaren turismo-orriak bulegoaren webgunea lotzen du, eta bulegoaren batzorde-aktak EPIC izaera baieztatzen du. 2024ko enplegu-iragarki zaharra aurkitu da, baina ez da hautaketa-agiri ofizialen parerik egiaztatu. 2026-12-30eko jarraipenean bulegoaren webgunea, merkataritza-gunea, udalaren orriak eta Emploi-Territorial / Choisir le service public bilaketak zuzenean egiaztatu dira HTTPS bidez; ez da EPICaren enplegu-zerrenda berrerabilgarririk ezta egungo deialdi egiaztaturik aurkitu. Ez da scraper edo katalogo-fitxarik gehitu; pending egoerak ez du lanposturik eza edo estaldura osoa frogatzen.",
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -13662,7 +13662,164 @@
       "commerceSiteLegalUrl": "https://www.hendaye-commerces.com/article/mentions-legales",
       "commerceSeasonalJobsUrl": "https://www.hendaye-commerces.com/article/jobs-d-ete-offres-d-emploi-2026",
       "followupCheckedAt": "2026-12-22",
-      "note": "Hendaiako udalaren turismo-orriak hendaye-tourisme.fr bulegoaren webgune ofizial gisa lotzen du. Bulegoaren 2025-04-15eko batzorde-aktak Hendaye Tourisme & Commerce EPIC gisa aipatzen du; bertako beste saltoki baten balizko langile-kontratazioari buruzko eztabaida ez da bulegoaren deialdia. Enplegatzailearen LinkedIn kontuko 2024ko harrera eta game master lanpostuaren iragarkiak 2024-04-13ko epe amaitua dauka, baina ez da haren hautaketa-agiri ofizialik egiaztatu. Udalaren Hendaye recrute orrian agertzen diren eskaintzak CCASekoak dira, ez EPIC honetakoak. EPICaren jabetzako hendaye-commerces.com guneko 2026ko udako enplegu-orriak tokiko saltoki eta jatetxeen eskaintzak jasotzen ditu, ez EPICaren berezko deialdiak; urte jakin bateko orria da. 2026-12-22an turismo- eta merkataritza-guneetarako zuzeneko HTTPS kontsultek ziurtagiri-katearen balidazioan huts egin dute (unable to get local issuer certificate), robots.txt eta sitemap barne. Ez da balidazioa saihestu, ezta EPICaren etorkizuneko deialdiak aurkitzeko zerrenda berrerabilgarririk egiaztatu ere. Ez da scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen."
+      "note": "Hendaiako udalaren turismo-orriak hendaye-tourisme.fr bulegoaren webgune ofizial gisa lotzen du. Bulegoaren 2025-04-15eko batzorde-aktak Hendaye Tourisme & Commerce EPIC gisa aipatzen du; bertako beste saltoki baten balizko langile-kontratazioari buruzko eztabaida ez da bulegoaren deialdia. Enplegatzailearen LinkedIn kontuko 2024ko harrera eta game master lanpostuaren iragarkiak 2024-04-13ko epe amaitua dauka, baina ez da haren hautaketa-agiri ofizialik egiaztatu. Udalaren Hendaye recrute orrian agertzen diren eskaintzak CCASekoak dira, ez EPIC honetakoak. EPICaren jabetzako hendaye-commerces.com guneko 2026ko udako enplegu-orriak tokiko saltoki eta jatetxeen eskaintzak jasotzen ditu, ez EPICaren berezko deialdiak; urte jakin bateko orria da. 2026-12-22an turismo- eta merkataritza-guneetarako zuzeneko HTTPS kontsultek ziurtagiri-katearen balidazioan huts egin dute (unable to get local issuer certificate), robots.txt eta sitemap barne. Ez da balidazioa saihestu, ezta EPICaren etorkizuneko deialdiak aurkitzeko zerrenda berrerabilgarririk egiaztatu ere. Ez da scraper edo katalogo-fitxarik gehitu. Pending egoerak ez du lanposturik eza edo enplegu-estaldura osoa frogatzen. See the 2026-12-30 employmentFollowup for direct HTTPS verification of the official tourism and commerce sites, sitemaps, legal notices, municipal pages and Emploi-Territorial / Choisir le service public searches; the certificate limitation was resolved and no office employment listing or current call was found."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-sites-directly-verified-no-office-employment-listing-no-current-call",
+      "officialSiteReview": {
+        "officialSiteUrl": "https://www.hendaye-tourisme.fr/",
+        "officialSiteHttpStatus": 200,
+        "officialSiteBytes": 322103,
+        "officialSiteSha256": "5c7d39278942bf97cf0a194182d4ad29fa294c0fdcbe15fcece827177a0392a6",
+        "robotsUrl": "https://www.hendaye-tourisme.fr/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 425,
+        "robotsSha256": "9e83e51fd1fc143d90fab1957f2b1ddbed7d77d20873d87a6ddf995a44b31eca",
+        "sitemapIndexUrl": "https://www.hendaye-tourisme.fr/sitemaps.xml",
+        "sitemapIndexHttpStatus": 200,
+        "sitemapIndexBytes": 840,
+        "sitemapIndexSha256": "bedfbea22eed51bce15b730e1a6479568585d24bc38353923a692a0a4750e245",
+        "pageSitemapUrl": "https://www.hendaye-tourisme.fr/page-sitemap1.xml",
+        "pageSitemapHttpStatus": 200,
+        "pageSitemapBytes": 323592,
+        "pageSitemapSha256": "3e7bb79735890c9dec31604861b50584fe849dc6fe4dd240f0c309b2bd0d03ea",
+        "pageSitemapUrlCount": 456,
+        "postSitemapUrl": "https://www.hendaye-tourisme.fr/post-sitemap1.xml",
+        "postSitemapHttpStatus": 200,
+        "postSitemapBytes": 853,
+        "postSitemapSha256": "50db253091f69192eb60b8869fa9f41b08b41532442b7ed6365d29dd36c1deaa",
+        "postSitemapUrlCount": 5,
+        "tourinsoftSitemapUrl": "https://www.hendaye-tourisme.fr/tourinsoft-sitemap.xml",
+        "tourinsoftSitemapHttpStatus": 200,
+        "tourinsoftSitemapBytes": 527936,
+        "tourinsoftSitemapSha256": "c6f4d6d185ec1c200223d93c74f816bb0785e9c31b8ab97ccffb91875c774975",
+        "tourinsoftSitemapUrlCount": 3351,
+        "legalNoticeUrl": "https://www.hendaye-tourisme.fr/mentions-legales/",
+        "legalNoticeHttpStatus": 200,
+        "legalNoticeBytes": 191716,
+        "legalNoticeSha256": "cc682783c0650cee8d795ce4aa521d68c6404dac89f5af9d0e738ecc84082675",
+        "legalNoticePublisher": "E.P.I.C. Hendaye Tourisme, SIRET 45192814700029, APE 7990Z",
+        "statutesUrl": "https://www.hendaye-tourisme.fr/vie-statutaire/",
+        "statutesHttpStatus": 200,
+        "statutesBytes": 215657,
+        "statutesSha256": "d9098804bccea04c34c852c64e071b064cf4ab2723247eba8a31f5cb4a73da27",
+        "recruitmentPathProbes": [
+          {
+            "path": "/recrutement/",
+            "httpStatus": 404
+          },
+          {
+            "path": "/offres-demploi/",
+            "httpStatus": 404
+          },
+          {
+            "path": "/emploi/",
+            "httpStatus": 404
+          },
+          {
+            "path": "/nous-rejoindre/",
+            "httpStatus": 404
+          },
+          {
+            "path": "/jobs/",
+            "httpStatus": 404
+          }
+        ],
+        "wordpressRestReview": "The WordPress REST API reported 137 pages, 1 post and 1,397 media items with no job or recruitment post type; searches for recrutement, recrute and job returned no items, and media searches for recrutement and emploi returned no items. Page and post sitemaps contain no employment, recruitment or job-offer URL; the 33 keyword matches in the tourinsoft sitemap are children's workshop (stage) and employment-forum event pages, not office vacancies.",
+        "note": "Direct HTTPS retrieval with TLS validation returned HTTP 200, resolving the 2026-12-03 and 2026-12-22 certificate-validation limitation. The legal notice identifies the publisher as E.P.I.C. Hendaye Tourisme, SIRET 45192814700029, and the statutes page states Hendaye Tourisme & Commerce is an EPIC created on 3 December 2003 and lists committee minutes through 12 May 2026. The robots.txt allows general paths, disallows search and feed paths and lists the sitemap index; the sitemap index links 456 page URLs, 5 post/home URLs and 3,351 tourinsoft agenda URLs with no office employment or recruitment page. Common recruitment paths return HTTP 404. HTML and sitemap bytes and hashes are retrieval snapshots because the site includes response-dependent cache/version values."
+      },
+      "officialCommerceSiteReview": {
+        "url": "https://www.hendaye-commerces.com/",
+        "httpStatus": 200,
+        "bytes": 59775,
+        "sha256": "e8f20e3bbcd0e817270bf518b1da826c8327f7ad2f0e0e02840b21010bf9d353",
+        "robotsUrl": "https://www.hendaye-commerces.com/robots.txt",
+        "robotsHttpStatus": 404,
+        "sitemapUrl": "https://www.hendaye-commerces.com/sitemap.xml",
+        "sitemapHttpStatus": 200,
+        "sitemapBytes": 2342034,
+        "sitemapSha256": "8dce110151afc997c0ad7cd28ef4cb0ccd04f750303f8bd6d1cf4ca9438c62b7",
+        "sitemapUrlCount": 668,
+        "legalNoticeUrl": "https://www.hendaye-commerces.com/article/mentions-legales",
+        "legalNoticeHttpStatus": 200,
+        "legalNoticeBytes": 61394,
+        "legalNoticeSha256": "fc7e068c8fca52a42f3127e2afe55fc3a05cc9d8154da8a36ace437eaab3a2da",
+        "seasonalJobsPageUrl": "https://www.hendaye-commerces.com/article/jobs-d-ete-offres-d-emploi-2026",
+        "seasonalJobsPageHttpStatus": 200,
+        "seasonalJobsPageBytes": 46971,
+        "seasonalJobsPageSha256": "17e280e0af4fd50174ec6fc53d8672b2196d4a6107229845ab4c3f7e1bc3b7d7",
+        "seasonalJobsUpdatedLabel": "2 sept 2026",
+        "seasonalJobsPageText": "Aucune offre d'emploi ne nous a été communiqué pour l'heure.",
+        "searchUrl": "https://www.hendaye-commerces.com/rechercher?q=emploi",
+        "searchHttpStatus": 200,
+        "searchBytes": 47126,
+        "searchSha256": "c023075d319889afd5adfb44bbbbd9e0babdbcf358b480a0cacefc1c0af8439d",
+        "note": "The legal notice still identifies the site owner and publisher as E.P.I.C. Hendaye Tourisme & Commerce, SIRET 45192814700029. The 668-URL sitemap's only employment-keyword URL is an employment-forum agenda event (/agenda/forum-de-l-emploi-fmaaqu064v5chtzh), not a call. The q=emploi site search points to the year-specific 2026 summer-jobs article, which now states no offer has been communicated and was updated 2 September 2026; that page is for local shop and restaurant seasonal offers between January and June, not the EPIC's own vacancies, and is not a reusable listing. The site has no robots.txt (HTTP 404)."
+      },
+      "municipalReview": {
+        "municipalIdentityUrl": "https://www.hendaye.fr/fr/hendaye-decouverte/tourisme/",
+        "municipalIdentityHttpStatus": 200,
+        "municipalIdentityBytes": 106020,
+        "municipalIdentitySha256": "ac6f57ab9d79b056e7d4fb6bd2ebed2bf5761a0c420071479af3f86572edc34d",
+        "municipalEmploymentUrl": "https://www.hendaye.fr/fr/mairie-services/services-municipaux/hendaye-recrute/",
+        "municipalEmploymentHttpStatus": 200,
+        "municipalEmploymentBytes": 106138,
+        "municipalEmploymentSha256": "413a5fb414a3d9569a36571857a5ebbd0caa8ae556e0748851184997d94976a6",
+        "listedOfferTitles": [
+          "CCAS : Aide à domicile",
+          "CCAS : Aide-soignante",
+          "CCAS : Médecin coordonnateur",
+          "CCAS : Agent de maintenance polyvalent HEPAD Haizpean"
+        ],
+        "note": "The municipal tourism page still links hendaye-tourisme.fr as the office site. The municipal Hendaye recrute page lists four CCAS offers, a service civique mission and municipal seasonal recruitment (summer jobs, surveillance agent, census agent, handiplage referent); no Hendaye Tourisme et Commerce EPIC vacancy or call is listed. HTML bytes and hashes are retrieval snapshots."
+      },
+      "officialSearchReview": {
+        "emploiTerritorialFullNameUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Hendaye%20Tourisme%20et%20Commerce",
+        "emploiTerritorialFullNameHttpStatus": 200,
+        "emploiTerritorialFullNameBytes": 174489,
+        "emploiTerritorialFullNameSha256": "2f297bd921b79d2e5515ca1ed706b1657636bc5ca0cc4fbc516e4cab72a96cb4",
+        "resultCount": 1,
+        "resultOfferUrl": "https://www.emploi-territorial.fr/offre/o064261224000415-directeur-general-services",
+        "resultTitle": "Directeur Général des Services (h/f)",
+        "resultEmployer": "Commune d'hendaye",
+        "resultDeadline": "2027-02-05",
+        "resultDetailHttpStatus": 200,
+        "resultDetailBytes": 73397,
+        "resultDetailSha256": "e0ca45b2878a1e1bdd48eaf20617783a00511107e3ff3cffb1f2fa986610b1de",
+        "emploiTerritorialTownUrl": "https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=Hendaye",
+        "emploiTerritorialTownHttpStatus": 200,
+        "emploiTerritorialTownBytes": 202255,
+        "emploiTerritorialTownSha256": "5ad87e056c3b268b7d3c6da06e6b2491fccf70cb8e6236a01d068a3032298af1",
+        "townResultCount": 5,
+        "townResultTitles": [
+          "Directeur Général des Services (h/f) - Commune d'hendaye",
+          "Chargé(e) de Transition Energétique - Commune d'hendaye",
+          "Agent de crèche (h/f) - Centre communal d'action sociale d'hendaye",
+          "Gestionnaire de la commande publique et financements de projets (h/f) - Commune d'hendaye",
+          "Cuisinier-ère titulaire remplaçant-e (H/F) - Région Nouvelle-Aquitaine (Lycée Cantau, Anglet)"
+        ],
+        "robotsUrl": "https://www.emploi-territorial.fr/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 138,
+        "robotsSha256": "1cf55b93299c927fc728864971342432e34d3b2cbd2195552c3bcb27bc56f86d",
+        "choisirServicePublicQueries": [
+          {
+            "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/hendaye-tourisme-et-commerce/",
+            "httpStatus": 200,
+            "offerCards": 0,
+            "note": "Zero offer cards; hendaye-tourisme and office-de-tourisme-de-hendaye exact keyword paths also rendered zero offer cards."
+          },
+          {
+            "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/hendaye/",
+            "httpStatus": 200,
+            "offerCards": 19,
+            "note": "First offers are DIPN 64 SIPAF Hendaye HR manager, Commune d'Hendaye DGS, Commune d'Hendaye energy transition, CCAS d'Hendaye creche agent and Commune d'Hendaye public procurement manager, plus unrelated suggestions; no Hendaye Tourisme et Commerce EPIC offer."
+          }
+        ],
+        "note": "The official Emploi-Territorial full-name query returned one résultat, but the sole offer is the Commune d'Hendaye DGS post (deadline 2027-02-05), not the EPIC. The Hendaye town query returned five résultats: three Commune d'Hendaye offers, one CCAS d'Hendaye offer and one Région Nouvelle-Aquitaine offer at Lycée Cantau in Anglet; none is Hendaye Tourisme et Commerce. Emploi-Territorial robots.txt allows these search paths. The official Choisir le service public exact office keyword paths rendered zero offer cards; the broader Hendaye search showed municipal, CCAS and DIPN 64 offers and no attributable EPIC offer. Portal HTML bytes and hashes are retrieval snapshots. The existing registered emploi-territorial scraper already monitors the department-64 listing and would discover a future EPIC offer with an explicitly Iparralde workplace, but no EPIC offer is present now."
+      },
+      "note": "No new scraper, registration, focused test or catalogue record was added. Direct verified HTTPS retrieval resolved the earlier certificate-validation limitation and found no office-owned employment listing on the official tourism site, no current offer on its commerce site, no EPIC vacancy on the municipal recruitment page, and no attributable EPIC offer on Emploi-Territorial or Choisir le service public. The historical 2024 LinkedIn post remains expired and unpaired with an official selection document; no current verified office call or official selection document was found. Coverage remains partial: vacancies published only on social media, LinkedIn, MONA or other third-party channels, or without an explicit Iparralde workplace on official portals, would not be automatically discovered, and pending does not imply absence of vacancies or complete coverage."
     }
   },
   {
