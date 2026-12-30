@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { callSchema } from '../catalogue';
-export const paginationSchema = z.object({ page:z.number().int().min(1), limit:z.number().int().min(1).max(200), total:z.number().int().nonnegative(), pages:z.number().int().nonnegative() });
+export const paginationSchema = z.object({ page:z.number().int().min(1), limit:z.number().int().min(1).max(200), total:z.number().int().nonnegative(), pages:z.number().int().nonnegative(), snapshot:z.string().regex(/^[a-f0-9]{32}$/).optional() });
 export const callListSchema = z.object({ calls:z.array(callSchema), pagination:paginationSchema });
 export const callDetailSchema = z.object({call:callSchema});
 export const sourceReportSchema = z.object({last_success:z.string().nullable(),status:z.string(),count:z.number(),attemptedAt:z.string(),warningCount:z.number()});

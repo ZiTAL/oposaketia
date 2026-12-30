@@ -372,7 +372,11 @@ curl --get 'http://localhost:8080/api/v1/calls' \
   --data-urlencode 'limit=20'
 ```
 
-Erantzunak `calls` eta `pagination: { page, limit, total, pages }` ditu.
+Erantzunak `calls` eta `pagination: { page, limit, total, pages, snapshot }` ditu.
+Lehen orriko `snapshot` balioa bidali hurrengo orrietan, katalogoa bilketa
+berean mantentzeko. Tokena iraungi bada, APIak 409 itzultzen du; hasi berriro
+lehen orritik. Zerbitzariak 30 segundoan behin egiaztatzen du katalogoa aldatu
+den eta, aldatu ez bada, ez ditu fitxa guztiak berriro irakurtzen.
 Tartetik kanpoko orriak array hutsa itzultzen du. Parametro ezezagun edo okerrek
 400 ematen dute; existitzen ez den fitxak, 404; eskaera gehiegik, 429;
 katalogoaren hutsegiteak, 503. Nginx-ek API publikoari IP bakoitzeko

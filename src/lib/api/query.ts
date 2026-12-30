@@ -9,15 +9,16 @@ export const filterDefinitions = {
 
 export class InvalidQuery extends Error {}
 export function parseListQuery(params:URLSearchParams){
- const allowed=new Set(['q','page','limit','sort',...Object.keys(filterDefinitions)]);
+ const allowed=new Set(['q','page','limit','sort','snapshot',...Object.keys(filterDefinitions)]);
  for(const key of params.keys())if(!allowed.has(key))throw new InvalidQuery(`Unknown parameter: ${key}`);
  function scalar(key:string,fallback:string){const all=params.getAll(key);if(all.length>1)throw new InvalidQuery(`Parameter ${key} cannot be repeated`);return all[0]??fallback;}
  function integer(key:string,fallback:string,max:number){const value=scalar(key,fallback);if(!/^[1-9]\d*$/.test(value)||Number(value)>max)throw new InvalidQuery(`${key} must be an integer between 1 and ${max}`);return Number(value);}
- const page=integer('page','1',100000),limit=integer('limit','20',200),q=scalar('q','').trim(),sort=scalar('sort','title');
+ const page=integer('page','1',100000),limit=integer('limit','20',200),q=scalar('q','').trim(),sort=scalar('sort','title'),snapshot=scalar('snapshot','');
+ if(snapshot&&!/^[a-f0-9]{32}$/.test(snapshot))throw new InvalidQuery('Invalid snapshot token');
  if(q.length>200)throw new InvalidQuery('q must not exceed 200 characters');
  if(!sortChoices.some(value=>value===sort))throw new InvalidQuery('Invalid sort order');
  const filters=Object.fromEntries(Object.entries(filterDefinitions).map(([key,choices])=>{const values=[...new Set(params.getAll(key))];if(values.length>choices.length||values.some(value=>!(choices as readonly string[]).includes(value)))throw new InvalidQuery(`Invalid value for ${key}`);return[key,values];})) as Record<keyof typeof filterDefinitions,string[]>;
- return {page,limit,q,sort:sort as typeof sortChoices[number],...filters};
+ return {page,limit,q,snapshot,sort:sort as typeof sortChoices[number],...filters};
 }
 export function selectCalls(calls:Call[],query:ReturnType<typeof parseListQuery>){
  const matches=(values:string[],value:string)=>!values.length||values.includes(value);

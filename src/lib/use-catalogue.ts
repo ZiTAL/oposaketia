@@ -16,7 +16,7 @@ export function useCatalogue(){
   const controller=new AbortController();
   if(attempt===0)snapshot.current={pages:new Map(),total:null,pageCount:null};
   setState(previous=>({...previous,loading:true,unavailable:false,partialError:false}));
-  const fetchPage=(page:number)=>apiGet(`/calls?limit=200${page===1?'':`&page=${page}`}`,callListSchema,controller.signal);
+  const fetchPage=(page:number,token?:string)=>apiGet(`/calls?limit=200${page===1?'':`&page=${page}`}${token?`&snapshot=${token}`:''}`,callListSchema,controller.signal);
   const progress=()=>{
    if(controller.signal.aborted)return;
    const calls=loadedCalls(snapshot.current);

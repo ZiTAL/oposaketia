@@ -24,12 +24,17 @@ test('public queries combine multi-select filters, normalize accents, paginate a
  assert.ok(sorted.calls.every(c=>c.status===effectiveStatus(c)));
 });
 test('invalid, excessive and ambiguous queries return validation errors',()=>{
- for(const query of ['limit=0','limit=201','limit=1.5','limit=abc','page=-1','page=100001','sort=nope','province=Atlantis','secret=x','page=1&page=2','q='+ 'a'.repeat(201),'status=Abierta,Cerrada'])assert.throws(()=>parseListQuery(new URLSearchParams(query)),InvalidQuery);
+ for(const query of ['limit=0','limit=201','limit=1.5','limit=abc','page=-1','page=100001','sort=nope','province=Atlantis','secret=x','page=1&page=2','q='+ 'a'.repeat(201),'status=Abierta,Cerrada','snapshot=bad'])assert.throws(()=>parseListQuery(new URLSearchParams(query)),InvalidQuery);
 });
 test('public routes return documented schemas, CORS, 400/404/503 and no credentials',async()=>{
  const oldDemo=process.env.DEMO_MODE,oldDb=process.env.DATABASE_URL;delete process.env.DATABASE_URL;process.env.DEMO_MODE='true';
  try{
-  const response=await list(new Request('http://localhost/api/v1/calls?limit=2'));assert.equal(response.status,200);assert.equal(response.headers.get('Access-Control-Allow-Origin'),'*');assert.equal(response.headers.has('Access-Control-Allow-Credentials'),false);callListSchema.parse(await response.json());
+  const response=await list(new Request('http://localhost/api/v1/calls?limit=2'));assert.equal(response.status,200);assert.equal(response.headers.get('Access-Control-Allow-Origin'),'*');assert.equal(response.headers.has('Access-Control-Allow-Credentials'),false);const firstPage=callListSchema.parse(await response.json());
+  assert.match(firstPage.pagination.snapshot??'',/^[a-f0-9]{32}$/);
+  const nextPage=callListSchema.parse(await(await list(new Request(`http://localhost/api/v1/calls?limit=2&page=2&snapshot=${firstPage.pagination.snapshot}`))).json());
+  assert.equal(nextPage.pagination.snapshot,firstPage.pagination.snapshot);
+  const expired=await list(new Request(`http://localhost/api/v1/calls?limit=2&page=2&snapshot=${'0'.repeat(32)}`));
+  assert.equal(expired.status,409);assert.equal((await expired.json()).error.code,'SNAPSHOT_EXPIRED');
   const invalid=await list(new Request('http://localhost/api/v1/calls?limit=999'));assert.equal(invalid.status,400);assert.equal((await invalid.json()).error.message,'limit must be an integer between 1 and 200');
   const call=calls[0];const item=await detail(new Request('http://localhost'),{params:Promise.resolve({id:call.id})});callDetailSchema.parse(await item.json());
   assert.equal((await detail(new Request('http://localhost'),{params:Promise.resolve({id:'does-not-exist'})})).status,404);

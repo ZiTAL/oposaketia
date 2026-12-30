@@ -53,3 +53,19 @@ test('rate limited pages are retried without losing catalogue progress',async()=
  assert.equal(attempts,2);
  assert.equal(loadedCalls(snapshot).length,3);
 });
+
+test('expired catalogue snapshot restarts pagination without mixing pages',async()=>{
+ const snapshot:CatalogueSnapshot={pages:new Map(),total:null,pageCount:null};
+ const requested:string[]=[];
+ let stale=true;
+ const fetchPage=async(number:number,token?:string)=>{
+  requested.push(`${number}:${token??'new'}`);
+  if(number===2&&stale){stale=false;throw new ApiError(409,'expired');}
+  const currentToken=stale?'a'.repeat(32):'b'.repeat(32);
+  return {...page(number),pagination:{...page(number).pagination,snapshot:currentToken}};
+ };
+ assert.deepEqual(await loadCataloguePages(snapshot,fetchPage,()=>{},new AbortController().signal),[]);
+ assert.equal(snapshot.token,'b'.repeat(32));
+ assert.deepEqual(loadedCalls(snapshot).map(call=>call.id),calls.map(call=>call.id));
+ assert.deepEqual(requested,['1:new',`2:${'a'.repeat(32)}`,`3:${'a'.repeat(32)}`,'1:new',`2:${'b'.repeat(32)}`,`3:${'b'.repeat(32)}`]);
+});

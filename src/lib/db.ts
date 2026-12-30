@@ -1,26 +1,53 @@
 import { Pool } from 'pg';
 import { cache } from 'react';
+import { randomUUID } from 'node:crypto';
 import { callSchema, catalogueSchema,normalizeCallQualifications } from './catalogue';
 import demo from '../../data/demo.json';
 
 const globalDb = globalThis as unknown as { oposaketiaPool?: Pool };
-let catalogueCache: {key:string;expiresAt:number;promise:Promise<import('./catalogue').Call[]>}|undefined;
+type Snapshot = {token:string;key:string;version:string;expiresAt:number;retainUntil:number;calls:import('./catalogue').Call[]};
+const snapshots=new Map<string,Snapshot>();
+let currentSnapshot:Snapshot|undefined;
+let refreshPromise:Promise<Snapshot>|undefined;
+export class SnapshotExpired extends Error {}
 export function getPool() {
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL no configurada');
   return globalDb.oposaketiaPool ??= new Pool({ connectionString: process.env.DATABASE_URL, max: 5, connectionTimeoutMillis: 5000, statement_timeout: 10000 });
 }
-export async function getCatalogue() {
+export async function getCatalogueSnapshot(token?:string) {
   if (!process.env.DATABASE_URL) {
     if (process.env.DEMO_MODE !== 'true') throw new Error('Configura DATABASE_URL o activa DEMO_MODE=true');
-    return catalogueSchema.parse(demo).map(normalizeCallQualifications);
   }
-  // Concurrent pagination requests share one short-lived catalogue snapshot.
-  // A subsequent load sees scraper updates within 30 seconds.
   const key=`${process.env.DATABASE_URL}|${process.env.DEMO_MODE}`;
-  if(catalogueCache?.key===key&&catalogueCache.expiresAt>Date.now())return catalogueCache.promise;
-  const promise=loadCatalogueFromDatabase();
-  catalogueCache={key,expiresAt:Date.now()+30_000,promise};
-  try{return await promise;}catch(error){if(catalogueCache?.promise===promise)catalogueCache=undefined;throw error;}
+  const now=Date.now();
+  for(const [id,snapshot] of snapshots)if(snapshot.retainUntil<=now)snapshots.delete(id);
+  if(token){
+    const snapshot=snapshots.get(token);
+    if(!snapshot||snapshot.key!==key)throw new SnapshotExpired('Catalogue snapshot expired. Restart pagination from page 1.');
+    snapshot.retainUntil=now+5*60_000;
+    return snapshot;
+  }
+  if(currentSnapshot?.key===key&&currentSnapshot.expiresAt>now){currentSnapshot.retainUntil=now+5*60_000;return currentSnapshot;}
+  if(!refreshPromise)refreshPromise=refreshSnapshot(key).finally(()=>{refreshPromise=undefined;});
+  return refreshPromise;
+}
+async function refreshSnapshot(key:string):Promise<Snapshot>{
+  const previous=currentSnapshot?.key===key?currentSnapshot:undefined;
+  const version=process.env.DATABASE_URL?await catalogueVersion():'demo';
+  if(previous?.version===version){previous.expiresAt=Date.now()+30_000;previous.retainUntil=Date.now()+5*60_000;snapshots.set(previous.token,previous);return previous;}
+  const calls=process.env.DATABASE_URL?await loadCatalogueFromDatabase():catalogueSchema.parse(demo).map(normalizeCallQualifications);
+  const snapshot:Snapshot={token:randomUUID().replaceAll('-',''),key,version,expiresAt:Date.now()+30_000,retainUntil:Date.now()+5*60_000,calls};
+  snapshots.set(snapshot.token,snapshot);
+  while(snapshots.size>12)snapshots.delete(snapshots.keys().next().value!);
+  currentSnapshot=snapshot;
+  return snapshot;
+}
+async function catalogueVersion(){
+  const result=await getPool().query('SELECT count(*)::int AS count, max(updated_at) AS latest FROM calls');
+  return `${result.rows[0].count}:${result.rows[0].latest?.toISOString()??''}`;
+}
+export async function getCatalogue() {
+  return (await getCatalogueSnapshot()).calls;
 }
 async function loadCatalogueFromDatabase(){
   // Lists do not need the full syllabus; individual pages retrieve the full document.
