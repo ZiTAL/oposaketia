@@ -3,6 +3,11 @@ import type { Locale } from './locales';
 // profiles and official catalogue records remain stable across languages.
 export const messageEntries = [
  ['Cargando datos…', 'Datuak kargatzen…', 'Chargement des données…'],
+ ['Carga del catálogo','Katalogoaren karga','Chargement du catalogue'],
+ ['Carga de fuentes','Iturrien karga','Chargement des sources'],
+ ['Preparando información…','Informazioa prestatzen…','Préparation des informations…'],
+ ['{loaded} de {total} fichas cargadas','{loaded} / {total} fitxa kargatuta','{loaded} fiches chargées sur {total}'],
+ ['La carga está incompleta. Se conservan las fichas visibles.','Karga osatu gabe dago. Ikusgai dauden fitxak mantendu dira.','Le chargement est incomplet. Les fiches affichées sont conservées.'],
  ['No hemos podido cargar los datos.', 'Ezin izan ditugu datuak kargatu.', 'Impossible de charger les données.'],
  ['Resultados', 'Emaitzak', 'Résultats'],
  ['Medicina', 'Medikuntza', 'Médecine'],

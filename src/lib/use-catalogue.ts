@@ -1,23 +1,37 @@
 'use client';
-import {useEffect,useState,useCallback} from 'react';
+import {useEffect, useRef, useState, useCallback} from 'react';
 import {apiGet} from './api/client';
 import {callListSchema} from './api/contracts';
+import {loadCataloguePages, loadedCalls, type CatalogueSnapshot} from './catalogue-loading';
 import type {Call} from './catalogue';
+
+type State = {calls:Call[];loaded:number;total:number|null;loading:boolean;unavailable:boolean;partialError:boolean};
+const initialState:State = {calls:[],loaded:0,total:null,loading:true,unavailable:false,partialError:false};
+
 export function useCatalogue(){
- const [attempt,setAttempt]=useState(0);const [state,setState]=useState<{calls:Call[];loading:boolean;unavailable:boolean}>({calls:[],loading:true,unavailable:false});
- useEffect(()=>{const controller=new AbortController();let active=true;
-  setState({calls:[],loading:true,unavailable:false});
-  async function load(){
-   const first=await apiGet('/calls?limit=200',callListSchema,controller.signal);const calls=[...first.calls];
-   // Bounded concurrency; the profile remains local, only public catalogue pages are fetched.
-   for(let page=2;page<=first.pagination.pages;page+=4){
-    const batch=await Promise.all(Array.from({length:Math.min(4,first.pagination.pages-page+1)},(_,offset)=>apiGet(`/calls?limit=200&page=${page+offset}`,callListSchema,controller.signal)));
-    for(const response of batch)calls.push(...response.calls);
-   }
-   if(active)setState({calls:[...new Map(calls.map(call=>[call.id,call])).values()],loading:false,unavailable:false});
-  }
-  load().catch(()=>{if(active)setState({calls:[],loading:false,unavailable:true});});
-  return()=>{active=false;controller.abort();};
+ const [attempt,setAttempt]=useState(0);
+ const [state,setState]=useState<State>(initialState);
+ const snapshot=useRef<CatalogueSnapshot>({pages:new Map(),total:null,pageCount:null});
+ useEffect(()=>{
+  const controller=new AbortController();
+  if(attempt===0)snapshot.current={pages:new Map(),total:null,pageCount:null};
+  setState(previous=>({...previous,loading:true,unavailable:false,partialError:false}));
+  const fetchPage=(page:number)=>apiGet(`/calls?limit=200${page===1?'':`&page=${page}`}`,callListSchema,controller.signal);
+  const progress=()=>{
+   if(controller.signal.aborted)return;
+   const calls=loadedCalls(snapshot.current);
+   setState({calls,loaded:calls.length,total:snapshot.current.total,loading:true,unavailable:false,partialError:false});
+  };
+  void loadCataloguePages(snapshot.current,fetchPage,progress,controller.signal).then(failed=>{
+   if(controller.signal.aborted)return;
+   const calls=loadedCalls(snapshot.current);
+   setState({calls,loaded:calls.length,total:snapshot.current.total,loading:false,unavailable:failed.length>0&&calls.length===0,partialError:failed.length>0&&calls.length>0});
+  }).catch(()=>{
+   if(controller.signal.aborted)return;
+   const calls=loadedCalls(snapshot.current);
+   setState({calls,loaded:calls.length,total:snapshot.current.total,loading:false,unavailable:calls.length===0,partialError:calls.length>0});
+  });
+  return()=>controller.abort();
  },[attempt]);
  const retry=useCallback(()=>setAttempt(value=>value+1),[]);
  return {...state,retry};

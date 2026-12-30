@@ -334,9 +334,11 @@ def deploy_containers(services=("app", "scraper", "web")):
             raise FileNotFoundError(f"Missing build certificate: {certificate}")
         compose.extend(["-f", str(REPO / "docker" / "docker-compose.proxy.yml")])
 
-    targets = [("importer", "oposaketia-importer:local")]
+    targets = []
     if "app" in services:
-        targets.insert(0, ("runner", "oposaketia_app"))
+        targets.append(("runner", "oposaketia_app"))
+    if "scraper" in services:
+        targets.append(("importer", "oposaketia-importer:local"))
     for target, tag in targets:
         command = ["podman", "build", "--network", "host"]
         if certificate:
@@ -377,9 +379,10 @@ def deploy_containers(services=("app", "scraper", "web")):
         ensure_web_running()
         # A collection can take several minutes. Keep the public web online
         # while waiting for the scraper to finish its current cycle.
-        print("Waiting for the current scraper run before deployment", flush=True)
-        subprocess.run(["podman", "stop", "-t", "600", "oposaketia_scraper_1"],
-                       cwd=REPO, check=True, timeout=11 * 60)
+        if "scraper" in services:
+            print("Waiting for the current scraper run before deployment", flush=True)
+            subprocess.run(["podman", "stop", "-t", "600", "oposaketia_scraper_1"],
+                           cwd=REPO, check=True, timeout=11 * 60)
         print(f"Recreating {', '.join(services)} containers", flush=True)
         subprocess.run(["podman-compose", "--env-file", str(environment_file),
                         "-f", str(deployment_config), "up", "-d", "--no-build",

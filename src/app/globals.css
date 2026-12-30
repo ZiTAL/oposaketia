@@ -25,7 +25,6 @@
 .visually-hidden{position:absolute!important;inline-size:1px!important;block-size:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .search-field-label{display:block;font-size:.85rem;margin-block:1rem .5rem;color:var(--ink)}
 .search-bar input{font-size:max(1rem,1em)}
-.api-loading{--progress-duration:1.8s;padding:2rem;text-align:center}.api-progress{inline-size:min(18rem,90%);block-size:.5rem;margin-inline:auto;overflow:hidden;border-radius:999px;background:#e3e7df;box-shadow:inset 0 1px 2px rgb(0 0 0 / .1)}.api-progress span{display:block;inline-size:30%;block-size:100%;border-radius:inherit;background:var(--green);animation:api-progress-slide var(--progress-duration) infinite linear}@keyframes api-progress-slide{from{transform:translateX(-100%)}to{transform:translateX(333.333%)}}@media(prefers-reduced-motion:reduce){.api-loading{--progress-duration:10s}}
 .profile-body .panel-title h2{font-size:1.1rem;margin:0}.clear-dialog{inline-size:min(30rem,calc(100% - 2rem));max-block-size:85dvh;padding:1.5rem;border:1px solid #e2c3b6;border-radius:12px;background:var(--danger-soft);color:var(--ink);box-shadow:0 1rem 3rem #0003}
 .clear-dialog::backdrop{background:#10231880;overflow:hidden;overscroll-behavior:contain}.clear-dialog:modal{overscroll-behavior:contain}.clear-dialog form{display:flex;justify-content:flex-end;gap:1rem}.clear-dialog button{min-block-size:48px;padding:.65rem 1rem;border:1px solid #51664f;border-radius:5px;background:#fff}.clear-dialog button[value="delete"]{color:var(--danger);border-color:#c08a77}.clear-dialog button[value="delete"]:hover{background:#fbe6df}.clear-dialog h2{font-size:1.25rem}.clear-dialog p{margin-block:1rem}
 :where(button,a,input,select):focus-visible{outline:3px solid #24563c;outline-offset:3px}
@@ -44,6 +43,21 @@
 .search-bar input::placeholder{color:var(--ink)}.bookmark-button{color:var(--ink)}
 .search-bar input:focus-visible{outline:3px solid #24563c;outline-offset:3px}
 .explorer-grid{display:block}.results-panel{min-width:0}.card-bottom{justify-content:flex-end}
+.catalogue-progress{position:fixed;inset:auto max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) auto;z-index:40;display:flex;align-items:center;gap:.65rem;min-block-size:70px;padding:5px;border:1px solid var(--green);border-radius:999px;background:#fff;box-shadow:0 6px 24px #163a2826}
+.catalogue-progress-ring{position:relative;display:grid;place-items:center;flex:none;inline-size:58px;block-size:58px;color:var(--ink);font-size:.85rem;font-weight:700;font-variant-numeric:tabular-nums}
+.catalogue-progress-ring svg{position:absolute;inset:0;inline-size:100%;block-size:100%;fill:none;stroke-width:5}
+.catalogue-progress-ring circle{stroke-linecap:round}
+.catalogue-progress-track{stroke:var(--mint)}
+.catalogue-progress-value,.catalogue-progress-indeterminate{stroke:var(--green);transform-origin:50% 50%;transform:rotate(-90deg)}
+.catalogue-progress-value{transition:stroke-dasharray .2s ease}
+.catalogue-progress-indeterminate{animation:catalogue-progress-spin 1.3s linear infinite}
+@keyframes catalogue-progress-spin{to{transform:rotate(270deg)}}
+@media(prefers-reduced-motion:reduce){.catalogue-progress-indeterminate{animation-duration:8s}.catalogue-progress-value{transition:none}}
+.catalogue-progress-error{inline-size:min(19rem,calc(100vw - 1.5rem));border-radius:14px;padding-inline-end:.8rem}
+.catalogue-progress-message{min-inline-size:0;font-size:.75rem;line-height:1.35}
+.catalogue-progress-message p{margin:0 0 .2rem}
+.catalogue-progress-message button{min-block-size:32px;padding:0;border:0;background:none;color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:700px){.catalogue-progress{inset-inline-end:max(.75rem,env(safe-area-inset-right));inset-block-end:max(.75rem,env(safe-area-inset-bottom))}}
 .stored-data-controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem;border-top:1px solid var(--line);margin-block:1.5rem;padding-block:1rem;font-size:.8rem}
 .stored-data-controls p{display:flex;align-items:center;gap:.45rem;margin:0}.stored-data-controls>button{display:inline-flex;align-items:center;gap:.4rem;min-block-size:44px;padding:.55rem .7rem;border:1px solid var(--line);border-radius:5px;background:#fffefa}
 @media(pointer:coarse){.stored-data-controls>button{min-block-size:48px}}
