@@ -15525,8 +15525,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "BOE-A-2025-19228 sarbide libreko M2 Erizaintzako deialdiaren III. eranskinak TGSSko Bizkaiko lanpostu bat jasotzen du. Deialdi historikoa da, eta ez da TGSS/EAEko etorkizuneko deialdiak aurkitzeko zerrenda ofizial berrerabilgarririk egiaztatu; estaldura osatu gabe dago.",
+    "status": "connected-partial",
+    "note": "2026-12-30eko estaldura-berrikuspenean Ministerioaren «Acceso laborales» zerrenda ofiziala konektatu da TGSSrentzat. Bertan OEP 2023-2024ko lan-kontratudun finkoen deialdia (BOE-A-2026-14915, 2 TGSS plaza Bizkaian) eta 2025eko tasa bereziko jubilazio partzialaren deialdia (BOE-A-2025-19228, plaza bat Bizkaian) egiaztatu dira. `tgss` scraperra zerrenda horretatik abiatzen da eta TGSSren Euskadiko destino-ilarak dituzten deialdiak bakarrik jasotzen ditu. Estaldura partziala da: BOEn soilik argitaratutako deialdiak, lurralde-destinorik argitaratzen ez duten funtzionarioen deialdiak eta beste erakunde batzuetako plazak ez dira automatikoki esleitzen.",
     "employmentReview": {
       "checkedAt": "2026-12-22",
       "status": "official-territorial-public-entry-call-verified-no-reusable-tgss-listing",
@@ -15549,6 +15549,136 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "tgss"
+    ],
+    "officialEmploymentUrl": "https://www.inclusion.gob.es/accesos-laborales",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-ministry-labour-listing-connected-verified-tgss-euskadi-posts",
+      "officialSourceUrl": "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/9950",
+      "ministryAccessUrl": "https://www.inclusion.gob.es/acceso-a-empleo-publico",
+      "ministryRecruitmentUrl": "https://www.inclusion.gob.es/web/oposicionesseguridadsocial",
+      "listingUrl": "https://www.inclusion.gob.es/accesos-laborales",
+      "listingHttpStatus": 200,
+      "listingBytes": 302112,
+      "listingSha256": "9f960480f7d639dbf9ff3ac29ec81387554f4e58d5d843a5d11e705d08409845",
+      "listingTotalItems": 35,
+      "listingTotalPages": 3,
+      "listingPageSize": 12,
+      "htmlHashNote": "The ministry HTML pages include response-dependent values, so their hashes and byte counts are retrieval snapshots; the official PDF hashes are stable.",
+      "robotsUrl": "https://www.inclusion.gob.es/robots.txt",
+      "robotsHttpStatus": 200,
+      "robotsBytes": 331,
+      "robotsSha256": "1822207028b289824818ed4087f533bf7fd1c1a5b3a24e22072644da05b1edcd",
+      "robotsNote": "User-Agent: * disallows /buscar, /documents/20121/6726220, /search? and search/query paths; the reviewed listing, detail and bases PDF paths are allowed.",
+      "reviewedOfficialPages": [
+        {
+          "url": "https://www.inclusion.gob.es/acceso-a-empleo-publico",
+          "httpStatus": 200,
+          "bytes": 285188,
+          "sha256": "0acda48b83b515d0d674044224989f67dd110769109b4489eb8cf9a2d120bebc",
+          "note": "Ministry access page explicitly links Acceso funcionarios to the Social Security 9950 portal and Acceso laborales to the paginated personal-labour listing used by this scraper."
+        },
+        {
+          "url": "https://www.inclusion.gob.es/web/oposicionesseguridadsocial",
+          "httpStatus": 200,
+          "bytes": 336997,
+          "sha256": "57b2d7a4c46d424179955c426357f3302ec31ad1f693dc3ce9ca7457d07856d7",
+          "note": "Ministry recruitment page presents corps processes and links the Seguridad Social Oferta de Empleo Público portal; it is not a TGSS/Euskadi-specific call listing."
+        },
+        {
+          "url": "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/9950",
+          "httpStatus": 200,
+          "bytes": 68264,
+          "sha256": "4f7c4ca64700886b290df40ebd00621b065d1bb0dc0b00430ebc0803bebbb0c7",
+          "note": "Social Security public-employment portal lists national corps and temporary-stabilisation process pages, not a TGSS/Euskadi-specific discovery listing. The prior 2026-12-22 review already verified that its reviewed funcionario calls publish no TGSS Euskadi destination table; this follow-up therefore connects the ministry Acceso laborales listing to this entry for personal-labour calls."
+        }
+      ],
+      "verifiedCalls": [
+        {
+          "pageUrl": "https://www.inclusion.gob.es/w/procesos-selectivos-de-personal-laboral-3",
+          "pageHttpStatus": 200,
+          "pageBytes": 294105,
+          "pageSha256": "7e49813b89c5220244eeb9891253f90018fb5deeb3dbfe3664938a00b577917a",
+          "title": "Procesos selectivos de personal laboral",
+          "listingDate": "2026-07-09",
+          "boeId": "BOE-A-2026-14915",
+          "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14915",
+          "boeHttpStatus": 200,
+          "boeBytes": 35882,
+          "boeSha256": "33a2757c724e1f23759c0b61cb31b02ffb9001592b4063aee56f917547396443",
+          "boePublishedAt": "2026-07-09",
+          "basesUrl": "https://www.inclusion.gob.es/documents/20121/8748144/Bases+convocatoria+PL+OEP+23-24.pdf/20e12084-07e5-18eb-e173-7b81f9425548?t=1783586069188",
+          "basesHttpStatus": 200,
+          "basesBytes": 1351305,
+          "basesSha256": "26aa00feda46c0ae62ea4841525a8a9e35d7ec24276f8e582ff87dce2c2df31f",
+          "totalCallPlaces": 389,
+          "destinationPostCount": 2,
+          "destinationPosts": [
+            {
+              "order": 12,
+              "code": "ISSM 12",
+              "group": "M3",
+              "specialty": "M3 - MEDICINA",
+              "province": "Bizkaia",
+              "locality": "Bizkaia"
+            },
+            {
+              "order": 13,
+              "code": "ISSM 13",
+              "group": "M3",
+              "specialty": "M3 - MEDICINA",
+              "province": "Bizkaia",
+              "locality": "Bizkaia"
+            }
+          ],
+          "deadlineRule": "veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de la convocatoria en el BOE (2026-07-09); no se calcula fecha absoluta de cierre.",
+          "status": "En curso en la fecha de revisión: relación definitiva de admitidos y designación de tribunal publicadas en la ficha; el plazo de solicitudes está cerrado.",
+          "note": "The official signed bases PDF publishes 389 fixed-labour places across groups M3, M2, M1, E2 and E1. Annex IV contains two explicit TGSS Euskadi destination rows: M3 Medicina orders 12 and 13 in Bizkaia/Bizkaia (codes ISSM 12 and ISSM 13). Only these two TGSS Euskadi posts are attributed; the other 387 places in the ministry-wide call are not attributed to TGSS Euskadi. No qualification, syllabus or absolute deadline was inferred."
+        },
+        {
+          "pageUrl": "https://www.inclusion.gob.es/w/jubilacion-parcial.-tasa-de-reposicion-especifica",
+          "pageHttpStatus": 200,
+          "pageBytes": 335794,
+          "pageSha256": "5255fe29003f446e928ead6e7432689d60bc6ade5744f38c47f605ac6970e219",
+          "title": "Jubilación Parcial. Tasa de reposición específica",
+          "listingDate": "2025-09-30",
+          "boeId": "BOE-A-2025-19228",
+          "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-19228",
+          "boeHttpStatus": 200,
+          "boeBytes": 104468,
+          "boeSha256": "1a6b689b320adb41ab298bd65c52b97cc964f094a7a63b02fd9233fad18ea9f7",
+          "boePublishedAt": "2025-09-29",
+          "basesUrl": "https://www.inclusion.gob.es/documents/20121/7420502/BOE-A-2025-19228.pdf/e7bf9f0b-3afe-1bae-5b91-1c1218ce5cd4?t=1765536838717",
+          "basesHttpStatus": 200,
+          "basesBytes": 383461,
+          "basesSha256": "fdd6b4e0521194c39e3694bce6d922544af7b87ba6d9e029e88473ba27ab4bf9",
+          "destinationPostCount": 1,
+          "destinationPosts": [
+            {
+              "order": 35,
+              "code": "ISM009",
+              "group": "M2",
+              "specialty": "ENFERMERÍA",
+              "province": "Bizkaia",
+              "locality": "Bizkaia"
+            }
+          ],
+          "status": "Cerrada: adjudicación de plazas publicada en la ficha el 17/07/2026 y corregida el 29/07/2026; nota informativa de firma de contratos TGSS publicada el 18/09/2026.",
+          "note": "Previously verified historical open-entry call now also discovered from the official Acceso laborales listing. BOE-A-2025-19228, published 29 September 2025, calls an M2 nursing selection process for permanent labour staff; Annex III row 35 names Tesorería General de la Seguridad Social in Bizkaia/Bizkaia (post ISM009). The listing page also links the later adjudication and TGSS contract-signing notice, so this is completed-process evidence, not a current vacancy."
+        }
+      ],
+      "reviewScanNote": "All 35 listing items across three pages were retrieved on 2026-12-30 and their official base/resolution PDFs were text-searched for Tesorería General de la Seguridad Social destination rows. Only these two calls contain explicit TGSS destination rows in Araba/Álava, Bizkaia or Gipuzkoa. Other calls either have no bases PDF on the listing, mention the Tesorería only generically (for example Vida Laboral certificates), or have TGSS rows only outside Euskadi (the 2024 OEP 2021-2022 call and the 2022 stabilisation call); no other TGSS Euskadi post was attributed.",
+      "scraper": {
+        "id": "tgss",
+        "file": "scripts/scrapers/tgss.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/tgss.test.ts",
+        "note": "The recurring scraper starts at the official Acceso laborales listing, follows its pagination, reads detail pages and only their bases/resolution PDFs, verifies the PDFs by SHA-256 and keeps calls whose published destination rows explicitly name Tesorería General de la Seguridad Social in Araba/Álava, Bizkaia or Gipuzkoa. It counts only those TGSS Euskadi posts, deduplicates shared documents, preserves the official document links and does not infer qualifications, syllabi or absolute deadlines from relative rules."
+      },
+      "note": "2026-12-30 coverage follow-up. The reusable official source is the Ministry's paginated Acceso laborales listing, which exposes personal-labour selection calls and their signed bases PDFs and can discover future calls without code changes; it had not been connected to the TGSS entry. Two verified calls contain explicit TGSS Euskadi destination rows: OEP 2023-2024 (BOE-A-2026-14915, two M3 Medicina posts in Bizkaia, orders 12 and 13, process in a later phase with the application period closed) and the 2025 specific replacement-rate partial-retirement call (BOE-A-2025-19228, one M2 Enfermería post in Bizkaia, order 35, completed and closed). The new registered tgss scraper reads that listing, verifies its official PDFs and attributes only explicit TGSS Euskadi posts. Coverage remains partial because calls published only in the BOE, funcionario calls without an explicit territorial destination table, mobility/concursos, and other ministry bodies' posts are not automatically attributed; connected-partial does not imply absence of vacancies or complete coverage."
     }
   },
   {
