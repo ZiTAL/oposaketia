@@ -39,7 +39,7 @@ podman-compose --env-file "$(pwd)/docker/.env" -f "$(pwd)/docker/docker-compose.
 
 - Webgunea: <http://localhost:8080>
 - Euskarazko interfazea: <http://localhost:8080/eu>
-- Iturriak eta estaldura: <http://localhost:8080/eu/fuentes>
+- Iturriak eta estaldura: <http://localhost:8080/eu/iturriak>
 - Zerbitzuaren egoera: <http://localhost:8080/health>
 - Swagger: <http://localhost:8080/api/docs>
 

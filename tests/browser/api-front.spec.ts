@@ -28,7 +28,7 @@ test('fetch errors expose retry and never pretend that an unavailable catalogue 
  await page.goto('/eu');await expect(page.locator('.catalogue-progress-message[role=alert]')).toContainText('Ezin izan ditugu datuak kargatu.');await expect(page.locator('.empty-state')).toHaveCount(0);fail=false;await page.getByRole('button',{name:'Saiatu berriro',exact:true}).click();await expect(page.locator('.opposition-card').first()).toBeVisible();
 });
 test('sources load via API and detail pages render complete data over the HTTP API',async({page})=>{
- const sourceRequest=page.waitForResponse(response=>response.url().includes('/api/v1/sources'));await page.goto('/fr/fuentes');expect((await sourceRequest).status()).toBe(200);await expect(page.locator('.detail-section').first()).toBeVisible();
+ const sourceRequest=page.waitForResponse(response=>response.url().includes('/api/v1/sources'));await page.goto('/fr/sources');expect((await sourceRequest).status()).toBe(200);await expect(page.locator('.detail-section').first()).toBeVisible();
  await page.goto('/es');await expect(page.locator('.opposition-card').first()).toBeVisible();await page.getByRole('link',{name:'Ver ficha',exact:true}).first().click();await expect(page.getByRole('heading',{name:'¿Qué necesitas?',exact:true})).toBeVisible();await page.goto('/es/oposiciones/does-not-exist');await expect(page.getByRole('heading',{name:'No encontramos esa oposición.',exact:true})).toBeVisible();
 });
 test('Swagger UI renders six endpoints and executes a real public request',async({page})=>{

@@ -14,6 +14,6 @@ test('sources list institutions before municipalities grouped by province, with 
   await search.fill('Bilbao');
   await expect(page.getByRole('heading', { name: 'Bizkaia', exact: true })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Ayuntamiento de Bilbao', exact: true })).toBeVisible();
-  await page.goto('/eu/fuentes');
+  await page.goto('/eu/iturriak');
   await expect(page.locator('.source-directory-section > h2')).toHaveText(['Erakunde publikoak', 'Udalak eta herriak probintziaka']);
 });

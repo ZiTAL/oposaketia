@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { contentSecurityPolicy, createNonce } from './lib/csp';
-import { defaultLocale, pathLocale } from './lib/i18n/locales';
+import { defaultLocale, internalPagePath, isPagePath, localizedPath, pathLocale } from './lib/i18n/locales';
 export function proxy(request: NextRequest) {
   const locale = pathLocale(request.nextUrl.pathname);
   const nonce = createNonce();
@@ -9,13 +9,19 @@ export function proxy(request: NextRequest) {
   headers.set('x-oposaketia-locale', locale ?? defaultLocale);
   headers.set('x-nonce', nonce);
   headers.set('Content-Security-Policy', csp);
-  const response = locale ? rewriteForLocale(request, headers, locale) : NextResponse.next({ request: { headers } });
+  const pathname=request.nextUrl.pathname;
+  const canonical=locale?localizedPath(pathname,locale):isPagePath(pathname)?localizedPath(pathname,defaultLocale):null;
+  let response:NextResponse;
+  if(canonical&&canonical!==pathname){
+    const url=request.nextUrl.clone();url.pathname=canonical;
+    response=NextResponse.redirect(url,308);
+  }else response=locale?rewriteForLocale(request,headers,locale):NextResponse.next({request:{headers}});
   response.headers.set('Content-Security-Policy', csp);
   return response;
 }
 function rewriteForLocale(request: NextRequest, headers: Headers, locale: string) {
   const url = request.nextUrl.clone();
-  url.pathname = request.nextUrl.pathname.slice(locale.length + 1) || '/';
+  url.pathname = internalPagePath(request.nextUrl.pathname.slice(locale.length + 1) || '/');
   // Locale prefixes apply to pages, never to API or framework resources.
   if (/^\/(?:api|_next)(?:\/|$)/.test(url.pathname)) return new NextResponse(null, { status: 404 });
   return NextResponse.rewrite(url, { request: { headers } });
