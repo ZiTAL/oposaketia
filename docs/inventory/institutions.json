@@ -15273,8 +15273,8 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 85,
-    "status": "pending",
-    "note": "Gizarte Segurantzaren enplegu-atari ofiziala eta INSSri buruzko BOEko lanpostu-lehiaketa egiaztatu dira. Lehiaketa karrerako funtzionario jakin batzuentzat da; ez da Euskadiko INSSko sarbide libreko plaza zehatzik bere hautaketa-agiriekin egiaztatu. Zuzeneko lurralde-estaldura egiaztatzeko dago.",
+    "status": "connected-partial",
+    "note": "2026-12-30eko estaldura-berrikuspenean INSSren lan-kontratudun deialdien zerrenda ofiziala berrikusi da: Ministerio de Inclusión, Seguridad Social y Migraciones erakundearen «Acceso laborales» orri paginatuak OEP 2023-2024ko deialdi bat eta 2022ko egonkortze-deialdi bat nabarmentzen ditu, eta oinarrien destino-taulan INSSko zazpi plaza Euskadin eta bi plaza Gipuzkoan jasotzen dira, hurrenez hurren. `inclusion-laboral` scraperra zerrenda horretatik abiatzen da eta INSS Euskadiko destino-ilarak dituzten deialdiak bakarrik jasotzen ditu. Estaldura partziala da: BOEn soilik argitaratutako deialdiak, lanpostuz kanpoko lehiaketak eta lurralde-destinorik argitaratzen ez duten funtzionarioen deialdiak ez dira automatikoki esleitzen.",
     "employmentReview": {
       "checkedAt": "2026-12-22",
       "status": "official-general-source-verified-no-territorial-public-entry-call",
@@ -15295,6 +15295,228 @@
       "checkedAt": "2026-11-20T14:00:17.172Z",
       "status": "no-directory-match",
       "note": "Published website identity references only, not employment coverage or vacancy absence."
+    },
+    "sourceIds": [
+      "inclusion-laboral"
+    ],
+    "officialEmploymentUrl": "https://www.inclusion.gob.es/accesos-laborales",
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-ministry-labour-listing-connected-verified-inss-euskadi-posts",
+      "listingUrl": "https://www.inclusion.gob.es/accesos-laborales",
+      "listingHttpStatus": 200,
+      "listingBytes": 302140,
+      "listingSha256": "12a5812305000fa1c7bbf3c7ff032d6662aa9b89867cf7e83024f02f433866a6",
+      "listingTotalItems": 35,
+      "listingTotalPages": 3,
+      "listingPageSize": 12,
+      "robotsUrl": "https://www.inclusion.gob.es/robots.txt",
+      "robotsHttpStatus": 200,
+      "robotsBytes": 331,
+      "robotsSha256": "1822207028b289824818ed4087f533bf7fd1c1a5b3a24e22072644da05b1edcd",
+      "robotsNote": "User-Agent: * disallows /buscar, /documents/20121/6726220, /search? and search/query paths; the reviewed listing, detail and bases PDF paths are allowed.",
+      "reviewedFuncionarioPortal": {
+        "url": "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/9950",
+        "httpStatus": 200,
+        "bytes": 68263,
+        "sha256": "ab90fb81c03da19acc1e8a5659fc727fc65fde585d3a58594abdc81ca789e15b",
+        "note": "The Social Security public-employment portal lists corps process pages. Seven 2026 corps calls published 22-28 December 2026 were checked; their BOE resolutions publish place totals and programme annexes but no explicit destination table assigning INSS posts in Araba/Álava, Bizkaia or Gipuzkoa, so none was attributed to INSS Euskadi. The portal is not the source used for the scraper because the reviewed funcionario calls do not publish INSS Euskadi destinations."
+      },
+      "reviewedFuncionarioCalls": [
+        {
+          "id": "BOE-A-2026-26809",
+          "url": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26809.pdf",
+          "publishedAt": "2026-12-22",
+          "bytes": 415453,
+          "sha256": "5e1c5fd8f9a88f998739bcd3bcf918dc43b1ce446aab064a388a1e6bef49d50b",
+          "title": "Escala de Médicos Inspectores del Cuerpo de Inspección Sanitaria de la Administración de la Seguridad Social",
+          "explicitInssEuskadiDestination": false
+        },
+        {
+          "id": "BOE-A-2026-27055",
+          "url": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27055.pdf",
+          "publishedAt": "2026-12-24",
+          "bytes": 438541,
+          "sha256": "92b42e082f380966261e57eaa111a0d9bfc50e362ad9b6c87bfce92cd47b0a10",
+          "title": "Cuerpo Administrativo de la Administración de la Seguridad Social",
+          "explicitInssEuskadiDestination": false
+        },
+        {
+          "id": "BOE-A-2026-27159",
+          "url": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27159.pdf",
+          "publishedAt": "2026-12-25",
+          "bytes": 455092,
+          "sha256": "597703f261f823f15ff1dc7535f671e8211851b129a3e57bbba4cbe7074926a7",
+          "title": "Cuerpo de Gestión de la Administración de la Seguridad Social",
+          "explicitInssEuskadiDestination": false
+        },
+        {
+          "id": "BOE-A-2026-27364",
+          "url": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27364.pdf",
+          "publishedAt": "2026-12-28",
+          "bytes": 407786,
+          "sha256": "1d298e046c2ad29c960da1a9764ae84c9418728ef66bc9f01ee08533cc899b3e",
+          "title": "Cuerpo de Gestión de la Administración de la Seguridad Social, especialidad Auditoría y Contabilidad",
+          "explicitInssEuskadiDestination": false
+        },
+        {
+          "id": "BOE-A-2026-27365",
+          "url": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27365.pdf",
+          "publishedAt": "2026-12-28",
+          "bytes": 392652,
+          "sha256": "41099c8a6edf58d397a97aaec0d6df9397000f891448065154f228315d2fc13d",
+          "title": "Cuerpo Superior de Actuarios, Estadísticos y Economistas de la Administración de la Seguridad Social",
+          "explicitInssEuskadiDestination": false
+        },
+        {
+          "id": "BOE-A-2026-27366",
+          "url": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27366.pdf",
+          "publishedAt": "2026-12-28",
+          "bytes": 504821,
+          "sha256": "1c6540061256fba64f3fc6ce01e4b7b5fd088a4121ec62f7be77ae1a36c45145",
+          "title": "Cuerpo Superior de Interventores y Auditores de la Administración de la Seguridad Social",
+          "explicitInssEuskadiDestination": false
+        },
+        {
+          "id": "BOE-A-2026-27367",
+          "url": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27367.pdf",
+          "publishedAt": "2026-12-28",
+          "bytes": 428930,
+          "sha256": "31125b204ee7f22b2fcc887a354ce7e93b3c1dc87096db49d7dcf6bf0daf9589",
+          "title": "Cuerpo Superior de Letrados de la Administración de la Seguridad Social",
+          "explicitInssEuskadiDestination": false
+        }
+      ],
+      "verifiedCalls": [
+        {
+          "pageUrl": "https://www.inclusion.gob.es/w/procesos-selectivos-de-personal-laboral-3",
+          "pageHttpStatus": 200,
+          "pageBytes": 294177,
+          "pageSha256": "73ef4f23e8ccc15b040797d61d61166becc5edf5d1d6a96bc58cc90958f5df52",
+          "title": "Procesos selectivos de personal laboral",
+          "listingDate": "2026-07-09",
+          "boeId": "BOE-A-2026-14915",
+          "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14915",
+          "boeHttpStatus": 200,
+          "boeBytes": 35882,
+          "boeSha256": "33a2757c724e1f23759c0b61cb31b02ffb9001592b4063aee56f917547396443",
+          "boePublishedAt": "2026-07-09",
+          "basesUrl": "https://www.inclusion.gob.es/documents/20121/8748144/Bases+convocatoria+PL+OEP+23-24.pdf/20e12084-07e5-18eb-e173-7b81f9425548?t=1783586069188",
+          "basesHttpStatus": 200,
+          "basesBytes": 1351305,
+          "basesSha256": "26aa00feda46c0ae62ea4841525a8a9e35d7ec24276f8e582ff87dce2c2df31f",
+          "totalCallPlaces": 389,
+          "destinationPostCount": 7,
+          "destinationPosts": [
+            {
+              "order": 36,
+              "code": "ISSM 36",
+              "group": "M3",
+              "specialty": "M3 - MEDICINA ESPECIALIZADA",
+              "province": "Bizkaia",
+              "locality": "Bilbao"
+            },
+            {
+              "order": 37,
+              "code": "ISSM 37",
+              "group": "M3",
+              "specialty": "M3 - MEDICINA ESPECIALIZADA",
+              "province": "Bizkaia",
+              "locality": "Bilbao"
+            },
+            {
+              "order": 42,
+              "code": "ISSM 42",
+              "group": "M3",
+              "specialty": "M3 - MEDICINA ESPECIALIZADA",
+              "province": "Gipuzkoa",
+              "locality": "Donostia-San Sebastián"
+            },
+            {
+              "order": 43,
+              "code": "ISSM 43",
+              "group": "M3",
+              "specialty": "M3 - MEDICINA ESPECIALIZADA",
+              "province": "Gipuzkoa",
+              "locality": "Donostia-San Sebastián"
+            },
+            {
+              "order": 233,
+              "code": "ISSM 233",
+              "group": "M1",
+              "specialty": "M1-MANTENIMIENTO GENERAL",
+              "province": "Araba / Álava",
+              "locality": "Vitoria-Gasteiz"
+            },
+            {
+              "order": 236,
+              "code": "ISSM 236",
+              "group": "M1",
+              "specialty": "M1-MANTENIMIENTO GENERAL",
+              "province": "Bizkaia",
+              "locality": "Bilbao"
+            },
+            {
+              "order": 377,
+              "code": "ISSM 377",
+              "group": "E1",
+              "specialty": "E1 - SERVICIOS ADMINISTRATIVOS",
+              "province": "Gipuzkoa",
+              "locality": "Donostia-San Sebastián"
+            }
+          ],
+          "deadlineRule": "veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de la convocatoria en el BOE (2026-07-09); no se calcula fecha absoluta de cierre.",
+          "status": "En curso en la fecha de revisión: relación definitiva de admitidos y designación de tribunal publicadas en la ficha; el plazo de solicitudes está cerrado.",
+          "note": "The official signed bases PDF publishes 389 fixed-labour places across groups M3, M2, M1, E2 and E1. Annex IV contains seven explicit destination rows for the Instituto Nacional de la Seguridad Social in Euskadi: two M3 Medicina Especializada posts in Bilbao (orders 36 and 37), two in Donostia-San Sebastián (orders 42 and 43), one M1 Mantenimiento General post in Vitoria-Gasteiz (order 233), one M1 Mantenimiento General post in Bilbao (order 236) and one E1 Servicios Administrativos post in Donostia-San Sebastián (order 377). Only these seven INSS Euskadi posts are attributed; the other 382 places in the ministry-wide call are not attributed to INSS Euskadi. No qualification, syllabus or absolute deadline was inferred."
+        },
+        {
+          "pageUrl": "https://www.inclusion.gob.es/w/procesos-selectivos-de-estabilizacion-ministerio-de-inclusion-seguridad-social-y-migraciones-1",
+          "pageHttpStatus": 200,
+          "pageBytes": 304359,
+          "pageSha256": "22e7fa1a77fff2f774788c4afa787df31357bb17da3641b44812079f3e67b55b",
+          "title": "Procesos selectivos de estabilización: Ministerio de Inclusión, Seguridad Social y Migraciones",
+          "listingDate": "2023-01-03",
+          "boeId": "BOE-A-2022-23848",
+          "boeUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-23848",
+          "boeHttpStatus": 200,
+          "boeBytes": 90287,
+          "boeSha256": "49b62523656af5e7ae1a7fd7894c5758091bcf1404215b84dafcbd26420a386d",
+          "boePublishedAt": "2022-12-30",
+          "basesUrl": "https://www.inclusion.gob.es/documents/20121/2024174/BOE-A-2022-23848.pdf/584aa8a1-4e87-f605-599c-b85ea3110086?t=1673336962983",
+          "basesHttpStatus": 200,
+          "basesBytes": 490761,
+          "basesSha256": "821519e452b51d33b2d33e68d261ff68d566fb70b06653a8e620c22f1d729823",
+          "destinationPostCount": 2,
+          "destinationPosts": [
+            {
+              "order": 30,
+              "code": null,
+              "group": "E1",
+              "specialty": "SERVICIOS ADMINISTRATIVOS",
+              "province": "Gipuzkoa",
+              "locality": "Donostia-San Sebastián"
+            },
+            {
+              "order": 31,
+              "code": null,
+              "group": "E1",
+              "specialty": "SERVICIOS ADMINISTRATIVOS",
+              "province": "Gipuzkoa",
+              "locality": "Donostia-San Sebastián"
+            }
+          ],
+          "status": "Cerrada: adjudicación de plazas publicada en la ficha el 30/04/2025.",
+          "note": "Previously missed historical stabilisation call on the same official listing. BOE-A-2022-23848, published 30 December 2022, includes two E1 Servicios Administrativos destination rows (orders 30 and 31) at the Dirección Provincial del Instituto Nacional de la Seguridad Social in Gipuzkoa, San Sebastián/Donostia. The process is closed; this is historical evidence, not a current vacancy."
+        }
+      ],
+      "scraper": {
+        "id": "inclusion-laboral",
+        "file": "scripts/scrapers/inclusion-laboral.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "tests": "tests/inclusion-laboral.test.ts",
+        "note": "The recurring scraper starts at the official Acceso laborales listing, follows its pagination, reads detail pages and only their bases/resolution PDFs, verifies the PDFs by SHA-256 and keeps calls whose destination table explicitly names Instituto Nacional de la Seguridad Social in Araba/Álava, Bizkaia or Gipuzkoa. It counts only those INSS Euskadi posts, deduplicates shared documents, and does not infer qualifications, syllabi or absolute deadlines from relative rules."
+      },
+      "note": "2026-12-30eko estaldura-berrikuspenean lehenago aurkitutako alde bat berreskuratu da: Ministerioaren «Acceso laborales» zerrenda ofiziala. Bertatik OEP 2023-2024ko lan-kontratudun finkoen deialdia (BOE-A-2026-14915) eta 2022ko egonkortze-deialdia (BOE-A-2022-23848) aurkitu dira; biek INSSko destinoak dituzte Euskadin (7 plaza eta 2 plaza, hurrenez hurren). Gainera, Seguridad Socialen 9950 atarian 2026ko abenduan argitaratutako zazpi funtzionario-deialdi berriak berrikusi dira, baina haietako BOE-ebazpenek ez dute INSS/Euskadiko destino-taulik argitaratzen. `inclusion-laboral` scraperra erregistratu da; estaldura partziala da, ez baititu BOEn soilik argitaratutako deialdiak, ez funtzionarioen lurralde-destinorik gabeko deialdiak, ez beste erakunde batzuetako plazak INSSri esleitzen."
     }
   },
   {

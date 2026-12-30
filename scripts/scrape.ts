@@ -87,6 +87,7 @@ import {scrapeNavarrabiomed} from './scrapers/navarrabiomed';
 import {scrapeGizain} from './scrapers/gizain';
 import {scrapeItelazpi} from './scrapers/itelazpi';
 import {scrapeAeat} from './scrapers/aeat';
+import {scrapeInclusionLaboral} from './scrapers/inclusion-laboral';
 import {scrapeDdfip} from './scrapers/ddfip';
 import {scrapeBaluarte} from './scrapers/baluarte';
 import {scrapeMiguelIndurain} from './scrapers/miguel-indurain';
@@ -1246,6 +1247,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           'navarra-parliament':()=>scrapeNavarraParliament(client,now,warn),
           itelazpi:()=>scrapeItelazpi(client,now),
           aeat:()=>scrapeAeat(client,now,warn),
+          'inclusion-laboral':()=>scrapeInclusionLaboral(client,now,warn),
           ddfip:()=>scrapeDdfip(client,now,warn),
           gizain:()=>scrapeGizain(client,now,warn),
           navarrabiomed:()=>scrapeNavarrabiomed(client,now,warn),
