@@ -2,7 +2,7 @@
 import { LocaleLink as Link, useLocale } from './i18n';
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, BookOpen, Search, ShieldCheck, X } from 'lucide-react';
-import { filterCalls, provinceChoices, statusChoices, categoryChoices } from '@/lib/catalogue';
+import { filterCalls, provinceChoices, statusChoices } from '@/lib/catalogue';
 import { iparraldeProvinces } from '@/lib/geography';
 import { useProfile } from '@/lib/storage';
 import { useCatalogue } from '@/lib/use-catalogue';
@@ -26,7 +26,7 @@ export function Explorer() {
   const visible = useMemo(() => sortCalls(filterCalls(calls, profile, tab === 'saved', t), sort, locale), [calls, profile, tab, sort, locale]);
   const [announcedCount,setAnnouncedCount]=useState(0);
   useEffect(()=>{const timer=setTimeout(()=>setAnnouncedCount(visible.length),200);return()=>clearTimeout(timer);},[visible.length]);
-  useEffect(() => { setPage(1); }, [profile.search, profile.provinces, profile.categories, profile.statuses, tab, sort]);
+  useEffect(() => { setPage(1); }, [profile.search, profile.provinces, profile.statuses, tab, sort]);
   const pageCount = Math.max(1, Math.ceil(visible.length / 20));
   const currentPage = Math.min(page, pageCount);
   const paginated = visible.slice((currentPage - 1) * 20, currentPage * 20);
@@ -49,12 +49,11 @@ export function Explorer() {
             <div className="filter-group"><CheckboxFilter legend="Provincias" choices={provinceChoices} selected={profile.provinces} onChange={values=>update({ provinces:values })} ready={ready} allLabel="Todas"/>
             {pendingIparralde && <p className="iparralde-note">{t('Todavía no hay fichas con provincia confirmada para las provincias de Iparralde seleccionadas. Los calendarios regionales siguen en «Ámbito general / sin concretar».')} <button type="button" onClick={()=>update({provinces:profile.provinces.includes('Sin concretar')?profile.provinces:[...profile.provinces,'Sin concretar']})}>{t("Incluir ámbito general")}</button></p>}</div>
             <div className="filter-group"><CheckboxFilter legend="Estados" choices={statusChoices} selected={profile.statuses} onChange={values=>update({ statuses:values })} ready={ready} allLabel="Todos"/></div>
-            <div className="filter-group"><CheckboxFilter legend="Categorías" choices={categoryChoices} selected={profile.categories} onChange={values=>update({ categories:values })} ready={ready} allLabel="Todas"/></div>
           </div>
           <div className="result-count"><p role="status" aria-atomic="true"><strong>{announcedCount}</strong> {t(announcedCount === 1 ? 'oposición' : 'oposiciones')}{demo ? t(' de ejemplo') : ''}</p><label>{t("Ordenar por")} <select aria-label={t("Ordenar resultados")} value={sort} onChange={e => setSort(e.target.value as ExplorerSort)}><option value="status">{t("Estado y plazo")}</option><option value="title">{t("Nombre")}</option><option value="province">{t("Provincia")}</option></select></label></div>
           <h2 className="visually-hidden">{t("Resultados")}</h2><div id="result-list" role="tabpanel" aria-labelledby={tab === 'all' ? 'tab-all' : 'tab-saved'} aria-busy={loading&&calls.length===0} tabIndex={-1} className="cards">{paginated.map(call=><CallCard key={call.id} call={call} profile={profile} ready={ready} onFavorite={()=>favorite(call.id)}/>) }</div>
           {pageCount>1 && <nav className="pagination" aria-label={t("Páginas de resultados")}><button disabled={currentPage===1} onClick={()=>changePage(currentPage-1)}>{t("← Anterior")}</button><span>{t('Página {page} de {pages} · {count} resultados',{page:currentPage,pages:pageCount,count:visible.length})}</span><button disabled={currentPage===pageCount} onClick={()=>changePage(currentPage+1)}>{t("Siguiente →")}</button></nav>}
-          {!visible.length && !unavailable && !partialError && !loading && <div className="empty-state"><BookOpen size={36}/><h3>{t(tab === 'saved' ? 'Aquí empieza tu selección' : 'Vamos a ampliar la búsqueda')}</h3><p>{t(tab === 'saved' ? 'Guarda las oposiciones que te interesen pulsando el marcador de cada ficha. Comprueba también los filtros activos.' : 'Prueba otro puesto o provincia.')}</p><button type="button" onClick={() => { update({ search: '', provinces: [], categories: [], statuses: [] }); setTab('all'); }}>{t('Ver todas las oposiciones')} <ArrowRight size={16}/></button></div>}
+          {!visible.length && !unavailable && !partialError && !loading && <div className="empty-state"><BookOpen size={36}/><h3>{t(tab === 'saved' ? 'Aquí empieza tu selección' : 'Vamos a ampliar la búsqueda')}</h3><p>{t(tab === 'saved' ? 'Guarda las oposiciones que te interesen pulsando el marcador de cada ficha. Comprueba también los filtros activos.' : 'Prueba otro puesto o provincia.')}</p><button type="button" onClick={() => { update({ search: '', provinces: [], statuses: [] }); setTab('all'); }}>{t('Ver todas las oposiciones')} <ArrowRight size={16}/></button></div>}
           <StoredDataControls clear={clear} ready={ready} storageError={storageError}/>
         </div>
       </div>

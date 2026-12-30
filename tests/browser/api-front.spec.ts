@@ -11,10 +11,17 @@ test('public API supports CORS, filters, pagination, complete detail and OpenAPI
 test('browser loads catalogue through v1 and keeps profile selections out of API requests',async({page})=>{
  const queries:string[]=[];page.on('request',request=>{if(request.url().includes('/api/v1/'))queries.push(request.url());});
  await page.goto('/es');await expect(page.locator('.opposition-card').first()).toBeVisible();expect(queries.some(url=>url.includes('/api/v1/calls?limit=200'))).toBe(true);
- await page.getByRole('checkbox',{name:'Administración',exact:true}).check();await page.getByRole('checkbox',{name:'Abierta',exact:true}).check();await page.getByRole('checkbox',{name:'Bizkaia',exact:true}).check();await page.getByRole('checkbox',{name:'Gipuzkoa',exact:true}).check();await page.reload();await expect(page.getByRole('checkbox',{name:'Administración',exact:true})).toBeChecked();
+ await page.getByRole('checkbox',{name:'Abierta',exact:true}).check();await page.getByRole('checkbox',{name:'Bizkaia',exact:true}).check();await page.getByRole('checkbox',{name:'Gipuzkoa',exact:true}).check();await page.reload();await expect(page.getByRole('checkbox',{name:'Abierta',exact:true})).toBeChecked();
  expect(queries.every(url=>!url.includes('category=')&&!url.includes('status=')&&!url.includes('province=')&&!url.includes('favorites'))).toBe(true);
  await page.getByRole('tab',{name:/Todas las oposiciones/}).focus();await page.keyboard.press('ArrowRight');await expect(page.getByRole('tab',{name:/Guardadas/})).toBeFocused();await expect(page.getByRole('tab',{name:/Guardadas/})).toHaveAttribute('aria-selected','true');
  const clear=page.getByRole('button',{name:'Borrar mis datos guardados',exact:true});await clear.click();const dialog=page.getByRole('dialog');await expect(dialog).toBeVisible();await expect(dialog.getByRole('button',{name:'Cancelar',exact:true})).toBeFocused();await page.keyboard.press('Escape');await expect(dialog).not.toBeVisible();await expect(clear).toBeFocused();await clear.click();await dialog.getByRole('button',{name:'Borrar todo',exact:true}).click();await expect(dialog).not.toBeVisible();await expect(page.getByRole('checkbox',{name:'Bizkaia',exact:true})).not.toBeChecked();
+});
+test('category filter is gone and old category choices are cleared from browser storage',async({page})=>{
+ await page.addInitScript(()=>localStorage.setItem('oposaketia:profile:v1',JSON.stringify({provinces:[],statuses:[],search:'',category:'Administración',categories:['Sanidad'],favorites:[],recent:[]})));
+ await page.goto('/es');await expect(page.locator('.opposition-card').first()).toBeVisible();
+ await expect(page.getByRole('group',{name:'Categorías',exact:true})).toHaveCount(0);
+ const stored=await page.evaluate(()=>JSON.parse(localStorage.getItem('oposaketia:profile:v1')!));
+ expect(stored).not.toHaveProperty('category');expect(stored).not.toHaveProperty('categories');
 });
 test('fetch errors expose retry and never pretend that an unavailable catalogue is empty',async({page})=>{
  let fail=true;await page.route('**/api/v1/calls?**',route=>fail?route.fulfill({status:503,json:{error:{code:'UNAVAILABLE',message:'Unavailable'}}}):route.continue());

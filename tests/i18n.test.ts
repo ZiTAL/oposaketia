@@ -18,7 +18,7 @@ test('locale URLs preserve paths, query strings and fragments, without accepting
  assert.throws(()=>localizedPath('//example.com','fr'));assert.throws(()=>localizedPath('https://example.com','es'));
 });
 test('localizing labels does not mutate saved enum values and localized province searches work',()=>{
- const calls=catalogueSchema.parse(demo);const profile={...defaultProfile,provinces:['Bizkaia' as const],categories:['Administración' as const]};
+ const calls=catalogueSchema.parse(demo);const profile={...defaultProfile,provinces:['Bizkaia' as const]};
  assert.equal(filterCalls(calls,profile)[0].id,filterCalls(calls,profile,false,key=>translate('fr',key))[0].id);
  assert.equal(filterCalls(calls,{...defaultProfile,search:'Biscaye'},false,key=>translate('fr',key))[0].id,'auxiliar-administracion');
  assert.equal(profile.provinces[0],'Bizkaia');assert.equal(translate('fr','Un titre officiel non traduit'),'Un titre officiel non traduit');

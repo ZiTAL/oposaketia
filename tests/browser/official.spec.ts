@@ -97,27 +97,21 @@ test('Iparralde provinces are selectable together and persist on mobile',async({
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
 
-test('multiple categories combine with provinces, persist, and reset independently',async({page,request})=>{
- const {calls}=await(await request.get('/api/convocatorias')).json();
- const expected=calls.filter((call:{category:string})=>['Administración','Sanidad'].includes(call.category));
+test('category filter is absent while province and status filters remain',async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.goto('/es');
- await expect(page.getByRole('combobox',{name:'Categoría',exact:true})).toHaveCount(0);
- await page.getByRole('checkbox',{name:'Administración',exact:true}).check();
- await page.getByRole('checkbox',{name:'Sanidad',exact:true}).check();
- await expect(page.locator('.result-count strong')).toHaveText(String(expected.length));
- await page.reload();for(const name of ['Administración','Sanidad'])await expect(page.getByRole('checkbox',{name,exact:true})).toBeChecked();
+ await expect(page.getByRole('group',{name:'Categorías',exact:true})).toHaveCount(0);
  await page.getByRole('checkbox',{name:'Bizkaia',exact:true}).check();
- await expect(page.locator('.result-count strong')).toHaveText(String(expected.filter((call:{province:string|null})=>call.province==='Bizkaia').length));
- await page.getByRole('group',{name:'Categorías',exact:true}).getByRole('button',{name:'Todas',exact:true}).click();
- for(const name of ['Administración','Sanidad'])await expect(page.getByRole('checkbox',{name,exact:true})).not.toBeChecked();
+ await page.getByRole('checkbox',{name:'Abierta',exact:true}).check();
+ await page.reload();
  await expect(page.getByRole('checkbox',{name:'Bizkaia',exact:true})).toBeChecked();
- await expect(page.locator('.result-count strong')).toHaveText(String(calls.filter((call:{province:string|null})=>call.province==='Bizkaia').length));
+ await expect(page.getByRole('checkbox',{name:'Abierta',exact:true})).toBeChecked();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
-test('a saved single category migrates alongside multi-select provinces and states',async({page})=>{
- await page.addInitScript(()=>localStorage.setItem('oposaketia:profile:v1',JSON.stringify({qualifications:[],euskera:'Sin acreditar',francés:'Sin acreditar',provinces:['Bizkaia'],statuses:['Abierta','Cerrada'],search:'',category:'Administración',favorites:['saved-before-categories'],recent:[],onlyMatches:false})));
- await page.goto('/es');await expect(page.getByRole('checkbox',{name:'Administración',exact:true})).toBeChecked();
- await page.getByRole('checkbox',{name:'Sanidad',exact:true}).check();
+test('old category choices are removed from local storage without affecting other choices',async({page})=>{
+ await page.addInitScript(()=>localStorage.setItem('oposaketia:profile:v1',JSON.stringify({provinces:['Bizkaia'],statuses:['Abierta','Cerrada'],search:'',category:'Administración',categories:['Sanidad'],favorites:['saved-before-categories'],recent:[]})));
+ await page.goto('/es');
+ await expect(page.getByRole('checkbox',{name:'Bizkaia',exact:true})).toBeChecked();
  const stored=await page.evaluate(()=>JSON.parse(localStorage.getItem('oposaketia:profile:v1')!));
- expect(stored).toMatchObject({categories:['Administración','Sanidad'],provinces:['Bizkaia'],statuses:['Abierta','Cerrada'],favorites:['saved-before-categories']});expect(stored).not.toHaveProperty('category');
+ expect(stored).toMatchObject({provinces:['Bizkaia'],statuses:['Abierta','Cerrada'],favorites:['saved-before-categories']});
+ expect(stored).not.toHaveProperty('category');expect(stored).not.toHaveProperty('categories');
 });

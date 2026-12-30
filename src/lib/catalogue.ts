@@ -177,18 +177,16 @@ export const profileSchema = z.preprocess(input => {
   // invisibly restrict the new multi-province selection.
   return { ...legacy,
     provinces: 'provinces' in legacy ? legacy.provinces : provinceChoices.some(value => value === legacy.province) ? [legacy.province] : [],
-    categories: 'categories' in legacy ? legacy.categories : categoryChoices.some(value => value === legacy.category) ? [legacy.category] : [],
     statuses: 'statuses' in legacy ? legacy.statuses : statusChoices.some(value => value === legacy.status) ? [legacy.status] : [],
   };
 }, z.object({
   provinces: z.array(z.enum(provinceChoices)).max(provinceChoices.length).default([]).transform(values => [...new Set(values)]),
   search: z.string().max(200),
-  categories: z.array(z.enum(categoryChoices)).max(categoryChoices.length).default([]).transform(values => [...new Set(values)]),
   favorites: z.array(z.string()).max(1000), recent: z.array(z.string().max(200)).max(8),
   statuses: z.array(z.enum(statusChoices)).max(statusChoices.length).default([]).transform(values => [...new Set(values)]),
 }));
 export type Profile = z.infer<typeof profileSchema>;
-export const defaultProfile: Profile = { provinces: [], search: '', categories: [], favorites: [], recent: [], statuses: [] };
+export const defaultProfile: Profile = { provinces: [], search: '', favorites: [], recent: [], statuses: [] };
 export function assess(call: Call, profile: {qualifications:Call['acceptedQualifications'];euskera?:typeof languageLevels[number];francés?:typeof languageLevels[number]}) {
   const parsed=universityRequirements(call.educationText);
   const required = requiredQualifications(call,parsed);
@@ -205,7 +203,6 @@ export function filterCalls(calls: Call[], profile: Profile, saved = false, loca
   const query = normalize(profile.search.trim());
   return calls.filter(call =>
     (!profile.provinces.length || profile.provinces.some(province => province === 'Sin concretar' ? call.province === null : call.province === province)) &&
-    (!profile.categories.length || profile.categories.includes(call.category)) &&
     (!profile.statuses.length || profile.statuses.some(status => effectiveStatus(call) === status)) &&
     (!query || normalize(`${call.title} ${call.organization} ${call.location} ${call.province ?? ''} ${call.category} ${localize(call.province ?? '')} ${localize(call.category)} ${localize(call.territory)}`).includes(query)) &&
     (!saved || profile.favorites.includes(call.id))
