@@ -3,7 +3,7 @@ test.skip(process.env.TEST_CATALOGUE!=='official','Estas pruebas requieren el ca
 test('official catalogue has source provenance and paginates without losing favorites',async({page,request})=>{
  const response=await request.get('/api/convocatorias');expect(response.ok()).toBe(true);const {calls}=await response.json();
  expect(calls.length).toBeGreaterThan(0);expect(calls.every((c:{isDemo:boolean;sourceId:string;scrapedAt:string})=>!c.isDemo&&c.sourceId&&c.scrapedAt)).toBe(true);
- await page.goto('/es');await expect(page.getByText('Catálogo de fuentes oficiales',{exact:false})).toBeVisible();
+ await page.goto('/es');await expect(page.getByText('Catálogo de fuentes oficiales',{exact:false})).toHaveCount(0);
  await expect(page.getByText('TUS ESTUDIOS',{exact:true})).toHaveCount(0);
  await expect(page.getByLabel('Solo coincidencias con mis estudios e idiomas')).toHaveCount(0);
  await expect(page.locator('.opposition-card')).toHaveCount(Math.min(20,calls.length));
@@ -24,7 +24,7 @@ test('source coverage, open-entry filter and mobile layout are usable',async({pa
  await page.getByRole('checkbox',{name:'Abierta',exact:true}).check();
  const badges=await page.locator('.opposition-card .status-tag').allTextContents();expect(badges.every(text=>text==='Abierta')).toBe(true);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await page.getByRole('link',{name:'Ver fuentes y actualización ↗'}).click();
+ await page.goto('/es/fuentes');
  await expect(page.getByRole('heading',{name:'Fuentes y cobertura',exact:true})).toBeVisible();
  await expect(page.getByRole('heading',{name:'Gobierno de Navarra / BON'})).toBeVisible();
  const cdg=page.locator('.source-group').filter({has:page.getByRole('heading',{name:'CDG 64'})});

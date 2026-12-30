@@ -1,7 +1,7 @@
 'use client';
-import { LocaleLink as Link, useLocale } from './i18n';
+import { useLocale } from './i18n';
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, Search, ShieldCheck, X } from 'lucide-react';
+import { ArrowRight, BookOpen, Search, X } from 'lucide-react';
 import { filterCalls, provinceChoices, statusChoices } from '@/lib/catalogue';
 import { iparraldeProvinces } from '@/lib/geography';
 import { useProfile } from '@/lib/storage';
@@ -39,7 +39,6 @@ export function Explorer() {
   return <>
     <section className="shell workspace" id="buscador">
       {demo && <div className="demo-notice"><span className="notice-tag">{t("VERSIÓN INICIAL")}</span><p>{t("Estás explorando")} <strong>{t("datos de ejemplo")}</strong>{t('. Las plazas, requisitos y temas son ilustrativos; todavía no hay convocatorias oficiales importadas.')}</p></div>}
-      {!demo && !unavailable && !loading && <div className="source-notice"><ShieldCheck size={18}/><p>{t("Catálogo de")} <strong>{t("fuentes oficiales")}</strong>{t(', consultado automáticamente. Cobertura parcial; los calendarios franceses son regionales y provisionales.')} <Link href="/fuentes">{t("Ver fuentes y actualización ↗")}</Link></p></div>}
       <CatalogueProgress loaded={loaded} total={total} loading={loading} error={unavailable||partialError} retry={retry}/><h1 className="visually-hidden">{t("Explorar oposiciones")}</h1>
       <div className="explorer-grid">
         <div className="results-panel"><ResultTabs tab={tab} onChange={setTab} total={calls.length} saved={calls.filter(call=>profile.favorites.includes(call.id)).length}/>

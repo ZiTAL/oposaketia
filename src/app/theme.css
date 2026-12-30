@@ -36,10 +36,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .locale-switch button[aria-pressed=true] { background: var(--green); color: #fff; }
 
 .workspace { padding-top: 37px; }
-.source-notice, .demo-notice { border: 1px solid var(--line); border-radius: 0; background: #f0f6f1; margin-bottom: 28px; padding: 14px 18px; color: var(--ink); }
-.source-notice svg { color: var(--green); }
-.source-notice p, .demo-notice p { font-size: 12px; color: var(--ink); }
-.source-notice a { font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.demo-notice { border: 1px solid var(--line); border-radius: 0; background: #f0f6f1; margin-bottom: 28px; padding: 14px 18px; color: var(--ink); }
+.demo-notice p { font-size: 12px; color: var(--ink); }
 .notice-tag { background: var(--green); color: #fff; border-radius: 0; }
 .results-tabs { gap: 32px; border-bottom: 1px solid var(--green); margin-bottom: 31px; }
 .results-tabs > button { position: relative; min-height: 48px; padding: 0 0 13px; font-size: 14px; color: var(--ink); border-bottom-width: 3px; }
