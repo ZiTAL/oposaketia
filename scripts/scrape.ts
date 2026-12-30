@@ -349,6 +349,7 @@ import {scrapeAukerak} from './scrapers/aukerak';
 import {scrapeEmakunde} from './scrapers/emakunde';
 import {scrapeEustat} from './scrapers/eustat';
 import {scrapeAvpd} from './scrapers/avpd';
+import {scrapeCyberzaintza} from './scrapers/cyberzaintza';
 import {scrapeValdizarbe} from './scrapers/valdizarbe';
 import {scrapeComptos} from './scrapers/comptos';
 import {scrapeMcp} from './scrapers/mcp';
@@ -893,6 +894,7 @@ export async function runScrape(selected=process.env.SCRAPE_SOURCES?.trim() || '
           emakunde:()=>scrapeEmakunde(client,now,warn),
           eustat:()=>scrapeEustat(client,now,warn),
           avpd:()=>scrapeAvpd(client,now,warn),
+          cyberzaintza:()=>scrapeCyberzaintza(client,now,warn),
           valdizarbe:()=>scrapeValdizarbe(client,now,warn),
           comptos:()=>scrapeComptos(client,now,warn),
           mcp:()=>scrapeMcp(client,now,warn),

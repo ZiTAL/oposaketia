@@ -5254,6 +5254,76 @@ osoaren froga. Deialdi zehatzik bere oinarri ofizialekin batera egiaztatu ez
 denez, ez da fitxarik edo scraper-rik gehitu. Cyberzaintza `pending` dago:
 berrikuspenak ez du deialdirik ez dagoela frogatzen.
 
+2026-12-30eko estaldura-jarraipenean Cyberzaintzaren enplegu-orri ofiziala
+aurkitu eta berrikusi da: [Lanpostuak](https://zibersegurtasun.euskadi.eus/lanpostuak/)
+(HTTP 200; 163.185 byte; SHA-256
+`7e9a6ed4ae15c23552ae01f98fe7fd70798420b8d67fbae17b4f144f30c8ecce`),
+[euskarazko eduki-orria](https://zibersegurtasun.euskadi.eus/contratacion-laboral/webcyb00-content/eu/)
+(HTTP 200; 163.207 byte; SHA-256
+`1ad2e22c7cff05b82e4ea4232079adc679adccd8e4655561b455518b88852c7d`) eta
+[gaztelaniazko kontratazio-laneko orria](https://ciberseguridad.euskadi.eus/webcyb00-content/es/contenidos/informacion/cyb_contratacion_laboral/es_def/index.shtml)
+(HTTP 200; 163.824 byte; SHA-256
+`97ee3daa89020998fe908f5e48c828d7370fb0a7ae5d595eb1e50c43af1b8d2b`).
+Orriak «No hay convocatorias.» / «Ez dago deialdirik.» adierazten du eta
+sei prozesu amaituta daudela zerrendatzen du (Administrativo/a, Dirección de
+auditoria y gobierno del riesgo, Responsable del área de respuesta a incidentes,
+Jefatura de área de respuesta a incidentes de ciberseguridad, Secretaria/o de
+alto cargo eta Secretaria/o), deialdi edo oinarrietarako estekarik gabe.
+`cyberzaintza.eus` domeinuak oraindik HTTP 502 ematen du, baina
+`cyberzaintza.euskadi.eus` eta `zibersegurtasun.euskadi.eus` helbide ofizialek
+HTTP 200 bidez `ciberseguridad.euskadi.eus`era birbideratzen dute.
+
+[Euskadiko enplegu publikoko datu irekien feedak](https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json)
+(HTTP 200; 12.400.756 byte; SHA-256
+`cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759`;
+9.377 erregistro) Cyberzaintzari / Agencia Vasca de Ciberseguridad-i lotutako
+bi deialdi historiko jasotzen ditu, biak 2024-03-09tik 2024-03-30era, plaza
+1ekoak eta contrato indefinido gisa: «Secretaria/o» eta «Secretario de alto
+cargo». Bakoitzaren fitxa ofiziala HTTP 200 bidez eskuratu da
+([lehena](https://ciberseguridad.euskadi.eus/webcyb00-content/es/contenidos/empleo_publico/cyber_secretario/es_def/index.shtml),
+166.654 byte, SHA-256
+`895ea5a00ba4f208b60445d79d996f526daf23016ff1303326675efbb9610804`;
+[bigarrena](https://ciberseguridad.euskadi.eus/webcyb00-content/es/contenidos/empleo_publico/cyber_secretario_2/es_def/index.shtml),
+166.777 byte, SHA-256
+`00db71420fff7d7bba04a30d80b5e04ea8b3c411ecd805decaa9fb840b63918f`),
+baina ez dute hautaketa-oinarrien PDF ofizialik: kanpoko Ateg atarira
+bakarrik eramaten dute. Biak itxita daude eta ez dira katalogora inportatu.
+Lehendik erregistratutako [`euskadi` scraperrak](scripts/scrapers/euskadi.ts)
+datu irekien feed bera irakurtzen du eta etorkizunean feedean agertzen diren
+Cyberzaintza fitxak kodea aldatu gabe aurkituko lituzke.
+
+BOPVren 2024-2026ko 753 boletin-sumario ofizialak ere berrikusi ziren. Ez da
+Cyberzaintzaren hautaketa-deialdirik aurkitu, baina
+[BOPV 176/2026ko 3886 oharrak](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603886a.shtml)
+(2026-09-15; HTTP 200; 34.237 byte; SHA-256
+`ee1cc10eaacdea29b3303ad07f7fa000ea723fbd081d0f8bebea6afedf75aab9`;
+[PDFa](https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603886a.pdf)
+136.764 byte; SHA-256
+`9e6d0bd42522eb3d06226d41f031067dcc0688c9b7ef2814cda7c4356f65de25`)
+2026ko Oferta de Empleo Públicoa onartzen du: 1 plaza laboral fijo, «Jefatura
+de División del Gobierno del Riesgo», gradu edo STEM baliokidea edo 5 urte
+baino gehiagoko esperientzia, 3. euskara-profila eta prezeptibitatea «No».
+OPE hau ez da hautaketa-deialdia, ez baitu oinarri, temario edo eskaera-eperik
+argitaratzen, eta ez da deialdi gisa inportatu. BOPVren hileroko egutegiak eta
+sumario ofizialak deialdi berriak aurkitzeko zerrenda berrerabilgarriak
+direnez, [`cyberzaintza` scraperra](scripts/scrapers/cyberzaintza.ts) gehitu
+da: azken 90 egunetako BOPVko egutegiak eta sumarioak irakurtzen ditu,
+Autoridades y Personal atalean Cyberzaintza / Agencia Vasca de Ciberseguridad /
+Zibersegurtasunaren Euskal Agentzia izenburuan edo sumarioko organismoan
+identifikatzen dituen deialdiak bakarrik hautatzen ditu, OPEak, lanpostu-
+zerrendak, plantillak, estatutuak, convenioak, izendapenak, ceseak, ebazpenak,
+bekak, premioak, dirulaguntzak eta zuzenketak baztertzen ditu, eta argitalpen
+ofiziala eta PDFa lotzen ditu. [`scripts/recurring-sources.ts`](scripts/recurring-sources.ts)
+fitxategian erregistratuta dago, [`scripts/scrape.ts`](scripts/scrape.ts)
+fitxategian konektatuta, [`scripts/sources.ts`](scripts/sources.ts) fitxategian
+deskribatuta, eta proba fokatuak [`tests/cyberzaintza.test.ts`](tests/cyberzaintza.test.ts)
+fitxategian daude. Ez du plazorik, baldintzarik, plaza-kopururik ez temarik
+asmatzen. Cyberzaintza `connected-partial` egoeran geratzen da, baina estaldura
+partziala da: 90 egunetatik kanpoko oharrak, feedean agertu gabekoak eta
+beste kanal batzuetan bakarrik argitaratutakoak ez dira automatikoki estaltzen,
+eta egoera honek ez du lanpostu-hutsik eza ezta enplegu-estaldura osoa
+adierazten.
+
 ## Ahetze: udal-enplegu orriaren sarbidearen berrikuspena
 
 2026-11-27an [CAPBren Ahetzeko udal-fitxak](https://www.communaute-paysbasque.fr/linstitution/les-infos-sur-ma-commune/ma-commune/ahetze)

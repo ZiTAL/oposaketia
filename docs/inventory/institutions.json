@@ -1186,8 +1186,12 @@
     "territory": "Euskadi",
     "province": null,
     "reportLine": 23,
-    "status": "pending",
-    "note": "Cyberzaintzaren atari ofiziala, pribatutasun-politikako hautaketa-formularioen aipamena eta BOPVko lanpostu-zerrendaren aldaketa egiaztatu dira. cyberzaintza.eus domeinua atebidean eskuratu ez denez, deialdi zehatz baten eta haren oinarrien parekatzea eta enplegu-atariaren estaldura berrikusteko daude.",
+    "status": "connected-partial",
+    "note": "2026-12-30eko estaldura-jarraipenean Cyberzaintzaren enplegu-orri ofiziala eskuragarri egiaztatu da (ez dago deialdirik; sei prozesu amaituta), Euskadiko enplegu publikoko datu irekien feedean 2024ko bi deialdi historiko aurkitu dira eta BOPVk 2026ko Oferta de Empleo Publikoa argitaratu du. BOPVren sumario ofizialetatik abiatzen den `cyberzaintza` scraperra gehitu da etorkizuneko deialdietarako; datu irekien feeda lehendik erregistratutako `euskadi` scraperrak estaltzen du. Estaldura partziala da: OPEaren ondorengo deialdiak, feedean agertu gabekoak eta beste kanal batzuetakoak ez dira automatikoki estaltzen.",
+    "sourceIds": [
+      "cyberzaintza",
+      "euskadi"
+    ],
     "recordEvidence": {
       "auditedAt": "2026-11-23T07:57:46.942Z",
       "calls": 0,
@@ -1208,7 +1212,140 @@
       "officialStaffingResolutionUrl": "https://www.euskadi.eus/bopv2/datos/2026/08/2603627a.shtml",
       "unavailableHomepageUrl": "https://cyberzaintza.eus/",
       "unavailableRobotsUrl": "https://cyberzaintza.eus/robots.txt",
-      "note": "Atari ofizialaren hasierak, pribatutasun-politikak eta BOPVko 3627/2026 lanpostu-zerrendaren aldaketak HTTP 200 eman dute. Politikak lan-eskaintza eta hautaketa-formularioak aipatzen ditu, baina ez du deialdi zehatzik egiaztatzen. Lanpostu-zerrenda ez da deialdia. cyberzaintza.eus helbideek kontsulta-inguruneko CONNECT atebidean HTTP 502 eman dute; ezin izan da bertako enplegu-iturria berrikusi. Hautaketa-enpresen beste domeinuetako iragarkiak ez dira atari ofizialaren estaldura froga. Ez da deialdi bat eta haren oinarri ofizialak batera egiaztatu; ez da fitxarik edo scraper-rik gehitu. Pending egoerak ez du eskaintzarik eza adierazten."
+      "note": "Atari ofizialaren hasierak, pribatutasun-politikak eta BOPVko 3627/2026 lanpostu-zerrendaren aldaketak HTTP 200 eman dute. Politikak lan-eskaintza eta hautaketa-formularioak aipatzen ditu, baina ez du deialdi zehatzik egiaztatzen. Lanpostu-zerrenda ez da deialdia. cyberzaintza.eus helbideek kontsulta-inguruneko CONNECT atebidean HTTP 502 eman dute; ezin izan da bertako enplegu-iturria berrikusi. Hautaketa-enpresen beste domeinuetako iragarkiak ez dira atari ofizialaren estaldura froga. Ez da deialdi bat eta haren oinarri ofizialak batera egiaztatu; ez da fitxarik edo scraper-rik gehitu. Pending egoerak ez du eskaintzarik eza adierazten. 2026-12-30eko estaldura-jarraipenean enplegu-orri ofiziala, datu irekien feeda eta BOPVren 2024-2026ko sumarioak berrikusi dira, 2026ko OPEaren berri ofiziala eta 2024ko bi deialdi historikoak egiaztatu dira, eta BOPVren sumariotatik abiatzen den `cyberzaintza` scraperra gehitu da; xehetasunak `employmentFollowup` eremuan daude."
+    },
+    "employmentFollowup": {
+      "checkedAt": "2026-12-30",
+      "status": "official-employment-page-and-bopv-summary-listing-connected-no-current-call",
+      "officialEmploymentPage": {
+        "euUrl": "https://zibersegurtasun.euskadi.eus/lanpostuak/",
+        "euHttpStatus": 200,
+        "euBytes": 163185,
+        "euSha256": "7e9a6ed4ae15c23552ae01f98fe7fd70798420b8d67fbae17b4f144f30c8ecce",
+        "euContentUrl": "https://zibersegurtasun.euskadi.eus/contratacion-laboral/webcyb00-content/eu/",
+        "euContentHttpStatus": 200,
+        "euContentBytes": 163207,
+        "euContentSha256": "1ad2e22c7cff05b82e4ea4232079adc679adccd8e4655561b455518b88852c7d",
+        "esUrl": "https://ciberseguridad.euskadi.eus/webcyb00-content/es/contenidos/informacion/cyb_contratacion_laboral/es_def/index.shtml",
+        "esRequestedUrl": "https://zibersegurtasun.euskadi.eus/contratacion-laboral/webcyb00-content/es/",
+        "esHttpStatus": 200,
+        "esBytes": 163824,
+        "esSha256": "97ee3daa89020998fe908f5e48c828d7370fb0a7ae5d595eb1e50c43af1b8d2b",
+        "esShortUrl": "https://ciberseguridad.euskadi.eus/contratacionlaboral/",
+        "esShortHttpStatus": 200,
+        "esShortBytes": 163228,
+        "esShortSha256": "10564aa0e2a683fb4edd7b1c544365a37574801dfad0f7f81ff853bf7b7394c2",
+        "robotsUrl": "https://zibersegurtasun.euskadi.eus/robots.txt",
+        "robotsHttpStatus": 200,
+        "robotsBytes": 34252,
+        "robotsSha256": "162f367a2892ed2fabe6b99c212f587ee184cb8e450e69b5a5b1400c13f3470e",
+        "statementEs": "No hay convocatorias.",
+        "statementEu": "Ez dago deialdirik.",
+        "finishedVacancies": [
+          "Administrativo/a.",
+          "Dirección de auditoria y gobierno del riesgo.",
+          "Responsable del área de respuesta a incidentes.",
+          "Jefatura de área de respuesta a incidentes de ciberseguridad.",
+          "Secretaria/o de alto cargo.",
+          "Secretaria/o."
+        ],
+        "note": "La navegación oficial de Cyberzaintza enlaza /lanpostuak/ con la página de contratación laboral; las versiones en euskera y castellano devuelven HTTP 200 y publican «No hay convocatorias.» / «Ez dago deialdirik.» y seis vacantes con el proceso finalizado, sin enlaces a deialdi ni bases. La página no ofrece convocatorias actuales; no prueba ausencia de futuras convocatorias. cyberzaintza.eus sigue devolviendo HTTP 502 a través del CONNECT del entorno, pero los hosts oficiales cyberzaintza.euskadi.eus y zibersegurtasun.euskadi.eus redirigen con HTTP 200 a ciberseguridad.euskadi.eus."
+      },
+      "openDataFeed": {
+        "url": "https://opendata.euskadi.eus/contenidos/ds_rrhh/empleo_publico_otras_ope/opendata/ofertas.json",
+        "httpStatus": 200,
+        "bytes": 12400756,
+        "sha256": "cbce762d2d6882679c6024c5475c51207236d7e15273f43696e3c828f9482759",
+        "records": 9377,
+        "cyberzaintzaRecords": 2,
+        "existingRecurringSourceId": "euskadi",
+        "note": "El feed oficial de empleo público de Euskadi contiene dos registros históricos atribuidos a Agencia Vasca de Ciberseguridad, ambos de marzo de 2024 y ya cerrados. El scraper general `euskadi`, ya registrado, lee el feed completo y puede descubrir futuros registros de Cyberzaintza dentro de su ventana de 90 días sin cambios de código; los registros históricos de 2024 no se importan por su fecha.",
+        "historicalCalls": [
+          {
+            "title": "Secretaria/o",
+            "sponsor": "Agencia Vasca de Ciberseguridad",
+            "type": "Contrato indefinido",
+            "vacancies": 1,
+            "startDate": "2024-03-09",
+            "endDate": "2024-03-30",
+            "territory": "Álava",
+            "location": "Vitoria-Gasteiz",
+            "feedPhysicalUrl": "https://cyberzaintza.euskadi.eus/webcyb00-content/es/contenidos/empleo_publico/cyber_secretario/es_def/index.shtml",
+            "feedFriendlyUrl": "https://cyberzaintza.euskadi.eus/empleo_publico/secretariao/webcyb00-content/es/",
+            "resolvedUrl": "https://ciberseguridad.euskadi.eus/webcyb00-content/es/contenidos/empleo_publico/cyber_secretario/es_def/index.shtml",
+            "httpStatus": 200,
+            "bytes": 166654,
+            "sha256": "895ea5a00ba4f208b60445d79d996f526daf23016ff1303326675efbb9610804",
+            "documentsStatus": "No separate official bases PDF linked; the detail page links only the external application portal https://www.ategrupo.com/personas/ofertas-publicas-de-empleo/, which returned HTTP 200 without any Cyberzaintza mention on 2026-12-30. The official HTML detail page is preserved as published evidence; the closed 2024 call was not imported."
+          },
+          {
+            "title": "Secretario de alto cargo",
+            "sponsor": "Agencia Vasca de Ciberseguridad",
+            "type": "Contrato indefinido",
+            "vacancies": 1,
+            "startDate": "2024-03-09",
+            "endDate": "2024-03-30",
+            "territory": "Álava",
+            "location": "Vitoria-Gasteiz",
+            "feedPhysicalUrl": "https://cyberzaintza.euskadi.eus/webcyb00-content/es/contenidos/empleo_publico/cyber_secretario_2/es_def/index.shtml",
+            "resolvedUrl": "https://ciberseguridad.euskadi.eus/webcyb00-content/es/contenidos/empleo_publico/cyber_secretario_2/es_def/index.shtml",
+            "httpStatus": 200,
+            "bytes": 166777,
+            "sha256": "00db71420fff7d7bba04a30d80b5e04ea8b3c411ecd805decaa9fb840b63918f",
+            "documentsStatus": "No separate official bases PDF linked; the detail page links only the external application portal https://www.ategrupo.com/personas/ofertas-publicas-de-empleo/, which returned HTTP 200 without any Cyberzaintza mention on 2026-12-30. The official HTML detail page is preserved as published evidence; the closed 2024 call was not imported."
+          }
+        ]
+      },
+      "bopvReview": {
+        "yearsReviewed": [
+          2024,
+          2025,
+          2026
+        ],
+        "summariesChecked": 753,
+        "employmentCallsFound": 0,
+        "publicOffer2026": {
+          "reference": "2026/3886",
+          "bulletin": "176/2026",
+          "publishedAt": "2026-09-15",
+          "title": "ANUNCIO relativo a la aprobación de la Oferta de Empleo Público 2026.",
+          "organization": "Agencia Vasca de Ciberseguridad",
+          "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603886a.shtml",
+          "httpStatus": 200,
+          "bytes": 34237,
+          "sha256": "ee1cc10eaacdea29b3303ad07f7fa000ea723fbd081d0f8bebea6afedf75aab9",
+          "pdfUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/2026/09/2603886a.pdf",
+          "pdfHttpStatus": 200,
+          "pdfBytes": 136764,
+          "pdfSha256": "9e6d0bd42522eb3d06226d41f031067dcc0688c9b7ef2814cda7c4356f65de25",
+          "annex": {
+            "employmentClass": "Laboral fijo",
+            "description": "Jefatura de División del Gobierno del Riesgo",
+            "qualification": "Grado universitario o equivalente del ámbito STEM, en su defecto experiencia de más de 5 años en funciones similares",
+            "places": 1,
+            "languageProfile": "3",
+            "preceptiveness": "No"
+          },
+          "note": "Aprobación de la Oferta de Empleo Público 2026 publicada en la sección Autoridades y Personal del BOPV. Es una OPE y no una convocatoria de selección: no publica bases, temario ni plazo de solicitud, por lo que no se importa como deialdi ni el scraper la trata como convocatoria."
+        },
+        "otherDirectNotices": [
+          "2026/0075 — Resolución de 3 de diciembre de 2025 por la que se ordena la publicación de la relación de puestos de trabajo reservados a personal funcionario de carrera y a personal laboral de la Agencia Vasca de Ciberseguridad (BOPV 2026-01-08).",
+          "2026/0912 — Decreto 15/2026, de 17 de febrero, de modificación de los Estatutos de la Agencia Vasca de Ciberseguridad (BOPV 2026-03-02).",
+          "2026/3627 — Resolución de 3 de agosto de 2026 por la que se ordena la publicación de la modificación de la relación de puestos de trabajo (BOPV 2026-08-17), ya revisada el 2026-11-26."
+        ],
+        "note": "Se revisaron los 753 boletines-sumario oficiales del BOPV de 2024, 2025 y 2026. No se encontró ninguna convocatoria de selección de personal de Cyberzaintza; los anuncios propios son estatutos, relaciones de puestos de trabajo, un convenio y la Oferta de Empleo Público 2026. Los calendarios mensuales y sumarios oficiales del BOPV son una lista reutilizable que permite descubrir futuras convocatorias sin cambiar de código."
+      },
+      "scraper": {
+        "id": "cyberzaintza",
+        "file": "scripts/scrapers/cyberzaintza.ts",
+        "registration": "scripts/recurring-sources.ts",
+        "runner": "scripts/scrape.ts",
+        "source": "scripts/sources.ts",
+        "tests": "tests/cyberzaintza.test.ts",
+        "sourceUrl": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+        "note": "Lee los calendarios mensuales y sumarios oficiales del BOPV de los últimos 90 días y conserva solo las convocatorias de la sección Autoridades y Personal cuyo título identifica a Cyberzaintza / Agencia Vasca de Ciberseguridad / Zibersegurtasunaren Euskal Agentzia, o cuyo organismo en el sumario es la agencia y el título es una convocatoria. Excluye OPE, relaciones de puestos de trabajo, plantillas, estatutos, convenios, nombramientos, ceses, resoluciones, resultados, becas, premios, subvenciones, ayudas y correcciones; enlaza la publicación oficial y su PDF sin inventar plazos, plazas, requisitos ni temario. No cubre anuncios anteriores a 90 días, los publicados solo en la web de Cyberzaintza o en el catálogo de empleo público de Euskadi (este último lo lee el scraper registrado `euskadi`) ni los sumarios inaccesibles."
+      },
+      "note": "2026-12-30eko estaldura-jarraipenean Cyberzaintzaren enplegu-orri ofiziala (/lanpostuak/ eta /contratacionlaboral/), robots.txt, Euskadiko enplegu publikoko datu irekien feeda eta BOPVren 2024-2026ko 753 boletin-sumario ofizialak berrikusi ziren. Enplegu-orriak «No hay convocatorias.» dio eta sei prozesu amaituta zerrendatzen ditu. Feedak 2024ko bi deialdi historiko (Secretaria/o eta Secretario de alto cargo, 2024-03-09/2024-03-30) eta haien fitxa ofizialak jasotzen ditu; kanpoko enplegu-atarira bakarrik eramaten dute eta ez da oinarri PDF ofizial bereizirik egiaztatu. BOPVk 2026ko Oferta de Empleo Publicoa argitaratu zuen 2026-09-15ean (1 plaza laboral fijo, Jefatura de División del Gobierno del Riesgo, euskara 3. profila), baina ez da konbokatoria. Ez dago gaur egungo hautaketa-deialdirik egiaztatuta. BOPVren sumario ofizialetatik abiatzen den `cyberzaintza` scraperra gehitu eta erregistratu da etorkizuneko deialdietarako; datu irekien feedaren etorkizuneko fitxak lehendik erregistratutako `euskadi` scraperrak estaliko ditu. `connected-partial` egoerak ez du lanpostu-hutsik eza ezta enplegu-estaldura osoa adierazten."
     }
   },
   {

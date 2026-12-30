@@ -67,7 +67,7 @@ export function parseBopvMonthCalendar(html:string,year:number,month:number):Bop
  return [...new Map(bulletins.map(item=>[item.url,item])).values()];
 }
 
-export function parseBopvSummary(html:string,bulletin:BopvBulletin,acceptTitle:(title:string)=>boolean):BopvNoticeRef[]{
+export function parseBopvSummary(html:string,bulletin:BopvBulletin,acceptTitle:(title:string,organism?:string)=>boolean):BopvNoticeRef[]{
  const $=load(html);
  const heading=bulletinHeading($);
  if(!heading||heading.number!==bulletin.number||heading.date!==bulletin.publishedAt)throw new Error('El sumario del BOPV no coincide con el boletín del calendario');
@@ -90,7 +90,7 @@ export function parseBopvSummary(html:string,bulletin:BopvBulletin,acceptTitle:(
   if(anchors.length!==1)throw new Error('El bloque del sumario del BOPV no tiene un enlace único');
   const title=clean(anchors.first().text());
   if(!title)throw new Error('El bloque del sumario del BOPV no publica título');
-  if(normalize(section)!=='autoridades y personal'||!acceptTitle(title))return;
+  if(normalize(section)!=='autoridades y personal'||!acceptTitle(title,organism))return;
   const url=isBopvArticleUrl(anchors.first().attr('href')??'',bulletin.url,bulletin.year,bulletin.month);
   notices.push({title,url,section,subsection,organism,bulletin});
  });
