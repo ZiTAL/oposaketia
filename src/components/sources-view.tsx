@@ -60,7 +60,7 @@ export function SourcesView() {
     <main className="shell detail" id="contenido">
       <Link href="/" className="back-link"><ArrowLeft size={15}/>{t('Volver al buscador')}</Link>
       <h1>{t('Fuentes y cobertura')}</h1>
-      <p className="detail-note">{t('Las fuentes con actualización automática se consultan cada seis horas. Las fichas históricas se conservan sin volver a consultar su convocatoria concreta. La cobertura sigue siendo parcial.')}</p>
+      <p className="detail-note">{t('Las fuentes con actualización automática se consultan una vez al día. Las fichas históricas se conservan sin volver a consultar su convocatoria concreta. La cobertura sigue siendo parcial.')}</p>
       <ApiState loading={loading} error={error} retry={retry} />
       {data && <>
         <label className="source-search-label" htmlFor="source-search">{t('Buscar organismo o fuente')}</label>
